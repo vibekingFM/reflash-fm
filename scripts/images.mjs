@@ -69,7 +69,7 @@ export function pickReadmeImage(markdown, ref) {
   return best ? { src: best.url, alt: best.alt } : null;
 }
 
-async function fetchReadme(ref) {
+export async function fetchReadme(ref) {
   const dir = ref.dir ? `${ref.dir}/` : "";
   for (const name of ["README.md", "readme.md", "Readme.md", "README.MD", "README.markdown"]) {
     const res = await fetch(`https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.branch}/${dir}${name}`, { headers: UA });

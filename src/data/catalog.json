@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:28:32.952Z",
+ "generatedAt": "2026-12-03T12:41:00.784Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -699,6 +699,9 @@
    "image": {
     "src": "https://img.youtube.com/vi/AQ-5RZlg6gw/0.jpg",
     "alt": "Schwung Video"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=AQ-5RZlg6gw"
    }
   },
   {
@@ -774,6 +777,9 @@
    "image": {
     "src": "https://github.com/user-attachments/assets/27d0cf29-35be-4c64-9fc2-52d3f33686dd",
     "alt": "move_LPP_instructions_v2"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=YHt6c-Pq5Bc"
    }
   },
   {
@@ -801,6 +807,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/DimaDake/schwung-movy/HEAD/site/assets/screens/page_config_pad.png",
     "alt": "Parameter page"
+   },
+   "links": {
+    "manual": "https://dimadake.github.io/schwung-movy/"
    }
   },
   {
@@ -828,6 +837,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/legsmechanical/dbxhost/HEAD/docs/readme/hero-light.png",
     "alt": "dAVEBOx SA, a sequencer and sampler for Ableton Move: an Ableton Move showing dAVEBOx"
+   },
+   "links": {
+    "manual": "https://legsmechanical.github.io/dbxhost/",
+    "video": "https://youtu.be/8-Cta7-WApQ"
    }
   },
   {
@@ -855,6 +868,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/taktonmusic/Taktile/HEAD/taktile/docs/display-preview.png",
     "alt": "Preview of the Taktile display pages: sound, filter, FX, Euclid, granulator, sound browser and scope views"
+   },
+   "links": {
+    "manual": "https://github.com/taktonmusic/Taktile/blob/HEAD/taktile/docs/Taktile-Manual-EN.pdf"
    }
   },
   {
@@ -930,6 +946,9 @@
    "image": {
     "src": "https://github.com/user-attachments/assets/e4d06eb3-6c25-4576-bef6-c2c98dfbb5aa",
     "alt": "image"
+   },
+   "links": {
+    "manual": "https://github.com/charlesvestal/schwung-jv880/blob/HEAD/docs/JV880_MOVE_MANUAL.md"
    }
   },
   {
@@ -1080,6 +1099,10 @@
    "image": {
     "src": "https://github.com/user-attachments/assets/e3ef7449-67e8-4b5e-958f-2c628a90b64d",
     "alt": "CleanShot 2025-06-11 at 14 22 41"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=MCmaCifzgbg",
+    "manual": "https://github.com/charlesvestal/extending-move/wiki"
    }
   },
   {
@@ -1236,7 +1259,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/federico-pepe/push-tethered-app/blob/HEAD/MANUAL.md"
+   }
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-bcaseq",
@@ -1284,7 +1310,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/federico-pepe/pta-module-gridseq/blob/HEAD/MANUAL.md"
+   }
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-knobs",
@@ -1335,6 +1364,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/federico-pepe/ableton-push-hack/HEAD/resources/push-hack-loaded-splash.png",
     "alt": "Screenshot of the splash screen of the Push Hack. A black background with a pixelated white text that says \"Push Hack Loaded...\""
+   },
+   "links": {
+    "manual": "https://github.com/federico-pepe/ableton-push-hack/blob/HEAD/MANUAL.md",
+    "video": "https://www.youtube.com/watch?v=fsYWSZ-MSDk"
    }
   },
   {
@@ -1608,7 +1641,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://docs.yoctoproject.org/2.1/sdk-manual/sdk-manual.html"
+   }
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-livexplore",
@@ -1635,6 +1671,10 @@
    "image": {
     "src": "https://img.youtube.com/vi/Dc77jStsER8/0.jpg",
     "alt": "VNC4MPC video"
+   },
+   "links": {
+    "manual": "https://github.com/TheKikGen/MPC-LiveXplore/wiki",
+    "video": "https://www.youtube.com/watch?v=Dc77jStsER8"
    }
   },
   {
@@ -1683,7 +1723,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/TheKikGen/MPCLiveXplore-libs/wiki"
+   }
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-force-ssh-firmwares",
@@ -1812,6 +1855,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/sd88me/mpc-vst-plugins/HEAD/docs/img/catalog-home.png",
     "alt": "The Open MPC - Plugin Catalog home page"
+   },
+   "links": {
+    "manual": "https://github.com/sd88me/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
    }
   },
   {
@@ -1947,6 +1993,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/sunskiefer/LXR02XXL/HEAD/docs/img/page.png",
     "alt": "LXRXXL on MPC"
+   },
+   "links": {
+    "manual": "https://github.com/sunskiefer/LXR02XXL/blob/HEAD/docs/MANUAL.md"
    }
   },
   {
@@ -1974,6 +2023,9 @@
    "image": {
     "src": "https://img.youtube.com/vi/QJIlWZKR8m0/hqdefault.jpg",
     "alt": "Tributary demo"
+   },
+   "links": {
+    "video": "https://youtu.be/QJIlWZKR8m0"
    }
   },
   {
@@ -2097,6 +2149,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png",
     "alt": "Melodee screens on the MPC Sample"
+   },
+   "links": {
+    "manual": "https://github.com/keremimo/melodee-sample/blob/HEAD/docs/GUIDE.md"
    }
   },
   {
@@ -2148,6 +2203,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png",
     "alt": "AutoTrim on the trim screen with the Trim 3% of peak toast"
+   },
+   "links": {
+    "video": "https://youtu.be/bnnkfryecPY"
    }
   },
   {
@@ -2172,7 +2230,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://youtu.be/llGlZ-LSc9E"
+   }
   },
   {
    "id": "akai/mpc1000-and-mpc2500/mpc-maid",
@@ -2199,6 +2260,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/cyriux/mpcmaid/master/MpcMaid/packaging/icon128.png",
     "alt": ""
+   },
+   "links": {
+    "manual": "https://github.com/cyriux/mpcmaid/blob/master/MpcMaid/documentation/MPCMaid_UserManual.pdf"
    }
   },
   {
@@ -2511,6 +2575,9 @@
    "image": {
     "src": "https://dsgruss.com/assets/img/keystep/5-language-selection.png",
     "alt": "arm-cortex-le"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=5Sx31YTveyk"
    }
   },
   {
@@ -2583,7 +2650,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/jim-bitbot/keystep37-mod-1-public/blob/HEAD/docs/ARTURIA-FIRMWARE-RE-GUIDE.md"
+   }
   },
   {
    "id": "arturia/microbrute-and-minibrute/microdude",
@@ -2826,7 +2896,10 @@
      "date": "2026-06-23T13:52:20Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://youtu.be/C_7dT4h-UkU"
+   }
   },
   {
    "id": "behringer/various-behringer-devices/rd-6-scatter",
@@ -3006,6 +3079,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/RowdyVoyeur/m8c-rpi4/main/images/4.jpg",
     "alt": "Alt text"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=DUUrMIigKtw"
    }
   },
   {
@@ -3159,7 +3235,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/repeat98/modwerk/blob/HEAD/docs/README.md"
+   }
   },
   {
    "id": "elektron/various-elektron-devices/elektron-firmware-tool",
@@ -3297,6 +3376,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/gdeo607/rytm1_mods/HEAD/docs/img/smp_cut_page.png",
     "alt": "SMP CUT page"
+   },
+   "links": {
+    "manual": "https://github.com/gdeo607/rytm1_mods/blob/HEAD/docs/MANUAL.md"
    }
   },
   {
@@ -3324,6 +3406,9 @@
    "image": {
     "src": "https://i.ytimg.com/vi/_a39Z8hSeAc/hqdefault.jpg",
     "alt": "ChopShop Demo"
+   },
+   "links": {
+    "video": "https://youtu.be/_a39Z8hSeAc"
    }
   },
   {
@@ -3348,7 +3433,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://www.youtube.com/watch?v=b10zwIORtgU"
+   }
   },
   {
    "id": "elektron/analog-rytm/rytm-mods-src",
@@ -3897,7 +3985,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/lalzart/dt2-machine-lab/blob/HEAD/docs/README.md"
+   }
   },
   {
    "id": "elektron/digitakt-ii/digitakt2-perform",
@@ -4002,6 +4093,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/m-dwyer/digikit/HEAD/apps/web/public/images/social-preview.png",
     "alt": "digikit: firmware, DSP, emulation"
+   },
+   "links": {
+    "play": "https://github.com/m-dwyer/digikit/blob/HEAD/docs/images/workbench-emulator.png"
    }
   },
   {
@@ -4269,7 +4363,10 @@
      "date": "2026-11-26T13:23:23Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://jmamma.github.io/MCL/"
+   }
   },
   {
    "id": "elektron/machinedrum/kitbasher",
@@ -4293,7 +4390,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/etcetc000/kitbasher/blob/HEAD/docs/README.md"
+   }
   },
   {
    "id": "elektron/machinedrum/mds",
@@ -4371,6 +4471,9 @@
    "image": {
     "src": "https://i3.ytimg.com/vi/NmfE5xljYRU/maxresdefault.jpg",
     "alt": "youtube"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=NmfE5xljYRU"
    }
   },
   {
@@ -4395,7 +4498,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/janne808/machinedrum-kit/blob/HEAD/docs/15-disassembly-guide.md"
+   }
   },
   {
    "id": "elektron/model-cycles/modded-cycles",
@@ -4422,6 +4528,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/18nelli18/Modded-Cycles/HEAD/docs/images/readme/device.png",
     "alt": "Drawing of a Model:Cycles with the six track pads lit"
+   },
+   "links": {
+    "manual": "https://18nelli18.github.io/Modded-Cycles/guide/"
    }
   },
   {
@@ -4452,6 +4561,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/AveyCole/Modded-Cycles/HEAD/docs/images/readme/device.png",
     "alt": "Drawing of a Model:Cycles with the six track pads lit and the screen showing USB AUDIO, 6 CHANNELS"
+   },
+   "links": {
+    "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
    }
   },
   {
@@ -4551,7 +4663,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/DMDaudio/plaits-on-models/blob/HEAD/docs/guide.md"
+   }
   },
   {
    "id": "elektron/monomachine/ems-monomachine-firmware",
@@ -4632,7 +4747,10 @@
      "date": "2026-12-02T07:46:33Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://sambanks.github.io/octabam/"
+   }
   },
   {
    "id": "elektron/octatrack/octa-panel",
@@ -4683,6 +4801,9 @@
    "image": {
     "src": "https://img.youtube.com/vi/1DqUzvs8J3U/maxresdefault.jpg",
     "alt": "Octatrick on a real Octatrack MKI"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=1DqUzvs8J3U"
    }
   },
   {
@@ -4731,7 +4852,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/Zac-Kyoti/octatrack-kyoti-fw/blob/HEAD/docs/clyps/MANUAL.md"
+   }
   },
   {
    "id": "elektron/octatrack/midisc",
@@ -4857,6 +4981,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/davidferlay/octatrack-manager/HEAD/user-guide/static/img/project-discovery.png",
     "alt": "Octatrack Manager - Project discovery"
+   },
+   "links": {
+    "manual": "https://davidferlay.github.io/octatrack-manager/"
    }
   },
   {
@@ -4959,7 +5086,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/Angelo-politek/Synthack-OS/blob/HEAD/docs/modding-guide.md"
+   }
   },
   {
    "id": "elektron/syntakt/syntakt-max",
@@ -4983,7 +5113,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/karigardarsson/Synthack-OS/blob/HEAD/docs/modding-guide.md"
+   }
   },
   {
    "id": "elektron/syntakt/synfact",
@@ -5178,7 +5311,10 @@
      "date": "2020-07-28T01:52:13Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://mutable-instruments.net/modules/plaits/manual/"
+   }
   },
   {
    "id": "korg/logue-sdk-devices/logue-osc",
@@ -5307,6 +5443,9 @@
    "image": {
     "src": "https://github.com/user-attachments/assets/7412f9e5-cb1f-4e83-b6c1-228d2ad26698",
     "alt": "in-situ"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=TnSvMZZmUsw"
    }
   },
   {
@@ -5514,6 +5653,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/jvitkauskas/m-flasher/HEAD/docs/screenshot.jpg",
     "alt": "M-Flasher connected to an FM-1 in download mode, with m-bootloader installed: the device panel, the operations and the flash map"
+   },
+   "links": {
+    "manual": "https://jvitkauskas.github.io/m-apps/flasher/guide/"
    }
   },
   {
@@ -5625,6 +5767,11 @@
     "size": 610286,
     "sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
     "product": "FM-1_918"
+   },
+   "links": {
+    "editor": "https://hugelton.github.io/Felucca/webapp/editor/",
+    "play": "https://hugelton.github.io/Felucca/webapp/try/",
+    "manual": "https://github.com/hugelton/Felucca/wiki/Home"
    }
   },
   {
@@ -5654,7 +5801,13 @@
     "alt": "JIANT FM: the signature and screens of the firmware"
    },
    "screens": [],
-   "install": null
+   "install": null,
+   "links": {
+    "play": "https://juanjiant-bit.github.io/JIANT/emu/",
+    "editor": "https://juanjiant-bit.github.io/JIANT/webapp/editor/",
+    "manual": "https://juanjiant-bit.github.io/JIANT/docs/guide/whats-new-v10.8.21.html",
+    "cheatsheet": "https://github.com/juanjiant-bit/JIANT/blob/HEAD/docs/cheatsheet-controls.png"
+   }
   },
   {
    "id": "m-vave/fm-1/sloop",
@@ -5700,6 +5853,10 @@
     "size": 610076,
     "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
     "product": "FM-1_900"
+   },
+   "links": {
+    "manual": "https://github.com/isod89/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26",
+    "editor": "https://isod89.github.io/sloop-fm1/webapp/editor/"
    }
   },
   {
@@ -5743,6 +5900,10 @@
     "size": 1056701,
     "sha256": "a272334fd67c16a825f30bb68684ed4dce95dcf571b9607d0530736b1561d23e",
     "product": "FM-1_92200203"
+   },
+   "links": {
+    "manual": "https://thebigbeat.app/fm1/guide/",
+    "editor": "https://thebigbeat.app/editor/"
    }
   },
   {
@@ -5851,6 +6012,10 @@
     "size": 609682,
     "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
     "product": "FM-1_9010301"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk",
+    "play": "https://charlesvestal.github.io/fm1-x0x/emu/"
    }
   },
   {
@@ -5897,6 +6062,10 @@
     "size": 609659,
     "sha256": "88c020ea48a77c771372e55f64ef104f1fe092f7bf6006207ab6bc0e2f9bc332",
     "product": "FM-1_8000501"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=pahaM6nzucE",
+    "play": "https://charlesvestal.github.io/fm1-fomni/emu/"
    }
   },
   {
@@ -5945,6 +6114,10 @@
     "size": 616816,
     "sha256": "e914a867ca9a817830cfb364d375ec5870a0edb68b542570840e8a327fe022c9",
     "product": "FM-1_7010303"
+   },
+   "links": {
+    "manual": "https://github.com/charlesvestal/fm1-amb/blob/HEAD/docs/MANUAL.md",
+    "play": "https://charlesvestal.github.io/fm1-amb/emu/"
    }
   },
   {
@@ -5991,6 +6164,10 @@
     "size": 610032,
     "sha256": "6f6c73e86807f2b9c96402c5cc9aac2f1024417d4ebd4763568e098fbb30d791",
     "product": "FM-1_900"
+   },
+   "links": {
+    "play": "https://dspaudio.github.io/orbit-web-emu/",
+    "manual": "https://github.com/dspaudio/orbit/blob/HEAD/GUIDE.md#get-started"
    }
   },
   {
@@ -6039,6 +6216,10 @@
     "size": 610133,
     "sha256": "c382e334057bd107294940e456e5c1140754917ba152a1958af3aa1696333588",
     "product": "FM-1_910"
+   },
+   "links": {
+    "play": "https://zednaked.github.io/jangada/webapp/studio/",
+    "editor": "https://zednaked.github.io/jangada/webapp/editor/"
    }
   },
   {
@@ -6127,6 +6308,9 @@
     "size": 610086,
     "sha256": "b55d471fd179008511dfea032530750f0692d5be8eab263970f5c3c2162b53ea",
     "product": "FM-1_910"
+   },
+   "links": {
+    "play": "https://okumurari2.github.io/maku/"
    }
   },
   {
@@ -6175,6 +6359,10 @@
     "size": 610086,
     "sha256": "5d6d684cee99c0a5f616dacb297bdb3f168bdcf5dbe894ecaad6afbb8b7e7048",
     "product": "FM-1_911"
+   },
+   "links": {
+    "play": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/try/",
+    "editor": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/editor/"
    }
   },
   {
@@ -6215,6 +6403,12 @@
     "size": 610086,
     "sha256": "306b95a341a49f90d17fb4b555d91c10fef8de04ef5d18a4ff8a7ab41c205886",
     "product": "FM-1_900"
+   },
+   "links": {
+    "play": "https://ghoulbox.messy.quest/",
+    "video": "https://youtu.be/LOAOYNm40zo",
+    "manual": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/blob/HEAD/docs/guide/GHOULBOX-User-Guide-2.3.pdf",
+    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    }
   },
   {
@@ -6263,6 +6457,10 @@
     "size": 676628,
     "sha256": "7404e0fcfb0b4f278ec1c7a7b73213ca66f0491b1fd7303a30eb717237aaee61",
     "product": "FM-1_920"
+   },
+   "links": {
+    "manual": "https://github.com/Quixotic7/ChoralRootFM1/blob/HEAD/docs/MANUAL.md",
+    "play": "https://quixotic7.github.io/ChoralRootFM1/emu/"
    }
   },
   {
@@ -6303,6 +6501,10 @@
     "size": 616015,
     "sha256": "3cf26852f444832ae81d5231cee3c31c5579a4cd8227ffc8148e9c9e82dfd128",
     "product": "FM-1_86010600"
+   },
+   "links": {
+    "manual": "https://github.com/profikid/fm1-break-choppah/blob/HEAD/app/docs/MANUAL.md",
+    "play": "https://fm1-emulator.atst.tools/"
    }
   },
   {
@@ -6347,6 +6549,11 @@
     "size": 662036,
     "sha256": "10bdeb9fdb7800397167fd55d068b3e1b2ddbef6c6f4378628c1ea42b039a15b",
     "product": "FM-1_3000605"
+   },
+   "links": {
+    "manual": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md",
+    "cheatsheet": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md#cheat-sheet",
+    "play": "https://charlesvestal.github.io/fm1-polly/emu/"
    }
   },
   {
@@ -6373,7 +6580,11 @@
    },
    "image": null,
    "screens": [],
-   "install": null
+   "install": null,
+   "links": {
+    "play": "https://hericdk.github.io/winampFM/sim/",
+    "editor": "https://hericdk.github.io/winampFM/editor/"
+   }
   },
   {
    "id": "m-vave/fm-1/mutable-dreams",
@@ -6410,6 +6621,10 @@
     "size": 614944,
     "sha256": "0923a0e1bb05f8b0fc6111e4274be38436e37a2a66790a58d12bf60bb7a2e004",
     "product": "FM-1_710020400"
+   },
+   "links": {
+    "manual": "https://kidbee85-beep.github.io/mutable-dreams/Mutable-Dreams-2.4-Manual.pdf",
+    "video": "https://youtu.be/8P0lTBVRz0g"
    }
   },
   {
@@ -6458,6 +6673,10 @@
     "size": 610090,
     "sha256": "606ae032201f43c0d4f3570dec6c4edbc7debb8f0eabe29925fe0473381bc9e2",
     "product": "FM-1_359010601"
+   },
+   "links": {
+    "manual": "https://github.com/dmajka/elixir/blob/HEAD/MANUAL.md",
+    "play": "https://dmajka.github.io/elixir/try/"
    }
   },
   {
@@ -6506,6 +6725,11 @@
     "size": 668948,
     "sha256": "8555dc54670a9e39b352e228cf5fb5ecc877fc2b702f19631f155dd85e58ba66",
     "product": "FM-1_91061"
+   },
+   "links": {
+    "manual": "https://keremimo.github.io/melodee/webapp/manual/",
+    "editor": "https://keremimo.github.io/melodee/webapp/editor/",
+    "play": "https://keremimo.github.io/melodee/emu/"
    }
   },
   {
@@ -6594,6 +6818,9 @@
     "size": 616099,
     "sha256": "e4c76478e8093d89a108d0f11e8ad3cae299a239ae950eb1cd2a1abafa8045a1",
     "product": "FM-1_481000400"
+   },
+   "links": {
+    "play": "https://jakehandy.com/public/h1/simulator.html"
    }
   },
   {
@@ -6627,7 +6854,10 @@
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-playing.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-ready.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-settings.png"
-   ]
+   ],
+   "links": {
+    "play": "https://charlesvestal.github.io/fm1-base/emu/"
+   }
   },
   {
    "id": "m-vave/fm-1/remotefm1",
@@ -6756,7 +6986,10 @@
     "release": null
    },
    "image": null,
-   "screens": []
+   "screens": [],
+   "links": {
+    "video": "https://www.youtube.com/watch?v=UzgbDjsFEpY"
+   }
   },
   {
    "id": "m-vave/fm-1/fm1-browser-simulator",
@@ -6784,7 +7017,10 @@
     "src": "https://raw.githubusercontent.com/jakehandy/fm1-browser-simulator/HEAD/docs/img/sliders.png",
     "alt": "h1 running in the simulator, controls as sliders"
    },
-   "screens": []
+   "screens": [],
+   "links": {
+    "play": "https://jakehandy.github.io/fm1-browser-simulator/"
+   }
   },
   {
    "id": "m-vave/fm-1/fm1vst",
@@ -6947,6 +7183,11 @@
     "size": 651191,
     "sha256": "3d5889aa42e510e87d30909b4f225307a9a98309afe62ecc538a247e8fe9f946",
     "product": "MKE-P37_703"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/GUIDE.md",
+    "cheatsheet": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/CONTROLS.md",
+    "play": "https://genkigenki.github.io/smk37/makkuro37-sim/"
    }
   },
   {
@@ -6993,6 +7234,9 @@
     "size": 651229,
     "sha256": "54d133d8f2b2a8e66b832e65e6be597a10e6be58fc83c7332f2c2743b3b84b9c",
     "product": "MKE-P37_900"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/sloop-fm1/blob/snoop37/GUIDE.md"
    }
   },
   {
@@ -7041,6 +7285,9 @@
     "size": 650812,
     "sha256": "1cd132eb5db3b70f7b5fcde7175a262569d3ee087460a1acd0fb425f0905b53b",
     "product": "MKE-P37_900"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
    }
   },
   {
@@ -7087,6 +7334,9 @@
     "size": 650791,
     "sha256": "d99cabd903362d6c5bd05065a63f1cd052eac68f59503d8c7505d630e5ddf7eb",
     "product": "MKE-P37_800"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
    }
   },
   {
@@ -7222,6 +7472,12 @@
     "size": 651207,
     "sha256": "a8a84a4577841653d02e35566db52dd8c97c54e38dda5746bbe5ba3b5061d409",
     "product": "MKE-P37_900"
+   },
+   "links": {
+    "play": "https://ghoulbox.messy.quest/",
+    "video": "https://youtu.be/NMSw1_wnCwQ",
+    "manual": "https://github.com/genkigenki/Felucca/blob/ghoulbox-smk37/docs/guide/GHOULBOX-User-Guide-2.1.pdf",
+    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    }
   },
   {
@@ -7270,6 +7526,9 @@
     "size": 651492,
     "sha256": "6491c6eec00a8dd9ba59bffc61d42dc2e7cfc35453a2b4a38e810ede88686a5f",
     "product": "MKE-P37_920"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/ChoralRootFM1/blob/smk37/docs/MANUAL.md"
    }
   },
   {
@@ -7316,6 +7575,9 @@
     "size": 651186,
     "sha256": "112fb18529eafc727be86a88d254d566eef892f4ff1a87cbd660375b68b87065",
     "product": "MKE-P37_900"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/orbit/blob/smk37/GUIDE.md#get-started"
    }
   },
   {
@@ -7364,6 +7626,9 @@
     "size": 650791,
     "sha256": "9710aebf5f4090dc6b8915a99672174f77aba46d95ef830635a23d834192ef12",
     "product": "MKE-P37_700"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/fm1-amb/blob/smk37/docs/MANUAL.md"
    }
   },
   {
@@ -7408,6 +7673,10 @@
     "size": 650980,
     "sha256": "b56d1940efbc7977de849da595665d13b3a6002ee1107ead9906a1a254b38fbe",
     "product": "MKE-P37_300"
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md",
+    "cheatsheet": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md#cheat-sheet"
    }
   },
   {
@@ -7494,7 +7763,10 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-steps.png"
    ],
-   "install": null
+   "install": null,
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
+   }
   },
   {
    "id": "m-vave/smk-37/mewcoder-plus-harmoniser",
@@ -7532,7 +7804,10 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-steps.png"
    ],
-   "install": null
+   "install": null,
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/harmoniser/GUIDE.md#midi-learn-26"
+   }
   },
   {
    "id": "m-vave/smk-37/sloop-smk-37",
@@ -7570,7 +7845,10 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-steps.png"
    ],
-   "install": null
+   "install": null,
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
+   }
   },
   {
    "id": "m-vave/smk-37/big-beat-studio-bb-37-telegram-101",
@@ -7614,6 +7892,9 @@
     "size": 651492,
     "sha256": "4ab0762e82592d08cae77a11f34020889851c81a4f2478758dc764e832677315",
     "product": "MKE-P37_3737856"
+   },
+   "links": {
+    "manual": "https://github.com/TexasRADIO/smk37-elite-firmware/blob/HEAD/GUIDE.md"
    }
   },
   {
@@ -7738,7 +8019,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/manual.html",
+    "cheatsheet": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/cheatsheet.html"
+   }
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/pichenettes-eurorack",
@@ -7990,7 +8275,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://www.virtualbox.org/wiki/Downloads"
+   }
   },
   {
    "id": "novation/launchpad/lpp-performance-cfw",
@@ -8089,7 +8377,11 @@
      "date": "2026-11-02T14:10:33Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "editor": "https://polyend.github.io/tracker-theme-editor/",
+    "video": "https://youtu.be/1F6wx2ftFVA"
+   }
   },
   {
    "id": "polyend/various-polyend-devices/tracker-ce-mods",
@@ -8113,7 +8405,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/simoianni/tracker-ce-mods/blob/HEAD/Tracker-CE-Mods-Manual.pdf"
+   }
   },
   {
    "id": "polyend/various-polyend-devices/tracker-lib",
@@ -8143,6 +8438,9 @@
    "image": {
     "src": "https://img.youtube.com/vi/6vzHuB2HkdE/0.jpg",
     "alt": "Watch the video"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=6vzHuB2HkdE"
    }
   },
   {
@@ -8254,6 +8552,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/trak3r-os/track3r-os/HEAD/docs/img/readme/pattern_typical.png",
     "alt": "The Pattern screen"
+   },
+   "links": {
+    "manual": "https://github.com/trak3r-os/track3r-os/blob/HEAD/docs/manual/perform_dj.md",
+    "cheatsheet": "https://github.com/trak3r-os/track3r-os/blob/HEAD/docs/manual/cheat_sheet.md"
    }
   },
   {
@@ -8338,6 +8640,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/trak3r-os/o3-303/HEAD/docs/manual/img/hero-home-playing.png",
     "alt": "HOME while a line plays: the panel header at the top, the line in the middle, the eight sound knobs at the bottom, and the pads under the screen"
+   },
+   "links": {
+    "manual": "https://github.com/trak3r-os/o3-303/blob/HEAD/docs/MANUAL.md#2-install-it-and-go-back-to-the-stock-firmware"
    }
   },
   {
@@ -8443,6 +8748,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/patois/RETracker/HEAD/rsrc/retracker.png",
     "alt": "RETracker screenshot"
+   },
+   "links": {
+    "video": "https://vimeo.com/688140736",
+    "manual": "https://github.com/patois/RETracker/wiki"
    }
   },
   {
@@ -8611,6 +8920,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/denzlobin/S1Utility/HEAD/docs/screenshots/Editor.png",
     "alt": "Realtime Editor tab"
+   },
+   "links": {
+    "video": "https://youtu.be/QvIQj3y7kds"
    }
   },
   {
@@ -8686,7 +8998,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/tracelistener/aira-switcher/blob/HEAD/TECHNICAL.md"
+   }
   },
   {
    "id": "roland/boutique/boutique-control",
@@ -8758,7 +9073,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://youtu.be/U5ZBAstmlmE"
+   }
   },
   {
    "id": "roland/mc-101-and-mc-707/mc101-firmware-re",
@@ -8812,6 +9130,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/MatthewCallis/super-pads/master/loading.png",
     "alt": "Super Pads Loading Screen"
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=DIjpT0F07uU"
    }
   },
   {
@@ -8893,6 +9214,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/klangfeld-labs/doom-os/HEAD/assets/doom-os-512.png",
     "alt": "DOOM OS"
+   },
+   "links": {
+    "manual": "https://klangfeldlabs.com/doom-os/manual/"
    }
   },
   {
@@ -8917,7 +9241,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://tracelistener.github.io/SP-ETC/manual/"
+   }
   },
   {
    "id": "roland/sp-404mkii/doom-os-midi-conductor",
@@ -8941,7 +9268,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://klangfeldlabs.com/doom-os/manual/"
+   }
   },
   {
    "id": "roland/sp-404mkii/tallfree",
@@ -9130,6 +9460,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/ideaCompany/tr8s-studio/HEAD/docs/screenshots/03-house-track-built.jpg",
     "alt": "The assistant building a house track while it explains what it is doing"
+   },
+   "links": {
+    "video": "https://youtu.be/9lKcmGzcwPQ"
    }
   },
   {
@@ -9172,7 +9505,10 @@
      "date": "2026-10-11T06:33:46Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://www.youtube.com/watch?v=tF9Ji9iL00g"
+   }
   },
   {
    "id": "synthstrom/various-synthstrom-devices/delugefirmware",
@@ -9199,7 +9535,10 @@
      "date": "2026-11-04T19:30:48Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide"
+   }
   },
   {
    "id": "synthstrom/various-synthstrom-devices/deluge-community",
@@ -9241,7 +9580,10 @@
      "date": "2026-11-29T11:39:41Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://www.thisisbribery.com/bribeluge/manual/"
+   }
   },
   {
    "id": "synthstrom/various-synthstrom-devices/downrush",
@@ -9352,7 +9694,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://www.youtube.com/watch?v=_iU3sdBdjdo"
+   }
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ep-133-sysex-thingy",
@@ -9532,7 +9877,10 @@
      "date": "2026-11-02T18:44:46Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/Hundekraft/op1-workshop/blob/HEAD/manual.html"
+   }
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/open-field",
@@ -9556,7 +9904,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://github.com/LaP0573/open-field/blob/HEAD/docs/guide.md"
+   }
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1repacker",
@@ -9613,6 +9964,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/epixjava/op1REpackerGUI/main/assets/op1REGUI.png",
     "alt": "OP1REGUI"
+   },
+   "links": {
+    "video": "https://youtu.be/3t-Za3p9LSk"
    }
   },
   {
@@ -9868,6 +10222,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/sixthlaw/opxy-multisampler-preset-builder/HEAD/drag-drop.png",
     "alt": "Drag and drop your samples"
+   },
+   "links": {
+    "video": "https://youtu.be/IFNUySQX6XM"
    }
   },
   {
@@ -10099,7 +10456,10 @@
      "date": "2020-07-30T19:03:51Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "play": "https://rileyjshaw.com/po-33/"
+   }
   },
   {
    "id": "teenage-engineering/pocket-operators/po-backup-decode",
@@ -10150,7 +10510,10 @@
      "date": "2026-06-21T01:38:35Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://en.wikipedia.org/wiki/Cypripedium_calceolus"
+   }
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/sp-1-tape-looper",
@@ -10177,7 +10540,10 @@
      "date": "2026-11-06T19:27:14Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "manual": "https://tapelooper.club/#guide"
+   }
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/wakes",
@@ -10207,6 +10573,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/Worldwave/Wakes/HEAD/docs/images/wakes-logo.png",
     "alt": "Wakes: a love letter to Mutable Instruments, by Worldwave"
+   },
+   "links": {
+    "manual": "https://github.com/Worldwave/Wakes/blob/HEAD/docs/Wakes%20-%20Manual.pdf"
    }
   },
   {
@@ -10435,6 +10804,9 @@
    "image": {
     "src": "https://raw.githubusercontent.com/derekstavis/zoom-l6-hacks/HEAD/docs/images/emulator.png",
     "alt": "Native emulator showing the firmware's Date/Time screen"
+   },
+   "links": {
+    "manual": "https://github.com/derekstavis/zoom-l6-hacks/blob/HEAD/docs/getting-started.md"
    }
   },
   {
@@ -10486,6 +10858,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/themanro/ZoomMultistompZDL/HEAD/graphics/hero.webp",
     "alt": "A Zoom MS-70CDR mounted in a vintage lab console, in pale-blue phosphor: its screen plays the effects"
+   },
+   "links": {
+    "video": "https://youtu.be/gNDif0cOdFk",
+    "play": "https://github.com/themanro/ZoomMultistompZDL/blob/HEAD/tools/emulator/"
    }
   },
   {
@@ -10516,6 +10892,10 @@
    "image": {
     "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-midistomp/HEAD/docs/img/banner.jpg",
     "alt": "MIDISTOMP MOD v2.0 on the screen of a Zoom MultiStomp"
+   },
+   "links": {
+    "manual": "https://github.com/matujuice/zoom-ms-midistomp/blob/HEAD/docs/user-guide.md#8-midi-and-the-cc-chart",
+    "video": "https://www.youtube.com/watch?v=YFTa55yCxsM"
    }
   },
   {
@@ -10642,7 +11022,10 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": null,
+   "links": {
+    "cheatsheet": "https://github.com/modularpatcher/bitbox-micro-fw-patch/blob/HEAD/reference-card.html"
+   }
   },
   {
    "id": "1010music/various-1010music-devices/bitbox-mkii-browser-patcher",
@@ -10669,7 +11052,10 @@
      "date": "2026-11-24T03:09:30Z"
     }
    },
-   "image": null
+   "image": null,
+   "links": {
+    "video": "https://youtu.be/OjgC4UoyOIA"
+   }
   },
   {
    "id": "1010music/various-1010music-devices/bitboxctl",

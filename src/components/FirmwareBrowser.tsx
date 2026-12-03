@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
+import { FirmwareLinks } from "./FirmwareLinks";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
+import { PlayDialog } from "./PlayDialog";
 import { Thumb } from "./Thumb";
 
 type Sort = "stars" | "updated" | "az";
@@ -28,6 +30,7 @@ export function FirmwareBrowser({
   installDevice?: { model: string; label: string };
 }) {
   const [installing, setInstalling] = useState<InstallTarget | null>(null);
+  const [playing, setPlaying] = useState<{ url: string; name: string } | null>(null);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const [kind, setKind] = useState<"firmware" | "tool" | "all">(
@@ -102,7 +105,7 @@ export function FirmwareBrowser({
         <ul className="card-grid">
           {shown.map((c) => (
             <li key={c.id} className="fw-item">
-              <Link href={`/${c.id}`} className={`fw-card ${installDevice && c.install ? "has-install" : ""}`}>
+              <Link href={`/${c.id}`} className="fw-card">
                 <Thumb name={c.name} category={c.category} src={c.image} display={c.display} height={118} />
                 <span className="fw-name">{c.name}</span>
                 <span className="fw-meta">
@@ -118,21 +121,29 @@ export function FirmwareBrowser({
                   {c.external && <span className="badge badge-muted">External</span>}
                 </span>
               </Link>
-              {installDevice && c.install && (
-                <button
-                  type="button"
-                  className="button button-primary fw-install"
-                  onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
-                  aria-label={`Install ${c.name} on your ${installDevice.label}`}
-                >
-                  Install
-                </button>
-              )}
+              <div className="fw-actions">
+                <FirmwareLinks
+                  name={c.name}
+                  set={{ links: c.links, notes: c.notes, feedback: c.feedback }}
+                  onPlay={(url) => setPlaying({ url, name: c.name })}
+                />
+                {installDevice && c.install && (
+                  <button
+                    type="button"
+                    className="button button-primary fw-install"
+                    onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
+                    aria-label={`Install ${c.name} on your ${installDevice.label}`}
+                  >
+                    Install
+                  </button>
+                )}
+              </div>
             </li>
           ))}
         </ul>
       )}
       {installDevice && <InstallDialog target={installing} device={installDevice} onClose={() => setInstalling(null)} />}
+      <PlayDialog url={playing?.url ?? null} name={playing?.name ?? ""} onClose={() => setPlaying(null)} />
     </section>
   );
 }

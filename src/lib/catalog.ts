@@ -38,6 +38,9 @@ export type Package = {
   product: string;
 };
 
+/** The developer's own resources, found in the README or on the project's GitHub Pages. */
+export type FirmwareLinks = Partial<Record<"play" | "manual" | "cheatsheet" | "editor" | "video", string>>;
+
 export type Firmware = {
   id: string;
   slug: string;
@@ -57,6 +60,7 @@ export type Firmware = {
   screens?: string[];
   /** Installable straight from the browser over USB MIDI. */
   install?: Package | null;
+  links?: FirmwareLinks;
 };
 
 type Catalog = {
@@ -190,7 +194,21 @@ export type FirmwareCard = Pick<
   display: boolean;
   installable: boolean;
   install: Package | null;
+  links?: FirmwareLinks;
+  /** Release notes of the latest release. */
+  notes: string | null;
+  /** Where to report problems (GitHub issues). */
+  feedback: string | null;
 };
+
+export function notesUrl(f: Firmware) {
+  const g = f.github;
+  return g?.release ? `https://github.com/${g.owner}/${g.repo}/releases/tag/${encodeURIComponent(g.release.tag)}` : null;
+}
+
+export function feedbackUrl(f: Firmware) {
+  return f.github ? `https://github.com/${f.github.owner}/${f.github.repo}/issues` : null;
+}
 
 export function toCard(f: Firmware): FirmwareCard {
   const d = getDevice(f.brand, f.device);
@@ -211,5 +229,8 @@ export function toCard(f: Firmware): FirmwareCard {
     installable: Boolean(f.install),
     install: f.install ?? null,
     url: f.url,
+    links: f.links,
+    notes: notesUrl(f),
+    feedback: feedbackUrl(f),
   };
 }

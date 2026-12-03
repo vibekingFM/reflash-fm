@@ -48,6 +48,16 @@ npm run import
   Ein weiteres Gerät ergänzen: Displaygröße in `DISPLAYS` eintragen und `npm run import` laufen lassen.
 - **Geräte:** bewusst als eigene Strichzeichnungen der Bauform (`DeviceArt.tsx`), keine Fotos.
 
+## Links pro Firmware (Play, Anleitung, Cheat Sheet, Editor, Video)
+
+`scripts/links.mjs` liest beim Import die README jedes Projekts und ordnet die Links ein: Demo
+oder Emulator im Browser, Anleitung, Cheat Sheet, Web-Editor, Video. Für FM-1 und SMK-37 probiert es
+zusätzlich die üblichen GitHub-Pages-Adressen (`…github.io/<repo>/emu/`, `/try/`, `/webapp/editor/` …).
+Es zählen nur Seiten des Entwicklers selbst. Bei Forks wird nicht das Original verlinkt.
+„What's new“ (Release-Notizen) und „Feedback“ (Issues) kommen aus den GitHub-Daten.
+Auf den Karten erscheinen sie als Symbole. „Play“ öffnet die Demo des Entwicklers in einem
+Fenster auf unserer Seite. Cache: `data/links-cache.json`, eine Woche gültig.
+
 ## Installieren im Browser (FM-1, SMK-37)
 
 `scripts/packages.mjs` sucht beim Import für jede FM-1- und SMK-37-Firmware ein `.fwsc`-Paket: zuerst im

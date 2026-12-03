@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { Installer } from "@/components/Installer";
 import { Thumb } from "@/components/Thumb";
 import {
   INSTALL_DEVICES,
   SITE_URL,
+  feedbackUrl,
+  notesUrl,
   deviceHref,
   deviceTitle,
   firmwareHref,
@@ -161,6 +164,11 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               How to back up first
             </Link>
           </div>
+          <FirmwareLinks
+            name={f.name}
+            variant="labels"
+            set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }}
+          />
         </div>
 
         <div>
