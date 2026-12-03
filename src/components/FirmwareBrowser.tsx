@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
+import { InstallDialog, type InstallTarget } from "./InstallDialog";
 import { Thumb } from "./Thumb";
 
 type Sort = "stars" | "updated" | "az";
@@ -18,11 +19,15 @@ export function FirmwareBrowser({
   cards,
   showDevice = false,
   initialKind = "firmware",
+  installDevice,
 }: {
   cards: FirmwareCard[];
   showDevice?: boolean;
   initialKind?: "firmware" | "tool" | "all";
+  /** Set on device pages with the browser installer: cards get an Install button. */
+  installDevice?: { model: string; label: string };
 }) {
+  const [installing, setInstalling] = useState<InstallTarget | null>(null);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const [kind, setKind] = useState<"firmware" | "tool" | "all">(
@@ -96,8 +101,8 @@ export function FirmwareBrowser({
       ) : (
         <ul className="card-grid">
           {shown.map((c) => (
-            <li key={c.id}>
-              <Link href={`/${c.id}`} className="fw-card">
+            <li key={c.id} className="fw-item">
+              <Link href={`/${c.id}`} className={`fw-card ${installDevice && c.install ? "has-install" : ""}`}>
                 <Thumb name={c.name} category={c.category} src={c.image} display={c.display} height={118} />
                 <span className="fw-name">{c.name}</span>
                 <span className="fw-meta">
@@ -106,17 +111,28 @@ export function FirmwareBrowser({
                 </span>
                 <span className="fw-desc">{c.description}</span>
                 <span className="fw-foot">
-                  {c.installable && <span className="badge badge-accent">Installs in browser</span>}
+                  {c.installable && !installDevice && <span className="badge badge-accent">Installs in browser</span>}
                   {c.stars != null && <span title="GitHub stars">★ {c.stars}</span>}
                   {STATUS_CLASS[c.status] && <span className={`badge ${STATUS_CLASS[c.status]}`}>{c.status}</span>}
                   {c.paid && <span className="badge badge-muted">Paid</span>}
                   {c.external && <span className="badge badge-muted">External</span>}
                 </span>
               </Link>
+              {installDevice && c.install && (
+                <button
+                  type="button"
+                  className="button button-primary fw-install"
+                  onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
+                  aria-label={`Install ${c.name} on your ${installDevice.label}`}
+                >
+                  Install
+                </button>
+              )}
             </li>
           ))}
         </ul>
       )}
+      {installDevice && <InstallDialog target={installing} device={installDevice} onClose={() => setInstalling(null)} />}
     </section>
   );
 }

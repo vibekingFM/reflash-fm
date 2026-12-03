@@ -88,13 +88,14 @@ export default async function DevicePage({ params }: { params: Params }) {
             {installCount > 0 && (
               <>
                 {" "}
-                <strong>{installCount} install straight from your browser</strong> over USB (Chrome or Edge).
+                <strong>{installCount} install straight from this page</strong>: connect your {installDevice?.label ?? "device"} by
+                USB and press Install (Chrome or Edge).
               </>
             )}
           </p>
         </div>
       </section>
-      <FirmwareBrowser cards={list.map(toCard)} />
+      <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} />
       {installDevice && official && (
         <section id="official" aria-labelledby="official-h">
           <h2 id="official-h">Back to the official firmware</h2>

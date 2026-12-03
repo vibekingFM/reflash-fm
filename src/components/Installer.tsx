@@ -26,6 +26,11 @@ const STEPS = [
 
 const noSubscribe = () => () => {};
 
+// Shared by every installer on the page: MIDI permission and the checklist are asked once,
+// so installing a second firmware from the overview takes two clicks.
+let sharedAccess: MIDIAccess | null = null;
+let checklistConfirmed = false;
+
 function stepIndex(s: Step | null, downloading: boolean) {
   if (downloading || !s) return 0;
   if (s.phase === "start" || s.phase === "check") return 1;
@@ -40,12 +45,21 @@ export function Installer({
   firmwareName,
   device,
   sourceHref,
+  title,
+  autoConnect = false,
+  onBusyChange,
 }: {
   pkg: Package;
   pkgPath: string;
   firmwareName: string;
   device: { model: string; label: string };
   sourceHref?: string;
+  /** Heading of the panel; defaults to "Install on your <device>". */
+  title?: string;
+  /** Look for the device right away when the checklist was already confirmed on this page. */
+  autoConnect?: boolean;
+  /** Told when the installer starts or stops talking to the device (to lock a dialog). */
+  onBusyChange?: (busy: boolean) => void;
 }) {
   // null while rendering on the server, then whether this browser can do Web MIDI.
   const supported = useSyncExternalStore(
@@ -53,7 +67,7 @@ export function Installer({
     () => "requestMIDIAccess" in navigator && window.isSecureContext,
     () => null,
   );
-  const [checks, setChecks] = useState({ backup: false, cable: false, power: false });
+  const [checks, setChecks] = useState({ backup: checklistConfirmed, cable: checklistConfirmed, power: checklistConfirmed });
   const [phase, setPhase] = useState<Phase>("idle");
   const [found, setFound] = useState<{ text: string; model: string; updateMode: boolean; port: string } | null>(null);
   const [ports, setPorts] = useState<string[]>([]);
@@ -61,7 +75,6 @@ export function Installer({
   const [downloading, setDownloading] = useState(false);
   const [error, setError] = useState<{ message: string; written: boolean } | null>(null);
   const [result, setResult] = useState("");
-  const access = useRef<MIDIAccess | null>(null);
   const dev = useRef<Found | null>(null);
 
   // Warn before leaving the page while the device is being written.
@@ -71,6 +84,20 @@ export function Installer({
     window.addEventListener("beforeunload", stop);
     return () => window.removeEventListener("beforeunload", stop);
   }, [phase]);
+
+  const busy = phase === "installing" || phase === "connecting";
+  useEffect(() => {
+    onBusyChange?.(busy);
+  }, [busy, onBusyChange]);
+
+  // Close the MIDI link when the panel goes away (e.g. the dialog is closed).
+  useEffect(() => () => dev.current?.link.close(), []);
+
+  // Second install on the same page: skip straight to finding the device.
+  useEffect(() => {
+    if (autoConnect && checklistConfirmed && "requestMIDIAccess" in navigator) void Promise.resolve().then(() => connect());
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only when the panel opens
+  }, []);
 
   const allChecked = checks.backup && checks.cable && checks.power;
   const expectedModel = pkg.product.split("_")[0];
@@ -82,9 +109,9 @@ export function Installer({
     dev.current?.link.close();
     dev.current = null;
     try {
-      access.current ??= await midiAccess();
-      const hit = await findDevice(access.current, undefined, portName);
-      setPorts(midiPorts(access.current));
+      sharedAccess ??= await midiAccess();
+      const hit = await findDevice(sharedAccess, undefined, portName);
+      setPorts(midiPorts(sharedAccess));
       if (!hit) {
         setPhase("error");
         setError({
@@ -94,6 +121,7 @@ export function Installer({
         return;
       }
       dev.current = hit;
+      checklistConfirmed = true;
       setFound({ text: hit.id.text, model: hit.id.model, updateMode: hit.id.updateMode, port: hit.port });
       if (hit.id.model !== expectedModel || expectedModel !== device.model) {
         setPhase("error");
@@ -119,7 +147,7 @@ export function Installer({
   }
 
   async function run() {
-    if (!access.current || !dev.current) return;
+    if (!sharedAccess || !dev.current) return;
     setPhase("installing");
     setError(null);
     setStep(null);
@@ -135,7 +163,7 @@ export function Installer({
         );
       }
       setDownloading(false);
-      const text = await install(access.current, dev.current, raw, setStep);
+      const text = await install(sharedAccess, dev.current, raw, setStep);
       dev.current = null;
       setResult(text);
       setPhase("done");
@@ -167,7 +195,7 @@ export function Installer({
 
   return (
     <div className="installer panel">
-      <h2 className="installer-title">Install on your {device.label}</h2>
+      <h2 className="installer-title">{title ?? `Install on your ${device.label}`}</h2>
       <p className="small muted" style={{ marginBottom: 10 }}>
         {pkg.file} · version {pkg.version} · {(pkg.size / 1024).toFixed(0)} KB ·{" "}
         {pkg.source === "official" ? "from M-VAVE" : pkg.source === "release" ? "from the latest GitHub release" : "from the project's repository"}

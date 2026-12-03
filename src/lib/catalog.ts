@@ -181,8 +181,16 @@ export function relativeDays(iso: string | null | undefined) {
 /** Slim records for client-side filtering and search. */
 export type FirmwareCard = Pick<
   Firmware,
-  "id" | "name" | "description" | "category" | "kind" | "status" | "paid" | "external"
-> & { stars: number | null; pushedAt: string | null; deviceLabel: string; image: string | null; display: boolean; installable: boolean };
+  "id" | "name" | "description" | "category" | "kind" | "status" | "paid" | "external" | "url"
+> & {
+  stars: number | null;
+  pushedAt: string | null;
+  deviceLabel: string;
+  image: string | null;
+  display: boolean;
+  installable: boolean;
+  install: Package | null;
+};
 
 export function toCard(f: Firmware): FirmwareCard {
   const d = getDevice(f.brand, f.device);
@@ -201,5 +209,7 @@ export function toCard(f: Firmware): FirmwareCard {
     image: f.image?.src ?? null,
     display: Boolean(f.image?.display),
     installable: Boolean(f.install),
+    install: f.install ?? null,
+    url: f.url,
   };
 }
