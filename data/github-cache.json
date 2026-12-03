@@ -1,0 +1,649 @@
+{
+  "charlesvestal/schwung": {
+    "fetchedAt": "2026-12-03T10:45:10.698Z",
+    "stars": 531,
+    "license": null,
+    "pushedAt": "2026-12-02T21:04:35Z",
+    "createdAt": "2025-09-20T13:39:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-installer": {
+    "fetchedAt": "2026-12-03T10:45:10.999Z",
+    "stars": 42,
+    "license": "MIT",
+    "pushedAt": "2026-11-14T06:12:31Z",
+    "createdAt": "2026-02-13T15:53:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-catalog-site": {
+    "fetchedAt": "2026-12-03T10:45:11.350Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-12-03T10:05:32Z",
+    "createdAt": "2026-03-28T14:28:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "bobbydigitales/move-anything": {
+    "fetchedAt": "2026-12-03T10:45:11.634Z",
+    "stars": 134,
+    "license": null,
+    "pushedAt": "2026-03-14T19:25:59Z",
+    "createdAt": "2025-06-21T07:00:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "dimadake/schwung-movy": {
+    "fetchedAt": "2026-12-03T10:45:11.895Z",
+    "stars": 83,
+    "license": "MIT",
+    "pushedAt": "2026-11-28T13:11:42Z",
+    "createdAt": "2026-06-06T12:49:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "legsmechanical/dbxhost": {
+    "fetchedAt": "2026-12-03T10:45:12.196Z",
+    "stars": 6,
+    "license": null,
+    "pushedAt": "2026-11-27T13:20:08Z",
+    "createdAt": "2026-08-03T13:51:55Z",
+    "archived": false,
+    "topics": [
+      "ableton-move",
+      "midi",
+      "sequencer"
+    ],
+    "homepage": null
+  },
+  "taktonmusic/taktile": {
+    "fetchedAt": "2026-12-03T10:45:12.476Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-11-25T07:16:53Z",
+    "createdAt": "2026-10-10T18:32:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-rnbo": {
+    "fetchedAt": "2026-12-03T10:45:12.792Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-10-09T17:12:51Z",
+    "createdAt": "2026-03-07T07:19:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-organelle": {
+    "fetchedAt": "2026-12-03T10:45:13.063Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-20T17:49:35Z",
+    "createdAt": "2026-05-15T11:17:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-jv880": {
+    "fetchedAt": "2026-12-03T10:45:13.341Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2026-11-02T21:19:34Z",
+    "createdAt": "2026-01-08T16:41:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "legsmechanical/schwung-monomodule": {
+    "fetchedAt": "2026-12-03T10:45:13.678Z",
+    "stars": 4,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-09-28T03:03:42Z",
+    "createdAt": "2026-09-25T03:17:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "charlesvestal/schwung-303": {
+    "fetchedAt": "2026-12-03T10:45:13.963Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T21:14:23Z",
+    "createdAt": "2026-04-21T06:12:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "athousanddetails/schwung-9w9": {
+    "fetchedAt": "2026-12-03T10:45:14.272Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-27T12:54:05Z",
+    "createdAt": "2026-10-27T12:05:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "chaolue/schwung-m8": {
+    "fetchedAt": "2026-12-03T10:45:14.566Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-09-22T03:27:10Z",
+    "createdAt": "2026-09-19T20:04:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "simon818/schwung-eloquence": {
+    "fetchedAt": "2026-12-03T10:45:14.880Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-03T19:10:59Z",
+    "createdAt": "2026-10-01T23:03:06Z",
+    "archived": false,
+    "topics": [
+      "ableton-move",
+      "accessibility",
+      "eloquence",
+      "openevv",
+      "schwung",
+      "screen-reader",
+      "tts"
+    ],
+    "homepage": null
+  },
+  "charlesvestal/extending-move": {
+    "fetchedAt": "2026-12-03T10:45:15.124Z",
+    "stars": 185,
+    "license": "MIT",
+    "pushedAt": "2026-10-09T16:59:37Z",
+    "createdAt": "2025-01-27T08:23:58Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "abletonmove",
+      "audio",
+      "groovebox",
+      "samples"
+    ],
+    "homepage": null
+  },
+  "m-dwyer/moveforge": {
+    "fetchedAt": "2026-12-03T10:45:15.427Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-09-08T13:03:28Z",
+    "createdAt": "2026-05-25T03:09:00Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "move",
+      "schwung"
+    ],
+    "homepage": null
+  },
+  "vratislav/move-set-manager": {
+    "fetchedAt": "2026-12-03T10:45:15.703Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2025-09-05T10:29:16Z",
+    "createdAt": "2025-04-20T22:05:10Z",
+    "archived": true,
+    "topics": [
+      "ableton",
+      "ableton-move"
+    ],
+    "homepage": null
+  },
+  "charlesvestal/schwung-spi": {
+    "fetchedAt": "2026-12-03T10:45:16.041Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-10-09T17:13:59Z",
+    "createdAt": "2026-03-21T07:46:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "simoianni/ableton-move-lab": {
+    "fetchedAt": "2026-12-03T10:45:16.294Z",
+    "stars": 27,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-07-28T01:55:46Z",
+    "createdAt": "2026-07-04T11:42:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "possan/ableton-move-hacks": {
+    "fetchedAt": "2026-12-03T10:45:16.576Z",
+    "stars": 11,
+    "license": null,
+    "pushedAt": "2024-11-28T20:37:54Z",
+    "createdAt": "2024-11-28T20:13:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/push-tethered-app": {
+    "fetchedAt": "2026-12-03T10:45:16.854Z",
+    "stars": 18,
+    "license": null,
+    "pushedAt": "2026-11-08T10:44:25Z",
+    "createdAt": "2026-08-09T14:28:42Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "ableton-push-2",
+      "ableton-push-3-controller",
+      "ableton-push-hack"
+    ],
+    "homepage": null
+  },
+  "federico-pepe/pta-module-bcaseq": {
+    "fetchedAt": "2026-12-03T10:45:17.161Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-10T14:23:42Z",
+    "createdAt": "2026-10-05T10:03:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/pta-module-gridseq": {
+    "fetchedAt": "2026-12-03T10:45:17.443Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-05T11:23:10Z",
+    "createdAt": "2026-08-30T17:24:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/pta-module-knobs": {
+    "fetchedAt": "2026-12-03T10:45:17.780Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-30T08:45:17Z",
+    "createdAt": "2026-08-29T12:37:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/ableton-push-hack": {
+    "fetchedAt": "2026-12-03T10:45:18.091Z",
+    "stars": 51,
+    "license": "MIT",
+    "pushedAt": "2026-11-25T13:35:24Z",
+    "createdAt": "2026-07-29T09:35:26Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "ableton-push-3-standalone",
+      "ableton-push-hack"
+    ],
+    "homepage": null
+  },
+  "federico-pepe/push-hack-installer": {
+    "fetchedAt": "2026-12-03T10:45:18.344Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-05T07:28:40Z",
+    "createdAt": "2026-09-28T08:08:35Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "ableton-push-3-standalone",
+      "ableton-push-hack"
+    ],
+    "homepage": null
+  },
+  "szphynx/puxenia": {
+    "fetchedAt": "2026-12-03T10:45:18.607Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-24T11:50:24Z",
+    "createdAt": "2026-09-17T21:03:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/push-hack-braids": {
+    "fetchedAt": "2026-12-03T10:45:18.892Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-08T11:34:24Z",
+    "createdAt": "2026-09-05T17:32:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/push-hack-audio-loopback": {
+    "fetchedAt": "2026-12-03T10:45:19.198Z",
+    "stars": 0,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-07T18:00:18Z",
+    "createdAt": "2026-09-05T17:32:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/push-hack-keyboard-visualizer": {
+    "fetchedAt": "2026-12-03T10:45:19.494Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-08T10:45:05Z",
+    "createdAt": "2026-08-28T13:35:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "federico-pepe/push-hack-automation": {
+    "fetchedAt": "2026-12-03T10:45:19.781Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-08T10:44:54Z",
+    "createdAt": "2026-08-29T08:22:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "itsrave/push-mixxx-mode": {
+    "fetchedAt": "2026-12-03T10:45:20.076Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-19T17:07:17Z",
+    "createdAt": "2026-10-15T17:49:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "itsrave/push-random-preset": {
+    "fetchedAt": "2026-12-03T10:45:20.378Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-01T15:48:50Z",
+    "createdAt": "2026-08-28T16:53:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "jguzak/tiny-push-utility": {
+    "fetchedAt": "2026-12-03T10:45:20.681Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-03T00:50:46Z",
+    "createdAt": "2026-07-01T02:13:25Z",
+    "archived": false,
+    "topics": [
+      "ableton-push-3-standalone"
+    ],
+    "homepage": null
+  },
+  "jguzak/push3-standalone-app-example": {
+    "fetchedAt": "2026-12-03T10:45:20.964Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-05T20:07:43Z",
+    "createdAt": "2026-09-05T20:07:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "jguzak/push-dev-tools": {
+    "fetchedAt": "2026-12-03T10:45:21.262Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2026-11-18T21:47:22Z",
+    "createdAt": "2025-04-30T02:14:06Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "ableton-push-3-standalone",
+      "linux"
+    ],
+    "homepage": null
+  },
+  "thekikgen/mpc-livexplore": {
+    "fetchedAt": "2026-12-03T10:45:21.579Z",
+    "stars": 338,
+    "license": null,
+    "pushedAt": "2026-11-11T15:40:16Z",
+    "createdAt": "2019-03-19T18:37:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "thekikgen/mpc-livexplore-bootstrap": {
+    "fetchedAt": "2026-12-03T10:45:21.918Z",
+    "stars": 34,
+    "license": null,
+    "pushedAt": "2023-11-30T16:54:29Z",
+    "createdAt": "2020-12-07T11:55:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "thekikgen/mpclivexplore-libs": {
+    "fetchedAt": "2026-12-03T10:45:22.206Z",
+    "stars": 30,
+    "license": "CC0-1.0",
+    "pushedAt": "2023-12-13T08:41:32Z",
+    "createdAt": "2022-02-23T15:38:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "bonsaipanda/mpc-force-ssh-firmwares": {
+    "fetchedAt": "2026-12-03T10:45:22.533Z",
+    "stars": 30,
+    "license": "Unlicense",
+    "pushedAt": "2026-06-20T11:52:44Z",
+    "createdAt": "2026-01-25T08:11:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "mockbatheborg/mockbamod": {
+    "fetchedAt": "2026-12-03T10:45:22.792Z",
+    "stars": 73,
+    "license": null,
+    "pushedAt": "2025-11-10T20:31:04Z",
+    "createdAt": "2023-05-06T18:29:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "nzimas/granola-openmpc": {
+    "fetchedAt": "2026-12-03T10:45:23.081Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-08-26T09:33:52Z",
+    "createdAt": "2026-08-17T09:27:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "mmiroshnikov/akai_standalone_remap": {
+    "fetchedAt": "2026-12-03T10:45:23.396Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-10-05T22:26:49Z",
+    "createdAt": "2026-10-03T17:23:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "sd88me/mpc-vst-plugins": {
+    "fetchedAt": "2026-12-03T10:45:23.916Z",
+    "stars": 231,
+    "license": null,
+    "pushedAt": "2026-12-03T10:35:56Z",
+    "createdAt": "2026-09-23T12:38:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://open-mpc.github.io/mpc-vst-plugins/"
+  },
+  "poloq-instruments/mpc-vst-manager": {
+    "fetchedAt": "2026-12-03T10:45:24.228Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-10-11T17:26:36Z",
+    "createdAt": "2026-10-02T22:30:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "sd88me/mpc-vst-machinedrum": {
+    "fetchedAt": "2026-12-03T10:45:24.522Z",
+    "stars": 26,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-22T09:56:21Z",
+    "createdAt": "2026-09-27T05:32:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "sd88me/mpc-vst-monomodule": {
+    "fetchedAt": "2026-12-03T10:45:24.809Z",
+    "stars": 24,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-22T09:55:39Z",
+    "createdAt": "2026-09-26T03:10:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "sd88me/mpc-vst-jv880": {
+    "fetchedAt": "2026-12-03T10:45:25.157Z",
+    "stars": 21,
+    "license": null,
+    "pushedAt": "2026-11-22T01:27:05Z",
+    "createdAt": "2026-09-24T13:25:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "sunskiefer/lxr02xxl": {
+    "fetchedAt": "2026-12-03T10:45:25.414Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-10-25T07:44:59Z",
+    "createdAt": "2026-10-10T23:56:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "stampman3000-jpg/mpc-tributary": {
+    "fetchedAt": "2026-12-03T10:45:25.752Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T17:16:38Z",
+    "createdAt": "2026-10-09T11:02:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "macdigi/force-link-audio": {
+    "fetchedAt": "2026-12-03T10:45:26.006Z",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-14T21:32:25Z",
+    "createdAt": "2026-07-27T01:57:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "frankvonwelt/mpcprojectmanager": {
+    "fetchedAt": "2026-12-03T10:45:26.299Z",
+    "stars": 17,
+    "license": null,
+    "pushedAt": "2026-04-14T01:36:47Z",
+    "createdAt": "2020-07-30T09:21:18Z",
+    "archived": false,
+    "topics": [
+      "akaipro",
+      "gigpreparation",
+      "helper-tool",
+      "mpc",
+      "projectfilemanagement",
+      "sampler",
+      "synthesizer"
+    ],
+    "homepage": null
+  },
+  "steven-law/forcemodding": {
+    "fetchedAt": "2026-12-03T10:45:26.614Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2025-03-02T15:22:28Z",
+    "createdAt": "2025-02-26T15:02:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "bcrowe306/mpc-one-control-mode-midi-protocol": {
+    "fetchedAt": "2026-12-03T10:45:51.987Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2024-09-03T01:45:33Z",
+    "createdAt": "2024-09-02T04:15:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "keremimo/melodee-sample": {
+    "fetchedAt": "2026-12-03T10:45:52.260Z",
+    "stars": 97,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-01T20:26:07Z",
+    "createdAt": "2026-11-10T20:47:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "keremimo/mpc-vst-plaits": {
+    "fetchedAt": "2026-12-03T10:45:52.607Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-11-22T14:58:27Z",
+    "createdAt": "2026-11-12T20:11:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null
+  },
+  "ioma8/mpc-minimod": {
+    "fetchedAt": "2026-12-03T10:45:52.963Z",
+    "stars": 17,
+    "license": "MIT",
+    "pushedAt": "2026-12-02T12:50:51Z",
+    "createdAt": "2026-11-02T23:59:34Z",
+    "archived": false,
+    "topics": [
+      "firmware-mod",
+      "mpc",
+      "mpc-sample",
+      "sampler"
+    ],
+    "homepage": null
+  },
+  "m45k/open500": {
+    "fetchedAt": "2026-12-03T10:46:04.450Z",
+    "stars": 24,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T23:57:47Z",
+    "createdAt": "2026-09-24T18:56:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://m45k.github.io/open500/"
+  }
+}

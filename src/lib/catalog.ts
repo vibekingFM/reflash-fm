@@ -1,0 +1,205 @@
+import data from "@/data/catalog.json";
+
+export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
+
+export type Device = {
+  slug: string;
+  name: string;
+  form: Form;
+  count: number;
+  firmwareCount: number;
+};
+
+export type Brand = {
+  slug: string;
+  name: string;
+  devices: Device[];
+};
+
+export type GitHubFacts = {
+  owner: string;
+  repo: string;
+  stars: number | null;
+  license: string | null;
+  pushedAt: string | null;
+  archived: boolean;
+  release: { tag: string; date: string } | null;
+};
+
+/** An update package (.fwsc) checked at import time and pinned by its SHA-256. */
+export type Package = {
+  url: string;
+  file: string;
+  version: string;
+  source: "release" | "repo" | "official";
+  size: number;
+  sha256: string;
+  /** Identity inside the package, e.g. "FM-1_906": model and version. */
+  product: string;
+};
+
+export type Firmware = {
+  id: string;
+  slug: string;
+  name: string;
+  url: string;
+  external: boolean;
+  description: string;
+  brand: string;
+  device: string;
+  category: string;
+  kind: "firmware" | "tool";
+  status: string;
+  paid: boolean;
+  github: GitHubFacts | null;
+  image?: { src: string; alt: string; display?: boolean } | null;
+  /** Raw captures of the device screen found in the repo (only for devices with a known display). */
+  screens?: string[];
+  /** Installable straight from the browser over USB MIDI. */
+  install?: Package | null;
+};
+
+type Catalog = {
+  generatedAt: string;
+  source: { name: string; url: string; license: string };
+  brands: Brand[];
+  firmwares: Firmware[];
+};
+
+const catalog = data as Catalog;
+
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://reflash.fm";
+export const SITE_NAME = "reflash.fm";
+export const CLAIM_A = "Your synth ships with one brain.";
+export const CATEGORIES = [
+  "Synth",
+  "Groovebox",
+  "Drums",
+  "Sampler",
+  "Sequencer",
+  "Generative",
+  "Effects",
+  "OS mod",
+  "Game & toy",
+  "Tool",
+  "Other",
+] as const;
+
+export const generatedAt = catalog.generatedAt;
+export const source = catalog.source;
+export const brands = catalog.brands;
+export const firmwares = catalog.firmwares;
+
+/** Devices with the browser installer: the model name the device and its packages report. */
+export const INSTALL_DEVICES: Record<string, { model: string; label: string }> = {
+  "m-vave/fm-1": { model: "FM-1", label: "FM-1" },
+  "m-vave/smk-37": { model: "MKE-P37", label: "SMK-37 Pro / Elite" },
+};
+
+/** The vendor's own firmware, offered as the way back. Pinned to the published file's hash. */
+export const OFFICIAL_PACKAGES: Record<string, Package & { name: string }> = {
+  "m-vave/fm-1": {
+    name: "Official M-VAVE firmware 016",
+    url: "https://yms-file-store.oss-cn-hongkong.aliyuncs.com/software/firmware/FM-1.fwsc",
+    file: "FM-1.fwsc",
+    version: "016",
+    source: "official",
+    size: 718196,
+    sha256: "d017fb65e70aca97ee29d944470c3515a74581df5c0576bf70de917c7b2b61d5",
+    product: "FM-1_016",
+  },
+};
+
+export const firmwareOnly = firmwares.filter((f) => f.kind === "firmware");
+export const deviceTotal = brands.reduce((n, b) => n + b.devices.length, 0);
+
+export function getBrand(slug: string) {
+  return brands.find((b) => b.slug === slug);
+}
+
+export function getDevice(brandSlug: string, deviceSlug: string) {
+  const brand = getBrand(brandSlug);
+  const device = brand?.devices.find((d) => d.slug === deviceSlug);
+  return brand && device ? { brand, device } : undefined;
+}
+
+export function getFirmware(brandSlug: string, deviceSlug: string, slug: string) {
+  return firmwares.find((f) => f.id === `${brandSlug}/${deviceSlug}/${slug}`);
+}
+
+export function firmwaresFor(brandSlug: string, deviceSlug: string) {
+  return firmwares.filter((f) => f.brand === brandSlug && f.device === deviceSlug);
+}
+
+export function allDevices() {
+  return brands.flatMap((brand) => brand.devices.map((device) => ({ brand, device })));
+}
+
+export function topDevices(n: number) {
+  return allDevices()
+    .sort((a, b) => b.device.firmwareCount - a.device.firmwareCount || b.device.count - a.device.count)
+    .slice(0, n);
+}
+
+export function deviceTitle(brand: Brand, device: Device) {
+  return device.name.startsWith("Various") ? device.name : `${brand.name} ${device.name}`;
+}
+
+export function deviceHref(brandSlug: string, deviceSlug: string) {
+  return `/${brandSlug}/${deviceSlug}`;
+}
+
+export function firmwareHref(f: Pick<Firmware, "id">) {
+  return `/${f.id}`;
+}
+
+export function recentlyUpdated(n: number) {
+  return firmwareOnly
+    .filter((f) => f.github?.pushedAt)
+    .sort((a, b) => Date.parse(b.github!.pushedAt!) - Date.parse(a.github!.pushedAt!))
+    .slice(0, n);
+}
+
+export function mostStarred(n: number) {
+  return firmwareOnly
+    .filter((f) => f.github?.stars != null)
+    .sort((a, b) => b.github!.stars! - a.github!.stars!)
+    .slice(0, n);
+}
+
+export function relativeDays(iso: string | null | undefined) {
+  if (!iso) return null;
+  const days = Math.max(0, Math.round((Date.parse(generatedAt) - Date.parse(iso)) / 86_400_000));
+  if (days === 0) return "today";
+  if (days === 1) return "yesterday";
+  if (days < 60) return `${days} days ago`;
+  const months = Math.round(days / 30);
+  if (months < 24) return `${months} months ago`;
+  return `${Math.round(months / 12)} years ago`;
+}
+
+/** Slim records for client-side filtering and search. */
+export type FirmwareCard = Pick<
+  Firmware,
+  "id" | "name" | "description" | "category" | "kind" | "status" | "paid" | "external"
+> & { stars: number | null; pushedAt: string | null; deviceLabel: string; image: string | null; display: boolean; installable: boolean };
+
+export function toCard(f: Firmware): FirmwareCard {
+  const d = getDevice(f.brand, f.device);
+  return {
+    id: f.id,
+    name: f.name,
+    description: f.description,
+    category: f.category,
+    kind: f.kind,
+    status: f.status,
+    paid: f.paid,
+    external: f.external,
+    stars: f.github?.stars ?? null,
+    pushedAt: f.github?.pushedAt ?? null,
+    deviceLabel: d ? deviceTitle(d.brand, d.device) : "",
+    image: f.image?.src ?? null,
+    display: Boolean(f.image?.display),
+    installable: Boolean(f.install),
+  };
+}

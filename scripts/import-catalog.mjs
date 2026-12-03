@@ -1,0 +1,265 @@
+// Builds src/data/catalog.json from the CC0 list "awesome-music-gear-firmware"
+// and enriches GitHub entries with repo facts (stars, license, last push, release).
+//
+// Usage:  node scripts/import-catalog.mjs
+// Optional: GITHUB_TOKEN=... for higher rate limits and release data.
+// Without a token, at most ~55 repos are refreshed per run; the rest stay cached.
+
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { findImages } from "./images.mjs";
+import { findPackages } from "./packages.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const SOURCE_URL =
+  "https://raw.githubusercontent.com/Lapin/awesome-music-gear-firmware/main/README.md";
+const SOURCE_PAGE = "https://github.com/Lapin/awesome-music-gear-firmware";
+const OUT = path.join(ROOT, "src", "data", "catalog.json");
+const CACHE = path.join(ROOT, "data", "github-cache.json");
+const IMG_CACHE = path.join(ROOT, "data", "images-cache.json");
+const PKG_CACHE = path.join(ROOT, "data", "packages-cache.json");
+const TOKEN = process.env.GITHUB_TOKEN || "";
+const MAX_AGE_MS = 24 * 60 * 60 * 1000;
+const SKIP_SECTIONS = new Set(["Latest additions", "Contents", "Communities", "Related lists", "Contributing"]);
+
+export function slugify(s) {
+  return s
+    .normalize("NFKD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/\+/g, "-plus")
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+// ---------- classification ----------
+
+const TOOL = /\b(installer|install,|flasher|patcher|patch the|librar|manager|manage|editor|docs|notes|sysex|framework|template|simulator|emulator|catalog|back up|backup|desktop app|app\b|utility|research|reverse|dump|sdk|server|intercepts?|controller|loader|converter|convert|build\b|builds|toolkit|cli\b|gui\b|run (any|max|the|organelle)|run your own|panel for|vst|plugin|read and write|read |parse|export|extract|how to|analysis|analy[sz]er|wiki|scripts?|example|client|inspect|stream|web tool|registry|ghidra|teardown|early work|downloads|unpack|cross-flash|make \w+ patches|switch|create and edit|tools\b|file format|settings|overbridge|loopback)/i;
+const FIRMWARE_CLAUSE = /\b(official|community|replacement|alternative|alt|custom|extended|open[- ]sourced?|modified)\b[^,.:;]*\b(firmwares?|os|edition)\b/i;
+const OS_MOD = /\b(mods?|firmwares?|os\b|modes?|machines?|trig|lfo|kits?|scenes?|scale|per-track|workflow|boot animations?|themes?|palettes?|overlay|readout|screen|fork|perform|midi|filter|transpose|tune range|remap|port|reimplementation)\b/i;
+
+const RULES = [
+  ["Game & toy", /\b(doom|game|toy|fart|tetris|snake|kids)\b/i],
+  ["Groovebox", /\b(groovebox|grooves?|multi-track|\w+-track (live|sequencer|groove)|tracker)\b/i],
+  ["Drums", /\b(drum|909|808|rhythm|breaks?|percussion|beat ?box)\b/i],
+  ["Sampler", /\b(sampl|slic|chop)/i],
+  ["Sequencer", /\b(sequencer|arpeggiat|arranger|step|conditional trig)/i],
+  ["Generative", /\b(generative|ambien|drone|random|euclid|seed)/i],
+  ["Effects", /\b(effects?|reverb|delay|fx|amp\b|looper|compressor|guitar)/i],
+  ["Synth", /\b(synth|engine|voice|emulation|oscillator|fm synth|analog|chord|harp|wavetable|303|polysynth|organ|piano|keys)/i],
+];
+
+function classify(desc) {
+  const clause = desc.split(/[,:;.]/)[0];
+  const isFirmware = FIRMWARE_CLAUSE.test(clause);
+  const lead = clause.split(/\s+/).slice(0, 3).join(" ");
+  if (TOOL.test(lead)) return "Tool";
+  for (const [cat, re] of RULES) if (re.test(clause)) return cat;
+  if (!isFirmware && TOOL.test(clause)) return "Tool";
+  if (isFirmware || OS_MOD.test(clause)) return "OS mod";
+  for (const [cat, re] of RULES) if (re.test(desc)) return cat;
+  if (TOOL.test(desc)) return "Tool";
+  if (OS_MOD.test(desc)) return "OS mod";
+  return "Other";
+}
+
+function formFactor(brand, device) {
+  const s = `${brand} ${device}`.toLowerCase();
+  if (/move|launchpad|push/.test(s)) return "grid";
+  if (/mpc|sp-404|sp-1200|circuit|ep-133|tr-8s|blackbox|bitbox/.test(s)) return "pads";
+  if (/elektron|lxr|beatstep|sq-64|torso|volca|aira|mc-101|play/.test(s)) return "steps";
+  if (/op-1|op-xy|op-z|pocket|tracker|dirtywave|stem player|zoom|livetrak|multistomp/.test(s)) return "pocket";
+  if (/fm-1|smk|freak|brute|keystep|prophecy|logue|casio|moog|sequential|modal|yamaha|boutique|synthstrom|deluge|critter|novation/.test(s)) return "keys";
+  return "box";
+}
+
+// ---------- parsing ----------
+
+export function parseReadme(md) {
+  const lines = md.split(/\r?\n/);
+  const entries = [];
+  let brand = null;
+  let device = null;
+  let skip = true;
+  const entryRe = /^- \[([^\]]+)\]\(([^)]+)\)(\s*\(external\))?\s*(?:-\s*(.*))?$/;
+  for (const line of lines) {
+    const h2 = line.match(/^## (.+)$/);
+    if (h2) {
+      brand = h2[1].trim();
+      device = null;
+      skip = SKIP_SECTIONS.has(brand);
+      continue;
+    }
+    const h3 = line.match(/^### (.+)$/);
+    if (h3) {
+      device = h3[1].trim();
+      continue;
+    }
+    if (skip || !brand) continue;
+    const m = line.match(entryRe);
+    if (!m) continue;
+    const [, name, url, external, desc = ""] = m;
+    entries.push({ brand, device: device || `Various ${brand} devices`, name: name.trim(), url: url.trim(), external: !!external, description: desc.trim() });
+  }
+  return entries;
+}
+
+function githubRepo(url) {
+  const m = url.match(/^https?:\/\/(?:www\.)?github\.com\/([^/#?]+)\/([^/#?]+)/i);
+  if (!m) return null;
+  return { owner: m[1], repo: m[2].replace(/\.git$/, "") };
+}
+
+// ---------- GitHub enrichment ----------
+
+async function gh(pathname) {
+  const res = await fetch(`https://api.github.com${pathname}`, {
+    headers: {
+      Accept: "application/vnd.github+json",
+      "User-Agent": "reflash-catalog-importer",
+      ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}),
+    },
+  });
+  const remaining = Number(res.headers.get("x-ratelimit-remaining") ?? "1");
+  if (res.status === 404) return { notFound: true, remaining };
+  if (!res.ok) return { error: res.status, remaining };
+  return { data: await res.json(), remaining };
+}
+
+async function enrich(entries) {
+  const cache = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, "utf8")) : {};
+  const repos = [...new Map(entries.map((e) => githubRepo(e.url)).filter(Boolean).map((r) => [`${r.owner}/${r.repo}`.toLowerCase(), r])).values()];
+  const now = Date.now();
+  const stale = repos
+    .filter((r) => {
+      const c = cache[`${r.owner}/${r.repo}`.toLowerCase()];
+      return !c || now - Date.parse(c.fetchedAt) > MAX_AGE_MS;
+    })
+    .sort((a, b) => Number(!!cache[`${a.owner}/${a.repo}`.toLowerCase()]) - Number(!!cache[`${b.owner}/${b.repo}`.toLowerCase()]));
+
+  let budget = TOKEN ? 900 : 55; // Actions token: 1,000 requests per hour
+  let done = 0;
+  for (const r of stale) {
+    if (budget <= 1) break;
+    const key = `${r.owner}/${r.repo}`.toLowerCase();
+    const repo = await gh(`/repos/${r.owner}/${r.repo}`);
+    budget = Math.min(budget - 1, repo.remaining);
+    if (repo.error) {
+      if (repo.error === 403 || repo.error === 429) break;
+      continue;
+    }
+    const entry = { fetchedAt: new Date().toISOString() };
+    if (repo.notFound) entry.notFound = true;
+    else {
+      const d = repo.data;
+      Object.assign(entry, {
+        stars: d.stargazers_count,
+        license: d.license?.spdx_id && d.license.spdx_id !== "NOASSERTION" ? d.license.spdx_id : null,
+        pushedAt: d.pushed_at,
+        createdAt: d.created_at,
+        archived: d.archived,
+        topics: d.topics ?? [],
+        homepage: d.homepage || null,
+      });
+      if (TOKEN && budget > 1) {
+        const rel = await gh(`/repos/${r.owner}/${r.repo}/releases/latest`);
+        budget = Math.min(budget - 1, rel.remaining);
+        entry.release = rel.data ? { tag: rel.data.tag_name, date: rel.data.published_at } : null;
+      } else if (cache[key]?.release !== undefined) {
+        entry.release = cache[key].release;
+      }
+    }
+    cache[key] = entry;
+    done++;
+  }
+  await mkdir(path.dirname(CACHE), { recursive: true });
+  await writeFile(CACHE, JSON.stringify(cache, null, 2));
+  console.log(`GitHub: ${repos.length} repos, refreshed ${done}, still stale ${Math.max(0, stale.length - done)}${TOKEN ? "" : " (set GITHUB_TOKEN for more)"}`);
+  return cache;
+}
+
+// ---------- build ----------
+
+function status(e, g) {
+  if (/no releases yet/i.test(e.description)) return "In development";
+  if (/\bbeta\b/i.test(e.description)) return "Beta";
+  if (g?.archived) return "Archived";
+  if (g?.release) return "Released";
+  return "Listed";
+}
+
+async function main() {
+  console.log(`Fetching ${SOURCE_URL}`);
+  const res = await fetch(SOURCE_URL);
+  if (!res.ok) throw new Error(`Source fetch failed: ${res.status}`);
+  const entries = parseReadme(await res.text());
+  const cache = await enrich(entries);
+
+  const brands = new Map();
+  const firmwares = [];
+  const usedIds = new Set();
+
+  for (const e of entries) {
+    const brandSlug = slugify(e.brand);
+    const deviceSlug = slugify(e.device);
+    if (!brands.has(brandSlug)) brands.set(brandSlug, { slug: brandSlug, name: e.brand, devices: new Map() });
+    const b = brands.get(brandSlug);
+    if (!b.devices.has(deviceSlug)) b.devices.set(deviceSlug, { slug: deviceSlug, name: e.device, form: formFactor(e.brand, e.device), count: 0, firmwareCount: 0 });
+
+    let slug = slugify(e.name) || "entry";
+    let id = `${brandSlug}/${deviceSlug}/${slug}`;
+    for (let i = 2; usedIds.has(id); i++) id = `${brandSlug}/${deviceSlug}/${slug}-${i}`;
+    usedIds.add(id);
+    slug = id.split("/")[2];
+
+    const repo = githubRepo(e.url);
+    const g = repo ? cache[`${repo.owner}/${repo.repo}`.toLowerCase()] : null;
+    const category = classify(e.description);
+    const fw = {
+      id,
+      slug,
+      name: e.name,
+      url: e.url,
+      external: e.external,
+      description: e.description,
+      brand: brandSlug,
+      device: deviceSlug,
+      category,
+      kind: category === "Tool" ? "tool" : "firmware",
+      status: status(e, g),
+      paid: /\bpaid\b/i.test(e.description),
+      github: repo && g && !g.notFound
+        ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, archived: !!g.archived, release: g.release ?? null }
+        : repo ? { owner: repo.owner, repo: repo.repo, stars: null, license: null, pushedAt: null, archived: false, release: null } : null,
+    };
+    firmwares.push(fw);
+    const d = b.devices.get(deviceSlug);
+    d.count++;
+    if (fw.kind === "firmware") d.firmwareCount++;
+  }
+
+  const catalog = {
+    generatedAt: new Date().toISOString(),
+    source: { name: "awesome-music-gear-firmware", url: SOURCE_PAGE, license: "CC0-1.0" },
+    brands: [...brands.values()]
+      .map((b) => ({ ...b, devices: [...b.devices.values()].sort((x, y) => y.count - x.count) }))
+      .sort((a, b) => a.name.localeCompare(b.name)),
+    firmwares,
+  };
+  await findImages(catalog.firmwares, IMG_CACHE);
+  await findPackages(catalog.firmwares, PKG_CACHE);
+  await mkdir(path.dirname(OUT), { recursive: true });
+  await writeFile(OUT, JSON.stringify(catalog, null, 1));
+  const devCount = catalog.brands.reduce((n, b) => n + b.devices.length, 0);
+  console.log(`Wrote ${firmwares.length} entries, ${catalog.brands.length} brands, ${devCount} devices -> ${path.relative(ROOT, OUT)}`);
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

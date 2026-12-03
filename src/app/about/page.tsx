@@ -1,0 +1,90 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { generatedAt, source } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "About, safety and takedown",
+  description: "How reflash.fm works, how to flash custom firmware safely, and how to report a listing.",
+  alternates: { canonical: "/about" },
+};
+
+export default function AboutPage() {
+  return (
+    <div className="prose">
+      <p className="crumbs">
+        <Link href="/">reflash.fm</Link> / About
+      </p>
+      <h1>About reflash.fm</h1>
+      <p>
+        reflash.fm is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
+        and other music gear. It links to each project and does not host firmware files: packages for the browser
+        installer are passed through from the project&apos;s own GitHub release or repository.
+      </p>
+      <p>
+        The catalog starts from{" "}
+        <a href={source.url} rel="noopener">
+          {source.name}
+        </a>{" "}
+        ({source.license}) and is enriched with public GitHub data. Last update:{" "}
+        <time dateTime={generatedAt}>{generatedAt.slice(0, 10)}</time>.
+      </p>
+
+      <h2 id="safety">Flash safely</h2>
+      <ol>
+        <li>Back up your device before you write anything. Many installers can save the full flash first.</li>
+        <li>Check that the firmware supports your hardware revision.</li>
+        <li>Find the way back to stock firmware before you start.</li>
+        <li>Use the developer&apos;s own installer and instructions, or ours where it is offered.</li>
+      </ol>
+
+      <h2 id="installer">The browser installer (M-VAVE FM-1 and SMK-37)</h2>
+      <p>
+        For the FM-1 and the SMK-37 Pro / Elite, reflash.fm installs firmware straight from Chrome or Edge, using the
+        devices&apos; own update over USB MIDI (Web MIDI with SysEx). What it checks:
+      </p>
+      <ul>
+        <li>
+          Every package is downloaded when the catalog is built, checked as an FM-1 update package and pinned by its
+          SHA-256. In your browser, the package must match that checksum exactly, or nothing is written.
+        </li>
+        <li>
+          The device must report the same model as the package (FM-1 or MKE-P37 for the SMK-37). An FM-1 never receives
+          an SMK-37 package and the other way round.
+        </li>
+        <li>Bootloader and recovery packages are never offered, only firmware.</li>
+        <li>Only MIDI ports named like these devices are contacted, so other gear on your computer is left alone.</li>
+        <li>
+          The device stays in update mode until a write completes, so an interrupted install can be finished. The way
+          back is one click on the FM-1 page: M-VAVE&apos;s own firmware, checked against its published checksum.
+        </li>
+      </ul>
+      <p>
+        The update protocol code is a port of the installer in{" "}
+        <a href="https://github.com/hugelton/Felucca" rel="noopener">
+          Felucca
+        </a>{" "}
+        by Leo Kuroshita (Hügelton Instruments), licensed GPL-3.0. Our port is GPL-3.0 as well. For backups of the whole
+        flash and for units that no longer start, use{" "}
+        <a href="https://github.com/jvitkauskas/m-flasher" rel="noopener">
+          M-Flasher
+        </a>
+        .
+      </p>
+      <p className="note">Custom firmware can void your warranty or brick your device. You flash at your own risk.</p>
+
+      <h2 id="images">Images</h2>
+      <p>
+        Firmware screenshots come from each project&apos;s own repository on GitHub and link back to it. For devices with a
+        known display, such as the M-VAVE FM-1, we show the developer&apos;s own captures of the screen. Developers who prefer
+        a different image, or none, can set it in their reflash.json or email us. Device drawings are our own and show the
+        general form factor, not a specific product.
+      </p>
+
+      <h2 id="report">Report a listing</h2>
+      <p>
+        To report malware, a broken build, a rights problem or anything else, email <code>report@reflash.fm</code> with
+        the page address. Reports are reviewed and handled promptly.
+      </p>
+    </div>
+  );
+}

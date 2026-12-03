@@ -1,0 +1,50 @@
+# Refreshes the catalog once a day: new firmwares, GitHub facts, screenshots, installable packages.
+# Commits only when something changed and the site still builds; Vercel then deploys the new state.
+name: Daily catalog import
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # every day 04:17 UTC
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Import catalog
+        run: npm run import
+        env:
+          # The workflow's own token: 1,000 GitHub API requests per hour instead of 60.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check that the site still builds
+        run: npm run lint && npm run build
+
+      - name: Commit if the catalog changed
+        run: |
+          if git diff --quiet -- src/data data; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data data
+          git commit -m "Catalog import $(date -u +%Y-%m-%d)"
+          git push
