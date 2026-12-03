@@ -645,5 +645,4024 @@
     "archived": false,
     "topics": [],
     "homepage": "https://m45k.github.io/open500/"
+  },
+  "cyriux/mpcmaid": {
+    "fetchedAt": "2026-12-03T12:25:43.116Z",
+    "stars": 46,
+    "license": "LGPL-2.1",
+    "pushedAt": "2020-04-24T14:07:38Z",
+    "createdAt": "2015-09-10T20:34:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "joj0/mpc1k-seq": {
+    "fetchedAt": "2026-12-03T12:25:43.743Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2020-01-18T10:23:28Z",
+    "createdAt": "2018-02-28T15:06:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2",
+      "date": "2020-01-17T07:55:22Z"
+    }
+  },
+  "dariuszchynek/mpc2000_2000xl_mod_pack": {
+    "fetchedAt": "2026-12-03T12:25:44.398Z",
+    "stars": 23,
+    "license": null,
+    "pushedAt": "2026-09-20T19:37:35Z",
+    "createdAt": "2026-09-20T19:37:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "izzyreal/akaifat": {
+    "fetchedAt": "2026-12-03T12:25:45.027Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-20T20:00:14Z",
+    "createdAt": "2021-07-05T17:17:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "maseology/pympc2000xl": {
+    "fetchedAt": "2026-12-03T12:25:45.636Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2022-09-27T13:56:12Z",
+    "createdAt": "2022-04-09T15:21:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "p3r7/mpc-2000-floppy-extractor": {
+    "fetchedAt": "2026-12-03T12:25:46.230Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2021-04-14T12:43:43Z",
+    "createdAt": "2020-10-27T14:09:50Z",
+    "archived": false,
+    "topics": [
+      "akai-mpc",
+      "floppy",
+      "floppy-disk-images",
+      "kaitai"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "izzyreal/vmpc-juce": {
+    "fetchedAt": "2026-12-03T12:25:48.345Z",
+    "stars": 264,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T16:02:06Z",
+    "createdAt": "2018-01-11T18:42:31Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "drum",
+      "juce",
+      "machine",
+      "mpc",
+      "mpc2000xl",
+      "sampler",
+      "sequencer",
+      "virtual"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v0.9.21",
+      "date": "2026-11-20T19:55:16Z"
+    }
+  },
+  "dariuszchynek/mpc2000xl-emulator": {
+    "fetchedAt": "2026-12-03T12:25:48.899Z",
+    "stars": 16,
+    "license": null,
+    "pushedAt": "2026-09-18T09:02:55Z",
+    "createdAt": "2026-09-18T09:02:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tuth/mpc3k-vst": {
+    "fetchedAt": "2026-12-03T12:25:49.472Z",
+    "stars": 18,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-08-04T17:13:30Z",
+    "createdAt": "2026-07-24T17:54:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2",
+      "date": "2026-08-04T17:13:30Z"
+    }
+  },
+  "angellinares/bstp_firmware_explore": {
+    "fetchedAt": "2026-12-03T12:25:49.982Z",
+    "stars": 9,
+    "license": null,
+    "pushedAt": "2026-10-17T04:11:38Z",
+    "createdAt": "2026-10-13T04:46:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "konsumer/beatstep-cli": {
+    "fetchedAt": "2026-12-03T12:25:50.621Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2022-12-09T02:30:17Z",
+    "createdAt": "2022-12-04T22:56:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.0.1",
+      "date": "2022-12-07T14:03:08Z"
+    }
+  },
+  "jamisonx-dev/beatstep-pro-handler": {
+    "fetchedAt": "2026-12-03T12:25:51.130Z",
+    "stars": 3,
+    "license": "MIT",
+    "pushedAt": "2026-11-05T23:09:54Z",
+    "createdAt": "2026-09-16T17:33:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "konsumer/beatstep-analysis": {
+    "fetchedAt": "2026-12-03T12:25:51.686Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2025-01-31T03:20:15Z",
+    "createdAt": "2025-01-25T05:34:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "rndpatch/keystep37-research": {
+    "fetchedAt": "2026-12-03T12:25:52.311Z",
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-09-20T11:48:08Z",
+    "createdAt": "2026-09-20T11:47:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "bauerc/keystepproplus": {
+    "fetchedAt": "2026-12-03T12:25:52.889Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-09-12T15:39:04Z",
+    "createdAt": "2026-07-30T20:29:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "jim-bitbot/keystep37-mod-1-public": {
+    "fetchedAt": "2026-12-03T12:25:53.464Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-09-23T21:16:17Z",
+    "createdAt": "2026-09-23T20:28:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "dagargo/microdude": {
+    "fetchedAt": "2026-12-03T12:25:54.079Z",
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2025-09-07T08:01:02Z",
+    "createdAt": "2015-11-23T18:49:34Z",
+    "archived": true,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mebitek/midi2mbseq": {
+    "fetchedAt": "2026-12-03T12:25:54.648Z",
+    "stars": 4,
+    "license": "Apache-2.0",
+    "pushedAt": "2018-02-17T10:26:13Z",
+    "createdAt": "2018-02-14T12:43:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "doriamxyz/freakswap": {
+    "fetchedAt": "2026-12-03T12:25:55.276Z",
+    "stars": 7,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-21T19:22:55Z",
+    "createdAt": "2026-10-10T16:13:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "thisfreakdoesntexist/thisfirmwaredoesnotexist": {
+    "fetchedAt": "2026-12-03T12:25:55.875Z",
+    "stars": 21,
+    "license": "MIT",
+    "pushedAt": "2026-10-29T13:48:50Z",
+    "createdAt": "2026-10-11T23:49:11Z",
+    "archived": false,
+    "topics": [
+      "arturia",
+      "cortex-m4",
+      "firmware",
+      "microfreak",
+      "reverse-engineering",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "kmorrill/freakout": {
+    "fetchedAt": "2026-12-03T12:25:56.493Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-08-02T15:27:54Z",
+    "createdAt": "2026-08-02T14:57:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "giovannibitbybit/managefreak": {
+    "fetchedAt": "2026-12-03T12:25:57.088Z",
+    "stars": 47,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-07T15:25:38Z",
+    "createdAt": "2026-08-26T19:45:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2.3",
+      "date": "2026-10-07T15:30:21Z"
+    }
+  },
+  "mtizim/minifreak_sample_conv": {
+    "fetchedAt": "2026-12-03T12:25:57.617Z",
+    "stars": 13,
+    "license": null,
+    "pushedAt": "2025-06-11T11:19:45Z",
+    "createdAt": "2025-06-10T22:54:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "francoisgeorgy/microfreak-reverse": {
+    "fetchedAt": "2026-12-03T12:25:58.175Z",
+    "stars": 7,
+    "license": null,
+    "pushedAt": "2023-01-04T09:17:07Z",
+    "createdAt": "2019-09-07T11:34:04Z",
+    "archived": true,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mrf-r/neutron": {
+    "fetchedAt": "2026-12-03T12:25:58.789Z",
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-06-23T14:14:31Z",
+    "createdAt": "2020-03-23T14:44:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "r15f",
+      "date": "2026-06-23T13:52:20Z"
+    }
+  },
+  "tracelistener/rd6-scatter": {
+    "fetchedAt": "2026-12-03T12:25:59.312Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2026-10-23T15:51:45Z",
+    "createdAt": "2026-10-17T00:57:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://tracelistener.github.io/rd6-scatter/",
+    "release": null
+  },
+  "masc4ii/configuratormodeld": {
+    "fetchedAt": "2026-12-03T12:25:59.870Z",
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2018-08-17T20:18:37Z",
+    "createdAt": "2018-02-02T19:16:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "dominotree/moskito": {
+    "fetchedAt": "2026-12-03T12:26:00.411Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2021-04-24T22:09:36Z",
+    "createdAt": "2021-04-24T22:09:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "freemark/eyesy-stereopsis": {
+    "fetchedAt": "2026-12-03T12:26:00.992Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-20T00:24:36Z",
+    "createdAt": "2026-10-02T23:52:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "laamaa/m8c": {
+    "fetchedAt": "2026-12-03T12:26:01.537Z",
+    "stars": 625,
+    "license": null,
+    "pushedAt": "2026-11-12T17:47:46Z",
+    "createdAt": "2021-04-14T14:38:58Z",
+    "archived": false,
+    "topics": [
+      "m8tracker"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v2.2.3",
+      "date": "2026-01-14T11:36:09Z"
+    }
+  },
+  "asynkayo/rm8": {
+    "fetchedAt": "2026-12-03T12:26:02.029Z",
+    "stars": 62,
+    "license": "MIT",
+    "pushedAt": "2023-05-24T20:10:15Z",
+    "createdAt": "2021-12-24T13:57:08Z",
+    "archived": false,
+    "topics": [
+      "headless",
+      "m8",
+      "rust"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v0.5.3",
+      "date": "2022-01-09T09:20:44Z"
+    }
+  },
+  "rowdyvoyeur/m8c-rpi4": {
+    "fetchedAt": "2026-12-03T12:26:02.742Z",
+    "stars": 195,
+    "license": null,
+    "pushedAt": "2026-06-12T23:13:35Z",
+    "createdAt": "2022-05-20T08:58:47Z",
+    "archived": false,
+    "topics": [
+      "dirtywave",
+      "dirtywave-m8",
+      "lego",
+      "music-production",
+      "patchbox-os",
+      "raspberry-pi-4",
+      "synthesizer"
+    ],
+    "homepage": "https://www.m8tracker.top/",
+    "release": null
+  },
+  "adwuard/trackerkb": {
+    "fetchedAt": "2026-12-03T12:26:03.377Z",
+    "stars": 131,
+    "license": "MIT",
+    "pushedAt": "2025-01-03T12:51:47Z",
+    "createdAt": "2024-06-13T16:21:48Z",
+    "archived": false,
+    "topics": [
+      "dirtywave",
+      "dirtywave-m8",
+      "diy-electronics",
+      "diyproject",
+      "electronics",
+      "lsdj",
+      "openhardware"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "1.1.0_HW_REV-C",
+      "date": "2024-07-10T05:03:09Z"
+    }
+  },
+  "whitlockjc/m8-js": {
+    "fetchedAt": "2026-12-03T12:26:03.915Z",
+    "stars": 54,
+    "license": "Apache-2.0",
+    "pushedAt": "2023-03-23T21:28:33Z",
+    "createdAt": "2022-07-27T21:28:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "karimkfoure/m8emu": {
+    "fetchedAt": "2026-12-03T12:26:04.478Z",
+    "stars": 19,
+    "license": null,
+    "pushedAt": "2026-11-23T15:23:18Z",
+    "createdAt": "2026-10-08T07:37:55Z",
+    "archived": false,
+    "topics": [
+      "m8tracker",
+      "music-tracker",
+      "reverse-enginnering",
+      "teensy"
+    ],
+    "homepage": "https://m8.sidequesting.online/",
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-10-29T08:31:36Z"
+    }
+  },
+  "elekloader/elekloader": {
+    "fetchedAt": "2026-12-03T12:26:04.988Z",
+    "stars": 142,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-03T01:14:31Z",
+    "createdAt": "2026-09-26T02:50:26Z",
+    "archived": false,
+    "topics": [
+      "analog-rytm",
+      "custom-firmware",
+      "digitakt",
+      "digitone",
+      "elektron",
+      "firmware",
+      "model-cycles",
+      "mods",
+      "octatrack",
+      "sysex"
+    ],
+    "homepage": "https://elekloader.github.io/elekloader/",
+    "release": {
+      "tag": "v0.11.0",
+      "date": "2026-11-18T01:34:34Z"
+    }
+  },
+  "repeat98/modwerk": {
+    "fetchedAt": "2026-12-03T12:26:05.472Z",
+    "stars": 73,
+    "license": null,
+    "pushedAt": "2026-12-03T10:11:20Z",
+    "createdAt": "2026-10-01T06:53:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://modwerk.app/",
+    "release": null
+  },
+  "mischa85/elektron-firmware-tool": {
+    "fetchedAt": "2026-12-03T12:26:06.071Z",
+    "stars": 144,
+    "license": "MIT",
+    "pushedAt": "2026-09-08T19:49:36Z",
+    "createdAt": "2026-07-22T17:03:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "dagargo/elektroid": {
+    "fetchedAt": "2026-12-03T12:26:06.643Z",
+    "stars": 446,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T06:14:32Z",
+    "createdAt": "2019-09-25T20:24:56Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "midi"
+    ],
+    "homepage": "https://dagargo.github.io/elektroid/",
+    "release": {
+      "tag": "3.4",
+      "date": "2026-08-22T07:27:45Z"
+    }
+  },
+  "dagargo/overwitch": {
+    "fetchedAt": "2026-12-03T12:26:07.128Z",
+    "stars": 246,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T06:40:26Z",
+    "createdAt": "2021-04-11T11:13:36Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "jack",
+      "midi",
+      "usb"
+    ],
+    "homepage": "https://dagargo.github.io/overwitch/",
+    "release": {
+      "tag": "2.2",
+      "date": "2025-12-21T11:17:26Z"
+    }
+  },
+  "roblg/ghidra-dsp56300": {
+    "fetchedAt": "2026-12-03T12:26:07.690Z",
+    "stars": 3,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-10-08T13:41:36Z",
+    "createdAt": "2026-09-28T15:20:00Z",
+    "archived": false,
+    "topics": [
+      "dsp",
+      "dsp56300",
+      "ghidra",
+      "ghidra-extension",
+      "motorola-dsp",
+      "reverse-engineering",
+      "sleigh"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v0.0.7",
+      "date": "2026-10-08T13:42:39Z"
+    }
+  },
+  "gdeo607/rytm1_mods": {
+    "fetchedAt": "2026-12-03T12:26:08.141Z",
+    "stars": 15,
+    "license": null,
+    "pushedAt": "2026-09-28T14:04:18Z",
+    "createdAt": "2026-09-28T06:40:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "bandersong/chopshop": {
+    "fetchedAt": "2026-12-03T12:26:08.769Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T13:29:43Z",
+    "createdAt": "2026-10-11T12:59:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "trigcondition/sidecar-expander": {
+    "fetchedAt": "2026-12-03T12:26:09.419Z",
+    "stars": 14,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-03T07:33:41Z",
+    "createdAt": "2026-10-19T12:30:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://trigcondition.github.io/sidecar-expander/",
+    "release": null
+  },
+  "connorway32/rytm-mods-src": {
+    "fetchedAt": "2026-12-03T12:26:10.300Z",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-29T15:22:16Z",
+    "createdAt": "2026-10-10T22:27:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "stampman3000-jpg/rytm-builder": {
+    "fetchedAt": "2026-12-03T12:26:10.999Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-28T08:41:53Z",
+    "createdAt": "2026-10-04T15:53:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "bsp2/libanalogrytm": {
+    "fetchedAt": "2026-12-03T12:26:11.670Z",
+    "stars": 72,
+    "license": "MIT",
+    "pushedAt": "2023-12-21T13:43:48Z",
+    "createdAt": "2014-08-04T14:51:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "ethernet8023/rytm-fw-re": {
+    "fetchedAt": "2026-12-03T12:26:12.313Z",
+    "stars": 9,
+    "license": null,
+    "pushedAt": "2026-10-13T19:03:52Z",
+    "createdAt": "2026-10-08T03:31:56Z",
+    "archived": false,
+    "topics": [
+      "analog-rytm",
+      "coldfire",
+      "elektron",
+      "firmware",
+      "m68k",
+      "reverse-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "genosdk/analog-rytm-mkii-research": {
+    "fetchedAt": "2026-12-03T12:26:12.966Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-09-25T08:48:11Z",
+    "createdAt": "2026-09-07T18:13:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "gdeo607/digi1_mods": {
+    "fetchedAt": "2026-12-03T12:26:13.528Z",
+    "stars": 36,
+    "license": null,
+    "pushedAt": "2026-10-21T08:26:10Z",
+    "createdAt": "2026-09-24T13:40:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "soejrd/digisophie": {
+    "fetchedAt": "2026-12-03T12:26:14.039Z",
+    "stars": 69,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T16:08:25Z",
+    "createdAt": "2026-09-30T20:54:32Z",
+    "archived": false,
+    "topics": [
+      "digitakt",
+      "elektron"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2.0",
+      "date": "2026-10-26T16:08:36Z"
+    }
+  },
+  "alez22/digistring": {
+    "fetchedAt": "2026-12-03T12:26:14.570Z",
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-10-29T09:02:39Z",
+    "createdAt": "2026-10-03T20:39:45Z",
+    "archived": false,
+    "topics": [
+      "digitakt",
+      "elektron"
+    ],
+    "homepage": "https://alez22.github.io/digistring/",
+    "release": {
+      "tag": "v0.8.0",
+      "date": "2026-10-05T22:15:32Z"
+    }
+  },
+  "mtalikka/dt-fm": {
+    "fetchedAt": "2026-12-03T12:26:15.122Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-19T17:41:17Z",
+    "createdAt": "2026-10-06T09:53:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2.1",
+      "date": "2026-10-09T21:17:00Z"
+    }
+  },
+  "lucykowal/digigrain": {
+    "fetchedAt": "2026-12-03T12:26:15.610Z",
+    "stars": 6,
+    "license": null,
+    "pushedAt": "2026-10-04T07:33:13Z",
+    "createdAt": "2026-10-03T20:18:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "irpina/digislicer": {
+    "fetchedAt": "2026-12-03T12:26:16.183Z",
+    "stars": 50,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-20T01:38:07Z",
+    "createdAt": "2026-09-26T03:59:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v2.5",
+      "date": "2026-10-20T01:38:07Z"
+    }
+  },
+  "irpina/digineighbor": {
+    "fetchedAt": "2026-12-03T12:26:16.673Z",
+    "stars": 11,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-09T03:31:13Z",
+    "createdAt": "2026-09-27T22:25:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.6",
+      "date": "2026-10-02T00:45:19Z"
+    }
+  },
+  "digialchemydsp/digifilter": {
+    "fetchedAt": "2026-12-03T12:26:17.218Z",
+    "stars": 24,
+    "license": null,
+    "pushedAt": "2026-10-24T11:44:37Z",
+    "createdAt": "2026-09-29T18:46:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.3",
+      "date": "2026-10-24T11:44:47Z"
+    }
+  },
+  "alez22/digirta": {
+    "fetchedAt": "2026-12-03T12:26:17.698Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-04T11:33:20Z",
+    "createdAt": "2026-10-04T11:30:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "irpina/digihealth": {
+    "fetchedAt": "2026-12-03T12:26:18.494Z",
+    "stars": 10,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-07T20:23:24Z",
+    "createdAt": "2026-09-26T04:00:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.1.1",
+      "date": "2026-10-14T14:21:23Z"
+    }
+  },
+  "digialchemydsp/digicandy": {
+    "fetchedAt": "2026-12-03T12:26:19.258Z",
+    "stars": 8,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-08T00:29:47Z",
+    "createdAt": "2026-09-30T14:16:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-09-30T14:28:54Z"
+    }
+  },
+  "digialchemydsp/digisplash": {
+    "fetchedAt": "2026-12-03T12:26:19.719Z",
+    "stars": 8,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-07T22:23:14Z",
+    "createdAt": "2026-09-29T18:59:14Z",
+    "archived": false,
+    "topics": [
+      "boot-animation",
+      "coldfire",
+      "digitakt",
+      "digitone",
+      "elekloader",
+      "elektron",
+      "firmware-mod",
+      "splash-screen"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2",
+      "date": "2026-11-07T22:23:14Z"
+    }
+  },
+  "jakobbak/screendump": {
+    "fetchedAt": "2026-12-03T12:26:20.233Z",
+    "stars": 16,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T20:20:53Z",
+    "createdAt": "2026-09-19T14:45:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "irpina/digiemu": {
+    "fetchedAt": "2026-12-03T12:26:21.045Z",
+    "stars": 94,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-06T05:10:21Z",
+    "createdAt": "2026-09-24T04:56:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.4.1",
+      "date": "2026-10-09T15:30:17Z"
+    }
+  },
+  "karigardarsson/digitakt-ii-research": {
+    "fetchedAt": "2026-12-03T12:26:21.698Z",
+    "stars": 29,
+    "license": "MIT",
+    "pushedAt": "2026-11-25T02:31:41Z",
+    "createdAt": "2026-10-14T22:15:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "lalzart/dt2-machine-lab": {
+    "fetchedAt": "2026-12-03T12:26:22.239Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-13T09:45:51Z",
+    "createdAt": "2026-10-05T11:41:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "toonst/digitakt2-perform": {
+    "fetchedAt": "2026-12-03T12:26:22.901Z",
+    "stars": 2,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-04T22:47:18Z",
+    "createdAt": "2026-10-04T22:47:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-10-04T22:47:18Z"
+    }
+  },
+  "fadedlimes/digisplash-ii": {
+    "fetchedAt": "2026-12-03T12:26:23.476Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-05T22:00:50Z",
+    "createdAt": "2026-10-03T07:57:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "zooloo303/digi-roll": {
+    "fetchedAt": "2026-12-03T12:26:24.041Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-11-25T15:30:10Z",
+    "createdAt": "2026-08-01T22:39:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://zooloo303.github.io/digi-roll/",
+    "release": null
+  },
+  "m-dwyer/digikit": {
+    "fetchedAt": "2026-12-03T12:26:24.824Z",
+    "stars": 62,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-03T11:52:57Z",
+    "createdAt": "2026-09-08T08:31:54Z",
+    "archived": false,
+    "topics": [
+      "coldfire",
+      "digitakt",
+      "digitone",
+      "elektron",
+      "emulator",
+      "firmware",
+      "sharc",
+      "synthesizer",
+      "wasm"
+    ],
+    "homepage": "https://eleklabs.github.io/digikit/",
+    "release": null
+  },
+  "lalzart/digitakt-ii-firmware-research-public": {
+    "fetchedAt": "2026-12-03T12:26:25.591Z",
+    "stars": 16,
+    "license": "CC0-1.0",
+    "pushedAt": "2026-09-15T12:46:32Z",
+    "createdAt": "2026-08-10T12:39:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "irpina/digitables": {
+    "fetchedAt": "2026-12-03T12:26:26.144Z",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-07T22:39:30Z",
+    "createdAt": "2026-10-04T00:41:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.3",
+      "date": "2026-10-04T19:54:12Z"
+    }
+  },
+  "digialchemydsp/tone-fx": {
+    "fetchedAt": "2026-12-03T12:26:26.627Z",
+    "stars": 20,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-14T11:02:32Z",
+    "createdAt": "2026-10-02T16:02:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v4.3b",
+      "date": "2026-11-13T15:35:25Z"
+    }
+  },
+  "irpina/digicosm": {
+    "fetchedAt": "2026-12-03T12:26:27.315Z",
+    "stars": 20,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-18T18:42:22Z",
+    "createdAt": "2026-10-09T03:03:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "irpina/digichroma": {
+    "fetchedAt": "2026-12-03T12:26:28.340Z",
+    "stars": 4,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-18T18:42:25Z",
+    "createdAt": "2026-10-09T20:00:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "complex-ping/overtone": {
+    "fetchedAt": "2026-12-03T12:26:29.105Z",
+    "stars": 47,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-26T20:01:34Z",
+    "createdAt": "2026-10-29T06:34:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://complex-ping.github.io/overtone/",
+    "release": {
+      "tag": "v1.15",
+      "date": "2026-11-26T20:01:47Z"
+    }
+  },
+  "angellinares/dn2_firmware_explore": {
+    "fetchedAt": "2026-12-03T12:26:29.620Z",
+    "stars": 28,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T20:34:49Z",
+    "createdAt": "2026-09-07T10:21:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "naturarum/dn2-cfw": {
+    "fetchedAt": "2026-12-03T12:26:30.237Z",
+    "stars": 24,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-21T10:01:56Z",
+    "createdAt": "2026-10-12T09:55:53Z",
+    "archived": false,
+    "topics": [
+      "coldfire",
+      "digitone",
+      "dsp",
+      "elektron",
+      "firmware",
+      "reverse-engineering",
+      "sharc"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v0.3.0",
+      "date": "2026-11-04T19:07:05Z"
+    }
+  },
+  "emuyia/ems-machinedrum-firmware": {
+    "fetchedAt": "2026-12-03T12:26:30.800Z",
+    "stars": 38,
+    "license": null,
+    "pushedAt": "2026-10-12T01:29:37Z",
+    "createdAt": "2026-09-11T15:37:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://www.junes.website/goodies/fw-patcher",
+    "release": null
+  },
+  "jmamma/mcl": {
+    "fetchedAt": "2026-12-03T12:26:31.439Z",
+    "stars": 96,
+    "license": null,
+    "pushedAt": "2026-11-26T14:23:10Z",
+    "createdAt": "2017-06-16T11:45:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "5.10",
+      "date": "2026-11-26T13:23:23Z"
+    }
+  },
+  "etcetc000/kitbasher": {
+    "fetchedAt": "2026-12-03T12:26:31.981Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T06:47:39Z",
+    "createdAt": "2026-10-06T17:45:20Z",
+    "archived": false,
+    "topics": [
+      "browser",
+      "dsp56300",
+      "firmware",
+      "machinedrum",
+      "synthesizer"
+    ],
+    "homepage": "https://kitbasher.xyz",
+    "release": null
+  },
+  "jmamma/mds": {
+    "fetchedAt": "2026-12-03T12:26:32.601Z",
+    "stars": 7,
+    "license": null,
+    "pushedAt": "2026-11-05T13:06:46Z",
+    "createdAt": "2026-10-07T08:42:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "murdenihcam/murdenihcam-usr-machines": {
+    "fetchedAt": "2026-12-03T12:26:33.166Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T18:33:20Z",
+    "createdAt": "2026-10-10T18:01:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "joelanders/gearmulator-md-mm": {
+    "fetchedAt": "2026-12-03T12:26:33.836Z",
+    "stars": 542,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T00:16:52Z",
+    "createdAt": "2026-08-26T20:30:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://discord.gg/BnkTKpmp8",
+    "release": null
+  },
+  "janne808/machinedrum-kit": {
+    "fetchedAt": "2026-12-03T12:26:34.373Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T07:49:33Z",
+    "createdAt": "2026-09-30T07:30:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "18nelli18/modded-cycles": {
+    "fetchedAt": "2026-12-03T12:26:34.968Z",
+    "stars": 142,
+    "license": "MIT",
+    "pushedAt": "2026-10-28T21:13:38Z",
+    "createdAt": "2026-09-24T23:07:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "aveycole/modded-cycles": {
+    "fetchedAt": "2026-12-03T12:26:35.744Z",
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-12-02T05:10:56Z",
+    "createdAt": "2026-10-10T07:46:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://aveycole.github.io/Supermodel/",
+    "release": {
+      "tag": "wavetable-pack",
+      "date": "2026-10-24T21:16:16Z"
+    }
+  },
+  "tinygregaudio/model-tg": {
+    "fetchedAt": "2026-12-03T12:26:36.586Z",
+    "stars": 153,
+    "license": null,
+    "pushedAt": "2026-10-02T11:27:49Z",
+    "createdAt": "2026-09-30T15:23:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-10-01T16:19:48Z"
+    }
+  },
+  "drumkilla/elektron-model-tweaks": {
+    "fetchedAt": "2026-12-03T12:26:37.053Z",
+    "stars": 32,
+    "license": "MIT",
+    "pushedAt": "2026-10-15T17:11:15Z",
+    "createdAt": "2026-09-19T15:12:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://drumkilla.github.io/elektron-model-tweaks/flasher",
+    "release": null
+  },
+  "scottmetoyer/ms-multi-output": {
+    "fetchedAt": "2026-12-03T12:26:37.654Z",
+    "stars": 23,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T21:22:04Z",
+    "createdAt": "2026-09-18T00:49:48Z",
+    "archived": false,
+    "topics": [
+      "coldfire",
+      "elektron",
+      "firmware",
+      "model-samples",
+      "reverse-engineering",
+      "usb-audio"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "dmdaudio/plaits-on-models": {
+    "fetchedAt": "2026-12-03T12:26:38.211Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-10-08T19:30:53Z",
+    "createdAt": "2026-10-08T17:35:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "emuyia/ems-monomachine-firmware": {
+    "fetchedAt": "2026-12-03T12:26:38.732Z",
+    "stars": 71,
+    "license": null,
+    "pushedAt": "2026-11-09T09:50:11Z",
+    "createdAt": "2026-05-10T10:36:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://www.junes.website/goodies/fw-patcher",
+    "release": {
+      "tag": "26910-release",
+      "date": "2026-09-10T20:07:29Z"
+    }
+  },
+  "shnolk/monomodule": {
+    "fetchedAt": "2026-12-03T12:26:39.196Z",
+    "stars": 182,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-10-10T15:32:10Z",
+    "createdAt": "2026-09-24T06:00:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "release",
+      "date": "2026-09-24T08:29:25Z"
+    }
+  },
+  "sambanks/octabam": {
+    "fetchedAt": "2026-12-03T12:26:39.732Z",
+    "stars": 317,
+    "license": null,
+    "pushedAt": "2026-12-03T10:14:17Z",
+    "createdAt": "2026-08-07T22:17:45Z",
+    "archived": false,
+    "topics": [
+      "audio-dsp",
+      "coldfire",
+      "delay",
+      "dsp",
+      "dsp56300",
+      "elektron",
+      "emulator",
+      "firmware",
+      "firmware-modding",
+      "midi",
+      "octatrack",
+      "reverb",
+      "reverse-engineering",
+      "usb-midi"
+    ],
+    "homepage": "https://sambanks.github.io/octabam/",
+    "release": {
+      "tag": "v0.6.3",
+      "date": "2026-12-02T07:46:33Z"
+    }
+  },
+  "timhastie/octa-panel": {
+    "fetchedAt": "2026-12-03T12:26:40.200Z",
+    "stars": 7,
+    "license": null,
+    "pushedAt": "2026-10-13T15:27:38Z",
+    "createdAt": "2026-09-12T07:28:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "timhastie/octatrick": {
+    "fetchedAt": "2026-12-03T12:26:40.741Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-14T19:45:29Z",
+    "createdAt": "2026-09-25T10:04:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "lyingdalai/ems-octakit": {
+    "fetchedAt": "2026-12-03T12:26:41.361Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-05T21:44:17Z",
+    "createdAt": "2026-09-11T14:13:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://www.junes.website/goodies/octakit",
+    "release": null
+  },
+  "zac-kyoti/octatrack-kyoti-fw": {
+    "fetchedAt": "2026-12-03T12:26:41.937Z",
+    "stars": 20,
+    "license": null,
+    "pushedAt": "2026-12-03T04:04:53Z",
+    "createdAt": "2026-09-01T23:03:50Z",
+    "archived": false,
+    "topics": [
+      "coldfire",
+      "elektron",
+      "firmware",
+      "m68k",
+      "octatrack",
+      "reverse-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "bkkbrls-del/midisc": {
+    "fetchedAt": "2026-12-03T12:26:42.550Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-10-15T14:47:08Z",
+    "createdAt": "2026-09-09T08:54:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://bkkbrls-del.github.io/midisc-patcher/",
+    "release": null
+  },
+  "bkkbrls-del/midisc-patcher": {
+    "fetchedAt": "2026-12-03T12:26:43.147Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-09-17T17:54:15Z",
+    "createdAt": "2026-09-10T10:12:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "devilfish707/octaplay": {
+    "fetchedAt": "2026-12-03T12:26:43.889Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-10-08T13:19:00Z",
+    "createdAt": "2026-10-03T10:20:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "theremoteviewer/octa-passos": {
+    "fetchedAt": "2026-12-03T12:26:44.501Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-09T17:26:34Z",
+    "createdAt": "2026-09-28T22:27:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "davidferlay/octatrack-manager": {
+    "fetchedAt": "2026-12-03T12:26:45.055Z",
+    "stars": 55,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T19:58:11Z",
+    "createdAt": "2025-11-04T16:08:42Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "elektron",
+      "gui",
+      "octatrack",
+      "react",
+      "rust",
+      "rust-lang",
+      "user-interface"
+    ],
+    "homepage": "https://davidferlay.github.io/octatrack-manager/",
+    "release": {
+      "tag": "v0.50.0",
+      "date": "2026-11-11T17:50:13Z"
+    }
+  },
+  "kaidrange/octachainer": {
+    "fetchedAt": "2026-12-03T12:26:45.538Z",
+    "stars": 91,
+    "license": "Unlicense",
+    "pushedAt": "2026-08-14T11:40:05Z",
+    "createdAt": "2015-08-30T11:33:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "markandrus/octemu": {
+    "fetchedAt": "2026-12-03T12:26:46.040Z",
+    "stars": 50,
+    "license": null,
+    "pushedAt": "2026-09-26T08:47:41Z",
+    "createdAt": "2026-09-19T12:18:29Z",
+    "archived": false,
+    "topics": [
+      "dsp56300",
+      "octatrack",
+      "qemu"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "mxldyn/octamax": {
+    "fetchedAt": "2026-12-03T12:26:46.604Z",
+    "stars": 81,
+    "license": null,
+    "pushedAt": "2026-11-11T16:21:18Z",
+    "createdAt": "2026-07-28T10:15:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "angelo-politek/synthack-os": {
+    "fetchedAt": "2026-12-03T12:26:47.155Z",
+    "stars": 34,
+    "license": null,
+    "pushedAt": "2026-11-13T17:05:01Z",
+    "createdAt": "2026-10-05T12:10:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "karigardarsson/synthack-os": {
+    "fetchedAt": "2026-12-03T12:26:47.720Z",
+    "stars": 34,
+    "license": null,
+    "pushedAt": "2026-10-20T04:02:26Z",
+    "createdAt": "2026-10-14T21:51:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "bezronczek/syntakt-firmware-workbench": {
+    "fetchedAt": "2026-12-03T12:26:48.396Z",
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-10-19T23:02:46Z",
+    "createdAt": "2026-09-21T22:57:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "sinedied/sympakt": {
+    "fetchedAt": "2026-12-03T12:26:49.002Z",
+    "stars": 47,
+    "license": "MIT",
+    "pushedAt": "2026-05-26T14:52:46Z",
+    "createdAt": "2026-03-04T17:50:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sinedied.github.io/sympakt/",
+    "release": null
+  },
+  "erica-synths/lxr-desktop-app": {
+    "fetchedAt": "2026-12-03T12:26:49.640Z",
+    "stars": 143,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T09:43:38Z",
+    "createdAt": "2026-10-20T12:16:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tunefish777/openelixir-02": {
+    "fetchedAt": "2026-12-03T12:26:50.313Z",
+    "stars": 20,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T14:04:49Z",
+    "createdAt": "2026-10-24T18:14:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.4",
+      "date": "2026-11-15T11:10:54Z"
+    }
+  },
+  "thisisbribery/sealeggs_v1": {
+    "fetchedAt": "2026-12-03T12:26:50.983Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-22T02:58:29Z",
+    "createdAt": "2026-10-18T12:01:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "korginc/logue-sdk": {
+    "fetchedAt": "2026-12-03T12:26:51.624Z",
+    "stars": 1065,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2026-10-20T06:53:52Z",
+    "createdAt": "2018-04-20T01:44:05Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "dsp",
+      "embedded",
+      "stm32",
+      "wasm"
+    ],
+    "homepage": "https://korginc.github.io/logue-sdk/",
+    "release": {
+      "tag": "2.1.0",
+      "date": "2025-08-04T01:25:06Z"
+    }
+  },
+  "peterall/eurorack-prologue": {
+    "fetchedAt": "2026-12-03T12:26:52.073Z",
+    "stars": 336,
+    "license": null,
+    "pushedAt": "2020-07-28T01:52:13Z",
+    "createdAt": "2019-01-06T16:14:59Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "1.6.1",
+      "date": "2020-07-28T01:52:13Z"
+    }
+  },
+  "dukesrg/logue-osc": {
+    "fetchedAt": "2026-12-03T12:26:52.684Z",
+    "stars": 124,
+    "license": null,
+    "pushedAt": "2025-10-29T22:16:22Z",
+    "createdAt": "2020-05-01T17:01:43Z",
+    "archived": false,
+    "topics": [
+      "custom-oscillators",
+      "esg",
+      "korg",
+      "korg-logue-series",
+      "logue",
+      "logue-osc",
+      "logue-sdk",
+      "logue-synths",
+      "minilogue",
+      "minilogue-xd",
+      "nts-1",
+      "oscillator",
+      "prologue"
+    ],
+    "homepage": "https://dukesrg.github.io/logue-osc/",
+    "release": {
+      "tag": "v.1.0",
+      "date": "2022-11-06T16:09:13Z"
+    }
+  },
+  "leandrob13/logue-hub": {
+    "fetchedAt": "2026-12-03T12:26:53.181Z",
+    "stars": 12,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-12-23T14:46:38Z",
+    "createdAt": "2021-03-29T03:24:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "harmonik-v1-1-0",
+      "date": "2023-12-23T14:46:38Z"
+    }
+  },
+  "bvontob/key4": {
+    "fetchedAt": "2026-12-03T12:26:53.698Z",
+    "stars": 6,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-05-01T19:58:12Z",
+    "createdAt": "2023-04-24T20:03:08Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "c",
+      "keys",
+      "korg",
+      "logue-sdk",
+      "oscillator",
+      "polyphonic",
+      "synthesizer",
+      "volca"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "fractalysis/nts3-rs": {
+    "fetchedAt": "2026-12-03T12:26:54.296Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-10-03T05:09:45Z",
+    "createdAt": "2026-09-28T19:49:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "joelanders/profligacy": {
+    "fetchedAt": "2026-12-03T12:26:54.816Z",
+    "stars": 148,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T11:10:53Z",
+    "createdAt": "2026-08-07T18:49:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "aleph-void/korg-sq-64-emulator": {
+    "fetchedAt": "2026-12-03T12:26:55.639Z",
+    "stars": 9,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-02T22:15:51Z",
+    "createdAt": "2026-10-11T23:26:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sq64.alephvoid.com/",
+    "release": null
+  },
+  "hj-oja/vdcf": {
+    "fetchedAt": "2026-12-03T12:26:56.479Z",
+    "stars": 120,
+    "license": null,
+    "pushedAt": "2026-11-03T07:43:20Z",
+    "createdAt": "2026-08-10T04:34:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "pauloricca/beatroots": {
+    "fetchedAt": "2026-12-03T12:26:57.014Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-09-17T11:19:34Z",
+    "createdAt": "2026-09-17T11:10:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "korginc/volcasample": {
+    "fetchedAt": "2026-12-03T12:26:57.606Z",
+    "stars": 379,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-10-13T21:47:22Z",
+    "createdAt": "2014-11-18T05:58:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "http://korginc.github.io/volcasample/index.html",
+    "release": null
+  },
+  "pajen/volcafmpatchdecoder": {
+    "fetchedAt": "2026-12-03T12:26:58.277Z",
+    "stars": 29,
+    "license": null,
+    "pushedAt": "2022-12-28T12:04:40Z",
+    "createdAt": "2022-09-12T08:40:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.1",
+      "date": "2022-12-28T12:04:40Z"
+    }
+  },
+  "rolodato/volca-keys-editor": {
+    "fetchedAt": "2026-12-03T12:26:58.791Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2017-03-13T19:52:16Z",
+    "createdAt": "2016-10-28T06:40:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://volcaeditor.com",
+    "release": null
+  },
+  "jvitkauskas/m-flasher": {
+    "fetchedAt": "2026-12-03T12:26:59.390Z",
+    "stars": 302,
+    "license": null,
+    "pushedAt": "2026-12-01T00:54:53Z",
+    "createdAt": "2026-10-17T13:03:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.12.1",
+      "date": "2026-11-15T13:24:57Z"
+    }
+  },
+  "m-vave/fm1_open": {
+    "fetchedAt": "2026-12-03T12:26:59.974Z",
+    "stars": 427,
+    "license": null,
+    "pushedAt": "2026-10-21T03:14:01Z",
+    "createdAt": "2026-10-13T08:59:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "V14",
+      "date": "2026-10-19T10:49:51Z"
+    }
+  },
+  "hugelton/felucca": {
+    "fetchedAt": "2026-12-03T12:27:00.539Z",
+    "stars": 811,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T13:36:52Z",
+    "createdAt": "2026-10-02T12:09:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.8.4",
+      "date": "2026-11-27T13:36:46Z"
+    }
+  },
+  "juanjiant-bit/jiant": {
+    "fetchedAt": "2026-12-03T12:27:01.118Z",
+    "stars": 291,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T22:09:42Z",
+    "createdAt": "2026-10-08T14:00:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "isod89/sloop-fm1": {
+    "fetchedAt": "2026-12-03T12:27:01.686Z",
+    "stars": 949,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T02:36:41Z",
+    "createdAt": "2026-10-04T15:07:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v2.8.5",
+      "date": "2026-11-04T02:36:41Z"
+    }
+  },
+  "texasradio/bb1-firmware": {
+    "fetchedAt": "2026-12-03T12:27:02.115Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T14:05:22Z",
+    "createdAt": "2026-11-10T11:08:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v2.3-hub.1",
+      "date": "2026-11-19T14:05:57Z"
+    }
+  },
+  "charlesvestal/fm1-x0x": {
+    "fetchedAt": "2026-12-03T12:27:02.624Z",
+    "stars": 272,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:35:43Z",
+    "createdAt": "2026-10-04T08:03:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.3.1",
+      "date": "2026-11-29T16:31:49Z"
+    }
+  },
+  "charlesvestal/fm1-fomni": {
+    "fetchedAt": "2026-12-03T12:27:03.098Z",
+    "stars": 88,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:35:49Z",
+    "createdAt": "2026-10-06T18:19:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-fomni/",
+    "release": {
+      "tag": "v0.5.1",
+      "date": "2026-11-29T16:30:29Z"
+    }
+  },
+  "charlesvestal/fm1-amb": {
+    "fetchedAt": "2026-12-03T12:27:03.585Z",
+    "stars": 160,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T16:43:26Z",
+    "createdAt": "2026-10-07T10:26:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-amb/",
+    "release": {
+      "tag": "v1.3.3",
+      "date": "2026-11-29T16:31:33Z"
+    }
+  },
+  "dspaudio/orbit": {
+    "fetchedAt": "2026-12-03T12:27:04.127Z",
+    "stars": 44,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T11:39:31Z",
+    "createdAt": "2026-10-07T13:35:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://dspaudio.github.io/orbit/",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-03T15:48:47Z"
+    }
+  },
+  "zednaked/jangada": {
+    "fetchedAt": "2026-12-03T12:27:04.598Z",
+    "stars": 41,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-01T15:10:17Z",
+    "createdAt": "2026-10-04T17:28:03Z",
+    "archived": false,
+    "topics": [
+      "drone",
+      "dsp",
+      "embedded",
+      "felucca",
+      "firmware",
+      "fm-1",
+      "jieli",
+      "m-vave",
+      "music",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-10-16T13:17:09Z"
+    }
+  },
+  "adamcharleswilsonmusic-code/fart-machine-one": {
+    "fetchedAt": "2026-12-03T12:27:05.087Z",
+    "stars": 26,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T01:10:39Z",
+    "createdAt": "2026-10-12T02:19:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "V1.1.0",
+      "date": "2026-10-23T01:06:57Z"
+    }
+  },
+  "okumurari2/maku": {
+    "fetchedAt": "2026-12-03T12:27:05.629Z",
+    "stars": 25,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T05:08:37Z",
+    "createdAt": "2026-10-09T03:34:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://okumurari2.github.io/maku/",
+    "release": {
+      "tag": "maku-v1.0",
+      "date": "2026-10-16T06:04:51Z"
+    }
+  },
+  "joshbartlettband-web/felucca-rainbow": {
+    "fetchedAt": "2026-12-03T12:27:06.220Z",
+    "stars": 31,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T06:22:03Z",
+    "createdAt": "2026-10-08T02:53:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://joshbartlettband-web.github.io/felucca-rainbow/",
+    "release": {
+      "tag": "rainbow-6",
+      "date": "2026-12-03T05:59:09Z"
+    }
+  },
+  "jasonpersinger/ghoulbox-fm1-dungeon-synth": {
+    "fetchedAt": "2026-12-03T12:27:06.756Z",
+    "stars": 98,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T19:58:35Z",
+    "createdAt": "2026-10-07T00:04:18Z",
+    "archived": false,
+    "topics": [
+      "dungeon-synth",
+      "firmware",
+      "hurdy-gurdy",
+      "m-vave-fm1",
+      "synthesizer"
+    ],
+    "homepage": "https://ghoulbox.messy.quest",
+    "release": {
+      "tag": "ghoulbox-v2.4.1",
+      "date": "2026-11-26T04:38:01Z"
+    }
+  },
+  "quixotic7/choralrootfm1": {
+    "fetchedAt": "2026-12-03T12:27:07.231Z",
+    "stars": 115,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T08:54:25Z",
+    "createdAt": "2026-10-06T00:31:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.46",
+      "date": "2026-11-24T07:37:16Z"
+    }
+  },
+  "profikid/fm1-break-choppah": {
+    "fetchedAt": "2026-12-03T12:27:07.717Z",
+    "stars": 25,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-12-03T11:40:07Z",
+    "createdAt": "2026-10-30T06:19:30Z",
+    "archived": false,
+    "topics": [
+      "breakbeat",
+      "chiptune",
+      "chopper",
+      "dj",
+      "firmware",
+      "fm1",
+      "m-vave",
+      "midi",
+      "open-source"
+    ],
+    "homepage": "https://profikid.github.io/fm1-break-choppah/",
+    "release": {
+      "tag": "v1.6",
+      "date": "2026-11-23T14:41:45Z"
+    }
+  },
+  "charlesvestal/fm1-polly": {
+    "fetchedAt": "2026-12-03T12:27:08.208Z",
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:43:18Z",
+    "createdAt": "2026-10-12T06:31:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.6.5",
+      "date": "2026-11-29T16:41:26Z"
+    }
+  },
+  "hericdk/winampfm": {
+    "fetchedAt": "2026-12-03T12:27:08.752Z",
+    "stars": 12,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T19:25:44Z",
+    "createdAt": "2026-10-13T19:48:11Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "sloop",
+      "synthesizer",
+      "winamp"
+    ],
+    "homepage": "https://hericdk.github.io/winampFM/",
+    "release": null
+  },
+  "kidbee85-beep/mutable-dreams": {
+    "fetchedAt": "2026-12-03T12:27:09.465Z",
+    "stars": 44,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T09:25:52Z",
+    "createdAt": "2026-10-18T19:40:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://kidbee85-beep.github.io/mutable-dreams/",
+    "release": {
+      "tag": "v2.4",
+      "date": "2026-11-23T19:03:47Z"
+    }
+  },
+  "dmajka/elixir": {
+    "fetchedAt": "2026-12-03T12:27:09.979Z",
+    "stars": 21,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T15:40:01Z",
+    "createdAt": "2026-10-24T15:45:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://dmajka.github.io/elixir/",
+    "release": {
+      "tag": "v1.6.1",
+      "date": "2026-12-02T15:42:07Z"
+    }
+  },
+  "keremimo/melodee": {
+    "fetchedAt": "2026-12-03T12:27:10.484Z",
+    "stars": 233,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T09:49:50Z",
+    "createdAt": "2026-10-03T10:33:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://keremimo.github.io/melodee/",
+    "release": {
+      "tag": "v1.6.1",
+      "date": "2026-11-02T22:18:38Z"
+    }
+  },
+  "keremimo/saadet": {
+    "fetchedAt": "2026-12-03T12:27:11.005Z",
+    "stars": 27,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-27T22:05:25Z",
+    "createdAt": "2026-10-23T18:57:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://keremimo.github.io/saadet/",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-11-28T08:33:04Z"
+    }
+  },
+  "jakehandy/h1": {
+    "fetchedAt": "2026-12-03T12:27:11.496Z",
+    "stars": 41,
+    "license": "MIT",
+    "pushedAt": "2026-11-27T14:03:10Z",
+    "createdAt": "2026-11-18T01:22:48Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "music",
+      "synthesizer"
+    ],
+    "homepage": "https://jakehandy.com/h1",
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-11-27T05:58:46Z"
+    }
+  },
+  "charlesvestal/fm1-base": {
+    "fetchedAt": "2026-12-03T12:27:12.003Z",
+    "stars": 51,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T16:39:42Z",
+    "createdAt": "2026-10-17T09:17:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "quixotic7/remotefm1": {
+    "fetchedAt": "2026-12-03T12:27:12.591Z",
+    "stars": 62,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T03:56:22Z",
+    "createdAt": "2026-10-18T07:39:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-11-20T03:53:39Z"
+    }
+  },
+  "texasradio/telegram-101-fm1-firmware": {
+    "fetchedAt": "2026-12-03T12:27:13.092Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-24T20:44:18Z",
+    "createdAt": "2026-11-23T19:42:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://thebigbeat.app/fm1/telegram-101/",
+    "release": {
+      "tag": "build-857",
+      "date": "2026-11-23T19:45:25Z"
+    }
+  },
+  "czietz/fm1-firmware-patcher": {
+    "fetchedAt": "2026-12-03T12:27:13.677Z",
+    "stars": 11,
+    "license": "Unlicense",
+    "pushedAt": "2026-10-28T18:17:11Z",
+    "createdAt": "2026-09-27T10:09:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "aroum/fm1-custom-fw": {
+    "fetchedAt": "2026-12-03T12:27:14.286Z",
+    "stars": 450,
+    "license": null,
+    "pushedAt": "2026-12-01T18:50:25Z",
+    "createdAt": "2026-07-25T16:57:18Z",
+    "archived": false,
+    "topics": [
+      "custom-firmware",
+      "fm-1",
+      "jieli",
+      "m-vave",
+      "mvave",
+      "reverse-engineering",
+      "sysex"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "jakehandy/fm1-browser-simulator": {
+    "fetchedAt": "2026-12-03T12:27:15.003Z",
+    "stars": 3,
+    "license": "MIT",
+    "pushedAt": "2026-11-27T14:02:50Z",
+    "createdAt": "2026-11-18T03:50:59Z",
+    "archived": false,
+    "topics": [
+      "fm-1",
+      "music",
+      "simulation",
+      "synthesizer"
+    ],
+    "homepage": "https://jakehandy.com/public/h1/simulator.html",
+    "release": null
+  },
+  "quixotic7/fm1vst": {
+    "fetchedAt": "2026-12-03T12:27:15.553Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T07:02:12Z",
+    "createdAt": "2026-10-08T04:31:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.8.0",
+      "date": "2026-12-03T05:59:45Z"
+    }
+  },
+  "keremimo/melodee-fx": {
+    "fetchedAt": "2026-12-03T12:27:16.061Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-05T01:14:25Z",
+    "createdAt": "2026-11-05T07:53:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "hugelton/pendel": {
+    "fetchedAt": "2026-12-03T12:27:16.652Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T16:39:56Z",
+    "createdAt": "2026-11-02T04:18:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-11-19T16:39:45Z"
+    }
+  },
+  "genkigenki/makkuro37": {
+    "fetchedAt": "2026-12-03T12:27:17.200Z",
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-17T17:26:05Z",
+    "createdAt": "2026-10-10T09:18:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/makkuro37-sim/",
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-17T17:09:45Z"
+    }
+  },
+  "genkigenki/sloop-fm1": {
+    "fetchedAt": "2026-12-03T12:27:17.750Z",
+    "stars": 25,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T21:41:38Z",
+    "createdAt": "2026-10-11T18:53:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "release": {
+      "tag": "v2.8.5",
+      "date": "2026-11-13T21:41:38Z"
+    }
+  },
+  "genkigenki/fm1-x0x": {
+    "fetchedAt": "2026-12-03T12:27:18.591Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:29:58Z",
+    "createdAt": "2026-10-11T12:44:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "smk37-v0.2",
+      "date": "2026-10-13T11:27:16Z"
+    }
+  },
+  "genkigenki/fm1-fomni": {
+    "fetchedAt": "2026-12-03T12:27:19.192Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:01Z",
+    "createdAt": "2026-10-11T12:44:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-fomni/",
+    "release": {
+      "tag": "smk37-v0.2",
+      "date": "2026-10-13T11:27:20Z"
+    }
+  },
+  "genkigenki/maku37": {
+    "fetchedAt": "2026-12-03T12:27:19.691Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T19:26:07Z",
+    "createdAt": "2026-10-12T11:13:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-10-12T11:14:12Z"
+    }
+  },
+  "genkigenki/rainbow37": {
+    "fetchedAt": "2026-12-03T12:27:20.451Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T19:26:16Z",
+    "createdAt": "2026-10-12T22:57:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "release": {
+      "tag": "v0.2",
+      "date": "2026-10-13T14:38:18Z"
+    }
+  },
+  "genkigenki/felucca": {
+    "fetchedAt": "2026-12-03T12:27:20.986Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:05Z",
+    "createdAt": "2026-10-11T20:33:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "ghoulbox-smk37-v2.1",
+      "date": "2026-10-13T11:25:49Z"
+    }
+  },
+  "genkigenki/choralrootfm1": {
+    "fetchedAt": "2026-12-03T12:27:21.597Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T23:14:52Z",
+    "createdAt": "2026-10-13T15:11:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "release": {
+      "tag": "smk37-v0.21",
+      "date": "2026-10-13T16:43:23Z"
+    }
+  },
+  "genkigenki/orbit": {
+    "fetchedAt": "2026-12-03T12:27:22.167Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:08Z",
+    "createdAt": "2026-10-13T15:12:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "release": {
+      "tag": "smk37-v0.7.0",
+      "date": "2026-10-13T16:51:51Z"
+    }
+  },
+  "genkigenki/fm1-amb": {
+    "fetchedAt": "2026-12-03T12:27:22.684Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T11:55:08Z",
+    "createdAt": "2026-10-13T15:12:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "release": {
+      "tag": "smk37-v1.1",
+      "date": "2026-10-13T17:05:23Z"
+    }
+  },
+  "genkigenki/fm1-polly": {
+    "fetchedAt": "2026-12-03T12:27:23.353Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T11:55:15Z",
+    "createdAt": "2026-10-13T20:22:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "smk37-v0.4.1",
+      "date": "2026-10-13T20:29:38Z"
+    }
+  },
+  "genkigenki/winampfm": {
+    "fetchedAt": "2026-12-03T12:27:23.920Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T21:59:45Z",
+    "createdAt": "2026-10-13T21:59:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://hericdk.github.io/winampFM/",
+    "release": {
+      "tag": "smk37-v0.1",
+      "date": "2026-10-13T21:59:46Z"
+    }
+  },
+  "milomeowzers/mewcoder-smk37": {
+    "fetchedAt": "2026-12-03T12:27:24.419Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T01:57:48Z",
+    "createdAt": "2026-10-28T08:11:48Z",
+    "archived": false,
+    "topics": [
+      "audio-input",
+      "audio-processing",
+      "audioeffects",
+      "harmoniser",
+      "m-vave",
+      "multichannel-audio",
+      "sampling",
+      "smk-37",
+      "smk-37-elite",
+      "smk-37-pro",
+      "smk37",
+      "vocoder"
+    ],
+    "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
+    "release": {
+      "tag": "mewcoder-v0.2.1",
+      "date": "2026-11-24T01:51:59Z"
+    }
+  },
+  "texasradio/smk37-elite-firmware": {
+    "fetchedAt": "2026-12-03T12:27:24.935Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T12:27:44Z",
+    "createdAt": "2026-11-10T11:50:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://thebigbeat.app/elite/telegram-101/",
+    "release": {
+      "tag": "build-856",
+      "date": "2026-11-28T12:27:45Z"
+    }
+  },
+  "genkigenki/fm1-to-smk37": {
+    "fetchedAt": "2026-12-03T12:27:25.559Z",
+    "stars": 58,
+    "license": null,
+    "pushedAt": "2026-10-17T14:12:49Z",
+    "createdAt": "2026-10-09T16:16:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "thisisbribery/stolperbeats-ultra-v1": {
+    "fetchedAt": "2026-12-03T12:27:26.222Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-22T08:19:34Z",
+    "createdAt": "2026-10-24T03:20:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "thisisbribery/stolperbeats_v2": {
+    "fetchedAt": "2026-12-03T12:27:26.803Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-22T11:10:26Z",
+    "createdAt": "2026-10-18T03:39:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "victorvillena/all8": {
+    "fetchedAt": "2026-12-03T12:27:27.447Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-12T21:41:19Z",
+    "createdAt": "2026-10-21T15:49:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "brandon-tallent/subharmonicon-extended-firmware": {
+    "fetchedAt": "2026-12-03T12:27:28.018Z",
+    "stars": 5,
+    "license": "MIT",
+    "pushedAt": "2026-10-13T18:52:05Z",
+    "createdAt": "2026-09-06T23:46:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/",
+    "release": null
+  },
+  "pichenettes/eurorack": {
+    "fetchedAt": "2026-12-03T12:27:28.580Z",
+    "stars": 3388,
+    "license": null,
+    "pushedAt": "2026-10-12T06:39:16Z",
+    "createdAt": "2013-08-26T15:53:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mqtthiqs/parasites": {
+    "fetchedAt": "2026-12-03T12:27:29.175Z",
+    "stars": 130,
+    "license": null,
+    "pushedAt": "2023-06-26T10:54:03Z",
+    "createdAt": "2015-03-11T02:49:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "tides-v1.121",
+      "date": "2017-08-09T19:40:14Z"
+    }
+  },
+  "timchurches/mutated-mutables": {
+    "fetchedAt": "2026-12-03T12:27:29.836Z",
+    "stars": 171,
+    "license": null,
+    "pushedAt": "2022-04-21T21:05:05Z",
+    "createdAt": "2015-01-03T05:17:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "http://timchurches.github.io/Mutated-Mutables/",
+    "release": {
+      "tag": "v4.1.1",
+      "date": "2015-04-26T02:22:42Z"
+    }
+  },
+  "lylepmills/eurorack": {
+    "fetchedAt": "2026-12-03T12:27:30.505Z",
+    "stars": 135,
+    "license": null,
+    "pushedAt": "2026-12-02T20:21:02Z",
+    "createdAt": "2020-07-15T00:28:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "qiemem/eurorack": {
+    "fetchedAt": "2026-12-03T12:27:31.264Z",
+    "stars": 117,
+    "license": null,
+    "pushedAt": "2026-05-30T16:07:07Z",
+    "createdAt": "2020-07-12T15:52:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.3.0",
+      "date": "2024-04-17T03:01:50Z"
+    }
+  },
+  "tracelistener/tracelistener-circuit-extended": {
+    "fetchedAt": "2026-12-03T12:27:31.817Z",
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-10-10T01:38:33Z",
+    "createdAt": "2026-07-21T19:49:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://tracelistener.github.io/tracelistener-circuit-extended/",
+    "release": {
+      "tag": "v0.4.2",
+      "date": "2026-07-27T01:04:53Z"
+    }
+  },
+  "ghillermo/circuits-hacks-rc": {
+    "fetchedAt": "2026-12-03T12:27:32.336Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-10-22T21:58:30Z",
+    "createdAt": "2026-10-22T21:57:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "martin-stone/ctpatch": {
+    "fetchedAt": "2026-12-03T12:27:32.960Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2024-02-06T17:11:58Z",
+    "createdAt": "2022-12-13T13:26:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "userx14/circuittracksreverseengineering": {
+    "fetchedAt": "2026-12-03T12:27:33.542Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2025-10-03T10:26:30Z",
+    "createdAt": "2025-08-30T10:42:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "dvhdr/launchpad-pro": {
+    "fetchedAt": "2026-12-03T12:27:34.267Z",
+    "stars": 476,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2022-09-21T19:47:17Z",
+    "createdAt": "2015-06-10T13:25:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mat1jaczyyy/lpp-performance-cfw": {
+    "fetchedAt": "2026-12-03T12:27:34.877Z",
+    "stars": 121,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2024-03-04T21:48:38Z",
+    "createdAt": "2018-06-08T21:57:16Z",
+    "archived": false,
+    "topics": [
+      "custom-firmware",
+      "launchpad-pro",
+      "midi-controller"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "perkowitz/issho-launchpad-firmware": {
+    "fetchedAt": "2026-12-03T12:27:35.453Z",
+    "stars": 6,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2021-06-26T23:16:59Z",
+    "createdAt": "2021-03-14T23:52:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mat1jaczyyy/lp-firmware-utility": {
+    "fetchedAt": "2026-12-03T12:27:36.065Z",
+    "stars": 53,
+    "license": null,
+    "pushedAt": "2026-03-16T17:08:06Z",
+    "createdAt": "2020-01-21T19:29:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fw.mat1jaczyyy.com/",
+    "release": null
+  },
+  "polyend/tracker-ce": {
+    "fetchedAt": "2026-12-03T12:27:36.640Z",
+    "stars": 377,
+    "license": null,
+    "pushedAt": "2026-12-02T00:17:34Z",
+    "createdAt": "2026-10-26T08:09:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://polyend.com/",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-02T14:10:33Z"
+    }
+  },
+  "simoianni/tracker-ce-mods": {
+    "fetchedAt": "2026-12-03T12:27:37.171Z",
+    "stars": 7,
+    "license": null,
+    "pushedAt": "2026-11-13T00:42:07Z",
+    "createdAt": "2026-11-03T12:13:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "polyend/tracker-lib": {
+    "fetchedAt": "2026-12-03T12:27:37.815Z",
+    "stars": 100,
+    "license": "MIT",
+    "pushedAt": "2026-06-25T09:54:33Z",
+    "createdAt": "2026-06-04T12:30:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://polyend.github.io/tracker-lib/",
+    "release": {
+      "tag": "v0.1.2",
+      "date": "2026-06-25T09:55:08Z"
+    }
+  },
+  "jaap3/pti-tools": {
+    "fetchedAt": "2026-12-03T12:27:38.323Z",
+    "stars": 89,
+    "license": "ISC",
+    "pushedAt": "2025-04-01T06:51:10Z",
+    "createdAt": "2022-08-15T20:10:54Z",
+    "archived": false,
+    "topics": [
+      "1010music",
+      "1010music-blackbox",
+      "dirtywave",
+      "dirtywave-m8",
+      "drumkit",
+      "instrument",
+      "polyend",
+      "polyend-tracker",
+      "pti"
+    ],
+    "homepage": "https://jaap3.github.io/pti-tools/",
+    "release": null
+  },
+  "alexcharlton/play-files": {
+    "fetchedAt": "2026-12-03T12:27:38.907Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2023-03-05T03:06:38Z",
+    "createdAt": "2023-03-05T02:58:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "sandlbn/polyend-tracker-re": {
+    "fetchedAt": "2026-12-03T12:27:39.465Z",
+    "stars": 104,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-11-30T19:19:31Z",
+    "createdAt": "2026-10-16T05:34:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "2.2.9",
+      "date": "2026-11-27T17:13:59Z"
+    }
+  },
+  "trak3r-os/track3r-os": {
+    "fetchedAt": "2026-12-03T12:27:39.962Z",
+    "stars": 33,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T23:39:20Z",
+    "createdAt": "2026-10-25T08:21:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.4.1",
+      "date": "2026-11-18T23:42:58Z"
+    }
+  },
+  "math0ne/retrack-tracker": {
+    "fetchedAt": "2026-12-03T12:27:40.478Z",
+    "stars": 37,
+    "license": null,
+    "pushedAt": "2026-11-24T20:36:22Z",
+    "createdAt": "2026-10-27T01:20:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v1.1",
+      "date": "2026-11-09T17:33:56Z"
+    }
+  },
+  "sbialy/tracker-ff": {
+    "fetchedAt": "2026-12-03T12:27:41.112Z",
+    "stars": 24,
+    "license": null,
+    "pushedAt": "2026-12-03T07:48:58Z",
+    "createdAt": "2026-11-02T18:46:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "tracker-ff-v1.4.0",
+      "date": "2026-11-18T18:44:14Z"
+    }
+  },
+  "trak3r-os/o3-303": {
+    "fetchedAt": "2026-12-03T12:27:41.671Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T20:05:32Z",
+    "createdAt": "2026-10-25T14:54:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "sandlbn/polyend-tracker-doom": {
+    "fetchedAt": "2026-12-03T12:27:42.195Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-10-25T06:11:59Z",
+    "createdAt": "2026-10-25T06:04:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-25T06:11:59Z"
+    }
+  },
+  "opentracker-fw/opentracker-synths": {
+    "fetchedAt": "2026-12-03T12:27:42.739Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-11-25T02:57:31Z",
+    "createdAt": "2026-11-01T02:47:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "opentracker-fw/opentracker-fx": {
+    "fetchedAt": "2026-12-03T12:27:43.249Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-29T17:27:41Z",
+    "createdAt": "2026-11-01T02:47:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "patois/retracker": {
+    "fetchedAt": "2026-12-03T12:27:43.840Z",
+    "stars": 144,
+    "license": null,
+    "pushedAt": "2024-06-19T14:54:39Z",
+    "createdAt": "2022-03-14T08:16:11Z",
+    "archived": false,
+    "topics": [
+      "custom-firmware",
+      "disassembler",
+      "firmware",
+      "hack",
+      "impulse-tracker",
+      "mod",
+      "mod-tracker",
+      "modification",
+      "music-production",
+      "polyend",
+      "polyend-tracker",
+      "reverse-engineering",
+      "teensy",
+      "teensy36",
+      "teensyduino",
+      "tracker"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "p-n-e-m/tracker-ce": {
+    "fetchedAt": "2026-12-03T12:27:44.490Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-26T20:48:55Z",
+    "createdAt": "2026-11-06T08:39:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://github.com/P-N-E-M/tracker-ce/releases/latest",
+    "release": {
+      "tag": "PNEMv2",
+      "date": "2026-11-26T19:45:32Z"
+    }
+  },
+  "fatrodzianko/modular-trackular": {
+    "fetchedAt": "2026-12-03T12:27:45.021Z",
+    "stars": 14,
+    "license": "MIT",
+    "pushedAt": "2026-11-02T19:28:33Z",
+    "createdAt": "2026-10-18T02:00:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fatrodzianko.github.io/Modular-Trackular/",
+    "release": null
+  },
+  "drknackeratorstrikesagain/roland-structured-storage": {
+    "fetchedAt": "2026-12-03T12:27:45.739Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2025-12-13T09:57:23Z",
+    "createdAt": "2025-12-11T10:35:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "keithadler/openmk": {
+    "fetchedAt": "2026-12-03T12:27:46.353Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-03T16:11:18Z",
+    "createdAt": "2026-07-27T04:41:59Z",
+    "archived": false,
+    "topics": [
+      "audioworklet",
+      "electric-piano",
+      "emulator",
+      "mks-20",
+      "music",
+      "rhodes",
+      "roland",
+      "web-audio",
+      "webassembly"
+    ],
+    "homepage": "https://keithadler.github.io/openmk/",
+    "release": null
+  },
+  "sa48k/j6reader": {
+    "fetchedAt": "2026-12-03T12:27:46.902Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2023-03-12T08:30:07Z",
+    "createdAt": "2023-03-04T08:28:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "denzlobin/s1utility": {
+    "fetchedAt": "2026-12-03T12:27:47.450Z",
+    "stars": 27,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-31T18:17:25Z",
+    "createdAt": "2026-04-19T16:45:31Z",
+    "archived": false,
+    "topics": [
+      "editor",
+      "midi",
+      "synth"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v1.2.0",
+      "date": "2026-10-31T18:19:23Z"
+    }
+  },
+  "natebosch/aira_pattern_editor": {
+    "fetchedAt": "2026-12-03T12:27:47.959Z",
+    "stars": 5,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2025-07-10T00:13:54Z",
+    "createdAt": "2025-07-06T01:09:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tracelistener/aira-modular-system-osc": {
+    "fetchedAt": "2026-12-03T12:27:48.574Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-01T00:42:10Z",
+    "createdAt": "2026-09-24T19:19:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tracelistener/aira-switcher": {
+    "fetchedAt": "2026-12-03T12:27:49.219Z",
+    "stars": 6,
+    "license": null,
+    "pushedAt": "2026-10-01T00:06:36Z",
+    "createdAt": "2026-09-02T19:15:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "drewbharris/boutique-control": {
+    "fetchedAt": "2026-12-03T12:27:49.847Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2016-03-15T21:15:42Z",
+    "createdAt": "2016-02-15T04:50:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "douglas-carmichael/mc-programmer": {
+    "fetchedAt": "2026-12-03T12:27:50.422Z",
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-04-09T09:33:05Z",
+    "createdAt": "2026-04-09T09:31:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "locriana/mctools_sidechain": {
+    "fetchedAt": "2026-12-03T12:27:51.042Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-08-16T14:42:20Z",
+    "createdAt": "2026-08-16T14:35:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "soobrosa/mc101-firmware-re": {
+    "fetchedAt": "2026-12-03T12:27:51.621Z",
+    "stars": 8,
+    "license": null,
+    "pushedAt": "2026-08-17T17:52:09Z",
+    "createdAt": "2026-08-17T17:47:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "matthewcallis/super-pads": {
+    "fetchedAt": "2026-12-03T12:27:52.219Z",
+    "stars": 114,
+    "license": "MIT",
+    "pushedAt": "2026-11-20T20:32:43Z",
+    "createdAt": "2020-12-28T01:08:28Z",
+    "archived": false,
+    "topics": [
+      "roland",
+      "sp404",
+      "sp404sx"
+    ],
+    "homepage": "https://github.com/MatthewCallis/super-pads",
+    "release": {
+      "tag": "2.1.0",
+      "date": "2026-10-30T17:50:04Z"
+    }
+  },
+  "bobgonzalez/spedit404": {
+    "fetchedAt": "2026-12-03T12:27:52.728Z",
+    "stars": 24,
+    "license": "GPL-3.0",
+    "pushedAt": "2021-04-04T22:18:12Z",
+    "createdAt": "2017-06-04T22:58:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tyleroderkirk/ptn2midi": {
+    "fetchedAt": "2026-12-03T12:27:53.279Z",
+    "stars": 14,
+    "license": "BSD-2-Clause",
+    "pushedAt": "2014-07-04T13:44:11Z",
+    "createdAt": "2014-07-02T20:54:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "klangfeld-labs/doom-os": {
+    "fetchedAt": "2026-12-03T12:27:53.902Z",
+    "stars": 216,
+    "license": null,
+    "pushedAt": "2026-11-13T16:04:16Z",
+    "createdAt": "2026-09-28T14:54:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://klangfeldlabs.com/doom-os/",
+    "release": {
+      "tag": "v0.7.4-651C",
+      "date": "2026-11-13T16:04:17Z"
+    }
+  },
+  "tracelistener/doom-os-etc.": {
+    "fetchedAt": "2026-12-03T12:27:54.737Z",
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-11-12T23:15:31Z",
+    "createdAt": "2026-10-06T14:02:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://tracelistener.github.io/SP-ETC/",
+    "release": null
+  },
+  "danielmcc123/doom-os-midi-conductor": {
+    "fetchedAt": "2026-12-03T12:27:55.474Z",
+    "stars": 12,
+    "license": null,
+    "pushedAt": "2026-12-02T18:17:24Z",
+    "createdAt": "2026-10-09T05:43:46Z",
+    "archived": false,
+    "topics": [
+      "midi",
+      "sp404",
+      "sp404mk2"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "mudb0y/tallfree": {
+    "fetchedAt": "2026-12-03T12:27:56.023Z",
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-10-06T20:47:38Z",
+    "createdAt": "2026-09-26T12:51:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "2026.10.06",
+      "date": "2026-10-06T20:47:42Z"
+    }
+  },
+  "iare-digital/open404": {
+    "fetchedAt": "2026-12-03T12:27:56.562Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-09-09T09:11:43Z",
+    "createdAt": "2026-09-09T06:29:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.1.1",
+      "date": "2026-09-09T08:55:47Z"
+    }
+  },
+  "gsterlin/sp404mk2-tools": {
+    "fetchedAt": "2026-12-03T12:27:57.106Z",
+    "stars": 8,
+    "license": null,
+    "pushedAt": "2025-08-28T12:25:12Z",
+    "createdAt": "2025-08-25T16:30:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "tuscanpl/sparkymk2": {
+    "fetchedAt": "2026-12-03T12:27:57.674Z",
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T12:11:20Z",
+    "createdAt": "2026-09-14T20:26:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.7.3",
+      "date": "2026-10-04T19:01:27Z"
+    }
+  },
+  "nickpetty/dm-404": {
+    "fetchedAt": "2026-12-03T12:27:58.250Z",
+    "stars": 16,
+    "license": null,
+    "pushedAt": "2026-10-22T03:56:14Z",
+    "createdAt": "2026-09-28T22:52:59Z",
+    "archived": false,
+    "topics": [
+      "emulator",
+      "juce",
+      "qemu",
+      "sampler",
+      "sp-404",
+      "vst3"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v0.1.5",
+      "date": "2026-10-22T03:56:35Z"
+    }
+  },
+  "compuphonic/tr-8s-sysex": {
+    "fetchedAt": "2026-12-03T12:27:58.719Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2020-05-04T01:49:13Z",
+    "createdAt": "2020-05-03T20:10:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "ideacompany/tr8s-studio": {
+    "fetchedAt": "2026-12-03T12:27:59.327Z",
+    "stars": 41,
+    "license": null,
+    "pushedAt": "2026-09-02T17:18:47Z",
+    "createdAt": "2026-09-02T12:36:36Z",
+    "archived": false,
+    "topics": [
+      "anthropic",
+      "claude",
+      "drum-machine",
+      "mcp",
+      "midi",
+      "music",
+      "roland",
+      "sysex",
+      "techno",
+      "tr-8s"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "water-feature/px-re": {
+    "fetchedAt": "2026-12-03T12:27:59.905Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T10:57:35Z",
+    "createdAt": "2026-10-11T05:08:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v2.2.2.2.2",
+      "date": "2026-10-11T06:33:46Z"
+    }
+  },
+  "synthstromaudible/delugefirmware": {
+    "fetchedAt": "2026-12-03T12:28:00.454Z",
+    "stars": 696,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T06:16:31Z",
+    "createdAt": "2023-05-03T23:36:29Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "baremetal",
+      "dsp",
+      "firmware"
+    ],
+    "homepage": "https://delugecommunity.com/",
+    "release": {
+      "tag": "v1.3.0",
+      "date": "2026-11-04T19:30:48Z"
+    }
+  },
+  "thisisbribery/deluge-bribes-v1": {
+    "fetchedAt": "2026-12-03T12:28:00.955Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T11:46:23Z",
+    "createdAt": "2026-10-24T01:28:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://www.thisisbribery.com/bribeluge/",
+    "release": {
+      "tag": "v1.55",
+      "date": "2026-11-29T11:39:41Z"
+    }
+  },
+  "jamiefaye/downrush": {
+    "fetchedAt": "2026-12-03T12:28:01.459Z",
+    "stars": 104,
+    "license": null,
+    "pushedAt": "2023-03-01T17:49:34Z",
+    "createdAt": "2017-12-31T18:22:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "b24",
+      "date": "2022-11-08T23:33:17Z"
+    }
+  },
+  "gramster/delugemu": {
+    "fetchedAt": "2026-12-03T12:28:01.963Z",
+    "stars": 10,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-26T23:54:27Z",
+    "createdAt": "2026-06-06T22:51:15Z",
+    "archived": true,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.5.7",
+      "date": "2026-07-24T15:48:42Z"
+    }
+  },
+  "brian3kb/digichain": {
+    "fetchedAt": "2026-12-03T12:28:02.487Z",
+    "stars": 75,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-09-01T12:25:04Z",
+    "createdAt": "2023-03-22T13:06:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://digichain.brianbar.net/",
+    "release": {
+      "tag": "v1.6.0",
+      "date": "2026-06-03T22:22:48Z"
+    }
+  },
+  "seajaysec/ep-unity": {
+    "fetchedAt": "2026-12-03T12:28:03.048Z",
+    "stars": 13,
+    "license": null,
+    "pushedAt": "2026-09-29T00:39:13Z",
+    "createdAt": "2026-08-07T04:11:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "garrettjwilke/ep_133_sysex_thingy": {
+    "fetchedAt": "2026-12-03T12:28:03.644Z",
+    "stars": 16,
+    "license": null,
+    "pushedAt": "2024-10-16T00:20:16Z",
+    "createdAt": "2024-09-04T18:44:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "phones24/ep133-export-to-daw": {
+    "fetchedAt": "2026-12-03T12:28:04.217Z",
+    "stars": 122,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-30T07:44:15Z",
+    "createdAt": "2025-08-22T20:28:52Z",
+    "archived": false,
+    "topics": [
+      "ableton",
+      "bitwig",
+      "daw",
+      "dawproject",
+      "ep133",
+      "midi",
+      "reaper",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "trusch/ko2-io": {
+    "fetchedAt": "2026-12-03T12:28:04.750Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-08-07T09:32:29Z",
+    "createdAt": "2026-08-06T15:41:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "kmorrill/ep-series-sysex": {
+    "fetchedAt": "2026-12-03T12:28:05.389Z",
+    "stars": 15,
+    "license": "MIT",
+    "pushedAt": "2026-07-11T13:29:24Z",
+    "createdAt": "2026-07-11T11:29:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "pcppcp/op1r": {
+    "fetchedAt": "2026-12-03T12:28:05.983Z",
+    "stars": 131,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T12:47:50Z",
+    "createdAt": "2026-10-09T09:55:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "lizardman245/opus": {
+    "fetchedAt": "2026-12-03T12:28:06.588Z",
+    "stars": 52,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T21:18:52Z",
+    "createdAt": "2026-10-13T15:39:47Z",
+    "archived": false,
+    "topics": [
+      "firmware-mod",
+      "op-1",
+      "plugin-manager",
+      "teenage-engineering"
+    ],
+    "homepage": "https://opus-op1.pages.dev",
+    "release": null
+  },
+  "hundekraft/op1-workshop": {
+    "fetchedAt": "2026-12-03T12:28:07.194Z",
+    "stars": 39,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-24T10:22:25Z",
+    "createdAt": "2026-10-12T17:07:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://hundekraft.github.io/op1-workshop/",
+    "release": {
+      "tag": "v3.1.4",
+      "date": "2026-11-02T18:44:46Z"
+    }
+  },
+  "lap0573/open-field": {
+    "fetchedAt": "2026-12-03T12:28:07.662Z",
+    "stars": 48,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T09:36:16Z",
+    "createdAt": "2026-11-18T19:24:36Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "op1hacks/op1repacker": {
+    "fetchedAt": "2026-12-03T12:28:08.297Z",
+    "stars": 329,
+    "license": "MIT",
+    "pushedAt": "2026-05-05T19:39:32Z",
+    "createdAt": "2016-07-02T09:29:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "0.2.5",
+      "date": "2020-06-02T23:36:20Z"
+    }
+  },
+  "epixjava/op1repackergui": {
+    "fetchedAt": "2026-12-03T12:28:09.008Z",
+    "stars": 21,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T00:23:28Z",
+    "createdAt": "2024-12-23T08:13:47Z",
+    "archived": false,
+    "topics": [
+      "gui-application",
+      "music",
+      "op-1",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "nanobot567/op1-glitter": {
+    "fetchedAt": "2026-12-03T12:28:09.610Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2025-04-04T21:57:14Z",
+    "createdAt": "2024-11-24T06:59:10Z",
+    "archived": false,
+    "topics": [
+      "op-1",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "lizardman245/op1-mod-registry": {
+    "fetchedAt": "2026-12-03T12:28:10.172Z",
+    "stars": 7,
+    "license": "CC0-1.0",
+    "pushedAt": "2026-10-27T19:36:10Z",
+    "createdAt": "2026-10-12T17:56:04Z",
+    "archived": false,
+    "topics": [
+      "firmware-mod",
+      "op-1",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "schollz/teoperator": {
+    "fetchedAt": "2026-12-03T12:28:10.780Z",
+    "stars": 172,
+    "license": "MIT",
+    "pushedAt": "2022-11-15T22:31:26Z",
+    "createdAt": "2020-05-14T20:04:29Z",
+    "archived": false,
+    "topics": [
+      "audio",
+      "audiowaveform",
+      "ffmpeg",
+      "golang",
+      "op1",
+      "opz",
+      "sample",
+      "teenage-engineering"
+    ],
+    "homepage": "https://op1z.com",
+    "release": {
+      "tag": "v1.3.5",
+      "date": "2022-11-15T22:31:26Z"
+    }
+  },
+  "op1emu/op1emu": {
+    "fetchedAt": "2026-12-03T12:28:11.431Z",
+    "stars": 60,
+    "license": "MIT",
+    "pushedAt": "2026-11-03T10:03:45Z",
+    "createdAt": "2026-01-09T07:42:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://op1emu.github.io/op1emu/",
+    "release": null
+  },
+  "op1hacks/docs": {
+    "fetchedAt": "2026-12-03T12:28:12.217Z",
+    "stars": 54,
+    "license": null,
+    "pushedAt": "2022-09-06T11:19:45Z",
+    "createdAt": "2016-07-05T13:44:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "etcetc000/open-xy": {
+    "fetchedAt": "2026-12-03T12:28:12.796Z",
+    "stars": 106,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T10:45:31Z",
+    "createdAt": "2026-10-22T23:29:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.0.7",
+      "date": "2026-11-20T03:30:46Z"
+    }
+  },
+  "mmockett/op-xy-mnmd": {
+    "fetchedAt": "2026-12-03T12:28:13.265Z",
+    "stars": 18,
+    "license": "MIT",
+    "pushedAt": "2026-11-13T17:26:49Z",
+    "createdAt": "2026-10-27T10:48:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://mmockett.github.io/OP-XY/#mnmd",
+    "release": {
+      "tag": "v1.1.9",
+      "date": "2026-10-31T14:06:58Z"
+    }
+  },
+  "kmorrill/op-xy-vibing": {
+    "fetchedAt": "2026-12-03T12:28:13.753Z",
+    "stars": 17,
+    "license": "MIT",
+    "pushedAt": "2026-06-14T20:25:24Z",
+    "createdAt": "2025-09-13T22:37:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "sixthlaw/opxy-multisampler-preset-builder": {
+    "fetchedAt": "2026-12-03T12:28:14.364Z",
+    "stars": 22,
+    "license": null,
+    "pushedAt": "2025-11-25T23:42:45Z",
+    "createdAt": "2025-11-25T08:39:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "kmorrill/xy-format": {
+    "fetchedAt": "2026-12-03T12:28:15.041Z",
+    "stars": 19,
+    "license": "MIT",
+    "pushedAt": "2026-10-23T23:29:02Z",
+    "createdAt": "2025-11-15T17:46:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "mutlisensor/op-free": {
+    "fetchedAt": "2026-12-03T12:28:15.591Z",
+    "stars": 62,
+    "license": "MIT",
+    "pushedAt": "2026-11-13T17:10:20Z",
+    "createdAt": "2026-11-01T21:04:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "patriciogonzalezvivo/libopz": {
+    "fetchedAt": "2026-12-03T12:28:16.169Z",
+    "stars": 81,
+    "license": null,
+    "pushedAt": "2026-09-30T20:14:51Z",
+    "createdAt": "2022-04-18T13:48:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "bklronin/underbridge": {
+    "fetchedAt": "2026-12-03T12:28:16.660Z",
+    "stars": 135,
+    "license": "GPL-3.0",
+    "pushedAt": "2025-07-25T11:55:58Z",
+    "createdAt": "2022-03-28T11:01:00Z",
+    "archived": false,
+    "topics": [
+      "export",
+      "groovebox",
+      "stem",
+      "synthesizer"
+    ],
+    "homepage": "https://app.raise-uav.com",
+    "release": {
+      "tag": "1.2.0",
+      "date": "2025-07-24T19:24:29Z"
+    }
+  },
+  "adwuard/op_manager": {
+    "fetchedAt": "2026-12-03T12:28:17.150Z",
+    "stars": 57,
+    "license": "MIT",
+    "pushedAt": "2022-11-22T03:31:35Z",
+    "createdAt": "2019-03-29T23:29:08Z",
+    "archived": false,
+    "topics": [
+      "12864lcd",
+      "file-manager",
+      "filemanager",
+      "filesystem",
+      "op1",
+      "python",
+      "raspberry-pi",
+      "raspberry-pi-zero",
+      "ssh",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "kmorrill/op-z-sysex": {
+    "fetchedAt": "2026-12-03T12:28:17.924Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2026-08-29T03:40:24Z",
+    "createdAt": "2026-08-29T03:40:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "ioma8/opz-firmware-notes": {
+    "fetchedAt": "2026-12-03T12:28:18.608Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T22:33:09Z",
+    "createdAt": "2025-10-22T13:15:36Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "op-z",
+      "reverse-engineering",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "ericlewis/libpo32": {
+    "fetchedAt": "2026-12-03T12:28:19.401Z",
+    "stars": 218,
+    "license": "MIT",
+    "pushedAt": "2026-11-21T23:25:10Z",
+    "createdAt": "2026-03-28T00:56:42Z",
+    "archived": false,
+    "topics": [
+      "po-32",
+      "po-33",
+      "po-35",
+      "pocket-operator",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "2.1.0",
+      "date": "2026-11-21T23:25:11Z"
+    }
+  },
+  "rileyjshaw/po-33": {
+    "fetchedAt": "2026-12-03T12:28:20.088Z",
+    "stars": 103,
+    "license": "GPL-3.0",
+    "pushedAt": "2022-10-31T14:38:10Z",
+    "createdAt": "2020-07-29T02:56:29Z",
+    "archived": false,
+    "topics": [
+      "drum-machine",
+      "instruments",
+      "music",
+      "pocket-operator",
+      "sampler",
+      "teenage-engineering"
+    ],
+    "homepage": "https://rileyjshaw.com/po-33",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2020-07-30T19:03:51Z"
+    }
+  },
+  "danielpradilla/po-backup-decode": {
+    "fetchedAt": "2026-12-03T12:28:20.732Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-09-29T21:53:46Z",
+    "createdAt": "2026-09-29T21:53:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "softmodded/marisko": {
+    "fetchedAt": "2026-12-03T12:28:21.407Z",
+    "stars": 16,
+    "license": null,
+    "pushedAt": "2026-07-07T17:37:55Z",
+    "createdAt": "2026-06-03T22:56:01Z",
+    "archived": true,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.0.1",
+      "date": "2026-06-21T01:38:35Z"
+    }
+  },
+  "chattock/sp1-tape-looper": {
+    "fetchedAt": "2026-12-03T12:28:21.909Z",
+    "stars": 60,
+    "license": "MIT",
+    "pushedAt": "2026-11-26T01:25:06Z",
+    "createdAt": "2026-06-13T12:46:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v4.0.0-official",
+      "date": "2026-11-06T19:27:14Z"
+    }
+  },
+  "worldwave/wakes": {
+    "fetchedAt": "2026-12-03T12:28:22.358Z",
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-10-30T20:47:23Z",
+    "createdAt": "2026-09-25T20:59:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": {
+      "tag": "v0.9.0",
+      "date": "2026-10-30T20:42:17Z"
+    }
+  },
+  "mortenwagner/sp1-remote": {
+    "fetchedAt": "2026-12-03T12:28:22.865Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-07T07:09:10Z",
+    "createdAt": "2026-08-08T08:46:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "jackiscool123123121/rome": {
+    "fetchedAt": "2026-12-03T12:28:23.521Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T16:11:01Z",
+    "createdAt": "2026-08-31T13:19:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sp1.jackiscool.com",
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-09-02T18:13:02Z"
+    }
+  },
+  "pizboese/t1-backup-file-format": {
+    "fetchedAt": "2026-12-03T12:28:24.180Z",
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-11-08T20:48:19Z",
+    "createdAt": "2026-08-11T16:54:22Z",
+    "archived": false,
+    "topics": [
+      "claude-code",
+      "file-format",
+      "midi",
+      "music",
+      "reverse-engineering",
+      "sequencer",
+      "torso-electronics",
+      "torso-t1"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "thade/reface-dx-firmware": {
+    "fetchedAt": "2026-12-03T12:28:24.821Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-10-20T07:42:28Z",
+    "createdAt": "2026-10-20T03:25:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://thade.github.io/reface-dx-firmware/",
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-10-20T05:25:28Z"
+    }
+  },
+  "christofmuc/knobkraft-orm": {
+    "fetchedAt": "2026-12-03T12:28:25.333Z",
+    "stars": 297,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-17T22:27:22Z",
+    "createdAt": "2020-02-02T22:47:41Z",
+    "archived": false,
+    "topics": [
+      "juce",
+      "juce-application",
+      "librarian",
+      "midi",
+      "synthesizer",
+      "synthesizer-presets",
+      "sysex"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "2.10.2",
+      "date": "2026-09-15T08:31:38Z"
+    }
+  },
+  "copych/rdx-reface-dx-emu": {
+    "fetchedAt": "2026-12-03T12:28:25.857Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-09-21T16:15:00Z",
+    "createdAt": "2025-12-17T10:43:14Z",
+    "archived": false,
+    "topics": [
+      "arduino",
+      "esp32",
+      "esp32-s3",
+      "midi",
+      "reface",
+      "synthesizer",
+      "yamaha"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "thade/zoom-l6-firmware": {
+    "fetchedAt": "2026-12-03T12:28:26.420Z",
+    "stars": 17,
+    "license": null,
+    "pushedAt": "2026-12-03T09:15:26Z",
+    "createdAt": "2026-10-04T08:16:06Z",
+    "archived": false,
+    "topics": [
+      "audio-mixer",
+      "custom-firmware",
+      "firmware",
+      "imxrt",
+      "livetrak",
+      "overdub",
+      "web-midi",
+      "zoom",
+      "zoom-l6"
+    ],
+    "homepage": "https://thade.github.io/zoom-l6-firmware/",
+    "release": {
+      "tag": "v0.3.1",
+      "date": "2026-11-14T23:11:08Z"
+    }
+  },
+  "derekstavis/zoom-l6-hacks": {
+    "fetchedAt": "2026-12-03T12:28:26.834Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T02:52:47Z",
+    "createdAt": "2026-10-02T00:42:17Z",
+    "archived": false,
+    "topics": [
+      "firmware-modding",
+      "zooml6max"
+    ],
+    "homepage": "http://l6-patches.stavis.me/",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-11T00:17:04Z"
+    }
+  },
+  "thammer/stomphacks": {
+    "fetchedAt": "2026-12-03T12:28:27.374Z",
+    "stars": 31,
+    "license": "MIT",
+    "pushedAt": "2026-11-07T18:58:56Z",
+    "createdAt": "2026-07-14T15:49:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "themanro/zoommultistompzdl": {
+    "fetchedAt": "2026-12-03T12:28:28.075Z",
+    "stars": 153,
+    "license": null,
+    "pushedAt": "2026-12-02T16:40:55Z",
+    "createdAt": "2026-06-16T13:58:19Z",
+    "archived": false,
+    "topics": [
+      "audio-effects",
+      "dsp",
+      "guitar-pedal",
+      "ms-70cdr",
+      "multistomp",
+      "reverse-engineering",
+      "zdl",
+      "zoom"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "matujuice/zoom-ms-midistomp": {
+    "fetchedAt": "2026-12-03T12:28:28.613Z",
+    "stars": 58,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T10:21:55Z",
+    "createdAt": "2026-10-07T20:50:08Z",
+    "archived": false,
+    "topics": [
+      "c6000",
+      "custom-firmware",
+      "dsp",
+      "effects-pedal",
+      "firmware-mod",
+      "guitar-pedal",
+      "looper",
+      "midi",
+      "midi-clock",
+      "ms-50g",
+      "ms-60b",
+      "ms-70cdr",
+      "multistomp",
+      "reverse-engineering",
+      "zoom"
+    ],
+    "homepage": "https://github.com/matujuice/zoom-ms-midistomp/blob/main/docs/user-guide.md",
+    "release": {
+      "tag": "v2.0.4.2",
+      "date": "2026-11-25T10:50:17Z"
+    }
+  },
+  "matujuice/zoom-ms-zdl-effects-pack": {
+    "fetchedAt": "2026-12-03T12:28:29.092Z",
+    "stars": 33,
+    "license": null,
+    "pushedAt": "2026-11-30T14:54:23Z",
+    "createdAt": "2026-10-01T19:32:10Z",
+    "archived": false,
+    "topics": [
+      "c6000",
+      "drum-machine",
+      "dsp",
+      "synth",
+      "zdl",
+      "zoom-multistomp"
+    ],
+    "homepage": null,
+    "release": {
+      "tag": "v2.0.4.1",
+      "date": "2026-11-23T21:19:38Z"
+    }
+  },
+  "j3threejay/blackbox-mod": {
+    "fetchedAt": "2026-12-03T12:28:29.650Z",
+    "stars": 43,
+    "license": null,
+    "pushedAt": "2026-10-30T23:41:45Z",
+    "createdAt": "2026-10-03T18:46:55Z",
+    "archived": false,
+    "topics": [
+      "blackbox",
+      "firmware-mod",
+      "sampler"
+    ],
+    "homepage": "https://justinjoe.com/blackbox-mod",
+    "release": null
+  },
+  "pocketrave/blackbox": {
+    "fetchedAt": "2026-12-03T12:28:30.311Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-10-14T09:47:03Z",
+    "createdAt": "2026-10-05T19:40:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
+  },
+  "lexnels/bluelex-bluebox-euro": {
+    "fetchedAt": "2026-12-03T12:28:30.954Z",
+    "stars": 7,
+    "license": null,
+    "pushedAt": "2026-11-03T19:28:58Z",
+    "createdAt": "2026-10-04T21:58:36Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://lexnels.github.io/bluelex-bluebox-euro/",
+    "release": null
+  },
+  "modularpatcher/bitbox-micro-fw-patch": {
+    "fetchedAt": "2026-12-03T12:28:31.520Z",
+    "stars": 15,
+    "license": null,
+    "pushedAt": "2026-11-22T08:37:56Z",
+    "createdAt": "2026-08-27T10:34:13Z",
+    "archived": false,
+    "topics": [
+      "bitbox-micro",
+      "eurorack",
+      "firmware",
+      "modular",
+      "patcher"
+    ],
+    "homepage": null,
+    "release": null
+  },
+  "vwal/bitbox-mkii-patcher": {
+    "fetchedAt": "2026-12-03T12:28:32.109Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-12-02T21:58:30Z",
+    "createdAt": "2026-10-29T21:31:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://vwal.github.io/bitbox-mkii-patcher/",
+    "release": {
+      "tag": "2.3.4+c12",
+      "date": "2026-11-24T03:09:30Z"
+    }
+  },
+  "preskton/bitboxctl": {
+    "fetchedAt": "2026-12-03T12:28:32.644Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2023-02-23T11:46:40Z",
+    "createdAt": "2022-12-30T19:28:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "release": null
   }
 }

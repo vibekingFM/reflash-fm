@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:42:15.544Z",
+ "generatedAt": "2026-12-03T12:28:32.952Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -2190,9 +2190,9 @@
    "github": {
     "owner": "cyriux",
     "repo": "mpcmaid",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 46,
+    "license": "LGPL-2.1",
+    "pushedAt": "2020-04-24T14:07:38Z",
     "archived": false,
     "release": null
    },
@@ -2212,16 +2212,19 @@
    "device": "mpc1000-and-mpc2500",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "JOJ0",
     "repo": "mpc1k-seq",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2020-01-18T10:23:28Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2",
+     "date": "2020-01-17T07:55:22Z"
+    }
    },
    "image": null
   },
@@ -2241,9 +2244,9 @@
    "github": {
     "owner": "dariuszchynek",
     "repo": "mpc2000_2000xl_mod_pack",
-    "stars": null,
+    "stars": 23,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-20T19:37:35Z",
     "archived": false,
     "release": null
    },
@@ -2265,9 +2268,9 @@
    "github": {
     "owner": "izzyreal",
     "repo": "akaifat",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-20T20:00:14Z",
     "archived": false,
     "release": null
    },
@@ -2289,9 +2292,9 @@
    "github": {
     "owner": "maseology",
     "repo": "pyMPC2000xl",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2022-09-27T13:56:12Z",
     "archived": false,
     "release": null
    },
@@ -2316,9 +2319,9 @@
    "github": {
     "owner": "p3r7",
     "repo": "mpc-2000-floppy-extractor",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2021-04-14T12:43:43Z",
     "archived": false,
     "release": null
    },
@@ -2335,16 +2338,19 @@
    "device": "mpc2000-and-mpc2000xl",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "izzyreal",
     "repo": "vmpc-juce",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 264,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T16:02:06Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.9.21",
+     "date": "2026-11-20T19:55:16Z"
+    }
    },
    "image": {
     "src": "https://izmar.nl/images/vmpc2000xl-full-gui-screenshot.jpg",
@@ -2367,9 +2373,9 @@
    "github": {
     "owner": "dariuszchynek",
     "repo": "mpc2000xl-emulator",
-    "stars": null,
+    "stars": 16,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-18T09:02:55Z",
     "archived": false,
     "release": null
    },
@@ -2389,16 +2395,19 @@
    "device": "mpc3000",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Tuth",
     "repo": "MPC3K-VST",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 18,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-08-04T17:13:30Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2",
+     "date": "2026-08-04T17:13:30Z"
+    }
    },
    "image": null
   },
@@ -2418,9 +2427,9 @@
    "github": {
     "owner": "angellinares",
     "repo": "bstp_firmware_explore",
-    "stars": null,
+    "stars": 9,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-17T04:11:38Z",
     "archived": false,
     "release": null
    },
@@ -2437,16 +2446,19 @@
    "device": "beatstep-and-beatstep-pro",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "konsumer",
     "repo": "beatstep-cli",
-    "stars": null,
+    "stars": 3,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2022-12-09T02:30:17Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.0.1",
+     "date": "2022-12-07T14:03:08Z"
+    }
    },
    "image": null
   },
@@ -2466,9 +2478,9 @@
    "github": {
     "owner": "jamisonx-dev",
     "repo": "beatstep-pro-handler",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 3,
+    "license": "MIT",
+    "pushedAt": "2026-11-05T23:09:54Z",
     "archived": false,
     "release": null
    },
@@ -2490,9 +2502,9 @@
    "github": {
     "owner": "konsumer",
     "repo": "beatstep-analysis",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-01-31T03:20:15Z",
     "archived": false,
     "release": null
    },
@@ -2517,9 +2529,9 @@
    "github": {
     "owner": "rndpatch",
     "repo": "keystep37-research",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-09-20T11:48:08Z",
     "archived": false,
     "release": null
    },
@@ -2541,9 +2553,9 @@
    "github": {
     "owner": "bauerc",
     "repo": "KeyStepProPlus",
-    "stars": null,
+    "stars": 3,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-12T15:39:04Z",
     "archived": false,
     "release": null
    },
@@ -2565,9 +2577,9 @@
    "github": {
     "owner": "jim-bitbot",
     "repo": "keystep37-mod-1-public",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-09-23T21:16:17Z",
     "archived": false,
     "release": null
    },
@@ -2584,15 +2596,15 @@
    "device": "microbrute-and-minibrute",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Archived",
    "paid": false,
    "github": {
     "owner": "dagargo",
     "repo": "microdude",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
-    "archived": false,
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2025-09-07T08:01:02Z",
+    "archived": true,
     "release": null
    },
    "image": {
@@ -2616,9 +2628,9 @@
    "github": {
     "owner": "mebitek",
     "repo": "midi2mbseq",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 4,
+    "license": "Apache-2.0",
+    "pushedAt": "2018-02-17T10:26:13Z",
     "archived": false,
     "release": null
    },
@@ -2640,9 +2652,9 @@
    "github": {
     "owner": "doriamxyz",
     "repo": "FreakSwap",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 7,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-21T19:22:55Z",
     "archived": false,
     "release": null
    },
@@ -2679,9 +2691,9 @@
    "github": {
     "owner": "ThisFreakDoesntExist",
     "repo": "ThisFirmwareDoesNotExist",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 21,
+    "license": "MIT",
+    "pushedAt": "2026-10-29T13:48:50Z",
     "archived": false,
     "release": null
    },
@@ -2703,9 +2715,9 @@
    "github": {
     "owner": "kmorrill",
     "repo": "freakout",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-08-02T15:27:54Z",
     "archived": false,
     "release": null
    },
@@ -2722,16 +2734,19 @@
    "device": "microfreak-and-minifreak",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "GiovanniBitbyBit",
     "repo": "managefreak",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 47,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-07T15:25:38Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2.3",
+     "date": "2026-10-07T15:30:21Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/GiovanniBitbyBit/managefreak/HEAD/screenshots/presets.png",
@@ -2754,9 +2769,9 @@
    "github": {
     "owner": "mtizim",
     "repo": "minifreak_sample_conv",
-    "stars": null,
+    "stars": 13,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-06-11T11:19:45Z",
     "archived": false,
     "release": null
    },
@@ -2773,15 +2788,15 @@
    "device": "microfreak-and-minifreak",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Archived",
    "paid": false,
    "github": {
     "owner": "francoisgeorgy",
     "repo": "microfreak-reverse",
-    "stars": null,
+    "stars": 7,
     "license": null,
-    "pushedAt": null,
-    "archived": false,
+    "pushedAt": "2023-01-04T09:17:07Z",
+    "archived": true,
     "release": null
    },
    "image": null
@@ -2797,16 +2812,19 @@
    "device": "various-behringer-devices",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "mrf-r",
     "repo": "Neutron",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-06-23T14:14:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "r15f",
+     "date": "2026-06-23T13:52:20Z"
+    }
    },
    "image": null
   },
@@ -2826,9 +2844,9 @@
    "github": {
     "owner": "tracelistener",
     "repo": "rd6-scatter",
-    "stars": null,
+    "stars": 14,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-23T15:51:45Z",
     "archived": false,
     "release": null
    },
@@ -2850,9 +2868,9 @@
    "github": {
     "owner": "masc4ii",
     "repo": "ConfiguratorModelD",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2018-08-17T20:18:37Z",
     "archived": false,
     "release": null
    },
@@ -2877,9 +2895,9 @@
    "github": {
     "owner": "DominoTree",
     "repo": "MoSKito",
-    "stars": null,
+    "stars": 3,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2021-04-24T22:09:36Z",
     "archived": false,
     "release": null
    },
@@ -2901,9 +2919,9 @@
    "github": {
     "owner": "FreeMark",
     "repo": "eyesy-stereopsis",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-20T00:24:36Z",
     "archived": false,
     "release": null
    },
@@ -2920,16 +2938,19 @@
    "device": "various-dirtywave-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "laamaa",
     "repo": "m8c",
-    "stars": null,
+    "stars": 625,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-12T17:47:46Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.2.3",
+     "date": "2026-01-14T11:36:09Z"
+    }
    },
    "image": null
   },
@@ -2944,16 +2965,19 @@
    "device": "various-dirtywave-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "asynkayo",
     "repo": "rm8",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 62,
+    "license": "MIT",
+    "pushedAt": "2023-05-24T20:10:15Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.5.3",
+     "date": "2022-01-09T09:20:44Z"
+    }
    },
    "image": null
   },
@@ -2973,9 +2997,9 @@
    "github": {
     "owner": "RowdyVoyeur",
     "repo": "m8c-rpi4",
-    "stars": null,
+    "stars": 195,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-06-12T23:13:35Z",
     "archived": false,
     "release": null
    },
@@ -2995,16 +3019,19 @@
    "device": "various-dirtywave-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "adwuard",
     "repo": "TrackerKB",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 131,
+    "license": "MIT",
+    "pushedAt": "2025-01-03T12:51:47Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "1.1.0_HW_REV-C",
+     "date": "2024-07-10T05:03:09Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/adwuard/TrackerKB/HEAD/image/pcb-thumbnails/pcb-front-view-revc.jpg",
@@ -3027,9 +3054,9 @@
    "github": {
     "owner": "whitlockjc",
     "repo": "m8-js",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 54,
+    "license": "Apache-2.0",
+    "pushedAt": "2023-03-23T21:28:33Z",
     "archived": false,
     "release": null
    },
@@ -3046,16 +3073,19 @@
    "device": "various-dirtywave-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "karimkfoure",
     "repo": "m8emu",
-    "stars": null,
+    "stars": 19,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-23T15:23:18Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.0",
+     "date": "2026-10-29T08:31:36Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/karimkfoure/m8emu/HEAD/assets/m8emu.png",
@@ -3073,16 +3103,19 @@
    "device": "various-elektron-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "elekloader",
     "repo": "elekloader",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 142,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-03T01:14:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.11.0",
+     "date": "2026-11-18T01:34:34Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/elekloader/elekloader/HEAD/docs/img/dn-modmenu-grid.png",
@@ -3120,9 +3153,9 @@
    "github": {
     "owner": "repeat98",
     "repo": "modwerk",
-    "stars": null,
+    "stars": 73,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-03T10:11:20Z",
     "archived": false,
     "release": null
    },
@@ -3144,9 +3177,9 @@
    "github": {
     "owner": "mischa85",
     "repo": "elektron-firmware-tool",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 144,
+    "license": "MIT",
+    "pushedAt": "2026-09-08T19:49:36Z",
     "archived": false,
     "release": null
    },
@@ -3163,16 +3196,19 @@
    "device": "various-elektron-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "dagargo",
     "repo": "elektroid",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 446,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T06:14:32Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "3.4",
+     "date": "2026-08-22T07:27:45Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dagargo/elektroid/HEAD/docs/images/screenshot.png",
@@ -3190,16 +3226,19 @@
    "device": "various-elektron-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "dagargo",
     "repo": "overwitch",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 246,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T06:40:26Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.2",
+     "date": "2025-12-21T11:17:26Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dagargo/overwitch/HEAD/docs/images/screenshot.png",
@@ -3217,16 +3256,19 @@
    "device": "various-elektron-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "roblg",
     "repo": "ghidra-dsp56300",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 3,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-10-08T13:41:36Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.0.7",
+     "date": "2026-10-08T13:42:39Z"
+    }
    },
    "image": null
   },
@@ -3246,9 +3288,9 @@
    "github": {
     "owner": "gdeo607",
     "repo": "rytm1_mods",
-    "stars": null,
+    "stars": 15,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-28T14:04:18Z",
     "archived": false,
     "release": null
    },
@@ -3273,9 +3315,9 @@
    "github": {
     "owner": "bandersong",
     "repo": "chopshop",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T13:29:43Z",
     "archived": false,
     "release": null
    },
@@ -3300,9 +3342,9 @@
    "github": {
     "owner": "trigcondition",
     "repo": "sidecar-expander",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 14,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-03T07:33:41Z",
     "archived": false,
     "release": null
    },
@@ -3324,9 +3366,9 @@
    "github": {
     "owner": "ConnorWay32",
     "repo": "rytm-mods-src",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-29T15:22:16Z",
     "archived": false,
     "release": null
    },
@@ -3348,9 +3390,9 @@
    "github": {
     "owner": "stampman3000-jpg",
     "repo": "rytm-builder",
-    "stars": null,
+    "stars": 2,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-28T08:41:53Z",
     "archived": false,
     "release": null
    },
@@ -3372,9 +3414,9 @@
    "github": {
     "owner": "bsp2",
     "repo": "libanalogrytm",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 72,
+    "license": "MIT",
+    "pushedAt": "2023-12-21T13:43:48Z",
     "archived": false,
     "release": null
    },
@@ -3396,9 +3438,9 @@
    "github": {
     "owner": "ethernet8023",
     "repo": "rytm-fw-re",
-    "stars": null,
+    "stars": 9,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-13T19:03:52Z",
     "archived": false,
     "release": null
    },
@@ -3420,9 +3462,9 @@
    "github": {
     "owner": "genosdk",
     "repo": "analog-rytm-mkii-research",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-25T08:48:11Z",
     "archived": false,
     "release": null
    },
@@ -3444,9 +3486,9 @@
    "github": {
     "owner": "gdeo607",
     "repo": "digi1_mods",
-    "stars": null,
+    "stars": 36,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-21T08:26:10Z",
     "archived": false,
     "release": null
    },
@@ -3466,16 +3508,19 @@
    "device": "digitakt",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "soejrd",
     "repo": "digisophie",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 69,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T16:08:25Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2.0",
+     "date": "2026-10-26T16:08:36Z"
+    }
    },
    "image": null
   },
@@ -3490,16 +3535,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Alez22",
     "repo": "digistring",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-10-29T09:02:39Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.8.0",
+     "date": "2026-10-05T22:15:32Z"
+    }
    },
    "image": null
   },
@@ -3514,16 +3562,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "mtalikka",
     "repo": "DT-FM",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-19T17:41:17Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2.1",
+     "date": "2026-10-09T21:17:00Z"
+    }
    },
    "image": {
     "src": "https://github.com/user-attachments/assets/3540c645-bca7-42d3-bc2d-7a29128d30d7",
@@ -3546,9 +3597,9 @@
    "github": {
     "owner": "lucykowal",
     "repo": "digigrain",
-    "stars": null,
+    "stars": 6,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-04T07:33:13Z",
     "archived": false,
     "release": null
    },
@@ -3565,16 +3616,19 @@
    "device": "digitakt",
    "category": "Sampler",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "irpina",
     "repo": "digislicer",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 50,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-20T01:38:07Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.5",
+     "date": "2026-10-20T01:38:07Z"
+    }
    },
    "image": null
   },
@@ -3589,16 +3643,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "irpina",
     "repo": "digineighbor",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 11,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-09T03:31:13Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.6",
+     "date": "2026-10-02T00:45:19Z"
+    }
    },
    "image": null
   },
@@ -3613,16 +3670,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiFilter",
-    "stars": null,
+    "stars": 24,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-24T11:44:37Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3",
+     "date": "2026-10-24T11:44:47Z"
+    }
    },
    "image": null
   },
@@ -3642,9 +3702,9 @@
    "github": {
     "owner": "Alez22",
     "repo": "digirta",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-04T11:33:20Z",
     "archived": false,
     "release": null
    },
@@ -3661,16 +3721,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "irpina",
     "repo": "digihealth",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 10,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-07T20:23:24Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1.1",
+     "date": "2026-10-14T14:21:23Z"
+    }
    },
    "image": null
   },
@@ -3685,16 +3748,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiCandy",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-08T00:29:47Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0",
+     "date": "2026-09-30T14:28:54Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/DigiAlchemydsp/DigiSplash/main/releases/screenshots/aba-bootanim.gif",
@@ -3712,16 +3778,19 @@
    "device": "digitakt",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiSplash",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-07T22:23:14Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2",
+     "date": "2026-11-07T22:23:14Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/DigiAlchemydsp/DigiSplash/HEAD/releases/screenshots/aba-bootanim.gif",
@@ -3744,9 +3813,9 @@
    "github": {
     "owner": "jakobbak",
     "repo": "screendump",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 16,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T20:20:53Z",
     "archived": false,
     "release": null
    },
@@ -3763,16 +3832,19 @@
    "device": "digitakt",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "irpina",
     "repo": "digiemu",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 94,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-06T05:10:21Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.1",
+     "date": "2026-10-09T15:30:17Z"
+    }
    },
    "image": null
   },
@@ -3792,9 +3864,9 @@
    "github": {
     "owner": "karigardarsson",
     "repo": "digitakt-ii-research",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 29,
+    "license": "MIT",
+    "pushedAt": "2026-11-25T02:31:41Z",
     "archived": false,
     "release": null
    },
@@ -3819,9 +3891,9 @@
    "github": {
     "owner": "lalzart",
     "repo": "dt2-machine-lab",
-    "stars": null,
+    "stars": 4,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-13T09:45:51Z",
     "archived": false,
     "release": null
    },
@@ -3838,16 +3910,19 @@
    "device": "digitakt-ii",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "toonst",
     "repo": "digitakt2-perform",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-04T22:47:18Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0",
+     "date": "2026-10-04T22:47:18Z"
+    }
    },
    "image": null
   },
@@ -3867,9 +3942,9 @@
    "github": {
     "owner": "Fadedlimes",
     "repo": "digisplash-ii",
-    "stars": null,
+    "stars": 0,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-05T22:00:50Z",
     "archived": false,
     "release": null
    },
@@ -3894,9 +3969,9 @@
    "github": {
     "owner": "zooloo303",
     "repo": "digi-roll",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-25T15:30:10Z",
     "archived": false,
     "release": null
    },
@@ -3918,9 +3993,9 @@
    "github": {
     "owner": "m-dwyer",
     "repo": "digikit",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 62,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-03T11:52:57Z",
     "archived": false,
     "release": null
    },
@@ -3945,9 +4020,9 @@
    "github": {
     "owner": "lalzart",
     "repo": "digitakt-ii-firmware-research-public",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 16,
+    "license": "CC0-1.0",
+    "pushedAt": "2026-09-15T12:46:32Z",
     "archived": false,
     "release": null
    },
@@ -3964,16 +4039,19 @@
    "device": "digitone",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "irpina",
     "repo": "digitables",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-07T22:39:30Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3",
+     "date": "2026-10-04T19:54:12Z"
+    }
    },
    "image": null
   },
@@ -3988,16 +4066,19 @@
    "device": "digitone",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "Tone-FX",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-14T11:02:32Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v4.3b",
+     "date": "2026-11-13T15:35:25Z"
+    }
    },
    "image": null
   },
@@ -4017,9 +4098,9 @@
    "github": {
     "owner": "irpina",
     "repo": "digicosm",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-18T18:42:22Z",
     "archived": false,
     "release": null
    },
@@ -4044,9 +4125,9 @@
    "github": {
     "owner": "irpina",
     "repo": "digichroma",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 4,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-18T18:42:25Z",
     "archived": false,
     "release": null
    },
@@ -4066,16 +4147,19 @@
    "device": "digitone-ii",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "complex-ping",
     "repo": "overtone",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 47,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-26T20:01:34Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.15",
+     "date": "2026-11-26T20:01:47Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/loop-1.png",
@@ -4098,9 +4182,9 @@
    "github": {
     "owner": "angellinares",
     "repo": "dn2_firmware_explore",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 28,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T20:34:49Z",
     "archived": false,
     "release": null
    },
@@ -4117,16 +4201,19 @@
    "device": "digitone-ii",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "naturarum",
     "repo": "dn2-cfw",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-21T10:01:56Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.3.0",
+     "date": "2026-11-04T19:07:05Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png",
@@ -4149,9 +4236,9 @@
    "github": {
     "owner": "emuyia",
     "repo": "ems-machinedrum-firmware",
-    "stars": null,
+    "stars": 38,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-12T01:29:37Z",
     "archived": false,
     "release": null
    },
@@ -4168,16 +4255,19 @@
    "device": "machinedrum",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jmamma",
     "repo": "MCL",
-    "stars": null,
+    "stars": 96,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-26T14:23:10Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "5.10",
+     "date": "2026-11-26T13:23:23Z"
+    }
    },
    "image": null
   },
@@ -4197,9 +4287,9 @@
    "github": {
     "owner": "etcetc000",
     "repo": "kitbasher",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T06:47:39Z",
     "archived": false,
     "release": null
    },
@@ -4221,9 +4311,9 @@
    "github": {
     "owner": "jmamma",
     "repo": "MDS",
-    "stars": null,
+    "stars": 7,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-05T13:06:46Z",
     "archived": false,
     "release": null
    },
@@ -4245,9 +4335,9 @@
    "github": {
     "owner": "murdenihcam",
     "repo": "murdenihcam-usr-machines",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T18:33:20Z",
     "archived": false,
     "release": null
    },
@@ -4272,9 +4362,9 @@
    "github": {
     "owner": "joelanders",
     "repo": "gearmulator-md-mm",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 542,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T00:16:52Z",
     "archived": false,
     "release": null
    },
@@ -4299,9 +4389,9 @@
    "github": {
     "owner": "janne808",
     "repo": "machinedrum-kit",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T07:49:33Z",
     "archived": false,
     "release": null
    },
@@ -4323,9 +4413,9 @@
    "github": {
     "owner": "18nelli18",
     "repo": "Modded-Cycles",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 142,
+    "license": "MIT",
+    "pushedAt": "2026-10-28T21:13:38Z",
     "archived": false,
     "release": null
    },
@@ -4345,16 +4435,19 @@
    "device": "model-cycles",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "AveyCole",
     "repo": "Modded-Cycles",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-12-02T05:10:56Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "wavetable-pack",
+     "date": "2026-10-24T21:16:16Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/AveyCole/Modded-Cycles/HEAD/docs/images/readme/device.png",
@@ -4372,16 +4465,19 @@
    "device": "model-cycles",
    "category": "Sampler",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "TinyGregAudio",
     "repo": "Model-TG",
-    "stars": null,
+    "stars": 153,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-02T11:27:49Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2026-10-01T16:19:48Z"
+    }
    },
    "image": null
   },
@@ -4401,9 +4497,9 @@
    "github": {
     "owner": "drumkilla",
     "repo": "elektron-model-tweaks",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 32,
+    "license": "MIT",
+    "pushedAt": "2026-10-15T17:11:15Z",
     "archived": false,
     "release": null
    },
@@ -4425,9 +4521,9 @@
    "github": {
     "owner": "scottmetoyer",
     "repo": "ms-multi-output",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 23,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T21:22:04Z",
     "archived": false,
     "release": null
    },
@@ -4449,9 +4545,9 @@
    "github": {
     "owner": "DMDaudio",
     "repo": "plaits-on-models",
-    "stars": null,
+    "stars": 5,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-08T19:30:53Z",
     "archived": false,
     "release": null
    },
@@ -4468,16 +4564,19 @@
    "device": "monomachine",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "emuyia",
     "repo": "ems-monomachine-firmware",
-    "stars": null,
+    "stars": 71,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-09T09:50:11Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "26910-release",
+     "date": "2026-09-10T20:07:29Z"
+    }
    },
    "image": null
   },
@@ -4492,16 +4591,19 @@
    "device": "monomachine",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "shnolk",
     "repo": "monomodule",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 182,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-10-10T15:32:10Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "release",
+     "date": "2026-09-24T08:29:25Z"
+    }
    },
    "image": null
   },
@@ -4516,16 +4618,19 @@
    "device": "octatrack",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "sambanks",
     "repo": "octabam",
-    "stars": null,
+    "stars": 317,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-03T10:14:17Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.6.3",
+     "date": "2026-12-02T07:46:33Z"
+    }
    },
    "image": null
   },
@@ -4545,9 +4650,9 @@
    "github": {
     "owner": "timhastie",
     "repo": "octa-panel",
-    "stars": null,
+    "stars": 7,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-13T15:27:38Z",
     "archived": false,
     "release": null
    },
@@ -4569,9 +4674,9 @@
    "github": {
     "owner": "timhastie",
     "repo": "octatrick",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-14T19:45:29Z",
     "archived": false,
     "release": null
    },
@@ -4596,9 +4701,9 @@
    "github": {
     "owner": "LyingDalai",
     "repo": "ems-octakit",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-05T21:44:17Z",
     "archived": false,
     "release": null
    },
@@ -4620,9 +4725,9 @@
    "github": {
     "owner": "Zac-Kyoti",
     "repo": "octatrack-kyoti-fw",
-    "stars": null,
+    "stars": 20,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-03T04:04:53Z",
     "archived": false,
     "release": null
    },
@@ -4644,9 +4749,9 @@
    "github": {
     "owner": "bkkbrls-del",
     "repo": "midisc",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-15T14:47:08Z",
     "archived": false,
     "release": null
    },
@@ -4668,9 +4773,9 @@
    "github": {
     "owner": "bkkbrls-del",
     "repo": "midisc-patcher",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-17T17:54:15Z",
     "archived": false,
     "release": null
    },
@@ -4692,9 +4797,9 @@
    "github": {
     "owner": "devilfish707",
     "repo": "Octaplay",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-10-08T13:19:00Z",
     "archived": false,
     "release": null
    },
@@ -4716,9 +4821,9 @@
    "github": {
     "owner": "theremoteviewer",
     "repo": "octa-passos",
-    "stars": null,
+    "stars": 0,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-09T17:26:34Z",
     "archived": false,
     "release": null
    },
@@ -4735,16 +4840,19 @@
    "device": "octatrack",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "davidferlay",
     "repo": "octatrack-manager",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 55,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T19:58:11Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.50.0",
+     "date": "2026-11-11T17:50:13Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/davidferlay/octatrack-manager/HEAD/user-guide/static/img/project-discovery.png",
@@ -4767,9 +4875,9 @@
    "github": {
     "owner": "KaiDrange",
     "repo": "OctaChainer",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 91,
+    "license": "Unlicense",
+    "pushedAt": "2026-08-14T11:40:05Z",
     "archived": false,
     "release": null
    },
@@ -4791,9 +4899,9 @@
    "github": {
     "owner": "markandrus",
     "repo": "octemu",
-    "stars": null,
+    "stars": 50,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-26T08:47:41Z",
     "archived": false,
     "release": null
    },
@@ -4818,9 +4926,9 @@
    "github": {
     "owner": "mxldyn",
     "repo": "octamax",
-    "stars": null,
+    "stars": 81,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-11T16:21:18Z",
     "archived": false,
     "release": null
    },
@@ -4845,9 +4953,9 @@
    "github": {
     "owner": "Angelo-politek",
     "repo": "Synthack-OS",
-    "stars": null,
+    "stars": 34,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-13T17:05:01Z",
     "archived": false,
     "release": null
    },
@@ -4869,9 +4977,9 @@
    "github": {
     "owner": "karigardarsson",
     "repo": "Synthack-OS",
-    "stars": null,
+    "stars": 34,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-20T04:02:26Z",
     "archived": false,
     "release": null
    },
@@ -4908,9 +5016,9 @@
    "github": {
     "owner": "Bezronczek",
     "repo": "syntakt-firmware-workbench",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-10-19T23:02:46Z",
     "archived": false,
     "release": null
    },
@@ -4932,9 +5040,9 @@
    "github": {
     "owner": "sinedied",
     "repo": "sympakt",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 47,
+    "license": "MIT",
+    "pushedAt": "2026-05-26T14:52:46Z",
     "archived": false,
     "release": null
    },
@@ -4959,9 +5067,9 @@
    "github": {
     "owner": "erica-synths",
     "repo": "lxr-desktop-app",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 143,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T09:43:38Z",
     "archived": false,
     "release": null
    },
@@ -4978,16 +5086,19 @@
    "device": "lxr-02",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "tunefish777",
     "repo": "openelixir-02",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T14:04:49Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.4",
+     "date": "2026-11-15T11:10:54Z"
+    }
    },
    "image": null
   },
@@ -5007,9 +5118,9 @@
    "github": {
     "owner": "thisisbribery",
     "repo": "SealEggs_v1",
-    "stars": null,
+    "stars": 2,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-22T02:58:29Z",
     "archived": false,
     "release": null
    },
@@ -5026,16 +5137,19 @@
    "device": "logue-sdk-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "korginc",
     "repo": "logue-sdk",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1065,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2026-10-20T06:53:52Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.1.0",
+     "date": "2025-08-04T01:25:06Z"
+    }
    },
    "image": null
   },
@@ -5050,16 +5164,19 @@
    "device": "logue-sdk-devices",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "peterall",
     "repo": "eurorack-prologue",
-    "stars": null,
+    "stars": 336,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2020-07-28T01:52:13Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "1.6.1",
+     "date": "2020-07-28T01:52:13Z"
+    }
    },
    "image": null
   },
@@ -5074,16 +5191,19 @@
    "device": "logue-sdk-devices",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "dukesrg",
     "repo": "logue-osc",
-    "stars": null,
+    "stars": 124,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-10-29T22:16:22Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v.1.0",
+     "date": "2022-11-06T16:09:13Z"
+    }
    },
    "image": null
   },
@@ -5098,16 +5218,19 @@
    "device": "logue-sdk-devices",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "leandrob13",
     "repo": "logue-hub",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 12,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-12-23T14:46:38Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "harmonik-v1-1-0",
+     "date": "2023-12-23T14:46:38Z"
+    }
    },
    "image": null
   },
@@ -5127,9 +5250,9 @@
    "github": {
     "owner": "bvontob",
     "repo": "key4",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 6,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-05-01T19:58:12Z",
     "archived": false,
     "release": null
    },
@@ -5151,9 +5274,9 @@
    "github": {
     "owner": "fractalysis",
     "repo": "nts3-rs",
-    "stars": null,
+    "stars": 2,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-03T05:09:45Z",
     "archived": false,
     "release": null
    },
@@ -5175,9 +5298,9 @@
    "github": {
     "owner": "joelanders",
     "repo": "profligacy",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 148,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T11:10:53Z",
     "archived": false,
     "release": null
    },
@@ -5202,9 +5325,9 @@
    "github": {
     "owner": "aleph-void",
     "repo": "Korg-SQ-64-Emulator",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 9,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-02T22:15:51Z",
     "archived": false,
     "release": null
    },
@@ -5226,9 +5349,9 @@
    "github": {
     "owner": "hj-oja",
     "repo": "vdcf",
-    "stars": null,
+    "stars": 120,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-03T07:43:20Z",
     "archived": false,
     "release": null
    },
@@ -5280,9 +5403,9 @@
    "github": {
     "owner": "pauloricca",
     "repo": "beatroots",
-    "stars": null,
+    "stars": 4,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-17T11:19:34Z",
     "archived": false,
     "release": null
    },
@@ -5304,9 +5427,9 @@
    "github": {
     "owner": "korginc",
     "repo": "volcasample",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 379,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2023-10-13T21:47:22Z",
     "archived": false,
     "release": null
    },
@@ -5323,16 +5446,19 @@
    "device": "volca",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "pajen",
     "repo": "volcafmpatchdecoder",
-    "stars": null,
+    "stars": 29,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2022-12-28T12:04:40Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1",
+     "date": "2022-12-28T12:04:40Z"
+    }
    },
    "image": null
   },
@@ -5352,9 +5478,9 @@
    "github": {
     "owner": "rolodato",
     "repo": "volca-keys-editor",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2017-03-13T19:52:16Z",
     "archived": false,
     "release": null
    },
@@ -5371,16 +5497,19 @@
    "device": "various-m-vave-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jvitkauskas",
     "repo": "m-flasher",
-    "stars": null,
+    "stars": 302,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-01T00:54:53Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.12.1",
+     "date": "2026-11-15T13:24:57Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/jvitkauskas/m-flasher/HEAD/docs/screenshot.jpg",
@@ -5428,16 +5557,19 @@
    "device": "fm-1",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "m-vave",
     "repo": "fm1_open",
-    "stars": null,
+    "stars": 427,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-21T03:14:01Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "V14",
+     "date": "2026-10-19T10:49:51Z"
+    }
    },
    "image": null,
    "screens": [],
@@ -5469,16 +5601,19 @@
    "device": "fm-1",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "hugelton",
     "repo": "Felucca",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 811,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T13:36:52Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.8.4",
+     "date": "2026-11-27T13:36:46Z"
+    }
    },
    "image": null,
    "screens": [],
@@ -5508,9 +5643,9 @@
    "github": {
     "owner": "juanjiant-bit",
     "repo": "JIANT",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 291,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T22:09:42Z",
     "archived": false,
     "release": null
    },
@@ -5532,16 +5667,19 @@
    "device": "fm-1",
    "category": "Groovebox",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "isod89",
     "repo": "sloop-fm1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 949,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T02:36:41Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.8.5",
+     "date": "2026-11-04T02:36:41Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/isod89/sloop-fm1/main/assets/screens/live-grid.png",
@@ -5575,16 +5713,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "TexasRADIO",
     "repo": "bb1-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T14:05:22Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.3-hub.1",
+     "date": "2026-11-19T14:05:57Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/bb1-firmware/main/docs/media/bb1-studio-240.png",
@@ -5675,16 +5816,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-x0x",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 272,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:35:43Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3.1",
+     "date": "2026-11-29T16:31:49Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-x0x/main/docs/img/screen-home.png",
@@ -5720,16 +5864,19 @@
    "device": "fm-1",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-fomni",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 88,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:35:49Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.5.1",
+     "date": "2026-11-29T16:30:29Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-fomni/main/docs/img/screen-chord.png",
@@ -5763,16 +5910,19 @@
    "device": "fm-1",
    "category": "Generative",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-amb",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 160,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T16:43:26Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3.3",
+     "date": "2026-11-29T16:31:33Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-amb/main/docs/img/screen-bass.png",
@@ -5808,16 +5958,19 @@
    "device": "fm-1",
    "category": "Groovebox",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "dspaudio",
     "repo": "orbit",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 44,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T11:39:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2026-11-03T15:48:47Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dspaudio/orbit/main/docs/orbit-demo-0.3.png",
@@ -5851,16 +6004,19 @@
    "device": "fm-1",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "zednaked",
     "repo": "jangada",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 41,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-01T15:10:17Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.1",
+     "date": "2026-10-16T13:17:09Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/zednaked/jangada/main/docs/about-1.0.png",
@@ -5896,16 +6052,19 @@
    "device": "fm-1",
    "category": "Sequencer",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "adamcharleswilsonmusic-code",
     "repo": "Fart-Machine-One",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 26,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T01:10:39Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "V1.1.0",
+     "date": "2026-10-23T01:06:57Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/adamcharleswilsonmusic-code/Fart-Machine-One/main/docs/images/screen-playing.png",
@@ -5941,16 +6100,19 @@
    "device": "fm-1",
    "category": "Generative",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "okumurari2",
     "repo": "maku",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 25,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T05:08:37Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "maku-v1.0",
+     "date": "2026-10-16T06:04:51Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/okumurari2/maku/HEAD/docs/screenshot-pulse.png",
@@ -5978,16 +6140,19 @@
    "device": "fm-1",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "joshbartlettband-web",
     "repo": "felucca-rainbow",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 31,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T06:22:03Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "rainbow-6",
+     "date": "2026-12-03T05:59:09Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/joshbartlettband-web/felucca-rainbow/main/landing/screen-1.png",
@@ -6023,16 +6188,19 @@
    "device": "fm-1",
    "category": "Generative",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jasonpersinger",
     "repo": "ghoulbox-fm1-dungeon-synth",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 98,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T19:58:35Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "ghoulbox-v2.4.1",
+     "date": "2026-11-26T04:38:01Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/HEAD/docs/ghoulbox-1.0.png",
@@ -6060,16 +6228,19 @@
    "device": "fm-1",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Quixotic7",
     "repo": "ChoralRootFM1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 115,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T08:54:25Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.46",
+     "date": "2026-11-24T07:37:16Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Quixotic7/ChoralRootFM1/main/web/site/img/screen-idle.png",
@@ -6105,16 +6276,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "profikid",
     "repo": "fm1-break-choppah",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 25,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-12-03T11:40:07Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.6",
+     "date": "2026-11-23T14:41:45Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/docs/img/choppah-banner.png",
@@ -6142,16 +6316,19 @@
    "device": "fm-1",
    "category": "Sequencer",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-polly",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:43:18Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.6.5",
+     "date": "2026-11-29T16:41:26Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home.png",
@@ -6188,9 +6365,9 @@
    "github": {
     "owner": "hericdk",
     "repo": "winampFM",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 12,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T19:25:44Z",
     "archived": false,
     "release": null
    },
@@ -6209,16 +6386,19 @@
    "device": "fm-1",
    "category": "Generative",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "kidbee85-beep",
     "repo": "mutable-dreams",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 44,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T09:25:52Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.4",
+     "date": "2026-11-23T19:03:47Z"
+    }
    },
    "image": null,
    "screens": [],
@@ -6243,16 +6423,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "dmajka",
     "repo": "elixir",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 21,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T15:40:01Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.6.1",
+     "date": "2026-12-02T15:42:07Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dmajka/elixir/main/web/pages/home-00.png",
@@ -6288,16 +6471,19 @@
    "device": "fm-1",
    "category": "Sequencer",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "keremimo",
     "repo": "melodee",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 233,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T09:49:50Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.6.1",
+     "date": "2026-11-02T22:18:38Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_cutoff.png",
@@ -6338,11 +6524,14 @@
    "github": {
     "owner": "keremimo",
     "repo": "saadet",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 27,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-27T22:05:25Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1.0",
+     "date": "2026-11-28T08:33:04Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/keremimo/saadet/HEAD/assets/readme/quick-start.png",
@@ -6370,16 +6559,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jakehandy",
     "repo": "h1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 41,
+    "license": "MIT",
+    "pushedAt": "2026-11-27T14:03:10Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.0",
+     "date": "2026-11-27T05:58:46Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/jakehandy/h1/main/docs/img/bard.png",
@@ -6420,9 +6612,9 @@
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-base",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 51,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T16:39:42Z",
     "archived": false,
     "release": null
    },
@@ -6448,16 +6640,19 @@
    "device": "fm-1",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Quixotic7",
     "repo": "RemoteFM1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 62,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T03:56:22Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.0",
+     "date": "2026-11-20T03:53:39Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Quixotic7/RemoteFM1/main/docs/ble-audio-screen.png",
@@ -6484,16 +6679,19 @@
    "device": "fm-1",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "TexasRADIO",
     "repo": "telegram-101-fm1-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-24T20:44:18Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "build-857",
+     "date": "2026-11-23T19:45:25Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/telegram-101-fm1-firmware/HEAD/media/telegram-101-card.png",
@@ -6526,9 +6724,9 @@
    "github": {
     "owner": "czietz",
     "repo": "fm1-firmware-patcher",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 11,
+    "license": "Unlicense",
+    "pushedAt": "2026-10-28T18:17:11Z",
     "archived": false,
     "release": null
    },
@@ -6551,9 +6749,9 @@
    "github": {
     "owner": "aroum",
     "repo": "fm1-custom-fw",
-    "stars": null,
+    "stars": 450,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-01T18:50:25Z",
     "archived": false,
     "release": null
    },
@@ -6576,9 +6774,9 @@
    "github": {
     "owner": "jakehandy",
     "repo": "fm1-browser-simulator",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 3,
+    "license": "MIT",
+    "pushedAt": "2026-11-27T14:02:50Z",
     "archived": false,
     "release": null
    },
@@ -6599,16 +6797,19 @@
    "device": "fm-1",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Quixotic7",
     "repo": "FM1VST",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T07:02:12Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.8.0",
+     "date": "2026-12-03T05:59:45Z"
+    }
    },
    "image": null,
    "screens": []
@@ -6629,9 +6830,9 @@
    "github": {
     "owner": "keremimo",
     "repo": "melodee-fx",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-05T01:14:25Z",
     "archived": false,
     "release": null
    },
@@ -6651,16 +6852,19 @@
    "device": "pocket-amp",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "hugelton",
     "repo": "Pendel",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T16:39:56Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1.0",
+     "date": "2026-11-19T16:39:45Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/hugelton/Pendel/HEAD/docs/screens.png",
@@ -6708,16 +6912,19 @@
    "device": "smk-37",
    "category": "Generative",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "Makkuro37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-17T17:26:05Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.3",
+     "date": "2026-10-17T17:09:45Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-free-play.png",
@@ -6753,16 +6960,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "sloop-fm1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 25,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T21:41:38Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.8.5",
+     "date": "2026-11-13T21:41:38Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/live-grid.png",
@@ -6796,16 +7006,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-x0x",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:29:58Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.2",
+     "date": "2026-10-13T11:27:16Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-x0x/smk37/docs/img/screen-home.png",
@@ -6841,16 +7054,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-fomni",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:01Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.2",
+     "date": "2026-10-13T11:27:20Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-fomni/smk37/docs/img/screen-chord.png",
@@ -6884,16 +7100,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "MAKU37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T19:26:07Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.1",
+     "date": "2026-10-12T11:14:12Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/MAKU37/HEAD/docs/screenshot-pulse.png",
@@ -6921,16 +7140,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "RAINBOW37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T19:26:16Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.2",
+     "date": "2026-10-13T14:38:18Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
@@ -6966,16 +7188,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "Felucca",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:05Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "ghoulbox-smk37-v2.1",
+     "date": "2026-10-13T11:25:49Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/Felucca/ghoulbox-smk37/docs/guide/home.png",
@@ -7010,16 +7235,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "ChoralRootFM1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T23:14:52Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.21",
+     "date": "2026-10-13T16:43:23Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/ChoralRootFM1/smk37/web/site/img/screen-idle.png",
@@ -7055,16 +7283,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "orbit",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T18:30:08Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.7.0",
+     "date": "2026-10-13T16:51:51Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/orbit/smk37/docs/orbit-demo-0.3.png",
@@ -7098,16 +7329,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-amb",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T11:55:08Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v1.1",
+     "date": "2026-10-13T17:05:23Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-amb/smk37/docs/img/screen-bass.png",
@@ -7143,16 +7377,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-polly",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T11:55:15Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.4.1",
+     "date": "2026-10-13T20:29:38Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home.png",
@@ -7184,16 +7421,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "genkigenki",
     "repo": "winampFM",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T21:59:45Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "smk37-v0.1",
+     "date": "2026-10-13T21:59:46Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/winampFM/smk37/media/effects.jpg",
@@ -7229,16 +7469,19 @@
    "device": "smk-37",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T01:57:48Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "mewcoder-v0.2.1",
+     "date": "2026-11-24T01:51:59Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-grid.png",
@@ -7264,16 +7507,19 @@
    "device": "smk-37",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T01:57:48Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "mewcoder-v0.2.1",
+     "date": "2026-11-24T01:51:59Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-grid.png",
@@ -7299,16 +7545,19 @@
    "device": "smk-37",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T01:57:48Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "mewcoder-v0.2.1",
+     "date": "2026-11-24T01:51:59Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-grid.png",
@@ -7334,16 +7583,19 @@
    "device": "smk-37",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "TexasRADIO",
     "repo": "smk37-elite-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T12:27:44Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "build-856",
+     "date": "2026-11-28T12:27:45Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/smk37-elite-firmware/main/media/screen-band.png",
@@ -7380,9 +7632,9 @@
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-to-smk37",
-    "stars": null,
+    "stars": 58,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-17T14:12:49Z",
     "archived": false,
     "release": null
    },
@@ -7408,9 +7660,9 @@
    "github": {
     "owner": "thisisbribery",
     "repo": "stolperbeats-ultra-v1",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-22T08:19:34Z",
     "archived": false,
     "release": null
    },
@@ -7432,9 +7684,9 @@
    "github": {
     "owner": "thisisbribery",
     "repo": "stolperbeats_v2",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-22T11:10:26Z",
     "archived": false,
     "release": null
    },
@@ -7456,9 +7708,9 @@
    "github": {
     "owner": "victorvillena",
     "repo": "all8",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-12T21:41:19Z",
     "archived": false,
     "release": null
    },
@@ -7480,9 +7732,9 @@
    "github": {
     "owner": "brandon-tallent",
     "repo": "subharmonicon-extended-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "MIT",
+    "pushedAt": "2026-10-13T18:52:05Z",
     "archived": false,
     "release": null
    },
@@ -7504,9 +7756,9 @@
    "github": {
     "owner": "pichenettes",
     "repo": "eurorack",
-    "stars": null,
+    "stars": 3388,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-12T06:39:16Z",
     "archived": false,
     "release": null
    },
@@ -7523,16 +7775,19 @@
    "device": "various-mutable-instruments-devices",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "mqtthiqs",
     "repo": "parasites",
-    "stars": null,
+    "stars": 130,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2023-06-26T10:54:03Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "tides-v1.121",
+     "date": "2017-08-09T19:40:14Z"
+    }
    },
    "image": null
   },
@@ -7547,16 +7802,19 @@
    "device": "various-mutable-instruments-devices",
    "category": "Other",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "timchurches",
     "repo": "Mutated-Mutables",
-    "stars": null,
+    "stars": 171,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2022-04-21T21:05:05Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v4.1.1",
+     "date": "2015-04-26T02:22:42Z"
+    }
    },
    "image": null
   },
@@ -7576,9 +7834,9 @@
    "github": {
     "owner": "lylepmills",
     "repo": "eurorack",
-    "stars": null,
+    "stars": 135,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-02T20:21:02Z",
     "archived": false,
     "release": null
    },
@@ -7595,16 +7853,19 @@
    "device": "various-mutable-instruments-devices",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "qiemem",
     "repo": "eurorack",
-    "stars": null,
+    "stars": 117,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-05-30T16:07:07Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3.0",
+     "date": "2024-04-17T03:01:50Z"
+    }
    },
    "image": null
   },
@@ -7619,16 +7880,19 @@
    "device": "circuit",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "tracelistener",
     "repo": "tracelistener-circuit-extended",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-10-10T01:38:33Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.2",
+     "date": "2026-07-27T01:04:53Z"
+    }
    },
    "image": null
   },
@@ -7648,9 +7912,9 @@
    "github": {
     "owner": "Ghillermo",
     "repo": "CIRCUITS-HACKS-RC",
-    "stars": null,
+    "stars": 4,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-22T21:58:30Z",
     "archived": false,
     "release": null
    },
@@ -7672,9 +7936,9 @@
    "github": {
     "owner": "martin-stone",
     "repo": "ctpatch",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2024-02-06T17:11:58Z",
     "archived": false,
     "release": null
    },
@@ -7696,9 +7960,9 @@
    "github": {
     "owner": "userx14",
     "repo": "CircuitTracksReverseEngineering",
-    "stars": null,
+    "stars": 14,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-10-03T10:26:30Z",
     "archived": false,
     "release": null
    },
@@ -7720,9 +7984,9 @@
    "github": {
     "owner": "dvhdr",
     "repo": "launchpad-pro",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 476,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2022-09-21T19:47:17Z",
     "archived": false,
     "release": null
    },
@@ -7744,9 +8008,9 @@
    "github": {
     "owner": "mat1jaczyyy",
     "repo": "lpp-performance-cfw",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 121,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2024-03-04T21:48:38Z",
     "archived": false,
     "release": null
    },
@@ -7768,9 +8032,9 @@
    "github": {
     "owner": "perkowitz",
     "repo": "issho-launchpad-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 6,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2021-06-26T23:16:59Z",
     "archived": false,
     "release": null
    },
@@ -7792,9 +8056,9 @@
    "github": {
     "owner": "mat1jaczyyy",
     "repo": "LP-Firmware-Utility",
-    "stars": null,
+    "stars": 53,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-03-16T17:08:06Z",
     "archived": false,
     "release": null
    },
@@ -7811,16 +8075,19 @@
    "device": "various-polyend-devices",
    "category": "Groovebox",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "polyend",
     "repo": "tracker-ce",
-    "stars": null,
+    "stars": 377,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-02T00:17:34Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2026-11-02T14:10:33Z"
+    }
    },
    "image": null
   },
@@ -7840,9 +8107,9 @@
    "github": {
     "owner": "simoianni",
     "repo": "tracker-ce-mods",
-    "stars": null,
+    "stars": 7,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-13T00:42:07Z",
     "archived": false,
     "release": null
    },
@@ -7859,16 +8126,19 @@
    "device": "various-polyend-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "polyend",
     "repo": "tracker-lib",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 100,
+    "license": "MIT",
+    "pushedAt": "2026-06-25T09:54:33Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.1.2",
+     "date": "2026-06-25T09:55:08Z"
+    }
    },
    "image": {
     "src": "https://img.youtube.com/vi/6vzHuB2HkdE/0.jpg",
@@ -7891,9 +8161,9 @@
    "github": {
     "owner": "jaap3",
     "repo": "pti-tools",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 89,
+    "license": "ISC",
+    "pushedAt": "2025-04-01T06:51:10Z",
     "archived": false,
     "release": null
    },
@@ -7918,9 +8188,9 @@
    "github": {
     "owner": "AlexCharlton",
     "repo": "play-files",
-    "stars": null,
+    "stars": 4,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2023-03-05T03:06:38Z",
     "archived": false,
     "release": null
    },
@@ -7937,16 +8207,19 @@
    "device": "tracker",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "sandlbn",
     "repo": "polyend-tracker-re",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 104,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-11-30T19:19:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.2.9",
+     "date": "2026-11-27T17:13:59Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/sandlbn/polyend-tracker-re/HEAD/screenshots/2.2.1/pattern.png",
@@ -7964,16 +8237,19 @@
    "device": "tracker",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "trak3r-os",
     "repo": "track3r-os",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 33,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T23:39:20Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.4.1",
+     "date": "2026-11-18T23:42:58Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/trak3r-os/track3r-os/HEAD/docs/img/readme/pattern_typical.png",
@@ -7996,11 +8272,14 @@
    "github": {
     "owner": "math0ne",
     "repo": "retrack-tracker",
-    "stars": null,
+    "stars": 37,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-24T20:36:22Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1",
+     "date": "2026-11-09T17:33:56Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/math0ne/retrack-tracker/HEAD/docs/img/manual.png",
@@ -8018,16 +8297,19 @@
    "device": "tracker",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "sbialy",
     "repo": "tracker-ff",
-    "stars": null,
+    "stars": 24,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-03T07:48:58Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "tracker-ff-v1.4.0",
+     "date": "2026-11-18T18:44:14Z"
+    }
    },
    "image": null
   },
@@ -8047,9 +8329,9 @@
    "github": {
     "owner": "trak3r-os",
     "repo": "o3-303",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T20:05:32Z",
     "archived": false,
     "release": null
    },
@@ -8069,16 +8351,19 @@
    "device": "tracker",
    "category": "Game & toy",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "sandlbn",
     "repo": "polyend-tracker-doom",
-    "stars": null,
+    "stars": 3,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-25T06:11:59Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.3",
+     "date": "2026-10-25T06:11:59Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/sandlbn/polyend-tracker-doom/HEAD/screenshots/gameplay.png",
@@ -8101,9 +8386,9 @@
    "github": {
     "owner": "opentracker-fw",
     "repo": "opentracker-synths",
-    "stars": null,
+    "stars": 3,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-25T02:57:31Z",
     "archived": false,
     "release": null
    },
@@ -8125,9 +8410,9 @@
    "github": {
     "owner": "opentracker-fw",
     "repo": "opentracker-fx",
-    "stars": null,
+    "stars": 0,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-29T17:27:41Z",
     "archived": false,
     "release": null
    },
@@ -8149,9 +8434,9 @@
    "github": {
     "owner": "patois",
     "repo": "RETracker",
-    "stars": null,
+    "stars": 144,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2024-06-19T14:54:39Z",
     "archived": false,
     "release": null
    },
@@ -8171,16 +8456,19 @@
    "device": "tracker-plus",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "P-N-E-M",
     "repo": "tracker-ce",
-    "stars": null,
+    "stars": 0,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-26T20:48:55Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "PNEMv2",
+     "date": "2026-11-26T19:45:32Z"
+    }
    },
    "image": null
   },
@@ -8200,9 +8488,9 @@
    "github": {
     "owner": "FatRodzianko",
     "repo": "Modular-Trackular",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 14,
+    "license": "MIT",
+    "pushedAt": "2026-11-02T19:28:33Z",
     "archived": false,
     "release": null
    },
@@ -8239,9 +8527,9 @@
    "github": {
     "owner": "DrKnackeratorStrikesAgain",
     "repo": "Roland-Structured-Storage",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2025-12-13T09:57:23Z",
     "archived": false,
     "release": null
    },
@@ -8263,9 +8551,9 @@
    "github": {
     "owner": "keithadler",
     "repo": "openmk",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-03T16:11:18Z",
     "archived": false,
     "release": null
    },
@@ -8287,9 +8575,9 @@
    "github": {
     "owner": "sa48k",
     "repo": "j6reader",
-    "stars": null,
+    "stars": 0,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2023-03-12T08:30:07Z",
     "archived": false,
     "release": null
    },
@@ -8306,16 +8594,19 @@
    "device": "aira-compact",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "denzlobin",
     "repo": "S1Utility",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 27,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-31T18:17:25Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.2.0",
+     "date": "2026-10-31T18:19:23Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/denzlobin/S1Utility/HEAD/docs/screenshots/Editor.png",
@@ -8338,9 +8629,9 @@
    "github": {
     "owner": "natebosch",
     "repo": "aira_pattern_editor",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 5,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2025-07-10T00:13:54Z",
     "archived": false,
     "release": null
    },
@@ -8362,9 +8653,9 @@
    "github": {
     "owner": "tracelistener",
     "repo": "aira-modular-system-osc",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-01T00:42:10Z",
     "archived": false,
     "release": null
    },
@@ -8389,9 +8680,9 @@
    "github": {
     "owner": "tracelistener",
     "repo": "aira-switcher",
-    "stars": null,
+    "stars": 6,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-01T00:06:36Z",
     "archived": false,
     "release": null
    },
@@ -8413,9 +8704,9 @@
    "github": {
     "owner": "drewbharris",
     "repo": "boutique-control",
-    "stars": null,
+    "stars": 4,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2016-03-15T21:15:42Z",
     "archived": false,
     "release": null
    },
@@ -8437,9 +8728,9 @@
    "github": {
     "owner": "douglas-carmichael",
     "repo": "mc-programmer",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-04-09T09:33:05Z",
     "archived": false,
     "release": null
    },
@@ -8461,9 +8752,9 @@
    "github": {
     "owner": "Locriana",
     "repo": "mctools_sidechain",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-08-16T14:42:20Z",
     "archived": false,
     "release": null
    },
@@ -8485,9 +8776,9 @@
    "github": {
     "owner": "soobrosa",
     "repo": "mc101-firmware-re",
-    "stars": null,
+    "stars": 8,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-08-17T17:52:09Z",
     "archived": false,
     "release": null
    },
@@ -8504,16 +8795,19 @@
    "device": "sp-404-sp-404sx-and-sp-404a",
    "category": "Sampler",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "MatthewCallis",
     "repo": "super-pads",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 114,
+    "license": "MIT",
+    "pushedAt": "2026-11-20T20:32:43Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.1.0",
+     "date": "2026-10-30T17:50:04Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/MatthewCallis/super-pads/master/loading.png",
@@ -8536,9 +8830,9 @@
    "github": {
     "owner": "bobgonzalez",
     "repo": "spEdit404",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "GPL-3.0",
+    "pushedAt": "2021-04-04T22:18:12Z",
     "archived": false,
     "release": null
    },
@@ -8563,9 +8857,9 @@
    "github": {
     "owner": "TylerOderkirk",
     "repo": "ptn2midi",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 14,
+    "license": "BSD-2-Clause",
+    "pushedAt": "2014-07-04T13:44:11Z",
     "archived": false,
     "release": null
    },
@@ -8582,16 +8876,19 @@
    "device": "sp-404mkii",
    "category": "Sequencer",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "klangfeld-labs",
     "repo": "doom-os",
-    "stars": null,
+    "stars": 216,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-13T16:04:16Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.7.4-651C",
+     "date": "2026-11-13T16:04:17Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/klangfeld-labs/doom-os/HEAD/assets/doom-os-512.png",
@@ -8614,9 +8911,9 @@
    "github": {
     "owner": "tracelistener",
     "repo": "doom-os-etc.",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-11-12T23:15:31Z",
     "archived": false,
     "release": null
    },
@@ -8638,9 +8935,9 @@
    "github": {
     "owner": "danielmcc123",
     "repo": "doom-os-midi-conductor",
-    "stars": null,
+    "stars": 12,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-02T18:17:24Z",
     "archived": false,
     "release": null
    },
@@ -8657,16 +8954,19 @@
    "device": "sp-404mkii",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Mudb0y",
     "repo": "tallfree",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-10-06T20:47:38Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2026.10.06",
+     "date": "2026-10-06T20:47:42Z"
+    }
    },
    "image": null
   },
@@ -8681,16 +8981,19 @@
    "device": "sp-404mkii",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "iare-digital",
     "repo": "open404",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-09-09T09:11:43Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.1.1",
+     "date": "2026-09-09T08:55:47Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/iare-digital/open404/HEAD/assets/logo.jpg",
@@ -8713,9 +9016,9 @@
    "github": {
     "owner": "gsterlin",
     "repo": "sp404mk2-tools",
-    "stars": null,
+    "stars": 8,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-08-28T12:25:12Z",
     "archived": false,
     "release": null
    },
@@ -8732,16 +9035,19 @@
    "device": "sp-404mkii",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "TuscanPL",
     "repo": "SparkyMK2",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T12:11:20Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.7.3",
+     "date": "2026-10-04T19:01:27Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TuscanPL/SparkyMK2/HEAD/docs/screenshots/samples.png",
@@ -8759,16 +9065,19 @@
    "device": "sp-404mkii",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "nickpetty",
     "repo": "dm-404",
-    "stars": null,
+    "stars": 16,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-22T03:56:14Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.1.5",
+     "date": "2026-10-22T03:56:35Z"
+    }
    },
    "image": null
   },
@@ -8788,9 +9097,9 @@
    "github": {
     "owner": "compuphonic",
     "repo": "TR-8S-SysEx",
-    "stars": null,
+    "stars": 14,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2020-05-04T01:49:13Z",
     "archived": false,
     "release": null
    },
@@ -8812,9 +9121,9 @@
    "github": {
     "owner": "ideaCompany",
     "repo": "tr8s-studio",
-    "stars": null,
+    "stars": 41,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-02T17:18:47Z",
     "archived": false,
     "release": null
    },
@@ -8849,16 +9158,19 @@
    "device": "various-sequential-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "water-feature",
     "repo": "PX-RE",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T10:57:35Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.2.2.2.2",
+     "date": "2026-10-11T06:33:46Z"
+    }
    },
    "image": null
   },
@@ -8873,16 +9185,19 @@
    "device": "various-synthstrom-devices",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "SynthstromAudible",
     "repo": "DelugeFirmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 696,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T06:16:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3.0",
+     "date": "2026-11-04T19:30:48Z"
+    }
    },
    "image": null
   },
@@ -8912,16 +9227,19 @@
    "device": "various-synthstrom-devices",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "thisisbribery",
     "repo": "deluge-bribes-v1",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T11:46:23Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.55",
+     "date": "2026-11-29T11:39:41Z"
+    }
    },
    "image": null
   },
@@ -8936,16 +9254,19 @@
    "device": "various-synthstrom-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jamiefaye",
     "repo": "downrush",
-    "stars": null,
+    "stars": 104,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2023-03-01T17:49:34Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "b24",
+     "date": "2022-11-08T23:33:17Z"
+    }
    },
    "image": null
   },
@@ -8960,16 +9281,19 @@
    "device": "various-synthstrom-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Archived",
    "paid": false,
    "github": {
     "owner": "gramster",
     "repo": "delugemu",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
-    "archived": false,
-    "release": null
+    "stars": 10,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-26T23:54:27Z",
+    "archived": true,
+    "release": {
+     "tag": "v0.5.7",
+     "date": "2026-07-24T15:48:42Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/gramster/delugemu/HEAD/Screenshot.png?v=044",
@@ -8987,16 +9311,19 @@
    "device": "various-teenage-engineering-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "brian3kb",
     "repo": "digichain",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 75,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-09-01T12:25:04Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.6.0",
+     "date": "2026-06-03T22:22:48Z"
+    }
    },
    "image": {
     "src": "https://img.itch.zone/aW1nLzE5NDEyMzIwLnBuZw==/360x286%23c/slVBl4.png",
@@ -9019,9 +9346,9 @@
    "github": {
     "owner": "seajaysec",
     "repo": "ep-unity",
-    "stars": null,
+    "stars": 13,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-29T00:39:13Z",
     "archived": false,
     "release": null
    },
@@ -9043,9 +9370,9 @@
    "github": {
     "owner": "garrettjwilke",
     "repo": "ep_133_sysex_thingy",
-    "stars": null,
+    "stars": 16,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2024-10-16T00:20:16Z",
     "archived": false,
     "release": null
    },
@@ -9067,9 +9394,9 @@
    "github": {
     "owner": "phones24",
     "repo": "ep133-export-to-daw",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 122,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-30T07:44:15Z",
     "archived": false,
     "release": null
    },
@@ -9094,9 +9421,9 @@
    "github": {
     "owner": "trusch",
     "repo": "ko2-io",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-08-07T09:32:29Z",
     "archived": false,
     "release": null
    },
@@ -9121,9 +9448,9 @@
    "github": {
     "owner": "kmorrill",
     "repo": "ep-series-sysex",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 15,
+    "license": "MIT",
+    "pushedAt": "2026-07-11T13:29:24Z",
     "archived": false,
     "release": null
    },
@@ -9145,9 +9472,9 @@
    "github": {
     "owner": "pcppcp",
     "repo": "op1r",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 131,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T12:47:50Z",
     "archived": false,
     "release": null
    },
@@ -9172,9 +9499,9 @@
    "github": {
     "owner": "LizardMan245",
     "repo": "opus",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 52,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T21:18:52Z",
     "archived": false,
     "release": null
    },
@@ -9191,16 +9518,19 @@
    "device": "op-1-and-op-1-field",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Hundekraft",
     "repo": "op1-workshop",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 39,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-24T10:22:25Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v3.1.4",
+     "date": "2026-11-02T18:44:46Z"
+    }
    },
    "image": null
   },
@@ -9220,9 +9550,9 @@
    "github": {
     "owner": "LaP0573",
     "repo": "open-field",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 48,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T09:36:16Z",
     "archived": false,
     "release": null
    },
@@ -9239,16 +9569,19 @@
    "device": "op-1-and-op-1-field",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "op1hacks",
     "repo": "op1repacker",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 329,
+    "license": "MIT",
+    "pushedAt": "2026-05-05T19:39:32Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "0.2.5",
+     "date": "2020-06-02T23:36:20Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/op1hacks/op1repacker/master/images/filter.png",
@@ -9271,9 +9604,9 @@
    "github": {
     "owner": "epixjava",
     "repo": "op1REpackerGUI",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 21,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T00:23:28Z",
     "archived": false,
     "release": null
    },
@@ -9298,9 +9631,9 @@
    "github": {
     "owner": "Nanobot567",
     "repo": "op1-glitter",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-04-04T21:57:14Z",
     "archived": false,
     "release": null
    },
@@ -9325,9 +9658,9 @@
    "github": {
     "owner": "LizardMan245",
     "repo": "op1-mod-registry",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 7,
+    "license": "CC0-1.0",
+    "pushedAt": "2026-10-27T19:36:10Z",
     "archived": false,
     "release": null
    },
@@ -9344,16 +9677,19 @@
    "device": "op-1-and-op-1-field",
    "category": "Other",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "schollz",
     "repo": "teoperator",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 172,
+    "license": "MIT",
+    "pushedAt": "2022-11-15T22:31:26Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.3.5",
+     "date": "2022-11-15T22:31:26Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/schollz/teoperator/HEAD/static/image/example2.png",
@@ -9391,9 +9727,9 @@
    "github": {
     "owner": "op1emu",
     "repo": "op1emu",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 60,
+    "license": "MIT",
+    "pushedAt": "2026-11-03T10:03:45Z",
     "archived": false,
     "release": null
    },
@@ -9418,9 +9754,9 @@
    "github": {
     "owner": "op1hacks",
     "repo": "docs",
-    "stars": null,
+    "stars": 54,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2022-09-06T11:19:45Z",
     "archived": false,
     "release": null
    },
@@ -9437,16 +9773,19 @@
    "device": "op-xy",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "etcetc000",
     "repo": "open-xy",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 106,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T10:45:31Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.0.7",
+     "date": "2026-11-20T03:30:46Z"
+    }
    },
    "image": null
   },
@@ -9461,16 +9800,19 @@
    "device": "op-xy",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "mmockett",
     "repo": "OP-XY-MNMD",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 18,
+    "license": "MIT",
+    "pushedAt": "2026-11-13T17:26:49Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.1.9",
+     "date": "2026-10-31T14:06:58Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/mmockett/OP-XY-MNMD/HEAD/docs/machines.png",
@@ -9493,9 +9835,9 @@
    "github": {
     "owner": "kmorrill",
     "repo": "op-xy-vibing",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 17,
+    "license": "MIT",
+    "pushedAt": "2026-06-14T20:25:24Z",
     "archived": false,
     "release": null
    },
@@ -9517,9 +9859,9 @@
    "github": {
     "owner": "sixthlaw",
     "repo": "opxy-multisampler-preset-builder",
-    "stars": null,
+    "stars": 22,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2025-11-25T23:42:45Z",
     "archived": false,
     "release": null
    },
@@ -9544,9 +9886,9 @@
    "github": {
     "owner": "kmorrill",
     "repo": "xy-format",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 19,
+    "license": "MIT",
+    "pushedAt": "2026-10-23T23:29:02Z",
     "archived": false,
     "release": null
    },
@@ -9568,9 +9910,9 @@
    "github": {
     "owner": "mutlisensor",
     "repo": "op-free",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 62,
+    "license": "MIT",
+    "pushedAt": "2026-11-13T17:10:20Z",
     "archived": false,
     "release": null
    },
@@ -9592,9 +9934,9 @@
    "github": {
     "owner": "patriciogonzalezvivo",
     "repo": "libopz",
-    "stars": null,
+    "stars": 81,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-30T20:14:51Z",
     "archived": false,
     "release": null
    },
@@ -9614,16 +9956,19 @@
    "device": "op-z",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "BKLronin",
     "repo": "underbridge",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 135,
+    "license": "GPL-3.0",
+    "pushedAt": "2025-07-25T11:55:58Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "1.2.0",
+     "date": "2025-07-24T19:24:29Z"
+    }
    },
    "image": null
   },
@@ -9643,9 +9988,9 @@
    "github": {
     "owner": "adwuard",
     "repo": "OP_Manager",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 57,
+    "license": "MIT",
+    "pushedAt": "2022-11-22T03:31:35Z",
     "archived": false,
     "release": null
    },
@@ -9670,9 +10015,9 @@
    "github": {
     "owner": "kmorrill",
     "repo": "op-z-sysex",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2026-08-29T03:40:24Z",
     "archived": false,
     "release": null
    },
@@ -9694,9 +10039,9 @@
    "github": {
     "owner": "ioma8",
     "repo": "opz-firmware-notes",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T22:33:09Z",
     "archived": false,
     "release": null
    },
@@ -9713,16 +10058,19 @@
    "device": "pocket-operators",
    "category": "Drums",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "ericlewis",
     "repo": "libpo32",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 218,
+    "license": "MIT",
+    "pushedAt": "2026-11-21T23:25:10Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.1.0",
+     "date": "2026-11-21T23:25:11Z"
+    }
    },
    "image": null
   },
@@ -9737,16 +10085,19 @@
    "device": "pocket-operators",
    "category": "Sampler",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "rileyjshaw",
     "repo": "po-33",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 103,
+    "license": "GPL-3.0",
+    "pushedAt": "2022-10-31T14:38:10Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2020-07-30T19:03:51Z"
+    }
    },
    "image": null
   },
@@ -9766,9 +10117,9 @@
    "github": {
     "owner": "danielpradilla",
     "repo": "po-backup-decode",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-09-29T21:53:46Z",
     "archived": false,
     "release": null
    },
@@ -9785,16 +10136,19 @@
    "device": "sp-1-stem-player",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Archived",
    "paid": false,
    "github": {
     "owner": "softmodded",
     "repo": "marisko",
-    "stars": null,
+    "stars": 16,
     "license": null,
-    "pushedAt": null,
-    "archived": false,
-    "release": null
+    "pushedAt": "2026-07-07T17:37:55Z",
+    "archived": true,
+    "release": {
+     "tag": "v0.0.1",
+     "date": "2026-06-21T01:38:35Z"
+    }
    },
    "image": null
   },
@@ -9809,16 +10163,19 @@
    "device": "sp-1-stem-player",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "chattock",
     "repo": "sp1-tape-looper",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 60,
+    "license": "MIT",
+    "pushedAt": "2026-11-26T01:25:06Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v4.0.0-official",
+     "date": "2026-11-06T19:27:14Z"
+    }
    },
    "image": null
   },
@@ -9833,16 +10190,19 @@
    "device": "sp-1-stem-player",
    "category": "Synth",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "Worldwave",
     "repo": "Wakes",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 24,
+    "license": "MIT",
+    "pushedAt": "2026-10-30T20:47:23Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.9.0",
+     "date": "2026-10-30T20:42:17Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Worldwave/Wakes/HEAD/docs/images/wakes-logo.png",
@@ -9865,9 +10225,9 @@
    "github": {
     "owner": "mortenwagner",
     "repo": "sp1-remote",
-    "stars": null,
+    "stars": 2,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-07T07:09:10Z",
     "archived": false,
     "release": null
    },
@@ -9884,16 +10244,19 @@
    "device": "sp-1-stem-player",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "jackiscool123123121",
     "repo": "rome",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-09-19T16:11:01Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.4.0",
+     "date": "2026-09-02T18:13:02Z"
+    }
    },
    "image": null
   },
@@ -9913,9 +10276,9 @@
    "github": {
     "owner": "pizboese",
     "repo": "t1-backup-file-format",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-11-08T20:48:19Z",
     "archived": false,
     "release": null
    },
@@ -9947,16 +10310,19 @@
    "device": "various-yamaha-devices",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "thade",
     "repo": "reface-dx-firmware",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-10-20T07:42:28Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.1.0",
+     "date": "2026-10-20T05:25:28Z"
+    }
    },
    "image": null
   },
@@ -9971,16 +10337,19 @@
    "device": "various-yamaha-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "christofmuc",
     "repo": "KnobKraft-orm",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 297,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-17T22:27:22Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.10.2",
+     "date": "2026-09-15T08:31:38Z"
+    }
    },
    "image": {
     "src": "https://user-images.githubusercontent.com/5006524/277113738-73bf9b4f-f089-42b7-bbb2-aa4bf55c1528.png",
@@ -10003,9 +10372,9 @@
    "github": {
     "owner": "copych",
     "repo": "RDX-Reface-DX-emu",
-    "stars": null,
+    "stars": 10,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-09-21T16:15:00Z",
     "archived": false,
     "release": null
    },
@@ -10022,16 +10391,19 @@
    "device": "livetrak-l6",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "thade",
     "repo": "zoom-l6-firmware",
-    "stars": null,
+    "stars": 17,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-03T09:15:26Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v0.3.1",
+     "date": "2026-11-14T23:11:08Z"
+    }
    },
    "image": null
   },
@@ -10046,16 +10418,19 @@
    "device": "livetrak-l6",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "derekstavis",
     "repo": "zoom-l6-hacks",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T02:52:47Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2026-11-11T00:17:04Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/derekstavis/zoom-l6-hacks/HEAD/docs/images/emulator.png",
@@ -10078,9 +10453,9 @@
    "github": {
     "owner": "thammer",
     "repo": "stomphacks",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 31,
+    "license": "MIT",
+    "pushedAt": "2026-11-07T18:58:56Z",
     "archived": false,
     "release": null
    },
@@ -10102,9 +10477,9 @@
    "github": {
     "owner": "themanro",
     "repo": "ZoomMultistompZDL",
-    "stars": null,
+    "stars": 153,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-02T16:40:55Z",
     "archived": false,
     "release": null
    },
@@ -10124,16 +10499,19 @@
    "device": "multistomp",
    "category": "OS mod",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "matujuice",
     "repo": "zoom-ms-midistomp",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 58,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T10:21:55Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.0.4.2",
+     "date": "2026-11-25T10:50:17Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-midistomp/HEAD/docs/img/banner.jpg",
@@ -10151,16 +10529,19 @@
    "device": "multistomp",
    "category": "Effects",
    "kind": "firmware",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "matujuice",
     "repo": "zoom-ms-zdl-effects-pack",
-    "stars": null,
+    "stars": 33,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-30T14:54:23Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "v2.0.4.1",
+     "date": "2026-11-23T21:19:38Z"
+    }
    },
    "image": {
     "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-zdl-effects-pack/HEAD/docs/images/banner.jpg",
@@ -10183,9 +10564,9 @@
    "github": {
     "owner": "j3threejay",
     "repo": "blackbox-mod",
-    "stars": null,
+    "stars": 43,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-10-30T23:41:45Z",
     "archived": false,
     "release": null
    },
@@ -10207,9 +10588,9 @@
    "github": {
     "owner": "pocketrave",
     "repo": "blackbox",
-    "stars": null,
-    "license": null,
-    "pushedAt": null,
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-10-14T09:47:03Z",
     "archived": false,
     "release": null
    },
@@ -10231,9 +10612,9 @@
    "github": {
     "owner": "lexnels",
     "repo": "bluelex-bluebox-euro",
-    "stars": null,
+    "stars": 7,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-03T19:28:58Z",
     "archived": false,
     "release": null
    },
@@ -10255,9 +10636,9 @@
    "github": {
     "owner": "modularpatcher",
     "repo": "bitbox-micro-fw-patch",
-    "stars": null,
+    "stars": 15,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-11-22T08:37:56Z",
     "archived": false,
     "release": null
    },
@@ -10274,16 +10655,19 @@
    "device": "various-1010music-devices",
    "category": "Tool",
    "kind": "tool",
-   "status": "Listed",
+   "status": "Released",
    "paid": false,
    "github": {
     "owner": "vwal",
     "repo": "bitbox-mkii-patcher",
-    "stars": null,
+    "stars": 1,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2026-12-02T21:58:30Z",
     "archived": false,
-    "release": null
+    "release": {
+     "tag": "2.3.4+c12",
+     "date": "2026-11-24T03:09:30Z"
+    }
    },
    "image": null
   },
@@ -10303,9 +10687,9 @@
    "github": {
     "owner": "Preskton",
     "repo": "bitboxctl",
-    "stars": null,
+    "stars": 2,
     "license": null,
-    "pushedAt": null,
+    "pushedAt": "2023-02-23T11:46:40Z",
     "archived": false,
     "release": null
    },
