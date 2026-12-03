@@ -16,6 +16,7 @@ import {
   firmwaresFor,
   getDevice,
   getFirmware,
+  playerHref,
   relativeDays,
 } from "@/lib/catalog";
 
@@ -156,6 +157,11 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               <a className="button button-primary" href="#install">
                 Install on your {installDevice.label}
               </a>
+            )}
+            {playerHref(f) && (
+              <Link className="button" href={playerHref(f)!}>
+                ▶ Play in your browser
+              </Link>
             )}
             <a className={`button ${installDevice ? "" : "button-primary"}`} href={f.url} rel="noopener">
               {isGitHub ? "View source on GitHub" : "Open project page"} ↗

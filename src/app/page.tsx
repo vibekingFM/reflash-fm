@@ -12,6 +12,7 @@ import {
   getDevice,
   deviceTitle,
   mostStarred,
+  playable,
   recentlyUpdated,
   relativeDays,
   toCard,
@@ -65,6 +66,19 @@ export default function Home() {
             </Link>
           </li>
         </ul>
+      </section>
+
+      <section className="play-teaser" aria-labelledby="play-h">
+        <div>
+          <h2 id="play-h">Play before you flash</h2>
+          <p>
+            {playable().length} FM-1 and SMK-37 firmwares run right in your browser: the real package on an emulated
+            device, played with your computer keyboard or a MIDI keyboard.
+          </p>
+        </div>
+        <Link href="/play" className="button button-primary">
+          ▶ Open the player
+        </Link>
       </section>
 
       <div className="detail" style={{ marginTop: 8 }}>

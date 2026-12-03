@@ -124,7 +124,7 @@ export function FirmwareBrowser({
               <div className="fw-actions">
                 <FirmwareLinks
                   name={c.name}
-                  set={{ links: c.links, notes: c.notes, feedback: c.feedback }}
+                  set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
                   onPlay={(url) => setPlaying({ url, name: c.name })}
                 />
                 {installDevice && c.install && (

@@ -100,6 +100,21 @@ export const INSTALL_DEVICES: Record<string, { model: string; label: string }> =
   "m-vave/smk-37": { model: "MKE-P37", label: "SMK-37 Pro / Elite" },
 };
 
+/**
+ * The web player's engine: fm1-emu by Joakim Eriksson (MIT), which emulates the FM-1's chip and
+ * runs the same .fwsc package the installer writes. One page per hardware.
+ */
+export const EMULATOR = {
+  name: "fm1-emu",
+  author: "Joakim Eriksson",
+  license: "MIT",
+  repo: "https://github.com/joakimeriksson/fm1-emu",
+  pages: {
+    "m-vave/fm-1": "https://joakimeriksson.github.io/fm1-emu/",
+    "m-vave/smk-37": "https://joakimeriksson.github.io/fm1-emu/smk37/",
+  } as Record<string, string>,
+};
+
 /** The vendor's own firmware, offered as the way back. Pinned to the published file's hash. */
 export const OFFICIAL_PACKAGES: Record<string, Package & { name: string }> = {
   "m-vave/fm-1": {
@@ -199,7 +214,18 @@ export type FirmwareCard = Pick<
   notes: string | null;
   /** Where to report problems (GitHub issues). */
   feedback: string | null;
+  /** Our web player, when the firmware can run in it. */
+  player: string | null;
 };
+
+/** Our web player's page for a firmware, when the emulator can run its package. */
+export function playerHref(f: Pick<Firmware, "id" | "brand" | "device" | "install">) {
+  return f.install && EMULATOR.pages[`${f.brand}/${f.device}`] ? `/play/${f.id}` : null;
+}
+
+export function playable() {
+  return firmwares.filter((f) => playerHref(f));
+}
 
 export function notesUrl(f: Firmware) {
   const g = f.github;
@@ -232,5 +258,6 @@ export function toCard(f: Firmware): FirmwareCard {
     links: f.links,
     notes: notesUrl(f),
     feedback: feedbackUrl(f),
+    player: playerHref(f),
   };
 }

@@ -1,13 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import type { FirmwareLinks as Links } from "@/lib/catalog";
 import { PlayDialog } from "./PlayDialog";
 
-type Kind = "play" | "manual" | "cheatsheet" | "editor" | "video" | "notes" | "feedback";
+type Kind = "player" | "play" | "manual" | "cheatsheet" | "editor" | "video" | "notes" | "feedback";
 
 const LABEL: Record<Kind, string> = {
-  play: "Play in your browser",
+  player: "Play in your browser",
+  play: "Developer's demo",
   manual: "Manual",
   cheatsheet: "Cheat sheet",
   editor: "Web editor",
@@ -16,14 +18,14 @@ const LABEL: Record<Kind, string> = {
   feedback: "Feedback and bugs",
 };
 
-const ORDER: Kind[] = ["play", "manual", "cheatsheet", "editor", "video", "notes", "feedback"];
+const ORDER: Kind[] = ["player", "play", "manual", "cheatsheet", "editor", "video", "notes", "feedback"];
 
 /** Small line icons, drawn in currentColor. */
 export function Icon({ kind }: { kind: Kind }) {
   const p = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   return (
     <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-      {kind === "play" && (
+      {(kind === "play" || kind === "player") && (
         <>
           <circle cx="8" cy="8" r="6.5" {...p} />
           <path d="M6.5 5.3v5.4L11 8z" fill="currentColor" stroke="none" />
@@ -39,20 +41,24 @@ export function Icon({ kind }: { kind: Kind }) {
   );
 }
 
-export type LinkSet = { links?: Links; notes?: string | null; feedback?: string | null };
+/** `player` is our own web player page; `links.play` is the developer's own demo. */
+export type LinkSet = { links?: Links; notes?: string | null; feedback?: string | null; player?: string | null };
 
-function entries({ links, notes, feedback }: LinkSet): [Kind, string][] {
-  const all: Partial<Record<Kind, string | null | undefined>> = { ...links, notes, feedback };
+function entries({ links, notes, feedback, player }: LinkSet, variant: "icons" | "labels"): [Kind, string][] {
+  const all: Partial<Record<Kind, string | null | undefined>> = { ...links, notes, feedback, player };
+  // On cards one play button is enough: ours, when the firmware runs in it.
+  if (variant === "icons" && player) delete all.play;
   return ORDER.filter((k) => all[k]).map((k) => [k, all[k] as string]);
 }
 
 export function hasLinks(set: LinkSet) {
-  return entries(set).length > 0;
+  return entries(set, "icons").length > 0;
 }
 
 /**
  * The firmware's own resources as icons (cards) or labelled buttons (detail page).
- * "Play" opens the developer's browser demo in a dialog on our page; the rest open in a new tab.
+ * "Play" goes to our web player; the developer's own demo opens in a dialog on our page; the rest
+ * open in a new tab.
  */
 export function FirmwareLinks({
   name,
@@ -67,13 +73,13 @@ export function FirmwareLinks({
 }) {
   const [playing, setPlaying] = useState<string | null>(null);
   const play = onPlay ?? setPlaying;
-  const list = entries(set);
+  const list = entries(set, variant);
   if (!list.length) return null;
 
   return (
     <span className={variant === "icons" ? "fw-links" : "fw-links fw-links-labels"}>
       {list.map(([kind, url]) => {
-        const label = kind === "notes" ? LABEL.notes : LABEL[kind];
+        const label = kind === "play" && variant === "icons" ? LABEL.player : LABEL[kind];
         const title = `${label}: ${name}`;
         const content = (
           <>
@@ -81,6 +87,12 @@ export function FirmwareLinks({
             {variant === "labels" && <span>{label}</span>}
           </>
         );
+        if (kind === "player")
+          return (
+            <Link key={kind} className="link-icon link-play" href={url} title={title} aria-label={title}>
+              {content}
+            </Link>
+          );
         return kind === "play" ? (
           <button key={kind} type="button" className={`link-icon link-${kind}`} title={title} aria-label={title} onClick={() => play(url)}>
             {content}

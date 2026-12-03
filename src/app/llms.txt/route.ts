@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL, brands, deviceHref, deviceTitle, deviceTotal, firmwareOnly, generatedAt, source } from "@/lib/catalog";
+import { SITE_NAME, SITE_URL, brands, deviceHref, deviceTitle, deviceTotal, firmwareOnly, generatedAt, playable, source } from "@/lib/catalog";
 
 export function GET() {
   const lines = [
@@ -7,6 +7,8 @@ export function GET() {
     `> Directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes and other music gear. ${firmwareOnly.length} firmwares for ${deviceTotal} devices from ${brands.length} brands. Updated ${generatedAt.slice(0, 10)}.`,
     "",
     "Each device page lists its firmwares with category, status, license, GitHub stars and last update. Each firmware page links to its source. reflash.fm links to firmware and does not host it.",
+    "",
+    `${playable().length} M-VAVE FM-1 and SMK-37 firmwares can be played in the browser before flashing: ${SITE_URL}/play (the real package running in an emulator), and installed from the browser over USB-MIDI.`,
     "",
     "## Data",
     "",
