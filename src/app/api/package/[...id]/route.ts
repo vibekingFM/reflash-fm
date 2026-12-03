@@ -30,6 +30,9 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string[] }
       "Content-Disposition": `attachment; filename="${pkg.file.replace(/[^\w.-]/g, "_")}"`,
       "Cache-Control": "public, max-age=3600, s-maxage=86400",
       "X-Package-SHA256": pkg.sha256,
+      // The web player's emulator runs on another origin and fetches the package from here.
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Expose-Headers": "X-Package-SHA256",
     },
   });
 }
