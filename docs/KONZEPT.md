@@ -130,7 +130,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `src/data/curation.json` im Repo: Die Admin-Seite schreibt sie über GitHub, Vercel baut neu, nach
   etwa 2 Minuten live. Keine Datenbank nötig, jede Änderung bleibt in der Historie. Ausgeblendete
   Einträge holt der tägliche Import nicht zurück. Startseite: erstes Feature als große
-  Titelgeschichte, die nächsten 2 bis 3 als Reihe darunter („Also picked by synthcoders“).
+  Titelgeschichte, die nächsten 2 bis 3 als Reihe darunter. **Geändert 2026-12-04 (Inhaber):** Alle
+  Features gleichberechtigt untereinander unter „Featured“ (bis zu 4), je Bild links, Titel, Kurzbeschreibung
+  und „Read more“, das den Artikel aufklappt. So ist der Text oben kurz.
   Umsetzung auf Branch `redaktion`: `src/app/admin` (Seite und Server-Aktionen), `src/lib/admin.ts`
   (Passwort-Cookie, Lesen und Schreiben über die GitHub-API), `src/lib/curation.ts`,
   `src/components/AdminApp.tsx` (auf Deutsch, nur für den Inhaber). Geheimnisse in Vercel:

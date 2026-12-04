@@ -215,8 +215,8 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
         <h2 id="f-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
           Auf der Startseite · {drafts.length}
         </h2>
-        <p className="m-0 mt-2 text-sm text-fg-3">Nummer 1 ist die große Titelgeschichte, 2 bis 4 stehen als Reihe darunter. Absätze: eine Leerzeile dazwischen. Die Texte erscheinen auf der englischen Seite, also am besten auf Englisch.</p>
-        {drafts.length === 0 && <p className="mt-4 text-fg-2">Keine Features. Die Startseite wählt die Titelgeschichte dann selbst aus den Updates der Woche. Unten suchen und hinzufügen.</p>}
+        <p className="m-0 mt-2 text-sm text-fg-3">Alle Features stehen gleichberechtigt untereinander, in dieser Reihenfolge; die ersten 4 werden gezeigt. Sichtbar ist die Kurzbeschreibung des Makers, der Artikel klappt mit „Read more“ auf. Absätze: eine Leerzeile dazwischen. Die Texte erscheinen auf der englischen Seite, also am besten auf Englisch.</p>
+        {drafts.length === 0 && <p className="mt-4 text-fg-2">Keine Features. Die Startseite wählt dann selbst eine Titelgeschichte aus den Updates der Woche. Unten suchen und hinzufügen.</p>}
         <ol className="m-0 list-none p-0">
           {drafts.map((d, i) => {
             const e = byId.get(d.id);
@@ -233,7 +233,7 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
                       </Link>
                       <span className="block text-sm text-fg-3">
                         {e?.device}
-                        {i === 0 ? " · Titelgeschichte" : i < 4 ? " · Reihe darunter" : " · wartet (nur 4 werden gezeigt)"}
+                        {i < 4 ? " · sichtbar" : " · wartet (nur 4 werden gezeigt)"}
                         {over && " · abgelaufen, nicht sichtbar"}
                       </span>
                     </div>
@@ -264,7 +264,7 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
                     Artikel
                     <textarea
                       value={d.text}
-                      rows={i === 0 ? 14 : 5}
+                      rows={8}
                       onChange={(ev) => edit(d.id, { text: ev.target.value })}
                       className={`${input} mt-1 resize-y font-[inherit] leading-relaxed`}
                     />

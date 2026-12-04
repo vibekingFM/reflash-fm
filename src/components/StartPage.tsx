@@ -1,8 +1,9 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
-import { ArrowRight, BookOpen, CheckCircle, DownloadSimple, GithubLogo, MagnifyingGlass, Play } from "@phosphor-icons/react";
+import { ArrowRight, BookOpen, CaretDown, CaretUp, CheckCircle, DownloadSimple, GithubLogo, MagnifyingGlass, Play } from "@phosphor-icons/react";
 import Link from "next/link";
+import { useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import type { CuratedFeature } from "@/lib/curation";
 import { imageClass } from "@/lib/imageClass";
@@ -102,6 +103,7 @@ export function StartPage({
   generatedAt: string;
 }) {
   const { devices: mine, ready } = useMyDevices();
+  const [open, setOpen] = useState<string[]>([]);
 
   const now = Date.parse(generatedAt);
   const byKey = new Map(devices.map((d) => [d.key, d]));
@@ -117,14 +119,16 @@ export function StartPage({
   const group = deviceOf;
 
   const coverPool = [week, scope.filter(inMonth), scope].find((l) => l.some(hasPicture)) ?? scope;
-  // The owner's first pick is the cover story, the next three a row below; else the week decides.
-  const feature = picks[0]?.feature ?? null;
-  const more = picks.slice(1, 4);
-  const picked = new Set(picks.map((p) => p.card.id));
-  const cover = picks[0]?.card ?? coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
-  const list = spread(picturesFirst(week.filter((c) => c !== cover && !picked.has(c.id))), 6, group);
-  const shown = new Set([cover, ...list].filter(Boolean).map((c) => c!.id));
-  for (const id of picked) shown.add(id);
+  // The owner's picks, all alike, one below the other (up to four); without picks the week decides.
+  const auto = coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
+  const features: { card: FirmwareCard; kicker: string; article: string[] }[] = picks.length
+    ? picks.slice(0, 4).map((p) => ({ card: p.card, kicker: p.feature.kicker || p.card.deviceLabel, article: p.feature.article }))
+    : auto
+      ? [{ card: auto, kicker: `Cover story · ${auto.deviceLabel}`, article: [] }]
+      : [];
+  const picked = new Set(features.map((f) => f.card.id));
+  const list = spread(picturesFirst(week.filter((c) => !picked.has(c.id))), 6, group);
+  const shown = new Set([...list.map((c) => c.id), ...picked]);
 
   // Desks: the devices with the most updates this week.
   const fill = (pool: FirmwareCard[]) => {
@@ -210,67 +214,89 @@ export function StartPage({
         </Link>
       </nav>
 
-      {/* ------------------------------------------------------------ cover and this week */}
+      {/* ------------------------------------------------------------ features and this week */}
       <div className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
-        {cover && (
-          <article>
-            <Link href={`/${cover.id}`} className="block overflow-hidden rounded bg-black">
-              <Picture c={{ ...cover, logo: null }} className={`w-full ${feature ? "block h-auto" : `aspect-[16/10] ${cover.display ? "" : "object-cover"}`}`} />
-            </Link>
-            <p className="m-0 mt-4 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent uppercase">
-              {feature ? feature.kicker : `Cover story · ${cover.deviceLabel}`}
-            </p>
-            <h2 className="m-0 mt-2 text-5xl leading-[1.02] font-bold tracking-[-0.045em] md:text-[56px]">
-              <Link href={`/${cover.id}`} className="text-fg no-underline hover:text-accent">
-                {cover.name}
-              </Link>
+        {features.length > 0 && (
+          <section aria-labelledby="feat-h">
+            <h2 id="feat-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+              {picks.length ? "Featured" : "Cover story"}
             </h2>
-            {feature ? (
-              <div className="mt-3 max-w-[62ch] text-lg leading-relaxed text-fg-2 [&>p+p]:mt-3">
-                <p className="m-0 text-xl leading-snug text-fg">{clean(cover.description)}</p>
-                {feature.article.map((t: string) => (
-                  <p key={t} className="m-0">
-                    {t}
-                  </p>
-                ))}
-              </div>
-            ) : (
-              <p className="m-0 mt-3 line-clamp-4 max-w-[62ch] text-lg leading-relaxed text-fg-2">
-                {clean(cover.description)}
-                {cover.owner && ` Made by ${cover.owner}, updated ${relative(now, cover.pushedAt)}.`}
-              </p>
-            )}
-            <div className="mt-4 flex flex-wrap gap-2">
-              {cover.installable ? (
-                <Link href={`/${cover.id}#install`} className={`${button} bg-accent text-on-accent`}>
-                  <DownloadSimple size={18} weight="bold" aria-hidden="true" />
-                  Install
-                </Link>
-              ) : (
-                <Link href={`/${cover.id}`} className={`${button} ${feature ? "bg-accent text-on-accent" : "bg-line text-fg"}`}>
-                  <BookOpen size={18} aria-hidden="true" />
-                  {feature ? "How to install" : "Read more"}
-                </Link>
-              )}
-              {feature && cover.links?.manual && (
-                <a href={cover.links.manual} rel="noopener" className={`${button} bg-line text-fg`}>
-                  <BookOpen size={18} aria-hidden="true" />
-                  User guide
-                </a>
-              )}
-              {cover.player ? (
-                <Link href={cover.player} className={`${button} bg-line text-fg`}>
-                  <Play size={18} aria-hidden="true" />
-                  Try in the browser
-                </Link>
-              ) : (
-                <a href={cover.url} rel="noopener" className={`${button} bg-line text-fg`}>
-                  <GithubLogo size={18} aria-hidden="true" />
-                  Source
-                </a>
-              )}
-            </div>
-          </article>
+            {features.map(({ card: c, kicker, article: text }) => {
+              const isOpen = open.includes(c.id);
+              // The short description is always visible; "Read more" only for text beyond it.
+              const article = text.filter((t) => clean(t) !== clean(c.description));
+              return (
+                <article key={c.id} className="grid gap-5 border-b border-line py-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+                  <Link href={`/${c.id}`} className="block self-start overflow-hidden rounded bg-black">
+                    <Picture c={c} className={`aspect-[16/10] w-full ${c.display || c.logo ? "" : "object-contain!"}`} />
+                  </Link>
+                  <div className="min-w-0">
+                    <p className="m-0 font-mono text-xs font-semibold tracking-[0.08em] text-accent uppercase">{kicker}</p>
+                    <h3 className="m-0 mt-1.5 text-3xl leading-[1.05] font-bold tracking-[-0.035em]">
+                      <Link href={`/${c.id}`} className="text-fg no-underline hover:text-accent">
+                        {c.name}
+                      </Link>
+                    </h3>
+                    <p className="m-0 mt-2 leading-relaxed text-fg-2">
+                      {clean(c.description)}
+                      {!picks.length && c.owner && ` Made by ${c.owner}, updated ${relative(now, c.pushedAt)}.`}
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {article.length > 0 && (
+                        <button
+                          type="button"
+                          aria-expanded={isOpen}
+                          onClick={() => setOpen((o) => (isOpen ? o.filter((x) => x !== c.id) : [...o, c.id]))}
+                          className={`${button} h-10 border-0 bg-line text-fg`}
+                        >
+                          {isOpen ? <CaretUp size={16} aria-hidden="true" /> : <CaretDown size={16} aria-hidden="true" />}
+                          {isOpen ? "Show less" : "Read more"}
+                        </button>
+                      )}
+                      {c.installable ? (
+                        <Link href={`/${c.id}#install`} className={`${button} h-10 bg-accent text-on-accent`}>
+                          <DownloadSimple size={16} weight="bold" aria-hidden="true" />
+                          Install
+                        </Link>
+                      ) : (
+                        <Link href={`/${c.id}`} className={`${button} h-10 bg-accent text-on-accent`}>
+                          <BookOpen size={16} aria-hidden="true" />
+                          Details
+                        </Link>
+                      )}
+                      {c.player && (
+                        <Link href={c.player} className={`${button} h-10 bg-line text-fg`}>
+                          <Play size={16} aria-hidden="true" />
+                          Try it
+                        </Link>
+                      )}
+                    </div>
+                  </div>
+                  {isOpen && (
+                    <div className="max-w-[70ch] leading-relaxed text-fg-2 sm:col-span-2 [&>p+p]:mt-3">
+                      {article.map((t) => (
+                        <p key={t} className="m-0">
+                          {t}
+                        </p>
+                      ))}
+                      <p className="m-0 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                        <a href={c.url} rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
+                          <GithubLogo size={15} aria-hidden="true" />
+                          Source
+                        </a>
+                        {c.links?.manual && (
+                          <a href={c.links.manual} rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
+                            <BookOpen size={15} aria-hidden="true" />
+                            User guide
+                          </a>
+                        )}
+                      </p>
+                    </div>
+                  )}
+                </article>
+              );
+            })}
+          </section>
         )}
 
         <section aria-labelledby="week-h">
@@ -300,32 +326,6 @@ export function StartPage({
           </ol>
         </section>
       </div>
-
-      {/* ------------------------------------------------------------ more picks */}
-      {more.length > 0 && (
-        <section aria-labelledby="picks-h" className="mt-14">
-          <h2 id="picks-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
-            Also picked by synthcoders
-          </h2>
-          <div className={`mt-5 grid gap-8 sm:grid-cols-2 ${more.length === 3 ? "lg:grid-cols-3" : ""}`}>
-            {more.map(({ feature: f, card: c }) => (
-              <article key={c.id}>
-                <Link href={`/${c.id}`} className="group block text-fg no-underline">
-                  <Picture c={c} className={`aspect-[16/10] w-full rounded ${c.display || c.logo ? "" : "object-cover"}`} />
-                  <span className="mt-3 block font-mono text-xs font-semibold tracking-[0.08em] text-accent uppercase">
-                    {f.kicker || c.deviceLabel}
-                  </span>
-                  <span className="mt-1 block text-2xl leading-tight font-bold tracking-tight group-hover:text-accent">{c.name}</span>
-                </Link>
-                <p className="m-0 mt-2 line-clamp-5 text-[15px] leading-relaxed text-fg-2">{f.article[0] || clean(c.description)}</p>
-                <Link href={`/${c.id}`} className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-accent no-underline">
-                  Read more <ArrowRight size={14} aria-hidden="true" />
-                </Link>
-              </article>
-            ))}
-          </div>
-        </section>
-      )}
 
       {/* ------------------------------------------------------------ desks */}
       {desks.length > 0 && (
