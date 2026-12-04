@@ -102,6 +102,16 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`synthcoders.json`).
   Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
 
+### Web-Player (Emulator)
+- **[Problem]** 2026-12-04 „Manche Firmwares spielen nicht in der Vorschau, z. B. DUELL.“ DUELL läuft,
+  startet aber mit einer Einrichtung (5 Schritte); bis die durch ist (HOME überspringt), machen die Tasten keinen Ton.
+- **[entschieden]** 2026-12-04 Hinweis unter dem Player: erst Einrichtung oder Menü auf dem Display befolgen.
+- **[entschieden]** 2026-12-04 Takt mitgeben: fm1-emu misst je Firmware, wie schnell der emulierte Chip
+  mindestens sein muss (bis 200 MHz), wendet das aber nur auf seine eigene Liste an. Unser Player öffnet
+  Pakete per Link und startete deshalb immer mit 100 MHz (zu langsam für 14 Firmwares, z. B. Adrift, Carnac OS,
+  MC-1). `scripts/emulator-clocks.mjs` holt die Werte täglich nach `src/data/emulator-clocks.json`,
+  der Player hängt `mhz=` an.
+
 ### Bewertungen und Anmeldung
 - **[entschieden]** Nutzer können pro Firmware Sterne vergeben, Ranking nach Sternen.
 - **[entschieden]** 2026-12-04 Sterne **ohne Anmeldung**. Ein Cookie merkt sich, dass dieser

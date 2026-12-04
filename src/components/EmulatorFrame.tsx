@@ -10,13 +10,19 @@ const noSubscribe = () => () => {};
  */
 const FALLBACK_ORIGIN = process.env.NEXT_PUBLIC_PACKAGE_ORIGIN ?? "https://reflash-fm.vercel.app";
 
-export function emulatorUrl(base: string, packagePath: string, name: string, origin: string) {
+/**
+ * `mhz`: the clock this firmware needs at least, as fm1-emu measured it (src/data/emulator-clocks.json).
+ * The emulator applies that only to its own list; a package opened by link would start at 100 MHz
+ * and stutter or stay silent, so the player asks for the faster chip itself.
+ */
+export function emulatorUrl(base: string, packagePath: string, name: string, origin: string, mhz?: number) {
   const params = new URLSearchParams({ package: `${origin}${packagePath}`, name, embed: "1" });
+  if (mhz && mhz > 100) params.set("mhz", String(mhz));
   return `${base}?${params}`;
 }
 
 /** The emulated device, playing one firmware package. */
-export function EmulatorFrame({ base, packagePath, name }: { base: string; packagePath: string; name: string }) {
+export function EmulatorFrame({ base, packagePath, name, mhz }: { base: string; packagePath: string; name: string; mhz?: number }) {
   const origin = useSyncExternalStore(
     noSubscribe,
     () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN),
@@ -24,7 +30,7 @@ export function EmulatorFrame({ base, packagePath, name }: { base: string; packa
   );
 
   if (!origin) return <div className="emulator-frame emulator-loading" aria-hidden="true" />;
-  const src = emulatorUrl(base, packagePath, name, origin);
+  const src = emulatorUrl(base, packagePath, name, origin, mhz);
   return (
     <div className="emulator-wrap">
       <iframe
@@ -34,7 +40,7 @@ export function EmulatorFrame({ base, packagePath, name }: { base: string; packa
         allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
       />
       <p className="small muted" style={{ margin: "6px 0 0" }}>
-        Press <strong>Start</strong> to boot it. Keys: <span className="mono">A S D F G H J K L</span> (white),{" "}
+        Press <strong>Start</strong> to boot it. Some firmwares open with a setup guide or menu: follow it on the screen first (often <strong>HOME</strong> skips it), then the keys play. Keys: <span className="mono">A S D F G H J K L</span> (white),{" "}
         <span className="mono">W E R Y U O P</span> (black), <span className="mono">Z X</span> octave. Sound stutters?
         Pick a lower clock in the emulator or close the browser&apos;s developer tools.{" "}
         <a href={src.replace("&embed=1", "")} target="_blank" rel="noopener">

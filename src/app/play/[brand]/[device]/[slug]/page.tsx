@@ -5,6 +5,7 @@ import { EmulatorFrame } from "@/components/EmulatorFrame";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
+import emulatorClocks from "@/data/emulator-clocks.json";
 import { layoutFor } from "@/lib/layouts";
 import { PlayerInstall } from "@/components/PlayerInstall";
 import { Thumb } from "@/components/Thumb";
@@ -72,7 +73,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
       </p>
 
       <div className="player">
-        <EmulatorFrame base={base} packagePath={`/api/package/${f.id}`} name={f.name} />
+        <EmulatorFrame base={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
 
         <aside className="player-side" aria-label={`About ${f.name}`}>
           <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />

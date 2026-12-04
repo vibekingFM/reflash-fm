@@ -38,6 +38,11 @@ jobs:
           # The workflow's own token: 1,000 GitHub API requests per hour instead of 60.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Read the emulator's clock needs
+        # Firmwares that need a faster emulated chip than 100 MHz (fm1-emu measures it); the web player passes it on.
+        continue-on-error: true # the last known list stays if the emulator's site does not answer
+        run: node scripts/emulator-clocks.mjs
+
       - name: Install the browser for screen captures
         continue-on-error: true
         run: npx playwright-core install --with-deps chromium
