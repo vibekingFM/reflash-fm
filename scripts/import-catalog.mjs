@@ -14,6 +14,7 @@ import { findImages } from "./images.mjs";
 import { findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
 import { applyCaptures } from "./captures.mjs";
+import { discover } from "./discover.mjs";
 import { FM1_HINTS, FM1_LIST, GAME, mergeFm1, parseAroum, parseAwesomeFm1 } from "./sources-fm1.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -25,6 +26,7 @@ const CACHE = path.join(ROOT, "data", "github-cache.json");
 const IMG_CACHE = path.join(ROOT, "data", "images-cache.json");
 const PKG_CACHE = path.join(ROOT, "data", "packages-cache.json");
 const LINK_CACHE = path.join(ROOT, "data", "links-cache.json");
+const DISCOVER_CACHE = path.join(ROOT, "data", "discover-cache.json");
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const SKIP_SECTIONS = new Set(["Latest additions", "Contents", "Communities", "Related lists", "Contributing"]);
@@ -215,6 +217,8 @@ async function main() {
     }
   }
   console.log(`FM-1 lists: ${mergeFm1(entries, ...extra)} projects the main list doesn't have`);
+  const devices = [...new Map(entries.map((e) => [`${slugify(e.brand)}/${slugify(e.device)}`, { brand: { name: e.brand }, device: { slug: slugify(e.device), name: e.device } }])).values()];
+  console.log(`GitHub search: ${mergeFm1(entries, await discover(devices, TOKEN, DISCOVER_CACHE))} new projects`);
   const cache = await enrich(entries);
 
   const brands = new Map();
