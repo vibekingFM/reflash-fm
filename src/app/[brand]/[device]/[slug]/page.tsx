@@ -15,6 +15,7 @@ import {
   Star,
   Tag,
 } from "@phosphor-icons/react/dist/ssr";
+import { AdminBar } from "@/components/AdminBar";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
@@ -125,6 +126,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <AdminBar id={f.id} />
       <nav aria-label="Breadcrumb" className="mt-6 flex flex-wrap items-center gap-1.5 text-sm text-fg-3">
         <Link href={`/${brand.slug}`} className="text-fg-2 no-underline hover:text-fg">
           {brand.name}

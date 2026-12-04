@@ -310,7 +310,7 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
                     <ArrowSquareOut size={16} />
                   </Link>
                   {!hiddenSet.has(e.id) && !featured.has(e.id) && (
-                    <button type="button" onClick={() => feature(e)} className={`${small} border-accent text-accent`}>
+                    <button type="button" onClick={() => feature(e)} className={`${small} border-accent! text-accent!`}>
                       <Star size={16} aria-hidden="true" />
                       Feature
                     </button>
@@ -344,7 +344,7 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
                     placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
                     className={`${input} min-w-[240px] flex-1`}
                   />
-                  <button type="submit" className={`${small} border-[#ff8a7a]/60 text-[#ffb3a8]`}>
+                  <button type="submit" className={`${small} border-[#ff8a7a]/60! text-[#ffb3a8]!`}>
                     <EyeSlash size={16} aria-hidden="true" />
                     Von der Seite nehmen
                   </button>

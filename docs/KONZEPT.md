@@ -138,6 +138,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Einträge filtert `src/lib/catalog.ts` heraus, auch aus den Zählern. `src/lib/feature.ts` ist
   dadurch ersetzt. Nach Speichern im Admin liegt ein neuer Commit auf GitHub: vor lokaler Arbeit
   `git pull`.
+  Dazu auf jeder Firmware-Seite eine Admin-Leiste (nur nach Login sichtbar, `AdminBar.tsx`):
+  „Feature“ (mit Standardtext, 14 Tage), „Feature entfernen“, „Ausblenden“ mit Grund, „Im Admin
+  bearbeiten“. Speichert sofort. Ein harmloses Hinweis-Cookie sorgt dafür, dass normale Besucher
+  den Server gar nicht erst fragen.
 
 ### Katalog-Import
 - **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,

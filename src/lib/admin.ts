@@ -13,6 +13,7 @@ import type { Curation } from "@/lib/curation";
  * preview saves to its branch and production to main; Vercel then builds the site again.
  */
 const COOKIE = "sc_admin";
+export const HINT = "sc_admin_hint";
 const FILE = "src/data/curation.json";
 const REPO = `${process.env.VERCEL_GIT_REPO_OWNER ?? "vibekingFM"}/${process.env.VERCEL_GIT_REPO_SLUG ?? "reflash-fm"}`;
 const BRANCH = process.env.VERCEL_GIT_COMMIT_REF ?? "main";
@@ -44,12 +45,18 @@ export async function logIn(password: string) {
     await new Promise((r) => setTimeout(r, 1200)); // slows down guessing
     return false;
   }
-  (await cookies()).set(COOKIE, token(real), { httpOnly: true, secure: true, sameSite: "strict", path: "/", maxAge: 60 * 60 * 24 * 30 });
+  const jar = await cookies();
+  const month = 60 * 60 * 24 * 30;
+  jar.set(COOKIE, token(real), { httpOnly: true, secure: true, sameSite: "strict", path: "/", maxAge: month });
+  // Not a secret: only tells the browser to ask the server whether to show the admin bar.
+  jar.set(HINT, "1", { secure: true, sameSite: "strict", path: "/", maxAge: month });
   return true;
 }
 
 export async function logOut() {
-  (await cookies()).delete(COOKIE);
+  const jar = await cookies();
+  jar.delete(COOKIE);
+  jar.delete(HINT);
 }
 
 const api = (url: string, init?: RequestInit) =>
