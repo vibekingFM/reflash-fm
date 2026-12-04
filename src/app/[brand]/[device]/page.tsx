@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { DeviceArt } from "@/components/DeviceArt";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
 import { Installer } from "@/components/Installer";
+import { OwnToggle } from "@/components/MyDevices";
 import {
   INSTALL_DEVICES,
   OFFICIAL_PACKAGES,
@@ -81,7 +82,10 @@ export default async function DevicePage({ params }: { params: Params }) {
       <section className="device-head">
         <DeviceArt form={device.form} height={96} label={`Drawing of a ${title}-style device`} />
         <div>
-          <h1>{title} custom firmware</h1>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <h1 className="m-0">{title} custom firmware</h1>
+            <OwnToggle deviceKey={`${b}/${d}`} label={title} />
+          </div>
           <p className="lead" style={{ color: "var(--text-2)", margin: 0 }}>
             {fwCount} firmware{fwCount === 1 ? "" : "s"} and {list.length - fwCount} tools for the {title}. Back up your device
             before you flash anything.

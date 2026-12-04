@@ -1,28 +1,62 @@
+/* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
+import { ArrowRight, PlayCircle, Star } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
-import { DeviceTile } from "@/components/DeviceTile";
 import { GlobalSearch } from "@/components/GlobalSearch";
+import { MyDevices, type DeviceChoice } from "@/components/MyDevices";
 import {
   CLAIM_A,
   SITE_NAME,
   SITE_URL,
+  allDevices,
+  deviceTitle,
   deviceTotal,
   firmwareHref,
   firmwareOnly,
   firmwares,
   getDevice,
-  deviceTitle,
   mostStarred,
   playable,
   recentlyUpdated,
   relativeDays,
   toCard,
-  topDevices,
 } from "@/lib/catalog";
 
+/** Four real screens for the hero: the most starred firmwares with a display capture, one per maker. */
+function heroScreens() {
+  const seen = new Set<string>();
+  return firmwares
+    .filter((f) => f.kind === "firmware" && f.image?.display)
+    .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
+    .filter((f) => {
+      const owner = f.github?.owner ?? f.id;
+      if (seen.has(owner)) return false;
+      seen.add(owner);
+      return true;
+    })
+    .slice(0, 4);
+}
+
 export default function Home() {
-  const devices = topDevices(11);
-  const recent = recentlyUpdated(8);
-  const starred = mostStarred(8);
+  const cards = firmwares.map(toCard);
+  const choices: DeviceChoice[] = allDevices()
+    .filter(({ device }) => !device.name.startsWith("Various"))
+    .sort((a, b) => b.device.firmwareCount - a.device.firmwareCount || b.device.count - a.device.count)
+    .map(({ brand, device }) => ({
+      key: `${brand.slug}/${device.slug}`,
+      brand: brand.name,
+      name: device.name,
+      form: device.form,
+      firmwareCount: device.firmwareCount,
+      toolCount: device.count - device.firmwareCount,
+    }));
+  const screens = heroScreens();
+  const recent = recentlyUpdated(6);
+  const starred = mostStarred(6);
+  const label = (id: string) => {
+    const f = firmwares.find((x) => x.id === id)!;
+    const d = getDevice(f.brand, f.device);
+    return d ? deviceTitle(d.brand, d.device) : "";
+  };
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -31,60 +65,70 @@ export default function Home() {
     description: `Directory of custom, open source and vibe-coded firmware for ${deviceTotal} music devices.`,
   };
 
-  const label = (id: string) => {
-    const f = firmwares.find((x) => x.id === id)!;
-    const d = getDevice(f.brand, f.device);
-    return d ? deviceTitle(d.brand, d.device) : "";
-  };
-
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <section className="hero">
-        <h1>
-          {CLAIM_A} The community made <span className="accent">{firmwareOnly.length} more</span>.
-        </h1>
-        <p className="lead">
-          Custom and vibe-coded firmware for {deviceTotal} synths, samplers and grooveboxes. Pick your device, compare
-          what the community built, and go straight to the source.
-        </p>
-        <GlobalSearch cards={firmwares.map(toCard)} placeholder={`Search ${firmwares.length} firmwares and tools`} />
-      </section>
 
-      <section aria-labelledby="devices-h">
-        <h2 id="devices-h">Pick your device</h2>
-        <ul className="device-grid">
-          {devices.map(({ brand, device }) => (
-            <li key={`${brand.slug}/${device.slug}`}>
-              <DeviceTile brand={brand} device={device} />
-            </li>
-          ))}
-          <li>
-            <Link href="/devices" className="device-tile" style={{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", minHeight: 120 }}>
-              <span className="name">All {deviceTotal} devices</span>
-              <span className="count">by brand →</span>
-            </Link>
-          </li>
-        </ul>
-      </section>
-
-      <section className="play-teaser" aria-labelledby="play-h">
+      <section className="grid items-center gap-10 pt-10 pb-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:pt-14">
         <div>
-          <h2 id="play-h">Play before you flash</h2>
-          <p>
-            {playable().length} FM-1 and SMK-37 firmwares run right in your browser: the real package on an emulated
-            device, played with your computer keyboard or a MIDI keyboard.
+          <h1 className="m-0 max-w-[16ch] text-4xl leading-[1.08] font-semibold tracking-tight md:text-5xl">
+            {CLAIM_A} The community made <span className="text-accent">{firmwareOnly.length} more</span>.
+          </h1>
+          <p className="mt-4 max-w-[52ch] text-lg text-fg-2">
+            Custom firmware for {deviceTotal} synths, samplers and grooveboxes. Compare, try it in the browser, install.
+          </p>
+          <div className="mt-6 max-w-[560px] [&_.search-row]:m-0">
+            <GlobalSearch cards={cards} placeholder={`Search ${firmwares.length} firmwares and tools`} />
+          </div>
+        </div>
+        {screens.length === 4 && (
+          <ul className="m-0 hidden list-none grid-cols-2 gap-3 p-0 sm:grid" aria-label="Firmware screens">
+            {screens.map((f, i) => (
+              <li key={f.id} className={i % 2 === 1 ? "translate-y-6" : ""}>
+                <Link href={firmwareHref(f)} className="group block overflow-hidden rounded-2xl border border-line bg-[#0b0b0a] no-underline">
+                  <img
+                    src={f.image!.src}
+                    alt={`${f.name} on the ${label(f.id)}`}
+                    width={240}
+                    height={240}
+                    referrerPolicy="no-referrer"
+                    className="block aspect-square w-full object-contain [image-rendering:pixelated] transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                  <span className="flex items-baseline justify-between gap-2 bg-surface px-3 py-2 text-sm">
+                    <span className="truncate font-medium text-fg">{f.name}</span>
+                    <span className="shrink-0 text-xs text-fg-3">{label(f.id)}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <MyDevices choices={choices} cards={cards} deviceTotal={deviceTotal} />
+
+      <section aria-labelledby="play-h" className="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-accent-bg px-6 py-5 text-accent-ink">
+        <div>
+          <h2 id="play-h" className="m-0 text-xl font-semibold">
+            Play before you flash
+          </h2>
+          <p className="m-0 mt-1 max-w-[62ch]">
+            {playable().length} FM-1 and SMK-37 firmwares run in your browser, on an emulated device, with your computer keyboard
+            or a MIDI keyboard.
           </p>
         </div>
-        <Link href="/play" className="button button-primary">
-          ▶ Open the player
+        <Link href="/play" className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-semibold text-white no-underline active:scale-[0.98]">
+          <PlayCircle size={20} weight="fill" aria-hidden="true" />
+          Open the player
         </Link>
       </section>
 
-      <div className="detail" style={{ marginTop: 8 }}>
+      <div className="mt-14 grid gap-10 md:grid-cols-2">
         <section aria-labelledby="recent-h">
-          <h2 id="recent-h">Recently updated</h2>
-          <ul className="row-list">
+          <h2 id="recent-h" className="m-0 text-xl font-semibold">
+            Recently updated
+          </h2>
+          <ul className="row-list mt-3">
             {recent.map((f) => (
               <li key={f.id}>
                 <Link href={firmwareHref(f)}>
@@ -95,19 +139,24 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <p className="small" style={{ marginTop: 10 }}>
-            <Link href="/new">All recent updates →</Link>
-          </p>
+          <Link href="/new" className="mt-3 inline-flex items-center gap-1.5 text-sm">
+            All recent updates <ArrowRight size={14} aria-hidden="true" />
+          </Link>
         </section>
         <section aria-labelledby="starred-h">
-          <h2 id="starred-h">Most starred on GitHub</h2>
-          <ul className="row-list">
+          <h2 id="starred-h" className="m-0 text-xl font-semibold">
+            Most starred on GitHub
+          </h2>
+          <ul className="row-list mt-3">
             {starred.map((f) => (
               <li key={f.id}>
                 <Link href={firmwareHref(f)}>
                   <span className="fw-name">{f.name}</span>
                   <span className="small muted">{label(f.id)}</span>
-                  <span className="fw-meta">★ {f.github?.stars}</span>
+                  <span className="fw-meta inline-flex items-center gap-1">
+                    <Star size={13} aria-hidden="true" />
+                    {f.github?.stars}
+                  </span>
                 </Link>
               </li>
             ))}
