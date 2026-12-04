@@ -32,6 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/devices">Devices</Link>
               <Link href="/new">New</Link>
               <Link href="/play">Play</Link>
+              <Link href="/build">Build</Link>
               <Link href="/about">About</Link>
             </nav>
             <Link href="/submit" className="button">

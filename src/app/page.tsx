@@ -21,19 +21,29 @@ import {
   toCard,
 } from "@/lib/catalog";
 
-/** Four real screens for the hero: the most starred firmwares with a display capture, one per maker. */
+/**
+ * Four real screens for the hero, most starred first: one per device while there are devices with
+ * display captures, then one per maker, so the first view shows variety rather than four of a kind.
+ */
 function heroScreens() {
-  const seen = new Set<string>();
-  return firmwares
+  const pool = firmwares
     .filter((f) => f.kind === "firmware" && f.image?.display)
-    .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
-    .filter((f) => {
-      const owner = f.github?.owner ?? f.id;
-      if (seen.has(owner)) return false;
-      seen.add(owner);
-      return true;
-    })
-    .slice(0, 4);
+    .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0));
+  const picked: typeof pool = [];
+  const devices = new Set<string>();
+  const owners = new Set<string>();
+  const files = new Set<string>();
+  const file = (f: (typeof pool)[number]) => f.image!.src.split("/").pop()!.toLowerCase();
+  const take = (f: (typeof pool)[number]) => {
+    if (files.has(file(f))) return; // forks often reuse the original's screenshot
+    files.add(file(f));
+    picked.push(f);
+    devices.add(`${f.brand}/${f.device}`);
+    owners.add(f.github?.owner ?? f.id);
+  };
+  for (const f of pool) if (picked.length < 4 && !devices.has(`${f.brand}/${f.device}`)) take(f);
+  for (const f of pool) if (picked.length < 4 && !picked.includes(f) && !owners.has(f.github?.owner ?? f.id)) take(f);
+  return picked;
 }
 
 export default function Home() {
@@ -70,7 +80,7 @@ export default function Home() {
 
       <section className="grid items-center gap-10 pt-10 pb-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:pt-14">
         <div>
-          <h1 className="m-0 max-w-[16ch] text-4xl leading-[1.08] font-semibold tracking-tight md:text-5xl">
+          <h1 className="m-0 max-w-[22ch] text-4xl leading-[1.08] font-semibold tracking-tight md:text-5xl">
             {CLAIM_A} The community made <span className="text-accent">{firmwareOnly.length} more</span>.
           </h1>
           <p className="mt-4 max-w-[52ch] text-lg text-fg-2">
