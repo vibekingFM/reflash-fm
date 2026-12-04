@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { generatedAt, source } from "@/lib/catalog";
+import { SourceCredit } from "@/components/SourceCredit";
+import { generatedAt } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "About, safety and takedown",
@@ -21,11 +22,7 @@ export default function AboutPage() {
         installer are passed through from the project&apos;s own GitHub release or repository.
       </p>
       <p>
-        The catalog starts from{" "}
-        <a href={source.url} rel="noopener">
-          {source.name}
-        </a>{" "}
-        ({source.license}) and is enriched with public GitHub data. Last update:{" "}
+        The catalog starts from <SourceCredit /> and is enriched with public GitHub data. Last update:{" "}
         <time dateTime={generatedAt}>{generatedAt.slice(0, 10)}</time>.
       </p>
 

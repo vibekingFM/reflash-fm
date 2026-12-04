@@ -67,6 +67,7 @@ export type Firmware = {
 type Catalog = {
   generatedAt: string;
   source: { name: string; url: string; license: string };
+  sources?: { name: string; url: string; license: string }[];
   brands: Brand[];
   firmwares: Firmware[];
 };
@@ -92,6 +93,7 @@ export const CATEGORIES = [
 
 export const generatedAt = catalog.generatedAt;
 export const source = catalog.source;
+export const sources = catalog.sources?.length ? catalog.sources : [catalog.source];
 export const brands = catalog.brands;
 export const firmwares = catalog.firmwares;
 

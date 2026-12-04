@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
-import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, source } from "@/lib/catalog";
+import { SourceCredit } from "@/components/SourceCredit";
+import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -42,11 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <footer className="site-footer">
           <div className="wrap">
             <p>
-              Catalog data starts from{" "}
-              <a href={source.url} rel="noopener">
-                {source.name}
-              </a>{" "}
-              ({source.license}) and GitHub. synthcoders links to firmware; it does not host it. Custom firmware can void
+              Catalog data starts from <SourceCredit /> and GitHub. synthcoders links to firmware; it does not host it. Custom firmware can void
               your warranty or brick your device. Back up first.
             </p>
             <p>

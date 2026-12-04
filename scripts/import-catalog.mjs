@@ -1,4 +1,5 @@
-// Builds src/data/catalog.json from the CC0 list "awesome-music-gear-firmware"
+// Builds src/data/catalog.json from the CC0 list "awesome-music-gear-firmware", plus the FM-1
+// lists in scripts/sources-fm1.mjs,
 // and enriches GitHub entries with repo facts (stars, license, last push, release).
 //
 // Usage:  node scripts/import-catalog.mjs
@@ -13,6 +14,7 @@ import { findImages } from "./images.mjs";
 import { findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
 import { applyCaptures } from "./captures.mjs";
+import { FM1_HINTS, FM1_LIST, GAME, mergeFm1, parseAroum, parseAwesomeFm1 } from "./sources-fm1.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE_URL =
@@ -144,7 +146,8 @@ async function enrich(entries) {
     })
     .sort((a, b) => Number(!!cache[`${a.owner}/${a.repo}`.toLowerCase()]) - Number(!!cache[`${b.owner}/${b.repo}`.toLowerCase()]));
 
-  let budget = TOKEN ? 900 : 55; // Actions token: 1,000 requests per hour
+  // Actions token: 1,000 requests per hour; a personal token allows more (GITHUB_BUDGET).
+  let budget = TOKEN ? Number(process.env.GITHUB_BUDGET ?? 900) : 55;
   let done = 0;
   for (const r of stale) {
     if (budget <= 1) break;
@@ -167,6 +170,7 @@ async function enrich(entries) {
         archived: d.archived,
         topics: d.topics ?? [],
         homepage: d.homepage || null,
+        description: d.description || null,
       });
       if (TOKEN && budget > 1) {
         const rel = await gh(`/repos/${r.owner}/${r.repo}/releases/latest`);
@@ -187,9 +191,9 @@ async function enrich(entries) {
 
 // ---------- build ----------
 
-function status(e, g) {
-  if (/no releases yet/i.test(e.description)) return "In development";
-  if (/\bbeta\b/i.test(e.description)) return "Beta";
+function status(description, g) {
+  if (/no releases yet/i.test(description)) return "In development";
+  if (/\bbeta\b/i.test(description)) return "Beta";
   if (g?.archived) return "Archived";
   if (g?.release) return "Released";
   return "Listed";
@@ -200,6 +204,17 @@ async function main() {
   const res = await fetch(SOURCE_URL, { signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`Source fetch failed: ${res.status}`);
   const entries = parseReadme(await res.text());
+  const extra = [];
+  for (const [list, parse] of [[FM1_LIST, parseAwesomeFm1], [FM1_HINTS, parseAroum]]) {
+    try {
+      const r = await fetch(list.raw, { signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error(String(r.status));
+      extra.push(parse(await r.text()));
+    } catch (err) {
+      console.log(`Skipping ${list.name}: ${err.message}`);
+    }
+  }
+  console.log(`FM-1 lists: ${mergeFm1(entries, ...extra)} projects the main list doesn't have`);
   const cache = await enrich(entries);
 
   const brands = new Map();
@@ -221,20 +236,26 @@ async function main() {
 
     const repo = githubRepo(e.url);
     const g = repo ? cache[`${repo.owner}/${repo.repo}`.toLowerCase()] : null;
-    const category = classify(e.description);
+    // Entries from the hint list have no text of their own; a gone repository is dropped.
+    if (e.via && (g?.notFound || (!e.description && !g))) {
+      usedIds.delete(id);
+      continue;
+    }
+    const description = e.description || g?.description?.trim() || "";
+    const category = e.category ?? (e.gameHint && GAME.test(`${e.name} ${description}`) ? "Game & toy" : classify(description));
     const fw = {
       id,
       slug,
       name: e.name,
       url: e.url,
       external: e.external,
-      description: e.description,
+      description,
       brand: brandSlug,
       device: deviceSlug,
       category,
       kind: category === "Tool" ? "tool" : "firmware",
-      status: status(e, g),
-      paid: /\bpaid\b/i.test(e.description),
+      status: status(description, g),
+      paid: /\bpaid\b/i.test(description),
       homepage: g?.homepage ?? null,
       github: repo && g && !g.notFound
         ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, archived: !!g.archived, release: g.release ?? null }
@@ -249,6 +270,10 @@ async function main() {
   const catalog = {
     generatedAt: new Date().toISOString(),
     source: { name: "awesome-music-gear-firmware", url: SOURCE_PAGE, license: "CC0-1.0" },
+    sources: [
+      { name: "awesome-music-gear-firmware", url: SOURCE_PAGE, license: "CC0-1.0" },
+      { name: FM1_LIST.name, url: FM1_LIST.url, license: FM1_LIST.license },
+    ],
     brands: [...brands.values()]
       .map((b) => ({ ...b, devices: [...b.devices.values()].sort((x, y) => y.count - x.count) }))
       .sort((a, b) => a.name.localeCompare(b.name)),
