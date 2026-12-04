@@ -1,9 +1,16 @@
 import type { Form } from "@/lib/catalog";
+import { layoutFor } from "@/lib/layouts";
+import { DeviceDrawing } from "./DeviceDrawing";
 
 const ACCENT = "var(--accent)";
 
-/** Generic line drawing of a device form factor. No product photos, no logos. */
-export function DeviceArt({ form, height = 56, label }: { form: Form; height?: number; label?: string }) {
+/**
+ * Line drawing of a device: the measured panel when we have one (device = "brand/device"),
+ * otherwise a generic drawing of its form factor. No product photos, no logos.
+ */
+export function DeviceArt({ form, height = 56, label, device }: { form: Form; height?: number; label?: string; device?: string }) {
+  const layout = device ? layoutFor(device) : undefined;
+  if (layout) return <DeviceDrawing layout={layout} height={height} label={label} labels={height >= 90} />;
   const parts: React.ReactNode[] = [];
   const line = { fill: "none", stroke: "currentColor", strokeWidth: 1.3 } as const;
   const hit = { fill: ACCENT, stroke: ACCENT, strokeWidth: 1.3 } as const;

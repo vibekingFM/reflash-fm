@@ -145,3 +145,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - 2026-12-04: FM-1- und SMK-37-Firmwares aus awesome-fm-1 (CC0, Texte übernommen) und
   aroum/fm1-custom-fw (ohne Lizenz, darum nur Name und GitHub-Adresse, Beschreibung aus dem Repo).
   Spiele als eigene Kategorie. Branch `fm1-quellen`.
+- 2026-12-04: Punkt 2 und 3 angefangen: genaue Zeichnungen von FM-1 und SMK-37, vermessen nach den
+  Produktfotos von M-VAVE (`src/lib/layouts.ts`). Jedes Bedienelement hat eine feste Kennung. Die
+  Tastenbelegung pro Firmware steht in `src/data/controls.ts`, in eigenen kurzen Worten aus dem
+  Handbuch des Makers, mit Link zum Original. Erste Firmwares: Polly und LOOM-8. Auf der
+  Firmware- und der Spielseite: Zeichnung mit Nummern, Zeigen auf eine Zeile markiert das Element.
+  Weitere Geräte und Firmwares folgen nach und nach.

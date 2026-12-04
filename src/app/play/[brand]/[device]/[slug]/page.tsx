@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EmulatorFrame } from "@/components/EmulatorFrame";
+import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
+import { controlsFor } from "@/data/controls";
+import { layoutFor } from "@/lib/layouts";
 import { PlayerInstall } from "@/components/PlayerInstall";
 import { Thumb } from "@/components/Thumb";
 import {
@@ -102,6 +105,10 @@ export default async function PlayerPage({ params }: { params: Params }) {
           )}
         </aside>
       </div>
+
+      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
+        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
+      )}
 
       <p className="small muted" style={{ marginTop: 18 }}>
         Emulation by{" "}

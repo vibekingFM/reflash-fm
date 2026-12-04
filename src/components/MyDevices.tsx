@@ -48,7 +48,7 @@ export function DeviceGrid({ choices }: { choices: DeviceChoice[] }) {
             className="flex h-full flex-col rounded-2xl border border-line bg-surface p-3 pr-12 text-fg-2 no-underline transition-colors hover:border-accent"
           >
             <span className="mb-2 block text-fg-2">
-              <DeviceArt form={d.form} height={44} />
+              <DeviceArt form={d.form} device={d.key} height={44} />
             </span>
             <span className="text-xs text-fg-3">{d.brand}</span>
             <span className="text-sm font-semibold leading-snug text-fg">{d.name}</span>

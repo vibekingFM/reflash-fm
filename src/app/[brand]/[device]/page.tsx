@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DeviceArt } from "@/components/DeviceArt";
+import { layoutFor } from "@/lib/layouts";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
 import { Installer } from "@/components/Installer";
 import { OwnToggle } from "@/components/MyDevices";
@@ -80,7 +81,7 @@ export default async function DevicePage({ params }: { params: Params }) {
         {device.name}
       </p>
       <section className="device-head">
-        <DeviceArt form={device.form} height={96} label={`Drawing of a ${title}-style device`} />
+        <DeviceArt form={device.form} device={`${b}/${d}`} height={96} label={layoutFor(`${b}/${d}`) ? `Drawing of the ${title}` : `Drawing of a ${title}-style device`} />
         <div>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <h1 className="m-0">{title} custom firmware</h1>

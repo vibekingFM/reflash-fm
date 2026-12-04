@@ -15,7 +15,10 @@ import {
   Star,
   Tag,
 } from "@phosphor-icons/react/dist/ssr";
+import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
+import { controlsFor } from "@/data/controls";
+import { layoutFor } from "@/lib/layouts";
 import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
 import { Thumb } from "@/components/Thumb";
@@ -279,6 +282,10 @@ export default async function FirmwarePage({ params }: { params: Params }) {
           </section>
         </aside>
       </div>
+
+      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
+        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
+      )}
 
       {related.length > 0 && (
         <section aria-labelledby="rel-h" className="mt-20">
