@@ -17,7 +17,7 @@ import path from "node:path";
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const FRESH = 3 * 365 * 24 * 60 * 60 * 1000;
 const FIRMWARE_WORD = /\b(firmware|custom os|alternative os|\bos\b|mod|mods|hack|replacement|operating system)\b/i;
-const NOT_FIRMWARE = /\b(awesome|list of|editor only|sample pack|presets? pack|patch(es)? for|librarian|max for live|m4l|vst|plugin|ableton live set|case|enclosure|3d print|pcb only)\b/i;
+const NOT_FIRMWARE = /\b(awesome|list of|editor only|sample pack|presets? pack|patch(es)? for|librarian|max for live|m4l|vst3?|plug-?ins?|lv2|companion app|ableton live set|case|enclosure|3d print|pcb only)\b/i;
 
 /**
  * Names a repository would use for a device. Short, unique names are used as they are; generic
@@ -64,9 +64,27 @@ function aliasesFor(device) {
 
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/[-\s]/g, "[-\\s]?");
 
+const repoText = (repo) => `${repo.name} ${repo.description ?? ""} ${(repo.topics ?? []).join(" ")}`;
+const nameRe = (n) => new RegExp(`(^|[^a-z0-9])${escape(n)}([^a-z0-9]|$)`, "i");
+
 function mentions(repo, names) {
-  const text = `${repo.name} ${repo.description ?? ""} ${(repo.topics ?? []).join(" ")}`;
-  return names.some((n) => new RegExp(`(^|[^a-z0-9])${escape(n)}([^a-z0-9]|$)`, "i").test(text));
+  const text = repoText(repo);
+  return names.some((n) => nameRe(n).test(text));
+}
+
+/**
+ * How well a repository fits a device; lower is better, null means it doesn't fit.
+ * "firmware for the M-VAVE FM-1" beats a device named earlier ("CLATTER's LXR-02 ... for the FM-1"),
+ * and a repository that names another brand but not this one ("Roland SP-808 ... sampler") is out.
+ */
+function fit(repo, brandName, names, allBrands) {
+  const text = repoText(repo);
+  const pos = Math.min(...names.map((n) => text.search(nameRe(n))).filter((i) => i >= 0));
+  if (!Number.isFinite(pos)) return null;
+  const ownBrand = nameRe(brandName).test(text);
+  if (!ownBrand && allBrands.some((b) => b !== brandName && b.length > 3 && nameRe(b).test(text))) return null;
+  const forThis = names.some((n) => new RegExp(`\\b(for|on) (the |an? |your )?(${escape(brandName)} )?${escape(n)}`, "i").test(text));
+  return (forThis ? 0 : 1000) + pos;
 }
 
 function looksLikeFirmware(repo) {
@@ -109,11 +127,17 @@ export async function discover(devices, token, cacheFile) {
     return cache.entries ?? [];
   }
 
+  // A repository can turn up for several devices; it goes to the one it fits best.
+  const allBrands = [...new Set(devices.map((d) => d.brand.name))];
   const found = new Map();
-  const add = (repo, brand, device) => {
+  const add = (repo, brand, device, names) => {
+    const score = fit(repo, brand, names, allBrands);
+    if (score == null) return;
     const key = repo.full_name.toLowerCase();
-    if (found.has(key)) return;
+    const had = found.get(key);
+    if (had && had.score <= score) return;
     found.set(key, {
+      score,
       brand,
       device,
       name: repo.name,
@@ -128,8 +152,7 @@ export async function discover(devices, token, cacheFile) {
   // 1. Makers who tagged their repository.
   for (const repo of await search("topic:synthcoders-firmware", token)) {
     if (!usable(repo)) continue;
-    const hit = devices.find(({ device }) => mentions(repo, aliasesFor(device)));
-    if (hit) add(repo, hit.brand.name, hit.device.name);
+    for (const { brand, device } of devices) add(repo, brand.name, device.name, aliasesFor(device));
   }
 
   // 2. A careful search per device.
@@ -138,12 +161,12 @@ export async function discover(devices, token, cacheFile) {
     if (!names.length) continue;
     const query = `${names.map((n) => `"${n}"`).join(" OR ")} firmware`;
     for (const repo of await search(query, token)) {
-      if (usable(repo) && mentions(repo, names) && looksLikeFirmware(repo)) add(repo, brand.name, device.name);
+      if (usable(repo) && mentions(repo, names) && looksLikeFirmware(repo)) add(repo, brand.name, device.name, names);
     }
     await new Promise((r) => setTimeout(r, 2200)); // stay under 30 searches a minute
   }
 
-  const entries = [...found.values()];
+  const entries = [...found.values()].map(({ score, ...e }) => e);
   await mkdir(path.dirname(cacheFile), { recursive: true });
   await writeFile(cacheFile, JSON.stringify({ fetchedAt: new Date().toISOString(), entries }, null, 1));
   console.log(`Discover: ${entries.length} found on GitHub`);
