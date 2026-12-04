@@ -4819,5 +4819,5747 @@
     "topics": [],
     "homepage": null,
     "release": null
+  },
+  "zvenson/dxsloop": {
+    "fetchedAt": "2026-12-04T16:21:34.432Z",
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T15:44:06Z",
+    "createdAt": "2026-10-06T06:01:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A live groovebox firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v4.0.2",
+      "date": "2026-11-27T11:59:34Z"
+    }
+  },
+  "deadactive/hortator": {
+    "fetchedAt": "2026-12-04T16:21:35.060Z",
+    "stars": 73,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-11T13:02:01Z",
+    "createdAt": "2026-10-07T10:56:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Hortator is an M-VAVE FM-1 custom firmware based on Felucca",
+    "release": {
+      "tag": "drum-v1.0.1",
+      "date": "2026-11-03T23:10:49Z"
+    }
+  },
+  "jadamsowers/fm1-fimba": {
+    "fetchedAt": "2026-12-04T16:21:35.850Z",
+    "stars": 24,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T18:41:59Z",
+    "createdAt": "2026-10-08T01:32:30Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "kalimba",
+      "m-vave",
+      "mbira",
+      "physical-modeling",
+      "synthesizer",
+      "webassembly"
+    ],
+    "homepage": "https://jadamsowers.github.io/fm1-fimba/",
+    "description": "FiMba-1: a physically modelled kalimba (thumb piano) firmware for the M-VAVE FM-1, with mbira patterns, tape, grains and more. Built on Felucca, X0X and FoMni.",
+    "release": null
+  },
+  "zvenson/zp12": {
+    "fetchedAt": "2026-12-04T16:21:36.640Z",
+    "stars": 39,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T14:09:23Z",
+    "createdAt": "2026-10-07T15:33:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "attempt to Sp12 on Fm-1 m-vave",
+    "release": null
+  },
+  "charlesvestal/fm1-ctl": {
+    "fetchedAt": "2026-12-04T16:21:37.323Z",
+    "stars": 31,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T17:03:09Z",
+    "createdAt": "2026-10-08T10:49:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-ctl/",
+    "description": "CTL-1: a MIDI controller firmware for the M-VAVE FM-1, with General MIDI sounds of its own",
+    "release": {
+      "tag": "v1.1.1",
+      "date": "2026-11-29T16:44:39Z"
+    }
+  },
+  "cartesive/fumi-1": {
+    "fetchedAt": "2026-12-04T16:21:37.988Z",
+    "stars": 22,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T11:13:55Z",
+    "createdAt": "2026-10-09T09:51:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FuMi-1: custom firmware for the M-VAVE FM-1 inspired by the Suiko ST-50 shigin conductor (a fork of FoMni)",
+    "release": {
+      "tag": "fumi-1.1.1",
+      "date": "2026-11-18T11:14:02Z"
+    }
+  },
+  "math0ne/fm1-chord": {
+    "fetchedAt": "2026-12-04T16:21:38.664Z",
+    "stars": 16,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T17:02:00Z",
+    "createdAt": "2026-10-06T18:25:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A chord machine instrument firmware for the M-VAVE FM-1, built on Felucca",
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-09T20:14:27Z"
+    }
+  },
+  "eli7vh/felucca": {
+    "fetchedAt": "2026-12-04T16:21:39.452Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T19:32:12Z",
+    "createdAt": "2026-10-08T00:46:38Z",
+    "archived": false,
+    "topics": [
+      "felucca-mod",
+      "midi-controller",
+      "minilab-3"
+    ],
+    "homepage": null,
+    "description": "Felucca Mod: standalone MiniLab 3 control for FM-1, fine track mixing, DJ filter, momentary effects and MIDI feedback.",
+    "release": {
+      "tag": "1.0.5.2-midi23",
+      "date": "2026-10-09T15:59:34Z"
+    }
+  },
+  "quixotic7/purplemonkeyfm1": {
+    "fetchedAt": "2026-12-04T16:21:40.064Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-08T10:32:56Z",
+    "createdAt": "2026-10-08T05:02:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MVave FM-1 Firmware for kids",
+    "release": null
+  },
+  "hericdk/fm1-quest": {
+    "fetchedAt": "2026-12-04T16:21:40.811Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T19:23:53Z",
+    "createdAt": "2026-10-06T23:53:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A live RPG Adventure inside your M-VAVE FM-1",
+    "release": {
+      "tag": "quest-43",
+      "date": "2026-11-02T19:23:53Z"
+    }
+  },
+  "shaw-core/sloop_alg02": {
+    "fetchedAt": "2026-12-04T16:21:41.402Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-10-07T06:22:40Z",
+    "createdAt": "2026-10-05T18:23:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "ip2k/lunar-modulator": {
+    "fetchedAt": "2026-12-04T16:21:42.271Z",
+    "stars": 63,
+    "license": "MIT",
+    "pushedAt": "2026-11-15T05:50:52Z",
+    "createdAt": "2026-09-06T23:08:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://ip2k.github.io/lunar-modulator/",
+    "description": "Lunar Modulator — INTERGALACTIC MODULATION STATION. Open firmware for the M-VAVE FM-1: sound engines, a sequencer and a playable browser simulator. Preview: Lunar has not run on an FM-1 yet.",
+    "release": null
+  },
+  "novalenti/fm1-polyseq": {
+    "fetchedAt": "2026-12-04T16:21:42.951Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-10-29T21:01:10Z",
+    "createdAt": "2026-09-03T04:26:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Polyphonic 16-step sequencer and HAL for the M-VAVE FM-1 synthesizer (JieLi AC7911B8, pi32v2). Strict C99, zero-malloc.",
+    "release": null
+  },
+  "w0ts/optimist": {
+    "fetchedAt": "2026-12-04T16:21:43.730Z",
+    "stars": 42,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T07:32:00Z",
+    "createdAt": "2026-10-08T13:39:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://w0ts.github.io/optimist/",
+    "description": "Optimist: an open, modular firmware platform for the M-VAVE FM-1 (from SLOOP / Felucca)",
+    "release": {
+      "tag": "v0.5",
+      "date": "2026-12-02T12:30:49Z"
+    }
+  },
+  "catacombius/notesorcery": {
+    "fetchedAt": "2026-12-04T16:21:44.609Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-20T06:42:16Z",
+    "createdAt": "2026-10-09T09:39:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "custom FM-1 Firmware with android / ableton integration",
+    "release": null
+  },
+  "nicodesy06/fm1-move": {
+    "fetchedAt": "2026-12-04T16:21:45.383Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-15T15:44:58Z",
+    "createdAt": "2026-10-10T11:29:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "apiel/fm1-tribe": {
+    "fetchedAt": "2026-12-04T16:21:46.064Z",
+    "stars": 14,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T20:46:32Z",
+    "createdAt": "2026-10-10T21:30:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "chancethemaker/felucca": {
+    "fetchedAt": "2026-12-04T16:21:46.849Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-12T20:20:08Z",
+    "createdAt": "2026-10-04T03:01:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": null
+  },
+  "charlesvestal/fm1-monk": {
+    "fetchedAt": "2026-12-04T16:21:47.550Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:36:11Z",
+    "createdAt": "2026-10-14T15:22:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-monk/",
+    "description": "MONK-1: twelve singers for the M-VAVE FM-1. MonkSynth with velocity and pressure from the FM-1's own keys",
+    "release": {
+      "tag": "v0.10.1",
+      "date": "2026-11-29T16:30:17Z"
+    }
+  },
+  "charlesvestal/fm1-velocity": {
+    "fetchedAt": "2026-12-04T16:21:48.140Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-07T13:05:50Z",
+    "createdAt": "2026-10-14T07:02:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Velo: velocity and aftertouch from the M-VAVE FM-1's keys, no hardware mods (custom firmware on Felucca's platform)",
+    "release": null
+  },
+  "cmlarsen/fm1-rocket-os": {
+    "fetchedAt": "2026-12-04T16:21:48.879Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-12T11:48:35Z",
+    "createdAt": "2026-10-11T03:48:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Clip-launching performance firmware for the M-VAVE FM-1 (GPL-3.0, forked from X0X)",
+    "release": null
+  },
+  "dspaudio/mc-1": {
+    "fetchedAt": "2026-12-04T16:21:49.612Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-20T15:50:54Z",
+    "createdAt": "2026-10-14T04:31:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MC-1: original groovebox firmware for M-VAVE FM-1 — LA-inspired, acid and synthesized drums",
+    "release": {
+      "tag": "v1.2.0",
+      "date": "2026-10-20T15:51:04Z"
+    }
+  },
+  "echoe/felucca_seq_per_track": {
+    "fetchedAt": "2026-12-04T16:21:50.579Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T16:36:07Z",
+    "createdAt": "2026-10-09T04:20:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://echoe.github.io/argo_fm1/",
+    "description": "This custom firmware for the M-VAVE FM-1 is a Felucca modification written via free LLM. It adds 8 sequences you can swap between per track, sequence chaining, a generative arp engine, playable/saveable chord mode, engines, and preset swaps. It removes all sampling engines. Documentation on unique features is in the README. ",
+    "release": {
+      "tag": "v1.8.6",
+      "date": "2026-11-27T05:57:51Z"
+    }
+  },
+  "erbubar23/bubba-machine": {
+    "fetchedAt": "2026-12-04T16:21:51.538Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-25T00:52:01Z",
+    "createdAt": "2026-10-10T02:48:49Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "gpl3",
+      "groovebox",
+      "m-vave-fm1",
+      "sequencer",
+      "synthesizer"
+    ],
+    "homepage": "https://erbubar23.github.io/bubba-machine/",
+    "description": "Bubba Machine: firmware libre (GPL-3.0) de groovebox de 6 pistas para el M-VAVE FM-1",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-10T19:00:49Z"
+    }
+  },
+  "illuminus5/skiff": {
+    "fetchedAt": "2026-12-04T16:21:52.197Z",
+    "stars": 231,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T20:19:28Z",
+    "createdAt": "2026-10-12T22:55:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://illuminus5.github.io/skiff/",
+    "description": "Six-track groovebox firmware for the M-VAVE FM-1: 14 synth and drum engines, a 64-step sequencer, patterns and songs, live performance, and a browser editor. Built on Felucca.",
+    "release": {
+      "tag": "v2.7.2",
+      "date": "2026-11-25T20:19:38Z"
+    }
+  },
+  "nzimas/tonitor": {
+    "fetchedAt": "2026-12-04T16:21:52.781Z",
+    "stars": 35,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T21:07:15Z",
+    "createdAt": "2026-10-14T13:00:40Z",
+    "archived": false,
+    "topics": [
+      "ambient",
+      "electroacoustic",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "synthesizer"
+    ],
+    "homepage": "https://nzimas.github.io/tonitor/",
+    "description": "Tonitor: acousmatic firmware for the M-VAVE FM-1 — electroacoustic experimentation, live ambient, sound exploration. Not a groovebox.",
+    "release": null
+  },
+  "oscillr/duell": {
+    "fetchedAt": "2026-12-04T16:21:53.457Z",
+    "stars": 25,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T01:50:42Z",
+    "createdAt": "2026-10-11T19:06:43Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "MultiMorphing Bi-timbral Synthesizer · by OSCILL/R for M-VAVE FM-1",
+    "release": {
+      "tag": "v1.5.1",
+      "date": "2026-11-30T01:52:51Z"
+    }
+  },
+  "patttf/fm-106": {
+    "fetchedAt": "2026-12-04T16:21:54.386Z",
+    "stars": 24,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-14T23:09:21Z",
+    "createdAt": "2026-10-11T04:14:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A port of KR-106 to the MVAVE FM-1",
+    "release": {
+      "tag": "1.02",
+      "date": "2026-11-14T22:27:01Z"
+    }
+  },
+  "rustypawz/fm1-hyp1": {
+    "fetchedAt": "2026-12-04T16:21:55.059Z",
+    "stars": 35,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T20:23:43Z",
+    "createdAt": "2026-10-13T00:39:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-amb/",
+    "description": "HYP-1: a generative techno machine for the M-VAVE FM-1, Build on the AMB1",
+    "release": null
+  },
+  "sikkenworks/beetle": {
+    "fetchedAt": "2026-12-04T16:21:55.753Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T12:07:13Z",
+    "createdAt": "2026-10-14T10:56:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sikkenworks.github.io/BEETLE/",
+    "description": "The tracker for the M-Vave FM1",
+    "release": {
+      "tag": "V1.90.0",
+      "date": "2026-11-26T12:07:13Z"
+    }
+  },
+  "sikkenworks/etch": {
+    "fetchedAt": "2026-12-04T16:21:56.344Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T14:24:10Z",
+    "createdAt": "2026-10-12T08:30:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sikkenworks.github.io/ETCH/",
+    "description": "DRAW. MORPH. MODULATE. M-VAVE FM1",
+    "release": {
+      "tag": "V1.88",
+      "date": "2026-10-30T14:19:27Z"
+    }
+  },
+  "twochannels/cs-1": {
+    "fetchedAt": "2026-12-04T16:21:56.936Z",
+    "stars": 12,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T14:44:17Z",
+    "createdAt": "2026-10-14T09:25:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.3.2",
+      "date": "2026-10-22T08:57:28Z"
+    }
+  },
+  "wulgaren/araminta": {
+    "fetchedAt": "2026-12-04T16:21:57.648Z",
+    "stars": 17,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T07:04:10Z",
+    "createdAt": "2026-10-11T07:24:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": {
+      "tag": "v4.9",
+      "date": "2026-11-26T13:41:18Z"
+    }
+  },
+  "actuallysparky/fm-1-unholy-union-generative-drone-firmware": {
+    "fetchedAt": "2026-12-04T16:21:58.300Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-28T14:53:51Z",
+    "createdAt": "2026-10-13T23:49:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://actuallysparky.github.io/FM-1-Unholy-Union-generative-drone-firmware/",
+    "description": "UnholyUnion: generative ambient and drone firmware for the FM-1, with Immaculate Permutation. Built on Felucca and Jangada.",
+    "release": null
+  },
+  "anonymousacademe/fm-1-tripdeck": {
+    "fetchedAt": "2026-12-04T16:21:59.109Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T14:02:22Z",
+    "createdAt": "2026-10-14T06:37:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Psychedelic synth firmware for the M-VAVE FM-1. Every screen is an animated picture, and its four knobs change the sound and the picture together. Sitar and tamboura, pads, organ and Leslie, FM bells, shimmer reverb, vowel filter, spiral echo.",
+    "release": null
+  },
+  "alexanderseel/therefmb1rth": {
+    "fetchedAt": "2026-12-04T16:21:59.768Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-10-16T07:44:58Z",
+    "createdAt": "2026-10-07T07:51:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "The rebirth of Fm1",
+    "release": null
+  },
+  "devrvega/ind-1": {
+    "fetchedAt": "2026-12-04T16:22:00.680Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:00:54Z",
+    "createdAt": "2026-10-15T14:49:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "IND-1 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:17Z"
+    }
+  },
+  "devrvega/lcd-4": {
+    "fetchedAt": "2026-12-04T16:22:01.497Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:00:57Z",
+    "createdAt": "2026-10-15T14:10:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LCD-4 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:22Z"
+    }
+  },
+  "dsablic/sidou": {
+    "fetchedAt": "2026-12-04T16:22:02.154Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T23:46:00Z",
+    "createdAt": "2026-10-14T19:51:41Z",
+    "archived": false,
+    "topics": [
+      "bluetooth-midi",
+      "c64",
+      "chiptune",
+      "firmware",
+      "goattracker",
+      "m-vave-fm1",
+      "midi",
+      "sid",
+      "synthesizer",
+      "tracker"
+    ],
+    "homepage": "https://dsablic.github.io/sidou/",
+    "description": "GPL firmware that turns the M-VAVE FM-1 into a C64 SID machine: two SIDs on two cores, measured against real chips, a GoatTracker 2 tracker and sequencer with swing, Euclid, ratchets, punch pads and a queued next pattern, .sid playback and .sid to song, LAB for sounds, multitimbral MIDI, songs from any AI chat, Bluetooth MIDI and a browser demo.",
+    "release": {
+      "tag": "v2.1.0",
+      "date": "2026-12-01T23:45:20Z"
+    }
+  },
+  "erikdevos/glitchbox": {
+    "fetchedAt": "2026-12-04T16:22:02.862Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T14:27:25Z",
+    "createdAt": "2026-10-12T20:02:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "M-VAVE FM-1 software",
+    "release": null
+  },
+  "evanyerburgh/niagara-drift": {
+    "fetchedAt": "2026-12-04T16:22:03.574Z",
+    "stars": 27,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T06:58:27Z",
+    "createdAt": "2026-10-14T15:39:59Z",
+    "archived": false,
+    "topics": [
+      "ambient",
+      "custom-firmware",
+      "drone",
+      "drone-music",
+      "drone-synth",
+      "experimental-music",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "m-vave-fm-1",
+      "m-vave-fm1",
+      "mvave",
+      "mvave-fm1",
+      "noise",
+      "sound-design",
+      "synth-firmware",
+      "synthesizer",
+      "synthesizers"
+    ],
+    "homepage": "https://evanyerburgh.github.io/niagara-drift/",
+    "description": "Drone synthesizer firmware for the M-VAVE FM-1. Two drones that breathe and drift on their own, shaped by hand: from hypnotic and blissful to harsh, beating and self-oscillating. Presets and macros for instant ambient textures, and deep controls to pilot them into outer space.",
+    "release": {
+      "tag": "v0.4",
+      "date": "2026-12-01T06:56:50Z"
+    }
+  },
+  "pjac1810/duodrone": {
+    "fetchedAt": "2026-12-04T16:22:04.220Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T09:23:08Z",
+    "createdAt": "2026-10-27T14:46:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "M VAVE FM1 firmware project for drone music",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-11-09T09:23:08Z"
+    }
+  },
+  "ficusficusov/coralflower": {
+    "fetchedAt": "2026-12-04T16:22:04.929Z",
+    "stars": 36,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T14:15:09Z",
+    "createdAt": "2026-10-14T23:03:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Chord-instrument firmware for the M-VAVE FM-1, after ChoralRoot FM-1 and Felucca (GPL-3.0)",
+    "release": {
+      "tag": "v8.0",
+      "date": "2026-12-04T12:14:07Z"
+    }
+  },
+  "fvalente/gammawave-fm1": {
+    "fetchedAt": "2026-12-04T16:22:05.562Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T21:14:32Z",
+    "createdAt": "2026-10-15T20:14:33Z",
+    "archived": false,
+    "topics": [
+      "drum-machine",
+      "firmware",
+      "fm-1",
+      "gammawave",
+      "m-vave",
+      "synthesizer",
+      "trap",
+      "wavetable",
+      "web-audio",
+      "webmidi"
+    ],
+    "homepage": "https://gammawaveaudio.com/",
+    "description": "Pocket GammaWave (GW-1) — Dual-core M-VAVE FM-1 custom firmware & Web Studio: Solar Hearth wavetable physics, FFT spectrogram filter, 4-track tape deck & 49-genre song generator (Trap ATL, UK Drill, Dark Trap, Rage). Companion to GammaWave VST.",
+    "release": {
+      "tag": "v1.2.1-GW",
+      "date": "2026-10-26T21:14:32Z"
+    }
+  },
+  "gaumondp/patricktronics": {
+    "fetchedAt": "2026-12-04T16:22:06.188Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-11T16:55:10Z",
+    "createdAt": "2026-10-11T16:50:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Generative Patricktronics layer on the Felucca FM-1 firmware (GPL-3.0 fork)",
+    "release": null
+  },
+  "zvenson/obervave": {
+    "fetchedAt": "2026-12-04T16:22:06.814Z",
+    "stars": 75,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T16:16:21Z",
+    "createdAt": "2026-10-13T08:25:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v3.7",
+      "date": "2026-12-04T16:02:37Z"
+    }
+  },
+  "rastapopolix/tessera": {
+    "fetchedAt": "2026-12-04T16:22:07.539Z",
+    "stars": 41,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T16:15:52Z",
+    "createdAt": "2026-10-11T21:24:13Z",
+    "archived": false,
+    "topics": [
+      "algorithmic-composition",
+      "firmware",
+      "fm-1",
+      "fm-synthesis",
+      "generative-music",
+      "m-vave",
+      "sequencer",
+      "synthesizer",
+      "tessera"
+    ],
+    "homepage": "https://rastapopolix.github.io/tessera/",
+    "description": "Tessera: firmware for composing through systems on the M-Vave FM-1. 13 generators, song forms and a long form that shapes a whole piece, with modulation on four tracks.",
+    "release": {
+      "tag": "v3.7.7",
+      "date": "2026-12-02T23:47:53Z"
+    }
+  },
+  "megagott/mycelium-fm1": {
+    "fetchedAt": "2026-12-04T16:22:08.211Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-14T06:04:02Z",
+    "createdAt": "2026-10-14T05:54:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MYCELIUM: free open-source Forest, Psytrance, Goa and Hitech firmware for M-VAVE FM-1. Based on Felucca and SLOOP.",
+    "release": null
+  },
+  "kemsthesage/reggae-os": {
+    "fetchedAt": "2026-12-04T16:22:08.881Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T21:54:36Z",
+    "createdAt": "2026-10-15T05:57:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "REGGAE-OS: hardware-first reggae synthesizer firmware for M-VAVE FM-1, based on Felucca",
+    "release": null
+  },
+  "konsumer/fomajam": {
+    "fetchedAt": "2026-12-04T16:22:09.669Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T02:29:37Z",
+    "createdAt": "2026-10-15T05:50:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "http://konsumer.js.org/fomajam/",
+    "description": "A synth & drum machine in the classic step-grid style: analog, supersaw, FM, 909, 808, 707, 606, DMX and more, a machine per voice, accents and patterns. Everything is MIDI-routable.",
+    "release": {
+      "tag": "v0.1.12",
+      "date": "2026-11-10T02:31:16Z"
+    }
+  },
+  "risseraka/fm1-tracker-ketch": {
+    "fetchedAt": "2026-12-04T16:22:10.189Z",
+    "notFound": true
+  },
+  "reytian/fm1-min1": {
+    "fetchedAt": "2026-12-04T16:22:10.565Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-05T14:44:40Z",
+    "createdAt": "2026-10-16T02:45:09Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "generative-music",
+      "m-vave",
+      "minimalism",
+      "synthesizer"
+    ],
+    "homepage": "https://reytian.github.io/fm1-min1/",
+    "description": "Minimalist music for the M-VAVE FM-1: a self-playing ensemble anyone can take over. Inspired by FM1-AMB and Philip Glass.",
+    "release": {
+      "tag": "v0.2.2",
+      "date": "2026-11-05T14:43:37Z"
+    }
+  },
+  "miketsak/evanders-music-box--fm-1-larp-firmware": {
+    "fetchedAt": "2026-12-04T16:22:11.185Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-10-16T23:24:57Z",
+    "createdAt": "2026-10-15T19:34:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v1.5.2",
+      "date": "2026-10-16T23:24:58Z"
+    }
+  },
+  "tensor-programming/fm1-t1": {
+    "fetchedAt": "2026-12-04T16:22:11.823Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-14T09:02:19Z",
+    "createdAt": "2026-10-14T08:35:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Fm1 firmware with Torso T1 functionality. ",
+    "release": null
+  },
+  "johnskiller/driftseq": {
+    "fetchedAt": "2026-12-04T16:22:12.492Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-26T07:12:18Z",
+    "createdAt": "2026-10-14T10:16:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "DriftSeq — 16-track polymetric master MIDI sequencer for the M-VAVE FM-1 (paper-first)",
+    "release": null
+  },
+  "terkwerx/crepuscular_homunculus": {
+    "fetchedAt": "2026-12-04T16:22:13.181Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T22:26:27Z",
+    "createdAt": "2026-10-13T11:07:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://terkinstein.com/",
+    "description": "Free standalone synth and four-track groovebox firmware for the M-VAVE FM-1, by TERKINSTEIN.",
+    "release": {
+      "tag": "v0.26.19",
+      "date": "2026-10-27T04:27:51Z"
+    }
+  },
+  "theshrimpblimp/pigeon": {
+    "fetchedAt": "2026-12-04T16:22:13.812Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-29T05:28:39Z",
+    "createdAt": "2026-10-11T02:38:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://theshrimpblimp.com/pigeon/",
+    "description": "Free and open-source performance sampler firmware for the M-VAVE FM1. Chop samples, play drums, sequence beats, and perform live. Based on Felucca; GPL-3.0-only.",
+    "release": {
+      "tag": "v0.5.0-beta.1",
+      "date": "2026-10-21T18:40:27Z"
+    }
+  },
+  "tradiuz/fm1-barge": {
+    "fetchedAt": "2026-12-04T16:22:14.407Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-14T13:21:37Z",
+    "createdAt": "2026-10-14T13:20:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "aceyprime/zen-1": {
+    "fetchedAt": "2026-12-04T16:22:15.083Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T20:37:01Z",
+    "createdAt": "2026-10-17T20:22:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "ZEN-1 (禅): ambient custom firmware for the M-VAVE FM-1. Living Japanese scenes (cherry blossoms on a river, a koi pond, fireflies under a real moon) where every movement you see is a note you hear. Play along on the keys. Try it in the browser, install from Chrome.",
+    "release": {
+      "tag": "v1.2",
+      "date": "2026-10-21T20:37:01Z"
+    }
+  },
+  "andrewgg88/s1vave": {
+    "fetchedAt": "2026-12-04T16:22:15.671Z",
+    "stars": 20,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T18:43:14Z",
+    "createdAt": "2026-10-25T06:39:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "S1Vave: 8-voice virtual analog tweak synth firmware for M-VAVE FM-1 (SH-101 / S-1 parity)",
+    "release": {
+      "tag": "v2.0.1",
+      "date": "2026-11-13T18:44:32Z"
+    }
+  },
+  "antonioaltea/fmel-1": {
+    "fetchedAt": "2026-12-04T16:22:16.413Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T12:01:45Z",
+    "createdAt": "2026-10-10T00:26:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Personal Mellotron-style firmware for the M-VAVE FM-1: tape sounds colored with FX and lo-fi tape effects. Based on zvenson's dinghy repository.",
+    "release": {
+      "tag": "v1.3",
+      "date": "2026-11-10T10:38:55Z"
+    }
+  },
+  "aveycole/fm1-field": {
+    "fetchedAt": "2026-12-04T16:22:17.115Z",
+    "stars": 1,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-10-26T00:26:26Z",
+    "createdAt": "2026-10-25T00:39:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://aveycole.github.io/FM1-Field/",
+    "description": "FIELD — independent M-VAVE FM-1 firmware for Radio Aporee field recordings, with region browsing and an inline USB web flasher.",
+    "release": null
+  },
+  "benbadio/hera-fm1": {
+    "fetchedAt": "2026-12-04T16:22:17.808Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T22:30:16Z",
+    "createdAt": "2026-10-21T03:27:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "HERA: a J-6-style chord groovebox firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v1.1",
+      "date": "2026-10-21T22:10:27Z"
+    }
+  },
+  "benbadio/morpheus-fm1": {
+    "fetchedAt": "2026-12-04T16:22:18.479Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T17:03:50Z",
+    "createdAt": "2026-10-17T22:00:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "bonszaimusic/caravel": {
+    "fetchedAt": "2026-12-04T16:22:19.190Z",
+    "stars": 30,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T15:50:35Z",
+    "createdAt": "2026-10-19T07:14:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Caravel synthesizer firmware; independent Felucca fork.",
+    "release": {
+      "tag": "v1.2.2",
+      "date": "2026-11-28T15:50:59Z"
+    }
+  },
+  "bunglesociety/modular-one": {
+    "fetchedAt": "2026-12-04T16:22:19.792Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T15:00:32Z",
+    "createdAt": "2026-10-20T19:25:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Film-music firmware for the M-VAVE FM-1, based on Felucca",
+    "release": {
+      "tag": "v0.4.3-beta",
+      "date": "2026-11-26T15:00:33Z"
+    }
+  },
+  "charlesvestal/fm1-loom": {
+    "fetchedAt": "2026-12-04T16:22:20.385Z",
+    "stars": 112,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-12-03T21:09:56Z",
+    "createdAt": "2026-10-16T06:35:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LOOM-8: a groovebox inspired by the OP-XY: eight tracks on nine engines, step tricks and locks, weave, a conductor and throws",
+    "release": {
+      "tag": "v0.23",
+      "date": "2026-12-03T21:08:57Z"
+    }
+  },
+  "chinotto1/unibox": {
+    "fetchedAt": "2026-12-04T16:22:21.035Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-17T03:01:27Z",
+    "createdAt": "2026-10-17T02:01:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 firmware",
+    "release": null
+  },
+  "chmess/fm1-keyboard-academy": {
+    "fetchedAt": "2026-12-04T16:22:21.753Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-10-24T23:30:13Z",
+    "createdAt": "2026-10-24T23:07:35Z",
+    "archived": false,
+    "topics": [
+      "dx7",
+      "embedded",
+      "firmware",
+      "fm1",
+      "learning-keyboard",
+      "m-vave",
+      "midi",
+      "music-education",
+      "piano-learning",
+      "synthesizer",
+      "vibe-coded"
+    ],
+    "homepage": null,
+    "description": "Beginner-first learning firmware for the M-VAVE FM-1: guided lessons, illuminated keys, scoring and 30 melodies.",
+    "release": null
+  },
+  "co-oscillator/loom-fm-1": {
+    "fetchedAt": "2026-12-04T16:22:22.513Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T04:18:03Z",
+    "createdAt": "2026-10-18T14:34:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "5-track polyphonic synthesizer, sampler, and groovebox firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-10-18T14:35:38Z"
+    }
+  },
+  "cotrino/fm1-betis-mode": {
+    "fetchedAt": "2026-12-04T16:22:23.181Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-18T20:57:04Z",
+    "createdAt": "2026-10-18T19:15:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Betis-themed M-VAVE FM1 firmware and browser emulator based on the official FM1 Open SDK",
+    "release": null
+  },
+  "cotrino/fm1-cofrade": {
+    "fetchedAt": "2026-12-04T16:22:23.841Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-24T09:13:01Z",
+    "createdAt": "2026-10-24T09:12:51Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm1",
+      "m-vave",
+      "semana-santa"
+    ],
+    "homepage": "https://cotrino.github.io/fm1-cofrade/",
+    "description": "Firmware de Semana Santa (marchas cofrades) para el M-VAVE FM1, sobre el SDK oficial FM1 Open",
+    "release": null
+  },
+  "d0pe1/md-one": {
+    "fetchedAt": "2026-12-04T16:22:24.503Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T09:13:17Z",
+    "createdAt": "2026-10-16T23:22:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MD-1 - a Mutable-derived drone machine for the M-VAVE FM-1 (JieLi AC791N). Firmware, fixed-point DSP, and the measurements behind both.",
+    "release": null
+  },
+  "davidpryan/haunted-fm1": {
+    "fetchedAt": "2026-12-04T16:22:25.286Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-21T05:31:04Z",
+    "createdAt": "2026-10-21T05:11:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Five generative firmwares for the M-VAVE FM-1: haunted ambient with meaningful controls",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-10-21T05:25:43Z"
+    }
+  },
+  "davidpryan/witchbox": {
+    "fetchedAt": "2026-12-04T16:22:25.871Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T00:06:00Z",
+    "createdAt": "2026-10-22T00:04:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "WitchBox: a six-track 2-step / melodic dubstep groovebox firmware for the M-VAVE FM-1",
+    "release": null
+  },
+  "de-pattern/ravel_fm1": {
+    "fetchedAt": "2026-12-04T16:22:26.583Z",
+    "stars": 37,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T10:46:54Z",
+    "createdAt": "2026-10-19T14:05:52Z",
+    "archived": false,
+    "topics": [
+      "audioproduction",
+      "customfirmware",
+      "m-vave",
+      "m-vave-fm1",
+      "sounddesign",
+      "synthesis",
+      "synthesiser"
+    ],
+    "homepage": "https://de-pattern.github.io/Ravel_FM1/",
+    "description": "Custom firmware that turns the M-VAVE FM-1 into an eight-track groovebox for sound design: synth, struck and drum-machine tracks that trigger, excite and modulate one another",
+    "release": {
+      "tag": "v1.48.0",
+      "date": "2026-11-28T10:49:46Z"
+    }
+  },
+  "deabrewcontato-code/selva1": {
+    "fetchedAt": "2026-12-04T16:22:27.224Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T22:33:22Z",
+    "createdAt": "2026-10-18T17:55:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Selva1: sintetizador da DeAbrew inspirado na selva d pedra de São Paulo. Web, plugin VST3/AU e M-VAVE FM1.",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-18T22:30:27Z"
+    }
+  },
+  "deamonslinky/perf-1": {
+    "fetchedAt": "2026-12-04T16:22:27.922Z",
+    "stars": 18,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T22:12:47Z",
+    "createdAt": "2026-10-25T16:28:23Z",
+    "archived": false,
+    "topics": [
+      "dx7",
+      "embedded",
+      "firmware",
+      "fm1",
+      "generative-music",
+      "groovebox",
+      "m-vave",
+      "midi",
+      "synthesizer",
+      "webusb"
+    ],
+    "homepage": "https://deamonslinky.github.io/PERF-1/",
+    "description": "Live-performance firmware for the M-VAVE FM-1. Ten genres of self-playing music you steer in real time: auto-DJ, a deep drum sequencer, an acid line that answers itself, DX7 voices (load your own), effects and a web editor. Try it in your browser.",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-11-25T22:07:45Z"
+    }
+  },
+  "delirioux/flyfish": {
+    "fetchedAt": "2026-12-04T16:22:28.562Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T17:01:22Z",
+    "createdAt": "2026-10-18T20:51:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Chopin Etude #1",
+    "release": {
+      "tag": "v1.1.1",
+      "date": "2026-11-07T23:26:50Z"
+    }
+  },
+  "delirioux/makohai": {
+    "fetchedAt": "2026-12-04T16:22:29.155Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T20:53:45Z",
+    "createdAt": "2026-10-17T12:43:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://delirioux.github.io/makohai/",
+    "description": "Generative tracker grooves for the FM-1, razor sharp.",
+    "release": {
+      "tag": "v1.4",
+      "date": "2026-11-04T22:22:45Z"
+    }
+  },
+  "delirioux/tuna": {
+    "fetchedAt": "2026-12-04T16:22:29.821Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T17:01:17Z",
+    "createdAt": "2026-10-11T09:25:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Tuna: Generative music from Bach to lo-fi.",
+    "release": {
+      "tag": "v1.2",
+      "date": "2026-11-04T23:55:03Z"
+    }
+  },
+  "devrvega/bop-1": {
+    "fetchedAt": "2026-12-04T16:22:30.482Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:00:48Z",
+    "createdAt": "2026-10-18T16:13:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "BOP-1 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:03Z"
+    }
+  },
+  "devrvega/rom-1": {
+    "fetchedAt": "2026-12-04T16:22:31.044Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:00:59Z",
+    "createdAt": "2026-10-16T19:34:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "ROM-1 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:22Z"
+    }
+  },
+  "dpwe/fm1-amy": {
+    "fetchedAt": "2026-12-04T16:22:31.711Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T14:02:56Z",
+    "createdAt": "2026-10-22T03:23:54Z",
+    "archived": false,
+    "topics": [
+      "amy",
+      "firmware",
+      "m-vave-fm1",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "AMY's Juno-60 patches as a six-voice synth on the M-VAVE FM-1 (built on X0X and Felucca)",
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-11-10T14:03:17Z"
+    }
+  },
+  "dzwerg/golana-dz": {
+    "fetchedAt": "2026-12-04T16:22:32.445Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T10:47:01Z",
+    "createdAt": "2026-10-16T23:42:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Golana DZ Edition – Custom firmware for M-VAVE FM-1 with 64-step sequencer, song mode and USB MIDI OUT.",
+    "release": null
+  },
+  "eldontyrellcorp/mini-tone": {
+    "fetchedAt": "2026-12-04T16:22:33.230Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T10:13:19Z",
+    "createdAt": "2026-10-17T10:10:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "The repository contains the code for my freely available FM-1 firmware",
+    "release": {
+      "tag": "minitone-1.0.5",
+      "date": "2026-10-26T10:13:19Z"
+    }
+  },
+  "eldontyrellcorp/mini-vision": {
+    "fetchedAt": "2026-12-04T16:22:33.827Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T09:03:14Z",
+    "createdAt": "2026-10-25T19:14:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "The Mini-Vision is an FM-1 firmware with the goal to replicate the Roland n/vision synthesizer",
+    "release": {
+      "tag": "minivision-1.0.1",
+      "date": "2026-10-26T09:03:14Z"
+    }
+  },
+  "electro-dig/function-acid-fw": {
+    "fetchedAt": "2026-12-04T16:22:34.412Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-25T07:44:39Z",
+    "createdAt": "2026-10-19T13:29:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fn-acid.netlify.app",
+    "description": "FN ACID: an M-VAVE FM-1 firmware where every track is a function y(s, phi), after AA's 'trying to turn math into acid'. Built on Dinghy / SLOOP / Felucca (GPL-3.0).",
+    "release": null
+  },
+  "eremansim/fm1dnbchatgpt": {
+    "fetchedAt": "2026-12-04T16:22:35.058Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-24T12:05:10Z",
+    "createdAt": "2026-10-16T18:27:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "fantasmoslam/paleotone": {
+    "fetchedAt": "2026-12-04T16:22:35.679Z",
+    "notFound": true
+  },
+  "fbnfrtg/drift-fm1": {
+    "fetchedAt": "2026-12-04T16:22:36.081Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T20:34:57Z",
+    "createdAt": "2026-10-23T14:49:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "DRIFT — an ambient synthesizer and generative sequencer for M-VAVE FM-1.",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-12-03T20:34:58Z"
+    }
+  },
+  "gadlele/fantasma": {
+    "fetchedAt": "2026-12-04T16:22:36.694Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T17:44:11Z",
+    "createdAt": "2026-10-16T07:02:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A ghostly, ambient synth firmware for the M-VAVE FM-1. A fork of Felucca",
+    "release": {
+      "tag": "fantasma-v1.1",
+      "date": "2026-10-16T07:41:48Z"
+    }
+  },
+  "gadlele/golana": {
+    "fetchedAt": "2026-12-04T16:22:37.322Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T11:17:52Z",
+    "createdAt": "2026-10-12T21:42:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "golana-v1.3",
+      "date": "2026-10-26T11:17:04Z"
+    }
+  },
+  "galfaroth/mnm1": {
+    "fetchedAt": "2026-12-04T16:22:37.947Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-27T13:15:28Z",
+    "createdAt": "2026-10-25T09:57:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://galfaroth.github.io/mnm1/",
+    "description": "MNM-1: a six-track synth firmware for the M-VAVE FM-1, inspired by and forked from Hortator",
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-10-27T12:53:48Z"
+    }
+  },
+  "genkigenki/speak37": {
+    "fetchedAt": "2026-12-04T16:22:38.492Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-17T15:21:59Z",
+    "createdAt": "2026-10-17T12:40:25Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "smk-37",
+      "speech-synthesis",
+      "synthesizer"
+    ],
+    "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "Speak37: a talking synth firmware for the M-Vave SMK-37 and the FM-1, with MOPE, a gloomy robot who judges your chords",
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-10-17T12:40:51Z"
+    }
+  },
+  "genkigenki/erik37": {
+    "fetchedAt": "2026-12-04T16:22:39.146Z",
+    "stars": 31,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-13T08:33:36Z",
+    "createdAt": "2026-10-18T01:08:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://genkigenki.github.io/smk37/#fw-erik37",
+    "description": "A grand piano for the M-Vave SMK-37: a sampled concert grand with velocity layers, dampers, pedals, string resonance and four rooms (MPL-2.0)",
+    "release": {
+      "tag": "v1.3",
+      "date": "2026-11-13T08:33:17Z"
+    }
+  },
+  "glvno/matryoshka": {
+    "fetchedAt": "2026-12-04T16:22:39.728Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T15:57:16Z",
+    "createdAt": "2026-10-13T02:54:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://matryoshka.lol",
+    "description": "Matryoshka: a transparent modular synth and nested assembly editor for the FM-1.",
+    "release": {
+      "tag": "v1.35.0",
+      "date": "2026-12-04T15:36:33Z"
+    }
+  },
+  "grimmbient/grimm": {
+    "fetchedAt": "2026-12-04T16:22:40.294Z",
+    "stars": 68,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T01:26:06Z",
+    "createdAt": "2026-10-17T20:03:52Z",
+    "archived": false,
+    "topics": [
+      "ambient",
+      "dark-ambient",
+      "dungeon-synth",
+      "firmware",
+      "fm-1",
+      "groovebox",
+      "m-vave",
+      "m-vave-fm1",
+      "synthesizer",
+      "synthesizers"
+    ],
+    "homepage": "https://grimmbient.github.io/grimm/hub.html",
+    "description": "Dark ambient, dungeon synth and deathdream firmware for the M-VAVE FM-1: 4 tracks, 7 sound sources, real recorded choirs, tracks that play by themselves, 64-step sequencer, long tape, granular and reverb effects. Free and open source (GPL-3.0). Install via the FM-1 Firmware Hub; try it in the web emulator or edit sounds in the web editor.",
+    "release": {
+      "tag": "v3.0",
+      "date": "2026-11-30T01:13:46Z"
+    }
+  },
+  "guizmoh/kawa-tracker-fm1": {
+    "fetchedAt": "2026-12-04T16:22:40.905Z",
+    "stars": 19,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T21:30:45Z",
+    "createdAt": "2026-10-16T22:04:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://guizmoh.github.io/Kawa-Tracker-Fm1/",
+    "description": "Tracker for the FM1 beta version",
+    "release": {
+      "tag": "v0.9",
+      "date": "2026-11-09T02:08:10Z"
+    }
+  },
+  "hericdk/nomanskyfm": {
+    "fetchedAt": "2026-12-04T16:22:41.534Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T23:00:09Z",
+    "createdAt": "2026-10-16T23:10:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://hericdk.github.io/nomanskyFM/",
+    "description": "No Man Sky FM: a space adventure firmware for the M-VAVE FM-1, based on SLOOP 2.7.1",
+    "release": {
+      "tag": "v0.9",
+      "date": "2026-11-02T16:55:17Z"
+    }
+  },
+  "hirakos999/modelar": {
+    "fetchedAt": "2026-12-04T16:22:42.215Z",
+    "stars": 1,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-10-22T12:27:08Z",
+    "createdAt": "2026-10-22T11:03:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MODELAR for m wave fm1",
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-22T12:28:20Z"
+    }
+  },
+  "hiroikezawa/brutal-fm": {
+    "fetchedAt": "2026-12-04T16:22:42.861Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T07:31:37Z",
+    "createdAt": "2026-10-21T06:27:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "BRUTAL FM: experimental FM synth firmware for the M-VAVE FM-1 (Felucca-based)",
+    "release": {
+      "tag": "v0.1.5",
+      "date": "2026-10-22T07:31:05Z"
+    }
+  },
+  "i-am-maxpower/drift-fm1": {
+    "fetchedAt": "2026-12-04T16:22:43.546Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T16:51:47Z",
+    "createdAt": "2026-10-21T16:34:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A Omnichord drone firmware for the FM-1",
+    "release": null
+  },
+  "impossibleknot/bongo-cat-studio": {
+    "fetchedAt": "2026-12-04T16:22:44.385Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-24T01:07:10Z",
+    "createdAt": "2026-10-23T21:49:45Z",
+    "archived": false,
+    "topics": [
+      "bongo-cat",
+      "felucca",
+      "firmware",
+      "fm-1",
+      "groovebox",
+      "music",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "Bongo Cat’s Tiny Studio by Impossible Knot. Four cats, thirteen synth engines and zero rent contributions. Playable M-VAVE FM-1 firmware built on Felucca.",
+    "release": null
+  },
+  "inigohernandez/demake-synth": {
+    "fetchedAt": "2026-12-04T16:22:45.200Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T09:57:17Z",
+    "createdAt": "2026-10-23T18:30:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Demake synth: an ambient lofi machine for the M-VAVE FM-1 (plan stage)",
+    "release": {
+      "tag": "v0.4.25",
+      "date": "2026-11-15T21:49:24Z"
+    }
+  },
+  "inigohernandez/mono2k": {
+    "fetchedAt": "2026-12-04T16:22:45.976Z",
+    "stars": 39,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-20T14:47:42Z",
+    "createdAt": "2026-10-16T19:31:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://inigohernandez.github.io/mono2k/",
+    "description": "MONO2K: six mono machines, a 64-step sequencer with parameter locks, and a lofi bus, for the M-VAVE FM-1. Monomachine-style firmware with a 1-bit screen.",
+    "release": {
+      "tag": "v1.13",
+      "date": "2026-11-20T14:45:48Z"
+    }
+  },
+  "isod89/clipper-fm1": {
+    "fetchedAt": "2026-12-04T16:22:46.594Z",
+    "stars": 96,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T02:34:27Z",
+    "createdAt": "2026-10-19T00:01:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://isod89.github.io/clipper-fm1/webapp/installer/",
+    "description": "Clipper: an experimental synthesizer firmware for the M-VAVE FM-1 (from SLOOP, based on Felucca)",
+    "release": {
+      "tag": "v1.3.1",
+      "date": "2026-11-04T02:34:23Z"
+    }
+  },
+  "jackiealacrity2373/fm1-j6": {
+    "fetchedAt": "2026-12-04T16:22:47.223Z",
+    "stars": 2,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-10-29T20:02:11Z",
+    "createdAt": "2026-10-27T02:55:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "JUNO-60 style six-voice synth firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v1.4.0",
+      "date": "2026-10-29T19:58:58Z"
+    }
+  },
+  "jamesusmusic/fm1-studio-tess": {
+    "fetchedAt": "2026-12-04T16:22:47.797Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T16:27:30Z",
+    "createdAt": "2026-10-16T20:53:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 Studio Tess custom firmware: Performance 6 source, builds, tests, roadmap and developer handoff.",
+    "release": null
+  },
+  "jartificer/fm1-gm": {
+    "fetchedAt": "2026-12-04T16:22:48.471Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-08T11:33:56Z",
+    "createdAt": "2026-10-18T09:49:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://jartificer.github.io/fm1-gm/",
+    "description": "General MIDI sound module and 16-track sequencer for the M-VAVE FM1",
+    "release": {
+      "tag": "v1.2.0",
+      "date": "2026-11-08T11:33:57Z"
+    }
+  },
+  "jiripisa/fm1-berlinan": {
+    "fetchedAt": "2026-12-04T16:22:49.048Z",
+    "stars": 6,
+    "license": null,
+    "pushedAt": "2026-11-14T00:58:24Z",
+    "createdAt": "2026-10-27T08:30:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://jiripisa.github.io/fm1-berlinan/",
+    "description": "Berlinan, the generative Berlin School sequencer, as firmware for the M-VAVE FM-1: a standalone USB MIDI sequencer",
+    "release": {
+      "tag": "v0.5.1",
+      "date": "2026-10-27T10:45:29Z"
+    }
+  },
+  "joakimeriksson/fm1-dock": {
+    "fetchedAt": "2026-12-04T16:22:49.659Z",
+    "stars": 73,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T22:59:21Z",
+    "createdAt": "2026-10-21T18:49:37Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm1",
+      "m-vave",
+      "midi",
+      "smk-37",
+      "synthesizer",
+      "webmidi"
+    ],
+    "homepage": "https://joakimeriksson.github.io/fm1-dock/",
+    "description": "One FM-1 firmware, installed once: synths as modules in flash slots, deployed over MIDI (based on Dinghy, GPL-3.0)",
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-11-27T21:32:24Z"
+    }
+  },
+  "joakimeriksson/fm1-sid": {
+    "fetchedAt": "2026-12-04T16:22:50.270Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T06:19:28Z",
+    "createdAt": "2026-10-25T11:39:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "C64 music on the M-VAVE FM-1: a cycle-exact 6510, reSID, GoatTracker songs and editor; runs as an fm1-dock module",
+    "release": {
+      "tag": "v0.4",
+      "date": "2026-11-29T12:57:01Z"
+    }
+  },
+  "joakimeriksson/scintilla-fm1": {
+    "fetchedAt": "2026-12-04T16:22:50.884Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T22:05:41Z",
+    "createdAt": "2026-10-22T23:01:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "The 1981 Elka Synthex, reborn on the M-VAVE FM-1: an integer C port of synthex-web's Synthex as FM-1 firmware",
+    "release": {
+      "tag": "v0.3.3",
+      "date": "2026-11-25T22:06:54Z"
+    }
+  },
+  "jsmith13/fm_lab": {
+    "fetchedAt": "2026-12-04T16:22:51.568Z",
+    "stars": 31,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T17:00:17Z",
+    "createdAt": "2026-10-18T17:11:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM Lab: a learning-focused FM synth firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v1.4.0",
+      "date": "2026-11-15T17:00:49Z"
+    }
+  },
+  "jsopdebeeck/fm1-delrio": {
+    "fetchedAt": "2026-12-04T16:22:52.234Z",
+    "stars": 3,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-20T00:36:30Z",
+    "createdAt": "2026-10-23T18:46:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A rhythm box of ceremony percussion for the M-VAVE FM-1: djembe, cajon, udu, clapsticks, maracas, triangle (fm1-base firmware)",
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-11-20T00:29:42Z"
+    }
+  },
+  "justynroberts/fm1-finton": {
+    "fetchedAt": "2026-12-04T16:22:52.873Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T10:01:49Z",
+    "createdAt": "2026-10-18T09:46:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Finton: six-track trance firmware for the M-VAVE FM-1, with a Web MIDI flasher",
+    "release": null
+  },
+  "kayman18/fm1-genamb": {
+    "fetchedAt": "2026-12-04T16:22:53.624Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-27T17:35:50Z",
+    "createdAt": "2026-10-24T00:21:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Generative FM1 Firmware Based on AMB-1, and Ideas from Zen-1 for the nature System",
+    "release": {
+      "tag": "v1.1",
+      "date": "2026-11-27T15:06:18Z"
+    }
+  },
+  "keyboy250/fm1-x0x-acultur8": {
+    "fetchedAt": "2026-12-04T16:22:54.300Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T05:32:00Z",
+    "createdAt": "2026-10-13T06:39:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://keyboy250.github.io/fm1-x0x-acultur8/",
+    "description": "Acultur8 X0X Extended Edition for M-VAVE FM-1: experimental firmware 0.1.5-beta1, matching source, searchable illustrated FAQ and browser lab.",
+    "release": null
+  },
+  "kidbee85-beep/amb-1-evolved": {
+    "fetchedAt": "2026-12-04T16:22:54.982Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T23:51:45Z",
+    "createdAt": "2026-10-16T23:16:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://amb1-evolved.kidbee85.chatgpt.site/",
+    "description": "Generative Ambient-Firmware für den M-VAVE FM-1: AMB-1-Bedienung, 64 Sounds, 32 Themen und Bunkai-Wolf-A1-Design. GPL-3.0-only.",
+    "release": {
+      "tag": "E1",
+      "date": "2026-10-16T23:51:46Z"
+    }
+  },
+  "kidbee85-beep/bunker-evolved": {
+    "fetchedAt": "2026-12-04T16:22:55.615Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T13:15:12Z",
+    "createdAt": "2026-10-17T00:30:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://bunker-evolved.kidbee85.chatgpt.site/",
+    "description": "Free generative ambient firmware for the M-VAVE FM-1. Four editable layers, 64 sounds, 24 worlds, GROW, scale-based variation and an English installer and guide. Based on Felucca.",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-10-17T01:20:13Z"
+    }
+  },
+  "kidbee85-beep/cut-a-dor-release": {
+    "fetchedAt": "2026-12-04T16:22:56.440Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T16:10:14Z",
+    "createdAt": "2026-10-18T15:53:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://cut-a-dor.kidbee85.chatgpt.site/",
+    "description": "Cut-A-Dor: the dirty little beat dojo. Free, remixable M-VAVE FM-1 rhythm firmware, browser editor, sounds and recovery. By Kid Bunka. GPL-3.0.",
+    "release": {
+      "tag": "v1.2.1",
+      "date": "2026-10-18T16:10:18Z"
+    }
+  },
+  "kpalaniuk/gnomad-firmware": {
+    "fetchedAt": "2026-12-04T16:22:57.048Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T19:14:00Z",
+    "createdAt": "2026-10-20T22:27:58Z",
+    "archived": false,
+    "topics": [
+      "felucca",
+      "firmware",
+      "fm-1",
+      "fm-synthesis",
+      "kids",
+      "m-vave",
+      "m-vave-fm-1",
+      "midi",
+      "music",
+      "open-source-hardware",
+      "synth",
+      "synthesizer"
+    ],
+    "homepage": "https://gnomad.cc",
+    "description": "Gnomad: easy, kid-friendly firmware for the M-VAVE FM-1 synth. Sound pictures instead of menus, four colour knobs, the singing Gnome. Free, open source (GPL-3.0), built on Felucca.",
+    "release": {
+      "tag": "v1.0.0-r12",
+      "date": "2026-10-20T22:28:08Z"
+    }
+  },
+  "leonardomirabal/frodhes": {
+    "fetchedAt": "2026-12-04T16:22:57.600Z",
+    "stars": 19,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T12:46:28Z",
+    "createdAt": "2026-10-14T22:37:37Z",
+    "archived": false,
+    "topics": [
+      "ableton-move",
+      "audio",
+      "audio-plugin",
+      "audio-processing",
+      "audio-unit",
+      "dsp",
+      "electric-piano",
+      "marimba",
+      "music",
+      "piano",
+      "vibraphone",
+      "vst-plugin"
+    ],
+    "homepage": "https://leonardomirabal.github.io/frodhes/",
+    "description": "Physically modelled electric piano, vibraphone and marimba for the M-VAVE FM-1, SMK-37 and MKE-P37 keyboards, plus Ableton Move, and a CLAP/VST3/AU plugin for macOS, Windows and Linux. No samples. Effects, arpeggiator, sequencer, scales, presets and a web emulator.",
+    "release": {
+      "tag": "v0.9.17",
+      "date": "2026-12-03T12:24:47Z"
+    }
+  },
+  "llozd/bytemania": {
+    "fetchedAt": "2026-12-04T16:22:58.296Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T18:45:59Z",
+    "createdAt": "2026-10-19T20:31:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A bytebeat engine for the M-VAVE FM-1",
+    "release": {
+      "tag": "v1.3.3",
+      "date": "2026-11-23T18:47:08Z"
+    }
+  },
+  "lxxero/oplbox": {
+    "fetchedAt": "2026-12-04T16:22:58.853Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-29T01:39:17Z",
+    "createdAt": "2026-10-23T02:08:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "OPLBOX: custom firmware turning the M-VAVE FM-1 into an AdLib — OPL2 emulation, SoundFX Macs Opera player and .CMF tracker/editor",
+    "release": {
+      "tag": "v0.4.2",
+      "date": "2026-10-24T05:09:40Z"
+    }
+  },
+  "marcocasanova00/amaru-os": {
+    "fetchedAt": "2026-12-04T16:22:59.449Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T15:28:24Z",
+    "createdAt": "2026-10-26T08:38:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://marco.casanova.io/amaru",
+    "description": "AMARU OS / BUNKER ADVANCED - an M-VAVE FM-1 firmware fusing Bunker Evolved + JIANT tekno + Carnac/Mycelium character.",
+    "release": null
+  },
+  "marksweiss/tastywaves": {
+    "fetchedAt": "2026-12-04T16:23:00.328Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T01:58:12Z",
+    "createdAt": "2026-10-26T00:20:24Z",
+    "archived": false,
+    "topics": [
+      "arpeggiator",
+      "embedded",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "sequencer",
+      "synthesizer",
+      "wavetable"
+    ],
+    "homepage": "https://tastysynth.com",
+    "description": "TastyWaves: a wavetable synthesizer firmware for the M-VAVE FM-1. Sounds Delicious!",
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-10-26T00:56:45Z"
+    }
+  },
+  "markterm/monohull": {
+    "fetchedAt": "2026-12-04T16:23:01.018Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-26T10:24:56Z",
+    "createdAt": "2026-10-25T09:21:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A monosynth firmware for the M-VAVE FM-1: analogue-modelled oscillators and filters, unison, chorus, delay and reverb",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-25T10:19:58Z"
+    }
+  },
+  "megagott/launchparty-fm1": {
+    "fetchedAt": "2026-12-04T16:23:01.604Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-31T13:07:30Z",
+    "createdAt": "2026-10-21T21:08:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Experimental FM-1 firmware for playable synth sounds and interactive Novation Launchpad Pro MK3 lightshows. Public edition with original procedural patterns.",
+    "release": null
+  },
+  "mentalcells/ambwave": {
+    "fetchedAt": "2026-12-04T16:23:02.270Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T17:49:59Z",
+    "createdAt": "2026-10-16T14:34:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Ambient firmware for the M-VAVE FM-1, derived from Felucca.",
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-10-17T20:37:58Z"
+    }
+  },
+  "mhellar/numetal-skratchmaster-pro-fm1": {
+    "fetchedAt": "2026-12-04T16:23:02.873Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-06T09:11:47Z",
+    "createdAt": "2026-10-26T18:02:29Z",
+    "archived": false,
+    "topics": [
+      "dsp",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "nu-metal",
+      "sam",
+      "scratch",
+      "synthesizer",
+      "turntablism",
+      "web-midi"
+    ],
+    "homepage": "https://mhellar.github.io/numetal-skratchmaster-pro-fm1/",
+    "description": "NU//METAL SKRATCHMASTER PRO: robot turntablist + nu metal band firmware for the M-VAVE FM-1. Tempo-synced LFO, 17 scratch techniques, mixer. Web MIDI installer. GPL-3, built on Dinghy/Felucca.",
+    "release": {
+      "tag": "v3.0",
+      "date": "2026-11-01T02:55:33Z"
+    }
+  },
+  "michaeljsmalley/synthesthetic": {
+    "fetchedAt": "2026-12-04T16:23:03.474Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T16:17:28Z",
+    "createdAt": "2026-10-21T02:18:31Z",
+    "archived": false,
+    "topics": [
+      "audio-visualizer",
+      "custom-firmware",
+      "firmware",
+      "fm-1",
+      "groovebox",
+      "m-vave",
+      "music-visualizer",
+      "obs",
+      "synthesizer",
+      "usb-video",
+      "uvc",
+      "video-synth",
+      "vj"
+    ],
+    "homepage": "https://michaeljsmalley.github.io/synthesthetic/",
+    "description": "Turns the M-VAVE FM-1 and SMK-37 into an audio/video synth. It's the first firmware for them that sends video over USB, so the instrument shows up as a camera in OBS, Zoom and FaceTime.",
+    "release": null
+  },
+  "monch1962/mvave-fm1-mpe": {
+    "fetchedAt": "2026-12-04T16:23:04.105Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T11:41:47Z",
+    "createdAt": "2026-10-21T12:32:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MPE-capable custom firmware for the M-VAVE FM-1 (Felucca fork, branch mpe)",
+    "release": null
+  },
+  "mr-roboto/fm1-x0x-rmx": {
+    "fetchedAt": "2026-12-04T16:23:05.133Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T12:55:56Z",
+    "createdAt": "2026-10-12T16:02:59Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://mr-roboto.github.io/fm1-x0x-rmx/",
+    "description": "X0X-RMX: Custom M-VAVE FM-1 groovebox firmware with ORB Remix, TB-303, 808/909, Grids, Morph and USB project backup.",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-10-18T11:43:41Z"
+    }
+  },
+  "nacsez/fmer": {
+    "fetchedAt": "2026-12-04T16:23:05.736Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T13:03:50Z",
+    "createdAt": "2026-10-16T05:37:42Z",
+    "archived": false,
+    "topics": [
+      "fm-synthesis",
+      "fm1",
+      "midi",
+      "sequencer",
+      "synthesizer",
+      "virtual-analog"
+    ],
+    "homepage": "https://github.com/Nacsez/FMER/releases",
+    "description": "FM and Virtual Analog synthesis, four-track sequencing and an offline Companion for the M-VAVE FM-1.",
+    "release": {
+      "tag": "build-736-r2",
+      "date": "2026-11-05T02:48:44Z"
+    }
+  },
+  "narti-live/fm1-fm-plaits": {
+    "fetchedAt": "2026-12-04T16:23:06.636Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-19T22:13:47Z",
+    "createdAt": "2026-10-19T19:37:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "M-Vave FM-1 unofficial firmware",
+    "release": null
+  },
+  "nicholaspratt/prysm": {
+    "fetchedAt": "2026-12-04T16:23:07.360Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T01:46:07Z",
+    "createdAt": "2026-10-19T03:56:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Synth-module firmware for the M-VAVE FM-1, built on Dinghy / Felucca (GPL-3.0)",
+    "release": {
+      "tag": "v1.7",
+      "date": "2026-11-20T14:23:32Z"
+    }
+  },
+  "norfolkhacker/braindancer": {
+    "fetchedAt": "2026-12-04T16:23:07.961Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-01T13:17:19Z",
+    "createdAt": "2026-10-24T12:27:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://norfolkhacker.github.io/braindancer/",
+    "description": "ACID FM: IDM / braindance firmware for the M-VAVE FM-1 (a fork of JIANT FM)",
+    "release": null
+  },
+  "npi3pak/fm1-gator": {
+    "fetchedAt": "2026-12-04T16:23:08.740Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-17T08:07:38Z",
+    "createdAt": "2026-10-16T15:49:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://npi3pak.github.io/fm1-gator/",
+    "description": "Mutable Instruments Plaits-inspired firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v0.6",
+      "date": "2026-10-17T08:08:28Z"
+    }
+  },
+  "nzimas/bigorna": {
+    "fetchedAt": "2026-12-04T16:23:09.491Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T21:07:12Z",
+    "createdAt": "2026-10-20T11:17:37Z",
+    "archived": false,
+    "topics": [
+      "digitone",
+      "firmware",
+      "fm-1",
+      "idm",
+      "industrial",
+      "m-vave",
+      "noise",
+      "synthesizer"
+    ],
+    "homepage": "https://nzimas.github.io/bigorna/",
+    "description": "Bigorna: a firmware for the M-VAVE FM-1 for rhythmic noise, power noise, industrial and IDM, after the Elektron Digitone II.",
+    "release": null
+  },
+  "nzimas/norilsk": {
+    "fetchedAt": "2026-12-04T16:23:10.187Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T21:07:09Z",
+    "createdAt": "2026-10-25T12:22:30Z",
+    "archived": false,
+    "topics": [
+      "dark-ambient",
+      "drone",
+      "firmware",
+      "fm-1",
+      "generative",
+      "industrial",
+      "m-vave",
+      "noise",
+      "soundscape",
+      "synthesizer"
+    ],
+    "homepage": "https://nzimas.github.io/norilsk/",
+    "description": "Norilsk: a firmware for the M-VAVE FM-1 for ambient hellscapes, barren and grim atmospheres and noise -- everything drawn at random, wired at random, torn apart at will.",
+    "release": null
+  },
+  "ocean/estampie": {
+    "fetchedAt": "2026-12-04T16:23:10.850Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T04:28:25Z",
+    "createdAt": "2026-10-15T07:04:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "ESTAMPIE: a lively mediæval groovebox firmware for the M-VAVE FM-1 (a GHOULBOX / Felucca fork)",
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-11-21T22:01:23Z"
+    }
+  },
+  "ograndebe/fm1wheel": {
+    "fetchedAt": "2026-12-04T16:23:11.486Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-11T20:45:55Z",
+    "createdAt": "2026-10-25T17:44:51Z",
+    "archived": false,
+    "topics": [
+      "embedded-audio",
+      "fm-1",
+      "m-vave",
+      "setbfree",
+      "tonewheel-organ"
+    ],
+    "homepage": "https://ograndebe.github.io/fm1wheel/",
+    "description": "fm1-wheel: a tonewheel organ firmware for the M-VAVE FM-1, after setBfree (OpenCode + DeepSeek V4.1 Flash).",
+    "release": {
+      "tag": "v0.2.2",
+      "date": "2026-11-10T23:33:48Z"
+    }
+  },
+  "ollienicklinuk/switchblade": {
+    "fetchedAt": "2026-12-04T16:23:12.085Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T09:01:43Z",
+    "createdAt": "2026-10-22T21:04:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://ollienicklin.com/switchblade/",
+    "description": "Switch Blade: free 4-synth firmware for the M-VAVE FM-1 (OB-Z, WAVE, NANO, JUNO). Built on Felucca. GPL-3.0.",
+    "release": null
+  },
+  "joshbartlettband-web/album-fm1": {
+    "fetchedAt": "2026-12-04T16:23:12.771Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-17T06:41:21Z",
+    "createdAt": "2026-10-24T01:48:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Album FM1 project",
+    "release": null
+  },
+  "owenkirby/carnac-os": {
+    "fetchedAt": "2026-12-04T16:23:13.568Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T13:49:08Z",
+    "createdAt": "2026-10-17T20:18:36Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom MVAVE FM1 OS",
+    "release": {
+      "tag": "v0.9.6",
+      "date": "2026-10-29T14:07:40Z"
+    }
+  },
+  "pbarilla/chipbox": {
+    "fetchedAt": "2026-12-04T16:23:14.209Z",
+    "stars": 12,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-14T02:24:48Z",
+    "createdAt": "2026-10-20T09:08:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v1.7.0-signatureshowcase",
+      "date": "2026-11-14T02:25:59Z"
+    }
+  },
+  "dimmkirr/core-fm1": {
+    "fetchedAt": "2026-12-04T16:23:14.986Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T21:24:26Z",
+    "createdAt": "2026-10-21T11:26:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Modd: A Modular Firmware for FM1",
+    "release": null
+  },
+  "pianomansam/fm1-vnl": {
+    "fetchedAt": "2026-12-04T16:23:15.844Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T14:14:14Z",
+    "createdAt": "2026-10-22T15:08:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "http://samoltz.com/fm1-vnl/",
+    "description": "VNL-1: A generative lo-fi DJ groovebox for the M-VAVE FM-1",
+    "release": {
+      "tag": "v0.9.2",
+      "date": "2026-11-15T02:53:29Z"
+    }
+  },
+  "polarpatch/arctic-scream-fm-1": {
+    "fetchedAt": "2026-12-04T16:23:16.499Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T09:12:34Z",
+    "createdAt": "2026-10-25T15:18:09Z",
+    "archived": false,
+    "topics": [
+      "ableton-link",
+      "bluetooth-midi",
+      "dark-ambient",
+      "drone",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "sequencer",
+      "synthesizer",
+      "web-midi",
+      "wifi"
+    ],
+    "homepage": "https://polarpatch.github.io/Arctic-scream-FM-1/",
+    "description": "Now supports Wi-Fi! Play straight to Ableton Note on your phone, with Ableton Link and Bluetooth MIDI too. Long dark screaming ambient from the frozen Arctic for the M-VAVE FM-1: a feedback loop grows into a howl, ice sings, wind drifts over the tundra. Eleven sound sources. Also supports the new flash chip (UC25HQ80, ID 0xB36014).",
+    "release": {
+      "tag": "v2.2.0",
+      "date": "2026-11-30T09:15:04Z"
+    }
+  },
+  "putchdev/opn-1": {
+    "fetchedAt": "2026-12-04T16:23:17.072Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T14:00:29Z",
+    "createdAt": "2026-10-16T10:51:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v2.0.1",
+      "date": "2026-11-13T14:00:32Z"
+    }
+  },
+  "putchdev/sid-1": {
+    "fetchedAt": "2026-12-04T16:23:17.654Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T14:02:59Z",
+    "createdAt": "2026-10-17T15:42:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-11-13T14:03:01Z"
+    }
+  },
+  "quixotic7/fizz": {
+    "fetchedAt": "2026-12-04T16:23:18.212Z",
+    "stars": 4,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-15T21:42:37Z",
+    "createdAt": "2026-10-19T18:59:00Z",
+    "archived": false,
+    "topics": [
+      "digitone",
+      "elektron",
+      "fm-1",
+      "groovebox",
+      "mvave",
+      "mvave-fm1"
+    ],
+    "homepage": "https://quixotic7.github.io/FIZZ/",
+    "description": "A 6 track Digitone Groovebox for the FM-1",
+    "release": {
+      "tag": "v0.13.0",
+      "date": "2026-11-15T21:31:36Z"
+    }
+  },
+  "rahelpuest/tonic-fm1": {
+    "fetchedAt": "2026-12-04T16:23:18.803Z",
+    "stars": 5,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-13T09:12:44Z",
+    "createdAt": "2026-10-25T15:42:01Z",
+    "archived": false,
+    "topics": [
+      "digitone",
+      "firmware",
+      "fm-synthesis",
+      "fm1",
+      "groovebox",
+      "m-vave",
+      "sequencer",
+      "synthesizer"
+    ],
+    "homepage": "https://rahelpuest.github.io/tonic-fm1/",
+    "description": "A Digitone-style FM groovebox firmware for the M-VAVE FM-1: FM, VA and drum engines, 12 voices, a 64-step sequencer with p-locks. Browser emulator and web installer included.",
+    "release": {
+      "tag": "v0.12",
+      "date": "2026-10-25T15:42:42Z"
+    }
+  },
+  "rcell233/openifw-fm1": {
+    "fetchedAt": "2026-12-04T16:23:19.367Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T00:44:57Z",
+    "createdAt": "2026-10-18T22:03:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "reytian/fm1-luogu": {
+    "fetchedAt": "2026-12-04T16:23:20.155Z",
+    "stars": 2,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-05T14:43:46Z",
+    "createdAt": "2026-10-22T14:55:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Peking opera percussion (锣鼓经) and 京胡 accompaniment for the M-VAVE FM-1: an fm1-base firmware",
+    "release": {
+      "tag": "v1.0.2",
+      "date": "2026-11-05T14:43:46Z"
+    }
+  },
+  "rosen-wav/more-chords-m-vave-fm-1-custom-firmware": {
+    "fetchedAt": "2026-12-04T16:23:20.745Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-21T15:18:18Z",
+    "createdAt": "2026-10-18T15:17:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "ruppert/fmini-1": {
+    "fetchedAt": "2026-12-04T16:23:21.388Z",
+    "stars": 60,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T19:28:01Z",
+    "createdAt": "2026-10-17T22:00:13Z",
+    "archived": false,
+    "topics": [
+      "fm-1",
+      "fmini-1",
+      "m-vave",
+      "minimoog",
+      "smk-37",
+      "synthesizer"
+    ],
+    "homepage": "https://ruppert.github.io/fmini-1/",
+    "description": "Minimoog emulation for the M-VAVE FM1 and SMK-37 (custom firmware) with extras such as: polyphonic mode (12-voice)., ARP, SEQ, USB Audio, Internal FX and more.",
+    "release": {
+      "tag": "v2.6.0",
+      "date": "2026-11-15T23:43:19Z"
+    }
+  },
+  "ruppert/organvave-1": {
+    "fetchedAt": "2026-12-04T16:23:22.285Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T02:45:01Z",
+    "createdAt": "2026-10-20T18:49:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://ruppert.github.io/organvave/",
+    "description": "Custom Firmware for M-vave FM1 implementing an emulation of the Hammond B3 organ and Leslie speaker.",
+    "release": null
+  },
+  "sbegueria/fm1-dub": {
+    "fetchedAt": "2026-12-04T16:23:23.200Z",
+    "stars": 46,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T00:46:56Z",
+    "createdAt": "2026-10-16T15:00:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sbegueria.github.io/fm1-dub/",
+    "description": "Alt firmware for the M-VAVE FM-1 mini synth",
+    "release": {
+      "tag": "v1.6.0",
+      "date": "2026-12-02T23:02:18Z"
+    }
+  },
+  "seajaysec/386-dx-fm1-karaokebot": {
+    "fetchedAt": "2026-12-04T16:23:23.742Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T01:07:46Z",
+    "createdAt": "2026-10-17T18:24:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://386dx.linecross.ing",
+    "description": "386DX: a singing karaoke robot with a band for the M-VAVE FM-1",
+    "release": {
+      "tag": "v2.0",
+      "date": "2026-11-04T01:06:34Z"
+    }
+  },
+  "sikkenworks/b1-drawbar-organ": {
+    "fetchedAt": "2026-12-04T16:23:24.458Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T12:42:22Z",
+    "createdAt": "2026-10-17T20:40:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sikkenworks.github.io/B1-Drawbar-Organ/",
+    "description": "A Drawbar Organ Inside Your FM1",
+    "release": {
+      "tag": "V5.9",
+      "date": "2026-11-26T12:40:27Z"
+    }
+  },
+  "sinscum/dirge": {
+    "fetchedAt": "2026-12-04T16:23:24.992Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-24T01:42:32Z",
+    "createdAt": "2026-08-24T18:29:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Darksynth Builder",
+    "release": null
+  },
+  "sirpearson/fm-1-monomachine": {
+    "fetchedAt": "2026-12-04T16:23:25.733Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T12:21:48Z",
+    "createdAt": "2026-10-13T10:05:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A custom firmware for FM-1 mimmiking the infamous monomachine by elektron",
+    "release": null
+  },
+  "slothpallas/mope-1": {
+    "fetchedAt": "2026-12-04T16:23:26.423Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T11:04:49Z",
+    "createdAt": "2026-10-23T00:06:59Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A sad wavetable synth for the M-VAVE FM-1",
+    "release": null
+  },
+  "spike-the-percussionist/noiz_demons": {
+    "fetchedAt": "2026-12-04T16:23:27.246Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T11:05:46Z",
+    "createdAt": "2026-10-12T03:24:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": {
+      "tag": "v666",
+      "date": "2026-10-15T05:15:44Z"
+    }
+  },
+  "spiralfractalplugins/spiralfm1": {
+    "fetchedAt": "2026-12-04T16:23:27.875Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T08:43:39Z",
+    "createdAt": "2026-10-21T00:07:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "firmware for m-wave fm1",
+    "release": null
+  },
+  "styvesgoupil/frasil": {
+    "fetchedAt": "2026-12-04T16:23:28.554Z",
+    "stars": 25,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-25T03:38:42Z",
+    "createdAt": "2026-10-18T08:21:37Z",
+    "archived": false,
+    "topics": [
+      "ambient",
+      "custom-firmware",
+      "drone",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "reverb",
+      "synthesizer"
+    ],
+    "homepage": "https://frasilsynth.com/",
+    "description": "FRASIL: drone textures frozen in motion. An ambient drone and texture firmware for the M-VAVE FM-1.",
+    "release": {
+      "tag": "v3.4.1",
+      "date": "2026-11-25T03:38:48Z"
+    }
+  },
+  "sylarpu-x/nightfall-fm1": {
+    "fetchedAt": "2026-12-04T16:23:29.125Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T13:29:33Z",
+    "createdAt": "2026-10-21T13:14:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sylarpu-x.github.io/nightfall-fm1/",
+    "description": "NIGHTFALL: independent FM-1 synthesizer firmware and browser studio",
+    "release": null
+  },
+  "thebrodi/fm1-haave": {
+    "fetchedAt": "2026-12-04T16:23:29.802Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T18:39:38Z",
+    "createdAt": "2026-10-17T10:14:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://thebrodi.github.io/fm1-haave/",
+    "description": "Haave: a simple, dreamy ambient firmware for the M-VAVE FM-1, for live meditation (a Felucca fork)",
+    "release": null
+  },
+  "thecemeterygates/masif-fm1": {
+    "fetchedAt": "2026-12-04T16:23:30.463Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-25T05:21:07Z",
+    "createdAt": "2026-10-25T04:13:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://thecemeterygates.github.io/masif-fm1/",
+    "description": "MASIF: a 4-track sample tracker and rack sampler for the M-VAVE FM-1 (free firmware, GPL-3.0)",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-10-25T04:13:48Z"
+    }
+  },
+  "thefriendlyhedgehog/fm-cat1": {
+    "fetchedAt": "2026-12-04T16:23:31.070Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T13:34:58Z",
+    "createdAt": "2026-10-18T13:27:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Cat Piano: custom firmware that turns the M-VAVE FM-1 into a cat piano (real meows, 4 banks, sequencer, arp). GPL-3.0, from Fart Machine One / FoMni / X0X / Felucca.",
+    "release": null
+  },
+  "twaroshinto/aether": {
+    "fetchedAt": "2026-12-04T16:23:31.818Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-29T20:10:30Z",
+    "createdAt": "2026-10-22T06:29:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom open source M-Vave FM1 firmware for spectral based synthesizer (inspired by paul stretch).",
+    "release": null
+  },
+  "tulpasoftworks/quod": {
+    "fetchedAt": "2026-12-04T16:23:32.551Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-27T13:25:25Z",
+    "createdAt": "2026-10-26T03:59:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A drone instrument for the M-VAVE FM-1 and a macOS Audio Unit: one note summons a cluster of voices between heaven and hell that flows like syrup.",
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-27T13:31:54Z"
+    }
+  },
+  "unkleblairy/bbl-jam-box": {
+    "fetchedAt": "2026-12-04T16:23:33.275Z",
+    "stars": 12,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T22:10:38Z",
+    "createdAt": "2026-10-26T05:16:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Groovebox firmware for the M-VAVE FM-1, based on Felucca",
+    "release": {
+      "tag": "jambox-1.0.1",
+      "date": "2026-11-28T07:09:50Z"
+    }
+  },
+  "vaayaa/rift-fw": {
+    "fetchedAt": "2026-12-04T16:23:33.877Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-20T15:35:54Z",
+    "createdAt": "2026-10-20T15:30:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "RIFT firmware for FM-1",
+    "release": null
+  },
+  "wiggismodular/modular-1": {
+    "fetchedAt": "2026-12-04T16:23:34.842Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T22:04:29Z",
+    "createdAt": "2026-10-10T16:48:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://wiggismodular.github.io/Modular-1/",
+    "description": null,
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-10-14T11:49:58Z"
+    }
+  },
+  "willcmcc/kidboy-firmware": {
+    "fetchedAt": "2026-12-04T16:23:35.475Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T23:12:56Z",
+    "createdAt": "2026-10-18T23:12:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "KIDBOY 0.1 — toddler toy firmware for the M-VAVE FM-1 (built on Felucca, GPL-3.0)",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-10-18T23:12:56Z"
+    }
+  },
+  "zisonzishen/crate-fm1": {
+    "fetchedAt": "2026-12-04T16:23:36.074Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T17:10:00Z",
+    "createdAt": "2026-10-19T16:39:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "CRATE: an original slice/performance sampler firmware for the M-VAVE FM-1 (JieLi AC791N), built on the Felucca HAL. GPL-3.0-only.",
+    "release": null
+  },
+  "zvenson/shineon": {
+    "fetchedAt": "2026-12-04T16:23:36.670Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-27T12:00:00Z",
+    "createdAt": "2026-10-17T20:27:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v3.5.2",
+      "date": "2026-11-27T11:54:25Z"
+    }
+  },
+  "guizmoh/k-wasub_firmware_for_fm1": {
+    "fetchedAt": "2026-12-04T16:23:37.313Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T05:19:56Z",
+    "createdAt": "2026-10-24T06:50:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/",
+    "description": "Synth for m-vave FM1, modern bass (wobble, reez, 808, drone, and lot more...)",
+    "release": {
+      "tag": "v1.2.9b",
+      "date": "2026-12-02T05:21:12Z"
+    }
+  },
+  "hi-fi-hopes/zen-lite": {
+    "fetchedAt": "2026-12-04T16:23:37.927Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T18:44:27Z",
+    "createdAt": "2026-10-21T13:12:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM1 Version of Zenthesizer",
+    "release": null
+  },
+  "twistedgenetics/dreadnought": {
+    "fetchedAt": "2026-12-04T16:23:38.614Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T16:53:58Z",
+    "createdAt": "2026-10-23T16:54:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM1 Jungle Synth",
+    "release": {
+      "tag": "v0.44",
+      "date": "2026-10-27T14:09:23Z"
+    }
+  },
+  "devrvega/crt-4": {
+    "fetchedAt": "2026-12-04T16:23:39.309Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:00:51Z",
+    "createdAt": "2026-10-16T10:28:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "CRT-4 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:16Z"
+    }
+  },
+  "devrvega/seq-4": {
+    "fetchedAt": "2026-12-04T16:23:39.935Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T20:01:01Z",
+    "createdAt": "2026-10-16T11:56:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SEQ-4 for M-Vave FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-22T20:02:31Z"
+    }
+  },
+  "ignis32/midimonitor_fm1": {
+    "fetchedAt": "2026-12-04T16:23:40.532Z",
+    "stars": 5,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-08T03:45:52Z",
+    "createdAt": "2026-10-21T21:23:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Midi monitor and pass-through  between BLE (peripherial, central), TRS, and USB on  MVAVE FM1 ",
+    "release": {
+      "tag": "v0.5",
+      "date": "2026-11-08T03:47:09Z"
+    }
+  },
+  "reytian/fm1-trio": {
+    "fetchedAt": "2026-12-04T16:23:41.158Z",
+    "stars": 8,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-05T14:45:30Z",
+    "createdAt": "2026-10-19T16:20:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://reytian.github.io/fm1-trio/",
+    "description": "TRIO: a jazz trio in your M-VAVE FM-1. You play the chords; small neural networks on the FM-1's chip walk the bass and play the drums. FM-1 上的爵士乐队",
+    "release": {
+      "tag": "v0.1.1",
+      "date": "2026-11-05T14:43:42Z"
+    }
+  },
+  "sikkenworks/beetle-blue": {
+    "fetchedAt": "2026-12-04T16:23:41.840Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T13:01:43Z",
+    "createdAt": "2026-10-27T08:39:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sikkenworks.github.io/BEETLE-BLUE/",
+    "description": "The drum-oriented tracker for the FM1",
+    "release": {
+      "tag": "V1.4.0",
+      "date": "2026-11-26T13:01:43Z"
+    }
+  },
+  "kclack/acid-fm1": {
+    "fetchedAt": "2026-12-04T16:23:42.485Z",
+    "stars": 0,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-10-23T17:34:29Z",
+    "createdAt": "2026-10-23T17:27:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "egorgam/fm1-neverhood": {
+    "fetchedAt": "2026-12-04T16:23:43.075Z",
+    "notFound": true
+  },
+  "karlalex732-dotcom/red-mass-vampire-os-for-m-vave-fm1": {
+    "fetchedAt": "2026-12-04T16:23:43.401Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T16:20:30Z",
+    "createdAt": "2026-10-18T01:42:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "RED MASS VAMPIRE OS FOR M-VAVE FM1 with a lot of new features",
+    "release": {
+      "tag": "v0.5.1-alpha",
+      "date": "2026-10-19T13:09:51Z"
+    }
+  },
+  "orbitator/oneclick-fm1": {
+    "fetchedAt": "2026-12-04T16:23:44.013Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T17:53:51Z",
+    "createdAt": "2026-10-22T14:41:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "mighty-stack444/chords-fm1": {
+    "fetchedAt": "2026-12-04T16:23:44.694Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T08:40:27Z",
+    "createdAt": "2026-10-10T09:07:20Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "joakimskurk/fm1mello": {
+    "fetchedAt": "2026-12-04T16:23:45.442Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-13T12:50:26Z",
+    "createdAt": "2026-10-21T21:55:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://joakimskurk.github.io/fm1mello/",
+    "description": null,
+    "release": null
+  },
+  "luisnvb/fm1-shed": {
+    "fetchedAt": "2026-12-04T16:23:46.026Z",
+    "notFound": true
+  },
+  "pjac1810/spellbox": {
+    "fetchedAt": "2026-12-04T16:23:46.361Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-28T14:37:12Z",
+    "createdAt": "2026-10-28T13:59:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SPELLBOX - jeu d'orthographe parlant (voix LPC, EN/FR) pour M-VAVE FM-1 (firmware foma)",
+    "release": {
+      "tag": "v0.3",
+      "date": "2026-10-28T14:37:13Z"
+    }
+  },
+  "jaeggerr/moondaw-fm1": {
+    "fetchedAt": "2026-12-04T16:23:46.911Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-03T20:56:38Z",
+    "createdAt": "2026-10-30T23:16:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A tracker for you and your LLM — firmware for the M-VAVE FM-1",
+    "release": null
+  },
+  "pjac1810/lax32": {
+    "fetchedAt": "2026-12-04T16:23:47.579Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T11:33:44Z",
+    "createdAt": "2026-11-02T10:58:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LAX-32: module de sons multitimbral LA (style MT-32)pour M-VAVE FM-1",
+    "release": {
+      "tag": "v0.2",
+      "date": "2026-11-02T11:33:45Z"
+    }
+  },
+  "pjac1810/miaou": {
+    "fetchedAt": "2026-12-04T16:23:48.216Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-04T13:02:39Z",
+    "createdAt": "2026-11-04T12:27:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MIAOU: a kitty keyboard (Meowsic style) for the M-VAVE FM-1, with arpeggiator and 6-track sequencer",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-11-04T13:02:39Z"
+    }
+  },
+  "mykeln/fm1-rift": {
+    "fetchedAt": "2026-12-04T16:23:48.801Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T06:54:16Z",
+    "createdAt": "2026-11-03T22:45:36Z",
+    "archived": false,
+    "topics": [
+      "drone",
+      "firmware",
+      "fm-1",
+      "fm1",
+      "gpl-3-0",
+      "m-vave",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "Experimental M-VAVE FM-1 firmware by mykeln: nine-mode drone synthesizer based on Felucca. GPL-3.0-only; full hardware validation pending.",
+    "release": null
+  },
+  "texasradio/compas-firmware": {
+    "fetchedAt": "2026-12-04T16:23:49.524Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T21:30:33Z",
+    "createdAt": "2026-11-10T11:08:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Public Compás firmware releases",
+    "release": {
+      "tag": "compas-v1.3",
+      "date": "2026-11-24T18:31:59Z"
+    }
+  },
+  "esbenvb/fm1-dx747": {
+    "fetchedAt": "2026-12-04T16:23:50.110Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-11-10T10:27:56Z",
+    "createdAt": "2026-11-03T20:29:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-11-06T00:37:20Z"
+    }
+  },
+  "marcgoudy/guru-600": {
+    "fetchedAt": "2026-12-04T16:23:50.686Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T15:28:21Z",
+    "createdAt": "2026-10-25T12:12:44Z",
+    "archived": false,
+    "topics": [
+      "emulator",
+      "felucca",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "midi",
+      "prophet-600",
+      "synthesizer"
+    ],
+    "homepage": "https://guru-600.com",
+    "description": "Guru-600: a Prophet-600 emulator firmware for the M-VAVE FM-1.",
+    "release": {
+      "tag": "v1.4.3",
+      "date": "2026-12-01T15:28:21Z"
+    }
+  },
+  "beashoko/april-os": {
+    "fetchedAt": "2026-12-04T16:23:51.371Z",
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-10-29T05:14:52Z",
+    "createdAt": "2026-10-07T08:25:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 firmware Felucca fork that focuses on sampling",
+    "release": null
+  },
+  "kashiwayo-593/uta-box": {
+    "fetchedAt": "2026-12-04T16:23:52.356Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-25T13:24:47Z",
+    "createdAt": "2026-10-25T13:24:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "UTA BOX — a singing keyboard for the M-VAVE FM-1",
+    "release": null
+  },
+  "zvenson/fm1doom": {
+    "fetchedAt": "2026-12-04T16:23:53.065Z",
+    "stars": 3,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-07T11:12:49Z",
+    "createdAt": "2026-10-07T10:14:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "doom on fm1",
+    "release": null
+  },
+  "charlesvestal/fm1-mocky": {
+    "fetchedAt": "2026-12-04T16:23:53.728Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T16:36:00Z",
+    "createdAt": "2026-10-10T11:40:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://charlesvestal.github.io/fm1-mocky/",
+    "description": "Mocky: pictures on the M-VAVE FM-1's screen, sent from the browser (custom firmware + web app)",
+    "release": {
+      "tag": "v0.9.3",
+      "date": "2026-11-29T16:33:51Z"
+    }
+  },
+  "keitark/fm1-mdx": {
+    "fetchedAt": "2026-12-04T16:23:54.282Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-08T11:00:50Z",
+    "createdAt": "2026-09-30T02:43:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Experimental MDX/PDX karaoke player for the M-VAVE FM-1",
+    "release": null
+  },
+  "keitark/fm1-nes": {
+    "fetchedAt": "2026-12-04T16:23:54.986Z",
+    "stars": 20,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-11-29T00:17:41Z",
+    "createdAt": "2026-09-29T15:44:39Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware development resources for M-VAVE FM-1 (WL82): source-only SDK integration, diagnostics and a NES example.",
+    "release": null
+  },
+  "keitark/fm1-doom": {
+    "fetchedAt": "2026-12-04T16:23:55.709Z",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-09T06:06:15Z",
+    "createdAt": "2026-10-04T22:42:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "charlesvestal/fm1-radio": {
+    "fetchedAt": "2026-12-04T16:23:56.400Z",
+    "stars": 16,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-07T13:38:03Z",
+    "createdAt": "2026-10-14T04:09:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 internet radio: WiFi, Radio Garden, punch-in FX (source only)",
+    "release": null
+  },
+  "seanohollaren/fm1-doom": {
+    "fetchedAt": "2026-12-04T16:23:57.093Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T14:41:23Z",
+    "createdAt": "2026-10-10T05:52:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Doom as firmware for the M-VAVE FM-1 pocket synth, and the browser installer at doom.deadlockinteractive.com",
+    "release": null
+  },
+  "chancethemaker/doom-fm1-smk": {
+    "fetchedAt": "2026-12-04T16:23:57.799Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T07:16:41Z",
+    "createdAt": "2026-10-12T07:21:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://chancethemaker.github.io/doom-fm1-smk/",
+    "description": "Doom for M-VAVE FM-1 and SMK-37 Pro / Elite, with a browser firmware builder and installer.",
+    "release": null
+  },
+  "chancethemaker/gamedude-fm1-smk": {
+    "fetchedAt": "2026-12-04T16:23:58.776Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T18:43:48Z",
+    "createdAt": "2026-10-13T15:56:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://chancethemaker.github.io/gamedude-fm1-smk/",
+    "description": "GameDude: Game Boy emulator, ROM-to-firmware tools and browser simulator for FM-1 and SMK37.",
+    "release": null
+  },
+  "chancethemaker/nesynth-fm1-smk": {
+    "fetchedAt": "2026-12-04T16:23:59.445Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T18:47:15Z",
+    "createdAt": "2026-10-13T23:00:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://chancethemaker.github.io/NESynth-FM1-SMK/",
+    "description": "NES homebrew in your browser and on dual-core FM-1 / SMK37 synth hardware",
+    "release": null
+  },
+  "ignis32/trireme_fm1": {
+    "fetchedAt": "2026-12-04T16:24:00.117Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-20T12:07:12Z",
+    "createdAt": "2026-10-12T09:47:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "VIAL compatible macros keyboard firmware for Mvave FM1",
+    "release": {
+      "tag": "v0.1.1",
+      "date": "2026-10-20T12:08:42Z"
+    }
+  },
+  "johnskiller/fm1-ctrl": {
+    "fetchedAt": "2026-12-04T16:24:00.835Z",
+    "stars": 0,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-10-27T07:23:43Z",
+    "createdAt": "2026-10-14T07:25:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 as a hardware controller for web emulators — thin firmware + generic WebMIDI shim + JSON map convention",
+    "release": null
+  },
+  "adamcharleswilsonmusic-code/rambeaver": {
+    "fetchedAt": "2026-12-04T16:24:01.524Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-11T02:49:32Z",
+    "createdAt": "2026-10-17T18:45:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A beaver-versus-robots action platformer for the M-VAVE FM-1, with firmware, source, and a quick-start guide.",
+    "release": {
+      "tag": "v745-hub",
+      "date": "2026-11-11T02:49:33Z"
+    }
+  },
+  "adamcharleswilsonmusic-code/hungry-travis": {
+    "fetchedAt": "2026-12-04T16:24:02.135Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T02:06:31Z",
+    "createdAt": "2026-10-27T00:03:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A spoon-feeding balance game for the M-VAVE FM-1: a grumpy 3D baby, rainbow rewards, character voices and a very strange fifth bite. Firmware, source and quick-start guide.",
+    "release": {
+      "tag": "fm1-797",
+      "date": "2026-11-10T02:06:31Z"
+    }
+  },
+  "deadactive/fmdj": {
+    "fetchedAt": "2026-12-04T16:24:02.681Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T10:14:54Z",
+    "createdAt": "2026-10-22T09:56:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://deadactive.github.io/FMDj/",
+    "description": "LSDj and DMGo! on the M-VAVE FM-1: Game Boy music programs in the FM-1's firmware (bring your own ROM)",
+    "release": null
+  },
+  "joolo09/noct-fm": {
+    "fetchedAt": "2026-12-04T16:24:03.356Z",
+    "stars": 4,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-05T22:18:45Z",
+    "createdAt": "2026-10-25T11:15:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "NOCT FM — atmospheric pixel MIDI controller firmware for M-VAVE FM-1, with FL Studio and Ableton Live profiles. Engineering alpha.",
+    "release": null
+  },
+  "kiwi3p/fm1-deal-or-no-deal": {
+    "fetchedAt": "2026-12-04T16:24:04.167Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T17:14:11Z",
+    "createdAt": "2026-10-18T17:09:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "deal or no deal parody game firmware for fm1",
+    "release": null
+  },
+  "quixotic7/transitfm1": {
+    "fetchedAt": "2026-12-04T16:24:04.819Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-05T01:56:19Z",
+    "createdAt": "2026-10-17T08:37:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.1.4",
+      "date": "2026-11-05T01:57:35Z"
+    }
+  },
+  "notakerbal/threadboard-fm1": {
+    "fetchedAt": "2026-12-04T16:24:05.454Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-27T00:26:21Z",
+    "createdAt": "2026-10-26T19:46:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Turn an M-VAVE FM-1 into a physical console for T3 Code threads, questions, and attention alerts.",
+    "release": null
+  },
+  "rfb/fm1-time-signal-source": {
+    "fetchedAt": "2026-12-04T16:24:06.161Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-25T20:24:48Z",
+    "createdAt": "2026-10-25T19:50:07Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm1",
+      "m-vave",
+      "timezone"
+    ],
+    "homepage": "https://rfb.github.io/fm1-time-signal-source/",
+    "description": "Implemented a time signal source on the mvave fm1",
+    "release": null
+  },
+  "al-255/fm-1-re": {
+    "fetchedAt": "2026-12-04T16:24:06.931Z",
+    "stars": 152,
+    "license": "WTFPL",
+    "pushedAt": "2026-09-08T19:29:42Z",
+    "createdAt": "2026-07-19T21:37:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Reverse Engineering of the M-VAVE FM-1 Pocket Synthesizer Firmware",
+    "release": null
+  },
+  "simonjohansson/fm1-emulator": {
+    "fetchedAt": "2026-12-04T16:24:07.618Z",
+    "stars": 25,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-13T07:55:01Z",
+    "createdAt": "2026-10-04T20:26:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Emulator to run M-WAVE FM-1 firmwares without having to flash a real device",
+    "release": {
+      "tag": "build-67",
+      "date": "2026-10-13T07:55:01Z"
+    }
+  },
+  "shcherbakov7/m-wave-fm1-browser-emulator": {
+    "fetchedAt": "2026-12-04T16:24:08.218Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-09T20:05:30Z",
+    "createdAt": "2026-10-08T22:42:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "zvenson/dinghy": {
+    "fetchedAt": "2026-12-04T16:24:08.890Z",
+    "stars": 58,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T07:56:58Z",
+    "createdAt": "2026-10-09T13:57:12Z",
+    "archived": false,
+    "topics": [
+      "embedded",
+      "firmware",
+      "fm1",
+      "jieli",
+      "m-vave-fm1",
+      "synthesizer",
+      "template",
+      "usb-midi"
+    ],
+    "homepage": "https://fm1.designburgapps.com",
+    "description": "The smallest firmware for the M-VAVE FM-1 to build your own on: the plumbing done and documented (updates, USB rescue, USB-MIDI, USB audio, panel, screen, settings), a sine on top.",
+    "release": {
+      "tag": "v0.6.1",
+      "date": "2026-11-26T07:27:50Z"
+    }
+  },
+  "kmplngj/fm1-bootloader": {
+    "fetchedAt": "2026-12-04T16:24:09.477Z",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-10-14T07:35:58Z",
+    "createdAt": "2026-10-16T16:29:22Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "quixotic7/mvavefm1-designer": {
+    "fetchedAt": "2026-12-04T16:24:10.125Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-10-09T23:48:09Z",
+    "createdAt": "2026-10-07T05:00:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A web editor to design layouts for the Mvave FM-1",
+    "release": null
+  },
+  "entitymar/mvave-m-upgrade-decompiled": {
+    "fetchedAt": "2026-12-04T16:24:10.951Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-04T23:02:05Z",
+    "createdAt": "2026-10-04T22:49:26Z",
+    "archived": false,
+    "topics": [
+      "asembly",
+      "c",
+      "decompiled",
+      "mvave"
+    ],
+    "homepage": null,
+    "description": "For research purposes only.",
+    "release": null
+  },
+  "kagaimiq/jielie": {
+    "fetchedAt": "2026-12-04T16:24:11.667Z",
+    "stars": 168,
+    "license": null,
+    "pushedAt": "2024-09-15T16:37:18Z",
+    "createdAt": "2022-08-31T17:44:31Z",
+    "archived": false,
+    "topics": [
+      "jieli",
+      "reverse-engineering"
+    ],
+    "homepage": "https://kagaimiq.github.io/jielie/",
+    "description": "JieLi informations and such.",
+    "release": null
+  },
+  "kagaimiq/jl-uboot-tool": {
+    "fetchedAt": "2026-12-04T16:24:12.392Z",
+    "stars": 145,
+    "license": "MIT",
+    "pushedAt": "2025-03-16T21:03:35Z",
+    "createdAt": "2022-03-25T03:26:36Z",
+    "archived": false,
+    "topics": [
+      "jieli"
+    ],
+    "homepage": null,
+    "description": "JieLi SoC/MCU flasher & dumper (sorta)",
+    "release": null
+  },
+  "kagaimiq/ghidra-jieli": {
+    "fetchedAt": "2026-12-04T16:24:13.060Z",
+    "stars": 23,
+    "license": "Apache-2.0",
+    "pushedAt": "2024-02-06T23:19:55Z",
+    "createdAt": "2023-04-08T10:44:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Ghidra processor module for some JieLi's custom CPU architectures",
+    "release": null
+  },
+  "kagaimiq/jl-misctools": {
+    "fetchedAt": "2026-12-04T16:24:13.775Z",
+    "stars": 56,
+    "license": "MIT",
+    "pushedAt": "2025-02-22T19:40:45Z",
+    "createdAt": "2023-02-23T17:30:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Miscellaneous/uncategorized utilities for JieLi",
+    "release": null
+  },
+  "joakimeriksson/fm1-emu": {
+    "fetchedAt": "2026-12-04T16:24:14.494Z",
+    "stars": 358,
+    "license": "MIT",
+    "pushedAt": "2026-12-04T07:40:14Z",
+    "createdAt": "2026-10-12T15:57:42Z",
+    "archived": false,
+    "topics": [
+      "c64",
+      "chiptune",
+      "emulator",
+      "fm-1",
+      "fm-synthesis",
+      "jit",
+      "m-vave",
+      "midi",
+      "reverse-engineering",
+      "rust",
+      "sid",
+      "synthesizer",
+      "web-audio",
+      "webassembly"
+    ],
+    "homepage": "https://joakimeriksson.github.io/fm1-emu/",
+    "description": "Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively",
+    "release": {
+      "tag": "v0.5.1",
+      "date": "2026-11-14T09:25:54Z"
+    }
+  },
+  "spinkham/felucca-try": {
+    "fetchedAt": "2026-12-04T16:24:15.167Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T21:55:13Z",
+    "createdAt": "2026-10-08T20:13:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://spinkham.github.io/felucca-try/",
+    "description": "Felucca (FM-1 firmware) browser emulator with MIDI knob control - unofficial build",
+    "release": null
+  },
+  "konsumer/foma": {
+    "fetchedAt": "2026-12-04T16:24:15.865Z",
+    "stars": 11,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T02:27:16Z",
+    "createdAt": "2026-10-15T03:04:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "http://konsumer.js.org/foma/",
+    "description": "Template for making custom FM-1 firmware",
+    "release": null
+  },
+  "hugelton/felucca-bsp": {
+    "fetchedAt": "2026-12-04T16:24:16.627Z",
+    "stars": 28,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-29T16:35:16Z",
+    "createdAt": "2026-10-09T02:30:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "hugelton/felucca-engines": {
+    "fetchedAt": "2026-12-04T16:24:17.497Z",
+    "stars": 11,
+    "license": "MIT",
+    "pushedAt": "2026-11-27T13:26:22Z",
+    "createdAt": "2026-10-14T06:16:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Five synthesis engines of Felucca (ANALOG, LOFI, TRIO, WHEEL, NOISE) and their DSP helpers, MIT licence",
+    "release": null
+  },
+  "smememe/fm1-macropad-patch": {
+    "fetchedAt": "2026-12-04T16:24:18.176Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-11-22T14:20:12Z",
+    "createdAt": "2026-10-12T01:44:30Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "firmware-patch",
+      "keyboard-shortcuts",
+      "m-vave",
+      "macropad",
+      "midi",
+      "synthesizer"
+    ],
+    "homepage": "https://smememe.github.io/fm1-macropad-patch/",
+    "description": "Unofficial patch that turns the M-VAVE FM-1 into a MIDI macro pad",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-11-22T13:32:30Z"
+    }
+  },
+  "rgrvmusic/fluyt-logue": {
+    "fetchedAt": "2026-12-04T16:24:18.822Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T07:13:41Z",
+    "createdAt": "2026-10-12T05:13:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://rgrv.nl/fluyt",
+    "description": "Fluyt - Felucca's engines, as logue units",
+    "release": null
+  },
+  "smhgzll/sloopy-sloop-32": {
+    "fetchedAt": "2026-12-04T16:24:19.516Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T19:12:56Z",
+    "createdAt": "2026-10-07T20:52:42Z",
+    "archived": false,
+    "topics": [
+      "esp32-s3",
+      "espressif",
+      "m-vave-fm1",
+      "midi",
+      "midi-device",
+      "midi-sequencer",
+      "pcm5102a",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "Proof-of-concept port of the SLOOP groovebox from the M-VAVE FM-1 to an ESP32-S3 + PCM5102A, built for fun. No physical controls: the browser is the front panel. Works on real hardware and in QEMU.",
+    "release": null
+  },
+  "dimmkirr/fm1-playwright": {
+    "fetchedAt": "2026-12-04T16:24:20.250Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T22:19:27Z",
+    "createdAt": "2026-10-26T10:00:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM1 Testing Framework",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-26T22:19:27Z"
+    }
+  },
+  "dimmkirr/setup-fm1-emulator": {
+    "fetchedAt": "2026-12-04T16:24:20.782Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T15:49:30Z",
+    "createdAt": "2026-10-20T19:19:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Setup fm1 Emulator on Github Acitons",
+    "release": {
+      "tag": "v1.2.0",
+      "date": "2026-12-03T15:52:37Z"
+    }
+  },
+  "dimmkirr/setup-fm1-toolchain": {
+    "fetchedAt": "2026-12-04T16:24:21.544Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-26T12:21:35Z",
+    "createdAt": "2026-10-20T15:11:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Github Action to get fm1 toolchain setup quick",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-10-24T18:50:25Z"
+    }
+  },
+  "maxfridbe/mvave-fm1": {
+    "fetchedAt": "2026-12-04T16:24:22.266Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2026-10-22T17:59:44Z",
+    "createdAt": "2026-10-22T17:23:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "fuleo/fm1-linux-update": {
+    "fetchedAt": "2026-12-04T16:24:22.943Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-03T12:48:06Z",
+    "createdAt": "2026-10-03T12:05:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fuleo.github.io/fm1-guide/linux-update.html",
+    "description": "Update the M-VAVE FM-1 synth from stock V14 to V15 on Linux (USB-MIDI SysEx), with verification",
+    "release": null
+  },
+  "kurogedelic/fm-1-transporter": {
+    "fetchedAt": "2026-12-04T16:24:23.660Z",
+    "stars": 91,
+    "license": "MIT",
+    "pushedAt": "2026-11-17T06:17:24Z",
+    "createdAt": "2026-09-30T08:58:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-11-04T12:42:45Z"
+    }
+  },
+  "quixotic7/mvavefm1unbricker": {
+    "fetchedAt": "2026-12-04T16:24:24.219Z",
+    "stars": 136,
+    "license": "MIT",
+    "pushedAt": "2026-11-13T05:49:37Z",
+    "createdAt": "2026-10-07T08:40:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "merthsoft/flipper-fm1-recovery": {
+    "fetchedAt": "2026-12-04T16:24:24.904Z",
+    "stars": 8,
+    "license": "Unlicense",
+    "pushedAt": "2026-10-09T22:01:12Z",
+    "createdAt": "2026-10-09T21:51:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Recover your MVAVE FM-1 using a Flipper Zero",
+    "release": null
+  },
+  "discodave-glitch/slipway": {
+    "fetchedAt": "2026-12-04T16:24:25.820Z",
+    "stars": 5,
+    "license": "MIT",
+    "pushedAt": "2026-10-27T20:13:30Z",
+    "createdAt": "2026-10-14T16:14:22Z",
+    "archived": false,
+    "topics": [
+      "felucca",
+      "firmware",
+      "firmware-installer",
+      "firmware-tools",
+      "fm1",
+      "m-vave",
+      "m-vave-fm1",
+      "macos",
+      "tkinter",
+      "windows"
+    ],
+    "homepage": null,
+    "description": "Find, check and install custom firmware on the M-VAVE FM-1. Windows and Mac. Stock-first safety, one-click rescue, black-screen recovery guide.",
+    "release": {
+      "tag": "v1.1.1",
+      "date": "2026-10-21T10:53:42Z"
+    }
+  },
+  "ocean/fm1kit": {
+    "fetchedAt": "2026-12-04T16:24:26.448Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-11-20T18:14:41Z",
+    "createdAt": "2026-10-16T06:08:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A Swift toolkit for the M-Vave FM-1 synthesiser",
+    "release": {
+      "tag": "0.8.0",
+      "date": "2026-11-16T06:13:53Z"
+    }
+  },
+  "nicodesy06/fm1trasmitter-for-pico": {
+    "fetchedAt": "2026-12-04T16:24:27.083Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-11T16:34:07Z",
+    "createdAt": "2026-10-11T13:13:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "jvitkauskas/m-bootloader": {
+    "fetchedAt": "2026-12-04T16:24:27.773Z",
+    "stars": 82,
+    "license": "MIT",
+    "pushedAt": "2026-11-23T07:21:56Z",
+    "createdAt": "2026-10-16T22:42:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Open-source bootloader for the M-VAVE FM-1 and SMK-37 Pro / Elite: checks firmware before starting it, recovery menu, download mode from the keys, firmware install and backup over USB MIDI. Plus M-Flasher's flash loader.",
+    "release": {
+      "tag": "v3.0",
+      "date": "2026-11-22T20:10:02Z"
+    }
+  },
+  "hyruleanhero1988/fm-1-swap": {
+    "fetchedAt": "2026-12-04T16:24:28.399Z",
+    "stars": 19,
+    "license": null,
+    "pushedAt": "2026-12-02T22:33:11Z",
+    "createdAt": "2026-10-20T00:07:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://hyruleanhero1988.github.io/FM-1-Swap/",
+    "description": "An Android firmware switcher for the M-Vave FM-1 synthesiser.",
+    "release": {
+      "tag": "v0.7.0",
+      "date": "2026-11-26T04:09:21Z"
+    }
+  },
+  "ocean/fm-switch": {
+    "fetchedAt": "2026-12-04T16:24:29.045Z",
+    "stars": 36,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-12-03T02:30:58Z",
+    "createdAt": "2026-10-16T06:09:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "An iOS firmware switcher for the M-Vave FM-1 synthesiser.",
+    "release": {
+      "tag": "0.3.0",
+      "date": "2026-11-17T11:44:03Z"
+    }
+  },
+  "thegiantsnail/fm1-workbench-public": {
+    "fetchedAt": "2026-12-04T16:24:29.671Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T03:04:19Z",
+    "createdAt": "2026-10-01T19:29:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Tools for the M-VAVE FM-1 FM synth: web workbench, Android app, MCP server and a VST3/CLAP controller plugin",
+    "release": {
+      "tag": "v0.1.0",
+      "date": "2026-10-01T20:55:42Z"
+    }
+  },
+  "jbschooley/virtual-fm-1": {
+    "fetchedAt": "2026-12-04T16:24:30.359Z",
+    "stars": 63,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T21:45:31Z",
+    "createdAt": "2026-09-29T18:22:28Z",
+    "archived": false,
+    "topics": [
+      "audio-unit",
+      "dx7",
+      "fm-1",
+      "fm-synthesis",
+      "juce",
+      "m-vave",
+      "midi",
+      "synthesizer",
+      "vst3"
+    ],
+    "homepage": null,
+    "description": "A software M-VAVE FM-1: FM synth app and VST3/AU plugin with two-way preset and pattern sync over the FM-1+VA firmware",
+    "release": {
+      "tag": "v0.10.0",
+      "date": "2026-10-18T08:17:00Z"
+    }
+  },
+  "jahlib/sloop-fm1-go": {
+    "fetchedAt": "2026-12-04T16:24:31.162Z",
+    "stars": 18,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-01T19:49:57Z",
+    "createdAt": "2026-10-07T19:29:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://isod89.github.io/sloop-fm1/webapp/editor/",
+    "description": "Android Editor and Performancer for M-VAVE FM-1 Sloop firmware. Based on sloop web-editor.",
+    "release": {
+      "tag": "1.8.0",
+      "date": "2026-11-01T15:25:40Z"
+    }
+  },
+  "smhulme/sloop-web-8trk": {
+    "fetchedAt": "2026-12-04T16:24:31.825Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-08T20:27:17Z",
+    "createdAt": "2026-10-08T19:18:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "8-Track Web Workstation & Editor for M-VAVE FM-1 (SLOOP)",
+    "release": null
+  },
+  "mene311/fm1-pulses": {
+    "fetchedAt": "2026-12-04T16:24:32.601Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-10-13T14:00:17Z",
+    "createdAt": "2026-10-02T21:18:07Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://mene311.github.io/fm1-pulses/",
+    "description": null,
+    "release": null
+  },
+  "czietz/fm1-read-voice": {
+    "fetchedAt": "2026-12-04T16:24:33.334Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-09-25T20:44:39Z",
+    "createdAt": "2026-09-25T20:17:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Read the current voice from M-VAVE FM-1 synthesizer via USB MIDI",
+    "release": null
+  },
+  "leomaimoni/fm1-bank-sender": {
+    "fetchedAt": "2026-12-04T16:24:34.065Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-09-12T14:48:02Z",
+    "createdAt": "2026-09-12T13:44:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "For M-Vave FM1 - Android APK to send Sound Banks (.syx)",
+    "release": null
+  },
+  "pfkellogg/fm1-bonus-box": {
+    "fetchedAt": "2026-12-04T16:24:34.756Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-11-14T15:26:37Z",
+    "createdAt": "2026-09-23T17:06:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "M-VAVE FM-1 companion box: sustain pedal + ESP32-S3 preset browser, WiFi soundbank manager, and sing-on-key trainer",
+    "release": null
+  },
+  "pfkellogg/android-usb-midi-bridge": {
+    "fetchedAt": "2026-12-04T16:24:35.453Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-11-14T15:26:35Z",
+    "createdAt": "2026-09-29T17:20:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Play a synth from a USB-only MIDI keyboard (no DIN MIDI OUT) using an Android tablet as the bridge to a MIDI interface",
+    "release": {
+      "tag": "v1.5",
+      "date": "2026-09-29T18:55:01Z"
+    }
+  },
+  "hugelton/felucca-webapp": {
+    "fetchedAt": "2026-12-04T16:24:36.133Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T00:05:20Z",
+    "createdAt": "2026-10-06T07:06:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Felucca's web pages: the installer and the editor (Web MIDI).",
+    "release": null
+  },
+  "charlesvestal/fm1-reader": {
+    "fetchedAt": "2026-12-04T16:24:37.006Z",
+    "stars": 8,
+    "license": "MIT",
+    "pushedAt": "2026-11-22T07:40:23Z",
+    "createdAt": "2026-10-15T16:16:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 Screen Reader: M-VAVE FM-1 firmwares say their screen in words, for a screen reader",
+    "release": null
+  },
+  "thingsapart/fm1-studio": {
+    "fetchedAt": "2026-12-04T16:24:37.703Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-14T19:26:21Z",
+    "createdAt": "2026-10-13T18:32:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Run FM-1 firmwares SLOOP, FM1 MOVE, Felucca and sloopDX on Android, with native firmware displays, touch controls, a piano roll, sound editors.",
+    "release": null
+  },
+  "tonalpak/fm1-deck": {
+    "fetchedAt": "2026-12-04T16:24:38.332Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T11:04:34Z",
+    "createdAt": "2026-10-12T10:45:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.2.1",
+      "date": "2026-11-18T11:15:51Z"
+    }
+  },
+  "cdodd/felucca-vst": {
+    "fetchedAt": "2026-12-04T16:24:38.920Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-15T16:35:59Z",
+    "createdAt": "2026-10-15T16:33:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "ehn96/falua": {
+    "fetchedAt": "2026-12-04T16:24:39.617Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T20:53:55Z",
+    "createdAt": "2026-10-10T20:47:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Plugin de amulação do firmware JIANT FM para M-VAVE FM-1",
+    "release": null
+  },
+  "smhulme/sloop-ios-8trk": {
+    "fetchedAt": "2026-12-04T16:24:40.281Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-09T04:45:56Z",
+    "createdAt": "2026-10-08T22:49:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Native iOS/iPadOS 8-Track Workstation for M-VAVE FM-1 (SLOOP)",
+    "release": null
+  },
+  "mene311/fm1-pulses-felucca": {
+    "fetchedAt": "2026-12-04T16:24:40.960Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-10-13T16:09:03Z",
+    "createdAt": "2026-10-13T03:26:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM-1 Pulses · Felucca — generative 64-step sequencer for the M-VAVE FM-1 running Felucca (editor protocol, piano roll, 4×4 project/track matrix)",
+    "release": null
+  },
+  "hunterxiong2026/fm1-felucca-editor-2026": {
+    "fetchedAt": "2026-12-04T16:24:41.606Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-10-13T07:10:39Z",
+    "createdAt": "2026-10-06T14:17:24Z",
+    "archived": false,
+    "topics": [
+      "agent-skills",
+      "deepseek-harness",
+      "felucca",
+      "fm1",
+      "m-vave",
+      "midi",
+      "python",
+      "synthesizer",
+      "sysex",
+      "windows"
+    ],
+    "homepage": null,
+    "description": "M-VAVE FM-1 synthesizer control via SysEx (Felucca firmware)",
+    "release": {
+      "tag": "v1.3.0",
+      "date": "2026-10-13T07:02:21Z"
+    }
+  },
+  "hunterxiong2026/fm1-sloop-editor-2026": {
+    "fetchedAt": "2026-12-04T16:24:42.161Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-10-09T00:50:35Z",
+    "createdAt": "2026-10-07T08:14:33Z",
+    "archived": false,
+    "topics": [
+      "agent-skills",
+      "deepseek-harness",
+      "fm1",
+      "groovebox",
+      "m-vave",
+      "midi",
+      "python",
+      "synthesizer",
+      "sysex",
+      "windows"
+    ],
+    "homepage": null,
+    "description": "M-VAVE FM-1 SLOOP 2.3 groovebox control via SysEx — DeepSeek Harness Skill",
+    "release": {
+      "tag": "v1.1.0",
+      "date": "2026-10-09T00:51:47Z"
+    }
+  },
+  "amacias/octo-vave": {
+    "fetchedAt": "2026-12-04T16:24:42.769Z",
+    "stars": 5,
+    "license": "MIT",
+    "pushedAt": "2026-12-04T15:06:26Z",
+    "createdAt": "2026-10-18T16:00:44Z",
+    "archived": false,
+    "topics": [
+      "dx7",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "synthesizer"
+    ],
+    "homepage": "https://amacias.github.io/octo-vave/",
+    "description": "A collector and configurator for the MVAVE FM-1 community of firmware projects",
+    "release": {
+      "tag": "v1.0.152",
+      "date": "2026-11-28T20:11:21Z"
+    }
+  },
+  "balancechiang/fm1-midi-converter": {
+    "fetchedAt": "2026-12-04T16:24:43.393Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T13:25:37Z",
+    "createdAt": "2026-10-23T08:52:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A single-page, offline MIDI ↔ FM1 project converter for the M-VAVE FM1 synthesizer.",
+    "release": null
+  },
+  "lexlongcoding/ghoulbox-vst3": {
+    "fetchedAt": "2026-12-04T16:24:44.194Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T03:56:00Z",
+    "createdAt": "2026-10-19T03:22:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "VST version of the M-Vave Fm-1 alternate firmware Ghoulbox",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-19T03:56:01Z"
+    }
+  },
+  "holidayman/fm1-android": {
+    "fetchedAt": "2026-12-04T16:24:44.874Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T22:34:30Z",
+    "createdAt": "2026-10-20T19:19:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Offline Android FM-1 synthesizer with eight precompiled native instruments",
+    "release": null
+  },
+  "holidayman/fm1-ios": {
+    "fetchedAt": "2026-12-04T16:24:45.463Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-27T22:29:40Z",
+    "createdAt": "2026-10-17T12:05:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Unofficial native iOS FM-1 synthesizer with a hybrid SLOOP and interpreter engine",
+    "release": {
+      "tag": "pocketfm-1.0-build31",
+      "date": "2026-10-27T22:29:40Z"
+    }
+  },
+  "markterm/harbor": {
+    "fetchedAt": "2026-12-04T16:24:46.107Z",
+    "stars": 41,
+    "license": null,
+    "pushedAt": "2026-10-21T21:25:57Z",
+    "createdAt": "2026-10-20T12:32:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Plays M-VAVE FM-1 firmwares on Android phones and tablets, on the fm1-emu emulator",
+    "release": {
+      "tag": "v0.1.7",
+      "date": "2026-10-21T21:26:10Z"
+    }
+  },
+  "prado-design/fm1-pocket": {
+    "fetchedAt": "2026-12-04T16:24:46.783Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-01T05:46:18Z",
+    "createdAt": "2026-10-25T03:44:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "isod89/sloop-pro": {
+    "fetchedAt": "2026-12-04T16:24:47.479Z",
+    "stars": 19,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-30T00:37:29Z",
+    "createdAt": "2026-10-24T19:47:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SLOOP Pro: the SLOOP groovebox firmware on the M-VAVE SMK-37",
+    "release": {
+      "tag": "v2.8.4",
+      "date": "2026-10-30T00:37:29Z"
+    }
+  },
+  "milomeowzers/sloop-smk37": {
+    "fetchedAt": "2026-12-04T16:24:48.394Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T01:57:48Z",
+    "createdAt": "2026-10-28T08:11:48Z",
+    "archived": false,
+    "topics": [
+      "audio-input",
+      "audio-processing",
+      "audioeffects",
+      "harmoniser",
+      "m-vave",
+      "multichannel-audio",
+      "sampling",
+      "smk-37",
+      "smk-37-elite",
+      "smk-37-pro",
+      "smk37",
+      "vocoder"
+    ],
+    "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
+    "description": "Enhanced SLOOP firmware for the M-Vave SMK-37, in two flavours: multichannel USB audio (6 channels to your DAW, punch-ins on every one) and Mewcoder, a 20-channel vocoder + 3 Voice Harmoniser, with two routed USB audio inputs. Unofficial.",
+    "release": {
+      "tag": "mewcoder-v0.2.1",
+      "date": "2026-11-24T01:51:59Z"
+    }
+  },
+  "chancethemaker/felucca-smk": {
+    "fetchedAt": "2026-12-04T16:24:49.386Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-22T06:04:52Z",
+    "createdAt": "2026-10-11T05:25:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Felucca for the SMK Series",
+    "release": null
+  },
+  "genkigenki/vector37": {
+    "fetchedAt": "2026-12-04T16:24:50.063Z",
+    "stars": 19,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T00:20:33Z",
+    "createdAt": "2026-10-14T19:34:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "An orbiting overtone synth for the M-Vave SMK-37 (unofficial firmware)",
+    "release": {
+      "tag": "v0.3.2",
+      "date": "2026-10-23T00:20:34Z"
+    }
+  },
+  "edco/jellybean-37": {
+    "fetchedAt": "2026-12-04T16:24:50.680Z",
+    "stars": 3,
+    "license": null,
+    "pushedAt": "2026-10-19T11:23:23Z",
+    "createdAt": "2026-10-18T08:58:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for the M-VAVE SMK-37 Pro",
+    "release": null
+  },
+  "amalahama/smk37-firmware-custom-mod": {
+    "fetchedAt": "2026-12-04T16:24:51.279Z",
+    "stars": 13,
+    "license": "MIT",
+    "pushedAt": "2026-10-03T13:34:39Z",
+    "createdAt": "2026-10-03T09:38:47Z",
+    "archived": false,
+    "topics": [
+      "asio-driver",
+      "ble-midi",
+      "firmware-modification",
+      "jieli",
+      "m-vave",
+      "midi-controller",
+      "pi32v2",
+      "reverse-engineering",
+      "smk-37-pro",
+      "woovebox"
+    ],
+    "homepage": null,
+    "description": "M-VAVE SMK-37 Pro Custom Firmware Mods (Woovebox 3.0 BLE-MIDI & Low-Latency DAW Fixes), Flasher Tools, and Dedicated ASIO Driver",
+    "release": {
+      "tag": "v022",
+      "date": "2026-10-03T09:39:08Z"
+    }
+  },
+  "jonathaslacerda/smk-37-pro-docs": {
+    "fetchedAt": "2026-12-04T16:24:51.968Z",
+    "stars": 47,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-10-13T17:24:55Z",
+    "createdAt": "2025-09-24T21:01:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Documentation repository for M-Vave SMK 37 Pro",
+    "release": null
+  },
+  "gadlele/pelucco": {
+    "fetchedAt": "2026-12-04T16:24:52.695Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T06:47:01Z",
+    "createdAt": "2026-10-11T12:07:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1, a fork of Felucca",
+    "release": null
+  },
+  "echoe/felucca_8_patterns": {
+    "fetchedAt": "2026-12-04T16:24:53.796Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T16:36:07Z",
+    "createdAt": "2026-10-09T04:20:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://echoe.github.io/argo_fm1/",
+    "description": "This custom firmware for the M-VAVE FM-1 is a Felucca modification written via free LLM. It adds 8 sequences you can swap between per track, sequence chaining, a generative arp engine, playable/saveable chord mode, engines, and preset swaps. It removes all sampling engines. Documentation on unique features is in the README. ",
+    "release": {
+      "tag": "v1.8.6",
+      "date": "2026-11-27T05:57:51Z"
+    }
+  },
+  "gybe808-dotcom/feluccawavetableodeathmod": {
+    "fetchedAt": "2026-12-04T16:24:54.626Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-20T02:31:03Z",
+    "createdAt": "2026-10-19T23:34:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "ODeath WAVE-1 — A 20-waveform, 4-voice wavetable synthesizer firmware for the M-VAVE FM-1, built on Felucca. Free and open-source.",
+    "release": null
+  },
+  "stanleygurvich/feluccampe": {
+    "fetchedAt": "2026-12-04T16:24:55.429Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T17:31:03Z",
+    "createdAt": "2026-10-18T17:30:31Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "MPE Support for M-VAVE FM-1",
+    "release": null
+  },
+  "tamabotmusic/tamampe": {
+    "fetchedAt": "2026-12-04T16:24:56.217Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-16T12:25:18Z",
+    "createdAt": "2026-10-13T17:59:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://keremimo.github.io/melodee/",
+    "description": "Expressive MPE synthesizer firmware for M-VAVE FM-1. FM6 and Prophet synthesis, stereo spatial effects and layered sounds. Based on Melodee.",
+    "release": null
+  },
+  "tristanosuriani/fel-tracker": {
+    "fetchedAt": "2026-12-04T16:24:57.445Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-25T09:57:50Z",
+    "createdAt": "2026-10-09T07:08:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1 with Tracker interface based on Felucca",
+    "release": null
+  },
+  "jrdntnnr/sardab": {
+    "fetchedAt": "2026-12-04T16:24:58.414Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-18T17:53:12Z",
+    "createdAt": "2026-10-11T06:23:37Z",
+    "archived": false,
+    "topics": [
+      "dungeon-synth",
+      "fm-1",
+      "maqam",
+      "microtonal"
+    ],
+    "homepage": "https://jrdntnnr.github.io/sardab/",
+    "description": "Dungeon synth firmware for the M-VAVE FM-1, turned toward the desert: maqam tuning, Arabic rhythm, oud and ney, stone rooms. GHOULBOX on Felucca 1.6, with code from SLOOP, JIANT and Melodee.",
+    "release": null
+  },
+  "runestone74/simorgh": {
+    "fetchedAt": "2026-12-04T16:24:59.124Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-14T22:14:18Z",
+    "createdAt": "2026-10-14T18:03:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://runestone74.github.io/Simorgh/",
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": null
+  },
+  "pierrearnaudguyot/fm1-oktowave-firmware": {
+    "fetchedAt": "2026-12-04T16:24:59.724Z",
+    "notFound": true
+  },
+  "izumoe/yanfei": {
+    "fetchedAt": "2026-12-04T16:25:00.201Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-21T21:28:26Z",
+    "createdAt": "2026-10-20T23:38:38Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://izumoe.github.io/yanfei/",
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": null
+  },
+  "thomasgregorymarsden-code/felucca-opx": {
+    "fetchedAt": "2026-12-04T16:25:00.926Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-29T17:34:36Z",
+    "createdAt": "2026-10-12T11:14:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1: fork of felucca to add a Korg Opsix style engine",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-10-29T17:34:37Z"
+    }
+  },
+  "briwil/felucca": {
+    "fetchedAt": "2026-12-04T16:25:01.609Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T08:17:13Z",
+    "createdAt": "2026-10-07T22:48:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
+    "release": null
+  },
+  "eremansim/choralrootj-6": {
+    "fetchedAt": "2026-12-04T16:25:02.405Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-13T16:08:25Z",
+    "createdAt": "2026-10-11T14:38:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Port of Choral Root to MWave FM1 but with Roland j6 chord set",
+    "release": null
+  },
+  "rastapopolix/melodee-tess": {
+    "fetchedAt": "2026-12-04T16:25:03.493Z",
+    "stars": 41,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-04T16:23:23Z",
+    "createdAt": "2026-10-11T21:24:13Z",
+    "archived": false,
+    "topics": [
+      "algorithmic-composition",
+      "firmware",
+      "fm-1",
+      "fm-synthesis",
+      "generative-music",
+      "m-vave",
+      "sequencer",
+      "synthesizer",
+      "tessera"
+    ],
+    "homepage": "https://rastapopolix.github.io/tessera/",
+    "description": "Tessera: firmware for composing through systems on the M-Vave FM-1. 13 generators, song forms and a long form that shapes a whole piece, with modulation on four tracks.",
+    "release": {
+      "tag": "v3.7.7",
+      "date": "2026-12-02T23:47:53Z"
+    }
+  },
+  "synthi/fm1-1971": {
+    "fetchedAt": "2026-12-04T16:25:04.248Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-15T17:36:53Z",
+    "createdAt": "2026-10-15T00:15:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "1971 — generative ambient firmware for the M-VAVE FM-1 (fork of keremimo/melodee v1.3.5)",
+    "release": null
+  },
+  "jb-interactive/felucca-meow": {
+    "fetchedAt": "2026-12-04T16:25:05.027Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-09T13:24:30Z",
+    "createdAt": "2026-10-09T06:43:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "a Meowthesizer for the FM-1",
+    "release": null
+  },
+  "fenderberg/fm1-nc-companion": {
+    "fetchedAt": "2026-12-04T16:25:05.775Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T08:12:12Z",
+    "createdAt": "2026-10-20T07:07:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fenderberg.github.io/fm1-nc-companion/",
+    "description": "NCC 0.4: FM-1 companion for Novation Circuit Tracks. 12 engines, 161 sounds, Circuit macro control, Dual parts and chord drones. Felucca fork.",
+    "release": {
+      "tag": "v0.7",
+      "date": "2026-11-15T10:17:41Z"
+    }
+  },
+  "galfaroth/veffbox": {
+    "fetchedAt": "2026-12-04T16:25:06.429Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-14T15:37:14Z",
+    "createdAt": "2026-11-03T11:30:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://galfaroth.github.io/veffbox/",
+    "description": "Veffbox: resampling sound-design firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v0.11.0",
+      "date": "2026-11-13T17:00:53Z"
+    }
+  },
+  "spampy-droid/spampy-0.0-r949": {
+    "fetchedAt": "2026-12-04T16:25:07.177Z",
+    "stars": 9,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T09:44:34Z",
+    "createdAt": "2026-10-28T10:16:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SPAMPY 0.0 r949 — custom M-VAVE FM-1 firmware, source, release and video guide.",
+    "release": {
+      "tag": "v1.2-r080",
+      "date": "2026-11-25T09:44:34Z"
+    }
+  },
+  "emilystgeist/fiendbox": {
+    "fetchedAt": "2026-12-04T16:25:07.787Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T12:53:16Z",
+    "createdAt": "2026-11-07T06:47:52Z",
+    "archived": false,
+    "topics": [
+      "bytebeat",
+      "dungeon-synth",
+      "felucca",
+      "firmware",
+      "fm1",
+      "m-vave",
+      "synthesizer"
+    ],
+    "homepage": "https://emilystgeist.github.io/fiendbox/",
+    "description": "FIENDBOX: a demon synth firmware for the M-VAVE FM-1. A fork of GHOULBOX and Felucca, with ideas from JIANT FM.",
+    "release": {
+      "tag": "v0.5",
+      "date": "2026-12-02T12:53:16Z"
+    }
+  },
+  "y6zkcqnf5r-hue/fm1-fm80s": {
+    "fetchedAt": "2026-12-04T16:25:08.454Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T10:35:16Z",
+    "createdAt": "2026-10-10T07:37:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "FM80S : un synthé-looper ludique pour le M-VAVE FM-1 (firmware libre, GPL-3.0)",
+    "release": null
+  },
+  "majnikool/sloop-fm1": {
+    "fetchedAt": "2026-12-04T16:25:09.169Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-09T12:13:05Z",
+    "createdAt": "2026-10-06T14:31:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A live groovebox firmware for the M-VAVE FM-1",
+    "release": null
+  },
+  "renebohne/sloop-fm1": {
+    "fetchedAt": "2026-12-04T16:25:10.035Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-09T06:14:15Z",
+    "createdAt": "2026-10-05T15:04:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A live groovebox firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v2.4",
+      "date": "2026-10-06T05:41:45Z"
+    }
+  },
+  "imijes/fm-dub": {
+    "fetchedAt": "2026-12-04T16:25:10.724Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-12T00:38:54Z",
+    "createdAt": "2026-10-10T21:16:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A dub reggae preamp inspired fork from the Sloop custom firmware for the M-VAVE FM-1",
+    "release": null
+  },
+  "schwartzworld/shifl": {
+    "fetchedAt": "2026-12-04T16:25:11.454Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-18T17:02:06Z",
+    "createdAt": "2026-10-09T15:03:51Z",
+    "archived": false,
+    "topics": [
+      "fm-1",
+      "groovebox",
+      "m-vave",
+      "m-vave-fm1",
+      "music"
+    ],
+    "homepage": "https://shifl.netlify.app/",
+    "description": "A firmware for the FM1 with Advanced Sequencing features for composition and live play",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-18T16:34:41Z"
+    }
+  },
+  "merthsoft/sloop-fm1": {
+    "fetchedAt": "2026-12-04T16:25:12.160Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-02T00:40:02Z",
+    "createdAt": "2026-10-07T22:25:48Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://merthsoft.github.io/sloop-fm1/",
+    "description": "A live groovebox firmware for the M-VAVE FM-1, and an accompanying Android app.",
+    "release": null
+  },
+  "leeman1982/sloop-fm1": {
+    "fetchedAt": "2026-12-04T16:25:12.855Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T16:27:24Z",
+    "createdAt": "2026-10-21T19:11:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A live groovebox firmware for the M-VAVE FM-1",
+    "release": null
+  },
+  "eatyourgreensstudio-dotcom/karma-fm1": {
+    "fetchedAt": "2026-12-04T16:25:13.452Z",
+    "stars": 32,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T15:19:20Z",
+    "createdAt": "2026-10-26T16:10:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v3.1.6",
+      "date": "2026-11-22T15:19:20Z"
+    }
+  },
+  "davydegravy/teachie-beachie-fm1": {
+    "fetchedAt": "2026-12-04T16:25:14.102Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T18:11:31Z",
+    "createdAt": "2026-11-16T22:23:53Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "groovebox",
+      "kids",
+      "m-vave",
+      "music-education",
+      "sloop",
+      "synthesizer"
+    ],
+    "homepage": "https://davydegravy.github.io/teachie-beachie-fm1/",
+    "description": "Teachie Beachie: thirty lessons that teach the M-VAVE FM-1, on the FM-1 itself. Free firmware built on SLOOP 3 (GPL-3.0), installed from your browser.",
+    "release": null
+  },
+  "kuwamashine/mashine-4-mpe": {
+    "fetchedAt": "2026-12-04T16:25:14.839Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T19:11:52Z",
+    "createdAt": "2026-12-02T22:47:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://kuwamashine.com/mashine-4-mpe/",
+    "description": "Four-track MPE groovebox firmware for the M-VAVE FM-1, with a playable browser edition.",
+    "release": null
+  },
+  "xmagelonx/fm1-guitar": {
+    "fetchedAt": "2026-12-04T16:25:15.790Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-13T15:39:45Z",
+    "createdAt": "2026-10-17T08:14:27Z",
+    "archived": false,
+    "topics": [
+      "chords",
+      "dx7",
+      "embedded",
+      "firmware",
+      "fm1",
+      "guitar",
+      "jieli",
+      "m-vave",
+      "open-source",
+      "strumming"
+    ],
+    "homepage": "https://fm1-tone-engine.app.workbuddy.host/",
+    "description": "Guitar strumming firmware for the M-VAVE FM-1 - play chords, plucks and rhythm bars on the 27-key panel. GPL-3.0 fork of m-vave/fm1_open with an always-on guitar semantic layer.",
+    "release": {
+      "tag": "b1.6.2",
+      "date": "2026-10-17T20:02:48Z"
+    }
+  },
+  "raydnoper/fm1-fomnium": {
+    "fetchedAt": "2026-12-04T16:25:16.806Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-23T13:51:35Z",
+    "createdAt": "2026-10-09T13:38:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://raydnoper.github.io/fm1-jambox/",
+    "description": "FoMni: a chord harp firmware for the M-VAVE FM-1, inspired by the Omnichord. Strum the white keys, pick chords on the black ones.",
+    "release": null
+  },
+  "friendsmakenoise-prog/fm1-pocket-sampler": {
+    "fetchedAt": "2026-12-04T16:25:17.741Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-12-04T16:10:57Z",
+    "createdAt": "2026-10-02T09:41:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "jalopymusic/fm1-milkboyg-ambii": {
+    "fetchedAt": "2026-12-04T16:25:18.338Z",
+    "notFound": true
+  },
+  "terkwerx/fm1-terkinstein-firmware": {
+    "fetchedAt": "2026-12-04T16:25:19.182Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T22:26:27Z",
+    "createdAt": "2026-10-13T11:07:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://terkinstein.com/",
+    "description": "Free standalone synth and four-track groovebox firmware for the M-VAVE FM-1, by TERKINSTEIN.",
+    "release": {
+      "tag": "v0.26.19",
+      "date": "2026-10-27T04:27:51Z"
+    }
+  },
+  "jonbenderr/fm1-p6": {
+    "fetchedAt": "2026-12-04T16:25:20.053Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-10-16T15:56:01Z",
+    "createdAt": "2026-10-16T15:43:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Polysix EMU for Mvave FM1",
+    "release": null
+  },
+  "y6zkcqnf5r-hue/fm1-trawler": {
+    "fetchedAt": "2026-12-04T16:25:20.757Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-10T07:37:19Z",
+    "createdAt": "2026-10-09T23:58:01Z",
+    "archived": true,
+    "topics": [],
+    "homepage": null,
+    "description": "A tracker firmware for the amazing FM1",
+    "release": null
+  },
+  "jukejutsu/fm2000": {
+    "fetchedAt": "2026-12-04T16:25:21.977Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-15T05:28:54Z",
+    "createdAt": "2026-10-11T14:33:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fm1.designburgapps.com",
+    "description": "Music 2000 on FM1",
+    "release": null
+  },
+  "gadlele/cosmos": {
+    "fetchedAt": "2026-12-04T16:25:22.683Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T12:30:18Z",
+    "createdAt": "2026-10-26T16:28:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "ttreu/fm1-glider": {
+    "fetchedAt": "2026-12-04T16:25:23.393Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-04T18:28:12Z",
+    "createdAt": "2026-10-27T22:03:47Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://subcity.at/fm1-glider/",
+    "description": "GLIDER – drone synth firmware for the M-VAVE FM-1 (FM1 Open based, beta)",
+    "release": null
+  },
+  "ttreu/fm1-glitch": {
+    "fetchedAt": "2026-12-04T16:25:24.102Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-04T18:35:09Z",
+    "createdAt": "2026-10-27T21:09:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://subcity.at",
+    "description": "GLITCH – microsound drum machine firmware for the M-VAVE FM-1 (FM1 Open based, beta)",
+    "release": null
+  },
+  "ttreu/fm1-arphony": {
+    "fetchedAt": "2026-12-04T16:25:24.847Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-04T18:40:35Z",
+    "createdAt": "2026-10-29T20:36:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://subcity.at/fm1-arphony/",
+    "description": "ARPHONY – modal arpeggiator firmware for the M-VAVE FM-1 (FM1 Open based, beta)",
+    "release": null
+  },
+  "teg-lizard-man/cyma-1": {
+    "fetchedAt": "2026-12-04T16:25:25.547Z",
+    "stars": 3,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-04T04:16:34Z",
+    "createdAt": "2026-10-29T19:21:22Z",
+    "archived": false,
+    "topics": [
+      "chladni",
+      "cymatics",
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "modal-synthesis",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "CYMA-1 by Team EG & Lizard_Man",
+    "release": {
+      "tag": "v1.1.3",
+      "date": "2026-10-30T18:20:05Z"
+    }
+  },
+  "jartificer/fm1-trax": {
+    "fetchedAt": "2026-12-04T16:25:26.209Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T18:42:21Z",
+    "createdAt": "2026-10-29T10:16:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://jartificer.github.io/fm1-trax/",
+    "description": "Custom firmware that turns the M-VAVE FM-1 into a Mega Drive music tracker",
+    "release": {
+      "tag": "v0.9.6",
+      "date": "2026-12-03T18:42:22Z"
+    }
+  },
+  "philip-bos/echofield-fm1": {
+    "fetchedAt": "2026-12-04T16:25:26.799Z",
+    "stars": 28,
+    "license": "MIT",
+    "pushedAt": "2026-11-17T13:40:02Z",
+    "createdAt": "2026-11-02T18:07:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://philip-bos.github.io/echofield-fm1/",
+    "description": "A free, open-source granular sampler firmware for the M-VAVE FM-1: a few seconds of any sound become clouds, sparkles, tape loops and swells. With a browser emulator, flasher and companion app.",
+    "release": {
+      "tag": "v0.2.15",
+      "date": "2026-11-17T13:29:54Z"
+    }
+  },
+  "ejtb76/amenity": {
+    "fetchedAt": "2026-12-04T16:25:27.488Z",
+    "stars": 27,
+    "license": null,
+    "pushedAt": "2026-11-15T12:02:06Z",
+    "createdAt": "2026-11-01T00:21:14Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Amenity: a live jungle firmware for the M-VAVE FM-1, built on FM1 Open",
+    "release": {
+      "tag": "v2.1.1",
+      "date": "2026-11-15T12:06:45Z"
+    }
+  },
+  "michaelaperry/miku-fm1": {
+    "fetchedAt": "2026-12-04T16:25:28.175Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-25T16:40:25Z",
+    "createdAt": "2026-11-02T20:42:28Z",
+    "archived": false,
+    "topics": [
+      "dinghy",
+      "firmware",
+      "fm-1",
+      "formant-synthesis",
+      "hatsune-miku",
+      "m-vave",
+      "sequencer",
+      "singing-synthesis",
+      "singing-voice-synthesis",
+      "songwriting",
+      "synthesizer"
+    ],
+    "homepage": "https://michaelaperry.github.io/MIKU-FM1/",
+    "description": "A singing songwriter firmware for the M-VAVE FM-1: a pixel singer sings your songs in Japanese, writes her own, and dances. Free, GPL-3.0; the singer is Hatsune Miku fan art (PCL).",
+    "release": {
+      "tag": "v0.9",
+      "date": "2026-11-19T15:01:41Z"
+    }
+  },
+  "callieschmallie/beetroot-tempura": {
+    "fetchedAt": "2026-12-04T16:25:28.963Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-12-01T00:34:49Z",
+    "createdAt": "2026-11-04T06:49:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Stinky",
+    "release": null
+  },
+  "28spawn/m-vave-pocket-amp-onyx": {
+    "fetchedAt": "2026-12-04T16:25:29.916Z",
+    "stars": 28,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T00:53:52Z",
+    "createdAt": "2026-11-05T23:52:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom open-source firmware (Onyx) for M-VAVE / Donner Pocket Amp",
+    "release": {
+      "tag": "v1.19",
+      "date": "2026-11-10T14:02:44Z"
+    }
+  },
+  "matttallison/quadro-fm1": {
+    "fetchedAt": "2026-12-04T16:25:30.744Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-20T14:09:44Z",
+    "createdAt": "2026-11-02T19:19:35Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Arp Quatdra Synthesizer Firmware for the M-Vave FM1",
+    "release": {
+      "tag": "1.8",
+      "date": "2026-11-05T19:30:02Z"
+    }
+  },
+  "arrastao/baile-fm1": {
+    "fetchedAt": "2026-12-04T16:25:31.350Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-16T23:28:21Z",
+    "createdAt": "2026-11-08T17:22:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "BAILE by Mulú — Brazilian rhythm kits for M-VAVE FM-1. Experimental firmware and simulator.",
+    "release": {
+      "tag": "v0.8.0",
+      "date": "2026-11-16T23:28:21Z"
+    }
+  },
+  "apiel/fm1-lila": {
+    "fetchedAt": "2026-12-04T16:25:31.992Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T18:17:11Z",
+    "createdAt": "2026-11-07T21:31:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "gggguto/revo": {
+    "fetchedAt": "2026-12-04T16:25:32.729Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-08T17:22:41Z",
+    "createdAt": "2026-11-08T17:21:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://gggguto.github.io/ReVo/",
+    "description": "ReVo — Generative Soundscapes. Bioma and Atolls, experimental firmware for the M-VAVE FM-1.",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-08T17:22:41Z"
+    }
+  },
+  "stephencummins/fm1-aisling": {
+    "fetchedAt": "2026-12-04T16:25:33.362Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T18:58:07Z",
+    "createdAt": "2026-10-30T17:49:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://stephencummins.github.io/fm1-aisling/",
+    "description": "AISLING: an Irish ambient drone firmware for the M-VAVE FM-1 (a fork of NACHTFAHRT, GPL-3.0-only)",
+    "release": {
+      "tag": "v1.8",
+      "date": "2026-12-01T20:29:24Z"
+    }
+  },
+  "historyofsky/m-pyre": {
+    "fetchedAt": "2026-12-04T16:25:33.962Z",
+    "stars": 26,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T10:47:05Z",
+    "createdAt": "2026-11-09T15:14:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-11-10T19:43:30Z"
+    }
+  },
+  "odshech/microton": {
+    "fetchedAt": "2026-12-04T16:25:34.552Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-14T23:47:19Z",
+    "createdAt": "2026-11-04T19:00:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "microtonal fm1",
+    "release": null
+  },
+  "aarongrando/jamesos": {
+    "fetchedAt": "2026-12-04T16:25:35.229Z",
+    "stars": 14,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T20:11:31Z",
+    "createdAt": "2026-11-08T19:39:31Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm1",
+      "groovebox",
+      "m-vave",
+      "plaits"
+    ],
+    "homepage": "https://gjelly.com/JamesOS",
+    "description": "Free firmware that turns the M-VAVE FM-1 into a groovebox: polyphonic Plaits, drums, sequencer and song arranger. JamesOS-K for SMK-37 family keyboards.",
+    "release": {
+      "tag": "v1.0-build-3539",
+      "date": "2026-12-01T16:45:10Z"
+    }
+  },
+  "78hz/kist": {
+    "fetchedAt": "2026-12-04T16:25:35.794Z",
+    "stars": 6,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-23T19:24:14Z",
+    "createdAt": "2026-11-11T12:09:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "ockm-studio/satie-1": {
+    "fetchedAt": "2026-12-04T16:25:36.569Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T08:41:11Z",
+    "createdAt": "2026-11-08T09:55:11Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "generative-music",
+      "m-vave",
+      "music",
+      "satie"
+    ],
+    "homepage": "https://ockm-studio.github.io/SATIE-1/",
+    "description": "Erik. Evolved. — an evolving Satie soundtrack for the M-VAVE FM-1, by OCKM Studio. ",
+    "release": null
+  },
+  "romainguy/adrift": {
+    "fetchedAt": "2026-12-04T16:25:37.357Z",
+    "stars": 5,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-15T23:08:08Z",
+    "createdAt": "2026-11-13T06:08:06Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "synth"
+    ],
+    "homepage": "https://romainguy.github.io/adrift/",
+    "description": "Adrift is a 6-part/16-voice BBD resonator synthesizer for M-VAVE FM-1",
+    "release": {
+      "tag": "v0.4.0",
+      "date": "2026-11-15T21:58:33Z"
+    }
+  },
+  "chasedeanda/cord-fm1": {
+    "fetchedAt": "2026-12-04T16:25:37.943Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T21:48:36Z",
+    "createdAt": "2026-11-06T21:34:10Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-11-09T22:19:38Z"
+    }
+  },
+  "orianbsilva/obssynth-fm1": {
+    "fetchedAt": "2026-12-04T16:25:38.522Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T12:15:15Z",
+    "createdAt": "2026-11-13T01:24:41Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "m-vave-fm1",
+      "synthesizer",
+      "webassembly"
+    ],
+    "homepage": "https://orianbsilva.github.io/obssynth-fm1/",
+    "description": "ObsSynth FM-1: a synthesizer firmware for the M-VAVE FM-1, with a web simulator (GPL-3.0)",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-11-15T20:56:24Z"
+    }
+  },
+  "elpabl0/pocketband": {
+    "fetchedAt": "2026-12-04T16:25:39.119Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-11T10:53:36Z",
+    "createdAt": "2026-11-10T21:17:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.4",
+      "date": "2026-11-11T10:32:30Z"
+    }
+  },
+  "mammothcheese/splitmilk": {
+    "fetchedAt": "2026-12-04T16:25:39.794Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T08:21:03Z",
+    "createdAt": "2026-11-11T23:41:08Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A performance-focused firmware for the MVAVE FM1 that separates the keyboard into two independent instruments, with chords, arpeggiators, effects and an adjustable split.",
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-11-11T23:57:11Z"
+    }
+  },
+  "shan-sherif/fm-1-chimera-vocal": {
+    "fetchedAt": "2026-12-04T16:25:40.464Z",
+    "stars": 10,
+    "license": null,
+    "pushedAt": "2026-11-26T13:28:30Z",
+    "createdAt": "2026-11-13T22:12:11Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "mvave-fm1",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "A FM-1 port of the Chimera Vocal Synth https://github.com/jamesondh/chimera-vocal-synth",
+    "release": {
+      "tag": "v1.1.1",
+      "date": "2026-11-25T06:35:24Z"
+    }
+  },
+  "quixotic7/evilgenius": {
+    "fetchedAt": "2026-12-04T16:25:41.140Z",
+    "stars": 1,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-17T07:21:24Z",
+    "createdAt": "2026-11-14T04:20:02Z",
+    "archived": false,
+    "topics": [
+      "c64",
+      "elektron",
+      "fm-1",
+      "groovebox",
+      "mvave",
+      "sid"
+    ],
+    "homepage": "https://quixotic7.github.io/evilgenius/",
+    "description": "A SID chip groovebox that talks. Six tracks of C64 SID voices and SAM speech, per-step sound locks, conditions, ratchets and MIDI FX, and a tower of eight retro effects with a send per track",
+    "release": {
+      "tag": "v0.1.4",
+      "date": "2026-11-17T07:23:46Z"
+    }
+  },
+  "r-jeb/setbfree-fm1": {
+    "fetchedAt": "2026-12-04T16:25:41.908Z",
+    "stars": 7,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-03T09:10:20Z",
+    "createdAt": "2026-10-22T12:09:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://r-jeb.github.io/setBfree-fm1/",
+    "description": "B3 tonewheel organ for FM1 based on setBfree and Dinghy",
+    "release": {
+      "tag": "v0.7.4",
+      "date": "2026-12-03T08:35:49Z"
+    }
+  },
+  "daviddwlee84/fm1-morse": {
+    "fetchedAt": "2026-12-04T16:25:42.518Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T14:36:25Z",
+    "createdAt": "2026-11-17T18:30:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://daviddwlee84.github.io/fm1-morse/web/",
+    "description": "MORSE: a pocket Morse code machine for the M-VAVE FM-1 (keyer, decoder, rhythm drills, flash cards, listening), on fm1-base",
+    "release": {
+      "tag": "v0.8",
+      "date": "2026-11-18T11:49:36Z"
+    }
+  },
+  "fenderberg/fm1-sy1": {
+    "fetchedAt": "2026-12-04T16:25:43.208Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-11-21T10:17:03Z",
+    "createdAt": "2026-11-15T14:18:30Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm-1",
+      "m-vave",
+      "synth1",
+      "synthesizer"
+    ],
+    "homepage": "https://fenderberg.github.io/fm1-sy1/",
+    "description": "SY1: a polysynth firmware for the M-VAVE FM-1 that plays Synth1 (.sy1) patches",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-21T08:49:29Z"
+    }
+  },
+  "madmooneyham/penumbra": {
+    "fetchedAt": "2026-12-04T16:25:43.817Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-30T17:23:27Z",
+    "createdAt": "2026-10-29T22:50:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Drone Synth Firmware for M-Vave FM-1",
+    "release": {
+      "tag": "v1.14",
+      "date": "2026-11-30T17:27:10Z"
+    }
+  },
+  "maxmaximoff/volna": {
+    "fetchedAt": "2026-12-04T16:25:44.405Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-21T10:58:14Z",
+    "createdAt": "2026-11-20T15:56:37Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://soundplayground.twc1.net/fm1-firmwares/volna/",
+    "description": null,
+    "release": {
+      "tag": "v1.1",
+      "date": "2026-11-21T10:58:14Z"
+    }
+  },
+  "morriskraken/ravefm2": {
+    "fetchedAt": "2026-12-04T16:25:45.017Z",
+    "stars": 10,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T00:52:48Z",
+    "createdAt": "2026-11-21T23:29:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "RAVE FM 2 - early hardcore groovebox firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v2.0",
+      "date": "2026-11-21T23:36:09Z"
+    }
+  },
+  "leonardolopezchavira/sq80-fm1": {
+    "fetchedAt": "2026-12-04T16:25:45.666Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-24T07:28:24Z",
+    "createdAt": "2026-11-08T18:24:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": {
+      "tag": "v0.14.0",
+      "date": "2026-11-19T05:10:48Z"
+    }
+  },
+  "joelio/melisma-fm1": {
+    "fetchedAt": "2026-12-04T16:25:46.341Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T01:22:35Z",
+    "createdAt": "2026-11-20T14:07:56Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "fm1",
+      "generative-music",
+      "m-vave-fm1",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "Melisma: a four-piece band you sit in with. Open-source firmware for the M-VAVE FM-1 pocket synth. A Merlin Engines instrument.",
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-11-23T01:04:13Z"
+    }
+  },
+  "r-jeb/rdpno-fm1": {
+    "fetchedAt": "2026-12-04T16:25:47.195Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-23T16:59:03Z",
+    "createdAt": "2026-11-05T12:08:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://r-jeb.github.io/rdpno-fm1/",
+    "description": "Roland MKS-20 / MK-80 SA piano (rdpiano) on the M-VAVE FM-1: cycle-exact board emulation on both cores, up to 8 notes",
+    "release": {
+      "tag": "v0.3.3",
+      "date": "2026-11-23T16:59:04Z"
+    }
+  },
+  "swtdr34mz-afk/offworld": {
+    "fetchedAt": "2026-12-04T16:25:47.772Z",
+    "stars": 19,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-28T07:29:40Z",
+    "createdAt": "2026-11-22T07:35:02Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "VANGELIS BABY",
+    "release": {
+      "tag": "v0.5.0",
+      "date": "2026-11-26T18:41:53Z"
+    }
+  },
+  "alex32125/cardbox": {
+    "fetchedAt": "2026-12-04T16:25:48.333Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-29T04:10:51Z",
+    "createdAt": "2026-11-27T21:55:04Z",
+    "archived": false,
+    "topics": [
+      "daw",
+      "embedded",
+      "firmware",
+      "fm-1",
+      "groovebox",
+      "m-vave",
+      "midi",
+      "music",
+      "sequencer",
+      "synthesizer"
+    ],
+    "homepage": null,
+    "description": "Cardbox (Compose · Arrange · Record · Design): open-source groovebox firmware for the M-VAVE FM-1 that records straight to a DAW-style timeline.",
+    "release": {
+      "tag": "v0.4",
+      "date": "2026-11-29T02:53:58Z"
+    }
+  },
+  "ejtb76/fmlarynx": {
+    "fetchedAt": "2026-12-04T16:25:48.981Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-15T11:25:37Z",
+    "createdAt": "2026-10-18T20:13:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fm1.designburgapps.com",
+    "description": "A throaty talking formant synth with a 303-style pattern sequencer: The synth is a saw wave through a three-formant vowel filter with an envelope, an added resonant LPF with cutoff and a ping-pong delay with drive. The 16-step sequencer has vowels, accent and slide per step, a pattern randomizer and storage for 16 patterns.",
+    "release": {
+      "tag": "v0.4.2",
+      "date": "2026-11-15T11:29:14Z"
+    }
+  },
+  "fabiomassimopasquazzi/dinghy": {
+    "fetchedAt": "2026-12-04T16:25:49.659Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-19T20:17:46Z",
+    "createdAt": "2026-10-18T16:26:53Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://fm1.designburgapps.com",
+    "description": "The smallest firmware for the M-VAVE FM-1 to build your own on: the plumbing done and documented (updates, USB rescue, USB-MIDI, USB audio, panel, screen, settings), a sine on top.",
+    "release": null
+  },
+  "mattkuebrich/patchwerk": {
+    "fetchedAt": "2026-12-04T16:25:50.421Z",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-10T15:14:34Z",
+    "createdAt": "2026-11-07T13:47:09Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://mattkuebrich.com/patchwerk/",
+    "description": "a modular synth for the FM-1",
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-11-08T20:47:24Z"
+    }
+  },
+  "adamcharleswilsonmusic-code/trumpagotchi": {
+    "fetchedAt": "2026-12-04T16:25:50.976Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-11T02:49:31Z",
+    "createdAt": "2026-10-13T00:12:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "An unofficial Trump virtual pet for M-VAVE FM-1. Burgers, praise, questionable news and bongos.",
+    "release": {
+      "tag": "v1.0.1",
+      "date": "2026-11-11T02:49:32Z"
+    }
+  },
+  "snpwball/fm1-neverhood": {
+    "fetchedAt": "2026-12-04T16:25:51.616Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-22T08:46:43Z",
+    "createdAt": "2026-10-21T15:28:49Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": null,
+    "release": null
+  },
+  "acidsound/picovave": {
+    "fetchedAt": "2026-12-04T16:25:52.319Z",
+    "stars": 4,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-24T17:48:20Z",
+    "createdAt": "2026-10-19T20:50:58Z",
+    "archived": false,
+    "topics": [
+      "emulator",
+      "firmware",
+      "pico-8",
+      "reverse-engineering",
+      "smk-37-pro"
+    ],
+    "homepage": "https://acidsound.github.io/picovave/",
+    "description": "PICO-8 (femto8) firmware for the M-Vave SMK-37 Pro, and the browser simulator built from the same sources",
+    "release": {
+      "tag": "12822759",
+      "date": "2026-10-24T17:46:46Z"
+    }
+  },
+  "nasonliu/retrodash": {
+    "fetchedAt": "2026-12-04T16:25:52.890Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-09T09:01:57Z",
+    "createdAt": "2026-11-09T08:14:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Pixel-art rhythm-game firmware for M-VAVE FM-1 with SPC sample playback and per-song art projects",
+    "release": null
+  },
+  "shan-sherif/fm-1-midi-mania": {
+    "fetchedAt": "2026-12-04T16:25:53.599Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-20T13:26:39Z",
+    "createdAt": "2026-11-02T11:36:18Z",
+    "archived": false,
+    "topics": [
+      "firmware",
+      "mvave-fm1",
+      "rhythm-game"
+    ],
+    "homepage": null,
+    "description": "Use FM-1 to play Midi songs",
+    "release": {
+      "tag": "v0.9.4",
+      "date": "2026-11-20T13:32:56Z"
+    }
+  },
+  "kevinelliott/fm-1-agent-deck": {
+    "fetchedAt": "2026-12-04T16:25:54.177Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-14T00:52:44Z",
+    "createdAt": "2026-11-08T09:12:56Z",
+    "archived": false,
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "fm-1",
+      "herdr",
+      "herdr-integration",
+      "herdr-plugin",
+      "m-vave",
+      "m-vave-fm-1",
+      "m-vave-fm1",
+      "tmux"
+    ],
+    "homepage": null,
+    "description": "Custom M-VAVE FM-1 firmware that turns the synth into a hardware control surface for CLI coding agents (Claude Code, Codex) in tmux or Herdr",
+    "release": {
+      "tag": "v0.7",
+      "date": "2026-11-14T00:03:29Z"
+    }
+  },
+  "jonludwig1234/stack-trace-arcade-rat-fm1": {
+    "fetchedAt": "2026-12-04T16:25:54.769Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-28T22:49:47Z",
+    "createdAt": "2026-11-09T13:50:14Z",
+    "archived": false,
+    "topics": [
+      "arcade",
+      "chiptune",
+      "firmware",
+      "fm1",
+      "m-vave",
+      "speech-synth",
+      "synthesizer",
+      "tracker",
+      "z80"
+    ],
+    "homepage": "https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/",
+    "description": "ARCADE RAT v1.0 · Bare-Metal M-VAVE FM-1 Custom Firmware, 5-Chip Synth Studio, Tracker & 8 Arcade Cores by Stack Trace",
+    "release": {
+      "tag": "v2.0.0",
+      "date": "2026-11-28T18:38:49Z"
+    }
   }
 }
