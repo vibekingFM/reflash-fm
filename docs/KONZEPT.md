@@ -44,6 +44,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   „From the device desks“ mit vier Spalten (bei allen Geräten die aktivsten Geräte der Woche, bei
   einem Gerät die Firmware-Arten aus `goals.ts`); Maker des Monats als grünes Band. Ersetzt den
   folgenden Eintrag.
+- **[entschieden]** 2026-12-04 Titelgeschichte kann von Hand gesetzt werden: `src/lib/feature.ts`
+  (Firmware-ID, kleine Zeile über dem Titel, kurzer Artikel in Absätzen, Enddatum). Sie steht bei
+  „All devices“ und beim eigenen Gerät; nach dem Enddatum wählt die Seite wieder automatisch. Erste
+  Titelgeschichte auf Wunsch des Inhabers: Melodee for the MPC Sample (ganz neu, bis 18.12.2026).
+  Artikel nur mit Fakten aus der README des Makers.
 - **[überholt]** 2026-12-04 Startseite = oben Finder „What do you want to make?“, darunter das
   Magazin „The Weekly“ (Entwürfe 8 und 9). Damit die Seite nicht nur aufs FM-1 schaut: eine Zeile
   „ON …“ unter der Überschrift wählt das Gerät, alles darunter richtet sich danach. Neue Besucher

@@ -5,6 +5,7 @@ import { ArrowRight, BookOpen, CheckCircle, DownloadSimple, GithubLogo, Magnifyi
 import Link from "next/link";
 import { useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
+import { FEATURE } from "@/lib/feature";
 import { GOALS } from "@/lib/goals";
 import { imageClass } from "@/lib/imageClass";
 import { toggleMyDevice, useMyDevices } from "@/lib/myDevices";
@@ -109,7 +110,11 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
   const group = sel === "all" ? deviceOf : byOwner;
 
   const coverPool = [week, scope.filter(inMonth), scope].find((l) => l.some(hasPicture)) ?? scope;
-  const cover = coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
+  // A cover story chosen by hand wins on "All devices" and on its own device, until its end date.
+  const pick = FEATURE && now <= Date.parse(FEATURE.until) + DAY ? FEATURE.id : null;
+  const featured = pick ? cards.find((c) => c.id === pick) : undefined;
+  const feature = featured && (sel === "all" || sel === deviceOf(featured)) ? FEATURE : null;
+  const cover = (feature && featured) || coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
   const list = spread(picturesFirst(week.filter((c) => c !== cover)), 6, group);
   const shown = new Set([cover, ...list].filter(Boolean).map((c) => c!.id));
 
@@ -223,20 +228,31 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
         {cover && (
           <article>
             <Link href={`/${cover.id}`} className="block overflow-hidden rounded bg-black">
-              <Picture c={{ ...cover, logo: null }} className={`aspect-[16/10] w-full ${cover.display ? "" : "object-cover"}`} />
+              <Picture c={{ ...cover, logo: null }} className={`w-full ${feature ? "block h-auto" : `aspect-[16/10] ${cover.display ? "" : "object-cover"}`}`} />
             </Link>
             <p className="m-0 mt-4 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent uppercase">
-              Cover story · {cover.deviceLabel}
+              {feature ? feature.kicker : `Cover story · ${cover.deviceLabel}`}
             </p>
             <h2 className="m-0 mt-2 text-5xl leading-[1.02] font-bold tracking-[-0.045em] md:text-[56px]">
               <Link href={`/${cover.id}`} className="text-fg no-underline hover:text-accent">
                 {cover.name}
               </Link>
             </h2>
-            <p className="m-0 mt-3 line-clamp-4 max-w-[62ch] text-lg leading-relaxed text-fg-2">
-              {clean(cover.description)}
-              {cover.owner && ` Made by ${cover.owner}, updated ${relative(now, cover.pushedAt)}.`}
-            </p>
+            {feature ? (
+              <div className="mt-3 max-w-[62ch] text-lg leading-relaxed text-fg-2 [&>p+p]:mt-3">
+                <p className="m-0 text-xl leading-snug text-fg">{clean(cover.description)}</p>
+                {feature.article.map((t) => (
+                  <p key={t} className="m-0">
+                    {t}
+                  </p>
+                ))}
+              </div>
+            ) : (
+              <p className="m-0 mt-3 line-clamp-4 max-w-[62ch] text-lg leading-relaxed text-fg-2">
+                {clean(cover.description)}
+                {cover.owner && ` Made by ${cover.owner}, updated ${relative(now, cover.pushedAt)}.`}
+              </p>
+            )}
             <div className="mt-4 flex flex-wrap gap-2">
               {cover.installable ? (
                 <Link href={`/${cover.id}#install`} className={`${button} bg-accent text-on-accent`}>
@@ -244,10 +260,16 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
                   Install
                 </Link>
               ) : (
-                <Link href={`/${cover.id}`} className={`${button} bg-line text-fg`}>
+                <Link href={`/${cover.id}`} className={`${button} ${feature ? "bg-accent text-on-accent" : "bg-line text-fg"}`}>
                   <BookOpen size={18} aria-hidden="true" />
-                  Read more
+                  {feature ? "How to install" : "Read more"}
                 </Link>
+              )}
+              {feature && cover.links?.manual && (
+                <a href={cover.links.manual} rel="noopener" className={`${button} bg-line text-fg`}>
+                  <BookOpen size={18} aria-hidden="true" />
+                  User guide
+                </a>
               )}
               {cover.player ? (
                 <Link href={cover.player} className={`${button} bg-line text-fg`}>
