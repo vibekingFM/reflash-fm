@@ -127,5 +127,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   sonst ein eigenes Titelbild (Name, Gerät, Maker) statt Platzhalter-Optik. Maker-eigene
   Screenshots haben immer Vorrang vor unseren Aufnahmen.
 - 2026-12-04: Screenshots und Umbenennung vom Inhaber freigegeben und live geschaltet.
+- 2026-12-04: **[entschieden]** Links zu einer Firmware gehen zur Webseite, die der Maker bei GitHub hinterlegt hat (Feld „Website“ im Repo). Nur wenn es keine gibt, zu GitHub. Discord-Links und Links zurück zu GitHub zählen nicht als Webseite.
 - 2026-12-04: Umbenennung in synthcoders (Logo, Texte, Maker-Datei `synthcoders.json`, Topic
   `synthcoders-firmware`).

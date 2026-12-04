@@ -13,6 +13,8 @@ import {
   deviceTitle,
   feedbackUrl,
   firmwareHref,
+  firmwareLink,
+  websiteOf,
   getDevice,
   getFirmware,
   notesUrl,
@@ -108,8 +110,8 @@ export default async function PlayerPage({ params }: { params: Params }) {
         </a>{" "}
         by {EMULATOR.author} ({EMULATOR.license}). It runs the device&apos;s own chip code, so what you hear is the
         firmware itself; timing and sound can still differ a little from the hardware. Firmware by its developer:{" "}
-        <a href={f.url} rel="noopener">
-          source
+        <a href={firmwareLink(f)} rel="noopener">
+          {websiteOf(f) ? "website" : "source"}
         </a>
         . <Link href={deviceHref(b, d)}>All {title} firmware</Link>.
       </p>

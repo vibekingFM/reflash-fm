@@ -8,6 +8,7 @@ import {
   DownloadSimple,
   GitFork,
   GithubLogo,
+  Globe,
   PlayCircle,
   Scales,
   ShieldCheck,
@@ -26,6 +27,8 @@ import {
   deviceHref,
   deviceTitle,
   firmwareHref,
+  firmwareLink,
+  websiteOf,
   firmwares,
   firmwaresFor,
   getDevice,
@@ -66,6 +69,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const title = deviceTitle(brand, device);
   const g = f.github;
   const isGitHub = !!g;
+  const website = websiteOf(f);
   const screens = f.screens ?? [];
   const installDevice = f.install ? INSTALL_DEVICES[`${b}/${d}`] : undefined;
   const related = firmwaresFor(b, d)
@@ -82,7 +86,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         description: f.description,
         url: `${SITE_URL}${firmwareHref(f)}`,
         ...(screens.length ? { screenshot: screens.map((s) => new URL(s, SITE_URL).toString()) } : f.image ? { screenshot: new URL(f.image.src, SITE_URL).toString() } : {}),
-        sameAs: f.url,
+        sameAs: website ? [website, f.url] : f.url,
         applicationCategory: "MultimediaApplication",
         applicationSubCategory: f.category,
         operatingSystem: title,
@@ -192,9 +196,9 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 Try it in the browser
               </Link>
             )}
-            <a href={f.url} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-white"}`}>
-              {isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
-              {isGitHub ? "Source on GitHub" : "Project page"}
+            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-white"}`}>
+              {website ? <Globe size={20} aria-hidden="true" /> : isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
+              {website ? "Website" : isGitHub ? "Source on GitHub" : "Project page"}
             </a>
           </div>
 

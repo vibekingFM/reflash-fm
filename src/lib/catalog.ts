@@ -222,6 +222,20 @@ export type FirmwareCard = Pick<
 };
 
 /** Our web player's page for a firmware, when the emulator can run its package. */
+/**
+ * Where a link to the firmware goes: the website its maker set on GitHub, and the repository only
+ * when there is none. Chat invites and links back to GitHub don't count as a website.
+ */
+export function websiteOf(f: Pick<Firmware, "homepage">) {
+  const h = f.homepage?.trim();
+  if (!h || !/^https?:\/\//i.test(h) || /discord\.(gg|com)|github\.com\//i.test(h)) return null;
+  return h;
+}
+
+export function firmwareLink(f: Pick<Firmware, "homepage" | "url">) {
+  return websiteOf(f) ?? f.url;
+}
+
 export function playerHref(f: Pick<Firmware, "id" | "brand" | "device" | "install">) {
   return f.install && EMULATOR.pages[`${f.brand}/${f.device}`] ? `/play/${f.id}` : null;
 }
