@@ -75,7 +75,7 @@ export default async function DevicePage({ params }: { params: Params }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / <Link href="/devices">Devices</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
+        <Link href="/">synthcoders</Link> / <Link href="/devices">Devices</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
         {device.name}
       </p>
       <section className="device-head">

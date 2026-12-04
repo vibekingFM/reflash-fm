@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { findImages } from "./images.mjs";
 import { findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
+import { applyCaptures } from "./captures.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE_URL =
@@ -119,9 +120,10 @@ function githubRepo(url) {
 
 async function gh(pathname) {
   const res = await fetch(`https://api.github.com${pathname}`, {
+    signal: AbortSignal.timeout(30000),
     headers: {
       Accept: "application/vnd.github+json",
-      "User-Agent": "reflash-catalog-importer",
+      "User-Agent": "synthcoders-catalog-importer",
       ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}),
     },
   });
@@ -195,7 +197,7 @@ function status(e, g) {
 
 async function main() {
   console.log(`Fetching ${SOURCE_URL}`);
-  const res = await fetch(SOURCE_URL);
+  const res = await fetch(SOURCE_URL, { signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`Source fetch failed: ${res.status}`);
   const entries = parseReadme(await res.text());
   const cache = await enrich(entries);
@@ -233,6 +235,7 @@ async function main() {
       kind: category === "Tool" ? "tool" : "firmware",
       status: status(e, g),
       paid: /\bpaid\b/i.test(e.description),
+      homepage: g?.homepage ?? null,
       github: repo && g && !g.notFound
         ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, archived: !!g.archived, release: g.release ?? null }
         : repo ? { owner: repo.owner, repo: repo.repo, stars: null, license: null, pushedAt: null, archived: false, release: null } : null,
@@ -251,9 +254,10 @@ async function main() {
       .sort((a, b) => a.name.localeCompare(b.name)),
     firmwares,
   };
+  await findLinks(catalog.firmwares, LINK_CACHE);
   await findImages(catalog.firmwares, IMG_CACHE);
   await findPackages(catalog.firmwares, PKG_CACHE);
-  await findLinks(catalog.firmwares, LINK_CACHE);
+  await applyCaptures(catalog.firmwares);
   await mkdir(path.dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(catalog, null, 1));
   const devCount = catalog.brands.reduce((n, b) => n + b.devices.length, 0);

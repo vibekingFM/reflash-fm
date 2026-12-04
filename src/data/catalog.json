@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:57:48.787Z",
+ "generatedAt": "2026-12-04T15:44:12.573Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -687,6 +687,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung",
@@ -699,12 +700,12 @@
      "date": "2026-12-02T21:04:05Z"
     }
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=AQ-5RZlg6gw"
+   },
    "image": {
     "src": "https://img.youtube.com/vi/AQ-5RZlg6gw/0.jpg",
     "alt": "Schwung Video"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=AQ-5RZlg6gw"
    }
   },
   {
@@ -720,6 +721,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-installer",
@@ -747,6 +749,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-catalog-site",
@@ -771,6 +774,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bobbydigitales",
     "repo": "move-anything",
@@ -780,12 +784,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=YHt6c-Pq5Bc"
+   },
    "image": {
     "src": "https://github.com/user-attachments/assets/27d0cf29-35be-4c64-9fc2-52d3f33686dd",
     "alt": "move_LPP_instructions_v2"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=YHt6c-Pq5Bc"
    }
   },
   {
@@ -801,6 +805,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DimaDake",
     "repo": "schwung-movy",
@@ -813,12 +818,12 @@
      "date": "2026-11-28T11:26:23Z"
     }
    },
+   "links": {
+    "manual": "https://dimadake.github.io/schwung-movy/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/DimaDake/schwung-movy/HEAD/site/assets/screens/page_config_pad.png",
     "alt": "Parameter page"
-   },
-   "links": {
-    "manual": "https://dimadake.github.io/schwung-movy/"
    }
   },
   {
@@ -834,6 +839,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "legsmechanical",
     "repo": "dbxhost",
@@ -846,13 +852,13 @@
      "date": "2026-11-20T22:00:29Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/legsmechanical/dbxhost/HEAD/docs/readme/hero-light.png",
-    "alt": "dAVEBOx SA, a sequencer and sampler for Ableton Move: an Ableton Move showing dAVEBOx"
-   },
    "links": {
     "manual": "https://legsmechanical.github.io/dbxhost/",
     "video": "https://youtu.be/8-Cta7-WApQ"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/legsmechanical/dbxhost/HEAD/docs/readme/hero-light.png",
+    "alt": "dAVEBOx SA, a sequencer and sampler for Ableton Move: an Ableton Move showing dAVEBOx"
    }
   },
   {
@@ -868,6 +874,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "taktonmusic",
     "repo": "Taktile",
@@ -880,12 +887,12 @@
      "date": "2026-10-19T08:20:31Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/taktonmusic/Taktile/blob/HEAD/taktile/docs/Taktile-Manual-EN.pdf"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/taktonmusic/Taktile/HEAD/taktile/docs/display-preview.png",
     "alt": "Preview of the Taktile display pages: sound, filter, FX, Euclid, granulator, sound browser and scope views"
-   },
-   "links": {
-    "manual": "https://github.com/taktonmusic/Taktile/blob/HEAD/taktile/docs/Taktile-Manual-EN.pdf"
    }
   },
   {
@@ -901,6 +908,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-rnbo",
@@ -925,6 +933,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-organelle",
@@ -949,6 +958,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-jv880",
@@ -961,12 +971,12 @@
      "date": "2026-10-03T08:09:10Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/charlesvestal/schwung-jv880/blob/HEAD/docs/JV880_MOVE_MANUAL.md"
+   },
    "image": {
     "src": "https://github.com/user-attachments/assets/e4d06eb3-6c25-4576-bef6-c2c98dfbb5aa",
     "alt": "image"
-   },
-   "links": {
-    "manual": "https://github.com/charlesvestal/schwung-jv880/blob/HEAD/docs/JV880_MOVE_MANUAL.md"
    }
   },
   {
@@ -982,6 +992,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "legsmechanical",
     "repo": "schwung-monomodule",
@@ -1006,6 +1017,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-303",
@@ -1033,6 +1045,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "athousanddetails",
     "repo": "schwung-9W9",
@@ -1063,6 +1076,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "chaolue",
     "repo": "schwung-m8",
@@ -1090,6 +1104,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Simon818",
     "repo": "schwung-eloquence",
@@ -1114,6 +1129,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "extending-move",
@@ -1123,13 +1139,13 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://github.com/user-attachments/assets/e3ef7449-67e8-4b5e-958f-2c628a90b64d",
-    "alt": "CleanShot 2025-06-11 at 14 22 41"
-   },
    "links": {
     "video": "https://www.youtube.com/watch?v=MCmaCifzgbg",
     "manual": "https://github.com/charlesvestal/extending-move/wiki"
+   },
+   "image": {
+    "src": "https://github.com/user-attachments/assets/e3ef7449-67e8-4b5e-958f-2c628a90b64d",
+    "alt": "CleanShot 2025-06-11 at 14 22 41"
    }
   },
   {
@@ -1145,6 +1161,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "m-dwyer",
     "repo": "moveforge",
@@ -1172,6 +1189,7 @@
    "kind": "tool",
    "status": "Archived",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Vratislav",
     "repo": "move-set-manager",
@@ -1202,6 +1220,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "schwung-spi",
@@ -1226,6 +1245,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "simoianni",
     "repo": "ableton-move-lab",
@@ -1253,6 +1273,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "possan",
     "repo": "ableton-move-hacks",
@@ -1280,6 +1301,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-tethered-app",
@@ -1289,10 +1311,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/federico-pepe/push-tethered-app/blob/HEAD/MANUAL.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-bcaseq",
@@ -1307,6 +1329,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "pta-module-bcaseq",
@@ -1334,6 +1357,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "pta-module-gridseq",
@@ -1343,10 +1367,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/federico-pepe/pta-module-gridseq/blob/HEAD/MANUAL.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-knobs",
@@ -1361,6 +1385,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "pta-module-knobs",
@@ -1388,6 +1413,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "ableton-push-hack",
@@ -1397,13 +1423,13 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/federico-pepe/ableton-push-hack/HEAD/resources/push-hack-loaded-splash.png",
-    "alt": "Screenshot of the splash screen of the Push Hack. A black background with a pixelated white text that says \"Push Hack Loaded...\""
-   },
    "links": {
     "manual": "https://github.com/federico-pepe/ableton-push-hack/blob/HEAD/MANUAL.md",
     "video": "https://www.youtube.com/watch?v=fsYWSZ-MSDk"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/federico-pepe/ableton-push-hack/HEAD/resources/push-hack-loaded-splash.png",
+    "alt": "Screenshot of the splash screen of the Push Hack. A black background with a pixelated white text that says \"Push Hack Loaded...\""
    }
   },
   {
@@ -1419,6 +1445,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-hack-installer",
@@ -1446,6 +1473,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Szphynx",
     "repo": "puxenia",
@@ -1470,6 +1498,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-hack-braids",
@@ -1497,6 +1526,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-hack-audio-loopback",
@@ -1524,6 +1554,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-hack-keyboard-visualizer",
@@ -1551,6 +1582,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "federico-pepe",
     "repo": "push-hack-automation",
@@ -1581,6 +1613,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "itsrave",
     "repo": "push-mixxx-mode",
@@ -1608,6 +1641,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "itsrave",
     "repo": "push-random-preset",
@@ -1635,6 +1669,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "JGuzak",
     "repo": "Tiny-Push-Utility",
@@ -1662,6 +1697,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "JGuzak",
     "repo": "push3-standalone-app-example",
@@ -1686,6 +1722,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "JGuzak",
     "repo": "push-dev-tools",
@@ -1698,10 +1735,10 @@
      "date": "2026-06-23T01:55:05Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://docs.yoctoproject.org/2.1/sdk-manual/sdk-manual.html"
-   }
+   },
+   "image": null
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-livexplore",
@@ -1716,6 +1753,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TheKikGen",
     "repo": "MPC-LiveXplore",
@@ -1725,13 +1763,13 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://img.youtube.com/vi/Dc77jStsER8/0.jpg",
-    "alt": "VNC4MPC video"
-   },
    "links": {
     "manual": "https://github.com/TheKikGen/MPC-LiveXplore/wiki",
     "video": "https://www.youtube.com/watch?v=Dc77jStsER8"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/Dc77jStsER8/0.jpg",
+    "alt": "VNC4MPC video"
    }
   },
   {
@@ -1747,6 +1785,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TheKikGen",
     "repo": "MPC-LiveXplore-bootstrap",
@@ -1771,6 +1810,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TheKikGen",
     "repo": "MPCLiveXplore-libs",
@@ -1780,10 +1820,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/TheKikGen/MPCLiveXplore-libs/wiki"
-   }
+   },
+   "image": null
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-force-ssh-firmwares",
@@ -1798,6 +1838,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bonsaipanda",
     "repo": "MPC-Force-SSH-Firmwares",
@@ -1825,6 +1866,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "MockbaTheBorg",
     "repo": "MockbaMod",
@@ -1849,6 +1891,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "nzimas",
     "repo": "granola-openmpc",
@@ -1873,6 +1916,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mmiroshnikov",
     "repo": "akai_standalone_remap",
@@ -1900,6 +1944,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://open-mpc.github.io/mpc-vst-plugins/",
    "github": {
     "owner": "sd88me",
     "repo": "mpc-vst-plugins",
@@ -1912,12 +1957,12 @@
      "date": "2026-11-13T03:02:10Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/sd88me/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/sd88me/mpc-vst-plugins/HEAD/docs/img/catalog-home.png",
     "alt": "The Open MPC - Plugin Catalog home page"
-   },
-   "links": {
-    "manual": "https://github.com/sd88me/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
    }
   },
   {
@@ -1933,6 +1978,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "poloq-instruments",
     "repo": "mpc-vst-manager",
@@ -1963,6 +2009,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sd88me",
     "repo": "mpc-vst-machinedrum",
@@ -1993,6 +2040,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sd88me",
     "repo": "mpc-vst-monomodule",
@@ -2023,6 +2071,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sd88me",
     "repo": "mpc-vst-jv880",
@@ -2053,6 +2102,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sunskiefer",
     "repo": "LXR02XXL",
@@ -2065,12 +2115,12 @@
      "date": "2026-10-23T16:22:37Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/sunskiefer/LXR02XXL/blob/HEAD/docs/MANUAL.md"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/sunskiefer/LXR02XXL/HEAD/docs/img/page.png",
     "alt": "LXRXXL on MPC"
-   },
-   "links": {
-    "manual": "https://github.com/sunskiefer/LXR02XXL/blob/HEAD/docs/MANUAL.md"
    }
   },
   {
@@ -2086,6 +2136,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "stampman3000-jpg",
     "repo": "mpc-tributary",
@@ -2098,12 +2149,12 @@
      "date": "2026-11-25T18:46:13Z"
     }
    },
+   "links": {
+    "video": "https://youtu.be/QJIlWZKR8m0"
+   },
    "image": {
     "src": "https://img.youtube.com/vi/QJIlWZKR8m0/hqdefault.jpg",
     "alt": "Tributary demo"
-   },
-   "links": {
-    "video": "https://youtu.be/QJIlWZKR8m0"
    }
   },
   {
@@ -2119,6 +2170,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "macdigi",
     "repo": "force-link-audio",
@@ -2146,6 +2198,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "frankvonwelt",
     "repo": "MPCProjectManager",
@@ -2170,6 +2223,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "steven-law",
     "repo": "Forcemodding",
@@ -2194,6 +2248,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bcrowe306",
     "repo": "MPC-One-Control-Mode-MIDI-Protocol",
@@ -2218,6 +2273,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "keremimo",
     "repo": "melodee-sample",
@@ -2230,12 +2286,12 @@
      "date": "2026-12-03T20:53:31Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/keremimo/melodee-sample/blob/HEAD/docs/GUIDE.md"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png",
     "alt": "Melodee screens on the MPC Sample"
-   },
-   "links": {
-    "manual": "https://github.com/keremimo/melodee-sample/blob/HEAD/docs/GUIDE.md"
    }
   },
   {
@@ -2251,6 +2307,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "keremimo",
     "repo": "mpc-vst-plaits",
@@ -2278,6 +2335,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ioma8",
     "repo": "mpc-minimod",
@@ -2290,12 +2348,12 @@
      "date": "2026-12-01T22:03:25Z"
     }
    },
+   "links": {
+    "video": "https://youtu.be/bnnkfryecPY"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png",
     "alt": "AutoTrim on the trim screen with the Trim 3% of peak toast"
-   },
-   "links": {
-    "video": "https://youtu.be/bnnkfryecPY"
    }
   },
   {
@@ -2311,6 +2369,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://m45k.github.io/open500/",
    "github": {
     "owner": "m45k",
     "repo": "open500",
@@ -2320,9 +2379,12 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "video": "https://youtu.be/llGlZ-LSc9E"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/llGlZ-LSc9E/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -2338,6 +2400,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "cyriux",
     "repo": "mpcmaid",
@@ -2347,12 +2410,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "manual": "https://github.com/cyriux/mpcmaid/blob/master/MpcMaid/documentation/MPCMaid_UserManual.pdf"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/cyriux/mpcmaid/master/MpcMaid/packaging/icon128.png",
     "alt": ""
-   },
-   "links": {
-    "manual": "https://github.com/cyriux/mpcmaid/blob/master/MpcMaid/documentation/MPCMaid_UserManual.pdf"
    }
   },
   {
@@ -2368,6 +2431,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "JOJ0",
     "repo": "mpc1k-seq",
@@ -2395,6 +2459,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "dariuszchynek",
     "repo": "mpc2000_2000xl_mod_pack",
@@ -2419,6 +2484,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "izzyreal",
     "repo": "akaifat",
@@ -2443,6 +2509,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "maseology",
     "repo": "pyMPC2000xl",
@@ -2470,6 +2537,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "p3r7",
     "repo": "mpc-2000-floppy-extractor",
@@ -2494,6 +2562,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "izzyreal",
     "repo": "vmpc-juce",
@@ -2524,6 +2593,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "dariuszchynek",
     "repo": "mpc2000xl-emulator",
@@ -2551,6 +2621,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Tuth",
     "repo": "MPC3K-VST",
@@ -2578,6 +2649,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "angellinares",
     "repo": "bstp_firmware_explore",
@@ -2602,6 +2674,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "konsumer",
     "repo": "beatstep-cli",
@@ -2629,6 +2702,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jamisonx-dev",
     "repo": "beatstep-pro-handler",
@@ -2653,6 +2727,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "konsumer",
     "repo": "beatstep-analysis",
@@ -2662,12 +2737,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=5Sx31YTveyk"
+   },
    "image": {
     "src": "https://dsgruss.com/assets/img/keystep/5-language-selection.png",
     "alt": "arm-cortex-le"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=5Sx31YTveyk"
    }
   },
   {
@@ -2683,6 +2758,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "rndpatch",
     "repo": "keystep37-research",
@@ -2707,6 +2783,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bauerc",
     "repo": "KeyStepProPlus",
@@ -2731,6 +2808,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jim-bitbot",
     "repo": "keystep37-mod-1-public",
@@ -2740,10 +2818,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/jim-bitbot/keystep37-mod-1-public/blob/HEAD/docs/ARTURIA-FIRMWARE-RE-GUIDE.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "arturia/microbrute-and-minibrute/microdude",
@@ -2758,6 +2836,7 @@
    "kind": "tool",
    "status": "Archived",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "dagargo",
     "repo": "microdude",
@@ -2785,6 +2864,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mebitek",
     "repo": "midi2mbseq",
@@ -2809,6 +2889,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "doriamxyz",
     "repo": "FreakSwap",
@@ -2833,6 +2914,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -2848,6 +2930,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ThisFreakDoesntExist",
     "repo": "ThisFirmwareDoesNotExist",
@@ -2872,6 +2955,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "kmorrill",
     "repo": "freakout",
@@ -2896,6 +2980,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "GiovanniBitbyBit",
     "repo": "managefreak",
@@ -2926,6 +3011,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mtizim",
     "repo": "minifreak_sample_conv",
@@ -2950,6 +3036,7 @@
    "kind": "tool",
    "status": "Archived",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "francoisgeorgy",
     "repo": "microfreak-reverse",
@@ -2974,6 +3061,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mrf-r",
     "repo": "Neutron",
@@ -2986,9 +3074,12 @@
      "date": "2026-06-23T13:52:20Z"
     }
    },
-   "image": null,
    "links": {
     "video": "https://youtu.be/C_7dT4h-UkU"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/C_7dT4h-UkU/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -3004,6 +3095,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://tracelistener.github.io/rd6-scatter/",
    "github": {
     "owner": "tracelistener",
     "repo": "rd6-scatter",
@@ -3028,6 +3120,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "masc4ii",
     "repo": "ConfiguratorModelD",
@@ -3055,6 +3148,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DominoTree",
     "repo": "MoSKito",
@@ -3079,6 +3173,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "FreeMark",
     "repo": "eyesy-stereopsis",
@@ -3103,6 +3198,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "laamaa",
     "repo": "m8c",
@@ -3130,6 +3226,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "asynkayo",
     "repo": "rm8",
@@ -3157,6 +3254,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://www.m8tracker.top/",
    "github": {
     "owner": "RowdyVoyeur",
     "repo": "m8c-rpi4",
@@ -3166,12 +3264,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=DUUrMIigKtw"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/RowdyVoyeur/m8c-rpi4/main/images/4.jpg",
     "alt": "Alt text"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=DUUrMIigKtw"
    }
   },
   {
@@ -3187,6 +3285,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "adwuard",
     "repo": "TrackerKB",
@@ -3217,6 +3316,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "whitlockjc",
     "repo": "m8-js",
@@ -3241,6 +3341,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://m8.sidequesting.online/",
    "github": {
     "owner": "karimkfoure",
     "repo": "m8emu",
@@ -3271,6 +3372,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://elekloader.github.io/elekloader/",
    "github": {
     "owner": "elekloader",
     "repo": "elekloader",
@@ -3301,6 +3403,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -3316,6 +3419,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://modwerk.app/",
    "github": {
     "owner": "repeat98",
     "repo": "modwerk",
@@ -3325,9 +3429,12 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/repeat98/modwerk/blob/HEAD/docs/README.md"
+   },
+   "image": {
+    "src": "https://modwerk.app/modwerk-social-preview-v3.jpg",
+    "alt": ""
    }
   },
   {
@@ -3343,6 +3450,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mischa85",
     "repo": "elektron-firmware-tool",
@@ -3367,6 +3475,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://dagargo.github.io/elektroid/",
    "github": {
     "owner": "dagargo",
     "repo": "elektroid",
@@ -3397,6 +3506,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://dagargo.github.io/overwitch/",
    "github": {
     "owner": "dagargo",
     "repo": "overwitch",
@@ -3427,6 +3537,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "roblg",
     "repo": "ghidra-dsp56300",
@@ -3454,6 +3565,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "gdeo607",
     "repo": "rytm1_mods",
@@ -3463,12 +3575,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "manual": "https://github.com/gdeo607/rytm1_mods/blob/HEAD/docs/MANUAL.md"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/gdeo607/rytm1_mods/HEAD/docs/img/smp_cut_page.png",
     "alt": "SMP CUT page"
-   },
-   "links": {
-    "manual": "https://github.com/gdeo607/rytm1_mods/blob/HEAD/docs/MANUAL.md"
    }
   },
   {
@@ -3484,6 +3596,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bandersong",
     "repo": "chopshop",
@@ -3493,12 +3606,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://youtu.be/_a39Z8hSeAc"
+   },
    "image": {
     "src": "https://i.ytimg.com/vi/_a39Z8hSeAc/hqdefault.jpg",
     "alt": "ChopShop Demo"
-   },
-   "links": {
-    "video": "https://youtu.be/_a39Z8hSeAc"
    }
   },
   {
@@ -3514,6 +3627,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://trigcondition.github.io/sidecar-expander/",
    "github": {
     "owner": "trigcondition",
     "repo": "sidecar-expander",
@@ -3523,9 +3637,12 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "video": "https://www.youtube.com/watch?v=b10zwIORtgU"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/b10zwIORtgU/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -3541,6 +3658,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ConnorWay32",
     "repo": "rytm-mods-src",
@@ -3565,6 +3683,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "stampman3000-jpg",
     "repo": "rytm-builder",
@@ -3589,6 +3708,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bsp2",
     "repo": "libanalogrytm",
@@ -3613,6 +3733,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ethernet8023",
     "repo": "rytm-fw-re",
@@ -3637,6 +3758,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genosdk",
     "repo": "analog-rytm-mkii-research",
@@ -3661,6 +3783,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "gdeo607",
     "repo": "digi1_mods",
@@ -3688,6 +3811,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "soejrd",
     "repo": "digisophie",
@@ -3700,7 +3824,10 @@
      "date": "2026-10-26T16:08:36Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/soejrd/digisophie/main/preview/digisophie-dn-syn1.png",
+    "alt": ""
+   }
   },
   {
    "id": "elektron/digitakt/digistring",
@@ -3715,6 +3842,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://alez22.github.io/digistring/",
    "github": {
     "owner": "Alez22",
     "repo": "digistring",
@@ -3742,6 +3870,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mtalikka",
     "repo": "DT-FM",
@@ -3772,6 +3901,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "lucykowal",
     "repo": "digigrain",
@@ -3796,6 +3926,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digislicer",
@@ -3823,6 +3954,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digineighbor",
@@ -3850,6 +3982,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiFilter",
@@ -3877,6 +4010,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Alez22",
     "repo": "digirta",
@@ -3901,6 +4035,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digihealth",
@@ -3928,6 +4063,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiCandy",
@@ -3958,6 +4094,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "DigiSplash",
@@ -3988,6 +4125,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jakobbak",
     "repo": "screendump",
@@ -4012,6 +4150,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digiemu",
@@ -4039,6 +4178,7 @@
    "kind": "firmware",
    "status": "Beta",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "karigardarsson",
     "repo": "digitakt-ii-research",
@@ -4069,6 +4209,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "lalzart",
     "repo": "dt2-machine-lab",
@@ -4078,10 +4219,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/lalzart/dt2-machine-lab/blob/HEAD/docs/README.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/digitakt-ii/digitakt2-perform",
@@ -4096,6 +4237,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "toonst",
     "repo": "digitakt2-perform",
@@ -4123,6 +4265,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Fadedlimes",
     "repo": "digisplash-ii",
@@ -4150,6 +4293,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://zooloo303.github.io/digi-roll/",
    "github": {
     "owner": "zooloo303",
     "repo": "digi-roll",
@@ -4174,6 +4318,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://eleklabs.github.io/digikit/",
    "github": {
     "owner": "m-dwyer",
     "repo": "digikit",
@@ -4183,12 +4328,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "play": "https://github.com/m-dwyer/digikit/blob/HEAD/docs/images/workbench-emulator.png"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/m-dwyer/digikit/HEAD/apps/web/public/images/social-preview.png",
     "alt": "digikit: firmware, DSP, emulation"
-   },
-   "links": {
-    "play": "https://github.com/m-dwyer/digikit/blob/HEAD/docs/images/workbench-emulator.png"
    }
   },
   {
@@ -4204,6 +4349,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "lalzart",
     "repo": "digitakt-ii-firmware-research-public",
@@ -4228,6 +4374,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digitables",
@@ -4255,6 +4402,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DigiAlchemydsp",
     "repo": "Tone-FX",
@@ -4282,6 +4430,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digicosm",
@@ -4309,6 +4458,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "irpina",
     "repo": "digichroma",
@@ -4336,6 +4486,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://complex-ping.github.io/overtone/",
    "github": {
     "owner": "complex-ping",
     "repo": "overtone",
@@ -4366,6 +4517,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "angellinares",
     "repo": "dn2_firmware_explore",
@@ -4390,6 +4542,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "naturarum",
     "repo": "dn2-cfw",
@@ -4420,6 +4573,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://www.junes.website/goodies/fw-patcher",
    "github": {
     "owner": "emuyia",
     "repo": "ems-machinedrum-firmware",
@@ -4444,6 +4598,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jmamma",
     "repo": "MCL",
@@ -4456,10 +4611,10 @@
      "date": "2026-11-26T13:23:23Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://jmamma.github.io/MCL/"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/machinedrum/kitbasher",
@@ -4474,6 +4629,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://kitbasher.xyz",
    "github": {
     "owner": "etcetc000",
     "repo": "kitbasher",
@@ -4483,10 +4639,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/etcetc000/kitbasher/blob/HEAD/docs/README.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/machinedrum/mds",
@@ -4501,6 +4657,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jmamma",
     "repo": "MDS",
@@ -4525,6 +4682,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "murdenihcam",
     "repo": "murdenihcam-usr-machines",
@@ -4552,6 +4710,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://discord.gg/BnkTKpmp8",
    "github": {
     "owner": "joelanders",
     "repo": "gearmulator-md-mm",
@@ -4561,12 +4720,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=NmfE5xljYRU"
+   },
    "image": {
     "src": "https://i3.ytimg.com/vi/NmfE5xljYRU/maxresdefault.jpg",
     "alt": "youtube"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=NmfE5xljYRU"
    }
   },
   {
@@ -4582,6 +4741,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "janne808",
     "repo": "machinedrum-kit",
@@ -4591,10 +4751,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/janne808/machinedrum-kit/blob/HEAD/docs/15-disassembly-guide.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/model-cycles/modded-cycles",
@@ -4609,6 +4769,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "18nelli18",
     "repo": "Modded-Cycles",
@@ -4618,12 +4779,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "manual": "https://18nelli18.github.io/Modded-Cycles/guide/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/18nelli18/Modded-Cycles/HEAD/docs/images/readme/device.png",
     "alt": "Drawing of a Model:Cycles with the six track pads lit"
-   },
-   "links": {
-    "manual": "https://18nelli18.github.io/Modded-Cycles/guide/"
    }
   },
   {
@@ -4639,6 +4800,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://aveycole.github.io/Supermodel/",
    "github": {
     "owner": "AveyCole",
     "repo": "Modded-Cycles",
@@ -4651,12 +4813,12 @@
      "date": "2026-10-24T21:16:16Z"
     }
    },
+   "links": {
+    "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/AveyCole/Modded-Cycles/HEAD/docs/images/readme/device.png",
     "alt": "Drawing of a Model:Cycles with the six track pads lit and the screen showing USB AUDIO, 6 CHANNELS"
-   },
-   "links": {
-    "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
    }
   },
   {
@@ -4672,6 +4834,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TinyGregAudio",
     "repo": "Model-TG",
@@ -4699,6 +4862,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://drumkilla.github.io/elektron-model-tweaks/flasher",
    "github": {
     "owner": "drumkilla",
     "repo": "elektron-model-tweaks",
@@ -4723,6 +4887,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "scottmetoyer",
     "repo": "ms-multi-output",
@@ -4747,6 +4912,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DMDaudio",
     "repo": "plaits-on-models",
@@ -4756,10 +4922,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/DMDaudio/plaits-on-models/blob/HEAD/docs/guide.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/monomachine/ems-monomachine-firmware",
@@ -4774,6 +4940,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://www.junes.website/goodies/fw-patcher",
    "github": {
     "owner": "emuyia",
     "repo": "ems-monomachine-firmware",
@@ -4801,6 +4968,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "shnolk",
     "repo": "monomodule",
@@ -4828,6 +4996,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://sambanks.github.io/octabam/",
    "github": {
     "owner": "sambanks",
     "repo": "octabam",
@@ -4840,10 +5009,10 @@
      "date": "2026-12-02T07:46:33Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://sambanks.github.io/octabam/"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/octatrack/octa-panel",
@@ -4858,6 +5027,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "timhastie",
     "repo": "octa-panel",
@@ -4882,6 +5052,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "timhastie",
     "repo": "octatrick",
@@ -4891,12 +5062,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=1DqUzvs8J3U"
+   },
    "image": {
     "src": "https://img.youtube.com/vi/1DqUzvs8J3U/maxresdefault.jpg",
     "alt": "Octatrick on a real Octatrack MKI"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=1DqUzvs8J3U"
    }
   },
   {
@@ -4912,6 +5083,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://www.junes.website/goodies/octakit",
    "github": {
     "owner": "LyingDalai",
     "repo": "ems-octakit",
@@ -4936,6 +5108,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Zac-Kyoti",
     "repo": "octatrack-kyoti-fw",
@@ -4945,10 +5118,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/Zac-Kyoti/octatrack-kyoti-fw/blob/HEAD/docs/clyps/MANUAL.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/octatrack/midisc",
@@ -4963,6 +5136,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://bkkbrls-del.github.io/midisc-patcher/",
    "github": {
     "owner": "bkkbrls-del",
     "repo": "midisc",
@@ -4987,6 +5161,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bkkbrls-del",
     "repo": "midisc-patcher",
@@ -5011,6 +5186,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "devilfish707",
     "repo": "Octaplay",
@@ -5035,6 +5211,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "theremoteviewer",
     "repo": "octa-passos",
@@ -5059,6 +5236,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://davidferlay.github.io/octatrack-manager/",
    "github": {
     "owner": "davidferlay",
     "repo": "octatrack-manager",
@@ -5071,12 +5249,12 @@
      "date": "2026-11-11T17:50:13Z"
     }
    },
+   "links": {
+    "manual": "https://davidferlay.github.io/octatrack-manager/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/davidferlay/octatrack-manager/HEAD/user-guide/static/img/project-discovery.png",
     "alt": "Octatrack Manager - Project discovery"
-   },
-   "links": {
-    "manual": "https://davidferlay.github.io/octatrack-manager/"
    }
   },
   {
@@ -5092,6 +5270,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "KaiDrange",
     "repo": "OctaChainer",
@@ -5116,6 +5295,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "markandrus",
     "repo": "octemu",
@@ -5143,6 +5323,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mxldyn",
     "repo": "octamax",
@@ -5170,6 +5351,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Angelo-politek",
     "repo": "Synthack-OS",
@@ -5179,10 +5361,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/Angelo-politek/Synthack-OS/blob/HEAD/docs/modding-guide.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/syntakt/syntakt-max",
@@ -5197,6 +5379,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "karigardarsson",
     "repo": "Synthack-OS",
@@ -5209,10 +5392,10 @@
      "date": "2026-12-03T17:14:50Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/karigardarsson/Synthack-OS/blob/HEAD/docs/modding-guide.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "elektron/syntakt/synfact",
@@ -5227,6 +5410,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5242,6 +5426,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Bezronczek",
     "repo": "syntakt-firmware-workbench",
@@ -5266,6 +5451,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://sinedied.github.io/sympakt/",
    "github": {
     "owner": "sinedied",
     "repo": "sympakt",
@@ -5293,6 +5479,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "erica-synths",
     "repo": "lxr-desktop-app",
@@ -5317,6 +5504,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "tunefish777",
     "repo": "openelixir-02",
@@ -5344,6 +5532,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "thisisbribery",
     "repo": "SealEggs_v1",
@@ -5368,6 +5557,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://korginc.github.io/logue-sdk/",
    "github": {
     "owner": "korginc",
     "repo": "logue-sdk",
@@ -5380,7 +5570,10 @@
      "date": "2025-08-04T01:25:06Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/korginc/logue-sdk/main/devboards/rev_a/signalpath.png",
+    "alt": ""
+   }
   },
   {
    "id": "korg/logue-sdk-devices/eurorack-prologue",
@@ -5395,6 +5588,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "peterall",
     "repo": "eurorack-prologue",
@@ -5407,10 +5601,10 @@
      "date": "2020-07-28T01:52:13Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://mutable-instruments.net/modules/plaits/manual/"
-   }
+   },
+   "image": null
   },
   {
    "id": "korg/logue-sdk-devices/logue-osc",
@@ -5425,6 +5619,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://dukesrg.github.io/logue-osc/",
    "github": {
     "owner": "dukesrg",
     "repo": "logue-osc",
@@ -5452,6 +5647,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "leandrob13",
     "repo": "logue-hub",
@@ -5479,6 +5675,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bvontob",
     "repo": "key4",
@@ -5503,6 +5700,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "fractalysis",
     "repo": "nts3-rs",
@@ -5527,6 +5725,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "joelanders",
     "repo": "profligacy",
@@ -5536,12 +5735,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=TnSvMZZmUsw"
+   },
    "image": {
     "src": "https://github.com/user-attachments/assets/7412f9e5-cb1f-4e83-b6c1-228d2ad26698",
     "alt": "in-situ"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=TnSvMZZmUsw"
    }
   },
   {
@@ -5557,6 +5756,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://sq64.alephvoid.com/",
    "github": {
     "owner": "aleph-void",
     "repo": "Korg-SQ-64-Emulator",
@@ -5581,6 +5781,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "hj-oja",
     "repo": "vdcf",
@@ -5605,6 +5806,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5620,6 +5822,7 @@
    "kind": "firmware",
    "status": "Beta",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5635,6 +5838,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pauloricca",
     "repo": "beatroots",
@@ -5659,6 +5863,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "http://korginc.github.io/volcasample/index.html",
    "github": {
     "owner": "korginc",
     "repo": "volcasample",
@@ -5683,6 +5888,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pajen",
     "repo": "volcafmpatchdecoder",
@@ -5710,6 +5916,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://volcaeditor.com",
    "github": {
     "owner": "rolodato",
     "repo": "volca-keys-editor",
@@ -5734,6 +5941,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jvitkauskas",
     "repo": "m-flasher",
@@ -5746,12 +5954,12 @@
      "date": "2026-11-15T13:24:57Z"
     }
    },
+   "links": {
+    "manual": "https://jvitkauskas.github.io/m-apps/flasher/guide/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/jvitkauskas/m-flasher/HEAD/docs/screenshot.jpg",
     "alt": "M-Flasher connected to an FM-1 in download mode, with m-bootloader installed: the device panel, the operations and the flash map"
-   },
-   "links": {
-    "manual": "https://jvitkauskas.github.io/m-apps/flasher/guide/"
    }
   },
   {
@@ -5767,6 +5975,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5782,6 +5991,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5797,6 +6007,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "m-vave",
     "repo": "fm1_open",
@@ -5826,6 +6037,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -5841,6 +6053,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "hugelton",
     "repo": "Felucca",
@@ -5853,8 +6066,19 @@
      "date": "2026-11-27T13:36:46Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "links": {
+    "editor": "https://hugelton.github.io/Felucca/webapp/editor/",
+    "play": "https://hugelton.github.io/Felucca/webapp/try/",
+    "manual": "https://github.com/hugelton/Felucca/wiki/Home"
+   },
+   "image": {
+    "src": "/screens/m-vave/fm-1/felucca.png",
+    "alt": "Felucca running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/felucca.png"
+   ],
    "install": {
     "url": "https://github.com/hugelton/Felucca/releases/download/v1.8.4/felucca-1.8.4.fwsc",
     "file": "felucca-1.8.4.fwsc",
@@ -5863,11 +6087,6 @@
     "size": 610286,
     "sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
     "product": "FM-1_918"
-   },
-   "links": {
-    "editor": "https://hugelton.github.io/Felucca/webapp/editor/",
-    "play": "https://hugelton.github.io/Felucca/webapp/try/",
-    "manual": "https://github.com/hugelton/Felucca/wiki/Home"
    }
   },
   {
@@ -5883,6 +6102,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "juanjiant-bit",
     "repo": "JIANT",
@@ -5892,18 +6112,26 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/docs/jiant-hero.png",
-    "alt": "JIANT FM: the signature and screens of the firmware"
-   },
-   "screens": [],
-   "install": null,
    "links": {
     "play": "https://juanjiant-bit.github.io/JIANT/emu/",
     "editor": "https://juanjiant-bit.github.io/JIANT/webapp/editor/",
     "manual": "https://juanjiant-bit.github.io/JIANT/docs/guide/whats-new-v10.8.21.html",
     "cheatsheet": "https://github.com/juanjiant-bit/JIANT/blob/HEAD/docs/cheatsheet-controls.png"
-   }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png",
+    "alt": "JIANT FM on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png",
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_being.png",
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_macros.png",
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_routes.png",
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home.png",
+    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/live_mano_keys.png"
+   ],
+   "install": null
   },
   {
    "id": "m-vave/fm-1/sloop",
@@ -5918,6 +6146,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "isod89",
     "repo": "sloop-fm1",
@@ -5929,6 +6158,10 @@
      "tag": "v2.8.5",
      "date": "2026-11-04T02:36:41Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/isod89/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26",
+    "editor": "https://isod89.github.io/sloop-fm1/webapp/editor/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/isod89/sloop-fm1/main/assets/screens/live-grid.png",
@@ -5949,10 +6182,6 @@
     "size": 610076,
     "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
     "product": "FM-1_900"
-   },
-   "links": {
-    "manual": "https://github.com/isod89/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26",
-    "editor": "https://isod89.github.io/sloop-fm1/webapp/editor/"
    }
   },
   {
@@ -5968,6 +6197,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TexasRADIO",
     "repo": "bb1-firmware",
@@ -5979,6 +6209,10 @@
      "tag": "v2.3-hub.1",
      "date": "2026-11-19T14:05:57Z"
     }
+   },
+   "links": {
+    "manual": "https://thebigbeat.app/fm1/guide/",
+    "editor": "https://thebigbeat.app/editor/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/bb1-firmware/main/docs/media/bb1-studio-240.png",
@@ -5996,10 +6230,6 @@
     "size": 1056701,
     "sha256": "a272334fd67c16a825f30bb68684ed4dce95dcf571b9607d0530736b1561d23e",
     "product": "FM-1_92200203"
-   },
-   "links": {
-    "manual": "https://thebigbeat.app/fm1/guide/",
-    "editor": "https://thebigbeat.app/editor/"
    }
   },
   {
@@ -6015,6 +6245,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -6030,6 +6261,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -6045,6 +6277,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -6060,6 +6293,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": true,
+   "homepage": null,
    "github": null
   },
   {
@@ -6075,6 +6309,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-x0x",
@@ -6086,6 +6321,10 @@
      "tag": "v1.3.1",
      "date": "2026-11-29T16:31:49Z"
     }
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk",
+    "play": "https://charlesvestal.github.io/fm1-x0x/emu/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-x0x/main/docs/img/screen-home.png",
@@ -6108,10 +6347,6 @@
     "size": 609682,
     "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
     "product": "FM-1_9010301"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk",
-    "play": "https://charlesvestal.github.io/fm1-x0x/emu/"
    }
   },
   {
@@ -6127,6 +6362,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://charlesvestal.github.io/fm1-fomni/",
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-fomni",
@@ -6138,6 +6374,10 @@
      "tag": "v0.5.1",
      "date": "2026-11-29T16:30:29Z"
     }
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=pahaM6nzucE",
+    "play": "https://charlesvestal.github.io/fm1-fomni/emu/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-fomni/main/docs/img/screen-chord.png",
@@ -6158,10 +6398,6 @@
     "size": 609659,
     "sha256": "88c020ea48a77c771372e55f64ef104f1fe092f7bf6006207ab6bc0e2f9bc332",
     "product": "FM-1_8000501"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=pahaM6nzucE",
-    "play": "https://charlesvestal.github.io/fm1-fomni/emu/"
    }
   },
   {
@@ -6177,6 +6413,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://charlesvestal.github.io/fm1-amb/",
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-amb",
@@ -6188,6 +6425,10 @@
      "tag": "v1.3.3",
      "date": "2026-11-29T16:31:33Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/charlesvestal/fm1-amb/blob/HEAD/docs/MANUAL.md",
+    "play": "https://charlesvestal.github.io/fm1-amb/emu/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-amb/main/docs/img/screen-bass.png",
@@ -6210,10 +6451,6 @@
     "size": 616816,
     "sha256": "e914a867ca9a817830cfb364d375ec5870a0edb68b542570840e8a327fe022c9",
     "product": "FM-1_7010303"
-   },
-   "links": {
-    "manual": "https://github.com/charlesvestal/fm1-amb/blob/HEAD/docs/MANUAL.md",
-    "play": "https://charlesvestal.github.io/fm1-amb/emu/"
    }
   },
   {
@@ -6229,6 +6466,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://dspaudio.github.io/orbit/",
    "github": {
     "owner": "dspaudio",
     "repo": "orbit",
@@ -6240,6 +6478,10 @@
      "tag": "v1.0.0",
      "date": "2026-11-03T15:48:47Z"
     }
+   },
+   "links": {
+    "play": "https://dspaudio.github.io/orbit-web-emu/",
+    "manual": "https://github.com/dspaudio/orbit/blob/HEAD/GUIDE.md#get-started"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dspaudio/orbit/main/docs/orbit-demo-0.3.png",
@@ -6260,10 +6502,6 @@
     "size": 610032,
     "sha256": "6f6c73e86807f2b9c96402c5cc9aac2f1024417d4ebd4763568e098fbb30d791",
     "product": "FM-1_900"
-   },
-   "links": {
-    "play": "https://dspaudio.github.io/orbit-web-emu/",
-    "manual": "https://github.com/dspaudio/orbit/blob/HEAD/GUIDE.md#get-started"
    }
   },
   {
@@ -6279,6 +6517,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "zednaked",
     "repo": "jangada",
@@ -6290,6 +6529,10 @@
      "tag": "v1.0.1",
      "date": "2026-10-16T13:17:09Z"
     }
+   },
+   "links": {
+    "play": "https://zednaked.github.io/jangada/webapp/studio/",
+    "editor": "https://zednaked.github.io/jangada/webapp/editor/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/zednaked/jangada/main/docs/about-1.0.png",
@@ -6312,10 +6555,6 @@
     "size": 610133,
     "sha256": "c382e334057bd107294940e456e5c1140754917ba152a1958af3aa1696333588",
     "product": "FM-1_910"
-   },
-   "links": {
-    "play": "https://zednaked.github.io/jangada/webapp/studio/",
-    "editor": "https://zednaked.github.io/jangada/webapp/editor/"
    }
   },
   {
@@ -6331,6 +6570,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "adamcharleswilsonmusic-code",
     "repo": "Fart-Machine-One",
@@ -6379,6 +6619,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://okumurari2.github.io/maku/",
    "github": {
     "owner": "okumurari2",
     "repo": "maku",
@@ -6391,11 +6632,17 @@
      "date": "2026-10-16T06:04:51Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/okumurari2/maku/HEAD/docs/screenshot-pulse.png",
-    "alt": "MAKU"
+   "links": {
+    "play": "https://okumurari2.github.io/maku/"
    },
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/maku.png",
+    "alt": "MAKU running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/maku.png"
+   ],
    "install": {
     "url": "https://github.com/okumurari2/maku/releases/download/maku-v1.0/maku-1.0.fwsc",
     "file": "maku-1.0.fwsc",
@@ -6404,9 +6651,6 @@
     "size": 610086,
     "sha256": "b55d471fd179008511dfea032530750f0692d5be8eab263970f5c3c2162b53ea",
     "product": "FM-1_910"
-   },
-   "links": {
-    "play": "https://okumurari2.github.io/maku/"
    }
   },
   {
@@ -6422,6 +6666,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://joshbartlettband-web.github.io/felucca-rainbow/",
    "github": {
     "owner": "joshbartlettband-web",
     "repo": "felucca-rainbow",
@@ -6433,6 +6678,10 @@
      "tag": "rainbow-7",
      "date": "2026-12-03T14:33:32Z"
     }
+   },
+   "links": {
+    "play": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/try/",
+    "editor": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/editor/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/joshbartlettband-web/felucca-rainbow/main/landing/screen-1.png",
@@ -6455,10 +6704,6 @@
     "size": 610086,
     "sha256": "caafadbae45aa885c514cd1d4d64c89615782145647636d1118dc14b474bb5c5",
     "product": "FM-1_911"
-   },
-   "links": {
-    "play": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/try/",
-    "editor": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/editor/"
    }
   },
   {
@@ -6474,6 +6719,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://ghoulbox.messy.quest",
    "github": {
     "owner": "jasonpersinger",
     "repo": "ghoulbox-fm1-dungeon-synth",
@@ -6486,11 +6732,20 @@
      "date": "2026-11-26T04:38:01Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/HEAD/docs/ghoulbox-1.0.png",
-    "alt": "GHOULBOX 1.0: boot, HOME, PRESETS, MENU"
+   "links": {
+    "play": "https://ghoulbox.messy.quest/",
+    "video": "https://youtu.be/LOAOYNm40zo",
+    "manual": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/blob/HEAD/docs/guide/GHOULBOX-User-Guide-2.3.pdf",
+    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    },
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/ghoulbox.png",
+    "alt": "GHOULBOX running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/ghoulbox.png"
+   ],
    "install": {
     "url": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/releases/download/ghoulbox-v2.4.1/ghoulbox-2.4.1.fwsc",
     "file": "ghoulbox-2.4.1.fwsc",
@@ -6499,12 +6754,6 @@
     "size": 610086,
     "sha256": "306b95a341a49f90d17fb4b555d91c10fef8de04ef5d18a4ff8a7ab41c205886",
     "product": "FM-1_900"
-   },
-   "links": {
-    "play": "https://ghoulbox.messy.quest/",
-    "video": "https://youtu.be/LOAOYNm40zo",
-    "manual": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/blob/HEAD/docs/guide/GHOULBOX-User-Guide-2.3.pdf",
-    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    }
   },
   {
@@ -6520,6 +6769,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Quixotic7",
     "repo": "ChoralRootFM1",
@@ -6531,6 +6781,10 @@
      "tag": "v0.46",
      "date": "2026-11-24T07:37:16Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/Quixotic7/ChoralRootFM1/blob/HEAD/docs/MANUAL.md",
+    "play": "https://quixotic7.github.io/ChoralRootFM1/emu/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Quixotic7/ChoralRootFM1/main/web/site/img/screen-idle.png",
@@ -6553,10 +6807,6 @@
     "size": 676628,
     "sha256": "7404e0fcfb0b4f278ec1c7a7b73213ca66f0491b1fd7303a30eb717237aaee61",
     "product": "FM-1_920"
-   },
-   "links": {
-    "manual": "https://github.com/Quixotic7/ChoralRootFM1/blob/HEAD/docs/MANUAL.md",
-    "play": "https://quixotic7.github.io/ChoralRootFM1/emu/"
    }
   },
   {
@@ -6572,6 +6822,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://profikid.github.io/fm1-break-choppah/",
    "github": {
     "owner": "profikid",
     "repo": "fm1-break-choppah",
@@ -6584,11 +6835,23 @@
      "date": "2026-11-23T14:41:45Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/docs/img/choppah-banner.png",
-    "alt": "CHOPPAH: Amen chopper for the FM-1"
+   "links": {
+    "manual": "https://github.com/profikid/fm1-break-choppah/blob/HEAD/app/docs/MANUAL.md",
+    "play": "https://fm1-emulator.atst.tools/"
    },
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-fills-home.png",
+    "alt": "CHOPPAH on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-fills-home.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-mc-live.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-split-home.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-start.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-arp-keys.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-arp.png"
+   ],
    "install": {
     "url": "https://github.com/profikid/fm1-break-choppah/releases/download/v1.6/choppah-1.6.fwsc",
     "file": "choppah-1.6.fwsc",
@@ -6597,10 +6860,6 @@
     "size": 616015,
     "sha256": "3cf26852f444832ae81d5231cee3c31c5579a4cd8227ffc8148e9c9e82dfd128",
     "product": "FM-1_86010600"
-   },
-   "links": {
-    "manual": "https://github.com/profikid/fm1-break-choppah/blob/HEAD/app/docs/MANUAL.md",
-    "play": "https://fm1-emulator.atst.tools/"
    }
   },
   {
@@ -6616,6 +6875,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-polly",
@@ -6628,14 +6888,23 @@
      "date": "2026-11-29T16:41:26Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md",
+    "cheatsheet": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md#cheat-sheet",
+    "play": "https://charlesvestal.github.io/fm1-polly/emu/"
+   },
    "image": {
-    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home.png",
+    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home_held.png",
     "alt": "Polly on the display",
     "display": true
    },
    "screens": [
+    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home_held.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home.png",
-    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/home_held.png"
+    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/arrange.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/band.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/chord_mode.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-polly/main/docs/img/manual/chords.png"
    ],
    "install": {
     "url": "https://github.com/charlesvestal/fm1-polly/releases/download/v0.6.5/polly-0.6.5.fwsc",
@@ -6645,11 +6914,6 @@
     "size": 662036,
     "sha256": "10bdeb9fdb7800397167fd55d068b3e1b2ddbef6c6f4378628c1ea42b039a15b",
     "product": "FM-1_3000605"
-   },
-   "links": {
-    "manual": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md",
-    "cheatsheet": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md#cheat-sheet",
-    "play": "https://charlesvestal.github.io/fm1-polly/emu/"
    }
   },
   {
@@ -6665,6 +6929,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://hericdk.github.io/winampFM/",
    "github": {
     "owner": "hericdk",
     "repo": "winampFM",
@@ -6674,13 +6939,24 @@
     "archived": false,
     "release": null
    },
-   "image": null,
-   "screens": [],
-   "install": null,
    "links": {
     "play": "https://hericdk.github.io/winampFM/sim/",
     "editor": "https://hericdk.github.io/winampFM/editor/"
-   }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/arpscale.jpg",
+    "alt": "winampFM on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/arpscale.jpg",
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/chords.jpg",
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/effects.jpg",
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/pages.jpg",
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/party.jpg",
+    "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/playlist.jpg"
+   ],
+   "install": null
   },
   {
    "id": "m-vave/fm-1/mutable-dreams",
@@ -6695,6 +6971,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://kidbee85-beep.github.io/mutable-dreams/",
    "github": {
     "owner": "kidbee85-beep",
     "repo": "mutable-dreams",
@@ -6707,8 +6984,23 @@
      "date": "2026-11-23T19:03:47Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "links": {
+    "manual": "https://kidbee85-beep.github.io/mutable-dreams/Mutable-Dreams-2.4-Manual.pdf",
+    "video": "https://youtu.be/8P0lTBVRz0g"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.1-Live.png",
+    "alt": "Mutable Dreams on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.1-Live.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.2-Live.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.3-Live-Biome.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.4-Live-Biome.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-Live.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/docs/development/ui/live.png"
+   ],
    "install": {
     "url": "https://github.com/kidbee85-beep/mutable-dreams/releases/download/v2.4/Mutable-Dreams-2.4.fwsc",
     "file": "Mutable-Dreams-2.4.fwsc",
@@ -6717,10 +7009,6 @@
     "size": 614944,
     "sha256": "0923a0e1bb05f8b0fc6111e4274be38436e37a2a66790a58d12bf60bb7a2e004",
     "product": "FM-1_710020400"
-   },
-   "links": {
-    "manual": "https://kidbee85-beep.github.io/mutable-dreams/Mutable-Dreams-2.4-Manual.pdf",
-    "video": "https://youtu.be/8P0lTBVRz0g"
    }
   },
   {
@@ -6736,6 +7024,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://dmajka.github.io/elixir/",
    "github": {
     "owner": "dmajka",
     "repo": "elixir",
@@ -6747,6 +7036,10 @@
      "tag": "v1.7.1",
      "date": "2026-12-03T16:47:17Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/dmajka/elixir/blob/HEAD/MANUAL.md",
+    "play": "https://dmajka.github.io/elixir/try/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/dmajka/elixir/main/web/pages/home-00.png",
@@ -6769,10 +7062,6 @@
     "size": 610090,
     "sha256": "c7d131d888ad86e9e172122846fd98ea1948f399240782a0ee36b6e4bbf13807",
     "product": "FM-1_359010701"
-   },
-   "links": {
-    "manual": "https://github.com/dmajka/elixir/blob/HEAD/MANUAL.md",
-    "play": "https://dmajka.github.io/elixir/try/"
    }
   },
   {
@@ -6788,6 +7077,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://keremimo.github.io/melodee/",
    "github": {
     "owner": "keremimo",
     "repo": "melodee",
@@ -6800,6 +7090,11 @@
      "date": "2026-11-02T22:18:38Z"
     }
    },
+   "links": {
+    "manual": "https://keremimo.github.io/melodee/webapp/manual/",
+    "editor": "https://keremimo.github.io/melodee/webapp/editor/",
+    "play": "https://keremimo.github.io/melodee/emu/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_cutoff.png",
     "alt": "Melodee on the display",
@@ -6809,8 +7104,8 @@
     "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_cutoff.png",
     "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_cz_knobs.png",
     "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_dropping.png",
-    "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_drum.png",
     "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_drum_knobs.png",
+    "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_drum.png",
     "https://raw.githubusercontent.com/keremimo/melodee/main/docs/design/ref/stage_fm6_knobs.png"
    ],
    "install": {
@@ -6821,11 +7116,6 @@
     "size": 668948,
     "sha256": "8555dc54670a9e39b352e228cf5fb5ecc877fc2b702f19631f155dd85e58ba66",
     "product": "FM-1_91061"
-   },
-   "links": {
-    "manual": "https://keremimo.github.io/melodee/webapp/manual/",
-    "editor": "https://keremimo.github.io/melodee/webapp/editor/",
-    "play": "https://keremimo.github.io/melodee/emu/"
    }
   },
   {
@@ -6841,6 +7131,7 @@
    "kind": "firmware",
    "status": "Beta",
    "paid": false,
+   "homepage": "https://keremimo.github.io/saadet/",
    "github": {
     "owner": "keremimo",
     "repo": "saadet",
@@ -6854,10 +7145,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/keremimo/saadet/HEAD/assets/readme/quick-start.png",
-    "alt": "Saadet quick-start cheat sheet with native HOME, EDIT, ARP, LIBRARY, SAVE and Bluetooth screens, button shortcuts, installation and backup instructions."
+    "src": "/screens/m-vave/fm-1/saadet.png",
+    "alt": "Saadet running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/saadet.png"
+   ],
    "install": {
     "url": "https://github.com/keremimo/saadet/releases/download/v1.1.0/saadet-1.1.0.fwsc",
     "file": "saadet-1.1.0.fwsc",
@@ -6881,6 +7175,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://jakehandy.com/h1",
    "github": {
     "owner": "jakehandy",
     "repo": "h1",
@@ -6892,6 +7187,9 @@
      "tag": "v0.4.0",
      "date": "2026-11-27T05:58:46Z"
     }
+   },
+   "links": {
+    "play": "https://jakehandy.com/public/h1/simulator.html"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/jakehandy/h1/main/docs/img/bard.png",
@@ -6914,9 +7212,6 @@
     "size": 616099,
     "sha256": "e4c76478e8093d89a108d0f11e8ad3cae299a239ae950eb1cd2a1abafa8045a1",
     "product": "FM-1_481000400"
-   },
-   "links": {
-    "play": "https://jakehandy.com/public/h1/simulator.html"
    }
   },
   {
@@ -6932,6 +7227,7 @@
    "kind": "tool",
    "status": "Beta",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-base",
@@ -6940,6 +7236,9 @@
     "pushedAt": "2026-12-04T10:34:35Z",
     "archived": false,
     "release": null
+   },
+   "links": {
+    "play": "https://charlesvestal.github.io/fm1-base/emu/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-playing.png",
@@ -6950,10 +7249,7 @@
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-playing.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-ready.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-base/main/template/docs/img/screen-settings.png"
-   ],
-   "links": {
-    "play": "https://charlesvestal.github.io/fm1-base/emu/"
-   }
+   ]
   },
   {
    "id": "m-vave/fm-1/remotefm1",
@@ -6968,6 +7264,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Quixotic7",
     "repo": "RemoteFM1",
@@ -7007,6 +7304,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://thebigbeat.app/fm1/telegram-101/",
    "github": {
     "owner": "TexasRADIO",
     "repo": "telegram-101-fm1-firmware",
@@ -7020,10 +7318,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/TexasRADIO/telegram-101-fm1-firmware/HEAD/media/telegram-101-card.png",
-    "alt": "Telegram 101 on FM-1"
+    "src": "/screens/m-vave/fm-1/big-beat-studio-telegram-101.png",
+    "alt": "Big Beat Studio Telegram 101 running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/big-beat-studio-telegram-101.png"
+   ],
    "install": {
     "url": "https://github.com/TexasRADIO/telegram-101-fm1-firmware/releases/download/build-857/Telegram-101-FM1-857.fwsc",
     "file": "Telegram-101-FM1-857.fwsc",
@@ -7047,6 +7348,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "czietz",
     "repo": "fm1-firmware-patcher",
@@ -7072,6 +7374,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "aroum",
     "repo": "fm1-custom-fw",
@@ -7081,11 +7384,14 @@
     "archived": false,
     "release": null
    },
-   "image": null,
-   "screens": [],
    "links": {
     "video": "https://www.youtube.com/watch?v=UzgbDjsFEpY"
-   }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/aroum/fm1-custom-fw/main/photos/photo_03.png",
+    "alt": ""
+   },
+   "screens": []
   },
   {
    "id": "m-vave/fm-1/fm1-browser-simulator",
@@ -7100,6 +7406,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://jakehandy.com/public/h1/simulator.html",
    "github": {
     "owner": "jakehandy",
     "repo": "fm1-browser-simulator",
@@ -7109,14 +7416,14 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "play": "https://jakehandy.github.io/fm1-browser-simulator/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/jakehandy/fm1-browser-simulator/HEAD/docs/img/sliders.png",
     "alt": "h1 running in the simulator, controls as sliders"
    },
-   "screens": [],
-   "links": {
-    "play": "https://jakehandy.github.io/fm1-browser-simulator/"
-   }
+   "screens": []
   },
   {
    "id": "m-vave/fm-1/fm1vst",
@@ -7131,6 +7438,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Quixotic7",
     "repo": "FM1VST",
@@ -7143,8 +7451,19 @@
      "date": "2026-12-03T05:59:45Z"
     }
    },
-   "image": null,
-   "screens": []
+   "image": {
+    "src": "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/eg_K2.png",
+    "alt": "FM1VST on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/eg_K2.png",
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/elasticat_loop.png",
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/fe_k1.png",
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/ghoulbox-2.4_glo.png",
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/grm_env.png",
+    "https://raw.githubusercontent.com/Quixotic7/FM1VST/main/research/labels-2026-11-24/screens/me_fm6.png"
+   ]
   },
   {
    "id": "m-vave/pocket-amp/onyx",
@@ -7159,6 +7478,7 @@
    "kind": "firmware",
    "status": "In development",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "keremimo",
     "repo": "melodee-fx",
@@ -7186,6 +7506,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "hugelton",
     "repo": "Pendel",
@@ -7216,6 +7537,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -7231,6 +7553,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -7246,6 +7569,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/makkuro37-sim/",
    "github": {
     "owner": "genkigenki",
     "repo": "Makkuro37",
@@ -7258,6 +7582,11 @@
      "date": "2026-10-17T17:09:45Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/GUIDE.md",
+    "cheatsheet": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/CONTROLS.md",
+    "play": "https://genkigenki.github.io/smk37/makkuro37-sim/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-free-play.png",
     "alt": "Makkuro37 on the display",
@@ -7265,10 +7594,10 @@
    },
    "screens": [
     "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-free-play.png",
-    "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-home.png",
     "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-home-hint.png",
     "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-home-key.png",
     "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-home-pitch.png",
+    "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-home.png",
     "https://raw.githubusercontent.com/genkigenki/Makkuro37/main/docs/img/screen-boot.png"
    ],
    "install": {
@@ -7279,11 +7608,6 @@
     "size": 651191,
     "sha256": "3d5889aa42e510e87d30909b4f225307a9a98309afe62ecc538a247e8fe9f946",
     "product": "MKE-P37_703"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/GUIDE.md",
-    "cheatsheet": "https://github.com/genkigenki/Makkuro37/blob/HEAD/docs/CONTROLS.md",
-    "play": "https://genkigenki.github.io/smk37/makkuro37-sim/"
    }
   },
   {
@@ -7299,6 +7623,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/",
    "github": {
     "owner": "genkigenki",
     "repo": "sloop-fm1",
@@ -7310,6 +7635,9 @@
      "tag": "v2.8.5",
      "date": "2026-11-13T21:41:38Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/sloop-fm1/blob/snoop37/GUIDE.md"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/live-grid.png",
@@ -7330,9 +7658,6 @@
     "size": 651229,
     "sha256": "54d133d8f2b2a8e66b832e65e6be597a10e6be58fc83c7332f2c2743b3b84b9c",
     "product": "MKE-P37_900"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/sloop-fm1/blob/snoop37/GUIDE.md"
    }
   },
   {
@@ -7348,6 +7673,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-x0x",
@@ -7359,6 +7685,9 @@
      "tag": "smk37-v0.2",
      "date": "2026-10-13T11:27:16Z"
     }
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-x0x/smk37/docs/img/screen-home.png",
@@ -7381,9 +7710,6 @@
     "size": 650812,
     "sha256": "1cd132eb5db3b70f7b5fcde7175a262569d3ee087460a1acd0fb425f0905b53b",
     "product": "MKE-P37_900"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
    }
   },
   {
@@ -7399,6 +7725,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://charlesvestal.github.io/fm1-fomni/",
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-fomni",
@@ -7410,6 +7737,9 @@
      "tag": "smk37-v0.2",
      "date": "2026-10-13T11:27:20Z"
     }
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-fomni/smk37/docs/img/screen-chord.png",
@@ -7430,9 +7760,6 @@
     "size": 650791,
     "sha256": "d99cabd903362d6c5bd05065a63f1cd052eac68f59503d8c7505d630e5ddf7eb",
     "product": "MKE-P37_800"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
    }
   },
   {
@@ -7448,6 +7775,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genkigenki",
     "repo": "MAKU37",
@@ -7461,10 +7789,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/MAKU37/HEAD/docs/screenshot-pulse.png",
-    "alt": "MAKU"
+    "src": "/screens/m-vave/smk-37/maku37.png",
+    "alt": "MAKU37 running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/smk-37/maku37.png"
+   ],
    "install": {
     "url": "https://github.com/genkigenki/MAKU37/releases/download/v0.1/maku37-0.1-mke.fwsc",
     "file": "maku37-0.1-mke.fwsc",
@@ -7488,6 +7819,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/",
    "github": {
     "owner": "genkigenki",
     "repo": "RAINBOW37",
@@ -7501,17 +7833,12 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
-    "alt": "RAINBOW37 on the display",
+    "src": "/screens/m-vave/smk-37/rainbow37.png",
+    "alt": "RAINBOW37 running in the emulator",
     "display": true
    },
    "screens": [
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-2.png",
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-3.png",
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-4.png",
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-5.png",
-    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-6.png"
+    "/screens/m-vave/smk-37/rainbow37.png"
    ],
    "install": {
     "url": "https://github.com/genkigenki/RAINBOW37/releases/download/v0.2/rainbow37-0.2-mke.fwsc",
@@ -7536,6 +7863,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genkigenki",
     "repo": "Felucca",
@@ -7547,6 +7875,12 @@
      "tag": "ghoulbox-smk37-v2.1",
      "date": "2026-10-13T11:25:49Z"
     }
+   },
+   "links": {
+    "play": "https://ghoulbox.messy.quest/",
+    "video": "https://youtu.be/NMSw1_wnCwQ",
+    "manual": "https://github.com/genkigenki/Felucca/blob/ghoulbox-smk37/docs/guide/GHOULBOX-User-Guide-2.1.pdf",
+    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/Felucca/ghoulbox-smk37/docs/guide/home.png",
@@ -7568,12 +7902,6 @@
     "size": 651207,
     "sha256": "a8a84a4577841653d02e35566db52dd8c97c54e38dda5746bbe5ba3b5061d409",
     "product": "MKE-P37_900"
-   },
-   "links": {
-    "play": "https://ghoulbox.messy.quest/",
-    "video": "https://youtu.be/NMSw1_wnCwQ",
-    "manual": "https://github.com/genkigenki/Felucca/blob/ghoulbox-smk37/docs/guide/GHOULBOX-User-Guide-2.1.pdf",
-    "editor": "https://ghoulbox.messy.quest/webapp/editor/"
    }
   },
   {
@@ -7589,6 +7917,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/",
    "github": {
     "owner": "genkigenki",
     "repo": "ChoralRootFM1",
@@ -7600,6 +7929,9 @@
      "tag": "smk37-v0.21",
      "date": "2026-10-13T16:43:23Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/ChoralRootFM1/blob/smk37/docs/MANUAL.md"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/ChoralRootFM1/smk37/web/site/img/screen-idle.png",
@@ -7622,9 +7954,6 @@
     "size": 651492,
     "sha256": "6491c6eec00a8dd9ba59bffc61d42dc2e7cfc35453a2b4a38e810ede88686a5f",
     "product": "MKE-P37_920"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/ChoralRootFM1/blob/smk37/docs/MANUAL.md"
    }
   },
   {
@@ -7640,6 +7969,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/",
    "github": {
     "owner": "genkigenki",
     "repo": "orbit",
@@ -7651,6 +7981,9 @@
      "tag": "smk37-v0.7.0",
      "date": "2026-10-13T16:51:51Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/orbit/blob/smk37/GUIDE.md#get-started"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/orbit/smk37/docs/orbit-demo-0.3.png",
@@ -7671,9 +8004,6 @@
     "size": 651186,
     "sha256": "112fb18529eafc727be86a88d254d566eef892f4ff1a87cbd660375b68b87065",
     "product": "MKE-P37_900"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/orbit/blob/smk37/GUIDE.md#get-started"
    }
   },
   {
@@ -7689,6 +8019,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://genkigenki.github.io/smk37/",
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-amb",
@@ -7700,6 +8031,9 @@
      "tag": "smk37-v1.1",
      "date": "2026-10-13T17:05:23Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/genkigenki/fm1-amb/blob/smk37/docs/MANUAL.md"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/genkigenki/fm1-amb/smk37/docs/img/screen-bass.png",
@@ -7722,9 +8056,6 @@
     "size": 650791,
     "sha256": "9710aebf5f4090dc6b8915a99672174f77aba46d95ef830635a23d834192ef12",
     "product": "MKE-P37_700"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/fm1-amb/blob/smk37/docs/MANUAL.md"
    }
   },
   {
@@ -7740,6 +8071,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-polly",
@@ -7752,14 +8084,22 @@
      "date": "2026-10-13T20:29:38Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md",
+    "cheatsheet": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md#cheat-sheet"
+   },
    "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home.png",
+    "src": "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home_held.png",
     "alt": "Polly for the SMK-37 on the display",
     "display": true
    },
    "screens": [
+    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home_held.png",
     "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home.png",
-    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/home_held.png"
+    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/arrange.png",
+    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/band.png",
+    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/chord_mode.png",
+    "https://raw.githubusercontent.com/genkigenki/fm1-polly/smk37/docs/img/manual/chords.png"
    ],
    "install": {
     "url": "https://github.com/genkigenki/fm1-polly/releases/download/smk37-v0.4.1/polly-smk37-mke.fwsc",
@@ -7769,10 +8109,6 @@
     "size": 650980,
     "sha256": "b56d1940efbc7977de849da595665d13b3a6002ee1107ead9906a1a254b38fbe",
     "product": "MKE-P37_300"
-   },
-   "links": {
-    "manual": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md",
-    "cheatsheet": "https://github.com/genkigenki/fm1-polly/blob/smk37/MANUAL.md#cheat-sheet"
    }
   },
   {
@@ -7788,6 +8124,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://hericdk.github.io/winampFM/",
    "github": {
     "owner": "genkigenki",
     "repo": "winampFM",
@@ -7836,6 +8173,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
@@ -7848,6 +8186,9 @@
      "date": "2026-11-24T01:51:59Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-grid.png",
     "alt": "Mewcoder on the display",
@@ -7859,10 +8200,7 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-steps.png"
    ],
-   "install": null,
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
-   }
+   "install": null
   },
   {
    "id": "m-vave/smk-37/mewcoder-plus-harmoniser",
@@ -7877,6 +8215,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
@@ -7889,6 +8228,9 @@
      "date": "2026-11-24T01:51:59Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/harmoniser/GUIDE.md#midi-learn-26"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-grid.png",
     "alt": "Mewcoder + Harmoniser on the display",
@@ -7900,10 +8242,7 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-steps.png"
    ],
-   "install": null,
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/harmoniser/GUIDE.md#midi-learn-26"
-   }
+   "install": null
   },
   {
    "id": "m-vave/smk-37/sloop-smk-37",
@@ -7918,6 +8257,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
    "github": {
     "owner": "MiloMeowzers",
     "repo": "mewcoder-smk37",
@@ -7930,6 +8270,9 @@
      "date": "2026-11-24T01:51:59Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-grid.png",
     "alt": "SLOOP SMK-37 on the display",
@@ -7941,10 +8284,7 @@
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-punch-on.png",
     "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-steps.png"
    ],
-   "install": null,
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
-   }
+   "install": null
   },
   {
    "id": "m-vave/smk-37/big-beat-studio-bb-37-telegram-101",
@@ -7959,6 +8299,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://thebigbeat.app/elite/telegram-101/",
    "github": {
     "owner": "TexasRADIO",
     "repo": "smk37-elite-firmware",
@@ -7970,6 +8311,9 @@
      "tag": "build-860",
      "date": "2026-12-03T13:11:57Z"
     }
+   },
+   "links": {
+    "manual": "https://github.com/TexasRADIO/smk37-elite-firmware/blob/HEAD/GUIDE.md"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/smk37-elite-firmware/main/media/screen-band.png",
@@ -7988,9 +8332,6 @@
     "size": 651492,
     "sha256": "af757a80085752ffc7735ac5f954aa13735935f938abcc5d65c0846d1dc04e87",
     "product": "MKE-P37_3737860"
-   },
-   "links": {
-    "manual": "https://github.com/TexasRADIO/smk37-elite-firmware/blob/HEAD/GUIDE.md"
    }
   },
   {
@@ -8006,6 +8347,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "genkigenki",
     "repo": "fm1-to-smk37",
@@ -8034,6 +8376,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "thisisbribery",
     "repo": "stolperbeats-ultra-v1",
@@ -8058,6 +8401,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "thisisbribery",
     "repo": "stolperbeats_v2",
@@ -8082,6 +8426,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "victorvillena",
     "repo": "all8",
@@ -8106,6 +8451,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/",
    "github": {
     "owner": "brandon-tallent",
     "repo": "subharmonicon-extended-firmware",
@@ -8115,11 +8461,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/manual.html",
     "cheatsheet": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/cheatsheet.html"
-   }
+   },
+   "image": null
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/pichenettes-eurorack",
@@ -8134,6 +8480,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pichenettes",
     "repo": "eurorack",
@@ -8158,6 +8505,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mqtthiqs",
     "repo": "parasites",
@@ -8185,6 +8533,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "http://timchurches.github.io/Mutated-Mutables/",
    "github": {
     "owner": "timchurches",
     "repo": "Mutated-Mutables",
@@ -8212,6 +8561,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "lylepmills",
     "repo": "eurorack",
@@ -8236,6 +8586,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "qiemem",
     "repo": "eurorack",
@@ -8263,6 +8614,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://tracelistener.github.io/tracelistener-circuit-extended/",
    "github": {
     "owner": "tracelistener",
     "repo": "tracelistener-circuit-extended",
@@ -8290,6 +8642,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Ghillermo",
     "repo": "CIRCUITS-HACKS-RC",
@@ -8314,6 +8667,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "martin-stone",
     "repo": "ctpatch",
@@ -8338,6 +8692,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "userx14",
     "repo": "CircuitTracksReverseEngineering",
@@ -8362,6 +8717,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "dvhdr",
     "repo": "launchpad-pro",
@@ -8371,10 +8727,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://www.virtualbox.org/wiki/Downloads"
-   }
+   },
+   "image": null
   },
   {
    "id": "novation/launchpad/lpp-performance-cfw",
@@ -8389,6 +8745,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mat1jaczyyy",
     "repo": "lpp-performance-cfw",
@@ -8413,6 +8770,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "perkowitz",
     "repo": "issho-launchpad-firmware",
@@ -8437,6 +8795,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://fw.mat1jaczyyy.com/",
    "github": {
     "owner": "mat1jaczyyy",
     "repo": "LP-Firmware-Utility",
@@ -8461,6 +8820,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://polyend.com/",
    "github": {
     "owner": "polyend",
     "repo": "tracker-ce",
@@ -8473,10 +8833,13 @@
      "date": "2026-11-02T14:10:33Z"
     }
    },
-   "image": null,
    "links": {
     "editor": "https://polyend.github.io/tracker-theme-editor/",
     "video": "https://youtu.be/1F6wx2ftFVA"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/1F6wx2ftFVA/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -8492,6 +8855,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "simoianni",
     "repo": "tracker-ce-mods",
@@ -8501,10 +8865,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/simoianni/tracker-ce-mods/blob/HEAD/Tracker-CE-Mods-Manual.pdf"
-   }
+   },
+   "image": null
   },
   {
    "id": "polyend/various-polyend-devices/tracker-lib",
@@ -8519,6 +8883,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://polyend.github.io/tracker-lib/",
    "github": {
     "owner": "polyend",
     "repo": "tracker-lib",
@@ -8531,12 +8896,12 @@
      "date": "2026-06-25T09:55:08Z"
     }
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=6vzHuB2HkdE"
+   },
    "image": {
     "src": "https://img.youtube.com/vi/6vzHuB2HkdE/0.jpg",
     "alt": "Watch the video"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=6vzHuB2HkdE"
    }
   },
   {
@@ -8552,6 +8917,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://jaap3.github.io/pti-tools/",
    "github": {
     "owner": "jaap3",
     "repo": "pti-tools",
@@ -8579,6 +8945,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "AlexCharlton",
     "repo": "play-files",
@@ -8603,6 +8970,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sandlbn",
     "repo": "polyend-tracker-re",
@@ -8633,6 +9001,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "trak3r-os",
     "repo": "track3r-os",
@@ -8645,13 +9014,13 @@
      "date": "2026-11-18T23:42:58Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/trak3r-os/track3r-os/HEAD/docs/img/readme/pattern_typical.png",
-    "alt": "The Pattern screen"
-   },
    "links": {
     "manual": "https://github.com/trak3r-os/track3r-os/blob/HEAD/docs/manual/perform_dj.md",
     "cheatsheet": "https://github.com/trak3r-os/track3r-os/blob/HEAD/docs/manual/cheat_sheet.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/trak3r-os/track3r-os/HEAD/docs/img/readme/pattern_typical.png",
+    "alt": "The Pattern screen"
    }
   },
   {
@@ -8667,6 +9036,7 @@
    "kind": "firmware",
    "status": "Beta",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "math0ne",
     "repo": "retrack-tracker",
@@ -8697,6 +9067,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sbialy",
     "repo": "tracker-ff",
@@ -8724,6 +9095,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "trak3r-os",
     "repo": "o3-303",
@@ -8733,12 +9105,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "manual": "https://github.com/trak3r-os/o3-303/blob/HEAD/docs/MANUAL.md#2-install-it-and-go-back-to-the-stock-firmware"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/trak3r-os/o3-303/HEAD/docs/manual/img/hero-home-playing.png",
     "alt": "HOME while a line plays: the panel header at the top, the line in the middle, the eight sound knobs at the bottom, and the pads under the screen"
-   },
-   "links": {
-    "manual": "https://github.com/trak3r-os/o3-303/blob/HEAD/docs/MANUAL.md#2-install-it-and-go-back-to-the-stock-firmware"
    }
   },
   {
@@ -8754,6 +9126,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sandlbn",
     "repo": "polyend-tracker-doom",
@@ -8784,6 +9157,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "opentracker-fw",
     "repo": "opentracker-synths",
@@ -8808,6 +9182,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "opentracker-fw",
     "repo": "opentracker-fx",
@@ -8832,6 +9207,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "patois",
     "repo": "RETracker",
@@ -8841,13 +9217,13 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/patois/RETracker/HEAD/rsrc/retracker.png",
-    "alt": "RETracker screenshot"
-   },
    "links": {
     "video": "https://vimeo.com/688140736",
     "manual": "https://github.com/patois/RETracker/wiki"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/patois/RETracker/HEAD/rsrc/retracker.png",
+    "alt": "RETracker screenshot"
    }
   },
   {
@@ -8863,6 +9239,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://github.com/P-N-E-M/tracker-ce/releases/latest",
    "github": {
     "owner": "P-N-E-M",
     "repo": "tracker-ce",
@@ -8890,6 +9267,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://fatrodzianko.github.io/Modular-Trackular/",
    "github": {
     "owner": "FatRodzianko",
     "repo": "Modular-Trackular",
@@ -8914,6 +9292,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -8929,6 +9308,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "DrKnackeratorStrikesAgain",
     "repo": "Roland-Structured-Storage",
@@ -8953,6 +9333,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://keithadler.github.io/openmk/",
    "github": {
     "owner": "keithadler",
     "repo": "openmk",
@@ -8977,6 +9358,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sa48k",
     "repo": "j6reader",
@@ -9001,6 +9383,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "denzlobin",
     "repo": "S1Utility",
@@ -9013,12 +9396,12 @@
      "date": "2026-10-31T18:19:23Z"
     }
    },
+   "links": {
+    "video": "https://youtu.be/QvIQj3y7kds"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/denzlobin/S1Utility/HEAD/docs/screenshots/Editor.png",
     "alt": "Realtime Editor tab"
-   },
-   "links": {
-    "video": "https://youtu.be/QvIQj3y7kds"
    }
   },
   {
@@ -9034,6 +9417,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "natebosch",
     "repo": "aira_pattern_editor",
@@ -9058,6 +9442,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "tracelistener",
     "repo": "aira-modular-system-osc",
@@ -9085,6 +9470,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "tracelistener",
     "repo": "aira-switcher",
@@ -9094,10 +9480,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/tracelistener/aira-switcher/blob/HEAD/TECHNICAL.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "roland/boutique/boutique-control",
@@ -9112,6 +9498,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "drewbharris",
     "repo": "boutique-control",
@@ -9136,6 +9523,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "douglas-carmichael",
     "repo": "mc-programmer",
@@ -9160,6 +9548,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Locriana",
     "repo": "mctools_sidechain",
@@ -9169,9 +9558,12 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "video": "https://youtu.be/U5ZBAstmlmE"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/U5ZBAstmlmE/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -9187,6 +9579,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "soobrosa",
     "repo": "mc101-firmware-re",
@@ -9211,6 +9604,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://github.com/MatthewCallis/super-pads",
    "github": {
     "owner": "MatthewCallis",
     "repo": "super-pads",
@@ -9223,12 +9617,12 @@
      "date": "2026-10-30T17:50:04Z"
     }
    },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=DIjpT0F07uU"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/MatthewCallis/super-pads/master/loading.png",
     "alt": "Super Pads Loading Screen"
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=DIjpT0F07uU"
    }
   },
   {
@@ -9244,6 +9638,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "bobgonzalez",
     "repo": "spEdit404",
@@ -9271,6 +9666,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TylerOderkirk",
     "repo": "ptn2midi",
@@ -9295,6 +9691,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://klangfeldlabs.com/doom-os/",
    "github": {
     "owner": "klangfeld-labs",
     "repo": "doom-os",
@@ -9307,12 +9704,12 @@
      "date": "2026-11-13T16:04:17Z"
     }
    },
+   "links": {
+    "manual": "https://klangfeldlabs.com/doom-os/manual/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/klangfeld-labs/doom-os/HEAD/assets/doom-os-512.png",
     "alt": "DOOM OS"
-   },
-   "links": {
-    "manual": "https://klangfeldlabs.com/doom-os/manual/"
    }
   },
   {
@@ -9328,6 +9725,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://tracelistener.github.io/SP-ETC/",
    "github": {
     "owner": "tracelistener",
     "repo": "doom-os-etc.",
@@ -9337,10 +9735,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://tracelistener.github.io/SP-ETC/manual/"
-   }
+   },
+   "image": null
   },
   {
    "id": "roland/sp-404mkii/doom-os-midi-conductor",
@@ -9355,6 +9753,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "danielmcc123",
     "repo": "doom-os-midi-conductor",
@@ -9364,10 +9763,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://klangfeldlabs.com/doom-os/manual/"
-   }
+   },
+   "image": null
   },
   {
    "id": "roland/sp-404mkii/tallfree",
@@ -9382,6 +9781,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Mudb0y",
     "repo": "tallfree",
@@ -9409,6 +9809,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "iare-digital",
     "repo": "open404",
@@ -9439,6 +9840,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "gsterlin",
     "repo": "sp404mk2-tools",
@@ -9463,6 +9865,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "TuscanPL",
     "repo": "SparkyMK2",
@@ -9493,6 +9896,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "nickpetty",
     "repo": "dm-404",
@@ -9520,6 +9924,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "compuphonic",
     "repo": "TR-8S-SysEx",
@@ -9544,6 +9949,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ideaCompany",
     "repo": "tr8s-studio",
@@ -9553,12 +9959,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://youtu.be/9lKcmGzcwPQ"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/ideaCompany/tr8s-studio/HEAD/docs/screenshots/03-house-track-built.jpg",
     "alt": "The assistant building a house track while it explains what it is doing"
-   },
-   "links": {
-    "video": "https://youtu.be/9lKcmGzcwPQ"
    }
   },
   {
@@ -9574,6 +9980,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -9589,6 +9996,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "water-feature",
     "repo": "PX-RE",
@@ -9601,9 +10009,12 @@
      "date": "2026-10-11T06:33:46Z"
     }
    },
-   "image": null,
    "links": {
     "video": "https://www.youtube.com/watch?v=tF9Ji9iL00g"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/tF9Ji9iL00g/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -9619,6 +10030,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://delugecommunity.com/",
    "github": {
     "owner": "SynthstromAudible",
     "repo": "DelugeFirmware",
@@ -9631,10 +10043,10 @@
      "date": "2026-11-04T19:30:48Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide"
-   }
+   },
+   "image": null
   },
   {
    "id": "synthstrom/various-synthstrom-devices/deluge-community",
@@ -9649,6 +10061,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -9664,6 +10077,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://www.thisisbribery.com/bribeluge/",
    "github": {
     "owner": "thisisbribery",
     "repo": "deluge-bribes-v1",
@@ -9676,9 +10090,12 @@
      "date": "2026-12-04T11:37:38Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://www.thisisbribery.com/bribeluge/manual/"
+   },
+   "image": {
+    "src": "https://thisisbribery.com/assets/devices/deluge.webp",
+    "alt": ""
    }
   },
   {
@@ -9694,6 +10111,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "jamiefaye",
     "repo": "downrush",
@@ -9721,6 +10139,7 @@
    "kind": "tool",
    "status": "Archived",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "gramster",
     "repo": "delugemu",
@@ -9751,6 +10170,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://digichain.brianbar.net/",
    "github": {
     "owner": "brian3kb",
     "repo": "digichain",
@@ -9781,6 +10201,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "seajaysec",
     "repo": "ep-unity",
@@ -9790,9 +10211,12 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "video": "https://www.youtube.com/watch?v=_iU3sdBdjdo"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/seajaysec/ep-unity/main/docs/blog/media/four-bytes-blog-hero.png",
+    "alt": ""
    }
   },
   {
@@ -9808,6 +10232,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "garrettjwilke",
     "repo": "ep_133_sysex_thingy",
@@ -9832,6 +10257,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "phones24",
     "repo": "ep133-export-to-daw",
@@ -9859,6 +10285,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "trusch",
     "repo": "ko2-io",
@@ -9886,6 +10313,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "kmorrill",
     "repo": "ep-series-sysex",
@@ -9910,6 +10338,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pcppcp",
     "repo": "op1r",
@@ -9937,6 +10366,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://opus-op1.pages.dev",
    "github": {
     "owner": "LizardMan245",
     "repo": "opus",
@@ -9961,6 +10391,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://hundekraft.github.io/op1-workshop/",
    "github": {
     "owner": "Hundekraft",
     "repo": "op1-workshop",
@@ -9973,9 +10404,12 @@
      "date": "2026-11-02T18:44:46Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/Hundekraft/op1-workshop/blob/HEAD/manual.html"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/Hundekraft/op1-workshop/main/manual/img/fx-reverb-upstream.png",
+    "alt": ""
    }
   },
   {
@@ -9991,6 +10425,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://lap0573.github.io/open-field/",
    "github": {
     "owner": "LaP0573",
     "repo": "open-field",
@@ -10000,10 +10435,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "manual": "https://github.com/LaP0573/open-field/blob/HEAD/docs/guide.md"
-   }
+   },
+   "image": null
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1repacker",
@@ -10018,6 +10453,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "op1hacks",
     "repo": "op1repacker",
@@ -10048,6 +10484,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "epixjava",
     "repo": "op1REpackerGUI",
@@ -10057,12 +10494,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://youtu.be/3t-Za3p9LSk"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/epixjava/op1REpackerGUI/main/assets/op1REGUI.png",
     "alt": "OP1REGUI"
-   },
-   "links": {
-    "video": "https://youtu.be/3t-Za3p9LSk"
    }
   },
   {
@@ -10078,6 +10515,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Nanobot567",
     "repo": "op1-glitter",
@@ -10105,6 +10543,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "LizardMan245",
     "repo": "op1-mod-registry",
@@ -10129,6 +10568,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://op1z.com",
    "github": {
     "owner": "schollz",
     "repo": "teoperator",
@@ -10159,6 +10599,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -10174,6 +10615,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://op1emu.github.io/op1emu/",
    "github": {
     "owner": "op1emu",
     "repo": "op1emu",
@@ -10201,6 +10643,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "op1hacks",
     "repo": "docs",
@@ -10225,6 +10668,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "etcetc000",
     "repo": "open-xy",
@@ -10252,6 +10696,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://mmockett.github.io/OP-XY/#mnmd",
    "github": {
     "owner": "mmockett",
     "repo": "OP-XY-MNMD",
@@ -10282,6 +10727,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "kmorrill",
     "repo": "op-xy-vibing",
@@ -10306,6 +10752,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "sixthlaw",
     "repo": "opxy-multisampler-preset-builder",
@@ -10315,12 +10762,12 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "video": "https://youtu.be/IFNUySQX6XM"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/sixthlaw/opxy-multisampler-preset-builder/HEAD/drag-drop.png",
     "alt": "Drag and drop your samples"
-   },
-   "links": {
-    "video": "https://youtu.be/IFNUySQX6XM"
    }
   },
   {
@@ -10336,6 +10783,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "kmorrill",
     "repo": "xy-format",
@@ -10360,6 +10808,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mutlisensor",
     "repo": "op-free",
@@ -10384,6 +10833,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "patriciogonzalezvivo",
     "repo": "libopz",
@@ -10411,6 +10861,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://app.raise-uav.com",
    "github": {
     "owner": "BKLronin",
     "repo": "underbridge",
@@ -10438,6 +10889,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "adwuard",
     "repo": "OP_Manager",
@@ -10465,6 +10917,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "kmorrill",
     "repo": "op-z-sysex",
@@ -10489,6 +10942,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ioma8",
     "repo": "opz-firmware-notes",
@@ -10513,6 +10967,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "ericlewis",
     "repo": "libpo32",
@@ -10540,6 +10995,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://rileyjshaw.com/po-33",
    "github": {
     "owner": "rileyjshaw",
     "repo": "po-33",
@@ -10552,10 +11008,10 @@
      "date": "2020-07-30T19:03:51Z"
     }
    },
-   "image": null,
    "links": {
     "play": "https://rileyjshaw.com/po-33/"
-   }
+   },
+   "image": null
   },
   {
    "id": "teenage-engineering/pocket-operators/po-backup-decode",
@@ -10570,6 +11026,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "danielpradilla",
     "repo": "po-backup-decode",
@@ -10594,6 +11051,7 @@
    "kind": "firmware",
    "status": "Archived",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "softmodded",
     "repo": "marisko",
@@ -10606,10 +11064,10 @@
      "date": "2026-06-21T01:38:35Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://en.wikipedia.org/wiki/Cypripedium_calceolus"
-   }
+   },
+   "image": null
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/sp-1-tape-looper",
@@ -10624,6 +11082,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "chattock",
     "repo": "sp1-tape-looper",
@@ -10636,10 +11095,10 @@
      "date": "2026-11-06T19:27:14Z"
     }
    },
-   "image": null,
    "links": {
     "manual": "https://tapelooper.club/#guide"
-   }
+   },
+   "image": null
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/wakes",
@@ -10654,6 +11113,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Worldwave",
     "repo": "Wakes",
@@ -10666,12 +11126,12 @@
      "date": "2026-10-30T20:42:17Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/Worldwave/Wakes/blob/HEAD/docs/Wakes%20-%20Manual.pdf"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/Worldwave/Wakes/HEAD/docs/images/wakes-logo.png",
     "alt": "Wakes: a love letter to Mutable Instruments, by Worldwave"
-   },
-   "links": {
-    "manual": "https://github.com/Worldwave/Wakes/blob/HEAD/docs/Wakes%20-%20Manual.pdf"
    }
   },
   {
@@ -10687,6 +11147,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "mortenwagner",
     "repo": "sp1-remote",
@@ -10711,6 +11172,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://sp1.jackiscool.com",
    "github": {
     "owner": "jackiscool123123121",
     "repo": "rome",
@@ -10723,7 +11185,10 @@
      "date": "2026-09-02T18:13:02Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://sp1.jackiscool.com/og.png",
+    "alt": ""
+   }
   },
   {
    "id": "torso/various-torso-devices/t1-backup-file-format",
@@ -10738,6 +11203,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pizboese",
     "repo": "t1-backup-file-format",
@@ -10762,6 +11228,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": null
   },
   {
@@ -10777,6 +11244,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://thade.github.io/reface-dx-firmware/",
    "github": {
     "owner": "thade",
     "repo": "reface-dx-firmware",
@@ -10804,6 +11272,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "christofmuc",
     "repo": "KnobKraft-orm",
@@ -10834,6 +11303,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "copych",
     "repo": "RDX-Reface-DX-emu",
@@ -10858,6 +11328,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://thade.github.io/zoom-l6-firmware/",
    "github": {
     "owner": "thade",
     "repo": "zoom-l6-firmware",
@@ -10885,6 +11356,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "http://l6-patches.stavis.me/",
    "github": {
     "owner": "derekstavis",
     "repo": "zoom-l6-hacks",
@@ -10897,12 +11369,12 @@
      "date": "2026-11-11T00:17:04Z"
     }
    },
+   "links": {
+    "manual": "https://github.com/derekstavis/zoom-l6-hacks/blob/HEAD/docs/getting-started.md"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/derekstavis/zoom-l6-hacks/HEAD/docs/images/emulator.png",
     "alt": "Native emulator showing the firmware's Date/Time screen"
-   },
-   "links": {
-    "manual": "https://github.com/derekstavis/zoom-l6-hacks/blob/HEAD/docs/getting-started.md"
    }
   },
   {
@@ -10918,6 +11390,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "thammer",
     "repo": "stomphacks",
@@ -10942,6 +11415,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "themanro",
     "repo": "ZoomMultistompZDL",
@@ -10951,13 +11425,13 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/themanro/ZoomMultistompZDL/HEAD/graphics/hero.webp",
-    "alt": "A Zoom MS-70CDR mounted in a vintage lab console, in pale-blue phosphor: its screen plays the effects"
-   },
    "links": {
     "video": "https://youtu.be/gNDif0cOdFk",
     "play": "https://github.com/themanro/ZoomMultistompZDL/blob/HEAD/tools/emulator/"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/themanro/ZoomMultistompZDL/HEAD/graphics/hero.webp",
+    "alt": "A Zoom MS-70CDR mounted in a vintage lab console, in pale-blue phosphor: its screen plays the effects"
    }
   },
   {
@@ -10973,6 +11447,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": "https://github.com/matujuice/zoom-ms-midistomp/blob/main/docs/user-guide.md",
    "github": {
     "owner": "matujuice",
     "repo": "zoom-ms-midistomp",
@@ -10985,13 +11460,13 @@
      "date": "2026-11-25T10:50:17Z"
     }
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-midistomp/HEAD/docs/img/banner.jpg",
-    "alt": "MIDISTOMP MOD v2.0 on the screen of a Zoom MultiStomp"
-   },
    "links": {
     "manual": "https://github.com/matujuice/zoom-ms-midistomp/blob/HEAD/docs/user-guide.md#8-midi-and-the-cc-chart",
     "video": "https://www.youtube.com/watch?v=YFTa55yCxsM"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-midistomp/HEAD/docs/img/banner.jpg",
+    "alt": "MIDISTOMP MOD v2.0 on the screen of a Zoom MultiStomp"
    }
   },
   {
@@ -11007,6 +11482,7 @@
    "kind": "firmware",
    "status": "Released",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "matujuice",
     "repo": "zoom-ms-zdl-effects-pack",
@@ -11037,6 +11513,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://justinjoe.com/blackbox-mod",
    "github": {
     "owner": "j3threejay",
     "repo": "blackbox-mod",
@@ -11061,6 +11538,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "pocketrave",
     "repo": "blackbox",
@@ -11085,6 +11563,7 @@
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
+   "homepage": "https://lexnels.github.io/bluelex-bluebox-euro/",
    "github": {
     "owner": "lexnels",
     "repo": "bluelex-bluebox-euro",
@@ -11109,6 +11588,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "modularpatcher",
     "repo": "bitbox-micro-fw-patch",
@@ -11118,10 +11598,10 @@
     "archived": false,
     "release": null
    },
-   "image": null,
    "links": {
     "cheatsheet": "https://github.com/modularpatcher/bitbox-micro-fw-patch/blob/HEAD/reference-card.html"
-   }
+   },
+   "image": null
   },
   {
    "id": "1010music/various-1010music-devices/bitbox-mkii-browser-patcher",
@@ -11136,6 +11616,7 @@
    "kind": "tool",
    "status": "Released",
    "paid": false,
+   "homepage": "https://vwal.github.io/bitbox-mkii-patcher/",
    "github": {
     "owner": "vwal",
     "repo": "bitbox-mkii-patcher",
@@ -11148,9 +11629,12 @@
      "date": "2026-11-24T03:09:30Z"
     }
    },
-   "image": null,
    "links": {
     "video": "https://youtu.be/OjgC4UoyOIA"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/OjgC4UoyOIA/hqdefault.jpg",
+    "alt": ""
    }
   },
   {
@@ -11166,6 +11650,7 @@
    "kind": "tool",
    "status": "Listed",
    "paid": false,
+   "homepage": null,
    "github": {
     "owner": "Preskton",
     "repo": "bitboxctl",

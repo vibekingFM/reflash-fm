@@ -13,7 +13,7 @@ export default function DevicesPage() {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / Devices
+        <Link href="/">synthcoders</Link> / Devices
       </p>
       <section className="hero" style={{ paddingTop: 16 }}>
         <h1>All devices</h1>

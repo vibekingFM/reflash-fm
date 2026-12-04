@@ -120,7 +120,7 @@ export function FirmwareBrowser({
                     />
                   ) : (
                     <span className="flex h-full w-full items-center [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
-                      <Thumb name={c.name} category={c.category} height={320} />
+                      <Thumb name={c.name} category={c.category} owner={c.owner} form={c.form} height="100%" />
                     </span>
                   )}
                 </span>

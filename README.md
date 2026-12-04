@@ -1,4 +1,4 @@
-# reflash.fm – Prototyp
+# synthcoders – Prototyp
 
 Verzeichnis für Custom- und vibe-coded Firmware für Synthesizer und Musikhardware.
 Claim: „Your synth ships with one brain. The community made N more.“
@@ -102,7 +102,7 @@ unbekannte Adressen liefern einen echten 404.
 ## Noch nicht gebaut
 
 - Benutzerkonten, Bewertungen und „works on my unit“-Berichte (Plan: GitHub-Login + Datenbank)
-- Automatische Aufnahme über das GitHub-Topic `reflash-firmware` und eine `reflash.json` im Repo
+- Automatische Aufnahme über das GitHub-Topic `synthcoders-firmware` und eine `synthcoders.json` im Repo
 - Echte Screenshots und Audio-Demos aus dem Manifest
 - Browser-Installer für weitere Geräte (bisher nur FM-1 und SMK-37) und ein Test am echten Gerät
 - Mobile Navigation (auf dem Handy ist das Menü ausgeblendet)

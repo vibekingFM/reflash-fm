@@ -30,7 +30,7 @@ export default async function BrandPage({ params }: { params: Params }) {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / <Link href="/devices">Devices</Link> / {brand.name}
+        <Link href="/">synthcoders</Link> / <Link href="/devices">Devices</Link> / {brand.name}
       </p>
       <section className="hero" style={{ paddingTop: 16 }}>
         <h1>{brand.name} custom firmware</h1>

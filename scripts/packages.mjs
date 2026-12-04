@@ -10,7 +10,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { repoRef } from "./images.mjs";
 
-const UA = { "User-Agent": "reflash-catalog-importer/0.1 (prototype)" };
+const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
 /**
@@ -41,11 +41,11 @@ export function packageIdentity(raw) {
 // ---------- where packages live ----------
 
 async function latestReleaseAssets(ref) {
-  const res = await fetch(`https://github.com/${ref.owner}/${ref.repo}/releases/latest`, { headers: UA, redirect: "manual" });
+  const res = await fetch(`https://github.com/${ref.owner}/${ref.repo}/releases/latest`, { headers: UA, redirect: "manual", signal: AbortSignal.timeout(20000) });
   const loc = res.headers.get("location") || "";
   const tag = decodeURIComponent((loc.match(/\/releases\/tag\/([^?#]+)$/) || [])[1] || "");
   if (!tag) return [];
-  const page = await fetch(`https://github.com/${ref.owner}/${ref.repo}/releases/expanded_assets/${encodeURIComponent(tag)}`, { headers: UA });
+  const page = await fetch(`https://github.com/${ref.owner}/${ref.repo}/releases/expanded_assets/${encodeURIComponent(tag)}`, { headers: UA, signal: AbortSignal.timeout(20000) });
   if (!page.ok) return [];
   const html = await page.text();
   const out = [];
@@ -59,7 +59,7 @@ async function latestReleaseAssets(ref) {
 async function repoPackages(ref) {
   const branches = ref.branch === "HEAD" ? ["main", "master"] : [ref.branch];
   for (const branch of branches) {
-    const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA });
+    const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA, signal: AbortSignal.timeout(20000) });
     if (!res.ok) continue;
     const j = await res.json();
     if (!Array.isArray(j.files)) continue;
@@ -97,7 +97,7 @@ function rank(cands, device) {
 }
 
 async function check(cand, model) {
-  const res = await fetch(cand.url, { headers: UA });
+  const res = await fetch(cand.url, { headers: UA, signal: AbortSignal.timeout(90000) });
   if (!res.ok) return null;
   const raw = Buffer.from(await res.arrayBuffer());
   if (raw.length < MIN_SIZE || raw.length > MAX_SIZE) return null;

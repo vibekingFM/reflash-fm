@@ -1,6 +1,6 @@
 /**
  * Illustrative device display for a firmware card. Placeholder until the developer
- * supplies a real screenshot via the reflash.json manifest.
+ * supplies a real screenshot via the synthcoders.json manifest.
  */
 function hash(s: string) {
   let h = 2166136261;

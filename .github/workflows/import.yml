@@ -1,4 +1,5 @@
-# Refreshes the catalog once a day: new firmwares, GitHub facts, screenshots, installable packages.
+# Refreshes the catalog once a day: new firmwares, GitHub facts, screenshots, installable packages,
+# and real screen captures of new firmwares from the emulator.
 # Commits only when something changed and the site still builds; Vercel then deploys the new state.
 name: Daily catalog import
 
@@ -37,17 +38,27 @@ jobs:
           # The workflow's own token: 1,000 GitHub API requests per hour instead of 60.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Install the browser for screen captures
+        continue-on-error: true
+        run: npx playwright-core install --with-deps chromium
+
+      - name: Capture firmware screens in the emulator
+        # Boots each new firmware or new version in the web player's emulator and saves its display.
+        continue-on-error: true # a missing capture must not hold up the catalog
+        timeout-minutes: 20
+        run: node scripts/capture-screens.mjs
+
       - name: Check that the site still builds
         run: npm run lint && npm run build
 
       - name: Commit if the catalog changed
         run: |
-          if git diff --quiet -- src/data data; then
+          if git diff --quiet -- src/data data && [ -z "$(git status --porcelain -- public/screens)" ]; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data data
+          git add src/data data public/screens
           git commit -m "Catalog import $(date -u +%Y-%m-%d)"
           git push

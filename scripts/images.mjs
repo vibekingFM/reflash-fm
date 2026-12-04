@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
-const UA = { "User-Agent": "reflash-catalog-importer/0.1 (prototype)" };
+const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const RASTER = /\.(png|jpe?g|gif|webp)(\?|#|$)/i;
 
@@ -72,7 +72,7 @@ export function pickReadmeImage(markdown, ref) {
 export async function fetchReadme(ref) {
   const dir = ref.dir ? `${ref.dir}/` : "";
   for (const name of ["README.md", "readme.md", "Readme.md", "README.MD", "README.markdown"]) {
-    const res = await fetch(`https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.branch}/${dir}${name}`, { headers: UA });
+    const res = await fetch(`https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.branch}/${dir}${name}`, { headers: UA, signal: AbortSignal.timeout(15000) });
     if (res.ok) return res.text();
   }
   return null;
@@ -107,12 +107,21 @@ function nameScore(p) {
 async function listRepoFiles(ref) {
   const branches = ref.branch === "HEAD" ? ["main", "master"] : [ref.branch];
   for (const branch of branches) {
-    const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA });
+    const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA, signal: AbortSignal.timeout(20000) });
     if (!res.ok) continue;
     const j = await res.json();
     if (Array.isArray(j.files)) return { branch, files: j.files };
   }
-  return null;
+  // jsDelivr refuses repos over 50 MB; GitHub's own file tree has no such limit.
+  const branch = ref.branch;
+  const res = await fetch(`https://api.github.com/repos/${ref.owner}/${ref.repo}/git/trees/${encodeURIComponent(branch)}?recursive=1`, {
+    headers: { ...UA, Accept: "application/vnd.github+json", ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}) },
+    signal: AbortSignal.timeout(20000),
+  }).catch(() => null);
+  if (!res?.ok) return null;
+  const tree = await res.json();
+  if (!Array.isArray(tree.tree)) return null;
+  return { branch, files: tree.tree.filter((t) => t.type === "blob").map((t) => ({ name: `/${t.path}`, size: t.size })) };
 }
 
 /** Width and height from the first bytes of a PNG, GIF, WebP or JPEG. */
@@ -142,7 +151,7 @@ function imageSize(b) {
 }
 
 async function fetchSize(url) {
-  const res = await fetch(url, { headers: { ...UA, Range: "bytes=0-16383" } });
+  const res = await fetch(url, { headers: { ...UA, Range: "bytes=0-16383" }, signal: AbortSignal.timeout(15000) });
   if (!res.ok && res.status !== 206) return null;
   return imageSize(Buffer.from(await res.arrayBuffer()));
 }
@@ -162,17 +171,73 @@ async function findDisplayCaptures(ref, display) {
     .filter((f) => RASTER.test(f.name) && f.name.startsWith(dir) && f.size < 400_000)
     .filter((f) => !BAD_PATH.test(f.name) && !BAD_NAME.test(f.name.split("/").pop()))
     .map((f, i) => ({ path: f.name.slice(1), score: nameScore(f.name), i }))
-    .sort((a, b) => b.score - a.score || a.i - b.i)
-    .slice(0, 24);
+    .sort((a, b) => b.score - a.score || a.path.localeCompare(b.path, "en", { numeric: true }))
+    .slice(0, 160);
 
+  // Repos with a landing page can hold hundreds of images; check them in small parallel batches.
   const screens = [];
-  for (const c of candidates) {
-    const src = `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${listing.branch}/${c.path.split("/").map(encodeURIComponent).join("/")}`;
-    const size = await fetchSize(src).catch(() => null);
-    if (isCapture(size, display)) screens.push(src);
-    if (screens.length >= MAX_SCREENS) break;
+  for (let i = 0; i < candidates.length && screens.length < MAX_SCREENS; i += 8) {
+    const batch = candidates.slice(i, i + 8).map((c) => rawUrl(ref, listing.branch, c.path));
+    const sizes = await Promise.all(batch.map((src) => fetchSize(src).catch(() => null)));
+    batch.forEach((src, k) => {
+      if (isCapture(sizes[k], display) && screens.length < MAX_SCREENS) screens.push(src);
+    });
   }
   return screens;
+}
+
+function rawUrl(ref, branch, p) {
+  return `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${branch}/${p.split("/").map(encodeURIComponent).join("/")}`;
+}
+
+// ---------- fallbacks for projects without a README image ----------
+
+const PHOTO_NAME = /screen|screenshot|photo|device|hardware|front|preview|demo|ui|display|overview|main|home|cover|hero|banner|social|card|header/;
+const NOT_PHOTO = /logo|icon|favicon|avatar|glyph|badge|qr|schematic|wiring|pinout|diagram|font|sprite|tile|button|knob|arrow|cursor/i;
+
+/** The best-looking picture anywhere in the repo: named like a screenshot or photo, at least 320 px wide. */
+async function findRepoPhoto(ref) {
+  const listing = await listRepoFiles(ref);
+  if (!listing) return null;
+  const dir = ref.dir ? `/${ref.dir}/` : "/";
+  const candidates = listing.files
+    .filter((f) => /\.(png|jpe?g|webp|gif)$/i.test(f.name) && f.name.startsWith(dir) && f.size > 8_000 && f.size < 3_000_000)
+    .filter((f) => !BAD_PATH.test(f.name) && !NOT_PHOTO.test(f.name.split("/").pop()))
+    .map((f) => {
+      const s = f.name.toLowerCase();
+      let score = PHOTO_NAME.test(s.split("/").pop()) ? 3 : 0;
+      if (/docs?\/|images?\/|img\/|media\/|assets\/|screens?\//.test(s)) score += 1;
+      return { path: f.name.slice(1), score, size: f.size };
+    })
+    .sort((a, b) => b.score - a.score || b.size - a.size)
+    .slice(0, 16);
+  for (const c of candidates) {
+    const src = rawUrl(ref, listing.branch, c.path);
+    const size = await fetchSize(src).catch(() => null);
+    if (size && size[0] >= 320 && size[1] >= 160 && size[0] / size[1] < 3) return { src, alt: "" };
+  }
+  return null;
+}
+
+/** The preview image a project's own website declares for link previews. */
+async function fetchOgImage(homepage) {
+  if (!homepage || /github\.com\/[^/]+\/[^/]+\/?$/i.test(homepage)) return null;
+  const url = /^https?:\/\//i.test(homepage) ? homepage : `https://${homepage}`;
+  const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(8000) });
+  if (!res.ok || !/html/i.test(res.headers.get("content-type") ?? "")) return null;
+  const html = (await res.text()).slice(0, 200_000);
+  const m =
+    html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*content=["']([^"']+)["']/i) ||
+    html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["'](?:og:image|twitter:image)["']/i);
+  if (!m) return null;
+  const src = new URL(m[1].replace(/&amp;/g, "&"), res.url).toString();
+  if (/opengraph\.githubassets\.com|logo|favicon|icon/i.test(src)) return null;
+  return { src, alt: "" };
+}
+
+function youtubeThumb(video) {
+  const id = video?.match(/(?:youtu\.be\/|[?&]v=|\/(?:embed|shorts)\/)([\w-]{11})/)?.[1];
+  return id ? { src: `https://img.youtube.com/vi/${id}/hqdefault.jpg`, alt: "" } : null;
 }
 
 // ---------- main entry ----------
@@ -181,12 +246,14 @@ export async function findImages(entries, cacheFile) {
   const cache = existsSync(cacheFile) ? JSON.parse(await readFile(cacheFile, "utf8")) : {};
   cache.firmware ??= {};
   cache.display ??= {};
+  cache.extra ??= {};
   const now = Date.now();
   const fresh = (c) => c && now - Date.parse(c.fetchedAt) < MAX_AGE_MS;
 
   const repoEntries = entries.map((e) => ({ e, ref: repoRef(e.url) })).filter((x) => x.ref);
   let readmeHits = 0;
   let displayHits = 0;
+  let extraHits = 0;
   await pool(repoEntries, 8, async ({ e, ref }) => {
     const key = `${ref.owner}/${ref.repo}/${ref.branch}/${ref.dir}`.toLowerCase();
     if (!fresh(cache.firmware[key])) {
@@ -198,6 +265,20 @@ export async function findImages(entries, cacheFile) {
       }
     }
     e.image = cache.firmware[key]?.image ?? null;
+
+    if (!e.image) {
+      if (!fresh(cache.extra[key])) {
+        let image = null;
+        try {
+          image = (await findRepoPhoto(ref)) ?? (await fetchOgImage(e.homepage).catch(() => null)) ?? youtubeThumb(e.links?.video);
+        } catch {
+          image = youtubeThumb(e.links?.video);
+        }
+        cache.extra[key] = { fetchedAt: new Date().toISOString(), image };
+      }
+      e.image = cache.extra[key]?.image ?? null;
+      if (e.image) extraHits++;
+    }
 
     const display = DISPLAYS[`${e.brand}/${e.device}`];
     if (display) {
@@ -221,5 +302,5 @@ export async function findImages(entries, cacheFile) {
 
   await mkdir(path.dirname(cacheFile), { recursive: true });
   await writeFile(cacheFile, JSON.stringify(cache, null, 1));
-  console.log(`Images: ${readmeHits}/${repoEntries.length} with a picture, ${displayHits} of them real display captures`);
+  console.log(`Images: ${readmeHits}/${repoEntries.length} with a picture, ${displayHits} of them real display captures, ${extraHits} from repo photos, websites or videos`);
 }

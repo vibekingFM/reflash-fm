@@ -17,7 +17,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string[] }
   if (!pkg) return new Response("No package for this firmware.", { status: 404 });
 
   const upstream = await fetch(pkg.url, {
-    headers: { "User-Agent": "reflash-installer/0.1 (prototype)" },
+    headers: { "User-Agent": "synthcoders-installer/0.1 (prototype)" },
     redirect: "follow",
   }).catch(() => null);
   if (!upstream?.ok) return new Response("The package could not be fetched from its source.", { status: 502 });

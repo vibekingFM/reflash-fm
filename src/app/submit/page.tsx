@@ -4,12 +4,12 @@ import { source } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Submit your firmware",
-  description: "Get your custom synth firmware listed on reflash.fm automatically: tag your GitHub repo and add a reflash.json file.",
+  description: "Get your custom synth firmware listed on synthcoders automatically: tag your GitHub repo and add a synthcoders.json file.",
   alternates: { canonical: "/submit" },
 };
 
 const manifest = `{
-  "$schema": "https://reflash.fm/schema/reflash.v1.json",
+  "$schema": "https://synthcoders.com/schema/synthcoders.v1.json",
   "name": "Driftwood",
   "device": "m-vave/fm-1",
   "category": "Synth",
@@ -29,20 +29,20 @@ export default function SubmitPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / Submit
+        <Link href="/">synthcoders</Link> / Submit
       </p>
       <h1>Get your firmware listed</h1>
       <p className="lead" style={{ color: "var(--text-2)" }}>
-        No form and no waiting for approval. reflash.fm finds open source firmware on GitHub and updates itself.
+        No form and no waiting for approval. synthcoders finds open source firmware on GitHub and updates itself.
       </p>
 
       <h2>1. Tag your repository</h2>
       <p>
-        Add the GitHub topic <code>reflash-firmware</code> to your repository. The crawler checks for new tagged
+        Add the GitHub topic <code>synthcoders-firmware</code> to your repository. The crawler checks for new tagged
         repositories every few hours.
       </p>
 
-      <h2>2. Add a reflash.json file</h2>
+      <h2>2. Add a synthcoders.json file</h2>
       <p>Put this file in the root of your repository. Only name, device and category are required.</p>
       <pre>
         <code>{manifest}</code>

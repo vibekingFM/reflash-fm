@@ -25,7 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
-              <span className="accent">re</span>flash<span className="muted">.fm</span>
+              synth<span className="accent">coders</span>
             </Link>
             <nav aria-label="Main">
               <Link href="/devices">Devices</Link>
@@ -46,7 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <a href={source.url} rel="noopener">
                 {source.name}
               </a>{" "}
-              ({source.license}) and GitHub. reflash.fm links to firmware; it does not host it. Custom firmware can void
+              ({source.license}) and GitHub. synthcoders links to firmware; it does not host it. Custom firmware can void
               your warranty or brick your device. Back up first.
             </p>
             <p>

@@ -1,4 +1,4 @@
-# reflash.fm online bringen
+# synthcoders online bringen
 
 Ablauf: Der Code liegt auf **GitHub**. **Vercel** baut daraus die Seite und stellt sie online, bei
 jeder Änderung neu. Einmal täglich aktualisiert eine **GitHub Action** den Katalog.
@@ -39,15 +39,15 @@ Beim ersten Push öffnet sich ein Anmeldefenster von GitHub im Browser. Dort anm
 Hinweis: Der Hobby-Tarif ist kostenlos, aber nur für **nicht-kommerzielle** Nutzung. Sobald Werbung
 oder Affiliate-Links dazukommen, im Vercel-Dashboard auf **Pro** wechseln (ca. 20 $ im Monat).
 
-## 4. Domain reflash.fm verbinden
+## 4. Domain synthcoders verbinden
 
-1. In Vercel: Projekt → **Settings → Domains** → `reflash.fm` eintragen → Add.
-   Am besten auch `www.reflash.fm` hinzufügen und auf `reflash.fm` umleiten lassen (Vercel schlägt das vor).
-2. Vercel zeigt die nötigen DNS-Einträge an (meist ein `A`-Eintrag für `reflash.fm` und ein
+1. In Vercel: Projekt → **Settings → Domains** → `synthcoders` eintragen → Add.
+   Am besten auch `www.synthcoders` hinzufügen und auf `synthcoders` umleiten lassen (Vercel schlägt das vor).
+2. Vercel zeigt die nötigen DNS-Einträge an (meist ein `A`-Eintrag für `synthcoders` und ein
    `CNAME` für `www`). Diese beim Domain-Anbieter genau so eintragen.
 3. Nach einigen Minuten bis Stunden zeigt Vercel „Valid Configuration“. HTTPS kommt automatisch.
 
-Die Seite geht schon von `https://reflash.fm` als Adresse aus (Sitemap, Links für Suchmaschinen).
+Die Seite geht schon von `https://synthcoders.com` als Adresse aus (Sitemap, Links für Suchmaschinen).
 Solange die Domain noch nicht läuft, ist das kein Problem.
 
 ## 5. Tägliche Aktualisierung prüfen
@@ -90,7 +90,7 @@ haben zehntausende Dateien, und zwei PCs würden sich gegenseitig überschreiben
 
 ## Gut zu wissen
 
-- **Vorschau-Adressen** von Vercel werden von Suchmaschinen nicht erfasst, nur `reflash.fm`.
+- **Vorschau-Adressen** von Vercel werden von Suchmaschinen nicht erfasst, nur `synthcoders`.
 - **Firmware-Pakete** für den Installer laufen über `/api/package/…`, eine kleine Server-Funktion bei
   Vercel. Vercel speichert sie einen Tag lang zwischen, damit GitHub nicht bei jedem Install gefragt wird.
 - **Lizenz:** `src/lib/fm1-update.ts` steht unter GPL-3.0 (Text in `LICENSES/GPL-3.0.txt`). Welche

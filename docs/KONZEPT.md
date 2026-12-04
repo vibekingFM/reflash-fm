@@ -1,4 +1,4 @@
-# reflash.fm – Konzept, Entscheidungen, offene Fragen
+# synthcoders (vorher reflash.fm) – Konzept, Entscheidungen, offene Fragen
 
 Stand: 2026-12-04. Diese Datei ist das Produktgedächtnis. Neue Wünsche und Entscheidungen sofort
 hier eintragen und committen (siehe `CLAUDE.md`).
@@ -11,6 +11,18 @@ Legende: **[entschieden]** vom Inhaber bestätigt · **[vorgeschlagen]** wartet 
 Marktführer für Custom-Firmware für Synthesizer. Vorbild und Messlatte: thefirmwarehub.com, aber
 ohne KI-Slop, durchdachter und polierter. Für Einsteiger („Vibe-Coder“) selbsterklärend, für
 Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfang an.
+
+## Name und Domain
+
+- **[entschieden]** 2026-12-04: Die Seite heißt vorerst **synthcoders**, Domain **synthcoders.com**
+  (betont die Gemeinschaft). reflash.fm verworfen: `.fm` ist teuer (80–130 €/Jahr) und „fm“ klingt
+  nach M-VAVE FM-1 oder FM-Synthese, zu eng für alle Geräte.
+- Domain noch nicht gekauft (Stand 2026-12-04, laut DNS frei). Der Inhaber kauft sie selbst,
+  danach in Vercel verbinden und `NEXT_PUBLIC_SITE_URL` prüfen. Empfehlung: `.org` und `.club`
+  mitsichern; `synthcoder.com` (Einzahl) gehört jemand anderem.
+- GitHub-Repo und Vercel-Projekt heißen weiter `reflash-fm` (nur intern, nicht sichtbar).
+- Weitere Namensideen, falls sich das ändert: synthtinker(s).com, makers.audio, firmwareguild.com,
+  newtricks.audio, firmwerk.audio.
 
 ## Wünsche des Inhabers (2026-12-04)
 
@@ -47,7 +59,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Keine KI-generierten Anleitungen. Stattdessen das vorhandene Cheat Sheet des
   Makers nutzen und im Emulator direkt an jeder Taste anzeigen, was sie tut (Hover/Tippen).
 - **[vorgeschlagen]** Tastenbelegung als Datei je Firmware (`controls`: Taste → Funktion), aus dem
-  Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`reflash.json`).
+  Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`synthcoders.json`).
   Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
 
 ### Bewertungen und Anmeldung
@@ -69,7 +81,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 
 ### Katalog-Import
 - **[vorgeschlagen]** Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
-  täglich per API: Topic `reflash-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
+  täglich per API: Topic `synthcoders-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
   Repos mit `.fwsc`-Releases, Suchbegriffe je Gerät. Neue Funde mit Qualitätsfilter, Updates
   automatisch.
 
@@ -108,3 +120,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Nach jedem Schritt committen und zu GitHub pushen; Gedächtnis liegt im Repo
   (`CLAUDE.md`, diese Datei), damit jeder Rechner denselben Stand hat.
 - **[entschieden]** Umsetzung erst nach OK des Inhabers.
+
+- 2026-12-04: Screenshots für jede Firmware: Bildsuche repariert (z. B. JIANT FM), Fallbacks
+  Repo-Foto → og:image der Homepage → YouTube-Vorschaubild, eigene Emulator-Aufnahmen für FM-1 und
+  SMK-37 (`scripts/capture-screens.mjs`, läuft in der täglichen Action, nur bei neuer Version),
+  sonst ein eigenes Titelbild (Name, Gerät, Maker) statt Platzhalter-Optik. Maker-eigene
+  Screenshots haben immer Vorrang vor unseren Aufnahmen.
+- 2026-12-04: Umbenennung in synthcoders (Logo, Texte, Maker-Datei `synthcoders.json`, Topic
+  `synthcoders-firmware`).

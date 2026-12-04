@@ -4,7 +4,7 @@ import { generatedAt, source } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "About, safety and takedown",
-  description: "How reflash.fm works, how to flash custom firmware safely, and how to report a listing.",
+  description: "How synthcoders works, how to flash custom firmware safely, and how to report a listing.",
   alternates: { canonical: "/about" },
 };
 
@@ -12,11 +12,11 @@ export default function AboutPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / About
+        <Link href="/">synthcoders</Link> / About
       </p>
-      <h1>About reflash.fm</h1>
+      <h1>About synthcoders</h1>
       <p>
-        reflash.fm is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
+        synthcoders is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
         and other music gear. It links to each project and does not host firmware files: packages for the browser
         installer are passed through from the project&apos;s own GitHub release or repository.
       </p>
@@ -39,7 +39,7 @@ export default function AboutPage() {
 
       <h2 id="installer">The browser installer (M-VAVE FM-1 and SMK-37)</h2>
       <p>
-        For the FM-1 and the SMK-37 Pro / Elite, reflash.fm installs firmware straight from Chrome or Edge, using the
+        For the FM-1 and the SMK-37 Pro / Elite, synthcoders installs firmware straight from Chrome or Edge, using the
         devices&apos; own update over USB MIDI (Web MIDI with SysEx). What it checks:
       </p>
       <ul>
@@ -76,13 +76,13 @@ export default function AboutPage() {
       <p>
         Firmware screenshots come from each project&apos;s own repository on GitHub and link back to it. For devices with a
         known display, such as the M-VAVE FM-1, we show the developer&apos;s own captures of the screen. Developers who prefer
-        a different image, or none, can set it in their reflash.json or email us. Device drawings are our own and show the
+        a different image, or none, can set it in their synthcoders.json or email us. Device drawings are our own and show the
         general form factor, not a specific product.
       </p>
 
       <h2 id="report">Report a listing</h2>
       <p>
-        To report malware, a broken build, a rights problem or anything else, email <code>report@reflash.fm</code> with
+        To report malware, a broken build, a rights problem or anything else, email <code>report@synthcoders.com</code> with
         the page address. Reports are reviewed and handled promptly.
       </p>
     </div>

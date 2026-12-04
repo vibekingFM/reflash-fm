@@ -57,7 +57,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">reflash.fm</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
+        <Link href="/">synthcoders</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
         / {f.name}
       </p>
       <h1 style={{ marginBottom: 4 }}>Play {f.name}</h1>

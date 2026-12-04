@@ -81,7 +81,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         name: f.name,
         description: f.description,
         url: `${SITE_URL}${firmwareHref(f)}`,
-        ...(screens.length ? { screenshot: screens } : f.image ? { screenshot: f.image.src } : {}),
+        ...(screens.length ? { screenshot: screens.map((s) => new URL(s, SITE_URL).toString()) } : f.image ? { screenshot: new URL(f.image.src, SITE_URL).toString() } : {}),
         sameAs: f.url,
         applicationCategory: "MultimediaApplication",
         applicationSubCategory: f.category,
@@ -135,7 +135,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             <Gallery name={f.name} images={images} pixel={pixel} />
           ) : (
             <div className="overflow-hidden rounded-2xl border border-line [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
-              <Thumb name={f.name} category={f.category} height={420} />
+              <Thumb name={f.name} category={f.category} owner={g?.owner} form={device.form} height={480} />
             </div>
           )}
           <p className="mt-3 text-sm text-fg-3">
@@ -148,7 +148,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 .
               </>
             ) : (
-              "Illustration. The developer can add real screenshots with a reflash.json file."
+              "Illustration. The developer can add real screenshots with a synthcoders.json file."
             )}
           </p>
         </div>
@@ -241,7 +241,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 Made by {g.owner}
               </h2>
               <p className="mt-2 mb-4 text-fg-2">
-                {f.name} is {g.owner}&apos;s work. reflash.fm only links to it. Star it on GitHub, report bugs there, or start your own
+                {f.name} is {g.owner}&apos;s work. synthcoders only links to it. Star it on GitHub, report bugs there, or start your own
                 version from their code.
               </p>
               <div className="flex flex-wrap gap-2">
@@ -290,12 +290,12 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             {related.map((r) => (
               <li key={r.id}>
                 <Link href={firmwareHref(r)} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface no-underline transition-colors hover:border-accent">
-                  <span className="block aspect-[4/3] w-full overflow-hidden bg-[#0b0b0a]">
+                  <span className="block aspect-[4/3] w-full overflow-hidden bg-[#0b0b0a] [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
                     {r.image?.src ? (
                       // eslint-disable-next-line @next/next/no-img-element -- hotlinked from the project's repo
                       <img src={r.image.src} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-full w-full ${r.image.display ? "object-contain [image-rendering:pixelated]" : "object-cover"}`} />
                     ) : (
-                      <Thumb name={r.name} category={r.category} height={240} />
+                      <Thumb name={r.name} category={r.category} owner={r.github?.owner} form={device.form} height="100%" />
                     )}
                   </span>
                   <span className="flex flex-1 flex-col gap-1 p-5">

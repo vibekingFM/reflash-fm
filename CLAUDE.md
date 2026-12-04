@@ -1,4 +1,4 @@
-# reflash.fm – Arbeitsanweisungen für Claude
+# synthcoders (Repo reflash-fm) – Arbeitsanweisungen für Claude
 
 Diese Datei liest Claude Code bei jedem Start in diesem Repo. Sie ist das gemeinsame Gedächtnis
 über alle Rechner hinweg: Was hier steht, gilt auf jedem PC, auf dem das Repo geklont ist.

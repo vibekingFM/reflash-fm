@@ -8,7 +8,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { fetchReadme, repoRef } from "./images.mjs";
 
-const UA = { "User-Agent": "reflash-catalog-importer/0.1 (prototype)" };
+const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 export const LINK_KINDS = ["play", "manual", "cheatsheet", "editor", "video"];
 
@@ -82,7 +82,7 @@ export function readmeLinks(markdown, ref) {
 
 async function isPage(url) {
   try {
-    const res = await fetch(url, { headers: UA, redirect: "follow" });
+    const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(15000) });
     if (!res.ok) return false;
     const type = res.headers.get("content-type") || "";
     const body = type.includes("html") ? await res.text() : "";

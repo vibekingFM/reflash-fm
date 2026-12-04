@@ -54,6 +54,7 @@ export type Firmware = {
   kind: "firmware" | "tool";
   status: string;
   paid: boolean;
+  homepage?: string | null;
   github: GitHubFacts | null;
   image?: { src: string; alt: string; display?: boolean } | null;
   /** Raw captures of the device screen found in the repo (only for devices with a known display). */
@@ -72,8 +73,8 @@ type Catalog = {
 
 const catalog = data as Catalog;
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://reflash.fm";
-export const SITE_NAME = "reflash.fm";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://synthcoders.com";
+export const SITE_NAME = "synthcoders";
 export const CLAIM_A = "Your synth ships with one brain.";
 export const CATEGORIES = [
   "Synth",
@@ -205,6 +206,8 @@ export type FirmwareCard = Pick<
   stars: number | null;
   pushedAt: string | null;
   deviceLabel: string;
+  owner: string | null;
+  form?: Form;
   image: string | null;
   display: boolean;
   installable: boolean;
@@ -250,6 +253,8 @@ export function toCard(f: Firmware): FirmwareCard {
     stars: f.github?.stars ?? null,
     pushedAt: f.github?.pushedAt ?? null,
     deviceLabel: d ? deviceTitle(d.brand, d.device) : "",
+    owner: f.github?.owner ?? null,
+    form: d?.device.form,
     image: f.image?.src ?? null,
     display: Boolean(f.image?.display),
     installable: Boolean(f.install),

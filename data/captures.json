@@ -1,0 +1,56 @@
+{
+ "m-vave/fm-1/x0x": {
+  "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
+  "version": "v1.3.1",
+  "file": "screens/m-vave/fm-1/x0x.png",
+  "capturedAt": "2026-12-04T14:50:13.067Z"
+ },
+ "m-vave/fm-1/choppah": {
+  "sha256": "3cf26852f444832ae81d5231cee3c31c5579a4cd8227ffc8148e9c9e82dfd128",
+  "version": "v1.6",
+  "file": "screens/m-vave/fm-1/choppah.png",
+  "capturedAt": "2026-12-04T14:50:40.099Z"
+ },
+ "m-vave/fm-1/felucca": {
+  "sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
+  "version": "v1.8.4",
+  "file": "screens/m-vave/fm-1/felucca.png",
+  "capturedAt": "2026-12-04T15:44:57.350Z"
+ },
+ "m-vave/fm-1/maku": {
+  "sha256": "b55d471fd179008511dfea032530750f0692d5be8eab263970f5c3c2162b53ea",
+  "version": "maku-v1.0",
+  "file": "screens/m-vave/fm-1/maku.png",
+  "capturedAt": "2026-12-04T15:45:14.712Z"
+ },
+ "m-vave/fm-1/ghoulbox": {
+  "sha256": "306b95a341a49f90d17fb4b555d91c10fef8de04ef5d18a4ff8a7ab41c205886",
+  "version": "ghoulbox-v2.4.1",
+  "file": "screens/m-vave/fm-1/ghoulbox.png",
+  "capturedAt": "2026-12-04T15:45:32.087Z"
+ },
+ "m-vave/fm-1/saadet": {
+  "sha256": "593632e0699163fef3df6d498b65a1f869c7daa726f149f6c503d383e73f5052",
+  "version": "v1.1.0",
+  "file": "screens/m-vave/fm-1/saadet.png",
+  "capturedAt": "2026-12-04T15:45:49.400Z"
+ },
+ "m-vave/fm-1/big-beat-studio-telegram-101": {
+  "sha256": "e159f733921070f0539aefbcd716266503ca359c6ec8cb131b068f6764a5fa09",
+  "version": "build-857",
+  "file": "screens/m-vave/fm-1/big-beat-studio-telegram-101.png",
+  "capturedAt": "2026-12-04T15:46:06.885Z"
+ },
+ "m-vave/smk-37/maku37": {
+  "sha256": "568e10bfba8beb2cb1223f29586d2d2b370141dd770efe3ff28d75bae162a944",
+  "version": "v0.1",
+  "file": "screens/m-vave/smk-37/maku37.png",
+  "capturedAt": "2026-12-04T15:46:24.784Z"
+ },
+ "m-vave/smk-37/rainbow37": {
+  "sha256": "f38e0973ed79be1030a5fcda3aa6b950a456f0e11cd4c5a51b1602912ace7ff7",
+  "version": "v0.2",
+  "file": "screens/m-vave/smk-37/rainbow37.png",
+  "capturedAt": "2026-12-04T15:46:42.150Z"
+ }
+}
