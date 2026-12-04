@@ -117,6 +117,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Pakete per Link und startete deshalb immer mit 100 MHz (zu langsam für 14 Firmwares, z. B. Adrift, Carnac OS,
   MC-1). `scripts/emulator-clocks.mjs` holt die Werte täglich nach `src/data/emulator-clocks.json`,
   der Player hängt `mhz=` an.
+- **[Problem]** 2026-12-04 „GameDude: Failed to fetch“ auf der Vorschau-Adresse: Vercel-Vorschauen verlangen eine
+  Anmeldung, die der Emulator (fremde Seite) nicht hat. **[entschieden]** Der Player holt Pakete auf Vorschauen
+  immer von der Live-Seite; Fehlerantworten der Paket-Adresse sind für den Emulator lesbar, ein Wiederholversuch bei GitHub.
 
 ### Bewertungen und Anmeldung
 - **[entschieden]** Nutzer können pro Firmware Sterne vergeben, Ranking nach Sternen.

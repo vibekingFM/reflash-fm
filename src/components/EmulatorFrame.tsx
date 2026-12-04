@@ -6,7 +6,8 @@ const noSubscribe = () => () => {};
 
 /**
  * The emulator runs on its own site and fetches the package from our /api/package over https.
- * On a local http dev server that is not possible, so it then uses the deployed site's copy.
+ * A local http dev server cannot serve it, and Vercel's preview deployments sit behind a login the
+ * emulator's site cannot pass (the fetch ends in "Failed to fetch"): both use the live site's copy.
  */
 const FALLBACK_ORIGIN = process.env.NEXT_PUBLIC_PACKAGE_ORIGIN ?? "https://reflash-fm.vercel.app";
 
@@ -25,7 +26,7 @@ export function emulatorUrl(base: string, packagePath: string, name: string, ori
 export function EmulatorFrame({ base, packagePath, name, mhz }: { base: string; packagePath: string; name: string; mhz?: number }) {
   const origin = useSyncExternalStore(
     noSubscribe,
-    () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN),
+    () => (location.protocol === "https:" && !location.hostname.endsWith(".vercel.app") ? location.origin : FALLBACK_ORIGIN),
     () => null,
   );
 
