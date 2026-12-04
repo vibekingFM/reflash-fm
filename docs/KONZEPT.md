@@ -33,7 +33,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
-- **[vorgeschlagen]** Pro Gerät eine Layout-Datei mit den echten Proportionen und Positionen von
+- **[entschieden]** 2026-12-04 Pro Gerät eine Layout-Datei mit den echten Proportionen und Positionen von
   Display, Tasten, Reglern, Pads (nach Fotos und Handbuch-Grafiken vermessen). Daraus wird die
   Zeichnung erzeugt. Dieselben Daten dienen später dem Cheat-Sheet-Overlay im Emulator. Zuerst die
   meistgenutzten Geräte (FM-1, SMK-37, Digitakt, Move …), der Rest danach.
@@ -52,23 +52,24 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 
 ### Mein Gerät merken
 - **[entschieden]** Die zuletzt gewählten Synths merken, damit man direkt dort landet.
-- **[vorgeschlagen]** „Meine Geräte“ zum Ankreuzen (mehrere möglich), im Browser gespeichert;
-  Startseite zeigt dann zuerst Firmwares für diese Geräte. Mit Anmeldung auch geräteübergreifend.
+- **[entschieden]** 2026-12-04 „Meine Geräte“ zum Ankreuzen (mehrere möglich), im Browser gespeichert;
+  Startseite zeigt dann zuerst Firmwares für diese Geräte. Dazu eine neue Startseite.
 
 ### Cheat Sheet im Emulator
 - **[entschieden]** Keine KI-generierten Anleitungen. Stattdessen das vorhandene Cheat Sheet des
   Makers nutzen und im Emulator direkt an jeder Taste anzeigen, was sie tut (Hover/Tippen).
-- **[vorgeschlagen]** Tastenbelegung als Datei je Firmware (`controls`: Taste → Funktion), aus dem
+- **[entschieden]** 2026-12-04 Tastenbelegung als Datei je Firmware (`controls`: Taste → Funktion), aus dem
   Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`synthcoders.json`).
   Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
 
 ### Bewertungen und Anmeldung
 - **[entschieden]** Nutzer können pro Firmware Sterne vergeben, Ranking nach Sternen.
-- **[vorgeschlagen]** Anmeldung mit einem Klick über GitHub (passt zur Zielgruppe und zum
-  GitHub-Fokus), optional zusätzlich Google. Kein eigenes Passwort-Konto. Stöbern, Spielen und
-  Installieren immer ohne Anmeldung. Ranking mit gewichtetem Durchschnitt, damit eine einzelne
-  5-Sterne-Wertung nicht ganz oben landet. Dazu „läuft auf meinem Gerät“-Berichte.
-- **[vorgeschlagen]** Datenbank: Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
+- **[entschieden]** 2026-12-04 Sterne **ohne Anmeldung**. Ein Cookie merkt sich, dass dieser
+  Browser schon bewertet hat (eine Wertung pro Firmware und Browser, änderbar). Gegen Massen-Wertungen
+  zusätzlich eine Grenze pro Internetanschluss (nur als unumkehrbarer Hash gespeichert). Ranking mit
+  gewichtetem Durchschnitt, damit eine einzelne 5-Sterne-Wertung nicht ganz oben landet.
+- Verworfen: Anmeldung über GitHub/Google (vorerst).
+- **[entschieden]** 2026-12-04 Datenbank (für Sterne und Installationen): Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
   Cloudflare).
 
 ### GitHub als Fundament
@@ -76,11 +77,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Unterversionen („Varianten“) einer Firmware ermöglichen.
 - **[vorgeschlagen]** Forks einer Firmware auf GitHub automatisch als Varianten anzeigen (nur
   welche mit eigenen Änderungen), plus Button „Eigene Variante erstellen“ (Fork auf GitHub).
-- **[vorgeschlagen]** Installationen selbst zählen und öffentlich zeigen, Statistik und Badge für
+- **[entschieden]** 2026-12-04 Installationen selbst zählen und öffentlich zeigen, Statistik und Badge für
   Maker, weil unsere Paket-Zwischenstation den GitHub-Downloadzähler umgeht.
 
 ### Katalog-Import
-- **[vorgeschlagen]** Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
+- **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
   täglich per API: Topic `synthcoders-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
   Repos mit `.fwsc`-Releases, Suchbegriffe je Gerät. Neue Funde mit Qualitätsfilter, Updates
   automatisch.
@@ -100,6 +101,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 ### Hosting
 - **[vorgeschlagen]** Vorerst Vercel. Wechsel zu Cloudflare, sobald es kommerziell wird oder viel
   Traffic kommt (Vercel Hobby ist nur nicht-kommerziell erlaubt).
+
+## Reihenfolge (vom Inhaber am 2026-12-04 freigegeben)
+
+1. „Meine Geräte“ + neue Startseite
+2. „Alle Geräte“ nach Beliebtheit
+3. GitHub-Suche nach neuen Firmwares für alle Geräte
+4. KI-Prompts, Skills und Portier-Anleitungen zum Kopieren
+5. Tastenbelegung im Emulator aus dem Cheat Sheet des Makers
+6. Genaue Gerätezeichnungen (meistgenutzte Geräte zuerst)
+7. Sterne ohne Anmeldung und Installationen zählen mit Maker-Abzeichen (braucht die Datenbank;
+   die Neon-Datenbank legt der Inhaber in Vercel unter „Storage“ an)
 
 ## Stand der Umsetzung
 
@@ -130,3 +142,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - 2026-12-04: **[entschieden]** Links zu einer Firmware gehen zur Webseite, die der Maker bei GitHub hinterlegt hat (Feld „Website“ im Repo). Nur wenn es keine gibt, zu GitHub. Discord-Links und Links zurück zu GitHub zählen nicht als Webseite.
 - 2026-12-04: Umbenennung in synthcoders (Logo, Texte, Maker-Datei `synthcoders.json`, Topic
   `synthcoders-firmware`).
+- 2026-12-04: FM-1- und SMK-37-Firmwares aus awesome-fm-1 (CC0, Texte übernommen) und
+  aroum/fm1-custom-fw (ohne Lizenz, darum nur Name und GitHub-Adresse, Beschreibung aus dem Repo).
+  Spiele als eigene Kategorie. Branch `fm1-quellen`.
