@@ -53,6 +53,11 @@ export async function logIn(password: string) {
   return true;
 }
 
+/** Sets the harmless hint cookie again (for logins from before it existed). */
+export async function markHint() {
+  (await cookies()).set(HINT, "1", { secure: true, sameSite: "strict", path: "/", maxAge: 60 * 60 * 24 * 30 });
+}
+
 export async function logOut() {
   const jar = await cookies();
   jar.delete(COOKIE);

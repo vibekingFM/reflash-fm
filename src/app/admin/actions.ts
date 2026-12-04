@@ -1,6 +1,6 @@
 "use server";
 
-import { cleanCuration, isAdmin, logIn, logOut, passwordSet, readCuration, savingSet, writeCuration } from "@/lib/admin";
+import { cleanCuration, isAdmin, logIn, logOut, markHint, passwordSet, readCuration, savingSet, writeCuration } from "@/lib/admin";
 import { allFirmwares, toCard } from "@/lib/catalog";
 import type { Curation } from "@/lib/curation";
 
@@ -12,6 +12,7 @@ export type LoadResult =
 export async function load(): Promise<LoadResult> {
   if (!passwordSet()) return { state: "no-password" };
   if (!(await isAdmin())) return { state: "login" };
+  await markHint();
   const { curation, sha } = await readCuration();
   return { state: "ok", curation, sha, canSave: savingSet() };
 }
