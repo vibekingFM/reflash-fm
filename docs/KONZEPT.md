@@ -119,6 +119,18 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** 2026-12-04 Installationen selbst zählen und öffentlich zeigen, Statistik und Badge für
   Maker, weil unsere Paket-Zwischenstation den GitHub-Downloadzähler umgeht.
 
+### Redaktion (Features und Aufräumen)
+- **[Wunsch]** 2026-12-04 Der Inhaber will selbst gute Firmwares auswählen, die auf der Startseite
+  als Feature mit kurzem Text stehen, und zwar mehrere gleichzeitig. Außerdem schlechte Einträge
+  löschen können.
+- **[vorgeschlagen]** 2026-12-04 Kleine Admin-Seite `/admin` mit Passwort (setzt der Inhaber selbst
+  in Vercel). Dort: Firmware suchen, „Feature“ anklicken, Text schreiben, Reihenfolge und Enddatum;
+  „Ausblenden“ mit Grund, rückgängig machbar. Gespeichert wird in einer Datei
+  `src/data/curation.json` im Repo: Die Admin-Seite schreibt sie über GitHub, Vercel baut neu, nach
+  etwa 2 Minuten live. Keine Datenbank nötig, jede Änderung bleibt in der Historie. Ausgeblendete
+  Einträge holt der tägliche Import nicht zurück. Startseite: erstes Feature als große
+  Titelgeschichte, die nächsten 2 bis 3 als Reihe darunter. Noch nicht freigegeben.
+
 ### Katalog-Import
 - **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
   täglich per API: Topic `synthcoders-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
