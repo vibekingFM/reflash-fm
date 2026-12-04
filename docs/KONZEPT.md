@@ -98,6 +98,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Technik: Die alten Styles liegen in `@layer legacy` unter Tailwind, damit neue Seiten sie
   überschreiben können; Tailwind ohne Preflight, damit alte Seiten unverändert bleiben.
 
+- 2026-12-04: Korrektur des Inhabers: Große Screenshots gehören auf die Übersicht (Geräteseite),
+  nicht riesig auf die Detailseite. Detailbild jetzt auf 480 px (native Größe, scharf), Karten auf
+  der Geräteseite quadratisch mit vollem Display-Screenshot (~430 px).
+
 ## Arbeitsweise
 - **[entschieden]** Nach jedem Schritt committen und zu GitHub pushen; Gedächtnis liegt im Repo
   (`CLAUDE.md`, diese Datei), damit jeder Rechner denselben Stand hat.
