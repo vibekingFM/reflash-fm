@@ -74,7 +74,7 @@ export default function BuildPage() {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / Build
+        <Link href="/">synthcoders.com</Link> / Build
       </p>
       <section className="pt-4">
         <h1 className="m-0 max-w-[22ch] text-4xl leading-[1.1] font-semibold tracking-tight md:text-5xl">Build your own firmware</h1>

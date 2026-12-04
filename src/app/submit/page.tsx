@@ -4,7 +4,7 @@ import { SourceCredit } from "@/components/SourceCredit";
 
 export const metadata: Metadata = {
   title: "Submit your firmware",
-  description: "Get your custom synth firmware listed on synthcoders automatically: tag your GitHub repo and add a synthcoders.json file.",
+  description: "Get your custom synth firmware listed on synthcoders.com automatically: tag your GitHub repo and add a synthcoders.json file.",
   alternates: { canonical: "/submit" },
 };
 
@@ -29,11 +29,11 @@ export default function SubmitPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / Submit
+        <Link href="/">synthcoders.com</Link> / Submit
       </p>
       <h1>Get your firmware listed</h1>
       <p className="lead" style={{ color: "var(--text-2)" }}>
-        No form and no waiting for approval. synthcoders finds open source firmware on GitHub and updates itself.
+        No form and no waiting for approval. synthcoders.com finds open source firmware on GitHub and updates itself.
       </p>
 
       <h2>1. Tag your repository</h2>

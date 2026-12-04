@@ -251,7 +251,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 Made by {g.owner}
               </h2>
               <p className="mt-2 mb-4 text-fg-2">
-                {f.name} is {g.owner}&apos;s work. synthcoders only links to it. Star it on GitHub, report bugs there, or start your own
+                {f.name} is {g.owner}&apos;s work. synthcoders.com only links to it. Star it on GitHub, report bugs there, or start your own
                 version from their code.
               </p>
               <div className="flex flex-wrap gap-2">

@@ -20,6 +20,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - Domain noch nicht gekauft (Stand 2026-12-04, laut DNS frei). Der Inhaber kauft sie selbst,
   danach in Vercel verbinden und `NEXT_PUBLIC_SITE_URL` prüfen. Empfehlung: `.org` und `.club`
   mitsichern; `synthcoder.com` (Einzahl) gehört jemand anderem.
+- **[entschieden]** 2026-12-04: Sichtbarer Name ist jetzt **synthcoders.com** (Logo mit grauem „.com“, Seitentitel,
+  Brotkrumen, Texte). Nur der Name: Die Adresse bleibt reflash-fm.vercel.app, bis die Domain gekauft und verbunden ist.
 - GitHub-Repo und Vercel-Projekt heißen weiter `reflash-fm` (nur intern, nicht sichtbar).
 - Weitere Namensideen, falls sich das ändert: synthtinker(s).com, makers.audio, firmwareguild.com,
   newtricks.audio, firmwerk.audio.

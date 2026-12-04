@@ -5,7 +5,7 @@ import { generatedAt } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "About, safety and takedown",
-  description: "How synthcoders works, how to flash custom firmware safely, and how to report a listing.",
+  description: "How synthcoders.com works, how to flash custom firmware safely, and how to report a listing.",
   alternates: { canonical: "/about" },
 };
 
@@ -13,11 +13,11 @@ export default function AboutPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / About
+        <Link href="/">synthcoders.com</Link> / About
       </p>
-      <h1>About synthcoders</h1>
+      <h1>About synthcoders.com</h1>
       <p>
-        synthcoders is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
+        synthcoders.com is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
         and other music gear. It links to each project and does not host firmware files: packages for the browser
         installer are passed through from the project&apos;s own GitHub release or repository.
       </p>
@@ -36,7 +36,7 @@ export default function AboutPage() {
 
       <h2 id="installer">The browser installer (M-VAVE FM-1 and SMK-37)</h2>
       <p>
-        For the FM-1 and the SMK-37 Pro / Elite, synthcoders installs firmware straight from Chrome or Edge, using the
+        For the FM-1 and the SMK-37 Pro / Elite, synthcoders.com installs firmware straight from Chrome or Edge, using the
         devices&apos; own update over USB MIDI (Web MIDI with SysEx). What it checks:
       </p>
       <ul>

@@ -30,7 +30,7 @@ export default async function BrandPage({ params }: { params: Params }) {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / <Link href="/devices">Devices</Link> / {brand.name}
+        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Devices</Link> / {brand.name}
       </p>
       <section className="pt-4">
         <h1 className="m-0 text-4xl font-semibold tracking-tight">{brand.name} custom firmware</h1>

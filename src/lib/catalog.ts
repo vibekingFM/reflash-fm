@@ -77,7 +77,7 @@ type Catalog = {
 const catalog = data as Catalog;
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://synthcoders.com";
-export const SITE_NAME = "synthcoders";
+export const SITE_NAME = "synthcoders.com";
 export const CLAIM_A = "Your synth ships with one brain.";
 export const CATEGORIES = [
   "Synth",

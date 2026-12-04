@@ -32,7 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
-              synth<span className="text-accent">coders</span>
+              synth<span className="text-accent">coders</span><span className="text-fg-3">.com</span>
             </Link>
             <nav aria-label="Main">
               <Link href="/devices">Devices</Link>
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <footer className="site-footer">
           <div className="wrap">
             <p>
-              Catalog data starts from <SourceCredit /> and GitHub. synthcoders links to firmware; it does not host it. Custom firmware can void
+              Catalog data starts from <SourceCredit /> and GitHub. synthcoders.com links to firmware; it does not host it. Custom firmware can void
               your warranty or brick your device. Back up first.
             </p>
             <p>

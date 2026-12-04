@@ -22,7 +22,7 @@ export default function DevicesPage() {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / Devices
+        <Link href="/">synthcoders.com</Link> / Devices
       </p>
       <section className="pt-4">
         <h1 className="m-0 text-4xl font-semibold tracking-tight">All devices</h1>

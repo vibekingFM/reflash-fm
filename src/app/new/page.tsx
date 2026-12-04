@@ -13,7 +13,7 @@ export default function NewPage() {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">synthcoders</Link> / New
+        <Link href="/">synthcoders.com</Link> / New
       </p>
       <section className="hero" style={{ paddingTop: 16 }}>
         <h1>Recently updated</h1>
