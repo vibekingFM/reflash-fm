@@ -126,5 +126,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   SMK-37 (`scripts/capture-screens.mjs`, läuft in der täglichen Action, nur bei neuer Version),
   sonst ein eigenes Titelbild (Name, Gerät, Maker) statt Platzhalter-Optik. Maker-eigene
   Screenshots haben immer Vorrang vor unseren Aufnahmen.
+- 2026-12-04: Screenshots und Umbenennung vom Inhaber freigegeben und live geschaltet.
 - 2026-12-04: Umbenennung in synthcoders (Logo, Texte, Maker-Datei `synthcoders.json`, Topic
   `synthcoders-firmware`).
