@@ -12,5 +12,11 @@
       "until": "2026-12-18"
     }
   ],
-  "hidden": []
+  "hidden": [
+    {
+      "id": "elektron/machinedrum/dbx-k2",
+      "reason": "",
+      "at": "2026-12-04"
+    }
+  ]
 }
