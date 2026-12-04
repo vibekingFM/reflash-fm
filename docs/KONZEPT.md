@@ -18,15 +18,25 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Am PC volle Bildschirmbreite nutzen.
 - **[entschieden]** Firmware-Screenshots groß, mindestens so groß wie auf thefirmwarehub.com.
 - **[entschieden]** Echte Icon-Bibliothek statt selbst gezeichneter SVG-Icons.
-- **[entschieden]** Geräte-Darstellung soll wie das echte Gerät aussehen (heute: Strichzeichnungen).
+- **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
+  echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
+  (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
+- **[vorgeschlagen]** Pro Gerät eine Layout-Datei mit den echten Proportionen und Positionen von
+  Display, Tasten, Reglern, Pads (nach Fotos und Handbuch-Grafiken vermessen). Daraus wird die
+  Zeichnung erzeugt. Dieselben Daten dienen später dem Cheat-Sheet-Overlay im Emulator. Zuerst die
+  meistgenutzten Geräte (FM-1, SMK-37, Digitakt, Move …), der Rest danach.
 - **[entschieden]** „All devices“ sortiert nach Beliebtheit (Anzahl Firmwares und Nutzer), die
   wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
   als Vorher/Nachher, dann der Rest.
-- **[offen]** Welche „UI SDK“ von Vercel ist gemeint? (Nicht Geist.) Kandidaten: „AI Elements“
-  (shadcn-basierte Komponenten von Vercel), „AI SDK UI“, v0.
-- **[offen]** Geräte realistisch: Herstellerfotos sind urheberrechtlich geschützt. Wege: Pressefotos
-  mit Erlaubnis der Hersteller, eigene Fotos, oder hochwertige eigene Renderings.
+- **[entschieden]** Vercels UI SDK nutzen: https://github.com/vercel-labs/ui (`@ui-sdk/react`,
+  Apache-2.0, Beta). Das ist eine Verhaltens-Bibliothek ohne eigene Optik: Tastatur, Fokus,
+  Popups, Auswahl, Drag and Drop, Barrierefreiheit. Passender Agent-Skill:
+  `npx skills@latest add vercel-labs/ui --skill ui-sdk`.
+- **[vorgeschlagen]** Aufteilung: UI SDK für das Verhalten (Suche, Menüs, Dialoge, Filter,
+  Tasten-Overlay im Emulator), Tailwind für die Optik, shadcn/ui nur als Vorlage für das Aussehen.
+  Grund: shadcn bringt sein eigenes Verhalten (Radix) mit, zwei Verhaltens-Bibliotheken nebeneinander
+  wären doppelt. Risiko: UI SDK ist noch Beta.
 
 ### Mein Gerät merken
 - **[entschieden]** Die zuletzt gewählten Synths merken, damit man direkt dort landet.
