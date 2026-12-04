@@ -18,7 +18,7 @@ export type DeviceOption = {
 };
 
 /** The start page's claim: what this site is about, in one breath. */
-const CLAIM = ["Same hardware.", "New instrument."];
+const CLAIM = ["The biggest firmware inventory", "for your music gear."];
 
 const DAY = 86_400_000;
 const deviceOf = (c: FirmwareCard) => c.id.split("/").slice(0, 2).join("/");
