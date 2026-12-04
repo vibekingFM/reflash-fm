@@ -30,6 +30,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Am PC volle Bildschirmbreite nutzen.
 - **[entschieden]** Firmware-Screenshots groß, mindestens so groß wie auf thefirmwarehub.com.
 - **[entschieden]** Echte Icon-Bibliothek statt selbst gezeichneter SVG-Icons.
+- **[vorgeschlagen]** 2026-12-04 Neue Präsentation als Kombination aus „Finder“ (Was willst du
+  machen?), „Magazin“ als Startseite (Firmware der Woche, Updates, Maker des Monats) und Hörproben
+  (zurückgestellt, siehe unten). Entwürfe liegen nur lokal in `reflash-fm-screens/vorschlaege`
+  (2, 5, 6, 7). Umsetzung noch nicht freigegeben.
+- **[entschieden]** 2026-12-04 Farbkonzept für diesen Stil: **A · Nacht**. Fast schwarzer
+  Hintergrund `#0f0f0e`, Text `#f2f1ec`, gedämpfter Text `#a8a79f`, Linien `#2b2b28`, Karten
+  `#1a1a18`, eine Akzentfarbe Neon-Grün `#c8f03c` (Text darauf fast schwarz). Grund: Die bunten
+  Firmware-Bildschirme leuchten darauf am stärksten. Verworfen: Kobalt/Gelb, Riso/Pink,
+  FM-1-Grau/Orange und das bisherige Rot auf Weiß.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
