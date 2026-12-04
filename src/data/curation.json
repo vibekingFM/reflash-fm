@@ -18,6 +18,14 @@
         "Joakim Eriksson's one-install firmware: synths are modules in flash slots that you pick from the HOME screen and deploy over USB MIDI, with a browser console for log and crash records. [Page](https://joakimeriksson.github.io/fm1-dock/). Based on Dinghy. GPL-3.0."
       ],
       "until": "2026-12-18"
+    },
+    {
+      "id": "m-vave/fm-1/fmini-1",
+      "kicker": "M-VAVE FM-1",
+      "article": [
+        "Minimoog Model D emulation by Guilherme Ruppert with effects, arpeggiator and sequencer. Partly based on Felucca. [Web installer](https://ruppert.github.io/fmini-1/). GPL-3.0."
+      ],
+      "until": "2026-12-18"
     }
   ],
   "hidden": []
