@@ -161,3 +161,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Pakete in großen Repos (GitHub-Dateibaum statt jsDelivr): 270 von 347 statt 238. Rest: nur
   Quellcode ohne fertige Datei (63), nicht auf GitHub (6), Paket nur im Zip (2), Paketformat
   unbekannt (9, v. a. SMK-37-Eigenbauten).
+- 2026-12-04: **[entschieden]** Beim FM-1 und SMK-37 werden nur Firmwares gezeigt, die sich direkt
+  im Browser installieren lassen (fertige Datei vorhanden). Reine Quellcode-Projekte sind
+  ausgeblendet (83). Werkzeuge bleiben sichtbar. Andere Geräte sind davon nicht betroffen, weil es
+  dort keine Browser-Installation gibt.

@@ -11,7 +11,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { findImages } from "./images.mjs";
-import { findPackages } from "./packages.mjs";
+import { INSTALL_MODELS, findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
 import { applyCaptures } from "./captures.mjs";
 import { discover } from "./discover.mjs";
@@ -287,10 +287,26 @@ async function main() {
   await findImages(catalog.firmwares, IMG_CACHE);
   await findPackages(catalog.firmwares, PKG_CACHE);
   await applyCaptures(catalog.firmwares);
+
+  // On devices that install from the browser, only firmwares with a ready package are listed
+  // (owner's decision): a project that is only source code can't be tried or installed here.
+  const hidden = catalog.firmwares.filter((f) => f.kind === "firmware" && INSTALL_MODELS[`${f.brand}/${f.device}`] && !f.install);
+  if (hidden.length) {
+    const drop = new Set(hidden.map((f) => f.id));
+    catalog.firmwares = catalog.firmwares.filter((f) => !drop.has(f.id));
+    for (const b of catalog.brands)
+      for (const d of b.devices)
+        for (const f of hidden)
+          if (f.brand === b.slug && f.device === d.slug) {
+            d.count--;
+            d.firmwareCount--;
+          }
+    console.log(`Hidden: ${hidden.length} firmwares without an installable package`);
+  }
   await mkdir(path.dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(catalog, null, 1));
   const devCount = catalog.brands.reduce((n, b) => n + b.devices.length, 0);
-  console.log(`Wrote ${firmwares.length} entries, ${catalog.brands.length} brands, ${devCount} devices -> ${path.relative(ROOT, OUT)}`);
+  console.log(`Wrote ${catalog.firmwares.length} entries, ${catalog.brands.length} brands, ${devCount} devices -> ${path.relative(ROOT, OUT)}`);
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

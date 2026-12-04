@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:54:14.382Z",
+ "generatedAt": "2026-12-04T18:37:46.491Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -343,15 +343,15 @@
      "slug": "fm-1",
      "name": "FM-1",
      "form": "keys",
-     "count": 421,
-     "firmwareCount": 330
+     "count": 347,
+     "firmwareCount": 256
     },
     {
      "slug": "smk-37",
      "name": "SMK-37",
      "form": "keys",
-     "count": 27,
-     "firmwareCount": 23
+     "count": 18,
+     "firmwareCount": 14
     },
     {
      "slug": "pocket-amp",
@@ -6030,36 +6030,6 @@
    "github": null
   },
   {
-   "id": "m-vave/fm-1/fm1-open",
-   "slug": "fm1-open",
-   "name": "FM1 Open",
-   "url": "https://github.com/m-vave/fm1_open",
-   "external": false,
-   "description": "Official open source firmware and SDK: eight tracks and six sound engines. The sound engine ships as a binary.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "m-vave",
-    "repo": "fm1_open",
-    "stars": 431,
-    "license": null,
-    "pushedAt": "2026-10-21T03:14:01Z",
-    "archived": false,
-    "release": {
-     "tag": "V14",
-     "date": "2026-10-19T10:49:51Z"
-    }
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/fm1-workbench",
    "slug": "fm1-workbench",
    "name": "FM1 Workbench",
@@ -6123,50 +6093,6 @@
     "sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
     "product": "FM-1_918"
    }
-  },
-  {
-   "id": "m-vave/fm-1/jiant-fm",
-   "slug": "jiant-fm",
-   "name": "JIANT FM",
-   "url": "https://github.com/juanjiant-bit/JIANT",
-   "external": false,
-   "description": "Felucca fork for live play and whole songs, with a browser emulator and installer.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "juanjiant-bit",
-    "repo": "JIANT",
-    "stars": 295,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T12:45:58Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://juanjiant-bit.github.io/JIANT/emu/",
-    "editor": "https://juanjiant-bit.github.io/JIANT/webapp/editor/",
-    "manual": "https://juanjiant-bit.github.io/JIANT/docs/guide/whats-new-v10.8.21.html",
-    "cheatsheet": "https://github.com/juanjiant-bit/JIANT/blob/HEAD/docs/cheatsheet-controls.png"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png",
-    "alt": "JIANT FM on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png",
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_being.png",
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_macros.png",
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home_routes.png",
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/home.png",
-    "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/live_mano_keys.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/sloop",
@@ -6266,70 +6192,6 @@
     "sha256": "a272334fd67c16a825f30bb68684ed4dce95dcf571b9607d0530736b1561d23e",
     "product": "FM-1_92200203"
    }
-  },
-  {
-   "id": "m-vave/fm-1/big-beat-studio-bb-bob",
-   "slug": "big-beat-studio-bb-bob",
-   "name": "Big Beat Studio BB-BOB",
-   "url": "https://thebigbeat.app/bb-bob/about/",
-   "external": true,
-   "description": "Replacement FM-1 firmware with a Western swing tune generator and live controls for steel solos, fills and section changes.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": null
-  },
-  {
-   "id": "m-vave/fm-1/compas",
-   "slug": "compas",
-   "name": "Compás",
-   "url": "https://thebigbeat.app/compas/",
-   "external": true,
-   "description": "FM-1 rhythm section for cumbia, salsa, merengue and bolero, with live section cues and TR-727 percussion.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Drums",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": null
-  },
-  {
-   "id": "m-vave/fm-1/baud-girl-fm-1-plusva",
-   "slug": "baud-girl-fm-1-plusva",
-   "name": "Baud Girl FM-1+VA",
-   "url": "https://baudgirl.com/work/FM-1+VA",
-   "external": true,
-   "description": "Virtual analog engine with four knobs on every screen.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": null
-  },
-  {
-   "id": "m-vave/fm-1/groove-os",
-   "slug": "groove-os",
-   "name": "Groove OS",
-   "url": "https://www.groove-os.com/",
-   "external": true,
-   "description": "Eight-track groovebox with effects on every track. Paid.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": true,
-   "homepage": null,
-   "github": null
   },
   {
    "id": "m-vave/fm-1/x0x",
@@ -7584,22 +7446,6 @@
    "github": null
   },
   {
-   "id": "m-vave/smk-37/baud-girl-smk-37-plusva",
-   "slug": "baud-girl-smk-37-plusva",
-   "name": "Baud Girl SMK-37+VA",
-   "url": "https://baudgirl.com/work/SMK-37+VA",
-   "external": true,
-   "description": "Virtual analog engine for the SMK-37 Pro, Elite and clones.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": null
-  },
-  {
    "id": "m-vave/smk-37/makkuro37",
    "slug": "makkuro37",
    "name": "Makkuro37",
@@ -8207,132 +8053,6 @@
     "sha256": "73e4ad86d141d10102e665ea95776ddbd4a1c66e661fa5be31fa05b2fa7820e9",
     "product": "MKE-P37_900"
    }
-  },
-  {
-   "id": "m-vave/smk-37/mewcoder",
-   "slug": "mewcoder",
-   "name": "Mewcoder",
-   "url": "https://github.com/MiloMeowzers/mewcoder-smk37/tree/mewcoder",
-   "external": false,
-   "description": "SLOOP with a 20-channel vocoder after the Sennheiser VSM201, two routed USB audio inputs and a per-track beat repeat, released for the Elite.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
-   "github": {
-    "owner": "MiloMeowzers",
-    "repo": "mewcoder-smk37",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
-    "archived": false,
-    "release": {
-     "tag": "mewcoder-v0.2.1",
-     "date": "2026-11-24T01:51:59Z"
-    }
-   },
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-grid.png",
-    "alt": "Mewcoder on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/layer-steps.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/smk-37/mewcoder-plus-harmoniser",
-   "slug": "mewcoder-plus-harmoniser",
-   "name": "Mewcoder + Harmoniser",
-   "url": "https://github.com/MiloMeowzers/mewcoder-smk37/tree/harmoniser",
-   "external": false,
-   "description": "Mewcoder with a three-voice harmoniser after the Eventide H949 and a harmony lane on each track, each on its own USB stem.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
-   "github": {
-    "owner": "MiloMeowzers",
-    "repo": "mewcoder-smk37",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
-    "archived": false,
-    "release": {
-     "tag": "mewcoder-v0.2.1",
-     "date": "2026-11-24T01:51:59Z"
-    }
-   },
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/harmoniser/GUIDE.md#midi-learn-26"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-grid.png",
-    "alt": "Mewcoder + Harmoniser on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/layer-steps.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/smk-37/sloop-smk-37",
-   "slug": "sloop-smk-37",
-   "name": "SLOOP SMK-37",
-   "url": "https://github.com/MiloMeowzers/mewcoder-smk37",
-   "external": false,
-   "description": "SLOOP with six USB audio stems to the DAW and punch-in effects on every stem.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Effects",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
-   "github": {
-    "owner": "MiloMeowzers",
-    "repo": "mewcoder-smk37",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
-    "archived": false,
-    "release": {
-     "tag": "mewcoder-v0.2.1",
-     "date": "2026-11-24T01:51:59Z"
-    }
-   },
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/mewcoder-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-grid.png",
-    "alt": "SLOOP SMK-37 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/layer-steps.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/smk-37/big-beat-studio-bb-37-telegram-101",
@@ -12292,33 +12012,6 @@
    ]
   },
   {
-   "id": "m-vave/fm-1/fm1-polyseq",
-   "slug": "fm1-polyseq",
-   "name": "fm1-polyseq",
-   "url": "https://github.com/NOVALENTI/fm1-polyseq",
-   "external": false,
-   "description": "Polyphonic 16-step sequencer and hardware abstraction layer in strict C99, written from scratch for the pi32v2 CPU.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "NOVALENTI",
-    "repo": "fm1-polyseq",
-    "stars": 3,
-    "license": null,
-    "pushedAt": "2026-10-29T21:01:10Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/optimist",
    "slug": "optimist",
    "name": "Optimist",
@@ -12608,74 +12301,6 @@
     "sha256": "ccfcf945c129742af097a56e111fa6b49090f9753e0cd0b4c9e81f2e26e2fb77",
     "product": "FM-1_45001001"
    }
-  },
-  {
-   "id": "m-vave/fm-1/velo",
-   "slug": "velo",
-   "name": "Velo",
-   "url": "https://github.com/charlesvestal/fm1-velocity",
-   "external": false,
-   "description": "Experiment firmware by Charles Vestal that reads velocity (and aftertouch in drive mode) from the FM-1's rubber-dome keys through the chip's ADC, with no hardware changes. Work in progress, parked for now. Built on Felucca's platform. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "charlesvestal",
-    "repo": "fm1-velocity",
-    "stars": 8,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-07T13:05:50Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/fm1-rocket-os",
-   "slug": "fm1-rocket-os",
-   "name": "fm1-rocket-os",
-   "url": "https://github.com/cmlarsen/fm1-rocket-os",
-   "external": false,
-   "description": "Clip-launching performance firmware by cmlarsen, forked from X0X. Work in progress. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "cmlarsen",
-    "repo": "fm1-rocket-os",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-12T11:48:35Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png",
-    "alt": "fm1-rocket-os on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png",
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/new/1.0-home.png",
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-assign.png",
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-clear-take.png",
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-fx.png",
-    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-play.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/mc-1",
@@ -13023,172 +12648,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/hyp-1",
-   "slug": "hyp-1",
-   "name": "HYP-1",
-   "url": "https://github.com/RustyPawz/fm1-HYP1",
-   "external": false,
-   "description": "Generative hypnotic techno and acid machine from RedtailWorks that plays from power-on: pad, drone, generative 303 line and grain over drums you sequence. [Installer](https://rustypawz.github.io/fm1-HYP1/install/), [browser emulator](https://rustypawz.github.io/fm1-HYP1/emu/) and [manual](https://rustypawz.github.io/fm1-HYP1/manual/). AMB-1 fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://charlesvestal.github.io/fm1-amb/",
-   "github": {
-    "owner": "RustyPawz",
-    "repo": "fm1-HYP1",
-    "stars": 35,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-17T20:23:43Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=0UvGnZE2_VI",
-    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/HEAD/docs/HYP-1_Manual.pdf",
-    "play": "https://rustypawz.github.io/fm1-HYP1/emu/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png",
-    "alt": "HYP-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-t-home.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/docs/img/hyp-screen-home.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/lof1/docs/img/lof-screen-playing.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-device.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-follow.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/lof-1",
-   "slug": "lof-1",
-   "name": "LOF-1",
-   "url": "https://github.com/RustyPawz/fm1-HYP1/tree/main/lof1",
-   "external": false,
-   "description": "Lofi groovebox from RedtailWorks: you play the lead and a tired jazz band follows the chords your notes imply, with comp, bass, drums, an answering voice and vinyl, tape and radio dust. [Installer](https://rustypawz.github.io/fm1-HYP1/lof/install/), [browser emulator](https://rustypawz.github.io/fm1-HYP1/lof/emu/) and [manual](https://rustypawz.github.io/fm1-HYP1/lof/manual/). Experimental: not yet tested on a real FM-1. AMB-1 fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://charlesvestal.github.io/fm1-amb/",
-   "github": {
-    "owner": "RustyPawz",
-    "repo": "fm1-HYP1",
-    "stars": 35,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-17T20:23:43Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/lof1/docs/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png",
-    "alt": "LOF-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-answer.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-bass.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-chords.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-comp.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-compstyle.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/eco-1",
-   "slug": "eco-1",
-   "name": "ECO-1",
-   "url": "https://github.com/RustyPawz/fm1-HYP1/tree/main/eco1",
-   "external": false,
-   "description": "Generative plant from RedtailWorks: three leaves fire notes as light and water charge them over a stem drone, while a day and night cycle, rain and wind play the plant. Eight plants each in their own scene, MIDI clock in and per-voice MIDI out. [Installer](https://rustypawz.github.io/fm1-HYP1/eco/install/), [browser emulator](https://rustypawz.github.io/fm1-HYP1/eco/emu/) and [manual](https://rustypawz.github.io/fm1-HYP1/eco/manual/). Experimental: not yet tested on a real FM-1. AMB-1 fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://charlesvestal.github.io/fm1-amb/",
-   "github": {
-    "owner": "RustyPawz",
-    "repo": "fm1-HYP1",
-    "stars": 35,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-17T20:23:43Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/eco1/docs/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png",
-    "alt": "ECO-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-help.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-low.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-mid.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-midiout.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-night.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/grav-1",
-   "slug": "grav-1",
-   "name": "GRAV-1",
-   "url": "https://github.com/RustyPawz/fm1-HYP1/tree/main/grav1",
-   "external": false,
-   "description": "Dark, spacey generative ambient from RedtailWorks: a star roars in coloured noise while up to six planets play phrases round their orbits, with their years set by a drum sequencer and comets and asteroids drifting through. MIDI clock in and per-voice MIDI out. [Installer](https://rustypawz.github.io/fm1-HYP1/grav/install/), [browser emulator](https://rustypawz.github.io/fm1-HYP1/grav/emu/) and [manual](https://rustypawz.github.io/fm1-HYP1/grav/manual/). Experimental: not yet tested on a real FM-1. AMB-1 fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Drums",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://charlesvestal.github.io/fm1-amb/",
-   "github": {
-    "owner": "RustyPawz",
-    "repo": "fm1-HYP1",
-    "stars": 35,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-17T20:23:43Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/grav1/docs/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png",
-    "alt": "GRAV-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-drift.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-eclipse.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-full.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-gravity.png",
-    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-help.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/beetle",
    "slug": "beetle",
    "name": "BEETLE",
@@ -13426,42 +12885,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/tripdeck",
-   "slug": "tripdeck",
-   "name": "TripDeck",
-   "url": "https://github.com/anonymousacademe/FM-1-TripDeck",
-   "external": false,
-   "description": "Psychedelic synth where every screen is an animated picture and the four knobs change sound and picture together. Sitar and tamboura, pads, organ with Leslie, FM bells, shimmer reverb, vowel filter and spiral echo. Version 0.2, tested on the device. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "anonymousacademe",
-    "repo": "FM-1-TripDeck",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-19T14:02:22Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/anonymousacademe/FM-1-TripDeck/blob/HEAD/docs/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png",
-    "alt": "TripDeck on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/therefmb1rth",
    "slug": "therefmb1rth",
    "name": "TheReFmB1rth",
@@ -13653,39 +13076,6 @@
     "sha256": "0bbd1de66c658e1fc173b2517727ef7fb23947a9405c106380d9a7be0d06e771",
     "product": "FM-1_964"
    }
-  },
-  {
-   "id": "m-vave/fm-1/glitchbox",
-   "slug": "glitchbox",
-   "name": "Glitchbox",
-   "url": "https://github.com/erikdevos/glitchbox",
-   "external": false,
-   "description": "Broken, dirty performance firmware with a glitch engine, crushed drums and live stutter and crush effects, aimed at Nine Inch Nails-style sounds. Experimental: not yet tested on a real FM-1. [Try it in the browser](https://erikdevos.github.io/glitchbox/). Felucca fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Effects",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "erikdevos",
-    "repo": "glitchbox",
-    "stars": 3,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-16T14:27:25Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://erikdevos.github.io/glitchbox/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/erikdevos/glitchbox/main/docs/controls.jpg",
-    "alt": ""
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/niagara-drift",
@@ -13891,33 +13281,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/patricktronics",
-   "slug": "patricktronics",
-   "name": "Patricktronics",
-   "url": "https://github.com/gaumondp/patricktronics",
-   "external": false,
-   "description": "Generative sound-bed firmware for Frippertronics-style ambient loops: a locked palette of up to five notes and one FM patch whose arrangement keeps mutating. Felucca fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "gaumondp",
-    "repo": "patricktronics",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-11T16:55:10Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/obervave",
    "slug": "obervave",
    "name": "OberVave",
@@ -14052,47 +13415,6 @@
     "sha256": "9aa2802a0ac07f412e36c079c8034820b7405e3477468d0b3cfc7fd3f93e0da8",
     "product": "FM-1_900"
    }
-  },
-  {
-   "id": "m-vave/fm-1/reggae-os",
-   "slug": "reggae-os",
-   "name": "REGGAE-OS",
-   "url": "https://github.com/KemstheSage/reggae-os",
-   "external": false,
-   "description": "Early reggae instrument firmware with 13 playable presets (organ, bass, melodica, electric piano, brass stabs, dub siren, drum kit) and four-knob editing. [Browser emulator](https://kemsthesage.github.io/reggae-os/). Built on Felucca 1.6.1. Hardware untested. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "KemstheSage",
-    "repo": "reggae-os",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-09T21:54:36Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://kemsthesage.github.io/reggae-os/guide/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/auto-voicing.png",
-    "alt": "REGGAE-OS on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/auto-voicing.png",
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/calibration.png",
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/confirm.png",
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/count-in.png",
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/credits.png",
-    "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/drum-grid.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/fomajam",
@@ -14231,60 +13553,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/fm1-t1",
-   "slug": "fm1-t1",
-   "name": "fm1-t1",
-   "url": "https://github.com/tensor-programming/fm1-t1",
-   "external": false,
-   "description": "Work in progress firmware aiming at Torso T1 functionality. Has a guide, build script and web folder. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "tensor-programming",
-    "repo": "fm1-t1",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-14T09:02:19Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/driftseq",
-   "slug": "driftseq",
-   "name": "DriftSeq",
-   "url": "https://github.com/johnskiller/driftseq",
-   "external": false,
-   "description": "Early 16-track polymetric MIDI sequencer with per-track loop lengths, Euclidean and per-step probability generators, and a built-in GM monitor. So far a spec, host-tested C engine and browser emulator, not yet flashable.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "johnskiller",
-    "repo": "driftseq",
-    "stars": 1,
-    "license": null,
-    "pushedAt": "2026-10-26T07:12:18Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/crepuscular-homunculus",
    "slug": "crepuscular-homunculus",
    "name": "Crepuscular Homunculus",
@@ -14373,58 +13641,6 @@
     "sha256": "a6cbb4fbd80baa38eb99400bb4bef5ddd5d4167024a8342189a07bc6b8861bed",
     "product": "FM-1_900"
    }
-  },
-  {
-   "id": "m-vave/fm-1/barge",
-   "slug": "barge",
-   "name": "Barge",
-   "url": "https://github.com/tradiuz/fm1-barge",
-   "external": false,
-   "description": "Customizable firmware platform derived from Dinghy, with USB rescue, USB-MIDI, USB audio and statically linked instrument modules (reduced ANALOG, PHASE, LOFI, NOISE and WAVE engines, CLIPPER insert). Early, Barge-specific changes still in progress. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "tradiuz",
-    "repo": "fm1-barge",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-14T13:21:37Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "editor": "https://github.com/tradiuz/fm1-barge/blob/HEAD/web/editor.html"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/tradiuz/fm1-barge/main/docs/screen.png",
-    "alt": "Barge on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/tradiuz/fm1-barge/main/docs/screen.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/redacted",
-   "slug": "redacted",
-   "name": "REDACTED",
-   "url": "https://fm1-redacted-installer.xrhetor.chatgpt.site/",
-   "external": true,
-   "description": "Experimental four-track lo-fi groovebox by DJ Redacted, built on Felucca: ALGORITHM picks the track and four knobs set its fracture, static, chance and mutate. The installer offers 0.1 as a known-working rollback while 0.2 awaits hardware testing. Source comes as a [project download](https://fm1-redacted-installer.xrhetor.chatgpt.site/FM1-REDACTED-0.2.1-project.zip), not on GitHub.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": null
   },
   {
    "id": "m-vave/fm-1/zen-1",
@@ -14672,45 +13888,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/morpheus",
-   "slug": "morpheus",
-   "name": "MORPHEUS",
-   "url": "https://github.com/benbadio/morpheus-fm1",
-   "external": false,
-   "description": "Eight-track ReBirth-style groovebox (808, 909, two 303s, breaks, FM lead, sub synth, MIDI) with a Reason Matrix-style pattern sequencer. [Browser emulator](https://benbadio.github.io/morpheus-fm1/) and [web installer](https://benbadio.github.io/morpheus-fm1/install.html). X0X DSP on Dinghy. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "benbadio",
-    "repo": "morpheus-fm1",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-19T17:03:50Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://benbadio.github.io/morpheus-fm1/",
-    "manual": "https://benbadio.github.io/morpheus-fm1/manual.html"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png",
-    "alt": "MORPHEUS on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png",
-    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/assets/screen_preview.png",
-    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/web/assets/screen_preview.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/caravel",
    "slug": "caravel",
    "name": "Caravel",
@@ -14867,33 +14044,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/unibox",
-   "slug": "unibox",
-   "name": "UNIBOX",
-   "url": "https://github.com/chinotto1/unibox",
-   "external": false,
-   "description": "Groovebox starting from FOMAJAM: nine tracks of modelled and ROM-recorded drum machines, an SH-101-style synth, a TB-303, a Juno-106-style synth, a wavetable synth, a USB sampler, 16 patterns and free recording. Source only, no release. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "chinotto1",
-    "repo": "unibox",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-17T03:01:27Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/fm1-keyboard-academy",
    "slug": "fm1-keyboard-academy",
    "name": "FM1 Keyboard Academy",
@@ -15046,41 +14196,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/md-one",
-   "slug": "md-one",
-   "name": "MD-One",
-   "url": "https://github.com/d0pe1/md-one",
-   "external": false,
-   "description": "Mutable-derived drone machine: four Braids oscillators, tuned combs and a modulation system, playing into a DAW over USB audio. Runs on hardware at 42% CPU. Built on Dinghy. Source only, no release. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "d0pe1",
-    "repo": "md-one",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T09:13:17Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png",
-    "alt": "MD-One on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png",
-    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-screen.png",
-    "https://raw.githubusercontent.com/d0pe1/md-one/main/firmware/docs/screen.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/haunted-fm-1",
    "slug": "haunted-fm-1",
    "name": "Haunted FM-1",
@@ -15117,36 +14232,6 @@
     "sha256": "8edf914f63306b12cdcddd0d82a5c06f8d2fcbdac6ecb0fdc692ab665f9b8d58",
     "product": "FM-1_74000100"
    }
-  },
-  {
-   "id": "m-vave/fm-1/witchbox",
-   "slug": "witchbox",
-   "name": "WitchBox",
-   "url": "https://github.com/davidpryan/witchbox",
-   "external": false,
-   "description": "Six-track 2-step and melodic dubstep groovebox: ghost-chop sampler, sub, super-saw pads, 4-op FM keys, 8-lane synthesized drums and pattern generators. Dinghy-based. Builds and renders audio on the host, not yet run on an FM-1. Source only. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "davidpryan",
-    "repo": "witchbox",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-22T00:06:00Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/davidpryan/witchbox/blob/HEAD/docs/MANUAL.md"
-   },
-   "image": null,
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/ravel",
@@ -16433,47 +15518,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/drift-maxpower",
-   "slug": "drift-maxpower",
-   "name": "DRIFT (MaxPower)",
-   "url": "https://github.com/I-am-MaxPower/drift-fm1",
-   "external": false,
-   "description": "Ambient firmware with a drone that follows your chords, four Euclidean rhythm lanes and an Omnichord-style strum plate on the white keys. FoMni fork. No release yet, build from source. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "I-am-MaxPower",
-    "repo": "drift-fm1",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-21T16:51:47Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://i-am-maxpower.github.io/drift-fm1/emu/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/drift-play.png",
-    "alt": "DRIFT (MaxPower) on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/drift-play.png",
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/screen-chord.png",
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/screen-pads.png",
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/screen-rhythm.png",
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/screen-strum.png",
-    "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/drift-drone.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/bongo-cat-s-tiny-studio",
    "slug": "bongo-cat-s-tiny-studio",
    "name": "Bongo Cat's Tiny Studio",
@@ -17592,41 +16636,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/amaru-os",
-   "slug": "amaru-os",
-   "name": "AMARU OS",
-   "url": "https://github.com/MarcoCasanova00/amaru-os",
-   "external": false,
-   "description": "Four-track generative firmware by Marco Casanova for hard genres (tekno, acid, hardcore, jungle, drum and bass, psytrance), with wavetable, FM, granular and analog synthesis per track. Derived from Bunker Evolved 1.0. Alpha, no release. [Browser page](https://marcocasanova00.github.io/amaru-os/). GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://marco.casanova.io/amaru",
-   "github": {
-    "owner": "MarcoCasanova00",
-    "repo": "amaru-os",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-27T15:28:24Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://marcocasanova00.github.io/amaru-os/",
-    "editor": "https://marcocasanova00.github.io/amaru-os/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MarcoCasanova00/amaru-os/HEAD/firmware/web/emu/logos/logo-splash.png",
-    "alt": "AMARU OS splash — monochromatic Bunker HOME identity with canary-yellow Mesoamerican accents",
-    "logo": "light"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/tastywaves",
    "slug": "tastywaves",
    "name": "TastyWaves",
@@ -18038,48 +17047,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/fm-plaits",
-   "slug": "fm-plaits",
-   "name": "FM-PLAITS",
-   "url": "https://github.com/Narti-Live/fm1-fm-plaits",
-   "external": false,
-   "description": "Generative Plaits voice by @narti_live, built on M-VAVE's FM1 Open V14, with a manual and the source as a zip; GitHub Actions builds the firmware. No release. GPL-3.0 with the FM1 SDK linking exception, per its README.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Narti-Live",
-    "repo": "fm1-fm-plaits",
-    "stars": 1,
-    "license": null,
-    "pushedAt": "2026-10-19T22:13:47Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/Narti-Live/fm1-fm-plaits/blob/HEAD/MANUAL.md",
-    "play": "https://narti-live.github.io/fm1-fm-plaits/play/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png",
-    "alt": "FM-PLAITS on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png",
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/groove.png",
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/menu.png",
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/reverb.png",
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/seq.png",
-    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/sound_string.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/prysm",
    "slug": "prysm",
    "name": "Prysm",
@@ -18127,49 +17094,6 @@
     "sha256": "465c575c540b777c2f3e323e800fef5e6aa18d9d4d29cb84ea0cb3664a6d959d",
     "product": "FM-1_989"
    }
-  },
-  {
-   "id": "m-vave/fm-1/braindancer",
-   "slug": "braindancer",
-   "name": "Braindancer",
-   "url": "https://github.com/NorfolkHacker/braindancer",
-   "external": false,
-   "description": "IDM and braindance firmware (formerly ACID FM), a JIANT FM fork, with acid-coloured virtual analog and FM sound pages. [Installer](https://norfolkhacker.github.io/braindancer/webapp/installer/) and [browser emulator](https://norfolkhacker.github.io/braindancer/emu/). Version 0.9.1. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://norfolkhacker.github.io/braindancer/",
-   "github": {
-    "owner": "NorfolkHacker",
-    "repo": "braindancer",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-01T13:17:19Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://norfolkhacker.github.io/braindancer/emu/",
-    "manual": "https://norfolkhacker.github.io/braindancer/manual/",
-    "editor": "https://norfolkhacker.github.io/braindancer/webapp/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png",
-    "alt": "Braindancer on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png",
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_tricks.png",
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home_visual.png",
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home.png",
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/assets/ui-art/art/01_home.png",
-    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/docs/drumx-screen.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/gator",
@@ -18404,79 +17328,6 @@
     "sha256": "140ea116fc2622512ec9db5499a586d7462bb546e6d7f39c2790c631c568741c",
     "product": "FM-1_12000202"
    }
-  },
-  {
-   "id": "m-vave/fm-1/switch-blade",
-   "slug": "switch-blade",
-   "name": "Switch Blade",
-   "url": "https://github.com/OllieNicklinUK/switchblade",
-   "external": false,
-   "description": "Four-synth expansion with no drums: OB-Z brassy poly, WAVE wavetable, NANO (a 303 plus a polyphonic subtractive synth) and JUNO with a Juno-60-style chorus, one machine per track on eight shared voices. Felucca fork. [Site](https://ollienicklin.com/switchblade/). GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://ollienicklin.com/switchblade/",
-   "github": {
-    "owner": "OllieNicklinUK",
-    "repo": "switchblade",
-    "stars": 3,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-21T09:01:43Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/OllieNicklinUK/switchblade/main/assets/switchblade_logo.jpg",
-    "alt": "",
-    "logo": "dark"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/album",
-   "slug": "album",
-   "name": "Album",
-   "url": "https://github.com/joshbartlettband-web/album-fm1",
-   "external": false,
-   "description": "A series of firmwares, one per record: each patch pairs a sound with a photograph that moves as it plays. Album 01 has eleven patches, chord mode through a reverse reverb, and uses both cores. Built on fm1-base. [Site](https://joshbartlettband-web.github.io/album-fm1/). No release. MIT.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "joshbartlettband-web",
-    "repo": "album-fm1",
-    "stars": 1,
-    "license": "MIT",
-    "pushedAt": "2026-11-17T06:41:21Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/joshbartlettband-web/album-fm1/blob/HEAD/album/docs/MANUAL.md",
-    "play": "https://joshbartlettband-web.github.io/album-fm1/emu/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png",
-    "alt": "Album on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/img/screen-playing.png",
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-knob.png",
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-patch.png",
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-hold.png",
-    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/more/album.gif"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/carnac-os",
@@ -19102,44 +17953,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/organvave-1",
-   "slug": "organvave-1",
-   "name": "OrganVave-1",
-   "url": "https://github.com/ruppert/organvave-1",
-   "external": false,
-   "description": "Tonewheel organ by Guilherme Ruppert, ported from setBfree: nine drawbars and eight factory patches. v0.1.0, not yet tested on a real FM-1. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://ruppert.github.io/organvave/",
-   "github": {
-    "owner": "ruppert",
-    "repo": "organvave-1",
-    "stars": 4,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T02:45:01Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_home.png",
-    "alt": "OrganVave-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_home.png",
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_about.png",
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_benchmark.png",
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_delay.png",
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_drawbars.png",
-    "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_drive.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/dub-1",
    "slug": "dub-1",
    "name": "DUB-1",
@@ -19289,79 +18102,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/dirge",
-   "slug": "dirge",
-   "name": "DIRGE",
-   "url": "https://github.com/sinscum/DIRGE",
-   "external": false,
-   "description": "Darksynth, noise and drone firmware with fifteen engines, 64-step sequencer per track, song chain and MIDI clock in. Built on Felucca 1.6.1. [Browser emulator](https://sinscum.github.io/DIRGE/), [installer](https://sinscum.github.io/DIRGE/webapp/installer/) and [editor](https://sinscum.github.io/DIRGE/webapp/editor/). GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "sinscum",
-    "repo": "DIRGE",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-24T01:42:32Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://sinscum.github.io/DIRGE/",
-    "editor": "https://sinscum.github.io/DIRGE/webapp/editor/",
-    "manual": "https://github.com/sinscum/DIRGE/blob/HEAD/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/sinscum/DIRGE/main/docs/controls.jpg",
-    "alt": ""
-   },
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/mnm-1",
-   "slug": "mnm-1",
-   "name": "MNM-1",
-   "url": "https://github.com/sirpearson/fm-1-monomachine",
-   "external": false,
-   "description": "Elektron Monomachine-style groovebox with six monophonic tracks, three LFOs, a 64-step sequencer with parameter locks and an arpeggiator. Felucca platform. Italian README. Experimental, not yet tried on hardware. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "sirpearson",
-    "repo": "fm-1-monomachine",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-13T12:21:48Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png",
-    "alt": "MNM-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png",
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kit.png",
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kitmix.png",
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lfo.png",
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lock.png",
-    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/scale.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/mope-1",
    "slug": "mope-1",
    "name": "MOPE-1",
@@ -19450,46 +18190,6 @@
     "sha256": "c5607f06ff33288c92be1ba24a226d9c7b4ab1643aa82ecc994462ff036cc35a",
     "product": "FM-1_900"
    }
-  },
-  {
-   "id": "m-vave/fm-1/spiralfm1",
-   "slug": "spiralfm1",
-   "name": "SPIRALFM1",
-   "url": "https://github.com/Spiralfractalplugins/spiralfm1",
-   "external": false,
-   "description": "Psytrance groovebox on SLOOP and Mycelium 1.0: six grooves, four factory songs, a PSY FX page and per-track probability. Beta. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Beta",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Spiralfractalplugins",
-    "repo": "spiralfm1",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-21T08:43:39Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "editor": "https://spiralfractalplugins.github.io/spiralfm1/webapp/editor/",
-    "manual": "https://github.com/Spiralfractalplugins/spiralfm1/blob/HEAD/docs/MANUAL.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png",
-    "alt": "SPIRALFM1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-steps.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/frasil",
@@ -19590,39 +18290,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/haave",
-   "slug": "haave",
-   "name": "Haave",
-   "url": "https://github.com/thebrodi/fm1-haave",
-   "external": false,
-   "description": "Dreamy ambient firmware: a chord progression plays on PLAY, white keys add layers, black keys change chord, no menus or drums. Felucca fork. [Browser demo](https://thebrodi.github.io/fm1-haave/try/). Work in progress, no public release yet. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://thebrodi.github.io/fm1-haave/",
-   "github": {
-    "owner": "thebrodi",
-    "repo": "fm1-haave",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-30T18:39:38Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://thebrodi.github.io/fm1-haave/try/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/thebrodi/fm1-haave/main/docs/controls.jpg",
-    "alt": ""
-   },
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/masif",
    "slug": "masif",
    "name": "MASIF",
@@ -19663,104 +18330,6 @@
     "sha256": "64c8d8dd1a48189ad370e8e149107f69c44311659bac6bf88116634b61bd46ab",
     "product": "FM-1_961"
    }
-  },
-  {
-   "id": "m-vave/fm-1/cat-piano",
-   "slug": "cat-piano",
-   "name": "Cat Piano",
-   "url": "https://github.com/thefriendlyhedgehog/FM-Cat1",
-   "external": false,
-   "description": "Each of the 27 keys plays a real cat meow, with four banks, a pitch-bend knob, four-track sequencer and arpeggiator. Fart Machine One fork. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "thefriendlyhedgehog",
-    "repo": "FM-Cat1",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-18T13:34:58Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png",
-    "alt": "Cat Piano on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/aether",
-   "slug": "aether",
-   "name": "AEther",
-   "url": "https://github.com/twaroshinto/AEther",
-   "external": false,
-   "description": "Spectral PaulStretch-style synth that turns each note into a dense cloud, on fm1-base. Polish and English manuals. v0.5, not yet tested on hardware. MPL-2.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "twaroshinto",
-    "repo": "AEther",
-    "stars": 1,
-    "license": null,
-    "pushedAt": "2026-10-29T20:10:30Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/twaroshinto/AEther/blob/HEAD/docs/MANUAL.md",
-    "play": "https://twaroshinto.github.io/AEther/emu/",
-    "editor": "https://twaroshinto.github.io/AEther/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/twaroshinto/AEther/HEAD/docs/img/manual/panel_numbered.png",
-    "alt": "panel"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/quod",
-   "slug": "quod",
-   "name": "Quod",
-   "url": "https://github.com/tulpasoftworks/quod",
-   "external": false,
-   "description": "Drone instrument where one root note summons a cluster of thirteen sine voices on a ladder of just intervals. Built on Dinghy. Also a macOS Audio Unit, a VST3/CLAP plug-in for Windows, and a browser version. MIT.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "tulpasoftworks",
-    "repo": "quod",
-    "stars": 0,
-    "license": "MIT",
-    "pushedAt": "2026-10-27T13:25:25Z",
-    "archived": false,
-    "release": {
-     "tag": "v0.3",
-     "date": "2026-10-27T13:31:54Z"
-    }
-   },
-   "image": null,
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/bbl-jam-box",
@@ -19810,39 +18379,6 @@
     "sha256": "aa4182a2494d30491932caa55326718383e884f7675f6411500f77cc9afe709f",
     "product": "FM-1_2212101"
    }
-  },
-  {
-   "id": "m-vave/fm-1/rift",
-   "slug": "rift",
-   "name": "RIFT",
-   "url": "https://github.com/Vaayaa/rift-fw",
-   "external": false,
-   "description": "Bass and sequencer firmware by Mr.V / PUZAOSI: ACID, RUMBLE, REESE, GROWL and SCREAM engines, DNA-generated sequences, MIDI in/out and 8-track USB audio. Built on Dinghy, Felucca and SLOOP. Chinese README. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Vaayaa",
-    "repo": "rift-fw",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-20T15:35:54Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png",
-    "alt": "RIFT on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/modular-1",
@@ -19947,33 +18483,6 @@
     "sha256": "d4c4fe43f2970b45a5be8a67c45a8206590da59b29ef6e96454cbdce836d959e",
     "product": "FM-1_938"
    }
-  },
-  {
-   "id": "m-vave/fm-1/crate",
-   "slug": "crate",
-   "name": "CRATE",
-   "url": "https://github.com/zisonzishen/crate-fm1",
-   "external": false,
-   "description": "Slice and performance sampler for jazz-hiphop, meant to sit beside an FM-1 running SLOOP: upload samples over USB-MIDI, slice them into 16 pads and sequence them. Built on the Felucca HAL. Phases 0-5. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sampler",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "zisonzishen",
-    "repo": "crate-fm1",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-19T17:10:00Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/shine-on",
@@ -20496,109 +19005,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/one-click-fm-1",
-   "slug": "one-click-fm-1",
-   "name": "ONE CLICK FM-1",
-   "url": "https://github.com/Orbitator/oneclick-fm1",
-   "external": false,
-   "description": "Song generator: one press builds a key, chord progression and six matching tracks (bass, chords, lead, drums, kick and loop with your own samples). German README. v0.2, never run on a real FM-1. Felucca-style controls. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sampler",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Orbitator",
-    "repo": "oneclick-fm1",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-22T17:53:51Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/chords",
-   "slug": "chords",
-   "name": "CHORDS",
-   "url": "https://github.com/Mighty-stack444/Chords-fm1",
-   "external": false,
-   "description": "Chord generator: pick a scale and root, white keys play the scale's chords, black keys its notes. Twelve sounds, voicings, hold, arpeggiator, bass and effects. Built on FoMni's platform. Not yet run on a real FM-1. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Mighty-stack444",
-    "repo": "Chords-fm1",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-12T08:40:27Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://mighty-stack444.github.io/Chords-fm1/emu/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-play.png",
-    "alt": "CHORDS on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-play.png",
-    "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-loop.png",
-    "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-sets.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/skurkymello",
-   "slug": "skurkymello",
-   "name": "SkurkyMello",
-   "url": "https://github.com/joakimskurk/fm1mello",
-   "external": false,
-   "description": "Native FM-1 port of the SkurkyMello browser instrument, built on Dinghy; CI applies it as an overlay on a pinned Dinghy checkout. No releases. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://joakimskurk.github.io/fm1mello/",
-   "github": {
-    "owner": "joakimskurk",
-    "repo": "fm1mello",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-13T12:50:26Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/bass-play.png",
-    "alt": "SkurkyMello on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/bass-play.png",
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/chord-play.png",
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/dot-playing.png",
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/drums-playing.png",
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/evolve-main.png",
-    "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/home-held-step.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/spellbox",
    "slug": "spellbox",
    "name": "SPELLBOX",
@@ -20781,33 +19187,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/rift-mykeln",
-   "slug": "rift-mykeln",
-   "name": "RIFT (mykeln)",
-   "url": "https://github.com/mykeln/fm1-rift",
-   "external": false,
-   "description": "Experimental drone firmware by Myke Nahorniak: nine oscillator and modulation modes with stereo feedback and frequency translation. 0.2 is tested on a computer only; not yet checked on hardware, and no release yet. Not related to Vaayaa's RIFT. Built on Felucca. GPL-3.0-only.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "mykeln",
-    "repo": "fm1-rift",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-16T06:54:16Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/compas-2",
    "slug": "compas-2",
    "name": "Compás",
@@ -20962,36 +19341,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/april-os",
-   "slug": "april-os",
-   "name": "April OS",
-   "url": "https://github.com/beashoko/april-os",
-   "external": false,
-   "description": "Sampling-focused Felucca fork: 32 three-second sample slots, an eight-track sequencer, a sample and loop editor, and recording through a computer's or phone's microphone. Its repository holds the [installer page](https://beashoko.github.io/april-os/), not the firmware source.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Sampler",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "beashoko",
-    "repo": "april-os",
-    "stars": 11,
-    "license": "MIT",
-    "pushedAt": "2026-10-29T05:14:52Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/beashoko/april-os/HEAD/assets/readme/hero.webp",
-    "alt": "April"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/uta-box",
    "slug": "uta-box",
    "name": "UTA BOX",
@@ -21029,39 +19378,6 @@
     "sha256": "4a5d90c0b142bdcd5fffd0ba03d5d8370411ccab7fd8739e4fe989b57d817296",
     "product": "FM-1_932"
    }
-  },
-  {
-   "id": "m-vave/fm-1/fm-1-doom",
-   "slug": "fm-1-doom",
-   "name": "FM-1 Doom",
-   "url": "https://github.com/zvenson/fm1doom",
-   "external": false,
-   "description": "Playable Doom by sloopDX's author: one FreeDM arena on the keys and knob, synthesised sound effects, [web installer](https://dx7.designburgapps.com/doom/). GPL-2.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Game & toy",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "zvenson",
-    "repo": "fm1doom",
-    "stars": 3,
-    "license": "GPL-2.0",
-    "pushedAt": "2026-10-07T11:12:49Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "video": "https://youtube.com/shorts/dCOmvZW9SWU"
-   },
-   "image": {
-    "src": "https://img.youtube.com/vi/dCOmvZW9SWU/hqdefault.jpg",
-    "alt": ""
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/mocky",
@@ -21108,94 +19424,6 @@
     "sha256": "dbff5923cefe511aa11e138f190b15a1647aeb317e93bae7443b84506164a228",
     "product": "FM-1_1000903"
    }
-  },
-  {
-   "id": "m-vave/fm-1/fm1-mdx",
-   "slug": "fm1-mdx",
-   "name": "fm1-mdx",
-   "url": "https://github.com/Keitark/fm1-mdx",
-   "external": false,
-   "description": "Experimental MDX/PDX karaoke player on a software YM2151 that lets you mute a part and play it on the keys. Tested on a computer only. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Keitark",
-    "repo": "fm1-mdx",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-08T11:00:50Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/fm1-nes",
-   "slug": "fm1-nes",
-   "name": "fm1-nes",
-   "url": "https://github.com/Keitark/fm1-nes",
-   "external": false,
-   "description": "NES emulator running on the FM-1, published as a worked example of custom firmware development with board-support code and USB serial diagnostics. Apache-2.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Game & toy",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Keitark",
-    "repo": "fm1-nes",
-    "stars": 20,
-    "license": "Apache-2.0",
-    "pushedAt": "2026-11-29T00:17:41Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/fm1-doom",
-   "slug": "fm1-doom",
-   "name": "fm1-doom",
-   "url": "https://github.com/Keitark/fm1-doom",
-   "external": false,
-   "description": "Doom engine port for the FM-1, in progress.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Game & toy",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Keitark",
-    "repo": "fm1-doom",
-    "stars": 5,
-    "license": "GPL-2.0",
-    "pushedAt": "2026-10-09T06:06:15Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Keitark/fm1-doom/main/docs/screenshots/e1m1-gameplay.png",
-    "alt": "fm1-doom on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Keitark/fm1-doom/main/docs/screenshots/e1m1-gameplay.png",
-    "https://raw.githubusercontent.com/Keitark/fm1-doom/main/docs/screenshots/title-menu.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/fm1-radio",
@@ -21465,33 +19693,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/fm1-ctrl",
-   "slug": "fm1-ctrl",
-   "name": "fm1-ctrl",
-   "url": "https://github.com/johnskiller/fm1-ctrl",
-   "external": false,
-   "description": "Work in progress thin controller firmware that makes the FM-1 the input device for any firmware's web emulator over USB MIDI, with a WebMIDI shim and JSON control maps. Host-tested modules and a panel emulator so far. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "johnskiller",
-    "repo": "fm1-ctrl",
-    "stars": 0,
-    "license": "MPL-2.0",
-    "pushedAt": "2026-10-27T07:23:43Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/rambeaver",
    "slug": "rambeaver",
    "name": "RAMBEAVER",
@@ -21581,102 +19782,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/fmdj",
-   "slug": "fmdj",
-   "name": "FMDj",
-   "url": "https://github.com/DeadActive/FMDj",
-   "external": false,
-   "description": "LSDj tracker and DMGo! drum machine running in a Game Boy emulator on the FM-1. You supply your own ROM and the install page adds it to the firmware in the browser. [Site](https://deadactive.github.io/FMDj/) and [simulator](https://deadactive.github.io/FMDj/webapp/lsdj-sim/). Felucca-based. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Game & toy",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://deadactive.github.io/FMDj/",
-   "github": {
-    "owner": "DeadActive",
-    "repo": "FMDj",
-    "stars": 3,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-22T10:14:54Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://deadactive.github.io/FMDj/webapp/lsdj-sim/",
-    "editor": "https://deadactive.github.io/FMDj/webapp/editor/"
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/noct-fm",
-   "slug": "noct-fm",
-   "name": "NOCT FM",
-   "url": "https://github.com/Joolo09/noct-fm",
-   "external": false,
-   "description": "MIDI controller firmware with pixel screens and one permanent preset for FL Studio and Ableton Live, with DAW scripts, an [installer](https://joolo09.github.io/noct-fm/) and an emulator. Engineering alpha, Russian README. MPL-2.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Joolo09",
-    "repo": "noct-fm",
-    "stars": 4,
-    "license": "MPL-2.0",
-    "pushedAt": "2026-11-05T22:18:45Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Joolo09/noct-fm/main/upstream/base/template/docs/img/screen-playing.png",
-    "alt": "NOCT FM on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/upstream/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/upstream/docs/img/screen-play.png",
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/preview/ableton-live.png",
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/site/screens/arp.png",
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/site/screens/chords.png",
-    "https://raw.githubusercontent.com/Joolo09/noct-fm/main/site/screens/compose.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/deal-or-no-deal",
-   "slug": "deal-or-no-deal",
-   "name": "Deal or No Deal",
-   "url": "https://github.com/Kiwi3p/fm1-deal-or-no-deal",
-   "external": false,
-   "description": "Genesis-style Deal or No Deal parody game: 26 cases on the keys, a pixel-art host, a chiptune soundtrack and a robot voice reading the banker's offers, all generated at build time. Built on Felucca. No release, build from source. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Game & toy",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Kiwi3p",
-    "repo": "fm1-deal-or-no-deal",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-18T17:14:11Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/transitfm1",
    "slug": "transitfm1",
    "name": "TransitFM1",
@@ -21713,69 +19818,6 @@
     "sha256": "3ba8541031b2973c6aec07dc91ff4d9499ae8c51658c6093c5e334e77979f668",
     "product": "FM-1_015"
    }
-  },
-  {
-   "id": "m-vave/fm-1/threadboard",
-   "slug": "threadboard",
-   "name": "Threadboard",
-   "url": "https://github.com/NotAKerbal/threadboard-fm1",
-   "external": false,
-   "description": "Turns the FM-1 into a physical console for T3 Code, Codex or Claude Code threads: each active thread gets a white key, and key lights flag questions, approvals and finished work. Firmware plus a local bridge and dashboard. MIT.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "NotAKerbal",
-    "repo": "threadboard-fm1",
-    "stars": 1,
-    "license": "MIT",
-    "pushedAt": "2026-10-27T00:26:21Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://code.claude.com/docs/en/sessions#where-transcripts-are-stored"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/NotAKerbal/threadboard-fm1/HEAD/docs/assets/select-thread.png",
-    "alt": "Concept illustration of selecting a thread on the cream FM-1, with a guide to its key lights."
-   },
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/fm1-time-signal-source",
-   "slug": "fm1-time-signal-source",
-   "name": "FM1 time-signal source",
-   "url": "https://github.com/rfb/fm1-time-signal-source",
-   "external": false,
-   "description": "Repurposes the FM-1 as a WWV-style time-signal station feeding an AM/SSB transmitter, keeping the fictional Haida Standard Time for amateur station VA7BFR. [Browser flasher and simulator](https://rfb.github.io/fm1-time-signal-source/). Based on FM1 Open. GPL-3.0 with linking exception.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://rfb.github.io/fm1-time-signal-source/",
-   "github": {
-    "owner": "rfb",
-    "repo": "fm1-time-signal-source",
-    "stars": 0,
-    "license": null,
-    "pushedAt": "2026-10-25T20:24:48Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://rfb.github.io/fm1-time-signal-source/"
-   },
-   "image": null,
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/fm-1-re",
@@ -23831,90 +21873,6 @@
    }
   },
   {
-   "id": "m-vave/smk-37/sloop-smk-37-2",
-   "slug": "sloop-smk-37-2",
-   "name": "SLOOP SMK-37",
-   "url": "https://github.com/MiloMeowzers/sloop-smk37",
-   "external": false,
-   "description": "SLOOP 2.8.1 for the SMK-37 Pro, Elite and MKE-P37 by MiloMeowzers, with the keyboard as SLOOP's panel and six mono 24-bit USB audio stems to the DAW (drums in four groups, the synths, the reverb and delay return), punch-in effects on every stem, sequencer effects (FLIP, LOOP BACK, RAMP) and a DAW mode. [Web installer](https://milomeowzers.github.io/sloop-smk37/). Board layer by genkigenki. Tested on an Elite. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
-   "github": {
-    "owner": "MiloMeowzers",
-    "repo": "sloop-smk37",
-    "stars": 3,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
-    "archived": false,
-    "release": {
-     "tag": "mewcoder-v0.2.1",
-     "date": "2026-11-24T01:51:59Z"
-    }
-   },
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/sloop-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/live-grid.png",
-    "alt": "SLOOP SMK-37 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/layer-steps.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/smk-37/mewcoder-2",
-   "slug": "mewcoder-2",
-   "name": "Mewcoder",
-   "url": "https://github.com/MiloMeowzers/sloop-smk37/tree/mewcoder",
-   "external": false,
-   "description": "SLOOP 2.8.4 build for the SMK-37 by MiloMeowzers where track 3 becomes a 20-channel vocoder modelled on the Sennheiser VSM201, fed by two USB audio inputs (voice, an external carrier, or an instrument through T1 or T2's effects) and played from the keys and the sequencer. Leaves out the built-in samples and six engines to make room. [Web installer](https://milomeowzers.github.io/sloop-smk37/mewcoder/) and [manual](https://github.com/MiloMeowzers/sloop-smk37/blob/mewcoder/VOCODER.md). Released and tested for the Elite. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Sampler",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
-   "github": {
-    "owner": "MiloMeowzers",
-    "repo": "sloop-smk37",
-    "stars": 3,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
-    "archived": false,
-    "release": {
-     "tag": "mewcoder-v0.2.1",
-     "date": "2026-11-24T01:51:59Z"
-    }
-   },
-   "links": {
-    "manual": "https://github.com/MiloMeowzers/sloop-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/live-grid.png",
-    "alt": "Mewcoder on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/layer-steps.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/smk-37/felucca-smk",
    "slug": "felucca-smk",
    "name": "Felucca SMK",
@@ -23952,108 +21910,6 @@
    ]
   },
   {
-   "id": "m-vave/smk-37/vector37",
-   "slug": "vector37",
-   "name": "Vector37",
-   "url": "https://github.com/genkigenki/Vector37",
-   "external": false,
-   "description": "Orbiting overtone synth for the SMK-37 Pro by genkigenki: four corners of overtone generators blended by a sun and moon on an orbit, with eight sounds. Installs with `tools/fm1_install.py`. GPL-3.0.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "genkigenki",
-    "repo": "Vector37",
-    "stars": 19,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-23T00:20:33Z",
-    "archived": false,
-    "release": {
-     "tag": "v0.3.2",
-     "date": "2026-10-23T00:20:34Z"
-    }
-   },
-   "links": {
-    "video": "https://youtu.be/gr2IwKLuwZo",
-    "cheatsheet": "https://github.com/genkigenki/Vector37/blob/HEAD/docs/CONTROLS.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-orbit-idle.png",
-    "alt": "Vector37 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-orbit-idle.png",
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-wt-overview.png",
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-audition.png",
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-boot.png",
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-fader-glide.png",
-    "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-fader-morph.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/smk-37/jellybean-37",
-   "slug": "jellybean-37",
-   "name": "jellybean-37",
-   "url": "https://github.com/edco/jellybean-37",
-   "external": false,
-   "description": "Open dual-engine firmware for the SMK-37 Pro (Juno-60-style VA plus DX7) with a host simulator and RAM loader. No licence stated.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "edco",
-    "repo": "jellybean-37",
-    "stars": 3,
-    "license": null,
-    "pushedAt": "2026-10-19T11:23:23Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/smk-37/smk37-firmware-custom-mod",
-   "slug": "smk37-firmware-custom-mod",
-   "name": "smk37-firmware-custom-mod",
-   "url": "https://github.com/amalahama/smk37-firmware-custom-mod",
-   "external": false,
-   "description": "Custom firmware and flasher for the SMK-37 Pro keyboard, which shares the FM-1's DX7 engine.",
-   "brand": "m-vave",
-   "device": "smk-37",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "amalahama",
-    "repo": "smk37-firmware-custom-mod",
-    "stars": 13,
-    "license": "MIT",
-    "pushedAt": "2026-10-03T13:34:39Z",
-    "archived": false,
-    "release": {
-     "tag": "v022",
-     "date": "2026-10-03T09:39:08Z"
-    }
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/smk-37/smk-37-pro-docs",
    "slug": "smk-37-pro-docs",
    "name": "smk-37-pro-docs",
@@ -24085,39 +21941,6 @@
     "alt": ""
    },
    "screens": []
-  },
-  {
-   "id": "m-vave/fm-1/fantasma-pelucco",
-   "slug": "fantasma-pelucco",
-   "name": "FANTASMA / Pelucco",
-   "url": "https://github.com/Gadlele/Pelucco",
-   "external": false,
-   "description": "Custom firmware for M-VAVE FM-1, a fork of Felucca",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Gadlele",
-    "repo": "Pelucco",
-    "stars": 6,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-16T06:47:01Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://gadlele.github.io/Pelucco/try/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Gadlele/Pelucco/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/felucca-8-patterns-2",
@@ -24246,74 +22069,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/tamampe",
-   "slug": "tamampe",
-   "name": "TamaMPE",
-   "url": "https://github.com/tamabotmusic/TamaMPE",
-   "external": false,
-   "description": "Expressive MPE synthesizer firmware for M-VAVE FM-1. FM6 and Prophet synthesis, stereo spatial effects and layered sounds. Based on Melodee.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://keremimo.github.io/melodee/",
-   "github": {
-    "owner": "tamabotmusic",
-    "repo": "TamaMPE",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-16T12:25:18Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_cutoff.png",
-    "alt": "TamaMPE on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_cutoff.png",
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_cz_knobs.png",
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_dropping.png",
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_drum_knobs.png",
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_drum.png",
-    "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_fm6_knobs.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/blue-hare",
-   "slug": "blue-hare",
-   "name": "Blue Hare",
-   "url": "https://github.com/TristanoSuriani/fel-tracker",
-   "external": false,
-   "description": "Custom firmware for M-VAVE FM-1 with Tracker interface based on Felucca",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "TristanoSuriani",
-    "repo": "fel-tracker",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-25T09:57:50Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/TristanoSuriani/fel-tracker/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/sardab",
    "slug": "sardab",
    "name": "sardab",
@@ -24363,84 +22118,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/simorgh",
-   "slug": "simorgh",
-   "name": "Simorgh",
-   "url": "https://github.com/runestone74/Simorgh",
-   "external": false,
-   "description": "Custom firmware for M-VAVE FM-1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://runestone74.github.io/Simorgh/",
-   "github": {
-    "owner": "runestone74",
-    "repo": "Simorgh",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-14T22:14:18Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://runestone74.github.io/Simorgh/webapp/try/",
-    "editor": "https://runestone74.github.io/Simorgh/webapp/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/runestone74/Simorgh/HEAD/docs/felucca-1.0.png",
-    "alt": "Felucca 1.0"
-   },
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/yanfei",
-   "slug": "yanfei",
-   "name": "Yanfei",
-   "url": "https://github.com/izumoe/yanfei",
-   "external": false,
-   "description": "Custom firmware for M-VAVE FM-1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://izumoe.github.io/yanfei/",
-   "github": {
-    "owner": "izumoe",
-    "repo": "yanfei",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-21T21:28:26Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/izumoe/yanfei/blob/HEAD/docs/USER_GUIDE.md",
-    "cheatsheet": "https://github.com/izumoe/yanfei/blob/HEAD/docs/TRACKER_QUICK_REFERENCE.md",
-    "play": "https://izumoe.github.io/yanfei/webapp/try/",
-    "editor": "https://izumoe.github.io/yanfei/webapp/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png",
-    "alt": "Yanfei on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png",
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/dmg-home.png",
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/drum-home.png",
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/fm6-home.png",
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/modal-home.png",
-    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/nes-home.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/felucca-opx",
    "slug": "felucca-opx",
    "name": "Felucca-opx",
@@ -24484,39 +22161,6 @@
     "sha256": "a4a917bfaeaf9d77ff4221979af5ca017075a47e9504f1c28fe6ce163a1a37bc",
     "product": "FM-1_9001"
    }
-  },
-  {
-   "id": "m-vave/fm-1/cesari",
-   "slug": "cesari",
-   "name": "Cesari",
-   "url": "https://github.com/briwil/Felucca",
-   "external": false,
-   "description": "Custom firmware for M-VAVE FM-1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "briwil",
-    "repo": "Felucca",
-    "stars": 1,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-10T08:17:13Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "editor": "https://briwil.github.io/Felucca/webapp/editor/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/briwil/Felucca/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/choralroot-j-6",
@@ -24621,74 +22265,6 @@
     "sha256": "3eea6c001bba7c6d11facc003ac4cb5cddbb314532e8e0e9c732c25e1b0f4b28",
     "product": "FM-1_837"
    }
-  },
-  {
-   "id": "m-vave/fm-1/1971",
-   "slug": "1971",
-   "name": "1971",
-   "url": "https://github.com/synthi/fm1-1971",
-   "external": false,
-   "description": "1971 — generative ambient firmware for the M-VAVE FM-1 (fork of keremimo/melodee v1.3.5)",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Generative",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "synthi",
-    "repo": "fm1-1971",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-15T17:36:53Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png",
-    "alt": "1971 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png",
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cz_knobs.png",
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_dropping.png",
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum_knobs.png",
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum.png",
-    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_fm6_knobs.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/meow-1",
-   "slug": "meow-1",
-   "name": "MEOW-1",
-   "url": "https://github.com/JB-Interactive/Felucca-Meow",
-   "external": false,
-   "description": "a Meowthesizer for the FM-1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "JB-Interactive",
-    "repo": "Felucca-Meow",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-09T13:24:30Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/JB-Interactive/Felucca-Meow/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/ncc-novation-circuit-companion",
@@ -25276,47 +22852,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/teachie-beachie",
-   "slug": "teachie-beachie",
-   "name": "Teachie Beachie",
-   "url": "https://github.com/davydegravy/teachie-beachie-fm1",
-   "external": false,
-   "description": "Teachie Beachie: thirty lessons that teach the M-VAVE FM-1, on the FM-1 itself. Free firmware built on SLOOP 3 (GPL-3.0), installed from your browser.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "OS mod",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://davydegravy.github.io/teachie-beachie-fm1/",
-   "github": {
-    "owner": "davydegravy",
-    "repo": "teachie-beachie-fm1",
-    "stars": 4,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-12-01T18:11:31Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/davydegravy/teachie-beachie-fm1/blob/HEAD/docs/GUIDE.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/tutorial/start-screen.png",
-    "alt": "Teachie Beachie on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/tutorial/start-screen.png",
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/assets/shots/lesson-01.png",
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/assets/shots/lesson-03.png",
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/assets/shots/lesson-08.png",
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/assets/shots/lesson-12.png",
-    "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/assets/shots/lesson-13.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/mashine-4-mpe",
    "slug": "mashine-4-mpe",
    "name": "Mashine 4 MPE",
@@ -25404,45 +22939,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/jambox-fm-1",
-   "slug": "jambox-fm-1",
-   "name": "Jambox FM-1",
-   "url": "https://github.com/RayDNoper/fm1-fomnium",
-   "external": false,
-   "description": "FoMni: a chord harp firmware for the M-VAVE FM-1, inspired by the Omnichord. Strum the white keys, pick chords on the black ones.",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Synth",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://raydnoper.github.io/fm1-jambox/",
-   "github": {
-    "owner": "RayDNoper",
-    "repo": "fm1-fomnium",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-23T13:51:35Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png",
-    "alt": "Jambox FM-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png",
-    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-pads.png",
-    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-rhythm.png",
-    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-strum.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/fm-1-b-boy-edition",
    "slug": "fm-1-b-boy-edition",
    "name": "FM-1 B-Boy Edition",
@@ -25525,144 +23021,6 @@
     "sha256": "e37db311dd44d9dc724e8dbf4b2123264d06209ace7e9137c950ffdd4c2875bc",
     "product": "FM-1_986"
    }
-  },
-  {
-   "id": "m-vave/fm-1/p6",
-   "slug": "p6",
-   "name": "P6",
-   "url": "https://github.com/Jonbenderr/fm1-p6",
-   "external": false,
-   "description": "Polysix EMU for Mvave FM1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Jonbenderr",
-    "repo": "fm1-p6",
-    "stars": 2,
-    "license": null,
-    "pushedAt": "2026-10-16T15:56:01Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://jonbenderr.github.io/fm1-p6/emu/"
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/trawler",
-   "slug": "trawler",
-   "name": "Trawler",
-   "url": "https://github.com/y6zkcqnf5r-hue/fm1-trawler",
-   "external": false,
-   "description": "A tracker firmware for the amazing FM1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Groovebox",
-   "kind": "firmware",
-   "status": "Archived",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "y6zkcqnf5r-hue",
-    "repo": "fm1-trawler",
-    "stars": 2,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-10T07:37:19Z",
-    "archived": true,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png",
-    "alt": "Trawler on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png",
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_8x12.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/fm2000",
-   "slug": "fm2000",
-   "name": "FM2000",
-   "url": "https://github.com/jukejutsu/FM2000",
-   "external": false,
-   "description": "Music 2000 on FM1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": "https://fm1.designburgapps.com",
-   "github": {
-    "owner": "jukejutsu",
-    "repo": "FM2000",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-10-15T05:28:54Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/jukejutsu/FM2000/main/docs/screen.png",
-    "alt": "FM2000 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/jukejutsu/FM2000/main/docs/screen.png"
-   ],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/cosmos",
-   "slug": "cosmos",
-   "name": "COSMOS",
-   "url": "https://github.com/Gadlele/COSMOS",
-   "external": false,
-   "description": "",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "Gadlele",
-    "repo": "COSMOS",
-    "stars": 8,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-26T12:30:18Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://gadlele.github.io/COSMOS/try/"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-10-26-full-moon.png",
-    "alt": "COSMOS on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-10-26-full-moon.png",
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-11-09-fade.gif",
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-11-09-new-moon.png",
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-11-09-sky-only.png",
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/web/site/img/cosmos-readings.png",
-    "https://raw.githubusercontent.com/Gadlele/COSMOS/main/web/site/img/cosmos-settings.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/glider",
@@ -26034,78 +23392,6 @@
    }
   },
   {
-   "id": "m-vave/fm-1/beetroot-tempura",
-   "slug": "beetroot-tempura",
-   "name": "Beetroot Tempura",
-   "url": "https://github.com/CallieSchmallie/Beetroot-tempura",
-   "external": false,
-   "description": "Stinky",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "CallieSchmallie",
-    "repo": "Beetroot-tempura",
-    "stars": 0,
-    "license": null,
-    "pushedAt": "2026-12-01T00:34:49Z",
-    "archived": false,
-    "release": null
-   },
-   "image": null,
-   "screens": [],
-   "install": null
-  },
-  {
-   "id": "m-vave/fm-1/m-vave-pocket-amp-custom-firmware-onyx",
-   "slug": "m-vave-pocket-amp-custom-firmware-onyx",
-   "name": "M-VAVE Pocket AMP Custom Firmware (Onyx)",
-   "url": "https://github.com/28spawn/m-vave-pocket-amp-onyx",
-   "external": false,
-   "description": "Custom open-source firmware (Onyx) for M-VAVE / Donner Pocket Amp",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Effects",
-   "kind": "firmware",
-   "status": "Released",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "28spawn",
-    "repo": "m-vave-pocket-amp-onyx",
-    "stars": 28,
-    "license": "GPL-3.0",
-    "pushedAt": "2026-11-26T00:53:52Z",
-    "archived": false,
-    "release": {
-     "tag": "v1.19",
-     "date": "2026-11-10T14:02:44Z"
-    }
-   },
-   "links": {
-    "editor": "https://github.com/28spawn/m-vave-pocket-amp-onyx/blob/HEAD/custom-fw/web/Onyx_Web_Editor.html",
-    "play": "https://github.com/28spawn/m-vave-pocket-amp-onyx/blob/HEAD/custom-fw/emu/ui.html"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png",
-    "alt": "M-VAVE Pocket AMP Custom Firmware (Onyx) on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png",
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/04_param_edit.png",
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/05_eq_editor.png",
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/06_tuner.png",
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/07_groove.png",
-    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/08_bank_mode.png"
-   ],
-   "install": null
-  },
-  {
    "id": "m-vave/fm-1/quadro",
    "slug": "quadro",
    "name": "QUADRO",
@@ -26409,39 +23695,6 @@
     "sha256": "aa6ed19b0cc13b703cfefb5fb972cb8e4f881a93894eba2d72944447e7430728",
     "product": "FM-1_123"
    }
-  },
-  {
-   "id": "m-vave/fm-1/microton",
-   "slug": "microton",
-   "name": "Microton",
-   "url": "https://github.com/odshech/microton",
-   "external": false,
-   "description": "microtonal fm1",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "odshech",
-    "repo": "microton",
-    "stars": 0,
-    "license": null,
-    "pushedAt": "2026-11-14T23:47:19Z",
-    "archived": false,
-    "release": null
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png",
-    "alt": "Microton on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png"
-   ],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/jamesos",
@@ -27671,39 +24924,6 @@
     "sha256": "bc4b2be1ec2646ca0f0de081642d0e6ad583c6ec5967cf3ad198dbdadab29cdc",
     "product": "FM-1_878670101"
    }
-  },
-  {
-   "id": "m-vave/fm-1/neverhood-for-fm-1",
-   "slug": "neverhood-for-fm-1",
-   "name": "Neverhood for FM-1",
-   "url": "https://github.com/snpwball/fm1-neverhood",
-   "external": false,
-   "description": "",
-   "brand": "m-vave",
-   "device": "fm-1",
-   "category": "Other",
-   "kind": "firmware",
-   "status": "Listed",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "snpwball",
-    "repo": "fm1-neverhood",
-    "stars": 0,
-    "license": "MIT",
-    "pushedAt": "2026-10-22T08:46:43Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "play": "https://snpwball.github.io/fm1/neverhood/"
-   },
-   "image": {
-    "src": "https://snpwball.github.io/fm1/neverhood/site-assets/cover.png",
-    "alt": "Neverhood"
-   },
-   "screens": [],
-   "install": null
   },
   {
    "id": "m-vave/fm-1/picovave",
