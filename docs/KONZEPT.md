@@ -102,6 +102,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`synthcoders.json`).
   Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
 
+### Firmware-Übersicht je Gerät
+- **[entschieden]** 2026-12-04 Aus 4 Vorschlägen (Liste, Regale nach Art, Bildschirm-Wand, Rangliste) gewählt:
+  **Rangliste**. Große Rangnummern (Top 3 in Akzentfarbe), Bild, Name mit Maker, Kurztext, Sterne/Art/Update,
+  rechts Install und Links; daneben „Just updated“. Sortierung als Knöpfe (Most stars, Recently updated, A–Z),
+  Suche rechts, Kategorien darunter. Erst 40 Einträge, dann „Show all“.
+
 ### Web-Player (Emulator)
 - **[Problem]** 2026-12-04 „Manche Firmwares spielen nicht in der Vorschau, z. B. DUELL.“ DUELL läuft,
   startet aber mit einer Einrichtung (5 Schritte); bis die durch ist (HOME überspringt), machen die Tasten keinen Ton.

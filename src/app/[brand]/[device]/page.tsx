@@ -14,6 +14,7 @@ import {
   deviceHref,
   deviceTitle,
   firmwaresFor,
+  generatedAt,
   getDevice,
   toCard,
 } from "@/lib/catalog";
@@ -100,7 +101,7 @@ export default async function DevicePage({ params }: { params: Params }) {
           </p>
         </div>
       </section>
-      <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} />
+      <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} updatedAt={generatedAt} />
       {installDevice && official && (
         <section id="official" aria-labelledby="official-h">
           <h2 id="official-h">Back to the official firmware</h2>
