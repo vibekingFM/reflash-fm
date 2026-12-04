@@ -94,6 +94,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Für Einsteiger: ganz einfach erklärt.
 - **[entschieden]** Ein Skill, mit dem die KI auch für andere Synthesizer Firmware bauen kann.
 
+### Hörproben
+- **[zurückgestellt]** 2026-12-04 Hörproben pro Firmware (10 Sekunden zum Anhören). Ein Test mit
+  Felucca hat funktioniert: Das Skript startet die Firmware im Emulator fm1-emu, spielt eine kurze
+  Melodie auf den Tasten und nimmt den Ton auf, etwa 20 Sekunden pro Firmware, etwa 160 KB als
+  Opus-Datei. Grenzen: Spiele und Sequencer ohne Demo geben beim Tastendrücken wenig her, und
+  Firmwares, die noch nicht live sind, kann der Emulator nicht laden. Inhaber: „lassen wir erstmal
+  weg“. Testseite und Skripte liegen nur lokal in `reflash-fm-screens/vorhoeren` (nicht im Repo).
+
 ### Open Source
 - **[vorgeschlagen]** Lizenz GPL-3.0 oder AGPL-3.0 fürs ganze Projekt (der Installer ist schon
   GPL-3.0). Das Repo ist bereits öffentlich, aber ohne Lizenz.
