@@ -101,6 +101,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - 2026-12-04: Korrektur des Inhabers: Große Screenshots gehören auf die Übersicht (Geräteseite),
   nicht riesig auf die Detailseite. Detailbild jetzt auf 480 px (native Größe, scharf), Karten auf
   der Geräteseite quadratisch mit vollem Display-Screenshot (~430 px).
+- 2026-12-04: Kartengröße auf der Geräteseite vom Inhaber bestätigt: fünf pro Reihe bei 1440 px,
+  sechs auf sehr breiten Bildschirmen.
 
 ## Arbeitsweise
 - **[entschieden]** Nach jedem Schritt committen und zu GitHub pushen; Gedächtnis liegt im Repo
