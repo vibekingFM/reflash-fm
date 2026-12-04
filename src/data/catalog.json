@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:25:55.070Z",
+ "generatedAt": "2026-12-04T16:54:02.861Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -39,8 +39,8 @@
      "slug": "move",
      "name": "Move",
      "form": "grid",
-     "count": 21,
-     "firmwareCount": 8
+     "count": 25,
+     "firmwareCount": 12
     },
     {
      "slug": "push-3-standalone",
@@ -70,6 +70,13 @@
      "firmwareCount": 8
     },
     {
+     "slug": "mpc-sample",
+     "name": "MPC Sample",
+     "form": "pads",
+     "count": 16,
+     "firmwareCount": 14
+    },
+    {
      "slug": "mpc2000-and-mpc2000xl",
      "name": "MPC2000 and MPC2000XL",
      "form": "pads",
@@ -77,24 +84,17 @@
      "firmwareCount": 1
     },
     {
-     "slug": "mpc-sample",
-     "name": "MPC Sample",
+     "slug": "mpc500",
+     "name": "MPC500",
      "form": "pads",
-     "count": 3,
-     "firmwareCount": 2
+     "count": 2,
+     "firmwareCount": 1
     },
     {
      "slug": "mpc1000-and-mpc2500",
      "name": "MPC1000 and MPC2500",
      "form": "pads",
      "count": 2,
-     "firmwareCount": 0
-    },
-    {
-     "slug": "mpc500",
-     "name": "MPC500",
-     "form": "pads",
-     "count": 1,
      "firmwareCount": 0
     },
     {
@@ -200,21 +200,42 @@
      "slug": "digitakt",
      "name": "Digitakt",
      "form": "steps",
-     "count": 14,
-     "firmwareCount": 12
+     "count": 19,
+     "firmwareCount": 17
     },
     {
      "slug": "octatrack",
      "name": "Octatrack",
      "form": "steps",
-     "count": 13,
-     "firmwareCount": 8
+     "count": 16,
+     "firmwareCount": 10
+    },
+    {
+     "slug": "machinedrum",
+     "name": "Machinedrum",
+     "form": "steps",
+     "count": 14,
+     "firmwareCount": 13
     },
     {
      "slug": "analog-rytm",
      "name": "Analog Rytm",
      "form": "steps",
-     "count": 8,
+     "count": 12,
+     "firmwareCount": 8
+    },
+    {
+     "slug": "digitone",
+     "name": "Digitone",
+     "form": "steps",
+     "count": 10,
+     "firmwareCount": 7
+    },
+    {
+     "slug": "syntakt",
+     "name": "Syntakt",
+     "form": "steps",
+     "count": 9,
      "firmwareCount": 5
     },
     {
@@ -232,32 +253,11 @@
      "firmwareCount": 4
     },
     {
-     "slug": "machinedrum",
-     "name": "Machinedrum",
-     "form": "steps",
-     "count": 7,
-     "firmwareCount": 7
-    },
-    {
      "slug": "model-cycles",
      "name": "Model:Cycles",
      "form": "steps",
      "count": 6,
      "firmwareCount": 5
-    },
-    {
-     "slug": "syntakt",
-     "name": "Syntakt",
-     "form": "steps",
-     "count": 5,
-     "firmwareCount": 3
-    },
-    {
-     "slug": "digitone",
-     "name": "Digitone",
-     "form": "steps",
-     "count": 4,
-     "firmwareCount": 3
     },
     {
      "slug": "digitone-ii",
@@ -283,8 +283,8 @@
      "slug": "lxr-02",
      "name": "LXR-02",
      "form": "steps",
-     "count": 2,
-     "firmwareCount": 2
+     "count": 6,
+     "firmwareCount": 6
     }
    ]
   },
@@ -309,8 +309,8 @@
      "slug": "volca",
      "name": "Volca",
      "form": "steps",
-     "count": 7,
-     "firmwareCount": 5
+     "count": 9,
+     "firmwareCount": 7
     },
     {
      "slug": "logue-sdk-devices",
@@ -320,16 +320,16 @@
      "firmwareCount": 4
     },
     {
-     "slug": "prophecy",
-     "name": "Prophecy",
-     "form": "keys",
-     "count": 1,
-     "firmwareCount": 0
-    },
-    {
      "slug": "sq-64",
      "name": "SQ-64",
      "form": "steps",
+     "count": 3,
+     "firmwareCount": 1
+    },
+    {
+     "slug": "prophecy",
+     "name": "Prophecy",
+     "form": "keys",
      "count": 1,
      "firmwareCount": 0
     }
@@ -357,8 +357,8 @@
      "slug": "pocket-amp",
      "name": "Pocket AMP",
      "form": "pocket",
-     "count": 2,
-     "firmwareCount": 2
+     "count": 6,
+     "firmwareCount": 5
     },
     {
      "slug": "various-m-vave-devices",
@@ -426,6 +426,13 @@
    "name": "Novation",
    "devices": [
     {
+     "slug": "circuit",
+     "name": "Circuit",
+     "form": "pads",
+     "count": 6,
+     "firmwareCount": 6
+    },
+    {
      "slug": "launchpad",
      "name": "Launchpad",
      "form": "grid",
@@ -438,13 +445,6 @@
      "form": "pads",
      "count": 3,
      "firmwareCount": 1
-    },
-    {
-     "slug": "circuit",
-     "name": "Circuit",
-     "form": "pads",
-     "count": 1,
-     "firmwareCount": 1
     }
    ]
   },
@@ -456,8 +456,15 @@
      "slug": "tracker",
      "name": "Tracker",
      "form": "pocket",
-     "count": 9,
-     "firmwareCount": 8
+     "count": 19,
+     "firmwareCount": 18
+    },
+    {
+     "slug": "play",
+     "name": "Play",
+     "form": "steps",
+     "count": 5,
+     "firmwareCount": 3
     },
     {
      "slug": "various-polyend-devices",
@@ -472,13 +479,6 @@
      "form": "pocket",
      "count": 3,
      "firmwareCount": 3
-    },
-    {
-     "slug": "play",
-     "name": "Play",
-     "form": "steps",
-     "count": 1,
-     "firmwareCount": 0
     }
    ]
   },
@@ -515,6 +515,13 @@
      "firmwareCount": 1
     },
     {
+     "slug": "tr-8s",
+     "name": "TR-8S",
+     "form": "pads",
+     "count": 3,
+     "firmwareCount": 0
+    },
+    {
      "slug": "various-roland-devices",
      "name": "Various Roland devices",
      "form": "box",
@@ -527,13 +534,6 @@
      "form": "steps",
      "count": 2,
      "firmwareCount": 1
-    },
-    {
-     "slug": "tr-8s",
-     "name": "TR-8S",
-     "form": "pads",
-     "count": 2,
-     "firmwareCount": 0
     },
     {
      "slug": "boutique",
@@ -552,7 +552,7 @@
      "slug": "sp-1200",
      "name": "SP-1200",
      "form": "pads",
-     "count": 1,
+     "count": 2,
      "firmwareCount": 1
     }
    ]
@@ -595,11 +595,25 @@
      "firmwareCount": 4
     },
     {
+     "slug": "op-xy",
+     "name": "OP-XY",
+     "form": "pocket",
+     "count": 10,
+     "firmwareCount": 5
+    },
+    {
      "slug": "op-z",
      "name": "OP-Z",
      "form": "pocket",
      "count": 6,
      "firmwareCount": 1
+    },
+    {
+     "slug": "sp-1-stem-player",
+     "name": "SP-1 Stem Player",
+     "form": "steps",
+     "count": 6,
+     "firmwareCount": 4
     },
     {
      "slug": "ep-133-k-o-ii",
@@ -609,25 +623,11 @@
      "firmwareCount": 1
     },
     {
-     "slug": "op-xy",
-     "name": "OP-XY",
-     "form": "pocket",
-     "count": 5,
-     "firmwareCount": 1
-    },
-    {
-     "slug": "sp-1-stem-player",
-     "name": "SP-1 Stem Player",
-     "form": "steps",
-     "count": 5,
-     "firmwareCount": 3
-    },
-    {
      "slug": "pocket-operators",
      "name": "Pocket Operators",
      "form": "pocket",
-     "count": 3,
-     "firmwareCount": 2
+     "count": 5,
+     "firmwareCount": 4
     },
     {
      "slug": "various-teenage-engineering-devices",
@@ -7845,12 +7845,17 @@
     }
    },
    "image": {
-    "src": "/screens/m-vave/smk-37/rainbow37.png",
-    "alt": "RAINBOW37 running in the emulator",
+    "src": "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
+    "alt": "RAINBOW37 on the display",
     "display": true
    },
    "screens": [
-    "/screens/m-vave/smk-37/rainbow37.png"
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-2.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-3.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-4.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-5.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-6.png"
    ],
    "install": {
     "url": "https://github.com/genkigenki/RAINBOW37/releases/download/v0.2/rainbow37-0.2-mke.fwsc",
@@ -11707,10 +11712,18 @@
     "video": "https://www.youtube.com/watch?v=qas9XWBgpL4"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/zvenson/dxsloop/HEAD/assets/screens/sloopdx-screens.png",
-    "alt": "sloopDX screens"
+    "src": "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-dice.png",
+    "alt": "sloopDX on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-dice.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-lane-2.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-lane.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-layer-steps-lock.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/web/new-drum-dice.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/web/new-drum-lane-2.png"
+   ],
    "install": {
     "url": "https://github.com/zvenson/dxsloop/releases/download/v4.0.2/felucca-4.0.2.fwsc",
     "file": "felucca-4.0.2.fwsc",
@@ -11789,10 +11802,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/HEAD/docs/img/ringing.png",
-    "alt": "The tines ringing"
+    "src": "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/body_wah.png",
+    "alt": "FiMba-1 on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/body_wah.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/character.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/chords.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/color_on.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/dark.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/keyboard.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/zp12",
@@ -11918,11 +11939,27 @@
     "play": "https://cartesive.github.io/fumi-1/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/cartesive/fumi-1/HEAD/docs/img/screen-home.png",
-    "alt": "FuMi-1"
+    "src": "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-home.png",
+    "alt": "FuMi-1 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-home.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-play.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-loop.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-shakuhachi.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-trill.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-tuning.png"
+   ],
+   "install": {
+    "url": "https://github.com/cartesive/fumi-1/releases/download/fumi-1.1.1/fumi-1.1.1.fwsc",
+    "file": "fumi-1.1.1.fwsc",
+    "version": "fumi-1.1.1",
+    "source": "release",
+    "size": 609659,
+    "sha256": "03979d6592791f3547e0a1992147434dfdcc0e6df3e9eee8dd6ca588dd21cac7",
+    "product": "FM-1_7010101"
+   }
   },
   {
    "id": "m-vave/fm-1/fm1-chord",
@@ -11951,11 +11988,27 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/math0ne/fm1-chord/HEAD/screenshots/home_c7.png",
-    "alt": "home"
+    "src": "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_c7.png",
+    "alt": "fm1-chord on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_c7.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_fx.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_idle.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_inverted.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_slash.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/port/home.png"
+   ],
+   "install": {
+    "url": "https://github.com/math0ne/fm1-chord/releases/download/v0.3/fm1-chord-0.3.fwsc",
+    "file": "fm1-chord-0.3.fwsc",
+    "version": "v0.3",
+    "source": "release",
+    "size": 609851,
+    "sha256": "e2d06d0bfd4cd93bb0913494496a526775cb4661a3f2973818c4dd696807d145",
+    "product": "FM-1_903"
+   }
   },
   {
    "id": "m-vave/fm-1/waveloop-fm-1",
@@ -12029,10 +12082,18 @@
     "play": "https://quixotic7.github.io/PurpleMonkeyFM1/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/docs/img/pm_screens.png",
-    "alt": "screens"
+    "src": "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/site/img/screen-idle.png",
+    "alt": "PurpleMonkey FM-1 on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/site/img/screen-idle.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-cat.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-dog.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-llama.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-monkey.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-talk.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fm1-quest",
@@ -12065,10 +12126,16 @@
     "editor": "https://hericdk.github.io/fm1-quest/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/hericdk/fm1-quest/HEAD/page/assets/logo.png",
-    "alt": "FM1 Quest"
+    "src": "https://raw.githubusercontent.com/hericdk/fm1-quest/main/assets/quest/title-bg-240.png",
+    "alt": "FM1 Quest on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/assets/quest/title-bg-240.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/exit.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/title-bg-240.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/titles/abertura-floresta.gif"
+   ],
    "install": {
     "url": "https://github.com/hericdk/fm1-quest/releases/download/quest-43/fm1-quest-43.fwsc",
     "file": "fm1-quest-43.fwsc",
@@ -12214,8 +12281,17 @@
     "manual": "https://w0ts.github.io/optimist/webapp/manual/",
     "editor": "https://w0ts.github.io/optimist/webapp/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-drums.webp",
+    "alt": "Optimist on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-drums.webp",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-master.webp",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-mixer.png",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-mixer.webp"
+   ],
    "install": {
     "url": "https://github.com/w0ts/optimist/releases/download/v0.5/optimist-0.5-drum-machines.fwsc",
     "file": "optimist-0.5-drum-machines.fwsc",
@@ -12302,11 +12378,25 @@
     "play": "https://nicodesy06.github.io/FM1-MOVE/sim/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/HEAD/assets/readme/hero.png",
-    "alt": "FM1 Move: 8-track groovebox firmware for the M-VAVE FM-1"
+    "src": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-grid.png",
+    "alt": "FM1 Move on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-steps.png"
+   ],
+   "install": {
+    "url": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/docs/firmware/sloop-2.5.fwsc",
+    "file": "sloop-2.5.fwsc",
+    "version": "2.5",
+    "source": "repo",
+    "size": 610019,
+    "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/tribe",
@@ -12336,10 +12426,18 @@
     "manual": "https://apiel.github.io/fm1-tribe/#manual"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/apiel/fm1-tribe/HEAD/docs/img/screen-splash.png",
-    "alt": "TRIBE"
+    "src": "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-303.png",
+    "alt": "TRIBE on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-303.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-arp.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-clips.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-edit.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-env.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-fx.png"
+   ],
    "install": null
   },
   {
@@ -12482,10 +12580,18 @@
     "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/HEAD/docs/img/readme/modes-studio-home.png",
-    "alt": "The STUDIO song home"
+    "src": "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png",
+    "alt": "fm1-rocket-os on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/new/1.0-home.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-assign.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-clear-take.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-fx.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-play.png"
+   ],
    "install": null
   },
   {
@@ -12519,10 +12625,18 @@
     "video": "https://www.youtube.com/watch?v=d9VYCMy6IOc"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/v1-home.png",
-    "alt": "MC-1 home: four pattern rows, note pitches and playback cursor"
+    "src": "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/drums-playing-green.png",
+    "alt": "MC-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/drums-playing-green.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/home-playing-green.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/song-playing-128.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/v1-home.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/arp-off.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/arp-updown-latch.png"
+   ],
    "install": {
     "url": "https://github.com/dspaudio/mc-1/releases/download/v1.2.0/mc-1-1.2.0.fwsc",
     "file": "mc-1-1.2.0.fwsc",
@@ -12605,10 +12719,18 @@
     "play": "https://erbubar23.github.io/bubba-machine/emulador.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Erbubar23/bubba-machine/HEAD/assets/screens/00-home.png",
-    "alt": "HOME: el mezclador de los seis canales"
+    "src": "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/00-home.png",
+    "alt": "Bubba Machine on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/00-home.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-mixer.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-play-drums.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-play.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/05b-home-tempo.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/20-layer-home.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/web/fm1/bubba-diag-0.10.0-beta.fwsc",
     "file": "bubba-diag-0.10.0-beta.fwsc",
@@ -12790,8 +12912,15 @@
     "manual": "https://patttf.github.io/fm-106/manual.html",
     "play": "https://patttf.github.io/fm-106/simulator.html"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/PatttF/fm-106/main/docs/fm106_screen.png",
+    "alt": "FM-106 on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/PatttF/fm-106/main/docs/fm106_screen.png",
+    "https://raw.githubusercontent.com/PatttF/fm-106/main/docs/screen.png"
+   ],
    "install": {
     "url": "https://github.com/PatttF/fm-106/releases/download/1.02/fm106.fwsc",
     "file": "fm106.fwsc",
@@ -12831,10 +12960,18 @@
     "play": "https://rustypawz.github.io/fm1-HYP1/emu/"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/0UvGnZE2_VI/maxresdefault.jpg",
-    "alt": "HYP-1: five minutes played live on the M-VAVE FM-1 (watch on YouTube)"
+    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png",
+    "alt": "HYP-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-t-home.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/docs/img/hyp-screen-home.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/lof1/docs/img/lof-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-device.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-follow.png"
+   ],
    "install": null
   },
   {
@@ -12863,8 +13000,19 @@
    "links": {
     "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/lof1/docs/MANUAL.md"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png",
+    "alt": "LOF-1 on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-answer.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-bass.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-chords.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-comp.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-compstyle.png"
+   ],
    "install": null
   },
   {
@@ -12894,10 +13042,18 @@
     "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/eco1/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-hero.png",
-    "alt": "ECO-1 on the FM-1"
+    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png",
+    "alt": "ECO-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-help.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-low.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-mid.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-midiout.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-night.png"
+   ],
    "install": null
   },
   {
@@ -12927,10 +13083,18 @@
     "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/grav1/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-hero.png",
-    "alt": "GRAV-1 on the FM-1"
+    "src": "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png",
+    "alt": "GRAV-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-drift.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-eclipse.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-full.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-gravity.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-help.png"
+   ],
    "install": null
   },
   {
@@ -12963,10 +13127,18 @@
     "play": "https://sikkenworks.github.io/BEETLE/simulator.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/SikkenWorks/BEETLE/HEAD/BEETLE.png",
-    "alt": "BEETLE"
+    "src": "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen-Frame1.png",
+    "alt": "BEETLE on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen-Frame1.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen-Frame2.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen.gif",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-background.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-beetle1.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-beetle2.png"
+   ],
    "install": {
     "url": "https://github.com/SikkenWorks/BEETLE/releases/download/V1.90.0/BEETLE-V1.9.fwsc",
     "file": "BEETLE-V1.9.fwsc",
@@ -13180,10 +13352,13 @@
     "manual": "https://github.com/anonymousacademe/FM-1-TripDeck/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/HEAD/docs/pictures.png",
-    "alt": "The ten pages of TripDeck, each a different psychedelic picture"
+    "src": "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png",
+    "alt": "TripDeck on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png"
+   ],
    "install": null
   },
   {
@@ -13244,11 +13419,27 @@
     "manual": "https://github.com/devrvega/IND-1/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/devrvega/IND-1/HEAD/docs/img/ind1.gif",
-    "alt": "IND-1 on the FM-1's screen: the halls, the campfire, the stair, the Warden, the battle, then the song and drums editors"
+    "src": "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-bass.png",
+    "alt": "IND-1 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-bass.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-breakdown.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-build.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-chords.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-chorus.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-drop.png"
+   ],
+   "install": {
+    "url": "https://github.com/devrvega/IND-1/releases/download/v1.0.0/ind-1.0.0.fwsc",
+    "file": "ind-1.0.0.fwsc",
+    "version": "v1.0.0",
+    "source": "release",
+    "size": 609672,
+    "sha256": "16f4e8d0c0c8d4f157be573aff408b6ce7c8b1628b2526e3784871963c795d70",
+    "product": "FM-1_5010000"
+   }
   },
   {
    "id": "m-vave/fm-1/lcd-4",
@@ -13569,10 +13760,18 @@
     "manual": "https://github.com/fvalente/GammaWave-FM1/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/HEAD/docs/gw1-screens.png",
-    "alt": "Pocket GammaWave (GW-1) Hardware Screens"
+    "src": "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/01_home.png",
+    "alt": "GammaWave (GW-1) on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/01_home.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/02_track.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/03_fm_algorithm.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/04_track_map.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/05_sequencer.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/06_seq_performance.png"
+   ],
    "install": {
     "url": "https://github.com/fvalente/GammaWave-FM1/releases/download/v1.2.1-GW/felucca-1.2.1-GW.fwsc",
     "file": "felucca-1.2.1-GW.fwsc",
@@ -14190,10 +14389,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/AndrewGG88/S1Vave/HEAD/docs/screen.png",
-    "alt": "S1Vave on the M-VAVE FM-1: PTN 1-01, PERFORM page with CUTOFF, RESO, ENV AMT, PORTA T, real-time scope, 7-segment display, and 8-voice LEDs"
+    "src": "https://raw.githubusercontent.com/AndrewGG88/S1Vave/main/docs/screen.png",
+    "alt": "S1Vave on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/AndrewGG88/S1Vave/main/docs/screen.png"
+   ],
    "install": {
     "url": "https://github.com/AndrewGG88/S1Vave/releases/download/v2.0.1/s1vave-2.0.1.fwsc",
     "file": "s1vave-2.0.1.fwsc",
@@ -14234,10 +14436,15 @@
     "play": "https://antonioaltea.github.io/fmel-1/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/AntonioAltea/fmel-1/HEAD/web/emu/img/choir.png",
-    "alt": "The choir tape"
+    "src": "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/docs/screen.png",
+    "alt": "FMEL-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/choir.png",
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/tape.png"
+   ],
    "install": {
     "url": "https://github.com/AntonioAltea/fmel-1/releases/download/v1.3/mel-1.3.fwsc",
     "file": "mel-1.3.fwsc",
@@ -14272,10 +14479,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/docs/images/field-usb.png",
-    "alt": "FIELD USB sampler"
+    "src": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-playing.png",
+    "alt": "FIELD on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/home.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/site/img/home.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/browse.png"
+   ],
    "install": null
   },
   {
@@ -14310,10 +14525,18 @@
     "play": "https://benbadio.github.io/hera-fm1/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/benbadio/hera-fm1/HEAD/docs/screens/all-pages.png",
-    "alt": "Every HERA page on the FM-1 screen"
+    "src": "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/play-phrase.png",
+    "alt": "HERA on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/play-phrase.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/web/screens/play-phrase.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/chord-map.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/effects.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/patterns.png"
+   ],
    "install": {
     "url": "https://github.com/benbadio/hera-fm1/releases/download/v1.1/hera-1.1.fwsc",
     "file": "hera-1.1.fwsc",
@@ -14352,10 +14575,15 @@
     "manual": "https://benbadio.github.io/morpheus-fm1/manual.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/benbadio/morpheus-fm1/HEAD/assets/morpheus_banner.png",
-    "alt": "MORPHEUS 8-Track Groovebox Banner"
+    "src": "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png",
+    "alt": "MORPHEUS on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/assets/screen_preview.png",
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/web/assets/screen_preview.png"
+   ],
    "install": null
   },
   {
@@ -14390,10 +14618,18 @@
     "editor": "https://bonszaimusic.github.io/caravel/v1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/bonszaimusic/caravel/HEAD/docs/tutorials/img/one-build.png",
-    "alt": "Caravel BUILD overview"
+    "src": "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/img/home.png",
+    "alt": "Caravel on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/performance/stasis-060/home.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/elastic-bank-idle.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-active-1.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-active-2.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-bank-journey.png"
+   ],
    "install": {
     "url": "https://github.com/bonszaimusic/caravel/releases/download/v1.2.2/caravel-1.2.2.fwsc",
     "file": "caravel-1.2.2.fwsc",
@@ -14591,10 +14827,18 @@
     "editor": "https://co-oscillator.github.io/Loom-FM-1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/HEAD/docs/5%20Track%20Mixer.png",
-    "alt": "5-Track Mixer"
+    "src": "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/loom-screen.png",
+    "alt": "Loom FM-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/loom-screen.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/5%20Track%20Mixer.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/chorus.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/delay.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/fx_sends.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/grain.png"
+   ],
    "install": {
     "url": "https://github.com/Co-oscillator/Loom-FM-1/releases/download/v0.1.0/loom-groovebox.fwsc",
     "file": "loom-groovebox.fwsc",
@@ -14693,10 +14937,15 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/d0pe1/md-one/HEAD/docs/media/emu-dinghy-screen.png",
-    "alt": "Dinghy running in the emulator"
+    "src": "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png",
+    "alt": "MD-One on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png",
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-screen.png",
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/firmware/docs/screen.png"
+   ],
    "install": null
   },
   {
@@ -14900,11 +15149,27 @@
     "editor": "https://deamonslinky.github.io/PERF-1/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/HEAD/docs/img/readme-tour.png",
-    "alt": "PERF-1 tour: the Perform screen, the auto-DJ's build, effects, genres"
+    "src": "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-home-synth.png",
+    "alt": "PERF-1 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-home-synth.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-home.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acid-answer.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acid-filter.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acsteps.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-auto-fx.png"
+   ],
+   "install": {
+    "url": "https://github.com/deamonSLINKY/PERF-1/releases/download/v1.1.0/perf1-1.1.0.fwsc",
+    "file": "perf1-1.1.0.fwsc",
+    "version": "v1.1.0",
+    "source": "release",
+    "size": 611251,
+    "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
+    "product": "FM-1_76010100"
+   }
   },
   {
    "id": "m-vave/fm-1/flyfish",
@@ -14991,10 +15256,18 @@
     "play": "https://delirioux.github.io/makohai/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/delirioux/makohai/HEAD/docs/screens/main.png",
-    "alt": "Makohai"
+    "src": "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/live.png",
+    "alt": "Makohai on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/live.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/main.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/arc.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/demo.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/edit.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/setup.png"
+   ],
    "install": {
     "url": "https://github.com/delirioux/makohai/releases/download/v1.4/makohai-1.4.fwsc",
     "file": "makohai-1.4.fwsc",
@@ -15281,7 +15554,15 @@
     "alt": "FM-1 controls with Felucca"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/eldontyrellcorp/Mini-Tone/releases/download/minitone-1.0.5/minitone-1.0.5.fwsc",
+    "file": "minitone-1.0.5.fwsc",
+    "version": "minitone-1.0.5",
+    "source": "release",
+    "size": 610086,
+    "sha256": "6e188e18052c67d3b2684781a35af3b0cf8a54ed7645e8c55e313fa143f0b9ca",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/mini-vision",
@@ -15433,10 +15714,18 @@
     "manual": "https://www.fbnfrtg.de/tools/fm1/drift/manual.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/HEAD/web/site/assets/drift-sequence.png",
-    "alt": "DRIFT sequencer"
+    "src": "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-air.png",
+    "alt": "DRIFT (Fabian Freitag) on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-air.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-arp.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-bowed.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-delay.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-envelope.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-global.png"
+   ],
    "install": {
     "url": "https://github.com/FBNFRTG/drift-fm1/releases/download/v1.1.0/drift-fm1-1.1.0.fwsc",
     "file": "drift-fm1-1.1.0.fwsc",
@@ -15478,11 +15767,27 @@
     "play": "https://gadlele.github.io/Fantasma/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Gadlele/Fantasma/gh-pages/img/device.png",
-    "alt": "The FM-1 running Fantasma"
+    "src": "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/home_ambient.png",
+    "alt": "Fantasma on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/home_ambient.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/ambient_on.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/edit.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/env.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/fx.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/glo.png"
+   ],
+   "install": {
+    "url": "https://github.com/Gadlele/Fantasma/releases/download/fantasma-v1.1/Fantasma-1.1.fwsc",
+    "file": "Fantasma-1.1.fwsc",
+    "version": "fantasma-v1.1",
+    "source": "release",
+    "size": 610086,
+    "sha256": "4bbd4416e25d9717ff166cfc7093a3ee716c5f41350be8543bc6aa37786ddffe",
+    "product": "FM-1_911"
+   }
   },
   {
    "id": "m-vave/fm-1/golana",
@@ -15515,10 +15820,18 @@
     "play": "https://gadlele.github.io/Golana/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Gadlele/Golana/gh-pages/img/device.png",
-    "alt": "The FM-1 running Golana"
+    "src": "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/home_notes.png",
+    "alt": "Golana on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/home_notes.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/edit.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/env.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/fx.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/glo2.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/glo4.png"
+   ],
    "install": {
     "url": "https://github.com/Gadlele/Golana/releases/download/golana-v1.3/Golana-1.3.fwsc",
     "file": "Golana-1.3.fwsc",
@@ -15558,8 +15871,14 @@
    "links": {
     "editor": "https://galfaroth.github.io/mnm1/webapp/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/galfaroth/mnm1/main/docs/mnm1-screen.png",
+    "alt": "MNM-1 (galfaroth) on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/galfaroth/mnm1/main/docs/mnm1-screen.png"
+   ],
    "install": {
     "url": "https://github.com/galfaroth/mnm1/releases/download/v1.0.1/mnm1-1.0.1.fwsc",
     "file": "mnm1-1.0.1.fwsc",
@@ -15700,10 +16019,18 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/web/public/brand/matryoshka.png",
-    "alt": "Coral and yellow parent dolls with two teal siblings, connected by matching cable arms"
+    "src": "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/lcd_12000.png",
+    "alt": "Matryoshka on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/lcd_12000.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp1.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp2.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp3.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_mod1.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_mod2.png"
+   ],
    "install": {
     "url": "https://github.com/glvno/matryoshka/releases/download/v1.35.0/matryoshka-1.35.0.fwsc",
     "file": "matryoshka-1.35.0.fwsc",
@@ -15901,11 +16228,27 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/hirakos999/MODELAR/HEAD/docs/img/kaos-pad.png",
-    "alt": "The KAOS PAD screen"
+    "src": "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-playing.png",
+    "alt": "MODELAR on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/bars.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/fx.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/kaos-pad.png"
+   ],
+   "install": {
+    "url": "https://github.com/hirakos999/MODELAR/releases/download/v0.3/modelar-0.3.fwsc",
+    "file": "modelar-0.3.fwsc",
+    "version": "v0.3",
+    "source": "release",
+    "size": 610136,
+    "sha256": "14de4b6efdc5550149fe745158b22929d13fcfa6268bc751ace7eb27f21ffeac",
+    "product": "FM-1_42000300"
+   }
   },
   {
    "id": "m-vave/fm-1/brutal-fm",
@@ -16052,10 +16395,15 @@
     "manual": "https://inigohernandez.github.io/demake-synth/manual.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/InigoHernandez/demake-synth/HEAD/docs/hub/screen-4x.png",
-    "alt": "Demake on the FM-1: Home, synth 3's landscape"
+    "src": "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/screen-4x.png",
+    "alt": "Demake synth on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/screen-4x.png",
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/screen.png",
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/demake.gif"
+   ],
    "install": {
     "url": "https://github.com/InigoHernandez/demake-synth/releases/download/v0.4.25/demake-0.4.25.fwsc",
     "file": "demake-0.4.25.fwsc",
@@ -16148,10 +16496,16 @@
     "editor": "https://isod89.github.io/clipper-fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/isod89/clipper-fm1/HEAD/assets/logo/clipper-logo.png",
-    "alt": "Clipper"
+    "src": "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-grid.png",
+    "alt": "Clipper on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-steps.png"
+   ],
    "install": {
     "url": "https://github.com/isod89/clipper-fm1/releases/download/v1.3.1/clipper-1.3.1.fwsc",
     "file": "clipper-1.3.1.fwsc",
@@ -16470,10 +16824,14 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/HEAD/docs/scintilla.png",
-    "alt": "Scintilla on the emulated M-VAVE FM-1, playing the Laser Harp (Ring mod.) with laser beams above it"
+    "src": "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/main/docs/screen.png",
+    "alt": "Scintilla on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/main/docs/scintilla.png"
+   ],
    "install": {
     "url": "https://github.com/joakimeriksson/scintilla-fm1/releases/download/v0.3.3/scintilla-0.3.3.fwsc",
     "file": "scintilla-0.3.3.fwsc",
@@ -16511,10 +16869,18 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jsmith13/fm_lab/HEAD/docs/screen.png",
-    "alt": "FM Lab drawing algorithm 16 with a note held: operator 1 at the bottom as the only carrier, fed by operators 2, 3 and 5, with 4 above 3 and 6 above 5 carrying the feedback, and every box part filled to show how loud that operator is at this instant"
+    "src": "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/screen.png",
+    "alt": "FM Lab on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/screen.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/envelope.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/save.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/scope.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/solo.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/spectrum.png"
+   ],
    "install": {
     "url": "https://github.com/jsmith13/fm_lab/releases/download/v1.4.0/fmlab-1.4.0.fwsc",
     "file": "fmlab-1.4.0.fwsc",
@@ -16555,11 +16921,27 @@
     "play": "https://jsopdebeeck.github.io/fm1-delrio/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/HEAD/docs/img/screens.png",
-    "alt": "Four of the firmware's screens: the djembe's steps in HEARTBEAT, the capoeira's bateria in RODA ANGOLA, the gunga's SOUND page, and the tanpura playing"
+    "src": "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-playing.png",
+    "alt": "DelRio on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-berimbau.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-list.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-save.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-settings.png"
+   ],
+   "install": {
+    "url": "https://github.com/jsopdebeeck/fm1-delrio/releases/download/v1.0.1/delrio-1.0.1.fwsc",
+    "file": "delrio-1.0.1.fwsc",
+    "version": "v1.0.1",
+    "source": "release",
+    "size": 611354,
+    "sha256": "147cc72c6b071d73bf588a02fc57339239d6fa545791f731ce368c29c68a286f",
+    "product": "FM-1_48010001"
+   }
   },
   {
    "id": "m-vave/fm-1/finton",
@@ -16822,9 +17204,28 @@
    "links": {
     "editor": "https://cut-a-dor.sugarypixie10.chatgpt.site/dojo.html"
    },
-   "image": null,
-   "screens": [],
-   "install": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-live.gif",
+    "alt": "Cut-A-Dor on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-live.gif",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-0.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-8.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-9.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/screen-0.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-boot.png"
+   ],
+   "install": {
+    "url": "https://github.com/kidbee85-beep/cut-a-dor-release/releases/download/v1.2.1/Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
+    "file": "Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
+    "version": "v1.2.1",
+    "source": "release",
+    "size": 609696,
+    "sha256": "5d4be92061cc5bf1396d3ff599ac3a1ef9ec1261afe003b74e32f4298307f614",
+    "product": "FM-1_7010201"
+   }
   },
   {
    "id": "m-vave/fm-1/gnomad",
@@ -16898,11 +17299,27 @@
     "manual": "https://github.com/leonardoMirabal/frodhes/blob/HEAD/docs/MANUAL.md#6-presets"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/leonardoMirabal/frodhes/HEAD/docs/manual/img/overview.png?v=21956f19",
-    "alt": "The PERFORM, VOICE, PHASER and COMPRESSOR pages on the FM-1"
+    "src": "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/display.png",
+    "alt": "Frodhes on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/display.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/display2.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/arp.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/assign.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/browse.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/bypass.png"
+   ],
+   "install": {
+    "url": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes-0.9.17-c1.fwsc",
+    "file": "frodhes-0.9.17-c1.fwsc",
+    "version": "v0.9.17",
+    "source": "release",
+    "size": 612225,
+    "sha256": "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
+    "product": "FM-1_958"
+   }
   },
   {
    "id": "m-vave/fm-1/bytemania",
@@ -16934,11 +17351,27 @@
     "play": "https://fm1-emulator.atst.tools/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/llozd/bytemania/HEAD/docs/screens/main.png",
-    "alt": "The main screen"
+    "src": "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/main.png",
+    "alt": "Bytemania on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/main.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/cc-learn.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/cc.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/dual.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/edit-fx.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/edit.png"
+   ],
+   "install": {
+    "url": "https://github.com/llozd/bytemania/releases/download/v1.3.3/bytemania-1.3.3.fwsc",
+    "file": "bytemania-1.3.3.fwsc",
+    "version": "v1.3.3",
+    "source": "release",
+    "size": 610139,
+    "sha256": "65c2b0cc88e685ae6911ba503a74c528485740d827a38a717373dbcba656ec81",
+    "product": "FM-1_943"
+   }
   },
   {
    "id": "m-vave/fm-1/oplbox",
@@ -16966,8 +17399,19 @@
      "date": "2026-10-24T05:09:40Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/LXXero/oplbox/main/docs/screen.png",
+    "alt": "OPLBOX on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/docs/screen.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_editor_after_song_edit.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_editor_instrument.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_scope_muted.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_scope.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_tracker_melodic.png"
+   ],
    "install": {
     "url": "https://github.com/LXXero/oplbox/releases/download/v0.4.2/oplbox-0.4.2.fwsc",
     "file": "oplbox-0.4.2.fwsc",
@@ -17263,8 +17707,19 @@
     "play": "https://michaeljsmalley.github.io/synthesthetic/play/",
     "editor": "https://michaeljsmalley.github.io/synthesthetic/webapp/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-grid.png",
+    "alt": "Synthesthetic on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/images/m4-first-live-frame.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-steps.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/upstream-dinghy/screen.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/firmware/synthesthetic-0.3.fwsc",
     "file": "synthesthetic-0.3.fwsc",
@@ -17431,8 +17886,19 @@
     "manual": "https://github.com/Narti-Live/fm1-fm-plaits/blob/HEAD/MANUAL.md",
     "play": "https://narti-live.github.io/fm1-fm-plaits/play/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png",
+    "alt": "FM-PLAITS on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/groove.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/menu.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/reverb.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/seq.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/sound_string.png"
+   ],
    "install": null
   },
   {
@@ -17512,8 +17978,19 @@
     "manual": "https://norfolkhacker.github.io/braindancer/manual/",
     "editor": "https://norfolkhacker.github.io/braindancer/webapp/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png",
+    "alt": "Braindancer on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_tricks.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home_visual.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/assets/ui-art/art/01_home.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/docs/drumx-screen.png"
+   ],
    "install": null
   },
   {
@@ -17804,8 +18281,19 @@
     "manual": "https://github.com/joshbartlettband-web/album-fm1/blob/HEAD/album/docs/MANUAL.md",
     "play": "https://joshbartlettband-web.github.io/album-fm1/emu/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png",
+    "alt": "Album on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/img/screen-playing.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-knob.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-patch.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-hold.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/more/album.gif"
+   ],
    "install": null
   },
   {
@@ -17927,10 +18415,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/DimmKirr/core-fm1/HEAD/docs/ui/shells/modd/screenshots/home.png",
-    "alt": "modd home"
+    "src": "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/00_home.png",
+    "alt": "core-fm1 on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/modd/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/modd/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/01_env.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/02_lfo.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/vnl-1",
@@ -17962,10 +18458,18 @@
     "play": "https://pianomansam.github.io/fm1-vnl/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/pianomansam/fm1-vnl/HEAD/app/docs/img/vnl-now.png",
-    "alt": "The simple home screen: a spinning record beside the song, its key, chord, section and tempo"
+    "src": "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-main.png",
+    "alt": "VNL-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-main.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/site/img/main.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-bass.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-comp.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-drums.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-lead.png"
+   ],
    "install": {
     "url": "https://github.com/pianomansam/fm1-vnl/releases/download/v0.9.2/vnl-1-0.9.2.fwsc",
     "file": "vnl-1-0.9.2.fwsc",
@@ -18057,11 +18561,27 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/putchdev/opn-1/HEAD/docs/screens/fm1-sound.png",
-    "alt": "The FM-1 play screen: patch B1 04, its algorithm and the sound knobs"
+    "src": "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-arpeggio.png",
+    "alt": "OPN-1 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-arpeggio.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-envelopes.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-global.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-layer.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-lfo.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-operator.png"
+   ],
+   "install": {
+    "url": "https://github.com/putchdev/opn-1/releases/download/v2.0.1/opn1-2.0.1.fwsc",
+    "file": "opn1-2.0.1.fwsc",
+    "version": "v2.0.1",
+    "source": "release",
+    "size": 610131,
+    "sha256": "629394e97c3878eb9a7ffec2338a7191c452e6c2337d04669902e6f863f75739",
+    "product": "FM-1_950"
+   }
   },
   {
    "id": "m-vave/fm-1/sid-1",
@@ -18090,11 +18610,27 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/putchdev/sid-1/HEAD/docs/images/fm1-sound.png",
-    "alt": "The FM-1"
+    "src": "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-envelope.png",
+    "alt": "SID-1 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-envelope.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-filter.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-global.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-pulse.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-setup.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-sound.png"
+   ],
+   "install": {
+    "url": "https://github.com/putchdev/sid-1/releases/download/v1.0.1/sid1-1.0.1.fwsc",
+    "file": "sid1-1.0.1.fwsc",
+    "version": "v1.0.1",
+    "source": "release",
+    "size": 610131,
+    "sha256": "22b9e3d7f517da612926534f322504c82dda61c8f7af571dfa91f099283d1629",
+    "product": "FM-1_960"
+   }
   },
   {
    "id": "m-vave/fm-1/fizz",
@@ -18138,7 +18674,15 @@
     "https://raw.githubusercontent.com/Quixotic7/FIZZ/HEAD/mockups/png/line-01-idle.png",
     "https://raw.githubusercontent.com/Quixotic7/FIZZ/HEAD/mockups/png/mod-06-track-overview.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/Quixotic7/FIZZ/releases/download/v0.13.0/fizz-0.13.0.fwsc",
+    "file": "fizz-0.13.0.fwsc",
+    "version": "v0.13.0",
+    "source": "release",
+    "size": 1042154,
+    "sha256": "f695bf2256f948caa4782fdc0554df17bca83d4b61f23453a5414dec7c614da2",
+    "product": "FM-1_46001300"
+   }
   },
   {
    "id": "m-vave/fm-1/tonic",
@@ -18171,10 +18715,18 @@
     "manual": "https://github.com/RahelPuest/tonic-fm1/blob/HEAD/tonic/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/docs/screens.png",
-    "alt": "TONIC"
+    "src": "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/docs/img/home.png",
+    "alt": "Tonic on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/docs/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/tonic/docs/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/arp.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/braids.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/chord_page.png"
+   ],
    "install": {
     "url": "https://github.com/RahelPuest/tonic-fm1/releases/download/v0.12/tonic-0.12.fwsc",
     "file": "tonic-0.12.fwsc",
@@ -18213,7 +18765,15 @@
     "alt": "实际 C 固件 LCD：同一气息在主页与曲线页的读数，以及增强气息后光点的位置"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/rcell233/OpenIFW-fm1/main/firmware-bin/OpenIFW-FM1-0.4.7-rc1.fwsc",
+    "file": "OpenIFW-FM1-0.4.7-rc1.fwsc",
+    "version": "0.4.7",
+    "source": "repo",
+    "size": 610161,
+    "sha256": "eee0eb4f134389919779fcea5c2779d35f938359df3e297fb48b0810a68e0f8f",
+    "product": "FM-1_982"
+   }
   },
   {
    "id": "m-vave/fm-1/luogu",
@@ -18512,10 +19072,18 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/B1.gif",
-    "alt": "B1 drawbar organ on the M-VAVE FM-1"
+    "src": "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/15-ota-check-stage.png",
+    "alt": "B1 Drawbar Organ on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/15-ota-check-stage.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-off-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-on-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-pending-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/00-engine-mode-organ.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/00b-engine-mode-saw.png"
+   ],
    "install": {
     "url": "https://github.com/SikkenWorks/B1-Drawbar-Organ/releases/download/V5.9/SikkenWorks-B1-V5.9.fwsc",
     "file": "SikkenWorks-B1-V5.9.fwsc",
@@ -18585,10 +19153,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/HEAD/docs/img/kit.png",
-    "alt": "KIT"
+    "src": "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png",
+    "alt": "MNM-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kit.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kitmix.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lfo.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lock.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/scale.png"
+   ],
    "install": null
   },
   {
@@ -18618,10 +19194,18 @@
     "play": "https://slothpallas.github.io/mope-1/play/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/slothpallas/mope-1/HEAD/docs/img/sheet.png",
-    "alt": "the blob, through its parts"
+    "src": "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/00_idle.png",
+    "alt": "MOPE-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/00_idle.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/01_chord.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/02b_env_schematic.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/02c_lfo_schematic.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/04_lasers.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/05_tears_chorus.png"
+   ],
    "install": null
   },
   {
@@ -18692,8 +19276,17 @@
     "editor": "https://spiralfractalplugins.github.io/spiralfm1/webapp/editor/",
     "manual": "https://github.com/Spiralfractalplugins/spiralfm1/blob/HEAD/docs/MANUAL.md"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png",
+    "alt": "SPIRALFM1 on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-steps.png"
+   ],
    "install": null
   },
   {
@@ -18777,10 +19370,13 @@
     "editor": "https://sylarpu-x.github.io/nightfall-fm1/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/SylarPu-X/nightfall-fm1/HEAD/docs/studio-preview.jpg",
-    "alt": "NIGHTFALL Studio browser preview"
+    "src": "https://raw.githubusercontent.com/SylarPu-X/nightfall-fm1/main/docs/terrain-preview.png",
+    "alt": "NIGHTFALL on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/SylarPu-X/nightfall-fm1/main/docs/terrain-preview.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/SylarPu-X/nightfall-fm1/main/web/firmware/NIGHTFALL-FM1-999-GREEN2.fwsc",
     "file": "NIGHTFALL-FM1-999-GREEN2.fwsc",
@@ -18886,10 +19482,13 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/HEAD/docs/images/screen-playing.png",
-    "alt": "Cat Piano screen"
+    "src": "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png",
+    "alt": "Cat Piano on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png"
+   ],
    "install": null
   },
   {
@@ -19029,8 +19628,14 @@
     "archived": false,
     "release": null
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png",
+    "alt": "RIFT on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png"
+   ],
    "install": null
   },
   {
@@ -19191,10 +19796,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/zvenson/shineon/HEAD/docs/screen.png",
-    "alt": "Shine On"
+    "src": "https://raw.githubusercontent.com/zvenson/shineon/main/docs/screen.png",
+    "alt": "Shine On on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/shineon/main/docs/screen.png"
+   ],
    "install": {
     "url": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-3.5.2.fwsc",
     "file": "shineon-3.5.2.fwsc",
@@ -19237,10 +19845,18 @@
     "cheatsheet": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/blob/HEAD/cheatsheet.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/HEAD/docs/img/promo.png",
-    "alt": "K-WASUB, a modern bass synth for the M-VAVE FM-1"
+    "src": "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/g-home.png",
+    "alt": "K-WASUB on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/g-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/k-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/p-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/rb-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/rbc-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/s-home.png"
+   ],
    "install": {
     "url": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/releases/download/v1.2.9b/k-wasub-1.2.9b.fwsc",
     "file": "k-wasub-1.2.9b.fwsc",
@@ -19275,10 +19891,13 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Hi-Fi-Hopes/Zen-Lite/HEAD/docs/screen.png",
-    "alt": "Zen-Lite's screen"
+    "src": "https://raw.githubusercontent.com/Hi-Fi-Hopes/Zen-Lite/main/docs/screen.png",
+    "alt": "Zen-Lite on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/Hi-Fi-Hopes/Zen-Lite/main/docs/screen.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/dreadnought",
@@ -19356,10 +19975,18 @@
     "manual": "https://github.com/devrvega/CRT-4/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/devrvega/CRT-4/HEAD/docs/img/crt4.gif",
-    "alt": "CRT-4 on the FM-1's screen: the 2600, the C64, the NES, the PC Engine, the Genesis, the Game Boy, the SNES, the PlayStation and the N64"
+    "src": "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-2600.png",
+    "alt": "CRT-4 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-2600.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-boot.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-c64.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-chords.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-drums.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-fx.png"
+   ],
    "install": {
     "url": "https://github.com/devrvega/CRT-4/releases/download/v1.0.0/crt4-1.0.0.fwsc",
     "file": "crt4-1.0.0.fwsc",
@@ -19401,10 +20028,18 @@
     "manual": "https://github.com/devrvega/SEQ-4/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/devrvega/SEQ-4/HEAD/docs/img/seq4.gif",
-    "alt": "SEQ-4 on the FM-1's screen: the grid of a melody, chords, drums"
+    "src": "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-chord.png",
+    "alt": "SEQ-4 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-chord.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-drums.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-harmony.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-lanes.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-menu.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-mono.png"
+   ],
    "install": {
     "url": "https://github.com/devrvega/SEQ-4/releases/download/v1.0.0/seq4-1.0.0.fwsc",
     "file": "seq4-1.0.0.fwsc",
@@ -19631,8 +20266,19 @@
    "links": {
     "manual": "https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/blob/HEAD/docs/RED-MASS-English-Guide.md"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home-new-preset.png",
+    "alt": "RED MASS VAMPIRE OS on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home-new-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home-old-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/browse-new-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/drum.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/env.png"
+   ],
    "install": null
   },
   {
@@ -19810,10 +20456,18 @@
     "manual": "https://moondaw.com/manual.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/HEAD/docs/readme/wordmark.png",
-    "alt": "MOONDAW"
+    "src": "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/docs/readme/home.png",
+    "alt": "MOONDAW on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/docs/readme/home.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/docs/readme/playing.gif",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/1-figures.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/2-pill.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/3-both-rule.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/5-chosen.png"
+   ],
    "install": null
   },
   {
@@ -19962,8 +20616,14 @@
     "editor": "https://thebigbeat.app/editor/",
     "play": "https://thebigbeat.app/compas/play/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/TexasRADIO/compas-firmware/main/docs/media/compas-screen.png",
+    "alt": "Compás on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/TexasRADIO/compas-firmware/main/docs/media/compas-screen.png"
+   ],
    "install": {
     "url": "https://github.com/TexasRADIO/compas-firmware/releases/download/compas-v1.3/compas-1.3-en.fwsc",
     "file": "compas-1.3-en.fwsc",
@@ -20005,11 +20665,27 @@
     "play": "https://esbenvb.github.io/fm1-dx747/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/esbenvb/fm1-dx747/HEAD/docs/screens-overview-4x2.png",
-    "alt": "DX747 screens: boot logo, parts, keysplit range, velocity window, mixer, master filter, scenes and MIDI monitor"
+    "src": "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/1a-parts-default.png",
+    "alt": "DX747 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/1a-parts-default.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/00-startup-t0-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/01-startup-t300-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/02-boot-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/06-edit-again-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/16-glo-again-overview.png"
+   ],
+   "install": {
+    "url": "https://github.com/esbenvb/fm1-dx747/releases/download/v0.1/FM1_DX747.fwsc",
+    "file": "FM1_DX747.fwsc",
+    "version": "v0.1",
+    "source": "release",
+    "size": 487988,
+    "sha256": "91f9acd06e37cea10d2af519d74a50343507709f5edd69b635d7711b69520934",
+    "product": "FM-1_8747747"
+   }
   },
   {
    "id": "m-vave/fm-1/guru-600",
@@ -20041,11 +20717,27 @@
     "editor": "https://guru-600.com/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/media/fm1-guru-600.webp",
-    "alt": "The M-VAVE FM-1 running the Guru-600"
+    "src": "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/media/screen-home.webp",
+    "alt": "Guru-600 on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/media/screen-home.webp",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/img/page_home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_play.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/pg_home.png"
+   ],
+   "install": {
+    "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.4.3/guru-600-1.4.3.fwsc",
+    "file": "guru-600-1.4.3.fwsc",
+    "version": "v1.4.3",
+    "source": "release",
+    "size": 619265,
+    "sha256": "48bb2182b6ecf32afbff4bfa06020e7b70adf6ab5fc1520ce7a2effb51d76219",
+    "product": "FM-1_600600"
+   }
   },
   {
    "id": "m-vave/fm-1/april-os",
@@ -20176,10 +20868,15 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/HEAD/docs/img/welcome.png",
-    "alt": "The welcome screen"
+    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/slideshow.png",
+    "alt": "Mocky on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/slideshow.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/step.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/welcome.png"
+   ],
    "install": {
     "url": "https://github.com/charlesvestal/fm1-mocky/releases/download/v0.9.3/mocky-0.9.3.fwsc",
     "file": "mocky-0.9.3.fwsc",
@@ -20306,10 +21003,18 @@
     "play": "https://charlesvestal.github.io/fm1-radio/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-radio/HEAD/docs/img/home.png",
-    "alt": "Home: a station in Amsterdam, with the four knobs"
+    "src": "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/home.png",
+    "alt": "fm1-radio on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/site/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/browse.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/fx.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/help.png"
+   ],
    "install": null
   },
   {
@@ -20627,8 +21332,14 @@
      "date": "2026-11-10T02:06:31Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/adamcharleswilsonmusic-code/Hungry-Travis/main/firmware-hub.png",
+    "alt": "Hungry Travis on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/adamcharleswilsonmusic-code/Hungry-Travis/main/firmware-hub.png"
+   ],
    "install": {
     "url": "https://github.com/adamcharleswilsonmusic-code/Hungry-Travis/releases/download/fm1-797/HUNGRY-TRAVIS-FM-1_797.fwsc",
     "file": "HUNGRY-TRAVIS-FM-1_797.fwsc",
@@ -20973,10 +21684,13 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/zvenson/dinghy/HEAD/docs/screen.png",
-    "alt": "Dinghy"
+    "src": "https://raw.githubusercontent.com/zvenson/dinghy/main/docs/screen.png",
+    "alt": "Dinghy on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/dinghy/main/docs/screen.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fm1-bootloader",
@@ -21209,10 +21923,14 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/HEAD/docs/media/firmwares.gif",
-    "alt": "The emulated FM-1's front panel running fifteen of the firmwares in turn"
+    "src": "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/master/docs/paper/fig/felucca_lcd.png",
+    "alt": "fm1-emu on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/master/docs/paper/fig/felucca_lcd.png",
+    "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/master/docs/paper/fig/fxpage.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/felucca-emulator-with-midi-knob-control",
@@ -22984,10 +23702,15 @@
     "play": "https://chancethemaker.github.io/felucca-smk/simulator.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/HEAD/web/screenshots/smk/studio-browser.webp",
-    "alt": "Felucca SMK Studio in Stage Red, running browser audio"
+    "src": "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-envelope.png",
+    "alt": "Felucca SMK on the display",
+    "display": true
    },
-   "screens": []
+   "screens": [
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-envelope.png",
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-mix.png",
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-steps.png"
+   ]
   },
   {
    "id": "m-vave/smk-37/vector37",
@@ -23187,10 +23910,15 @@
     "editor": "https://echoe.github.io/argo_fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/HEAD/docs/pics/patterns.png",
-    "alt": ""
+    "src": "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/generative_arp.png",
+    "alt": "Felucca 8 Patterns on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/generative_arp.png",
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/patterns.png",
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/preset_swap.png"
+   ],
    "install": null
   },
   {
@@ -23438,8 +24166,19 @@
     "play": "https://izumoe.github.io/yanfei/webapp/try/",
     "editor": "https://izumoe.github.io/yanfei/webapp/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png",
+    "alt": "Yanfei on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/dmg-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/drum-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/fm6-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/modal-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/nes-home.png"
+   ],
    "install": null
   },
   {
@@ -23632,10 +24371,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/synthi/fm1-1971/HEAD/docs/panel.jpg",
-    "alt": "FM-1 controls"
+    "src": "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png",
+    "alt": "1971 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cz_knobs.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_dropping.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum_knobs.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_fm6_knobs.png"
+   ],
    "install": null
   },
   {
@@ -23787,8 +24534,17 @@
      "date": "2026-11-25T09:44:34Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-grid.png",
+    "alt": "SPAMPY on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-steps.png"
+   ],
    "install": {
     "url": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949/releases/download/v1.2-r080/spampy-1.2-r080.fwsc",
     "file": "spampy-1.2-r080.fwsc",
@@ -23870,10 +24626,16 @@
     "manual": "https://github.com/y6zkcqnf5r-hue/fm1-fm80s/blob/HEAD/GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/HEAD/assets/logo/fm80s-splash.png",
-    "alt": "FM80S"
+    "src": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-grid.png",
+    "alt": "FM80S on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-steps.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/docs/firmware/sloop-2.5.fwsc",
     "file": "sloop-2.5.fwsc",
@@ -23963,10 +24725,16 @@
     "editor": "https://renebohne.github.io/sloop-fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/renebohne/sloop-fm1/HEAD/assets/screens/sloop-2.3-screens.png",
-    "alt": "SLOOP 2.3 screens on the FM-1"
+    "src": "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-grid.png",
+    "alt": "SLOOP Floyd FM on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-steps.png"
+   ],
    "install": {
     "url": "https://github.com/renebohne/sloop-fm1/releases/download/v2.4/felucca-2.4.fwsc",
     "file": "felucca-2.4.fwsc",
@@ -24150,11 +24918,25 @@
     "manual": "https://github.com/Leeman1982/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/HEAD/assets/screens/sloop-2.6-screens.png",
-    "alt": "SLOOP 2.6 screens on the FM-1"
+    "src": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-grid.png",
+    "alt": "Videodrome on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-steps.png"
+   ],
+   "install": {
+    "url": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/docs/firmware/sloop-2.8.fwsc",
+    "file": "sloop-2.8.fwsc",
+    "version": "2.8",
+    "source": "repo",
+    "size": 610035,
+    "sha256": "fb69b4311790eb7ec09498be16ae2b71bd681840e221c0d8cfdb26fb5f9a2928",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/karma",
@@ -24188,10 +24970,18 @@
     "editor": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/HEAD/docs/img/acid.png",
-    "alt": "KARMA on the FM-1: the ACID track"
+    "src": "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-grid.png",
+    "alt": "KARMA on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-steps.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/web/landing/img/home.png"
+   ],
    "install": {
     "url": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/download/v3.1.6/karma-3.1.6.fwsc",
     "file": "karma-3.1.6.fwsc",
@@ -24269,8 +25059,19 @@
    "links": {
     "manual": "https://kuwamashine.com/mashine-4-mpe/guide/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/site/m4-assets/player-screen.png",
+    "alt": "Mashine 4 MPE on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/site/m4-assets/player-screen.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-drum-grid.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-factory-sets.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-fx.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-player.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-user-sets.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/site/install-lab/mashine-4-mpe-0.5.5-lab.fwsc",
     "file": "mashine-4-mpe-0.5.5-lab.fwsc",
@@ -24346,10 +25147,16 @@
     "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/pahaM6nzucE/maxresdefault.jpg",
-    "alt": "FoMni-1, which Jambox FM-1 is forked from, running on the FM-1 (watch on YouTube)"
+    "src": "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png",
+    "alt": "Jambox FM-1 on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-pads.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-rhythm.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-strum.png"
+   ],
    "install": null
   },
   {
@@ -24406,10 +25213,18 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/HEAD/assets/tutorial/0.26.23-ns1/home.png",
-    "alt": "Crepuscular Homunculus HOME display"
+    "src": "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/hub/home-0.26.19.png",
+    "alt": "TERKINSTEIN on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/hub/home-0.26.19.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/hub/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/tutorial/0.26.23-ns1/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/tutorial/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-240.gif",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-480.gif"
+   ],
    "install": null
   },
   {
@@ -24465,8 +25280,15 @@
     "archived": true,
     "release": null
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png",
+    "alt": "Trawler on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_8x12.png"
+   ],
    "install": null
   },
   {
@@ -24816,8 +25638,15 @@
    "links": {
     "play": "https://ejtb76.github.io/amenity/emu/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/ejtb76/amenity/main/docs/screen.png",
+    "alt": "Amenity on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/ejtb76/amenity/main/docs/screen.png",
+    "https://raw.githubusercontent.com/ejtb76/amenity/main/app/site/img/screen.png"
+   ],
    "install": {
     "url": "https://github.com/ejtb76/amenity/releases/download/v2.1.1/amenity-2.1.1.fwsc",
     "file": "amenity-2.1.1.fwsc",
@@ -24859,10 +25688,18 @@
     "editor": "https://michaelaperry.github.io/MIKU-FM1/editor.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/site/media/screens/stage.png",
-    "alt": "STAGE: her face and the syllable dial"
+    "src": "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/screens/stage.png",
+    "alt": "Miku-FM on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/screens/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/site/media/screens/stage-english.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/site/media/screens/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/device-theme/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/dx7-bank/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/neon-console/stage.png"
+   ],
    "install": {
     "url": "https://github.com/MichaelAPerry/MIKU-FM1/releases/download/v0.9/miku-fm-0.9.fwsc",
     "file": "miku-fm-0.9.fwsc",
@@ -24931,10 +25768,18 @@
     "play": "https://github.com/28spawn/m-vave-pocket-amp-onyx/blob/HEAD/custom-fw/emu/ui.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/HEAD/docs/images/03_moving_block.png",
-    "alt": "8-Block Signal Grid"
+    "src": "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png",
+    "alt": "M-VAVE Pocket AMP Custom Firmware (Onyx) on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/04_param_edit.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/05_eq_editor.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/06_tuner.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/07_groove.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/08_bank_mode.png"
+   ],
    "install": null
   },
   {
@@ -25166,10 +26011,18 @@
     "video": "https://youtube.com/shorts/WtvuUBjDFCo"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/stephencummins/fm1-aisling/HEAD/docs/card.png",
-    "alt": "AISLING: a gold 8-bit harp on green"
+    "src": "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-main.png",
+    "alt": "AISLING on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-main.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/fx1-idle.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/fx1-screen.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-arc.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-atmos.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-drone.png"
+   ],
    "install": {
     "url": "https://github.com/stephencummins/fm1-aisling/releases/download/v1.8/aisling-1.8.fwsc",
     "file": "aisling-1.8.fwsc",
@@ -25257,8 +26110,14 @@
     "archived": false,
     "release": null
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png",
+    "alt": "Microton on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png"
+   ],
    "install": null
   },
   {
@@ -25470,11 +26329,27 @@
     "play": "https://chasedeanda.github.io/cord-fm1/play/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/chasedeanda/cord-fm1/HEAD/docs/images/house-style/mascots-playing.gif",
-    "alt": "Actual firmware playback: Devil in Ember and Cat in Plum, with changing chords, phrase playheads and animated beat rings"
+    "src": "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/home.png",
+    "alt": "CORD on the display",
+    "display": true
    },
-   "screens": [],
-   "install": null
+   "screens": [
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/home.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home-groove.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-play-settings.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home-groove.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home.png"
+   ],
+   "install": {
+    "url": "https://github.com/chasedeanda/cord-fm1/releases/download/v1.0.3/cord-1.0.3.fwsc",
+    "file": "cord-1.0.3.fwsc",
+    "version": "v1.0.3",
+    "source": "release",
+    "size": 610401,
+    "sha256": "249d4d1802725b245bad395156360c0c8c42d261c89c83b98eee8d2f6a2a8643",
+    "product": "FM-1_26730001"
+   }
   },
   {
    "id": "m-vave/fm-1/obssynth",
@@ -25703,10 +26578,18 @@
     "play": "https://quixotic7.github.io/evilgenius/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/site/img/00c-idle-title.png",
-    "alt": "The title screen"
+    "src": "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/mock/02-home-sid.png",
+    "alt": "EVIL GENIUS on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/mock/02-home-sid.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/mock/03-home-vox.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00-idle.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00b-idle-drop.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00c-idle-title.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00d-idle-fall.png"
+   ],
    "install": {
     "url": "https://github.com/Quixotic7/evilgenius/releases/download/v0.1.4/evilgenius-0.1.4.fwsc",
     "file": "evilgenius-0.1.4.fwsc",
@@ -25800,10 +26683,18 @@
     "cheatsheet": "https://daviddwlee84.github.io/fm1-morse/web/cheatsheet.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/HEAD/docs/screen.png",
-    "alt": "MORSE on the FM-1"
+    "src": "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/settings_start.png",
+    "alt": "MORSE on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/settings_start.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screen.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/boot.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart_edit.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart_save.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart.png"
+   ],
    "install": {
     "url": "https://github.com/daviddwlee84/fm1-morse/releases/download/v0.8/morse-0.8.fwsc",
     "file": "morse-0.8.fwsc",
@@ -26036,8 +26927,19 @@
    "links": {
     "play": "https://leonardolopezchavira.github.io/sq80-fm1/emu/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-playing.png",
+    "alt": "SQ-80 for FM-1 on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/app/docs/img/play.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-ready.png"
+   ],
    "install": {
     "url": "https://github.com/leonardolopezchavira/sq80-fm1/releases/download/v0.14.0/sq80-0.14.0.fwsc",
     "file": "sq80-0.14.0.fwsc",
@@ -26126,8 +27028,19 @@
      "date": "2026-11-23T16:59:04Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/home.png",
+    "alt": "RDPNO on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/home.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/env.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/fx.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/img/rdpno-480.jpg",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/img/rdpno.jpg"
+   ],
    "install": {
     "url": "https://github.com/R-Jeb/rdpno-fm1/releases/download/v0.3.3/rdpno-0.3.3.fwsc",
     "file": "rdpno-0.3.3.fwsc",
@@ -26221,10 +27134,18 @@
     "manual": "https://github.com/alex32125/cardbox/blob/HEAD/docs/GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/alex32125/cardbox/HEAD/docs/screenshots/cardbox_features.png",
-    "alt": "Cardbox's screens"
+    "src": "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/04_arrangement_playing.png",
+    "alt": "Cardbox on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/04_arrangement_playing.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/00_songs.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/01_opening_deal.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/02_opening.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/03_arrangement.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/07_piano_roll.png"
+   ],
    "install": {
     "url": "https://github.com/alex32125/cardbox/releases/download/v0.4/cardbox_v0.4.fwsc",
     "file": "cardbox_v0.4.fwsc",
@@ -26265,10 +27186,14 @@
     "play": "https://ejtb76.github.io/FMLarynx/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ejtb76/FMLarynx/HEAD/docs/screen.png",
-    "alt": "FMLarynx"
+    "src": "https://raw.githubusercontent.com/ejtb76/FMLarynx/main/docs/screen.png",
+    "alt": "FMLarynx on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/ejtb76/FMLarynx/main/docs/screen.png",
+    "https://raw.githubusercontent.com/ejtb76/FMLarynx/main/app/site/img/screen.png"
+   ],
    "install": {
     "url": "https://github.com/ejtb76/FMLarynx/releases/download/v0.4.2/fmlarynx-0.4.2.fwsc",
     "file": "fmlarynx-0.4.2.fwsc",
@@ -26503,10 +27428,18 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/nasonliu/retrodash/HEAD/docs/screens/retrodash-dual.png",
-    "alt": "RetroDash battle screen"
+    "src": "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-play.png",
+    "alt": "RetroDash on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-play.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/midi-live.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/mockup/screens/play.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screen.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-midi.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-results.png"
+   ],
    "install": null
   },
   {
@@ -26536,10 +27469,18 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/HEAD/web/site_media/preview.gif",
-    "alt": "FM-1 Midi-Mania played on an FM-1: notes fall on its screen while the keys are played"
+    "src": "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-bass-chromatic.png",
+    "alt": "FM-1 Midi-Mania on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-bass-chromatic.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-bass-strings.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-drums.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-guitar-chromatic.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-guitar-strings.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-keys27.png"
+   ],
    "install": {
     "url": "https://github.com/shan-sherif/fm-1-midi-mania/releases/download/v0.9.4/midi-mania-0.9.4.fwsc",
     "file": "midi-mania-0.9.4.fwsc",
@@ -26582,10 +27523,18 @@
     "play": "https://kevinelliott.github.io/fm-1-agent-deck/play/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/HEAD/docs/intro.gif",
-    "alt": "An FM-1 in White and Blue running Agent Deck. Its screen plays through the firmware: the splash, waiting for the host, the GRID with a blocked agent calling, DETAIL with the prompt, INFO and DIFF, APPROVALS and ALL CLEAR, the GRID as boxes, the MENU and ABOUT"
+    "src": "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/firmware-build/docs/screen.png",
+    "alt": "Agent Deck on the display",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/firmware-build/docs/screen.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/firmware/screen-grid.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-about.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-all-clear.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-approvals.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-boxes-4.png"
+   ],
    "install": {
     "url": "https://github.com/kevinelliott/fm-1-agent-deck/releases/download/v0.7/agtdeck-0.7.fwsc",
     "file": "agtdeck-0.7.fwsc",
@@ -26645,6 +27594,2497 @@
     "size": 479796,
     "sha256": "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
     "product": "FM-1_8000014"
+   }
+  },
+  {
+   "id": "ableton/move/chordbox",
+   "slug": "chordbox",
+   "name": "ChordBox",
+   "url": "https://github.com/simonmueller-git/ChordBox",
+   "external": false,
+   "description": "DIY chord and bass instrument for the Ableton Move: ESP32-S3 firmware, wiring, BOM, 672 MIDI chord progressions.",
+   "brand": "ableton",
+   "device": "move",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "simonmueller-git",
+    "repo": "ChordBox",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-31T19:40:14Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/simonmueller-git/ChordBox/HEAD/docs/images/02_chord_playing.png",
+    "alt": "The chord screen"
+   }
+  },
+  {
+   "id": "ableton/move/ultimate-midi-controller",
+   "slug": "ultimate-midi-controller",
+   "name": "ultimate-midi-controller",
+   "url": "https://github.com/jwex1000/ultimate-midi-controller",
+   "external": false,
+   "description": "A deep midi controller for Ableton Move and the Schwung alternative firmware",
+   "brand": "ableton",
+   "device": "move",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "jwex1000",
+    "repo": "ultimate-midi-controller",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-05-07T13:34:41Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "ableton/move/kwahzolin-move",
+   "slug": "kwahzolin-move",
+   "name": "kwahzolin-move",
+   "url": "https://github.com/kwahzee/kwahzolin-move",
+   "external": false,
+   "description": "A benjolin-inspired synthesizer module for the Ableton Move unofficial firmware 'Schwung'.",
+   "brand": "ableton",
+   "device": "move",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "kwahzee",
+    "repo": "kwahzolin-move",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-04-10T01:28:15Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.2.7",
+     "date": "2026-04-10T01:07:22Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "ableton/move/deforme-move",
+   "slug": "deforme-move",
+   "name": "deforme-move",
+   "url": "https://github.com/filliformes/deforme-move",
+   "external": false,
+   "description": "Meta-modulator audio FX for Ableton Move, built for the Schwung framework.  Merges Mutable Instruments Warps + Parasites firmware into a single audio effect with cross-track modulator routing, line-in/mic capture, and internal oscillator.",
+   "brand": "ableton",
+   "device": "move",
+   "category": "Effects",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "filliformes",
+    "repo": "deforme-move",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-03-31T16:46:51Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "akai/mpc-sample/sampqol-os",
+   "slug": "sampqol-os",
+   "name": "SampQOL-OS",
+   "url": "https://github.com/snarebes/SampQOL-OS",
+   "external": false,
+   "description": "SampQOL OS: a free SD-card mod for the Akai MPC Sample (firmware 1.3.0)",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "snarebes",
+    "repo": "SampQOL-OS",
+    "stars": 144,
+    "license": null,
+    "pushedAt": "2026-12-03T19:09:42Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.5.0",
+     "date": "2026-12-03T19:09:42Z"
+    }
+   },
+   "links": {
+    "manual": "https://snarebes.github.io/SampQOL-OS/"
+   },
+   "image": null
+  },
+  {
+   "id": "akai/mpc-sample/sampleboot",
+   "slug": "sampleboot",
+   "name": "SampleBoot",
+   "url": "https://github.com/pxcm/SampleBoot",
+   "external": false,
+   "description": "One card, every OS: a boot selector for the Akai MPC Sample. Pick the stock firmware, Melodee, SampQOL OS or any custom OS with the encoder at power-on.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://sampleboot.com/",
+   "github": {
+    "owner": "pxcm",
+    "repo": "SampleBoot",
+    "stars": 39,
+    "license": null,
+    "pushedAt": "2026-12-03T23:03:16Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.0.6",
+     "date": "2026-12-03T23:03:16Z"
+    }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/pxcm/SampleBoot/HEAD/docs/images/sampleboot-hero.png",
+    "alt": "SampleBoot on the MPC Sample: the stock firmware and two custom OSes in the boot menu"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/virtual-mpc-sample",
+   "slug": "virtual-mpc-sample",
+   "name": "virtual-mpc-sample",
+   "url": "https://github.com/orrpunk-art/virtual-mpc-sample",
+   "external": false,
+   "description": "Akai MPC Sample stock firmware running in QEMU, with the whole device in your browser. Unofficial; no firmware included.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "orrpunk-art",
+    "repo": "virtual-mpc-sample",
+    "stars": 36,
+    "license": "MIT",
+    "pushedAt": "2026-11-29T11:58:12Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/orrpunk-art/virtual-mpc-sample/HEAD/docs/img/panel.jpg",
+    "alt": "Virtual MPC Sample: rear panel with jacks on top, the device below, the rack of virtual\ndevices on the right"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/mpc-sample-rhythmer-os",
+   "slug": "mpc-sample-rhythmer-os",
+   "name": "mpc-sample-rhythmer-os",
+   "url": "https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os",
+   "external": false,
+   "description": "Free and open-source firmware for MPC Sample. 22 instrument entries, 36 Rhythmer Kits, sound design, GEN, Acid and Break. Built on Melodee.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://jazzyrhythmer.github.io/mpc-sample/",
+   "github": {
+    "owner": "jazzyrhythmer",
+    "repo": "mpc-sample-rhythmer-os",
+    "stars": 24,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T11:41:51Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.3.0",
+     "date": "2026-11-25T19:52:03Z"
+    }
+   },
+   "links": {
+    "manual": "https://jazzyrhythmer.github.io/mpc-sample/manual/quickstart.html"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/update-030.jpg",
+    "alt": "RHYTHMER OS 0.3.0 release film"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/mpc-sample-lab",
+   "slug": "mpc-sample-lab",
+   "name": "mpc-sample-lab",
+   "url": "https://github.com/gospodindilly-ops/mpc-sample-lab",
+   "external": false,
+   "description": "Akai MPC Sample research: control-surface protocol, audio and display notes, own Sample Mode firmware that runs from RAM",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "gospodindilly-ops",
+    "repo": "mpc-sample-lab",
+    "stars": 20,
+    "license": null,
+    "pushedAt": "2026-10-24T19:32:11Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "akai/mpc-sample/samplemods",
+   "slug": "samplemods",
+   "name": "samplemods",
+   "url": "https://github.com/2wenty2wo/samplemods",
+   "external": false,
+   "description": "Community catalog of Akai MPC Sample mods, add-ons, apps, games, tools and guides",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://samplemods.com",
+   "github": {
+    "owner": "2wenty2wo",
+    "repo": "samplemods",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2026-12-04T13:43:16Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/2wenty2wo/samplemods/HEAD/static/og-default.png",
+    "alt": "Sample Mods: mods, apps, games & tools for the Akai MPC Sample"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/mpc-sample-sdk",
+   "slug": "mpc-sample-sdk",
+   "name": "mpc-sample-sdk",
+   "url": "https://github.com/ioma8/mpc-sample-sdk",
+   "external": false,
+   "description": "Memory-safe Rust mod SDK for the Akai MPC Sample 1.3.0.12",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "ioma8",
+    "repo": "mpc-sample-sdk",
+    "stars": 13,
+    "license": "MIT",
+    "pushedAt": "2026-12-01T19:41:57Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.7.4",
+     "date": "2026-11-17T15:15:40Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "akai/mpc-sample/mpselector",
+   "slug": "mpselector",
+   "name": "mpselector",
+   "url": "https://github.com/fomoPhil/mpselector",
+   "external": false,
+   "description": "One card, many firmwares. A microSD launcher for the Akai MPC Sample: turn the dial to pick which app or mod runs.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://philwoolley.com/mpselector/",
+   "github": {
+    "owner": "fomoPhil",
+    "repo": "mpselector",
+    "stars": 12,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-01T16:20:25Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.3.0",
+     "date": "2026-12-01T16:20:25Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/fomoPhil/mpselector/blob/HEAD/docs/guide.png"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/fomoPhil/mpselector/HEAD/docs/hero.png",
+    "alt": "An MPC Sample showing MP Selector, next to a microSD card labelled \"One card, many firmwares\""
+   }
+  },
+  {
+   "id": "akai/mpc-sample/henryskillz-mpc-sample-mod-kit",
+   "slug": "henryskillz-mpc-sample-mod-kit",
+   "name": "henryskillz-mpc-sample-mod-kit",
+   "url": "https://github.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit",
+   "external": false,
+   "description": "Nine insert effects and workflow tools for the Akai MPC Sample. Check device, firmware and download status at henryskillz.com/dsb. Unofficial.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://holla-back-entertainment.github.io/henryskillz-mpc-sample-mod-kit/press/",
+   "github": {
+    "owner": "Holla-Back-Entertainment",
+    "repo": "henryskillz-mpc-sample-mod-kit",
+    "stars": 7,
+    "license": "MIT",
+    "pushedAt": "2026-12-04T04:05:00Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.8.0",
+     "date": "2026-11-17T20:36:54Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit/blob/HEAD/docs/USER-GUIDE.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit/HEAD/assets/screens/seq-desk.png",
+    "alt": "SEQ page redrawn as a desk: VU meter, tempo, output LEDs, transport"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/gridzilla",
+   "slug": "gridzilla",
+   "name": "GRIDZILLA",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA",
+   "external": false,
+   "description": "GRIDZILLA for Akai MPC Sample firmware 1.3 ONLY — compiled package, guide and video. Firmware 1.4 has its own repository: GRIDZILLA-1.4.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://zootedandrebooted.github.io/GRIDZILLA/",
+   "github": {
+    "owner": "ZootedandRebooted",
+    "repo": "GRIDZILLA",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-02T21:33:27Z",
+    "archived": false,
+    "release": {
+     "tag": "GRIDZILLA",
+     "date": "2026-11-13T17:13:41Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/MIXER-GUIDE.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/ZootedandRebooted/GRIDZILLA/main/screens/articulation-preview.png",
+    "alt": ""
+   }
+  },
+  {
+   "id": "akai/mpc-sample/koala-mpc-os",
+   "slug": "koala-mpc-os",
+   "name": "koala-mpc-os",
+   "url": "https://github.com/rmw5287/koala-mpc-os",
+   "external": false,
+   "description": "Building a Koala Sampler-style firmware on MPC-SAMPLE",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "rmw5287",
+    "repo": "koala-mpc-os",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-09T02:26:20Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "akai/mpc-sample/touch-sample",
+   "slug": "touch-sample",
+   "name": "touch-sample",
+   "url": "https://github.com/savilionmusic/touch-sample",
+   "external": false,
+   "description": "Free experimental MPC Sample emulator companion for MPC Touch. Firmware supplied separately by the user.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "savilionmusic",
+    "repo": "touch-sample",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-11T04:40:48Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/savilionmusic/touch-sample/blob/HEAD/docs/MANUAL.md",
+    "cheatsheet": "https://github.com/savilionmusic/touch-sample/blob/HEAD/CONTROL_MAP.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/savilionmusic/touch-sample/HEAD/assets/touch-sample.png",
+    "alt": "Touch Sample — SAV LAB"
+   }
+  },
+  {
+   "id": "akai/mpc-sample/gridzilla-1-4",
+   "slug": "gridzilla-1-4",
+   "name": "GRIDZILLA-1.4",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4",
+   "external": false,
+   "description": "🟢 READY TO DOWNLOAD — GRIDZILLA for MPC Sample firmware 1.4. Automatic startup installer + all nine Henry Skillz effects included. Download below.",
+   "brand": "akai",
+   "device": "mpc-sample",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest",
+   "github": {
+    "owner": "ZootedandRebooted",
+    "repo": "GRIDZILLA-1.4",
+    "stars": 1,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-02T21:24:50Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.4.0",
+     "date": "2026-11-27T06:56:53Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/HEAD/MIXER-GUIDE.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/ZootedandRebooted/GRIDZILLA-1.4/HEAD/screens/arranger.png",
+    "alt": "Full-screen Arranger with larger color-coded pad lanes"
+   }
+  },
+  {
+   "id": "akai/mpc500/open500-la",
+   "slug": "open500-la",
+   "name": "Open500-LA",
+   "url": "https://github.com/LA-2500/Open500-LA",
+   "external": false,
+   "description": "MPC3000-style add-ons for Akai MPC500 OS 1.31 on the Open500 platform (GPL v3). TC 3000 timing correct and swing, S500 sampling (7.5-40 kHz, 8/12-bit, AA filter), audio track, song, program, trim, zone, print/master/input FX. Native code in WAV containers; client-side firmware patcher.",
+   "brand": "akai",
+   "device": "mpc500",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://www.youtube.com/@DoctorbNetwork",
+   "github": {
+    "owner": "LA-2500",
+    "repo": "Open500-LA",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T03:01:12Z",
+    "archived": false,
+    "release": {
+     "tag": "v3.1",
+     "date": "2026-11-19T03:01:12Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/analog-rytm/rytm-rs",
+   "slug": "rytm-rs",
+   "name": "rytm-rs",
+   "url": "https://github.com/alisomay/rytm-rs",
+   "external": false,
+   "description": "More than safe rust abstractions over rytm-sys, an unofficial SDK for writing software for Analog Rytm running on firmware 1.70.",
+   "brand": "elektron",
+   "device": "analog-rytm",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "alisomay",
+    "repo": "rytm-rs",
+    "stars": 27,
+    "license": "MIT",
+    "pushedAt": "2024-12-07T22:30:26Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/alisomay/rytm-rs/main/assets/logo.png",
+    "alt": ""
+   }
+  },
+  {
+   "id": "elektron/analog-rytm/analog-emu",
+   "slug": "analog-emu",
+   "name": "analog-emu",
+   "url": "https://github.com/trigcondition/analog-emu",
+   "external": false,
+   "description": "Emulator for the Analog Rytm (MKI/MKII), Analog Four (MKI/MKII) and Syntakt: boots your own OS file to test firmware mods before flashing",
+   "brand": "elektron",
+   "device": "analog-rytm",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "trigcondition",
+    "repo": "analog-emu",
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-11-01T05:35:02Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/analog-rytm/trig-seedr",
+   "slug": "trig-seedr",
+   "name": "trig-seedr",
+   "url": "https://github.com/a1o1/trig-seedr",
+   "external": false,
+   "description": "Pattern seeds for Elektron machines: offline pattern algorithms as firmware mods (Analog Rytm MKII first)",
+   "brand": "elektron",
+   "device": "analog-rytm",
+   "category": "Generative",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://a1o1.github.io/trig-seedr/",
+   "github": {
+    "owner": "a1o1",
+    "repo": "trig-seedr",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-24T19:21:27Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.9.0",
+     "date": "2026-11-24T18:49:05Z"
+    }
+   },
+   "links": {
+    "manual": "https://a1o1.github.io/trig-seedr/manual/concepts/",
+    "play": "https://a1o1.github.io/trig-seedr/getting-started/emulator/"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/a1o1/trig-seedr/HEAD/docs/screens/take.png",
+    "alt": "TAKE"
+   }
+  },
+  {
+   "id": "elektron/analog-rytm/rytm-mods-boot-report",
+   "slug": "rytm-mods-boot-report",
+   "name": "rytm-mods-boot-report",
+   "url": "https://github.com/Iced-Cream/rytm-mods-boot-report",
+   "external": false,
+   "description": "Boot report for creation, flashing and recovery of modified firmware for the Elektron Analog Rytm MkII on firmware version 1.73",
+   "brand": "elektron",
+   "device": "analog-rytm",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Iced-Cream",
+    "repo": "rytm-mods-boot-report",
+    "stars": 0,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-13T08:03:01Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitakt/digiemu-2",
+   "slug": "digiemu-2",
+   "name": "digiemu",
+   "url": "https://github.com/elekloader/digiemu",
+   "external": false,
+   "description": "Elektron Digitakt, Digitone (mk1), Model:Cycles and Model:Samples emulator: runs their own firmware behind a clickable front panel, with live audio and MIDI. Apps for Windows and Apple silicon Macs; bring your own .syx. Unofficial.",
+   "brand": "elektron",
+   "device": "digitakt",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "elekloader",
+    "repo": "digiemu",
+    "stars": 94,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-06T05:10:21Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.4.1",
+     "date": "2026-10-09T15:30:17Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitakt/digikit",
+   "slug": "digikit",
+   "name": "digikit",
+   "url": "https://github.com/ElekLabs/digikit",
+   "external": false,
+   "description": "Custom patching and tooling for Elektron devices",
+   "brand": "elektron",
+   "device": "digitakt",
+   "category": "Other",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://eleklabs.github.io/digikit/",
+   "github": {
+    "owner": "ElekLabs",
+    "repo": "digikit",
+    "stars": 62,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-04T13:37:23Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "play": "https://github.com/ElekLabs/digikit/blob/HEAD/docs/images/workbench-emulator.png"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/ElekLabs/digikit/HEAD/apps/web/public/images/social-preview.png",
+    "alt": "digikit: firmware, DSP, emulation"
+   }
+  },
+  {
+   "id": "elektron/digitone/taktone",
+   "slug": "taktone",
+   "name": "taktone",
+   "url": "https://github.com/water-feature/taktone",
+   "external": false,
+   "description": "patchers and developer tools for running Digitakt 1 firmware on Digitone 1 hardware",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "water-feature",
+    "repo": "taktone",
+    "stars": 9,
+    "license": "MIT",
+    "pushedAt": "2026-11-28T00:16:43Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitakt/digiscreen",
+   "slug": "digiscreen",
+   "name": "digiscreen",
+   "url": "https://github.com/irpina/digiscreen",
+   "external": false,
+   "description": "A big screen for a Digitakt, Digitone or Model:Cycles/Samples on an Android phone, over USB MIDI. No firmware mod.",
+   "brand": "elektron",
+   "device": "digitakt",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://irpina.github.io/digiscreen/",
+   "github": {
+    "owner": "irpina",
+    "repo": "digiscreen",
+    "stars": 7,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-19T19:54:57Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitakt/digimod",
+   "slug": "digimod",
+   "name": "digimod",
+   "url": "https://github.com/endlea/digimod",
+   "external": false,
+   "description": "Custom firmware for the Elektron Digitakt II, built from mods",
+   "brand": "elektron",
+   "device": "digitakt",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "endlea",
+    "repo": "digimod",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-11-07T22:49:11Z",
+    "archived": false,
+    "release": {
+     "tag": "0.2.0",
+     "date": "2026-11-07T22:49:11Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitakt/digi-macro",
+   "slug": "digi-macro",
+   "name": "digi_macro",
+   "url": "https://github.com/toonst/digi_macro",
+   "external": false,
+   "description": "Macro mode firmware mod for Digitakt 2 and Digitone 2",
+   "brand": "elektron",
+   "device": "digitakt",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "toonst",
+    "repo": "digi_macro",
+    "stars": 1,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-11T09:54:09Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/toonst/digi_macro/HEAD/docs/img/macro-screen.png",
+    "alt": "The macro screen"
+   }
+  },
+  {
+   "id": "elektron/digitone/digitone-2-modding-skill",
+   "slug": "digitone-2-modding-skill",
+   "name": "digitone-2-modding-skill",
+   "url": "https://github.com/complex-ping/digitone-2-modding-skill",
+   "external": false,
+   "description": "Agent skill for developing your own Elektron Digitone II firmware mods: ColdFire C hooks, SHARC DSP code, two emulators, flashing",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "complex-ping",
+    "repo": "digitone-2-modding-skill",
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-11-16T20:15:40Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitone/dn2-dt2-firmware-research",
+   "slug": "dn2-dt2-firmware-research",
+   "name": "dn2-dt2-firmware-research",
+   "url": "https://github.com/armio/dn2-dt2-firmware-research",
+   "external": false,
+   "description": "Source-only Digitone II firmware builder: six DT2 sampler Machines, Recorder, sample storage and 42-channel USB audio. Uses your own official OS files.",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://armio.github.io/dn2-dt2-firmware-research/",
+   "github": {
+    "owner": "armio",
+    "repo": "dn2-dt2-firmware-research",
+    "stars": 9,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-11T12:17:22Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitone/digirust",
+   "slug": "digirust",
+   "name": "digirust",
+   "url": "https://github.com/nzimas/digirust",
+   "external": false,
+   "description": "Browser-local and macOS patchers for experimental Digitone II firmware: IDM, rhythmic noise / power noise, and electroacoustic music.",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://nzimas.github.io/digirust/",
+   "github": {
+    "owner": "nzimas",
+    "repo": "digirust",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T21:07:32Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.6.0",
+     "date": "2026-11-27T12:39:23Z"
+    }
+   },
+   "links": {
+    "video": "https://www.youtube.com/shorts/BoazPrfJgIs",
+    "manual": "https://nzimas.github.io/digirust/manual.html"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/BoazPrfJgIs/hqdefault.jpg",
+    "alt": "DigiRust demo — watch on YouTube"
+   }
+  },
+  {
+   "id": "elektron/digitone/digiglide",
+   "slug": "digiglide",
+   "name": "digiglide",
+   "url": "https://github.com/michaeltietjen/digiglide",
+   "external": false,
+   "description": "Chords that glide: a firmware modification for the Elektron Digitone II (in development). No Elektron firmware included.",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "michaeltietjen",
+    "repo": "digiglide",
+    "stars": 1,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-22T06:17:55Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/michaeltietjen/digiglide/blob/HEAD/MANUAL.md"
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/digitone/fracture-os",
+   "slug": "fracture-os",
+   "name": "FRACTURE-OS",
+   "url": "https://github.com/Humgic/FRACTURE-OS",
+   "external": false,
+   "description": "An unofficial custom firmware for the Elektron Digitone II, featuring an expanded sampling engine, advanced DSP effects, and new possibilities for experimental sound design.",
+   "brand": "elektron",
+   "device": "digitone",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Humgic",
+    "repo": "FRACTURE-OS",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-28T10:40:03Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/mdx",
+   "slug": "mdx",
+   "name": "MDX",
+   "url": "https://github.com/jmamma/MDX",
+   "external": false,
+   "description": "The MDX firmware for the Elektron Machinedrum.",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "jmamma",
+    "repo": "MDX",
+    "stars": 74,
+    "license": null,
+    "pushedAt": "2026-11-26T13:06:14Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/mdmm",
+   "slug": "mdmm",
+   "name": "mdmm",
+   "url": "https://github.com/radekdymacz/mdmm",
+   "external": false,
+   "description": "Machinedrum Editor + Monomachine Editor: free desktop editors for the Elektron Machinedrum and Monomachine (emulated firmware or your own machine over MIDI). Built on Gearmulator. GPL-3.",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://mdmm.dev",
+   "github": {
+    "owner": "radekdymacz",
+    "repo": "mdmm",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T19:35:03Z",
+    "archived": false,
+    "release": {
+     "tag": "mdmm-v0.9.1",
+     "date": "2026-11-14T06:25:18Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/machinedrum-usr-bydrelva",
+   "slug": "machinedrum-usr-bydrelva",
+   "name": "Machinedrum-USR-byDrelva",
+   "url": "https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva",
+   "external": false,
+   "description": "USR synths and effects for the Elektron Machinedrum (MDX X20 firmware), with tools to build, test and send them",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "Effects",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html",
+   "github": {
+    "owner": "Zzzzzpt",
+    "repo": "Machinedrum-USR-byDrelva",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T21:39:52Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/HEAD/docs/banner.jpg",
+    "alt": "Machinedrum USR by Drelva"
+   }
+  },
+  {
+   "id": "elektron/machinedrum/dbx-k2",
+   "slug": "dbx-k2",
+   "name": "DBX-K2",
+   "url": "https://github.com/MonCalamari/DBX-K2",
+   "external": false,
+   "description": "DBX-K2, a resonator kick in the spirit of the Volca Kick made for Elektron Machinedrum on X20 Firmware",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "MonCalamari",
+    "repo": "DBX-K2",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-06T20:13:53Z",
+    "archived": false,
+    "release": {
+     "tag": "kick2-v0.9",
+     "date": "2026-11-06T11:38:19Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/dbx-dr",
+   "slug": "dbx-dr",
+   "name": "DBX-DR",
+   "url": "https://github.com/MonCalamari/DBX-DR",
+   "external": false,
+   "description": "DBX-DR, a dark single-voice drone with a self-oscillating feedback loop, made for Elektron Machinedrum on X20 Firmware",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "Generative",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "MonCalamari",
+    "repo": "DBX-DR",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-07T01:26:45Z",
+    "archived": false,
+    "release": {
+     "tag": "drone-v0.5",
+     "date": "2026-11-06T19:00:29Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/machinedrum-firmware",
+   "slug": "machinedrum-firmware",
+   "name": "machinedrum-firmware",
+   "url": "https://github.com/repocent/machinedrum-firmware",
+   "external": false,
+   "description": "Elektron Machinedrum firmware - sequencer, synthesis, and real-time audio engine",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "Sequencer",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "repocent",
+    "repo": "machinedrum-firmware",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-16T05:25:51Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/machinedrum/elektron-machinedrum-fw",
+   "slug": "elektron-machinedrum-fw",
+   "name": "elektron-machinedrum-fw",
+   "url": "https://github.com/repocent/elektron-machinedrum-fw",
+   "external": false,
+   "description": "Elektron Machinedrum firmware - sequencer, synthesis, and real-time audio engine",
+   "brand": "elektron",
+   "device": "machinedrum",
+   "category": "Sequencer",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "repocent",
+    "repo": "elektron-machinedrum-fw",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-16T05:26:17Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/octatrack/octa-bt-pt",
+   "slug": "octa-bt-pt",
+   "name": "octa-bt-pt",
+   "url": "https://github.com/bryantysinger/octa-bt-pt",
+   "external": false,
+   "description": "Tool for patching Octatrack firmware, focused on default values when a new project is created",
+   "brand": "elektron",
+   "device": "octatrack",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "bryantysinger",
+    "repo": "octa-bt-pt",
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-08-23T00:28:24Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/syntakt/syntakt-project",
+   "slug": "syntakt-project",
+   "name": "syntakt-project",
+   "url": "https://github.com/bengleg/syntakt-project",
+   "external": false,
+   "description": "Unofficial custom firmware mods for the Elektron Syntakt on OS 1.41: Octatrack-style freeze/beat-repeat on MOD B, DJ filter, drive rectifier and an FX shortcuts page. Source plus patch data, built from your own stock OS file.",
+   "brand": "elektron",
+   "device": "syntakt",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "bengleg",
+    "repo": "syntakt-project",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-23T14:30:00Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/bengleg/syntakt-project/blob/HEAD/MANUAL.md"
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/octatrack/otype-docs",
+   "slug": "otype-docs",
+   "name": "otype-docs",
+   "url": "https://github.com/nordseele/otype-docs",
+   "external": false,
+   "description": "OType command reference (scripting language for the OT1 Octatrack firmware)",
+   "brand": "elektron",
+   "device": "octatrack",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "nordseele",
+    "repo": "otype-docs",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-22T14:12:19Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/octatrack/ot-mods",
+   "slug": "ot-mods",
+   "name": "ot-mods",
+   "url": "https://github.com/Hteah/ot-mods",
+   "external": false,
+   "description": "Octatrack MKI firmware mods by Hteah: SAMPLER/RESAMPLE/LOOPER/RELOOPER, ACCENT, PAGE LOOP, TRACK TRIG MODE, TRIG MUTE (octabam) + installer + mini manuals",
+   "brand": "elektron",
+   "device": "octatrack",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Hteah",
+    "repo": "ot-mods",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-13T19:33:37Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/Hteah/ot-mods/blob/HEAD/mods/samplers.md"
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/syntakt/syntaktperformancemods",
+   "slug": "syntaktperformancemods",
+   "name": "SyntaktPerformanceMods",
+   "url": "https://github.com/GHNMrec/SyntaktPerformanceMods",
+   "external": false,
+   "description": "JOG page + PERFORM DJ filter for the Elektron Syntakt. Build your own OS in the browser from your official OS file. No firmware hosted. Built on top of Syntakt MAX 1.0 by karigardarsson",
+   "brand": "elektron",
+   "device": "syntakt",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "GHNMrec",
+    "repo": "SyntaktPerformanceMods",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-17T18:29:25Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/syntakt/syntakt-machine45-research",
+   "slug": "syntakt-machine45-research",
+   "name": "syntakt-machine45-research",
+   "url": "https://github.com/Humgic/syntakt-machine45-research",
+   "external": false,
+   "description": "Research handoff for adding independent Machine ID 45 to Elektron Syntakt. Documentation/API only; no firmware images.",
+   "brand": "elektron",
+   "device": "syntakt",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Humgic",
+    "repo": "syntakt-machine45-research",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-28T00:52:00Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "elektron/syntakt/sy-fm4",
+   "slug": "sy-fm4",
+   "name": "sy-fm4",
+   "url": "https://github.com/Rxuting/sy-fm4",
+   "external": false,
+   "description": "SY FM4: a 4-operator FM machine for the Elektron Syntakt (OS 1.40A), as an in-place upgrade of SY TONE. Sources and patchers only, no firmware.",
+   "brand": "elektron",
+   "device": "syntakt",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Rxuting",
+    "repo": "sy-fm4",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-15T08:48:18Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "erica-synths/lxr-02/assimilxr",
+   "slug": "assimilxr",
+   "name": "assimilxr",
+   "url": "https://github.com/brandon-tallent/assimilxr",
+   "external": false,
+   "description": "Unofficial firmware that runs the Erica Synths LXR-02 sound engine on the Rossum Assimil8or",
+   "brand": "erica-synths",
+   "device": "lxr-02",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "brandon-tallent",
+    "repo": "assimilxr",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T03:06:06Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.0.0",
+     "date": "2026-11-12T03:06:06Z"
+    }
+   },
+   "links": {
+    "manual": "https://brandon-tallent.github.io/assimilxr/manual.html"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/brandon-tallent/assimilxr/HEAD/docs/screens.png",
+    "alt": "AssimiLXR screens on the Assimil8or"
+   }
+  },
+  {
+   "id": "erica-synths/lxr-02/lxr02-recomp",
+   "slug": "lxr02-recomp",
+   "name": "lxr02-recomp",
+   "url": "https://github.com/gregsadetsky/lxr02-recomp",
+   "external": false,
+   "description": "LXR-02 firmware running in the browser",
+   "brand": "erica-synths",
+   "device": "lxr-02",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://lxr02-recomp.greg.technology/",
+   "github": {
+    "owner": "gregsadetsky",
+    "repo": "lxr02-recomp",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-27T02:00:34Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "erica-synths/lxr-02/rxl-20",
+   "slug": "rxl-20",
+   "name": "RXl-20",
+   "url": "https://github.com/araz4github/RXl-20",
+   "external": false,
+   "description": "RXl-20: LXR-02 Eurorack firmware mod (Golem-RMX-0 + LXRE_MX, Drum Stealer)",
+   "brand": "erica-synths",
+   "device": "lxr-02",
+   "category": "Drums",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "araz4github",
+    "repo": "RXl-20",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T17:43:37Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.0",
+     "date": "2026-11-16T17:43:40Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "erica-synths/lxr-02/lxr02-qeonda",
+   "slug": "lxr02-qeonda",
+   "name": "LXR02-QEONDA",
+   "url": "https://github.com/MalgAmoe/LXR02-QEONDA",
+   "external": false,
+   "description": "LXR-02 QeOnda firmware",
+   "brand": "erica-synths",
+   "device": "lxr-02",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "MalgAmoe",
+    "repo": "LXR02-QEONDA",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T10:07:18Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.2-build.7",
+     "date": "2026-11-17T10:07:18Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/MalgAmoe/LXR02-QEONDA/blob/HEAD/docs/USER-GUIDE.md#saving-and-restart"
+   },
+   "image": null
+  },
+  {
+   "id": "korg/sq-64/sq64",
+   "slug": "sq64",
+   "name": "SQ64",
+   "url": "https://github.com/thirstyice/SQ64",
+   "external": false,
+   "description": "Alternative firmware for the Korg SQ64. Probably won't ever reach a point where it can actually be used, but we'll see",
+   "brand": "korg",
+   "device": "sq-64",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "thirstyice",
+    "repo": "SQ64",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-04-19T22:40:26Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "korg/sq-64/jungle-sq64-bloom",
+   "slug": "jungle-sq64-bloom",
+   "name": "jungle-sq64-bloom",
+   "url": "https://github.com/ivanvihe/jungle-sq64-bloom",
+   "external": false,
+   "description": "Experimental emulator-only generative firmware for Korg SQ-64: fractal Bloom, Turing and Euclidean sequencing",
+   "brand": "korg",
+   "device": "sq-64",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "ivanvihe",
+    "repo": "jungle-sq64-bloom",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-21T11:11:41Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "korg/volca/lumon-os-xl",
+   "slug": "lumon-os-xl",
+   "name": "lumon-os-xl",
+   "url": "https://github.com/Freakofspeed/lumon-os-xl",
+   "external": false,
+   "description": "Unofficial musical firmware for the first-generation Korg Volca Sample: deterministic sequencing, microtiming and live effects.",
+   "brand": "korg",
+   "device": "volca",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://github.com/MicheleDataBeat/lumon-os-xl/releases/tag/v1.0",
+   "github": {
+    "owner": "Freakofspeed",
+    "repo": "lumon-os-xl",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-15T15:03:56Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/Freakofspeed/lumon-os-xl/blob/HEAD/docs/MANUAL.md"
+   },
+   "image": null
+  },
+  {
+   "id": "korg/volca/vbassreworkd",
+   "slug": "vbassreworkd",
+   "name": "vbassreworkd",
+   "url": "https://github.com/labestiaroot/vbassreworkd",
+   "external": false,
+   "description": "REWORKD v2.0 (Volca Bass mk2) — Custom firmware for Korg Volca Bass: 3-voice paraphonic, Arpeggiator + Arp-Rec-16, 3-Ch MIDI, Dual ADSR & LFO 2.0 (Live Beta)",
+   "brand": "korg",
+   "device": "volca",
+   "category": "Sequencer",
+   "kind": "firmware",
+   "status": "Beta",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "labestiaroot",
+    "repo": "vbassreworkd",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-12-04T06:16:45Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/labestiaroot/vbassreworkd/blob/HEAD/USAGE.md"
+   },
+   "image": null
+  },
+  {
+   "id": "m-vave/pocket-amp/pocket-onyx",
+   "slug": "pocket-onyx",
+   "name": "Pocket-Onyx",
+   "url": "https://github.com/28spawn/Pocket-Onyx",
+   "external": false,
+   "description": "Custom open-source firmware (Onyx) for M-VAVE / Donner Pocket Amp",
+   "brand": "m-vave",
+   "device": "pocket-amp",
+   "category": "Effects",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "28spawn",
+    "repo": "Pocket-Onyx",
+    "stars": 28,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T00:53:52Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.19",
+     "date": "2026-11-10T14:02:44Z"
+    }
+   },
+   "links": {
+    "editor": "https://github.com/28spawn/Pocket-Onyx/blob/HEAD/custom-fw/web/Onyx_Web_Editor.html",
+    "play": "https://github.com/28spawn/Pocket-Onyx/blob/HEAD/custom-fw/emu/ui.html"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/28spawn/Pocket-Onyx/HEAD/docs/images/03_moving_block.png",
+    "alt": "8-Block Signal Grid"
+   }
+  },
+  {
+   "id": "m-vave/pocket-amp/pocket-amp-tools",
+   "slug": "pocket-amp-tools",
+   "name": "pocket-amp-tools",
+   "url": "https://github.com/vitoramaral10/pocket-amp-tools",
+   "external": false,
+   "description": "Preset editor, IR/NAM library, backups and firmware updater for the Pocket AMP guitar pedal, whatever the brand: M-VAVE, Donner, Coolmusic PIXIE1, New Bee SK17. macOS, Linux, Windows and Android.",
+   "brand": "m-vave",
+   "device": "pocket-amp",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://vitoramaral10.github.io/pocket-amp-tools/",
+   "github": {
+    "owner": "vitoramaral10",
+    "repo": "pocket-amp-tools",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T21:43:48Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.9.0",
+     "date": "2026-11-27T22:53:37Z"
+    }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/vitoramaral10/pocket-amp-tools/HEAD/docs/screenshot-light.png",
+    "alt": "Pocket AMP Tools: the preset editor with the 80 presets, the signal chain, and each block"
+   }
+  },
+  {
+   "id": "m-vave/pocket-amp/icarus",
+   "slug": "icarus",
+   "name": "Icarus",
+   "url": "https://github.com/28spawn/Icarus",
+   "external": false,
+   "description": "An open-source modular firmware, DSP engine, and analog guitar synthesizer for the M-VAVE / Donner Pocket AMP.",
+   "brand": "m-vave",
+   "device": "pocket-amp",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "28spawn",
+    "repo": "Icarus",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T22:11:36Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "editor": "https://github.com/28spawn/Icarus/blob/HEAD/custom-fw/web/Icarus_Web_Editor.html",
+    "play": "https://github.com/28spawn/Icarus/blob/HEAD/custom-fw/emu/"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/28spawn/Icarus/HEAD/docs/images/01_home_grid.png",
+    "alt": "8-Block Signal Grid"
+   }
+  },
+  {
+   "id": "m-vave/pocket-amp/pendel-bsp",
+   "slug": "pendel-bsp",
+   "name": "pendel-bsp",
+   "url": "https://github.com/hugelton/pendel-bsp",
+   "external": false,
+   "description": "Hardware layer for Pendel (M-VAVE Pocket AMP firmware): a branch of felucca-bsp",
+   "brand": "m-vave",
+   "device": "pocket-amp",
+   "category": "Effects",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "hugelton",
+    "repo": "pendel-bsp",
+    "stars": 0,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-07T11:54:45Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "novation/circuit/circuit-remix",
+   "slug": "circuit-remix",
+   "name": "CIRCUIT-REMIX",
+   "url": "https://github.com/Ghillermo/CIRCUIT-REMIX",
+   "external": false,
+   "description": "Circuit Remix: a port of the CIRCUIT-HACKS features to the Novation Circuit Rhythm, with exclusive features (installer patches the official firmware you provide)",
+   "brand": "novation",
+   "device": "circuit",
+   "category": "Drums",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "Ghillermo",
+    "repo": "CIRCUIT-REMIX",
+    "stars": 11,
+    "license": null,
+    "pushedAt": "2026-12-01T14:34:37Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/Ghillermo/CIRCUIT-REMIX/blob/HEAD/docs/MANUAL.md",
+    "video": "https://www.youtube.com/watch?v=YXhqOaYEHcU"
+   },
+   "image": {
+    "src": "https://img.youtube.com/vi/YXhqOaYEHcU/hqdefault.jpg",
+    "alt": ""
+   }
+  },
+  {
+   "id": "novation/circuit/arrhythmia",
+   "slug": "arrhythmia",
+   "name": "arrhythmia",
+   "url": "https://github.com/llcoolkm/arrhythmia",
+   "external": false,
+   "description": "Arrhythmia: bug fixes and new features for the Novation Circuit Rhythm, applied as a patch to its own firmware. Not affiliated with or endorsed by Novation or Focusrite.",
+   "brand": "novation",
+   "device": "circuit",
+   "category": "Drums",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://llcoolkm.github.io/arrhythmia/web/",
+   "github": {
+    "owner": "llcoolkm",
+    "repo": "arrhythmia",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-29T17:48:06Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.3.2",
+     "date": "2026-11-17T10:09:11Z"
+    }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/llcoolkm/arrhythmia/HEAD/docs/img/arrhythmia-logo.png",
+    "alt": "ARRHYTHMIA logo"
+   }
+  },
+  {
+   "id": "novation/circuit/cr-stereo",
+   "slug": "cr-stereo",
+   "name": "cr_stereo",
+   "url": "https://github.com/jsmith13/cr_stereo",
+   "external": false,
+   "description": "Patches and tooling for custom Novation Circuit Rhythm firmware (no Novation code)",
+   "brand": "novation",
+   "device": "circuit",
+   "category": "Drums",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "jsmith13",
+    "repo": "cr_stereo",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-11-09T03:53:00Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "novation/circuit/steamroller",
+   "slug": "steamroller",
+   "name": "steamroller",
+   "url": "https://github.com/nzimas/steamroller",
+   "external": false,
+   "description": "SteamRoller: a firmware for the Novation Circuit Rhythm — drum sound generator, Elektron-style parameter locks and per-track Grid FX",
+   "brand": "novation",
+   "device": "circuit",
+   "category": "Drums",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://nzimas.github.io/steamroller/",
+   "github": {
+    "owner": "nzimas",
+    "repo": "steamroller",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-03T21:07:39Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "novation/circuit/launchpad-pro-circuit",
+   "slug": "launchpad-pro-circuit",
+   "name": "launchpad-pro-circuit",
+   "url": "https://github.com/dc138/launchpad-pro-circuit",
+   "external": false,
+   "description": "Custom Novation Launchpad Pro firmware for using a Novation Circuit's sampler as a midi instrument",
+   "brand": "novation",
+   "device": "circuit",
+   "category": "Sampler",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "dc138",
+    "repo": "launchpad-pro-circuit",
+    "stars": 1,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2025-04-12T16:16:47Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "polyend/play/freeplay",
+   "slug": "freeplay",
+   "name": "freeplay",
+   "url": "https://github.com/sloppyjoo/freeplay",
+   "external": false,
+   "description": "Unofficial open source custom firmware for the Polyend Play+ and Play (RT). Beta.",
+   "brand": "polyend",
+   "device": "play",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Beta",
+   "paid": false,
+   "homepage": "https://sloppyjoo.github.io/freeplay/",
+   "github": {
+    "owner": "sloppyjoo",
+    "repo": "freeplay",
+    "stars": 13,
+    "license": null,
+    "pushedAt": "2026-11-06T18:10:31Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/sloppyjoo/freeplay/HEAD/screens/slicer_main.png",
+    "alt": "The new slicer"
+   }
+  },
+  {
+   "id": "polyend/play/play-envyu",
+   "slug": "play-envyu",
+   "name": "play-envyu",
+   "url": "https://github.com/envyuu/play-envyu",
+   "external": false,
+   "description": "Unofficial community firmware mod for the Polyend Play: USB audio and recording, MIDI effects, arpeggiator, Note In Scale",
+   "brand": "polyend",
+   "device": "play",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://envyuu.github.io/play-envyu/",
+   "github": {
+    "owner": "envyuu",
+    "repo": "play-envyu",
+    "stars": 13,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T08:40:38Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "video": "https://youtu.be/DHh3lllCfoM"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/envyuu/play-envyu/HEAD/docs/img/banner.png",
+    "alt": "More play in your Play: open the interactive guide and browser patcher"
+   }
+  },
+  {
+   "id": "polyend/play/moth",
+   "slug": "moth",
+   "name": "moth",
+   "url": "https://github.com/cliffordmanasseh/moth",
+   "external": false,
+   "description": "Open-source 16-track polyphonic synth composer firmware for the Polyend Play",
+   "brand": "polyend",
+   "device": "play",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "cliffordmanasseh",
+    "repo": "moth",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T23:13:29Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.5.1",
+     "date": "2026-12-03T23:13:29Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/cliffordmanasseh/moth/blob/HEAD/docs/MANUAL.md"
+   },
+   "image": null
+  },
+  {
+   "id": "polyend/play/moth-sdk",
+   "slug": "moth-sdk",
+   "name": "moth-sdk",
+   "url": "https://github.com/cliffordmanasseh/moth-sdk",
+   "external": false,
+   "description": "Board support package, simulator, and flashing tools for the Polyend Play (Moth firmware)",
+   "brand": "polyend",
+   "device": "play",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "cliffordmanasseh",
+    "repo": "moth-sdk",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-12-02T18:21:34Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "polyend/tracker/sidtracker",
+   "slug": "sidtracker",
+   "name": "SidTracker",
+   "url": "https://github.com/sandlbn/SidTracker",
+   "external": false,
+   "description": "Alternative firmware for the original Polyend Tracker hardware - 2 sids, drum machine, effects",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "sandlbn",
+    "repo": "SidTracker",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-10-25T05:17:40Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.2",
+     "date": "2026-10-25T05:17:40Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/sandlbn/SidTracker/blob/HEAD/docs/MANUAL.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/sandlbn/SidTracker/HEAD/docs/screenshots/pattern.png",
+    "alt": "Pattern screen"
+   }
+  },
+  {
+   "id": "polyend/tracker/tracker-firmware-mod",
+   "slug": "tracker-firmware-mod",
+   "name": "Tracker-Firmware-Mod",
+   "url": "https://github.com/mranthropology/Tracker-Firmware-Mod",
+   "external": false,
+   "description": "Polyend Tracker 1.9.2 firmware findings, audio-engine emulator, and a master EQ + DJ filter patch",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "mranthropology",
+    "repo": "Tracker-Firmware-Mod",
+    "stars": 9,
+    "license": null,
+    "pushedAt": "2026-10-21T17:22:44Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "polyend/tracker/lark-os",
+   "slug": "lark-os",
+   "name": "lark-os",
+   "url": "https://github.com/lark-tracker/lark-os",
+   "external": false,
+   "description": "Firmware specifically for the Polyend Tracker Mini",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "lark-tracker",
+    "repo": "lark-os",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T19:32:56Z",
+    "archived": false,
+    "release": null
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/lark-tracker/lark-os/main/og.png",
+    "alt": ""
+   }
+  },
+  {
+   "id": "polyend/tracker/tracker-enhanced",
+   "slug": "tracker-enhanced",
+   "name": "tracker-enhanced",
+   "url": "https://github.com/llozd/tracker-enhanced",
+   "external": false,
+   "description": "Polyend Tracker CE firmware, with LPB settings, enhanced MIDI, and more",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "llozd",
+    "repo": "tracker-enhanced",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-24T07:53:26Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.1.0-beta.1",
+     "date": "2026-11-11T09:20:42Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "polyend/tracker/alpaca",
+   "slug": "alpaca",
+   "name": "Alpaca",
+   "url": "https://github.com/5ckmmz97rw-svg/Alpaca",
+   "external": false,
+   "description": "NDLR-style chord machine firmware for the Polyend Tracker Mini, built on Tracker CE (Community Edition). Eight encoders, seven chord buttons and four parts on the Mini's screen, played with the dpad, driving the internal synths.  Fan-made and unofficial. Not made, sold or endorsed by Conductive Labs or Polyend.",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://5ckmmz97rw-svg.github.io/Alpaca/",
+   "github": {
+    "owner": "5ckmmz97rw-svg",
+    "repo": "Alpaca",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-18T13:19:20Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.1",
+     "date": "2026-11-14T10:06:27Z"
+    }
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/5ckmmz97rw-svg/Alpaca/main/docs/img/alpaca-screen.jpg",
+    "alt": ""
+   }
+  },
+  {
+   "id": "polyend/tracker/ephemera-engine-tracker",
+   "slug": "ephemera-engine-tracker",
+   "name": "ephemera-engine-tracker",
+   "url": "https://github.com/iamsolmare/ephemera-engine-tracker",
+   "external": false,
+   "description": "Ephemera Engine: firmware for the Polyend Tracker Mini that helps you turn loops into songs",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://iamsolmare.github.io/ephemera-engine-tracker/",
+   "github": {
+    "owner": "iamsolmare",
+    "repo": "ephemera-engine-tracker",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-12-04T08:35:21Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/iamsolmare/ephemera-engine-tracker/blob/HEAD/manual/EphemeraEngine-0.8.2-beta-Quickstart.pdf"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/iamsolmare/ephemera-engine-tracker/main/img/guide-load.png",
+    "alt": ""
+   }
+  },
+  {
+   "id": "polyend/tracker/ptsdj",
+   "slug": "ptsdj",
+   "name": "ptsdj",
+   "url": "https://github.com/hostingghosts/ptsdj",
+   "external": false,
+   "description": "LSDJ-style Game Boy tracker firmware for the original Polyend Tracker (MK66): two linked Game Boy sound engines (8 tracks), the LSDJ pages and workflow, drum kits and sampling, WAV export, and export of songs and ROMs for a real Game Boy.",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Game & toy",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "hostingghosts",
+    "repo": "ptsdj",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-13T06:48:43Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.0.3",
+     "date": "2026-11-12T23:57:13Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/hostingghosts/ptsdj/blob/HEAD/docs/PTSDJ_Manual.pdf"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/hostingghosts/ptsdj/HEAD/docs/images/song-page.png",
+    "alt": "The Song page"
+   }
+  },
+  {
+   "id": "polyend/tracker/ptsdj-2",
+   "slug": "ptsdj-2",
+   "name": "ptsdj",
+   "url": "https://github.com/keebz/ptsdj",
+   "external": false,
+   "description": "LSDJ-style Game Boy tracker firmware for the original Polyend Tracker (experimental)",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Game & toy",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "keebz",
+    "repo": "ptsdj",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-21T04:22:34Z",
+    "archived": false,
+    "release": {
+     "tag": "v1.0.3",
+     "date": "2026-11-21T04:22:34Z"
+    }
+   },
+   "links": {
+    "manual": "https://github.com/keebz/ptsdj/blob/HEAD/docs/PTSDJ_Manual.pdf"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/keebz/ptsdj/HEAD/docs/images/song-page.png",
+    "alt": "The Song page"
+   }
+  },
+  {
+   "id": "polyend/tracker/sculpt-og-manual",
+   "slug": "sculpt-og-manual",
+   "name": "sculpt-og-manual",
+   "url": "https://github.com/jayveechen1984/sculpt-og-manual",
+   "external": false,
+   "description": "SCULPT OG 0.19 firmware guide and screenshots for the original Polyend Tracker",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "jayveechen1984",
+    "repo": "sculpt-og-manual",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-19T10:12:40Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/jayveechen1984/sculpt-og-manual/blob/HEAD/manual.md"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/jayveechen1984/sculpt-og-manual/HEAD/04-lfo-targets.png",
+    "alt": "A four-cycle sample-and-hold preview and its track target"
+   }
+  },
+  {
+   "id": "polyend/tracker/polytracker",
+   "slug": "polytracker",
+   "name": "PolyTracker",
+   "url": "https://github.com/hannibalpeck/PolyTracker",
+   "external": false,
+   "description": "A 100% claude assisted Amiga Protracker version of the Polyend Tracker Community Edition firmware.",
+   "brand": "polyend",
+   "device": "tracker",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "hannibalpeck",
+    "repo": "PolyTracker",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-23T19:07:43Z",
+    "archived": false,
+    "release": {
+     "tag": "PolyTracker0.9.30",
+     "date": "2026-11-22T12:26:48Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "roland/tr-8s/libre-tr8s",
+   "slug": "libre-tr8s",
+   "name": "libre-tr8s",
+   "url": "https://github.com/marekstodolny/libre-tr8s",
+   "external": false,
+   "description": "Community-driven, open-source patching tools and maintenance utilities for the Roland TR-8S. Built in the spirit of Right to Repair to fix legacy bugs and improve workflow. Contains zero proprietary code - bring your own official firmware.",
+   "brand": "roland",
+   "device": "tr-8s",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "marekstodolny",
+    "repo": "libre-tr8s",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-04T15:02:29Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "rossum-electro-music/sp-1200/mod-pr4x1s-2",
+   "slug": "mod-pr4x1s-2",
+   "name": "mod_pr4x1s",
+   "url": "https://github.com/SP-1200/mod_pr4x1s",
+   "external": false,
+   "description": "mod_pr4x1s web patcher for the Rossum SP-1200 (built in your browser from your own firmware)",
+   "brand": "rossum-electro-music",
+   "device": "sp-1200",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": "https://sp1200.pr4x1s.fm",
+   "github": {
+    "owner": "SP-1200",
+    "repo": "mod_pr4x1s",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-09T21:00:33Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/op-xy/ferret",
+   "slug": "ferret",
+   "name": "ferret",
+   "url": "https://github.com/bagofwaffles/ferret",
+   "external": false,
+   "description": "A utility for the OP-1 Field, OP-XY and TX-6 to enable dev mode or upload patched firmware.",
+   "brand": "teenage-engineering",
+   "device": "op-xy",
+   "category": "Tool",
+   "kind": "tool",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "bagofwaffles",
+    "repo": "ferret",
+    "stars": 14,
+    "license": "MIT",
+    "pushedAt": "2026-11-21T18:47:48Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/op-xy/opxy-performance-recorder",
+   "slug": "opxy-performance-recorder",
+   "name": "opxy-performance-recorder",
+   "url": "https://github.com/codebrulee/opxy-performance-recorder",
+   "external": false,
+   "description": "Open-XY firmware extension for the OP-XY: record scene switches, mutes and punch-ins as a new song",
+   "brand": "teenage-engineering",
+   "device": "op-xy",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "codebrulee",
+    "repo": "opxy-performance-recorder",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T11:32:50Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/op-xy/opxy-cpu-warning",
+   "slug": "opxy-cpu-warning",
+   "name": "opxy-cpu-warning",
+   "url": "https://github.com/codebrulee/opxy-cpu-warning",
+   "external": false,
+   "description": "Open-XY firmware extension for the OP-XY: a red cpu chip naming the heaviest part when the DSP overruns",
+   "brand": "teenage-engineering",
+   "device": "op-xy",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "codebrulee",
+    "repo": "opxy-cpu-warning",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T11:32:57Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/op-xy/op-xy-extensions",
+   "slug": "op-xy-extensions",
+   "name": "OP-XY-Extensions",
+   "url": "https://github.com/mmockett/OP-XY-Extensions",
+   "external": false,
+   "description": "Firmware extensions for the teenage engineering OP-XY (Open-XY SDK): Drumline page 2",
+   "brand": "teenage-engineering",
+   "device": "op-xy",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "mmockett",
+    "repo": "OP-XY-Extensions",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T16:08:05Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/op-xy/open-xy-bar-tools",
+   "slug": "open-xy-bar-tools",
+   "name": "open-xy-bar-tools",
+   "url": "https://github.com/blen2r/open-xy-bar-tools",
+   "external": false,
+   "description": "Open-XY firmware extension for the OP-XY: loop a bar, play or record from a bar, see the playing bar",
+   "brand": "teenage-engineering",
+   "device": "op-xy",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "blen2r",
+    "repo": "open-xy-bar-tools",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T21:42:29Z",
+    "archived": false,
+    "release": null
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/pocket-operators/midi-adapter-software",
+   "slug": "midi-adapter-software",
+   "name": "midi-adapter-software",
+   "url": "https://github.com/Hanz-Tech/midi-adapter-software",
+   "external": false,
+   "description": "Firmware and user manual for the pocket operator midi adapter",
+   "brand": "teenage-engineering",
+   "device": "pocket-operators",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://www.tindie.com/products/21446/",
+   "github": {
+    "owner": "Hanz-Tech",
+    "repo": "midi-adapter-software",
+    "stars": 35,
+    "license": null,
+    "pushedAt": "2023-12-10T20:45:14Z",
+    "archived": false,
+    "release": {
+     "tag": "2.4.2",
+     "date": "2023-12-10T20:46:34Z"
+    }
+   },
+   "links": {
+    "video": "https://www.youtube.com/watch?v=iIQ18DAJAU0"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/title.jpg",
+    "alt": "PO-MA"
+   }
+  },
+  {
+   "id": "teenage-engineering/pocket-operators/zo-33",
+   "slug": "zo-33",
+   "name": "ZO-33",
+   "url": "https://github.com/jay-maculate/ZO-33",
+   "external": false,
+   "description": "Zeptocore custom firmware. Changes Zeptocore to behave like a PO-33 Pocket Operator",
+   "brand": "teenage-engineering",
+   "device": "pocket-operators",
+   "category": "OS mod",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "jay-maculate",
+    "repo": "ZO-33",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T02:49:40Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.1.3",
+     "date": "2026-11-17T02:20:08Z"
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "teenage-engineering/sp-1-stem-player/sp-1-dev",
+   "slug": "sp-1-dev",
+   "name": "SP-1-dev",
+   "url": "https://github.com/timknapen/SP-1-dev",
+   "external": false,
+   "description": "Developer documentation for writing new firmware for the SP-1 stem player by Teenage Engineering.",
+   "brand": "teenage-engineering",
+   "device": "sp-1-stem-player",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Listed",
+   "paid": false,
+   "homepage": null,
+   "github": {
+    "owner": "timknapen",
+    "repo": "SP-1-dev",
+    "stars": 122,
+    "license": "MIT",
+    "pushedAt": "2026-05-29T08:04:40Z",
+    "archived": false,
+    "release": null
+   },
+   "links": {
+    "manual": "https://github.com/timknapen/SP-1-dev/wiki"
+   },
+   "image": {
+    "src": "https://raw.githubusercontent.com/timknapen/SP-1-dev/HEAD/img/sp-01_512.png",
+    "alt": "TE SP-1 illustration"
    }
   }
  ]

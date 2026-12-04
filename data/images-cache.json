@@ -3958,6 +3958,507 @@
     "src": "https://raw.githubusercontent.com/jonludwig1234/stack-trace-arcade-rat-fm1/HEAD/web/demo_preview.gif",
     "alt": "Watch ARCADE RAT v2.0 60fps Walkthrough on YouTube"
    }
+  },
+  "simonmueller-git/chordbox/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.682Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/simonmueller-git/ChordBox/HEAD/docs/images/02_chord_playing.png",
+    "alt": "The chord screen"
+   }
+  },
+  "kwahzee/kwahzolin-move/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.698Z",
+   "image": null
+  },
+  "jwex1000/ultimate-midi-controller/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.701Z",
+   "image": null
+  },
+  "filliformes/deforme-move/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.872Z",
+   "image": null
+  },
+  "snarebes/sampqol-os/head/": {
+   "fetchedAt": "2026-12-04T16:47:52.971Z",
+   "image": null
+  },
+  "pxcm/sampleboot/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.831Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/pxcm/SampleBoot/HEAD/docs/images/sampleboot-hero.png",
+    "alt": "SampleBoot on the MPC Sample: the stock firmware and two custom OSes in the boot menu"
+   }
+  },
+  "orrpunk-art/virtual-mpc-sample/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.852Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/orrpunk-art/virtual-mpc-sample/HEAD/docs/img/panel.jpg",
+    "alt": "Virtual MPC Sample: rear panel with jacks on top, the device below, the rack of virtual\ndevices on the right"
+   }
+  },
+  "jazzyrhythmer/mpc-sample-rhythmer-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.871Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/update-030.jpg",
+    "alt": "RHYTHMER OS 0.3.0 release film"
+   }
+  },
+  "gospodindilly-ops/mpc-sample-lab/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.888Z",
+   "image": null
+  },
+  "2wenty2wo/samplemods/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.930Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/2wenty2wo/samplemods/HEAD/static/og-default.png",
+    "alt": "Sample Mods: mods, apps, games & tools for the Akai MPC Sample"
+   }
+  },
+  "ioma8/mpc-sample-sdk/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.948Z",
+   "image": null
+  },
+  "fomophil/mpselector/head/": {
+   "fetchedAt": "2026-12-04T16:48:04.879Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/fomoPhil/mpselector/HEAD/docs/hero.png",
+    "alt": "An MPC Sample showing MP Selector, next to a microSD card labelled \"One card, many firmwares\""
+   }
+  },
+  "holla-back-entertainment/henryskillz-mpc-sample-mod-kit/head/": {
+   "fetchedAt": "2026-12-04T16:48:04.901Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit/HEAD/assets/screens/seq-desk.png",
+    "alt": "SEQ page redrawn as a desk: VU meter, tempo, output LEDs, transport"
+   }
+  },
+  "zootedandrebooted/gridzilla/head/": {
+   "fetchedAt": "2026-12-04T16:48:04.920Z",
+   "image": null
+  },
+  "rmw5287/koala-mpc-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.028Z",
+   "image": null
+  },
+  "savilionmusic/touch-sample/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.079Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/savilionmusic/touch-sample/HEAD/assets/touch-sample.png",
+    "alt": "Touch Sample — SAV LAB"
+   }
+  },
+  "zootedandrebooted/gridzilla-1.4/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.096Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/ZootedandRebooted/GRIDZILLA-1.4/HEAD/screens/arranger.png",
+    "alt": "Full-screen Arranger with larger color-coded pad lanes"
+   }
+  },
+  "yuyoi/sp-808-rosetta-looper-os-/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.114Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/yuyoi/Sp-808-rosetta-looper-OS-/HEAD/assets/roland_chan_boot.gif",
+    "alt": "Roland-chan boot animation"
+   }
+  },
+  "la-2500/open500-la/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.132Z",
+   "image": null
+  },
+  "xerydian/elektron-emu/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.670Z",
+   "image": null
+  },
+  "alisomay/rytm-rs/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.552Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/alisomay/rytm-rs/main/assets/logo.png",
+    "alt": ""
+   }
+  },
+  "trigcondition/analog-emu/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.569Z",
+   "image": null
+  },
+  "a1o1/trig-seedr/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.610Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/a1o1/trig-seedr/HEAD/docs/screens/take.png",
+    "alt": "TAKE"
+   }
+  },
+  "joshklomp/emu-elektron/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.612Z",
+   "image": null
+  },
+  "iced-cream/rytm-mods-boot-report/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.627Z",
+   "image": null
+  },
+  "elekloader/digiemu/head/": {
+   "fetchedAt": "2026-12-04T16:48:08.530Z",
+   "image": null
+  },
+  "eleklabs/digikit/head/": {
+   "fetchedAt": "2026-12-04T16:48:08.882Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/ElekLabs/digikit/HEAD/apps/web/public/images/social-preview.png",
+    "alt": "digikit: firmware, DSP, emulation"
+   }
+  },
+  "water-feature/taktone/head/": {
+   "fetchedAt": "2026-12-04T16:48:08.901Z",
+   "image": null
+  },
+  "irpina/digiscreen/head/": {
+   "fetchedAt": "2026-12-04T16:48:09.180Z",
+   "image": null
+  },
+  "endlea/digimod/head/": {
+   "fetchedAt": "2026-12-04T16:48:09.725Z",
+   "image": null
+  },
+  "toonst/digi_macro/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.049Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/toonst/digi_macro/HEAD/docs/img/macro-screen.png",
+    "alt": "The macro screen"
+   }
+  },
+  "complex-ping/digitone-2-modding-skill/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.072Z",
+   "image": null
+  },
+  "armio/dn2-dt2-firmware-research/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.120Z",
+   "image": null
+  },
+  "nzimas/digirust/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.718Z",
+   "image": {
+    "src": "https://img.youtube.com/vi/BoazPrfJgIs/hqdefault.jpg",
+    "alt": "DigiRust demo — watch on YouTube"
+   }
+  },
+  "michaeltietjen/digiglide/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.737Z",
+   "image": null
+  },
+  "humgic/fracture-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:11.840Z",
+   "image": null
+  },
+  "jmamma/mdx/head/": {
+   "fetchedAt": "2026-12-04T16:48:12.260Z",
+   "image": null
+  },
+  "radekdymacz/mdmm/head/": {
+   "fetchedAt": "2026-12-04T16:48:13.159Z",
+   "image": null
+  },
+  "zzzzzpt/machinedrum-usr-bydrelva/head/": {
+   "fetchedAt": "2026-12-04T16:48:14.109Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/HEAD/docs/banner.jpg",
+    "alt": "Machinedrum USR by Drelva"
+   }
+  },
+  "moncalamari/dbx-k2/head/": {
+   "fetchedAt": "2026-12-04T16:48:14.126Z",
+   "image": null
+  },
+  "moncalamari/dbx-dr/head/": {
+   "fetchedAt": "2026-12-04T16:48:14.914Z",
+   "image": null
+  },
+  "repocent/machinedrum-firmware/head/": {
+   "fetchedAt": "2026-12-04T16:48:16.309Z",
+   "image": null
+  },
+  "repocent/elektron-machinedrum-fw/head/": {
+   "fetchedAt": "2026-12-04T16:48:26.674Z",
+   "image": null
+  },
+  "jick238/monomachine-lab/head/": {
+   "fetchedAt": "2026-12-04T16:48:27.421Z",
+   "image": null
+  },
+  "bryantysinger/octa-bt-pt/head/": {
+   "fetchedAt": "2026-12-04T16:48:29.215Z",
+   "image": null
+  },
+  "guildfordia/zen-delay-mod/head/": {
+   "fetchedAt": "2026-12-04T16:48:29.744Z",
+   "image": null
+  },
+  "bengleg/syntakt-project/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.152Z",
+   "image": null
+  },
+  "nordseele/otype-docs/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.760Z",
+   "image": null
+  },
+  "hteah/ot-mods/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.940Z",
+   "image": null
+  },
+  "ghnmrec/syntaktperformancemods/head/": {
+   "fetchedAt": "2026-12-04T16:48:31.731Z",
+   "image": null
+  },
+  "humgic/syntakt-machine45-research/head/": {
+   "fetchedAt": "2026-12-04T16:48:32.299Z",
+   "image": null
+  },
+  "rxuting/sy-fm4/head/": {
+   "fetchedAt": "2026-12-04T16:48:33.189Z",
+   "image": null
+  },
+  "clickysteve/clatter-pocket/head/": {
+   "fetchedAt": "2026-12-04T16:48:36.338Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/clickysteve/clatter-pocket/HEAD/docs/panel.png",
+    "alt": "The Pocket panel, rendered by the host tests"
+   }
+  },
+  "brandon-tallent/assimilxr/head/": {
+   "fetchedAt": "2026-12-04T16:48:36.358Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/brandon-tallent/assimilxr/HEAD/docs/screens.png",
+    "alt": "AssimiLXR screens on the Assimil8or"
+   }
+  },
+  "gregsadetsky/lxr02-recomp/head/": {
+   "fetchedAt": "2026-12-04T16:48:36.379Z",
+   "image": null
+  },
+  "araz4github/rxl-20/head/": {
+   "fetchedAt": "2026-12-04T16:48:47.502Z",
+   "image": null
+  },
+  "biontz/maquina/head/": {
+   "fetchedAt": "2026-12-04T16:48:48.835Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/biontz/maquina/HEAD/docs/screenshots/kick.png",
+    "alt": "Maquina Kick"
+   }
+  },
+  "malgamoe/lxr02-qeonda/head/": {
+   "fetchedAt": "2026-12-04T16:48:48.855Z",
+   "image": null
+  },
+  "thirstyice/sq64/head/": {
+   "fetchedAt": "2026-12-04T16:48:49.267Z",
+   "image": null
+  },
+  "ivanvihe/jungle-sq64-bloom/head/": {
+   "fetchedAt": "2026-12-04T16:48:49.768Z",
+   "image": null
+  },
+  "freakofspeed/lumon-os-xl/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.586Z",
+   "image": null
+  },
+  "labestiaroot/vbassreworkd/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.780Z",
+   "image": null
+  },
+  "28spawn/pocket-onyx/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.824Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/28spawn/Pocket-Onyx/HEAD/docs/images/03_moving_block.png",
+    "alt": "8-Block Signal Grid"
+   }
+  },
+  "vitoramaral10/pocket-amp-tools/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.843Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/vitoramaral10/pocket-amp-tools/HEAD/docs/screenshot-light.png",
+    "alt": "Pocket AMP Tools: the preset editor with the 80 presets, the signal chain, and each block"
+   }
+  },
+  "28spawn/icarus/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.861Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/28spawn/Icarus/HEAD/docs/images/01_home_grid.png",
+    "alt": "8-Block Signal Grid"
+   }
+  },
+  "hugelton/pendel-bsp/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.879Z",
+   "image": null
+  },
+  "ghillermo/circuit-remix/head/": {
+   "fetchedAt": "2026-12-04T16:48:51.763Z",
+   "image": null
+  },
+  "llcoolkm/arrhythmia/head/": {
+   "fetchedAt": "2026-12-04T16:48:51.868Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/llcoolkm/arrhythmia/HEAD/docs/img/arrhythmia-logo.png",
+    "alt": "ARRHYTHMIA logo"
+   }
+  },
+  "jsmith13/cr_stereo/head/": {
+   "fetchedAt": "2026-12-04T16:48:51.885Z",
+   "image": null
+  },
+  "nzimas/steamroller/head/": {
+   "fetchedAt": "2026-12-04T16:48:52.328Z",
+   "image": null
+  },
+  "dc138/launchpad-pro-circuit/head/": {
+   "fetchedAt": "2026-12-04T16:48:53.217Z",
+   "image": null
+  },
+  "sloppyjoo/freeplay/head/": {
+   "fetchedAt": "2026-12-04T16:48:56.404Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/sloppyjoo/freeplay/HEAD/screens/slicer_main.png",
+    "alt": "The new slicer"
+   }
+  },
+  "envyuu/play-envyu/head/": {
+   "fetchedAt": "2026-12-04T16:48:56.428Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/envyuu/play-envyu/HEAD/docs/img/banner.png",
+    "alt": "More play in your Play: open the interactive guide and browser patcher"
+   }
+  },
+  "cliffordmanasseh/moth/head/": {
+   "fetchedAt": "2026-12-04T16:48:56.446Z",
+   "image": null
+  },
+  "cliffordmanasseh/moth-sdk/head/": {
+   "fetchedAt": "2026-12-04T16:49:09.338Z",
+   "image": null
+  },
+  "pocketmidi/kb1/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.620Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/PocketMidi/KB1/HEAD/assets/banner_1.jpg",
+    "alt": "KB1 banner"
+   }
+  },
+  "sandlbn/sidtracker/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.638Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/sandlbn/SidTracker/HEAD/docs/screenshots/pattern.png",
+    "alt": "Pattern screen"
+   }
+  },
+  "mranthropology/tracker-firmware-mod/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.661Z",
+   "image": null
+  },
+  "lark-tracker/lark-os/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.808Z",
+   "image": null
+  },
+  "llozd/tracker-enhanced/head/": {
+   "fetchedAt": "2026-12-04T16:49:11.790Z",
+   "image": null
+  },
+  "5ckmmz97rw-svg/alpaca/head/": {
+   "fetchedAt": "2026-12-04T16:49:11.930Z",
+   "image": null
+  },
+  "iamsolmare/ephemera-engine-tracker/head/": {
+   "fetchedAt": "2026-12-04T16:49:12.346Z",
+   "image": null
+  },
+  "hostingghosts/ptsdj/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.093Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/hostingghosts/ptsdj/HEAD/docs/images/song-page.png",
+    "alt": "The Song page"
+   }
+  },
+  "keebz/ptsdj/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.117Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/keebz/ptsdj/HEAD/docs/images/song-page.png",
+    "alt": "The Song page"
+   }
+  },
+  "jayveechen1984/sculpt-og-manual/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.136Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/jayveechen1984/sculpt-og-manual/HEAD/04-lfo-targets.png",
+    "alt": "A four-cycle sample-and-hold preview and its track target"
+   }
+  },
+  "hannibalpeck/polytracker/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.153Z",
+   "image": null
+  },
+  "marekstodolny/libre-tr8s/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.242Z",
+   "image": null
+  },
+  "bagofwaffles/ferret/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.441Z",
+   "image": null
+  },
+  "peteranthony1st/pzd-daisy-pod-groovebox/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.891Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/Peteranthony1st/PZD-Daisy-Pod-Groovebox/HEAD/images/pod-home.png",
+    "alt": "Home: audio tracks"
+   }
+  },
+  "codebrulee/opxy-performance-recorder/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.909Z",
+   "image": null
+  },
+  "sp-1200/mod_pr4x1s/head/": {
+   "fetchedAt": "2026-12-04T16:49:14.285Z",
+   "image": null
+  },
+  "codebrulee/opxy-cpu-warning/head/": {
+   "fetchedAt": "2026-12-04T16:49:15.834Z",
+   "image": null
+  },
+  "mmockett/op-xy-extensions/head/": {
+   "fetchedAt": "2026-12-04T16:49:16.476Z",
+   "image": null
+  },
+  "blen2r/open-xy-bar-tools/head/": {
+   "fetchedAt": "2026-12-04T16:49:16.698Z",
+   "image": null
+  },
+  "luisga521/galax-z/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.022Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/Luisga521/Galax-z/HEAD/docs/screens/track.gif",
+    "alt": "TRACK"
+   }
+  },
+  "olegglzr-tech/smc-mixer-opz/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.042Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/olegglzr-tech/smc-mixer-opz/HEAD/assets/avatar.png",
+    "alt": "SMC-Mixer mixer robot"
+   }
+  },
+  "hanz-tech/midi-adapter-software/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.058Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/title.jpg",
+    "alt": "PO-MA"
+   }
+  },
+  "jay-maculate/zo-33/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.102Z",
+   "image": null
+  },
+  "timknapen/sp-1-dev/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.480Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/timknapen/SP-1-dev/HEAD/img/sp-01_512.png",
+    "alt": "TE SP-1 illustration"
+   }
   }
  },
  "display": {
@@ -5975,6 +6476,1231 @@
     "https://raw.githubusercontent.com/jonludwig1234/stack-trace-arcade-rat-fm1/HEAD/ui_previews/synth_edit.png",
     "https://raw.githubusercontent.com/jonludwig1234/stack-trace-arcade-rat-fm1/HEAD/ui_previews/system_page.png"
    ]
+  },
+  "eli7vh/felucca/head/": {
+   "fetchedAt": "2026-12-04T16:47:44.988Z",
+   "screens": []
+  },
+  "cartesive/fumi-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:44.993Z",
+   "screens": [
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-home.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-play.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-loop.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-shakuhachi.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-trill.png",
+    "https://raw.githubusercontent.com/cartesive/fumi-1/main/docs/img/screen-tuning.png"
+   ]
+  },
+  "zvenson/dxsloop/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.020Z",
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-dice.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-lane-2.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-drum-lane.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/docs/new-layer-steps-lock.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/web/new-drum-dice.png",
+    "https://raw.githubusercontent.com/zvenson/dxsloop/main/web/new-drum-lane-2.png"
+   ]
+  },
+  "genkigenki/rainbow37/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.020Z",
+   "screens": [
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-1.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-2.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-3.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-4.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-5.png",
+    "https://raw.githubusercontent.com/genkigenki/RAINBOW37/master/landing/screen-6.png"
+   ]
+  },
+  "apiel/fm1-tribe/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.071Z",
+   "screens": [
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-303.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-arp.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-clips.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-edit.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-env.png",
+    "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-fx.png"
+   ]
+  },
+  "cmlarsen/fm1-rocket-os/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.076Z",
+   "screens": [
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/new/1.0-home.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-assign.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-clear-take.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-fx.png",
+    "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/readme/live-play.png"
+   ]
+  },
+  "erbubar23/bubba-machine/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.130Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/00-home.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-mixer.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-play-drums.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/01-home-play.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/05b-home-tempo.png",
+    "https://raw.githubusercontent.com/Erbubar23/bubba-machine/main/assets/screens/20-layer-home.png"
+   ]
+  },
+  "patttf/fm-106/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.172Z",
+   "screens": [
+    "https://raw.githubusercontent.com/PatttF/fm-106/main/docs/fm106_screen.png",
+    "https://raw.githubusercontent.com/PatttF/fm-106/main/docs/screen.png"
+   ]
+  },
+  "hericdk/fm1-quest/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.220Z",
+   "screens": [
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/assets/quest/title-bg-240.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/exit.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/title-bg-240.png",
+    "https://raw.githubusercontent.com/hericdk/fm1-quest/main/page/sim-src/assets/titles/abertura-floresta.gif"
+   ]
+  },
+  "jadamsowers/fm1-fimba/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.255Z",
+   "screens": [
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/body_wah.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/character.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/chords.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/color_on.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/dark.png",
+    "https://raw.githubusercontent.com/jadamsowers/fm1-fimba/main/docs/img/keyboard.png"
+   ]
+  },
+  "dspaudio/mc-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.493Z",
+   "screens": [
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/drums-playing-green.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/home-playing-green.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/song-playing-128.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/v1-home.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/arp-off.png",
+    "https://raw.githubusercontent.com/dspaudio/mc-1/HEAD/site/assets/screens/arp-updown-latch.png"
+   ]
+  },
+  "quixotic7/purplemonkeyfm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.611Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/site/img/screen-idle.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-cat.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-dog.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-llama.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-monkey.png",
+    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-talk.png"
+   ]
+  },
+  "w0ts/optimist/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.640Z",
+   "screens": [
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-drums.webp",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-master.webp",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-mixer.png",
+    "https://raw.githubusercontent.com/w0ts/optimist/HEAD/assets/screens/device-mixer.webp"
+   ]
+  },
+  "sikkenworks/beetle/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.675Z",
+   "screens": [
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen-Frame1.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen-Frame2.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/BEETLE-V0.58-LoadingScreen.gif",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-background.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-beetle1.png",
+    "https://raw.githubusercontent.com/SikkenWorks/BEETLE/main/assets/loading-screen/LoadingScreen-beetle2.png"
+   ]
+  },
+  "anonymousacademe/fm-1-tripdeck/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.679Z",
+   "screens": [
+    "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png"
+   ]
+  },
+  "rustypawz/fm1-hyp1/main/lof1": {
+   "fetchedAt": "2026-12-04T16:47:45.730Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-answer.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-bass.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-chords.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-comp.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-compstyle.png"
+   ]
+  },
+  "devrvega/ind-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.732Z",
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-bass.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-breakdown.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-build.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-chords.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-chorus.png",
+    "https://raw.githubusercontent.com/devrvega/IND-1/main/docs/img/screen-drop.png"
+   ]
+  },
+  "megagott/mycelium-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.757Z",
+   "screens": []
+  },
+  "fvalente/gammawave-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.773Z",
+   "screens": [
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/01_home.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/02_track.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/03_fm_algorithm.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/04_track_map.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/05_sequencer.png",
+    "https://raw.githubusercontent.com/fvalente/GammaWave-FM1/main/assets/ui-art/art/06_seq_performance.png"
+   ]
+  },
+  "rustypawz/fm1-hyp1/main/eco1": {
+   "fetchedAt": "2026-12-04T16:47:45.795Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-help.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-low.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-mid.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-midiout.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-night.png"
+   ]
+  },
+  "andrewgg88/s1vave/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.798Z",
+   "screens": [
+    "https://raw.githubusercontent.com/AndrewGG88/S1Vave/main/docs/screen.png"
+   ]
+  },
+  "tensor-programming/fm1-t1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.804Z",
+   "screens": []
+  },
+  "rustypawz/fm1-hyp1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.817Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-t-home.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/docs/img/hyp-screen-home.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/lof1/docs/img/lof-screen-playing.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-device.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-follow.png"
+   ]
+  },
+  "benbadio/hera-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.843Z",
+   "screens": [
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/play-phrase.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/web/screens/play-phrase.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/chord-map.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/effects.png",
+    "https://raw.githubusercontent.com/benbadio/hera-fm1/main/docs/screens/patterns.png"
+   ]
+  },
+  "benbadio/morpheus-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.844Z",
+   "screens": [
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/assets/screen_preview.png",
+    "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/web/assets/screen_preview.png"
+   ]
+  },
+  "cotrino/fm1-betis-mode/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.864Z",
+   "screens": []
+  },
+  "cotrino/fm1-cofrade/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.881Z",
+   "screens": []
+  },
+  "bonszaimusic/caravel/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.901Z",
+   "screens": [
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/performance/stasis-060/home.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/elastic-bank-idle.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-active-1.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-active-2.png",
+    "https://raw.githubusercontent.com/bonszaimusic/caravel/main/docs/tutorials/img/home-bank-journey.png"
+   ]
+  },
+  "antonioaltea/fmel-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.913Z",
+   "screens": [
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/choir.png",
+    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/tape.png"
+   ]
+  },
+  "co-oscillator/loom-fm-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.915Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/loom-screen.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/5%20Track%20Mixer.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/chorus.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/delay.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/fx_sends.png",
+    "https://raw.githubusercontent.com/Co-oscillator/Loom-FM-1/main/docs/manual/grain.png"
+   ]
+  },
+  "d0pe1/md-one/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.922Z",
+   "screens": [
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png",
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-screen.png",
+    "https://raw.githubusercontent.com/d0pe1/md-one/main/firmware/docs/screen.png"
+   ]
+  },
+  "deamonslinky/perf-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.948Z",
+   "screens": [
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-home-synth.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-home.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acid-answer.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acid-filter.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-acsteps.png",
+    "https://raw.githubusercontent.com/deamonSLINKY/PERF-1/main/docs/img/perf-screen-auto-fx.png"
+   ]
+  },
+  "delirioux/makohai/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.952Z",
+   "screens": [
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/live.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/main.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/arc.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/demo.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/edit.png",
+    "https://raw.githubusercontent.com/delirioux/makohai/main/docs/screens/setup.png"
+   ]
+  },
+  "delirioux/tuna/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.963Z",
+   "screens": []
+  },
+  "eldontyrellcorp/mini-tone/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.965Z",
+   "screens": []
+  },
+  "eremansim/fm1dnbchatgpt/head/": {
+   "fetchedAt": "2026-12-04T16:47:45.970Z",
+   "screens": []
+  },
+  "rustypawz/fm1-hyp1/main/grav1": {
+   "fetchedAt": "2026-12-04T16:47:45.993Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-drift.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-eclipse.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-full.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-gravity.png",
+    "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-help.png"
+   ]
+  },
+  "galfaroth/mnm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.012Z",
+   "screens": [
+    "https://raw.githubusercontent.com/galfaroth/mnm1/main/docs/mnm1-screen.png"
+   ]
+  },
+  "gadlele/golana/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.048Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/home_notes.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/edit.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/env.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/fx.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/glo2.png",
+    "https://raw.githubusercontent.com/Gadlele/Golana/main/web/site/img/glo4.png"
+   ]
+  },
+  "hirakos999/modelar/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.057Z",
+   "screens": [
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/bars.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/fx.png",
+    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/kaos-pad.png"
+   ]
+  },
+  "fbnfrtg/drift-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.063Z",
+   "screens": [
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-air.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-arp.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-bowed.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-delay.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-envelope.png",
+    "https://raw.githubusercontent.com/FBNFRTG/drift-fm1/main/web/site/assets/drift-global.png"
+   ]
+  },
+  "gadlele/fantasma/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.081Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/home_ambient.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/ambient_on.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/edit.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/env.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/fx.png",
+    "https://raw.githubusercontent.com/Gadlele/Fantasma/main/web/site/img/glo.png"
+   ]
+  },
+  "jsmith13/fm_lab/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.133Z",
+   "screens": [
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/screen.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/envelope.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/save.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/scope.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/solo.png",
+    "https://raw.githubusercontent.com/jsmith13/fm_lab/main/docs/spectrum.png"
+   ]
+  },
+  "isod89/clipper-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.244Z",
+   "screens": [
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "jsopdebeeck/fm1-delrio/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.267Z",
+   "screens": [
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-berimbau.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-list.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-save.png",
+    "https://raw.githubusercontent.com/jsopdebeeck/fm1-delrio/main/app/docs/img/screen-settings.png"
+   ]
+  },
+  "leonardomirabal/frodhes/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.368Z",
+   "screens": [
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/display.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/display2.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/arp.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/assign.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/browse.png",
+    "https://raw.githubusercontent.com/leonardoMirabal/frodhes/main/docs/manual/img/bypass.png"
+   ]
+  },
+  "aveycole/fm1-field/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.369Z",
+   "screens": [
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/home.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/site/img/home.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/browse.png"
+   ]
+  },
+  "joakimeriksson/scintilla-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.383Z",
+   "screens": [
+    "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/joakimeriksson/scintilla-fm1/main/docs/scintilla.png"
+   ]
+  },
+  "llozd/bytemania/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.423Z",
+   "screens": [
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/main.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/cc-learn.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/cc.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/dual.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/edit-fx.png",
+    "https://raw.githubusercontent.com/llozd/bytemania/main/docs/screens/edit.png"
+   ]
+  },
+  "lxxero/oplbox/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.424Z",
+   "screens": [
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/docs/screen.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_editor_after_song_edit.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_editor_instrument.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_scope_muted.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_scope.png",
+    "https://raw.githubusercontent.com/LXXero/oplbox/main/screenshots/host_tracker_melodic.png"
+   ]
+  },
+  "glvno/matryoshka/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.447Z",
+   "screens": [
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/lcd_12000.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp1.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp2.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_arp3.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_mod1.png",
+    "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_mod2.png"
+   ]
+  },
+  "inigohernandez/demake-synth/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.460Z",
+   "screens": [
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/screen-4x.png",
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/screen.png",
+    "https://raw.githubusercontent.com/InigoHernandez/demake-synth/main/docs/hub/demake.gif"
+   ]
+  },
+  "narti-live/fm1-fm-plaits/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.475Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/groove.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/menu.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/reverb.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/seq.png",
+    "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/sound_string.png"
+   ]
+  },
+  "norfolkhacker/braindancer/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.488Z",
+   "screens": [
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_tricks.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home_visual.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/home.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/assets/ui-art/art/01_home.png",
+    "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/docs/drumx-screen.png"
+   ]
+  },
+  "ollienicklinuk/switchblade/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.503Z",
+   "screens": []
+  },
+  "owenkirby/carnac-os/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.526Z",
+   "screens": []
+  },
+  "michaeljsmalley/synthesthetic/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.530Z",
+   "screens": [
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/images/m4-first-live-frame.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-steps.png",
+    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/upstream-dinghy/screen.png"
+   ]
+  },
+  "dimmkirr/core-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.541Z",
+   "screens": [
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/modd/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/modd/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/01_env.png",
+    "https://raw.githubusercontent.com/DimmKirr/core-fm1/main/docs/ui/shells/felucca/screenshots/02_lfo.png"
+   ]
+  },
+  "pianomansam/fm1-vnl/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.556Z",
+   "screens": [
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-main.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/site/img/main.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-bass.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-comp.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-drums.png",
+    "https://raw.githubusercontent.com/pianomansam/fm1-vnl/main/app/docs/img/vnl-lead.png"
+   ]
+  },
+  "putchdev/opn-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.575Z",
+   "screens": [
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-arpeggio.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-envelopes.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-global.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-layer.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-lfo.png",
+    "https://raw.githubusercontent.com/putchdev/opn-1/main/docs/screens/fm1-operator.png"
+   ]
+  },
+  "joshbartlettband-web/album-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.582Z",
+   "screens": [
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/img/screen-playing.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-knob.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-patch.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-hold.png",
+    "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/site/more/album.gif"
+   ]
+  },
+  "putchdev/sid-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.582Z",
+   "screens": [
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-envelope.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-filter.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-global.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-pulse.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-setup.png",
+    "https://raw.githubusercontent.com/putchdev/sid-1/main/docs/images/fm1-sound.png"
+   ]
+  },
+  "slothpallas/mope-1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.635Z",
+   "screens": [
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/00_idle.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/01_chord.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/02b_env_schematic.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/02c_lfo_schematic.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/04_lasers.png",
+    "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/05_tears_chorus.png"
+   ]
+  },
+  "rcell233/openifw-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.654Z",
+   "screens": []
+  },
+  "spiralfractalplugins/spiralfm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.730Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "sylarpu-x/nightfall-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.772Z",
+   "screens": [
+    "https://raw.githubusercontent.com/SylarPu-X/nightfall-fm1/main/docs/terrain-preview.png"
+   ]
+  },
+  "spike-the-percussionist/noiz_demons/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.810Z",
+   "screens": []
+  },
+  "thefriendlyhedgehog/fm-cat1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.821Z",
+   "screens": [
+    "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png"
+   ]
+  },
+  "tulpasoftworks/quod/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.830Z",
+   "screens": []
+  },
+  "zvenson/shineon/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.865Z",
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/shineon/main/docs/screen.png"
+   ]
+  },
+  "vaayaa/rift-fw/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.892Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png"
+   ]
+  },
+  "guizmoh/k-wasub_firmware_for_fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.912Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/g-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/k-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/p-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/rb-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/rbc-home.png",
+    "https://raw.githubusercontent.com/Guizmoh/K-WASUB_Firmware_for_FM1/main/docs/img/s-home.png"
+   ]
+  },
+  "devrvega/crt-4/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.957Z",
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-2600.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-boot.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-c64.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-chords.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-drums.png",
+    "https://raw.githubusercontent.com/devrvega/CRT-4/main/docs/img/screen-fx.png"
+   ]
+  },
+  "devrvega/seq-4/head/": {
+   "fetchedAt": "2026-12-04T16:47:46.997Z",
+   "screens": [
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-chord.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-drums.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-harmony.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-lanes.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-menu.png",
+    "https://raw.githubusercontent.com/devrvega/SEQ-4/main/docs/img/screen-mono.png"
+   ]
+  },
+  "kclack/acid-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.013Z",
+   "screens": []
+  },
+  "karlalex732-dotcom/red-mass-vampire-os-for-m-vave-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.058Z",
+   "screens": [
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home-new-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/home-old-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/browse-new-preset.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/drum.png",
+    "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/env.png"
+   ]
+  },
+  "sikkenworks/b1-drawbar-organ/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.073Z",
+   "screens": [
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/15-ota-check-stage.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-off-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-on-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/docs/ui-captures/auto-save-pending-native-4x-nearest.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/00-engine-mode-organ.png",
+    "https://raw.githubusercontent.com/SikkenWorks/B1-Drawbar-Organ/HEAD/ui-captures/00b-engine-mode-saw.png"
+   ]
+  },
+  "rahelpuest/tonic-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.094Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/docs/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/tonic/docs/img/home.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/arp.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/braids.png",
+    "https://raw.githubusercontent.com/RahelPuest/tonic-fm1/HEAD/release/site/manual/img/chord_page.png"
+   ]
+  },
+  "jaeggerr/moondaw-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.103Z",
+   "screens": [
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/docs/readme/home.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/docs/readme/playing.gif",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/1-figures.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/2-pill.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/3-both-rule.png",
+    "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/5-chosen.png"
+   ]
+  },
+  "texasradio/compas-firmware/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.124Z",
+   "screens": [
+    "https://raw.githubusercontent.com/TexasRADIO/compas-firmware/main/docs/media/compas-screen.png"
+   ]
+  },
+  "beashoko/april-os/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.161Z",
+   "screens": []
+  },
+  "kashiwayo-593/uta-box/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.179Z",
+   "screens": []
+  },
+  "zvenson/fm1doom/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.198Z",
+   "screens": []
+  },
+  "charlesvestal/fm1-mocky/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.258Z",
+   "screens": [
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/slideshow.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/step.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-mocky/main/docs/img/welcome.png"
+   ]
+  },
+  "charlesvestal/fm1-radio/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.308Z",
+   "screens": [
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/site/img/home.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/browse.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/fx.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/help.png"
+   ]
+  },
+  "adamcharleswilsonmusic-code/hungry-travis/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.351Z",
+   "screens": [
+    "https://raw.githubusercontent.com/adamcharleswilsonmusic-code/Hungry-Travis/main/firmware-hub.png"
+   ]
+  },
+  "deadactive/fmdj/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.404Z",
+   "screens": []
+  },
+  "notakerbal/threadboard-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.440Z",
+   "screens": []
+  },
+  "shcherbakov7/m-wave-fm1-browser-emulator/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.476Z",
+   "screens": []
+  },
+  "zvenson/dinghy/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.527Z",
+   "screens": [
+    "https://raw.githubusercontent.com/zvenson/dinghy/main/docs/screen.png"
+   ]
+  },
+  "entitymar/mvave-m-upgrade-decompiled/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.599Z",
+   "screens": []
+  },
+  "kagaimiq/ghidra-jieli/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.616Z",
+   "screens": []
+  },
+  "esbenvb/fm1-dx747/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.639Z",
+   "screens": [
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/1a-parts-default.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/00-startup-t0-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/01-startup-t300-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/02-boot-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/06-edit-again-overview.png",
+    "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/16-glo-again-overview.png"
+   ]
+  },
+  "spinkham/felucca-try/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.674Z",
+   "screens": []
+  },
+  "joakimeriksson/fm1-emu/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.688Z",
+   "screens": [
+    "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/master/docs/paper/fig/felucca_lcd.png",
+    "https://raw.githubusercontent.com/joakimeriksson/fm1-emu/master/docs/paper/fig/fxpage.png"
+   ]
+  },
+  "rgrvmusic/fluyt-logue/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.693Z",
+   "screens": []
+  },
+  "smhgzll/sloopy-sloop-32/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.751Z",
+   "screens": []
+  },
+  "marcgoudy/guru-600/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.914Z",
+   "screens": [
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/media/screen-home.webp",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/img/page_home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_play.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/home.png",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/pg_home.png"
+   ]
+  },
+  "discodave-glitch/slipway/head/": {
+   "fetchedAt": "2026-12-04T16:47:47.958Z",
+   "screens": []
+  },
+  "pfkellogg/android-usb-midi-bridge/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.016Z",
+   "screens": []
+  },
+  "hi-fi-hopes/zen-lite/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.069Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Hi-Fi-Hopes/Zen-Lite/main/docs/screen.png"
+   ]
+  },
+  "cdodd/felucca-vst/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.091Z",
+   "screens": []
+  },
+  "balancechiang/fm1-midi-converter/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.138Z",
+   "screens": []
+  },
+  "thingsapart/fm1-studio/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.152Z",
+   "screens": []
+  },
+  "holidayman/fm1-ios/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.171Z",
+   "screens": []
+  },
+  "holidayman/fm1-android/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.177Z",
+   "screens": []
+  },
+  "edco/jellybean-37/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.205Z",
+   "screens": []
+  },
+  "gadlele/pelucco/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.255Z",
+   "screens": []
+  },
+  "echoe/felucca_8_patterns/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.311Z",
+   "screens": [
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/generative_arp.png",
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/patterns.png",
+    "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/preset_swap.png"
+   ]
+  },
+  "chancethemaker/felucca-smk/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.442Z",
+   "screens": [
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-envelope.png",
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-mix.png",
+    "https://raw.githubusercontent.com/ChanceTheMaker/felucca-smk/main/web/screenshots/smk/test15-steps.png"
+   ]
+  },
+  "izumoe/yanfei/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.498Z",
+   "screens": [
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/dmg-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/drum-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/fm6-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/modal-home.png",
+    "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/nes-home.png"
+   ]
+  },
+  "nicodesy06/fm1-move/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.642Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-steps.png"
+   ]
+  },
+  "jb-interactive/felucca-meow/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.684Z",
+   "screens": []
+  },
+  "hyruleanhero1988/fm-1-swap/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.695Z",
+   "screens": []
+  },
+  "fenderberg/fm1-nc-companion/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.734Z",
+   "screens": []
+  },
+  "y6zkcqnf5r-hue/fm1-fm80s/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.807Z",
+   "screens": [
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "spampy-droid/spampy-0.0-r949/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.824Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "renebohne/sloop-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:48.870Z",
+   "screens": [
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "eatyourgreensstudio-dotcom/karma-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.003Z",
+   "screens": [
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/docs/img/home.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-steps.png",
+    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/web/landing/img/home.png"
+   ]
+  },
+  "kuwamashine/mashine-4-mpe/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.051Z",
+   "screens": [
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/site/m4-assets/player-screen.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-drum-grid.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-factory-sets.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-fx.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-player.png",
+    "https://raw.githubusercontent.com/KuwaMashine/mashine-4-mpe/main/docs/beatbox-panel/beatbox-user-sets.png"
+   ]
+  },
+  "xmagelonx/fm1-guitar/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.069Z",
+   "screens": []
+  },
+  "raydnoper/fm1-fomnium/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.118Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-pads.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-rhythm.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-strum.png"
+   ]
+  },
+  "leeman1982/sloop-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.502Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-grid.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-tracks.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-punch-on.png",
+    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-steps.png"
+   ]
+  },
+  "terkwerx/fm1-terkinstein-firmware/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.557Z",
+   "screens": [
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/hub/home-0.26.19.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/hub/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/tutorial/0.26.23-ns1/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/tutorial/home.png",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-240.gif",
+    "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-480.gif"
+   ]
+  },
+  "y6zkcqnf5r-hue/fm1-trawler/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.608Z",
+   "screens": [
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png",
+    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_8x12.png"
+   ]
+  },
+  "ttreu/fm1-glider/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.652Z",
+   "screens": []
+  },
+  "jartificer/fm1-trax/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.690Z",
+   "screens": []
+  },
+  "friendsmakenoise-prog/fm1-pocket-sampler/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.700Z",
+   "screens": []
+  },
+  "ejtb76/amenity/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.730Z",
+   "screens": [
+    "https://raw.githubusercontent.com/ejtb76/amenity/main/docs/screen.png",
+    "https://raw.githubusercontent.com/ejtb76/amenity/main/app/site/img/screen.png"
+   ]
+  },
+  "callieschmallie/beetroot-tempura/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.750Z",
+   "screens": []
+  },
+  "28spawn/m-vave-pocket-amp-onyx/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.801Z",
+   "screens": [
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/04_param_edit.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/05_eq_editor.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/06_tuner.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/07_groove.png",
+    "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/08_bank_mode.png"
+   ]
+  },
+  "stephencummins/fm1-aisling/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.846Z",
+   "screens": [
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-main.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/fx1-idle.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/fx1-screen.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-arc.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-atmos.png",
+    "https://raw.githubusercontent.com/stephencummins/fm1-aisling/main/docs/img/screen-drone.png"
+   ]
+  },
+  "odshech/microton/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.882Z",
+   "screens": [
+    "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png"
+   ]
+  },
+  "chasedeanda/cord-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:49.947Z",
+   "screens": [
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/home.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home-groove.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-play-settings.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home-groove.png",
+    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home.png"
+   ]
+  },
+  "michaelaperry/miku-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.303Z",
+   "screens": [
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/screens/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/site/media/screens/stage-english.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/site/media/screens/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/device-theme/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/dx7-bank/stage.png",
+    "https://raw.githubusercontent.com/MichaelAPerry/MIKU-FM1/HEAD/docs/evidence/neon-console/stage.png"
+   ]
+  },
+  "daviddwlee84/fm1-morse/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.347Z",
+   "screens": [
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/settings_start.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screen.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/boot.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart_edit.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart_save.png",
+    "https://raw.githubusercontent.com/daviddwlee84/fm1-morse/main/docs/screens/chart.png"
+   ]
+  },
+  "madmooneyham/penumbra/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.369Z",
+   "screens": []
+  },
+  "leonardolopezchavira/sq80-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.416Z",
+   "screens": [
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-playing.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/app/docs/img/play.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-ready.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-settings.png",
+    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-ready.png"
+   ]
+  },
+  "r-jeb/rdpno-fm1/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.461Z",
+   "screens": [
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/home.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/docs/screen.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/env.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/screens/img/fx.png",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/img/rdpno-480.jpg",
+    "https://raw.githubusercontent.com/R-Jeb/rdpno-fm1/main/site/img/rdpno.jpg"
+   ]
+  },
+  "alex32125/cardbox/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.533Z",
+   "screens": [
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/04_arrangement_playing.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/00_songs.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/01_opening_deal.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/02_opening.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/03_arrangement.png",
+    "https://raw.githubusercontent.com/alex32125/cardbox/main/docs/screenshots/07_piano_roll.png"
+   ]
+  },
+  "quixotic7/evilgenius/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.552Z",
+   "screens": [
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/mock/02-home-sid.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/mock/03-home-vox.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00-idle.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00b-idle-drop.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00c-idle-title.png",
+    "https://raw.githubusercontent.com/Quixotic7/evilgenius/HEAD/art-eg/shots/00d-idle-fall.png"
+   ]
+  },
+  "ejtb76/fmlarynx/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.570Z",
+   "screens": [
+    "https://raw.githubusercontent.com/ejtb76/FMLarynx/main/docs/screen.png",
+    "https://raw.githubusercontent.com/ejtb76/FMLarynx/main/app/site/img/screen.png"
+   ]
+  },
+  "snpwball/fm1-neverhood/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.618Z",
+   "screens": []
+  },
+  "nasonliu/retrodash/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.623Z",
+   "screens": [
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-play.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/midi-live.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/mockup/screens/play.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screen.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-midi.png",
+    "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-results.png"
+   ]
+  },
+  "shan-sherif/fm-1-midi-mania/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.663Z",
+   "screens": [
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-bass-chromatic.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-bass-strings.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-drums.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-guitar-chromatic.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-guitar-strings.png",
+    "https://raw.githubusercontent.com/shan-sherif/fm-1-midi-mania/main/web/site_media/screen-keys27.png"
+   ]
+  },
+  "kevinelliott/fm-1-agent-deck/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.680Z",
+   "screens": [
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/firmware-build/docs/screen.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/firmware/screen-grid.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-about.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-all-clear.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-approvals.png",
+    "https://raw.githubusercontent.com/kevinelliott/fm-1-agent-deck/main/docs/shot-boxes-4.png"
+   ]
+  },
+  "kidbee85-beep/cut-a-dor-release/head/": {
+   "fetchedAt": "2026-12-04T16:47:50.853Z",
+   "screens": [
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-live.gif",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-0.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-8.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-screen-9.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/screen-0.png",
+    "https://raw.githubusercontent.com/kidbee85-beep/cut-a-dor-release/HEAD/dist/media/dojo-boot.png"
+   ]
+  },
+  "czietz/fm1-read-voice/head/": {
+   "fetchedAt": "2026-12-04T16:47:52.950Z",
+   "screens": []
+  },
+  "runestone74/simorgh/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.812Z",
+   "screens": []
+  },
+  "math0ne/fm1-chord/head/": {
+   "fetchedAt": "2026-12-04T16:53:44.398Z",
+   "screens": [
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_c7.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_fx.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_idle.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_inverted.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/screenshots/home_slash.png",
+    "https://raw.githubusercontent.com/math0ne/fm1-chord/main/port/home.png"
+   ]
+  },
+  "sirpearson/fm-1-monomachine/head/": {
+   "fetchedAt": "2026-12-04T16:53:44.417Z",
+   "screens": [
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kit.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/kitmix.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lfo.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/lock.png",
+    "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/scale.png"
+   ]
+  },
+  "synthi/fm1-1971/head/": {
+   "fetchedAt": "2026-12-04T16:53:44.722Z",
+   "screens": [
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cz_knobs.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_dropping.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum_knobs.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum.png",
+    "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_fm6_knobs.png"
+   ]
   }
  },
  "extra": {
@@ -7647,6 +9373,280 @@
   },
   "r-jeb/rdpno-fm1/head/": {
    "fetchedAt": "2026-12-04T16:38:03.653Z",
+   "image": null
+  },
+  "gospodindilly-ops/mpc-sample-lab/head/": {
+   "fetchedAt": "2026-12-04T16:48:01.911Z",
+   "image": null
+  },
+  "zootedandrebooted/gridzilla/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.009Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/ZootedandRebooted/GRIDZILLA/main/screens/articulation-preview.png",
+    "alt": ""
+   }
+  },
+  "rmw5287/koala-mpc-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.060Z",
+   "image": null
+  },
+  "la-2500/open500-la/head/": {
+   "fetchedAt": "2026-12-04T16:48:05.655Z",
+   "image": null
+  },
+  "xerydian/elektron-emu/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.534Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/xerydian/elektron-emu/HEAD/Analog-Rytm-MKII/plugin/mac/Analog%20Rytm%20MKII.vst3/Contents/Resources/rytm_panel.png",
+    "alt": ""
+   }
+  },
+  "trigcondition/analog-emu/head/": {
+   "fetchedAt": "2026-12-04T16:48:06.593Z",
+   "image": null
+  },
+  "elekloader/digiemu/head/": {
+   "fetchedAt": "2026-12-04T16:48:08.862Z",
+   "image": null
+  },
+  "jwex1000/ultimate-midi-controller/head/": {
+   "fetchedAt": "2026-12-04T16:48:09.163Z",
+   "image": null
+  },
+  "iced-cream/rytm-mods-boot-report/head/": {
+   "fetchedAt": "2026-12-04T16:48:09.707Z",
+   "image": null
+  },
+  "water-feature/taktone/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.030Z",
+   "image": null
+  },
+  "complex-ping/digitone-2-modding-skill/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.101Z",
+   "image": null
+  },
+  "kwahzee/kwahzolin-move/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.701Z",
+   "image": null
+  },
+  "filliformes/deforme-move/head/": {
+   "fetchedAt": "2026-12-04T16:48:10.886Z",
+   "image": null
+  },
+  "snarebes/sampqol-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:12.234Z",
+   "image": null
+  },
+  "humgic/fracture-os/head/": {
+   "fetchedAt": "2026-12-04T16:48:13.138Z",
+   "image": null
+  },
+  "ioma8/mpc-sample-sdk/head/": {
+   "fetchedAt": "2026-12-04T16:48:14.090Z",
+   "image": null
+  },
+  "moncalamari/dbx-k2/head/": {
+   "fetchedAt": "2026-12-04T16:48:14.894Z",
+   "image": null
+  },
+  "moncalamari/dbx-dr/head/": {
+   "fetchedAt": "2026-12-04T16:48:16.289Z",
+   "image": null
+  },
+  "joshklomp/emu-elektron/head/": {
+   "fetchedAt": "2026-12-04T16:48:26.618Z",
+   "image": null
+  },
+  "repocent/elektron-machinedrum-fw/head/": {
+   "fetchedAt": "2026-12-04T16:48:27.399Z",
+   "image": null
+  },
+  "irpina/digiscreen/head/": {
+   "fetchedAt": "2026-12-04T16:48:29.195Z",
+   "image": null
+  },
+  "endlea/digimod/head/": {
+   "fetchedAt": "2026-12-04T16:48:29.727Z",
+   "image": null
+  },
+  "armio/dn2-dt2-firmware-research/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.133Z",
+   "image": null
+  },
+  "michaeltietjen/digiglide/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.741Z",
+   "image": null
+  },
+  "bengleg/syntakt-project/head/": {
+   "fetchedAt": "2026-12-04T16:48:30.924Z",
+   "image": null
+  },
+  "hteah/ot-mods/head/": {
+   "fetchedAt": "2026-12-04T16:48:31.711Z",
+   "image": null
+  },
+  "jmamma/mdx/head/": {
+   "fetchedAt": "2026-12-04T16:48:32.277Z",
+   "image": null
+  },
+  "radekdymacz/mdmm/head/": {
+   "fetchedAt": "2026-12-04T16:48:33.173Z",
+   "image": null
+  },
+  "repocent/machinedrum-firmware/head/": {
+   "fetchedAt": "2026-12-04T16:48:36.322Z",
+   "image": null
+  },
+  "jick238/monomachine-lab/head/": {
+   "fetchedAt": "2026-12-04T16:48:47.436Z",
+   "image": null
+  },
+  "araz4github/rxl-20/head/": {
+   "fetchedAt": "2026-12-04T16:48:48.809Z",
+   "image": null
+  },
+  "bryantysinger/octa-bt-pt/head/": {
+   "fetchedAt": "2026-12-04T16:48:49.229Z",
+   "image": null
+  },
+  "guildfordia/zen-delay-mod/head/": {
+   "fetchedAt": "2026-12-04T16:48:49.750Z",
+   "image": null
+  },
+  "ivanvihe/jungle-sq64-bloom/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.568Z",
+   "image": null
+  },
+  "nordseele/otype-docs/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.764Z",
+   "image": null
+  },
+  "malgamoe/lxr02-qeonda/head/": {
+   "fetchedAt": "2026-12-04T16:48:50.775Z",
+   "image": null
+  },
+  "ghnmrec/syntaktperformancemods/head/": {
+   "fetchedAt": "2026-12-04T16:48:51.732Z",
+   "image": null
+  },
+  "hugelton/pendel-bsp/head/": {
+   "fetchedAt": "2026-12-04T16:48:51.849Z",
+   "image": null
+  },
+  "humgic/syntakt-machine45-research/head/": {
+   "fetchedAt": "2026-12-04T16:48:52.309Z",
+   "image": null
+  },
+  "rxuting/sy-fm4/head/": {
+   "fetchedAt": "2026-12-04T16:48:53.200Z",
+   "image": null
+  },
+  "gregsadetsky/lxr02-recomp/head/": {
+   "fetchedAt": "2026-12-04T16:48:56.386Z",
+   "image": null
+  },
+  "thirstyice/sq64/head/": {
+   "fetchedAt": "2026-12-04T16:49:09.273Z",
+   "image": null
+  },
+  "freakofspeed/lumon-os-xl/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.599Z",
+   "image": null
+  },
+  "labestiaroot/vbassreworkd/head/": {
+   "fetchedAt": "2026-12-04T16:49:10.789Z",
+   "image": null
+  },
+  "ghillermo/circuit-remix/head/": {
+   "fetchedAt": "2026-12-04T16:49:11.770Z",
+   "image": {
+    "src": "https://img.youtube.com/vi/YXhqOaYEHcU/hqdefault.jpg",
+    "alt": ""
+   }
+  },
+  "jsmith13/cr_stereo/head/": {
+   "fetchedAt": "2026-12-04T16:49:11.894Z",
+   "image": null
+  },
+  "nzimas/steamroller/head/": {
+   "fetchedAt": "2026-12-04T16:49:12.330Z",
+   "image": null
+  },
+  "lark-tracker/lark-os/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.036Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/lark-tracker/lark-os/main/og.png",
+    "alt": ""
+   }
+  },
+  "dc138/launchpad-pro-circuit/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.223Z",
+   "image": null
+  },
+  "5ckmmz97rw-svg/alpaca/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.417Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/5ckmmz97rw-svg/Alpaca/main/docs/img/alpaca-screen.jpg",
+    "alt": ""
+   }
+  },
+  "iamsolmare/ephemera-engine-tracker/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.424Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/iamsolmare/ephemera-engine-tracker/main/img/guide-load.png",
+    "alt": ""
+   }
+  },
+  "marekstodolny/libre-tr8s/head/": {
+   "fetchedAt": "2026-12-04T16:49:13.853Z",
+   "image": null
+  },
+  "sp-1200/mod_pr4x1s/head/": {
+   "fetchedAt": "2026-12-04T16:49:15.816Z",
+   "image": null
+  },
+  "cliffordmanasseh/moth/head/": {
+   "fetchedAt": "2026-12-04T16:49:16.454Z",
+   "image": null
+  },
+  "llozd/tracker-enhanced/head/": {
+   "fetchedAt": "2026-12-04T16:49:16.680Z",
+   "image": null
+  },
+  "mmockett/op-xy-extensions/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.002Z",
+   "image": null
+  },
+  "blen2r/open-xy-bar-tools/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.464Z",
+   "image": null
+  },
+  "hannibalpeck/polytracker/head/": {
+   "fetchedAt": "2026-12-04T16:49:17.799Z",
+   "image": null
+  },
+  "jay-maculate/zo-33/head/": {
+   "fetchedAt": "2026-12-04T16:49:18.184Z",
+   "image": null
+  },
+  "cliffordmanasseh/moth-sdk/head/": {
+   "fetchedAt": "2026-12-04T16:49:29.342Z",
+   "image": null
+  },
+  "mranthropology/tracker-firmware-mod/head/": {
+   "fetchedAt": "2026-12-04T16:49:30.669Z",
+   "image": null
+  },
+  "bagofwaffles/ferret/head/": {
+   "fetchedAt": "2026-12-04T16:49:33.456Z",
+   "image": null
+  },
+  "codebrulee/opxy-performance-recorder/head/": {
+   "fetchedAt": "2026-12-04T16:49:33.912Z",
+   "image": null
+  },
+  "codebrulee/opxy-cpu-warning/head/": {
+   "fetchedAt": "2026-12-04T16:49:35.840Z",
    "image": null
   }
  }

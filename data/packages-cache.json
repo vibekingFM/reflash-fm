@@ -3018,5 +3018,277 @@
    "sha256": "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
    "product": "FM-1_8000014"
   }
+ },
+ "fm-1:nicodesy06/fm1-move/head/": {
+  "fetchedAt": "2026-12-04T16:49:35.893Z",
+  "pkg": {
+   "url": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/docs/firmware/sloop-2.5.fwsc",
+   "file": "sloop-2.5.fwsc",
+   "version": "2.5",
+   "source": "repo",
+   "size": 610019,
+   "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
+   "product": "FM-1_900"
+  }
+ },
+ "fm-1:benbadio/morpheus-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:36.610Z",
+  "pkg": null
+ },
+ "fm-1:cartesive/fumi-1/head/": {
+  "fetchedAt": "2026-12-04T16:49:35.889Z",
+  "pkg": {
+   "url": "https://github.com/cartesive/fumi-1/releases/download/fumi-1.1.1/fumi-1.1.1.fwsc",
+   "file": "fumi-1.1.1.fwsc",
+   "version": "fumi-1.1.1",
+   "source": "release",
+   "size": 609659,
+   "sha256": "03979d6592791f3547e0a1992147434dfdcc0e6df3e9eee8dd6ca588dd21cac7",
+   "product": "FM-1_7010101"
+  }
+ },
+ "fm-1:devrvega/ind-1/head/": {
+  "fetchedAt": "2026-12-04T16:49:35.895Z",
+  "pkg": {
+   "url": "https://github.com/devrvega/IND-1/releases/download/v1.0.0/ind-1.0.0.fwsc",
+   "file": "ind-1.0.0.fwsc",
+   "version": "v1.0.0",
+   "source": "release",
+   "size": 609672,
+   "sha256": "16f4e8d0c0c8d4f157be573aff408b6ce7c8b1628b2526e3784871963c795d70",
+   "product": "FM-1_5010000"
+  }
+ },
+ "fm-1:deamonslinky/perf-1/head/": {
+  "fetchedAt": "2026-12-04T16:49:36.872Z",
+  "pkg": {
+   "url": "https://github.com/deamonSLINKY/PERF-1/releases/download/v1.1.0/perf1-1.1.0.fwsc",
+   "file": "perf1-1.1.0.fwsc",
+   "version": "v1.1.0",
+   "source": "release",
+   "size": 611251,
+   "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
+   "product": "FM-1_76010100"
+  }
+ },
+ "fm-1:eldontyrellcorp/mini-tone/head/": {
+  "fetchedAt": "2026-12-04T16:49:36.906Z",
+  "pkg": {
+   "url": "https://github.com/eldontyrellcorp/Mini-Tone/releases/download/minitone-1.0.5/minitone-1.0.5.fwsc",
+   "file": "minitone-1.0.5.fwsc",
+   "version": "minitone-1.0.5",
+   "source": "release",
+   "size": 610086,
+   "sha256": "6e188e18052c67d3b2684781a35af3b0cf8a54ed7645e8c55e313fa143f0b9ca",
+   "product": "FM-1_900"
+  }
+ },
+ "fm-1:gadlele/fantasma/head/": {
+  "fetchedAt": "2026-12-04T16:49:37.037Z",
+  "pkg": {
+   "url": "https://github.com/Gadlele/Fantasma/releases/download/fantasma-v1.1/Fantasma-1.1.fwsc",
+   "file": "Fantasma-1.1.fwsc",
+   "version": "fantasma-v1.1",
+   "source": "release",
+   "size": 610086,
+   "sha256": "4bbd4416e25d9717ff166cfc7093a3ee716c5f41350be8543bc6aa37786ddffe",
+   "product": "FM-1_911"
+  }
+ },
+ "fm-1:math0ne/fm1-chord/head/": {
+  "fetchedAt": "2026-12-04T16:49:35.891Z",
+  "pkg": {
+   "url": "https://github.com/math0ne/fm1-chord/releases/download/v0.3/fm1-chord-0.3.fwsc",
+   "file": "fm1-chord-0.3.fwsc",
+   "version": "v0.3",
+   "source": "release",
+   "size": 609851,
+   "sha256": "e2d06d0bfd4cd93bb0913494496a526775cb4661a3f2973818c4dd696807d145",
+   "product": "FM-1_903"
+  }
+ },
+ "fm-1:jsopdebeeck/fm1-delrio/head/": {
+  "fetchedAt": "2026-12-04T16:49:37.814Z",
+  "pkg": {
+   "url": "https://github.com/jsopdebeeck/fm1-delrio/releases/download/v1.0.1/delrio-1.0.1.fwsc",
+   "file": "delrio-1.0.1.fwsc",
+   "version": "v1.0.1",
+   "source": "release",
+   "size": 611354,
+   "sha256": "147cc72c6b071d73bf588a02fc57339239d6fa545791f731ce368c29c68a286f",
+   "product": "FM-1_48010001"
+  }
+ },
+ "fm-1:hirakos999/modelar/head/": {
+  "fetchedAt": "2026-12-04T16:49:37.777Z",
+  "pkg": {
+   "url": "https://github.com/hirakos999/MODELAR/releases/download/v0.3/modelar-0.3.fwsc",
+   "file": "modelar-0.3.fwsc",
+   "version": "v0.3",
+   "source": "release",
+   "size": 610136,
+   "sha256": "14de4b6efdc5550149fe745158b22929d13fcfa6268bc751ace7eb27f21ffeac",
+   "product": "FM-1_42000300"
+  }
+ },
+ "fm-1:kidbee85-beep/cut-a-dor-release/head/": {
+  "fetchedAt": "2026-12-04T16:49:38.063Z",
+  "pkg": {
+   "url": "https://github.com/kidbee85-beep/cut-a-dor-release/releases/download/v1.2.1/Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
+   "file": "Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
+   "version": "v1.2.1",
+   "source": "release",
+   "size": 609696,
+   "sha256": "5d4be92061cc5bf1396d3ff599ac3a1ef9ec1261afe003b74e32f4298307f614",
+   "product": "FM-1_7010201"
+  }
+ },
+ "fm-1:leonardomirabal/frodhes/head/": {
+  "fetchedAt": "2026-12-04T16:49:38.100Z",
+  "pkg": {
+   "url": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes-0.9.17-c1.fwsc",
+   "file": "frodhes-0.9.17-c1.fwsc",
+   "version": "v0.9.17",
+   "source": "release",
+   "size": 612225,
+   "sha256": "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
+   "product": "FM-1_958"
+  }
+ },
+ "fm-1:putchdev/opn-1/head/": {
+  "fetchedAt": "2026-12-04T16:49:38.775Z",
+  "pkg": {
+   "url": "https://github.com/putchdev/opn-1/releases/download/v2.0.1/opn1-2.0.1.fwsc",
+   "file": "opn1-2.0.1.fwsc",
+   "version": "v2.0.1",
+   "source": "release",
+   "size": 610131,
+   "sha256": "629394e97c3878eb9a7ffec2338a7191c452e6c2337d04669902e6f863f75739",
+   "product": "FM-1_950"
+  }
+ },
+ "fm-1:llozd/bytemania/head/": {
+  "fetchedAt": "2026-12-04T16:49:38.743Z",
+  "pkg": {
+   "url": "https://github.com/llozd/bytemania/releases/download/v1.3.3/bytemania-1.3.3.fwsc",
+   "file": "bytemania-1.3.3.fwsc",
+   "version": "v1.3.3",
+   "source": "release",
+   "size": 610139,
+   "sha256": "65c2b0cc88e685ae6911ba503a74c528485740d827a38a717373dbcba656ec81",
+   "product": "FM-1_943"
+  }
+ },
+ "fm-1:putchdev/sid-1/head/": {
+  "fetchedAt": "2026-12-04T16:49:38.995Z",
+  "pkg": {
+   "url": "https://github.com/putchdev/sid-1/releases/download/v1.0.1/sid1-1.0.1.fwsc",
+   "file": "sid1-1.0.1.fwsc",
+   "version": "v1.0.1",
+   "source": "release",
+   "size": 610131,
+   "sha256": "22b9e3d7f517da612926534f322504c82dda61c8f7af571dfa91f099283d1629",
+   "product": "FM-1_960"
+  }
+ },
+ "fm-1:vaayaa/rift-fw/head/": {
+  "fetchedAt": "2026-12-04T16:49:39.892Z",
+  "pkg": null
+ },
+ "fm-1:rcell233/openifw-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:39.691Z",
+  "pkg": {
+   "url": "https://raw.githubusercontent.com/rcell233/OpenIFW-fm1/main/firmware-bin/OpenIFW-FM1-0.4.7-rc1.fwsc",
+   "file": "OpenIFW-FM1-0.4.7-rc1.fwsc",
+   "version": "0.4.7",
+   "source": "repo",
+   "size": 610161,
+   "sha256": "eee0eb4f134389919779fcea5c2779d35f938359df3e297fb48b0810a68e0f8f",
+   "product": "FM-1_982"
+  }
+ },
+ "fm-1:jaeggerr/moondaw-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.183Z",
+  "pkg": null
+ },
+ "fm-1:quixotic7/fizz/head/": {
+  "fetchedAt": "2026-12-04T16:49:39.077Z",
+  "pkg": {
+   "url": "https://github.com/Quixotic7/FIZZ/releases/download/v0.13.0/fizz-0.13.0.fwsc",
+   "file": "fizz-0.13.0.fwsc",
+   "version": "v0.13.0",
+   "source": "release",
+   "size": 1042154,
+   "sha256": "f695bf2256f948caa4782fdc0554df17bca83d4b61f23453a5414dec7c614da2",
+   "product": "FM-1_46001300"
+  }
+ },
+ "fm-1:notakerbal/threadboard-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.443Z",
+  "pkg": null
+ },
+ "fm-1:runestone74/simorgh/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.683Z",
+  "pkg": null
+ },
+ "fm-1:sirpearson/fm-1-monomachine/head/": {
+  "fetchedAt": "2026-12-04T16:49:39.700Z",
+  "pkg": null
+ },
+ "fm-1:marcgoudy/guru-600/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.436Z",
+  "pkg": {
+   "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.4.3/guru-600-1.4.3.fwsc",
+   "file": "guru-600-1.4.3.fwsc",
+   "version": "v1.4.3",
+   "source": "release",
+   "size": 619265,
+   "sha256": "48bb2182b6ecf32afbff4bfa06020e7b70adf6ab5fc1520ce7a2effb51d76219",
+   "product": "FM-1_600600"
+  }
+ },
+ "fm-1:esbenvb/fm1-dx747/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.187Z",
+  "pkg": {
+   "url": "https://github.com/esbenvb/fm1-dx747/releases/download/v0.1/FM1_DX747.fwsc",
+   "file": "FM1_DX747.fwsc",
+   "version": "v0.1",
+   "source": "release",
+   "size": 487988,
+   "sha256": "91f9acd06e37cea10d2af519d74a50343507709f5edd69b635d7711b69520934",
+   "product": "FM-1_8747747"
+  }
+ },
+ "fm-1:raydnoper/fm1-fomnium/head/": {
+  "fetchedAt": "2026-12-04T16:49:41.334Z",
+  "pkg": null
+ },
+ "fm-1:leeman1982/sloop-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:41.029Z",
+  "pkg": {
+   "url": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/docs/firmware/sloop-2.8.fwsc",
+   "file": "sloop-2.8.fwsc",
+   "version": "2.8",
+   "source": "repo",
+   "size": 610035,
+   "sha256": "fb69b4311790eb7ec09498be16ae2b71bd681840e221c0d8cfdb26fb5f9a2928",
+   "product": "FM-1_900"
+  }
+ },
+ "fm-1:synthi/fm1-1971/head/": {
+  "fetchedAt": "2026-12-04T16:49:40.935Z",
+  "pkg": null
+ },
+ "fm-1:chasedeanda/cord-fm1/head/": {
+  "fetchedAt": "2026-12-04T16:49:41.402Z",
+  "pkg": {
+   "url": "https://github.com/chasedeanda/cord-fm1/releases/download/v1.0.3/cord-1.0.3.fwsc",
+   "file": "cord-1.0.3.fwsc",
+   "version": "v1.0.3",
+   "source": "release",
+   "size": 610401,
+   "sha256": "249d4d1802725b245bad395156360c0c8c42d261c89c83b98eee8d2f6a2a8643",
+   "product": "FM-1_26730001"
+  }
  }
 }

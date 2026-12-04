@@ -92,8 +92,11 @@ function looksLikeFirmware(repo) {
   return FIRMWARE_WORD.test(text) && !NOT_FIRMWARE.test(text);
 }
 
+/** Found by the search but not firmware for a device in the catalog (checked by hand). */
+const SKIP = new Set(["peteranthony1st/pzd-daisy-pod-groovebox", "olegglzr-tech/smc-mixer-opz", "pocketmidi/kb1"]);
+
 function usable(repo) {
-  return !repo.fork && !repo.archived && !!repo.description && Date.now() - Date.parse(repo.pushed_at) < FRESH;
+  return !SKIP.has(repo.full_name.toLowerCase()) && !repo.fork && !repo.archived && !!repo.description && Date.now() - Date.parse(repo.pushed_at) < FRESH;
 }
 
 async function search(q, token) {

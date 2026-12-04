@@ -1,0 +1,1255 @@
+{
+ "fetchedAt": "2026-12-04T16:53:43.906Z",
+ "entries": [
+  {
+   "brand": "Ableton",
+   "device": "Move",
+   "name": "ChordBox",
+   "url": "https://github.com/simonmueller-git/ChordBox",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Ableton",
+   "device": "Move",
+   "name": "ultimate-midi-controller",
+   "url": "https://github.com/jwex1000/ultimate-midi-controller",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Ableton",
+   "device": "Move",
+   "name": "kwahzolin-move",
+   "url": "https://github.com/kwahzee/kwahzolin-move",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Ableton",
+   "device": "Move",
+   "name": "deforme-move",
+   "url": "https://github.com/filliformes/deforme-move",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "SampQOL-OS",
+   "url": "https://github.com/snarebes/SampQOL-OS",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "SampleBoot",
+   "url": "https://github.com/pxcm/SampleBoot",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "virtual-mpc-sample",
+   "url": "https://github.com/orrpunk-art/virtual-mpc-sample",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "mpc-sample-rhythmer-os",
+   "url": "https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "mpc-sample-lab",
+   "url": "https://github.com/gospodindilly-ops/mpc-sample-lab",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "samplemods",
+   "url": "https://github.com/2wenty2wo/samplemods",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "mpc-sample-sdk",
+   "url": "https://github.com/ioma8/mpc-sample-sdk",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "mpselector",
+   "url": "https://github.com/fomoPhil/mpselector",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "henryskillz-mpc-sample-mod-kit",
+   "url": "https://github.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "GRIDZILLA",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "koala-mpc-os",
+   "url": "https://github.com/rmw5287/koala-mpc-os",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "touch-sample",
+   "url": "https://github.com/savilionmusic/touch-sample",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC Sample",
+   "name": "GRIDZILLA-1.4",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Akai",
+   "device": "MPC500",
+   "name": "Open500-LA",
+   "url": "https://github.com/LA-2500/Open500-LA",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "elekloader",
+   "url": "https://github.com/elekloader/elekloader",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "rytm-rs",
+   "url": "https://github.com/alisomay/rytm-rs",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "rytm1_mods",
+   "url": "https://github.com/gdeo607/rytm1_mods",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "analog-emu",
+   "url": "https://github.com/trigcondition/analog-emu",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "rytm-fw-re",
+   "url": "https://github.com/ethernet8023/rytm-fw-re",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "chopshop",
+   "url": "https://github.com/bandersong/chopshop",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "trig-seedr",
+   "url": "https://github.com/a1o1/trig-seedr",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Analog Rytm",
+   "name": "rytm-mods-boot-report",
+   "url": "https://github.com/Iced-Cream/rytm-mods-boot-report",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digiemu",
+   "url": "https://github.com/elekloader/digiemu",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "digichain",
+   "url": "https://github.com/brian3kb/digichain",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digikit",
+   "url": "https://github.com/ElekLabs/digikit",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digitakt-ii-firmware-research-public",
+   "url": "https://github.com/lalzart/digitakt-ii-firmware-research-public",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "taktone",
+   "url": "https://github.com/water-feature/taktone",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digiscreen",
+   "url": "https://github.com/irpina/digiscreen",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digimod",
+   "url": "https://github.com/endlea/digimod",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digi_macro",
+   "url": "https://github.com/toonst/digi_macro",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "overtone",
+   "url": "https://github.com/complex-ping/overtone",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "dn2-cfw",
+   "url": "https://github.com/naturarum/dn2-cfw",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "bigorna",
+   "url": "https://github.com/nzimas/bigorna",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "digitone-2-modding-skill",
+   "url": "https://github.com/complex-ping/digitone-2-modding-skill",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "dn2-dt2-firmware-research",
+   "url": "https://github.com/armio/dn2-dt2-firmware-research",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "digirust",
+   "url": "https://github.com/nzimas/digirust",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "digiglide",
+   "url": "https://github.com/michaeltietjen/digiglide",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitone",
+   "name": "FRACTURE-OS",
+   "url": "https://github.com/Humgic/FRACTURE-OS",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "MDX",
+   "url": "https://github.com/jmamma/MDX",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "ems-machinedrum-firmware",
+   "url": "https://github.com/emuyia/ems-machinedrum-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "mdmm",
+   "url": "https://github.com/radekdymacz/mdmm",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "kitbasher",
+   "url": "https://github.com/etcetc000/kitbasher",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "Machinedrum-USR-byDrelva",
+   "url": "https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "DBX-K2",
+   "url": "https://github.com/MonCalamari/DBX-K2",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "DBX-DR",
+   "url": "https://github.com/MonCalamari/DBX-DR",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "machinedrum-firmware",
+   "url": "https://github.com/repocent/machinedrum-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Machinedrum",
+   "name": "elektron-machinedrum-fw",
+   "url": "https://github.com/repocent/elektron-machinedrum-fw",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Monomachine",
+   "name": "ems-monomachine-firmware",
+   "url": "https://github.com/emuyia/ems-monomachine-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Monomachine",
+   "name": "fm-1-monomachine",
+   "url": "https://github.com/sirpearson/fm-1-monomachine",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octabam",
+   "url": "https://github.com/sambanks/octabam",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octamax",
+   "url": "https://github.com/mxldyn/octamax",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octemu",
+   "url": "https://github.com/markandrus/octemu",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octatrack-kyoti-fw",
+   "url": "https://github.com/Zac-Kyoti/octatrack-kyoti-fw",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octatrick",
+   "url": "https://github.com/timhastie/octatrick",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octa-bt-pt",
+   "url": "https://github.com/bryantysinger/octa-bt-pt",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "octa-panel",
+   "url": "https://github.com/timhastie/octa-panel",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "Octaplay",
+   "url": "https://github.com/devilfish707/Octaplay",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "ems-octakit",
+   "url": "https://github.com/LyingDalai/ems-octakit",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Syntakt",
+   "name": "syntakt-project",
+   "url": "https://github.com/bengleg/syntakt-project",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "otype-docs",
+   "url": "https://github.com/nordseele/otype-docs",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Octatrack",
+   "name": "ot-mods",
+   "url": "https://github.com/Hteah/ot-mods",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Syntakt",
+   "name": "syntakt-firmware-workbench",
+   "url": "https://github.com/Bezronczek/syntakt-firmware-workbench",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Syntakt",
+   "name": "SyntaktPerformanceMods",
+   "url": "https://github.com/GHNMrec/SyntaktPerformanceMods",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Syntakt",
+   "name": "syntakt-machine45-research",
+   "url": "https://github.com/Humgic/syntakt-machine45-research",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Syntakt",
+   "name": "sy-fm4",
+   "url": "https://github.com/Rxuting/sy-fm4",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Erica Synths",
+   "device": "LXR-02",
+   "name": "assimilxr",
+   "url": "https://github.com/brandon-tallent/assimilxr",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Erica Synths",
+   "device": "LXR-02",
+   "name": "lxr02-recomp",
+   "url": "https://github.com/gregsadetsky/lxr02-recomp",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Erica Synths",
+   "device": "LXR-02",
+   "name": "RXl-20",
+   "url": "https://github.com/araz4github/RXl-20",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Erica Synths",
+   "device": "LXR-02",
+   "name": "LXR02-QEONDA",
+   "url": "https://github.com/MalgAmoe/LXR02-QEONDA",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "SQ-64",
+   "name": "SQ64",
+   "url": "https://github.com/thirstyice/SQ64",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "SQ-64",
+   "name": "jungle-sq64-bloom",
+   "url": "https://github.com/ivanvihe/jungle-sq64-bloom",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
+   "name": "vdcf",
+   "url": "https://github.com/hj-oja/vdcf",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
+   "name": "beatroots",
+   "url": "https://github.com/pauloricca/beatroots",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
+   "name": "lumon-os-xl",
+   "url": "https://github.com/Freakofspeed/lumon-os-xl",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
+   "name": "vbassreworkd",
+   "url": "https://github.com/labestiaroot/vbassreworkd",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "Pocket-Onyx",
+   "url": "https://github.com/28spawn/Pocket-Onyx",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "Pendel",
+   "url": "https://github.com/hugelton/Pendel",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "pocket-amp-tools",
+   "url": "https://github.com/vitoramaral10/pocket-amp-tools",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "Icarus",
+   "url": "https://github.com/28spawn/Icarus",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "melodee-fx",
+   "url": "https://github.com/keremimo/melodee-fx",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "pendel-bsp",
+   "url": "https://github.com/hugelton/pendel-bsp",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "tracelistener-circuit-extended",
+   "url": "https://github.com/tracelistener/tracelistener-circuit-extended",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "CIRCUIT-REMIX",
+   "url": "https://github.com/Ghillermo/CIRCUIT-REMIX",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "arrhythmia",
+   "url": "https://github.com/llcoolkm/arrhythmia",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "cr_stereo",
+   "url": "https://github.com/jsmith13/cr_stereo",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "steamroller",
+   "url": "https://github.com/nzimas/steamroller",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Novation",
+   "device": "Circuit",
+   "name": "launchpad-pro-circuit",
+   "url": "https://github.com/dc138/launchpad-pro-circuit",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Play",
+   "name": "freeplay",
+   "url": "https://github.com/sloppyjoo/freeplay",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Play",
+   "name": "play-envyu",
+   "url": "https://github.com/envyuu/play-envyu",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Play",
+   "name": "moth",
+   "url": "https://github.com/cliffordmanasseh/moth",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Play",
+   "name": "moth-sdk",
+   "url": "https://github.com/cliffordmanasseh/moth-sdk",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "RETracker",
+   "url": "https://github.com/patois/RETracker",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "polyend-tracker-re",
+   "url": "https://github.com/sandlbn/polyend-tracker-re",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "retrack-tracker",
+   "url": "https://github.com/math0ne/retrack-tracker",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "SidTracker",
+   "url": "https://github.com/sandlbn/SidTracker",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "Tracker-Firmware-Mod",
+   "url": "https://github.com/mranthropology/Tracker-Firmware-Mod",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "tracker-ce-mods",
+   "url": "https://github.com/simoianni/tracker-ce-mods",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "lark-os",
+   "url": "https://github.com/lark-tracker/lark-os",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "tracker-enhanced",
+   "url": "https://github.com/llozd/tracker-enhanced",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "Alpaca",
+   "url": "https://github.com/5ckmmz97rw-svg/Alpaca",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "ephemera-engine-tracker",
+   "url": "https://github.com/iamsolmare/ephemera-engine-tracker",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "ptsdj",
+   "url": "https://github.com/hostingghosts/ptsdj",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "ptsdj",
+   "url": "https://github.com/keebz/ptsdj",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "sculpt-og-manual",
+   "url": "https://github.com/jayveechen1984/sculpt-og-manual",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "PolyTracker",
+   "url": "https://github.com/hannibalpeck/PolyTracker",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Roland",
+   "device": "AIRA Modular",
+   "name": "aira-modular-system-osc",
+   "url": "https://github.com/tracelistener/aira-modular-system-osc",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Roland",
+   "device": "TR-8S",
+   "name": "libre-tr8s",
+   "url": "https://github.com/marekstodolny/libre-tr8s",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Rossum Electro-Music",
+   "device": "SP-1200",
+   "name": "mod_pr4x1s",
+   "url": "https://github.com/SP-1200/mod_pr4x1s",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "ferret",
+   "url": "https://github.com/bagofwaffles/ferret",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "opxy-performance-recorder",
+   "url": "https://github.com/codebrulee/opxy-performance-recorder",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "opxy-cpu-warning",
+   "url": "https://github.com/codebrulee/opxy-cpu-warning",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "OP-XY-Extensions",
+   "url": "https://github.com/mmockett/OP-XY-Extensions",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "open-xy-bar-tools",
+   "url": "https://github.com/blen2r/open-xy-bar-tools",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-Z",
+   "name": "opz-firmware-notes",
+   "url": "https://github.com/ioma8/opz-firmware-notes",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "Pocket Operators",
+   "name": "midi-adapter-software",
+   "url": "https://github.com/Hanz-Tech/midi-adapter-software",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "Pocket Operators",
+   "name": "ZO-33",
+   "url": "https://github.com/jay-maculate/ZO-33",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "SP-1 Stem Player",
+   "name": "SP-1-dev",
+   "url": "https://github.com/timknapen/SP-1-dev",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "SP-1 Stem Player",
+   "name": "sp1-tape-looper",
+   "url": "https://github.com/chattock/sp1-tape-looper",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "SP-1 Stem Player",
+   "name": "sp1-remote",
+   "url": "https://github.com/mortenwagner/sp1-remote",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "SP-1 Stem Player",
+   "name": "rome",
+   "url": "https://github.com/jackiscool123123121/rome",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Zoom",
+   "device": "LiveTrak L6",
+   "name": "zoom-l6-firmware",
+   "url": "https://github.com/thade/zoom-l6-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  }
+ ]
+}

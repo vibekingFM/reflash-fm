@@ -10561,5 +10561,1533 @@
       "tag": "v2.0.0",
       "date": "2026-11-28T18:38:49Z"
     }
+  },
+  "simonmueller-git/chordbox": {
+    "fetchedAt": "2026-12-04T16:45:17.906Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-31T19:40:14Z",
+    "createdAt": "2026-10-31T19:39:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "DIY chord and bass instrument for the Ableton Move: ESP32-S3 firmware, wiring, BOM, 672 MIDI chord progressions.",
+    "release": null
+  },
+  "jwex1000/ultimate-midi-controller": {
+    "fetchedAt": "2026-12-04T16:45:18.758Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-05-07T13:34:41Z",
+    "createdAt": "2026-05-07T13:33:40Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A deep midi controller for Ableton Move and the Schwung alternative firmware",
+    "release": null
+  },
+  "kwahzee/kwahzolin-move": {
+    "fetchedAt": "2026-12-04T16:45:19.473Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-04-10T01:28:15Z",
+    "createdAt": "2026-04-05T22:13:21Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A benjolin-inspired synthesizer module for the Ableton Move unofficial firmware 'Schwung'. ",
+    "release": {
+      "tag": "v0.2.7",
+      "date": "2026-04-10T01:07:22Z"
+    }
+  },
+  "filliformes/deforme-move": {
+    "fetchedAt": "2026-12-04T16:45:20.163Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-03-31T16:46:51Z",
+    "createdAt": "2026-03-31T14:43:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Meta-modulator audio FX for Ableton Move, built for the Schwung framework.  Merges Mutable Instruments Warps + Parasites firmware into a single audio effect with cross-track modulator routing, line-in/mic capture, and internal oscillator.",
+    "release": null
+  },
+  "snarebes/sampqol-os": {
+    "fetchedAt": "2026-12-04T16:45:20.891Z",
+    "stars": 144,
+    "license": null,
+    "pushedAt": "2026-12-03T19:09:42Z",
+    "createdAt": "2026-10-26T22:19:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SampQOL OS: a free SD-card mod for the Akai MPC Sample (firmware 1.3.0)",
+    "release": {
+      "tag": "v0.5.0",
+      "date": "2026-12-03T19:09:42Z"
+    }
+  },
+  "pxcm/sampleboot": {
+    "fetchedAt": "2026-12-04T16:45:21.564Z",
+    "stars": 39,
+    "license": null,
+    "pushedAt": "2026-12-03T23:03:16Z",
+    "createdAt": "2026-11-16T01:56:46Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "akai-mpc",
+      "boot-loader",
+      "boot-manager",
+      "boot-menu",
+      "boot-selector",
+      "custom-firmware",
+      "embedded-linux",
+      "firmware",
+      "groovebox",
+      "mpc",
+      "mpc-sample",
+      "music-production",
+      "music-production-software",
+      "music-production-tools",
+      "sampler",
+      "sampler-instrument",
+      "sd-card",
+      "sd-cards"
+    ],
+    "homepage": "https://sampleboot.com/",
+    "description": "One card, every OS: a boot selector for the Akai MPC Sample. Pick the stock firmware, Melodee, SampQOL OS or any custom OS with the encoder at power-on.",
+    "release": {
+      "tag": "v1.0.6",
+      "date": "2026-12-03T23:03:16Z"
+    }
+  },
+  "orrpunk-art/virtual-mpc-sample": {
+    "fetchedAt": "2026-12-04T16:45:22.276Z",
+    "stars": 36,
+    "license": "MIT",
+    "pushedAt": "2026-11-29T11:58:12Z",
+    "createdAt": "2026-10-27T15:54:57Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "embedded-linux",
+      "emulator",
+      "firmware",
+      "mpc",
+      "mpc-sample",
+      "music-production",
+      "qemu",
+      "reverse-engineering",
+      "sampler"
+    ],
+    "homepage": null,
+    "description": "Akai MPC Sample stock firmware running in QEMU, with the whole device in your browser. Unofficial; no firmware included.",
+    "release": null
+  },
+  "jazzyrhythmer/mpc-sample-rhythmer-os": {
+    "fetchedAt": "2026-12-04T16:45:22.942Z",
+    "stars": 24,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-02T11:41:51Z",
+    "createdAt": "2026-11-14T16:55:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://jazzyrhythmer.github.io/mpc-sample/",
+    "description": "Free and open-source firmware for MPC Sample. 22 instrument entries, 36 Rhythmer Kits, sound design, GEN, Acid and Break. Built on Melodee.",
+    "release": {
+      "tag": "v0.3.0",
+      "date": "2026-11-25T19:52:03Z"
+    }
+  },
+  "gospodindilly-ops/mpc-sample-lab": {
+    "fetchedAt": "2026-12-04T16:45:23.550Z",
+    "stars": 20,
+    "license": null,
+    "pushedAt": "2026-10-24T19:32:11Z",
+    "createdAt": "2026-10-23T09:22:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Akai MPC Sample research: control-surface protocol, audio and display notes, own Sample Mode firmware that runs from RAM",
+    "release": null
+  },
+  "2wenty2wo/samplemods": {
+    "fetchedAt": "2026-12-04T16:45:24.229Z",
+    "stars": 14,
+    "license": null,
+    "pushedAt": "2026-12-04T13:43:16Z",
+    "createdAt": "2026-11-14T10:31:44Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "akai-mpc",
+      "custom-firmware",
+      "firmware",
+      "groovebox",
+      "mpc",
+      "mpc-sample",
+      "music-production",
+      "music-production-software",
+      "music-production-tools",
+      "sampler",
+      "sampler-instrument",
+      "sd-card",
+      "sd-cards"
+    ],
+    "homepage": "https://samplemods.com",
+    "description": "Community catalog of Akai MPC Sample mods, add-ons, apps, games, tools and guides",
+    "release": null
+  },
+  "ioma8/mpc-sample-sdk": {
+    "fetchedAt": "2026-12-04T16:45:24.957Z",
+    "stars": 13,
+    "license": "MIT",
+    "pushedAt": "2026-12-01T19:41:57Z",
+    "createdAt": "2026-11-09T18:53:13Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "audio",
+      "firmware",
+      "modding",
+      "mpc",
+      "rust"
+    ],
+    "homepage": null,
+    "description": "Memory-safe Rust mod SDK for the Akai MPC Sample 1.3.0.12",
+    "release": {
+      "tag": "v0.7.4",
+      "date": "2026-11-17T15:15:40Z"
+    }
+  },
+  "fomophil/mpselector": {
+    "fetchedAt": "2026-12-04T16:45:25.539Z",
+    "stars": 12,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-12-01T16:20:25Z",
+    "createdAt": "2026-11-25T05:18:57Z",
+    "archived": false,
+    "topics": [
+      "akai-mpc",
+      "launcher",
+      "microsd",
+      "mpc-sample",
+      "music-production"
+    ],
+    "homepage": "https://philwoolley.com/mpselector/",
+    "description": "One card, many firmwares. A microSD launcher for the Akai MPC Sample: turn the dial to pick which app or mod runs.",
+    "release": {
+      "tag": "v1.3.0",
+      "date": "2026-12-01T16:20:25Z"
+    }
+  },
+  "holla-back-entertainment/henryskillz-mpc-sample-mod-kit": {
+    "fetchedAt": "2026-12-04T16:45:26.224Z",
+    "stars": 7,
+    "license": "MIT",
+    "pushedAt": "2026-12-04T04:05:00Z",
+    "createdAt": "2026-11-10T07:06:29Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "akai-mpc",
+      "audio-effects",
+      "beatmaking",
+      "henryskillz",
+      "ladspa",
+      "modding",
+      "mpc",
+      "mpc-sample",
+      "music-production",
+      "sampqol",
+      "sd-card"
+    ],
+    "homepage": "https://holla-back-entertainment.github.io/henryskillz-mpc-sample-mod-kit/press/",
+    "description": "Nine insert effects and workflow tools for the Akai MPC Sample. Check device, firmware and download status at henryskillz.com/dsb. Unofficial.",
+    "release": {
+      "tag": "v0.8.0",
+      "date": "2026-11-17T20:36:54Z"
+    }
+  },
+  "zootedandrebooted/gridzilla": {
+    "fetchedAt": "2026-12-04T16:45:26.892Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-02T21:33:27Z",
+    "createdAt": "2026-11-13T17:11:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://zootedandrebooted.github.io/GRIDZILLA/",
+    "description": "GRIDZILLA for Akai MPC Sample firmware 1.3 ONLY — compiled package, guide and video. Firmware 1.4 has its own repository: GRIDZILLA-1.4.",
+    "release": {
+      "tag": "GRIDZILLA",
+      "date": "2026-11-13T17:13:41Z"
+    }
+  },
+  "rmw5287/koala-mpc-os": {
+    "fetchedAt": "2026-12-04T16:45:27.547Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-09T02:26:20Z",
+    "createdAt": "2026-11-09T02:12:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Building a Koala Sampler-style firmware on MPC-SAMPLE",
+    "release": null
+  },
+  "savilionmusic/touch-sample": {
+    "fetchedAt": "2026-12-04T16:45:28.233Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-11T04:40:48Z",
+    "createdAt": "2026-11-02T17:23:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Free experimental MPC Sample emulator companion for MPC Touch. Firmware supplied separately by the user.",
+    "release": null
+  },
+  "zootedandrebooted/gridzilla-1.4": {
+    "fetchedAt": "2026-12-04T16:45:28.941Z",
+    "stars": 1,
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-02T21:24:50Z",
+    "createdAt": "2026-11-27T06:48:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest",
+    "description": "🟢 READY TO DOWNLOAD — GRIDZILLA for MPC Sample firmware 1.4. Automatic startup installer + all nine Henry Skillz effects included. Download below.",
+    "release": {
+      "tag": "v1.4.0",
+      "date": "2026-11-27T06:56:53Z"
+    }
+  },
+  "yuyoi/sp-808-rosetta-looper-os-": {
+    "fetchedAt": "2026-12-04T16:45:29.542Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-10-24T23:03:31Z",
+    "createdAt": "2026-10-12T23:35:56Z",
+    "archived": false,
+    "topics": [
+      "custom-firmware",
+      "firmware-mod",
+      "groovebox",
+      "h8s",
+      "looper",
+      "reverse-engineering",
+      "roland",
+      "roland-sp808",
+      "rosetta-os",
+      "sampler",
+      "sp-808",
+      "sp-808ex"
+    ],
+    "homepage": null,
+    "description": "Custom firmware turning the Roland SP-808 Groove Sampler into a guitar looper / MPC-style sampler. Reverse-engineered H8S OS, homemade H8S assembler/disassembler tools, and disk-flashable builds that install straight from a Zip or ZuluIDE SD card. Adds MPC sample modes, looper and keyboard modes, and new menus.",
+    "release": {
+      "tag": "v1.99",
+      "date": "2026-10-22T18:13:01Z"
+    }
+  },
+  "la-2500/open500-la": {
+    "fetchedAt": "2026-12-04T16:45:30.186Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T03:01:12Z",
+    "createdAt": "2026-11-13T20:22:16Z",
+    "archived": false,
+    "topics": [
+      "akai",
+      "beatmaking",
+      "hip-hop",
+      "mpc",
+      "mpc3000",
+      "mpc500",
+      "open500",
+      "sampler",
+      "sequencer"
+    ],
+    "homepage": "https://www.youtube.com/@DoctorbNetwork",
+    "description": "MPC3000-style add-ons for Akai MPC500 OS 1.31 on the Open500 platform (GPL v3). TC 3000 timing correct and swing, S500 sampling (7.5-40 kHz, 8/12-bit, AA filter), audio track, song, program, trim, zone, print/master/input FX. Native code in WAV containers; client-side firmware patcher.",
+    "release": {
+      "tag": "v3.1",
+      "date": "2026-11-19T03:01:12Z"
+    }
+  },
+  "xerydian/elektron-emu": {
+    "fetchedAt": "2026-12-04T16:45:30.816Z",
+    "stars": 87,
+    "license": null,
+    "pushedAt": "2026-10-17T14:52:38Z",
+    "createdAt": "2026-10-17T15:35:23Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "VST3 plug-ins that run the real Elektron OS in an emulator (Digitakt II, Syntakt, Analog Rytm MKII, Digitone II, Model:Cycles). Firmware not included.",
+    "release": null
+  },
+  "alisomay/rytm-rs": {
+    "fetchedAt": "2026-12-04T16:45:31.498Z",
+    "stars": 27,
+    "license": "MIT",
+    "pushedAt": "2024-12-07T22:30:26Z",
+    "createdAt": "2023-12-04T13:06:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "More than safe rust abstractions over rytm-sys, an unofficial SDK for writing software for Analog Rytm running on firmware 1.70.",
+    "release": null
+  },
+  "trigcondition/analog-emu": {
+    "fetchedAt": "2026-12-04T16:45:32.227Z",
+    "stars": 10,
+    "license": "MIT",
+    "pushedAt": "2026-11-01T05:35:02Z",
+    "createdAt": "2026-10-12T19:25:19Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Emulator for the Analog Rytm (MKI/MKII), Analog Four (MKI/MKII) and Syntakt: boots your own OS file to test firmware mods before flashing",
+    "release": null
+  },
+  "a1o1/trig-seedr": {
+    "fetchedAt": "2026-12-04T16:45:32.964Z",
+    "stars": 5,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-24T19:21:27Z",
+    "createdAt": "2026-11-14T21:17:46Z",
+    "archived": false,
+    "topics": [
+      "analog-rytm",
+      "drum-machine",
+      "elekloader",
+      "firmware-mod",
+      "sequencer"
+    ],
+    "homepage": "https://a1o1.github.io/trig-seedr/",
+    "description": "Pattern seeds for Elektron machines: offline pattern algorithms as firmware mods (Analog Rytm MKII first)",
+    "release": {
+      "tag": "v0.9.0",
+      "date": "2026-11-24T18:49:05Z"
+    }
+  },
+  "joshklomp/emu-elektron": {
+    "fetchedAt": "2026-12-04T16:45:33.613Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-10-17T14:52:38Z",
+    "createdAt": "2026-10-19T22:16:00Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "VST3 plug-ins that run the real Elektron OS in an emulator (Digitakt II, Syntakt, Analog Rytm MKII, Digitone II, Model:Cycles). Firmware not included.",
+    "release": null
+  },
+  "iced-cream/rytm-mods-boot-report": {
+    "fetchedAt": "2026-12-04T16:45:34.457Z",
+    "stars": 0,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-13T08:03:01Z",
+    "createdAt": "2026-10-10T22:45:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Boot report for creation, flashing and recovery of modified firmware for the Elektron Analog Rytm MkII on firmware version 1.73",
+    "release": null
+  },
+  "elekloader/digiemu": {
+    "fetchedAt": "2026-12-04T16:45:35.271Z",
+    "stars": 94,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-06T05:10:21Z",
+    "createdAt": "2026-09-24T04:56:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Elektron Digitakt, Digitone (mk1), Model:Cycles and Model:Samples emulator: runs their own firmware behind a clickable front panel, with live audio and MIDI. Apps for Windows and Apple silicon Macs; bring your own .syx. Unofficial.",
+    "release": {
+      "tag": "v0.4.1",
+      "date": "2026-10-09T15:30:17Z"
+    }
+  },
+  "eleklabs/digikit": {
+    "fetchedAt": "2026-12-04T16:45:35.931Z",
+    "stars": 62,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-04T13:37:23Z",
+    "createdAt": "2026-09-08T08:31:54Z",
+    "archived": false,
+    "topics": [
+      "coldfire",
+      "digitakt",
+      "digitone",
+      "elektron",
+      "emulator",
+      "firmware",
+      "sharc",
+      "synthesizer",
+      "wasm"
+    ],
+    "homepage": "https://eleklabs.github.io/digikit/",
+    "description": "Custom patching and tooling for Elektron devices",
+    "release": null
+  },
+  "water-feature/taktone": {
+    "fetchedAt": "2026-12-04T16:45:36.629Z",
+    "stars": 9,
+    "license": "MIT",
+    "pushedAt": "2026-11-28T00:16:43Z",
+    "createdAt": "2026-10-17T10:41:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "patchers and developer tools for running Digitakt 1 firmware on Digitone 1 hardware",
+    "release": null
+  },
+  "irpina/digiscreen": {
+    "fetchedAt": "2026-12-04T16:45:37.279Z",
+    "stars": 7,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-10-19T19:54:57Z",
+    "createdAt": "2026-10-19T19:54:51Z",
+    "archived": false,
+    "topics": [
+      "digitakt",
+      "digitone",
+      "elektron",
+      "model-cycles",
+      "web-midi"
+    ],
+    "homepage": "https://irpina.github.io/digiscreen/",
+    "description": "A big screen for a Digitakt, Digitone or Model:Cycles/Samples on an Android phone, over USB MIDI. No firmware mod.",
+    "release": null
+  },
+  "endlea/digimod": {
+    "fetchedAt": "2026-12-04T16:45:37.908Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-11-07T22:49:11Z",
+    "createdAt": "2026-11-05T12:30:43Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom firmware for the Elektron Digitakt II, built from mods",
+    "release": {
+      "tag": "0.2.0",
+      "date": "2026-11-07T22:49:11Z"
+    }
+  },
+  "toonst/digi_macro": {
+    "fetchedAt": "2026-12-04T16:45:38.490Z",
+    "stars": 1,
+    "license": "GPL-2.0",
+    "pushedAt": "2026-11-11T09:54:09Z",
+    "createdAt": "2026-10-28T16:15:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Macro mode firmware mod for Digitakt 2 and Digitone 2",
+    "release": null
+  },
+  "complex-ping/digitone-2-modding-skill": {
+    "fetchedAt": "2026-12-04T16:45:39.239Z",
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-11-16T20:15:40Z",
+    "createdAt": "2026-10-28T13:33:00Z",
+    "archived": false,
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "digitone",
+      "elektron",
+      "firmware"
+    ],
+    "homepage": null,
+    "description": "Agent skill for developing your own Elektron Digitone II firmware mods: ColdFire C hooks, SHARC DSP code, two emulators, flashing",
+    "release": null
+  },
+  "armio/dn2-dt2-firmware-research": {
+    "fetchedAt": "2026-12-04T16:45:39.921Z",
+    "stars": 9,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-11T12:17:22Z",
+    "createdAt": "2026-10-31T15:56:03Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://armio.github.io/dn2-dt2-firmware-research/",
+    "description": "Source-only Digitone II firmware builder: six DT2 sampler Machines, Recorder, sample storage and 42-channel USB audio. Uses your own official OS files.",
+    "release": null
+  },
+  "nzimas/digirust": {
+    "fetchedAt": "2026-12-04T16:45:40.697Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T21:07:32Z",
+    "createdAt": "2026-10-12T09:49:59Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://nzimas.github.io/digirust/",
+    "description": "Browser-local and macOS patchers for experimental Digitone II firmware: IDM, rhythmic noise / power noise, and electroacoustic music.",
+    "release": {
+      "tag": "v1.6.0",
+      "date": "2026-11-27T12:39:23Z"
+    }
+  },
+  "michaeltietjen/digiglide": {
+    "fetchedAt": "2026-12-04T16:45:41.354Z",
+    "stars": 1,
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-11-22T06:17:55Z",
+    "createdAt": "2026-11-13T18:04:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Chords that glide: a firmware modification for the Elektron Digitone II (in development). No Elektron firmware included.",
+    "release": null
+  },
+  "humgic/fracture-os": {
+    "fetchedAt": "2026-12-04T16:45:42.063Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-28T10:40:03Z",
+    "createdAt": "2026-11-28T10:40:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "An unofficial custom firmware for the Elektron Digitone II, featuring an expanded sampling engine, advanced DSP effects, and new possibilities for experimental sound design.",
+    "release": null
+  },
+  "jmamma/mdx": {
+    "fetchedAt": "2026-12-04T16:45:42.719Z",
+    "stars": 74,
+    "license": null,
+    "pushedAt": "2026-11-26T13:06:14Z",
+    "createdAt": "2026-09-24T00:33:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "The MDX firmware for the Elektron Machinedrum.",
+    "release": null
+  },
+  "radekdymacz/mdmm": {
+    "fetchedAt": "2026-12-04T16:45:43.393Z",
+    "stars": 15,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-19T19:35:03Z",
+    "createdAt": "2026-09-27T10:20:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://mdmm.dev",
+    "description": "Machinedrum Editor + Monomachine Editor: free desktop editors for the Elektron Machinedrum and Monomachine (emulated firmware or your own machine over MIDI). Built on Gearmulator. GPL-3.",
+    "release": {
+      "tag": "mdmm-v0.9.1",
+      "date": "2026-11-14T06:25:18Z"
+    }
+  },
+  "zzzzzpt/machinedrum-usr-bydrelva": {
+    "fetchedAt": "2026-12-04T16:45:44.020Z",
+    "stars": 5,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-02T21:39:52Z",
+    "createdAt": "2026-11-13T00:26:12Z",
+    "archived": false,
+    "topics": [
+      "dsp56300",
+      "elektron",
+      "machinedrum",
+      "synthesizer",
+      "usr-machines"
+    ],
+    "homepage": "https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html",
+    "description": "USR synths and effects for the Elektron Machinedrum (MDX X20 firmware), with tools to build, test and send them",
+    "release": null
+  },
+  "moncalamari/dbx-k2": {
+    "fetchedAt": "2026-12-04T16:45:44.627Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-06T20:13:53Z",
+    "createdAt": "2026-11-06T08:50:29Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "DBX-K2, a resonator kick in the spirit of the Volca Kick made for Elektron Machinedrum on X20 Firmware",
+    "release": {
+      "tag": "kick2-v0.9",
+      "date": "2026-11-06T11:38:19Z"
+    }
+  },
+  "moncalamari/dbx-dr": {
+    "fetchedAt": "2026-12-04T16:45:45.222Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-07T01:26:45Z",
+    "createdAt": "2026-11-06T18:59:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "DBX-DR, a dark single-voice drone with a self-oscillating feedback loop, made for Elektron Machinedrum on X20 Firmware",
+    "release": {
+      "tag": "drone-v0.5",
+      "date": "2026-11-06T19:00:29Z"
+    }
+  },
+  "repocent/machinedrum-firmware": {
+    "fetchedAt": "2026-12-04T16:45:45.747Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-16T05:25:51Z",
+    "createdAt": "2026-09-16T05:25:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Elektron Machinedrum firmware - sequencer, synthesis, and real-time audio engine",
+    "release": null
+  },
+  "repocent/elektron-machinedrum-fw": {
+    "fetchedAt": "2026-12-04T16:45:46.494Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-09-16T05:26:17Z",
+    "createdAt": "2026-09-16T05:26:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Elektron Machinedrum firmware - sequencer, synthesis, and real-time audio engine",
+    "release": null
+  },
+  "jick238/monomachine-lab": {
+    "fetchedAt": "2026-12-04T16:45:47.297Z",
+    "stars": 5,
+    "license": null,
+    "pushedAt": "2026-10-21T18:19:27Z",
+    "createdAt": "2026-08-22T17:38:12Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Experimental AU/VST3 host for a user-supplied Elektron Monomachine DSP firmware track",
+    "release": null
+  },
+  "bryantysinger/octa-bt-pt": {
+    "fetchedAt": "2026-12-04T16:45:47.948Z",
+    "stars": 12,
+    "license": "MIT",
+    "pushedAt": "2026-08-23T00:28:24Z",
+    "createdAt": "2026-08-22T19:51:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Tool for patching Octatrack firmware, focused on default values when a new project is created",
+    "release": null
+  },
+  "guildfordia/zen-delay-mod": {
+    "fetchedAt": "2026-12-04T16:45:48.613Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-10-31T21:30:42Z",
+    "createdAt": "2026-10-23T22:11:27Z",
+    "archived": false,
+    "topics": [
+      "delay",
+      "dub",
+      "erica-synths",
+      "firmware-mod",
+      "midi",
+      "midi-cc",
+      "octatrack",
+      "stm32",
+      "synthesizer",
+      "tap-tempo",
+      "zen-delay"
+    ],
+    "homepage": "https://guildfordia.github.io/zen-delay-mod/",
+    "description": "Zen Delay Guildfordia's Mod - unofficial firmware mod (patcher) for the Erica Synths Zen Delay: tap divisions, MIDI CC, input send, freeze",
+    "release": null
+  },
+  "bengleg/syntakt-project": {
+    "fetchedAt": "2026-12-04T16:45:49.262Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-23T14:30:00Z",
+    "createdAt": "2026-11-22T20:23:48Z",
+    "archived": false,
+    "topics": [
+      "delayctrl",
+      "elektron",
+      "firmware-mod",
+      "syntakt"
+    ],
+    "homepage": null,
+    "description": "Unofficial custom firmware mods for the Elektron Syntakt on OS 1.41: Octatrack-style freeze/beat-repeat on MOD B, DJ filter, drive rectifier and an FX shortcuts page. Source plus patch data, built from your own stock OS file.",
+    "release": null
+  },
+  "nordseele/otype-docs": {
+    "fetchedAt": "2026-12-04T16:45:49.995Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-22T14:12:19Z",
+    "createdAt": "2026-10-01T12:54:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "OType command reference (scripting language for the OT1 Octatrack firmware)",
+    "release": null
+  },
+  "hteah/ot-mods": {
+    "fetchedAt": "2026-12-04T16:45:50.673Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-13T19:33:37Z",
+    "createdAt": "2026-11-13T06:58:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Octatrack MKI firmware mods by Hteah: SAMPLER/RESAMPLE/LOOPER/RELOOPER, ACCENT, PAGE LOOP, TRACK TRIG MODE, TRIG MUTE (octabam) + installer + mini manuals",
+    "release": null
+  },
+  "ghnmrec/syntaktperformancemods": {
+    "fetchedAt": "2026-12-04T16:45:51.437Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-17T18:29:25Z",
+    "createdAt": "2026-11-16T23:46:41Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "JOG page + PERFORM DJ filter for the Elektron Syntakt. Build your own OS in the browser from your official OS file. No firmware hosted. Built on top of Syntakt MAX 1.0 by karigardarsson",
+    "release": null
+  },
+  "humgic/syntakt-machine45-research": {
+    "fetchedAt": "2026-12-04T16:45:52.118Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-28T00:52:00Z",
+    "createdAt": "2026-10-28T00:26:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Research handoff for adding independent Machine ID 45 to Elektron Syntakt. Documentation/API only; no firmware images.",
+    "release": null
+  },
+  "rxuting/sy-fm4": {
+    "fetchedAt": "2026-12-04T16:45:52.799Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-15T08:48:18Z",
+    "createdAt": "2026-10-15T08:48:11Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SY FM4: a 4-operator FM machine for the Elektron Syntakt (OS 1.40A), as an in-place upgrade of SY TONE. Sources and patchers only, no firmware.",
+    "release": null
+  },
+  "clickysteve/clatter-pocket": {
+    "fetchedAt": "2026-12-04T16:45:53.497Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-03T23:34:08Z",
+    "createdAt": "2026-10-27T19:09:30Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "CLATTER's LXR-02 drum synthesis as custom firmware for the M-VAVE FM-1",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-03T23:34:08Z"
+    }
+  },
+  "brandon-tallent/assimilxr": {
+    "fetchedAt": "2026-12-04T16:45:54.920Z",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-12T03:06:06Z",
+    "createdAt": "2026-11-12T03:05:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Unofficial firmware that runs the Erica Synths LXR-02 sound engine on the Rossum Assimil8or",
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-11-12T03:06:06Z"
+    }
+  },
+  "gregsadetsky/lxr02-recomp": {
+    "fetchedAt": "2026-12-04T16:45:55.533Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-10-27T02:00:34Z",
+    "createdAt": "2026-10-26T13:28:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://lxr02-recomp.greg.technology/",
+    "description": "LXR-02 firmware running in the browser",
+    "release": null
+  },
+  "araz4github/rxl-20": {
+    "fetchedAt": "2026-12-04T16:45:56.194Z",
+    "stars": 2,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-16T17:43:37Z",
+    "createdAt": "2026-11-16T17:43:25Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "RXl-20: LXR-02 Eurorack firmware mod (Golem-RMX-0 + LXRE_MX, Drum Stealer)",
+    "release": {
+      "tag": "v1.0",
+      "date": "2026-11-16T17:43:40Z"
+    }
+  },
+  "biontz/maquina": {
+    "fetchedAt": "2026-12-04T16:45:56.813Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-01T21:13:20Z",
+    "createdAt": "2026-11-13T21:57:17Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "17 instrument + effect plugins (LV2/CLAP/VST3) from open-source hardware firmware: LXR-02 drums, Befaco, Mutable Instruments, 303, LA synthesis. For Machinista on a Raspberry Pi and DAWs (Linux, macOS). Unofficial.",
+    "release": {
+      "tag": "v0.2.0",
+      "date": "2026-11-21T14:41:58Z"
+    }
+  },
+  "malgamoe/lxr02-qeonda": {
+    "fetchedAt": "2026-12-04T16:45:57.438Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T10:07:18Z",
+    "createdAt": "2026-11-01T00:16:55Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LXR-02 QeOnda firmware",
+    "release": {
+      "tag": "v0.2-build.7",
+      "date": "2026-11-17T10:07:18Z"
+    }
+  },
+  "thirstyice/sq64": {
+    "fetchedAt": "2026-12-04T16:45:58.119Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-04-19T22:40:26Z",
+    "createdAt": "2025-11-28T21:23:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Alternative firmware for the Korg SQ64. Probably won't ever reach a point where it can actually be used, but we'll see",
+    "release": null
+  },
+  "ivanvihe/jungle-sq64-bloom": {
+    "fetchedAt": "2026-12-04T16:45:58.780Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-10-21T11:11:41Z",
+    "createdAt": "2026-10-21T10:41:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Experimental emulator-only generative firmware for Korg SQ-64: fractal Bloom, Turing and Euclidean sequencing",
+    "release": null
+  },
+  "freakofspeed/lumon-os-xl": {
+    "fetchedAt": "2026-12-04T16:45:59.482Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-15T15:03:56Z",
+    "createdAt": "2026-10-15T16:35:24Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://github.com/MicheleDataBeat/lumon-os-xl/releases/tag/v1.0",
+    "description": "Unofficial musical firmware for the first-generation Korg Volca Sample: deterministic sequencing, microtiming and live effects.",
+    "release": null
+  },
+  "labestiaroot/vbassreworkd": {
+    "fetchedAt": "2026-12-04T16:46:00.170Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-12-04T06:16:45Z",
+    "createdAt": "2026-12-02T20:21:37Z",
+    "archived": false,
+    "topics": [
+      "analog-synth",
+      "arm-cortex-m3",
+      "arpeggiator",
+      "custom-firmware",
+      "korg",
+      "midi",
+      "paraphonic",
+      "synthesizer",
+      "volca-bass",
+      "zig"
+    ],
+    "homepage": null,
+    "description": "REWORKD v2.0 (Volca Bass mk2) — Custom firmware for Korg Volca Bass: 3-voice paraphonic, Arpeggiator + Arp-Rec-16, 3-Ch MIDI, Dual ADSR & LFO 2.0 (Live Beta)",
+    "release": null
+  },
+  "28spawn/pocket-onyx": {
+    "fetchedAt": "2026-12-04T16:46:00.816Z",
+    "stars": 28,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-26T00:53:52Z",
+    "createdAt": "2026-11-05T23:52:18Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom open-source firmware (Onyx) for M-VAVE / Donner Pocket Amp",
+    "release": {
+      "tag": "v1.19",
+      "date": "2026-11-10T14:02:44Z"
+    }
+  },
+  "vitoramaral10/pocket-amp-tools": {
+    "fetchedAt": "2026-12-04T16:46:01.427Z",
+    "stars": 8,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-28T21:43:48Z",
+    "createdAt": "2026-10-20T00:48:46Z",
+    "archived": false,
+    "topics": [
+      "android",
+      "coolmusic",
+      "cross-platform",
+      "donner",
+      "firmware",
+      "firmware-update",
+      "flutter",
+      "guitar",
+      "guitar-amp",
+      "guitar-pedal",
+      "linux",
+      "m-vave",
+      "macos",
+      "midi",
+      "nam",
+      "pixie1",
+      "pocket-amp",
+      "preset-editor",
+      "sk17",
+      "windows"
+    ],
+    "homepage": "https://vitoramaral10.github.io/pocket-amp-tools/",
+    "description": "Preset editor, IR/NAM library, backups and firmware updater for the Pocket AMP guitar pedal, whatever the brand: M-VAVE, Donner, Coolmusic PIXIE1, New Bee SK17. macOS, Linux, Windows and Android.",
+    "release": {
+      "tag": "v0.9.0",
+      "date": "2026-11-27T22:53:37Z"
+    }
+  },
+  "28spawn/icarus": {
+    "fetchedAt": "2026-12-04T16:46:02.006Z",
+    "stars": 6,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-22T22:11:36Z",
+    "createdAt": "2026-11-08T08:20:19Z",
+    "archived": false,
+    "topics": [
+      "ac791n",
+      "dsp",
+      "embedded-audio",
+      "firmware",
+      "guitar-pedal",
+      "guitar-synthesizer",
+      "neural-amp-modeler",
+      "open-source"
+    ],
+    "homepage": null,
+    "description": "An open-source modular firmware, DSP engine, and analog guitar synthesizer for the M-VAVE / Donner Pocket AMP.",
+    "release": null
+  },
+  "hugelton/pendel-bsp": {
+    "fetchedAt": "2026-12-04T16:46:02.833Z",
+    "stars": 0,
+    "license": "MPL-2.0",
+    "pushedAt": "2026-11-07T11:54:45Z",
+    "createdAt": "2026-11-02T04:18:15Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Hardware layer for Pendel (M-VAVE Pocket AMP firmware): a branch of felucca-bsp",
+    "release": null
+  },
+  "ghillermo/circuit-remix": {
+    "fetchedAt": "2026-12-04T16:46:03.492Z",
+    "stars": 11,
+    "license": null,
+    "pushedAt": "2026-12-01T14:34:37Z",
+    "createdAt": "2026-10-19T13:35:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Circuit Remix: a port of the CIRCUIT-HACKS features to the Novation Circuit Rhythm, with exclusive features (installer patches the official firmware you provide)",
+    "release": null
+  },
+  "llcoolkm/arrhythmia": {
+    "fetchedAt": "2026-12-04T16:46:04.201Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-29T17:48:06Z",
+    "createdAt": "2026-10-20T07:42:34Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://llcoolkm.github.io/arrhythmia/web/",
+    "description": "Arrhythmia: bug fixes and new features for the Novation Circuit Rhythm, applied as a patch to its own firmware. Not affiliated with or endorsed by Novation or Focusrite.",
+    "release": {
+      "tag": "v0.3.2",
+      "date": "2026-11-17T10:09:11Z"
+    }
+  },
+  "jsmith13/cr_stereo": {
+    "fetchedAt": "2026-12-04T16:46:04.745Z",
+    "stars": 2,
+    "license": "MIT",
+    "pushedAt": "2026-11-09T03:53:00Z",
+    "createdAt": "2026-10-17T18:06:01Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Patches and tooling for custom Novation Circuit Rhythm firmware (no Novation code)",
+    "release": null
+  },
+  "nzimas/steamroller": {
+    "fetchedAt": "2026-12-04T16:46:05.413Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-03T21:07:39Z",
+    "createdAt": "2026-10-17T20:34:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://nzimas.github.io/steamroller/",
+    "description": "SteamRoller: a firmware for the Novation Circuit Rhythm — drum sound generator, Elektron-style parameter locks and per-track Grid FX",
+    "release": null
+  },
+  "dc138/launchpad-pro-circuit": {
+    "fetchedAt": "2026-12-04T16:46:06.089Z",
+    "stars": 1,
+    "license": "BSD-3-Clause",
+    "pushedAt": "2025-04-12T16:16:47Z",
+    "createdAt": "2025-02-05T00:24:04Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Custom Novation Launchpad Pro firmware for using a Novation Circuit's sampler as a midi instrument",
+    "release": null
+  },
+  "sloppyjoo/freeplay": {
+    "fetchedAt": "2026-12-04T16:46:06.762Z",
+    "stars": 13,
+    "license": null,
+    "pushedAt": "2026-11-06T18:10:31Z",
+    "createdAt": "2026-11-06T18:10:22Z",
+    "archived": false,
+    "topics": [
+      "custom-firmware",
+      "polyend",
+      "sampler",
+      "synthesizer"
+    ],
+    "homepage": "https://sloppyjoo.github.io/freeplay/",
+    "description": "Unofficial open source custom firmware for the Polyend Play+ and Play (RT). Beta.",
+    "release": null
+  },
+  "envyuu/play-envyu": {
+    "fetchedAt": "2026-12-04T16:46:07.552Z",
+    "stars": 13,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T08:40:38Z",
+    "createdAt": "2026-11-05T16:15:26Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://envyuu.github.io/play-envyu/",
+    "description": "Unofficial community firmware mod for the Polyend Play: USB audio and recording, MIDI effects, arpeggiator, Note In Scale",
+    "release": null
+  },
+  "cliffordmanasseh/moth": {
+    "fetchedAt": "2026-12-04T16:46:08.465Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T23:13:29Z",
+    "createdAt": "2026-12-02T18:21:54Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Open-source 16-track polyphonic synth composer firmware for the Polyend Play",
+    "release": {
+      "tag": "v0.5.1",
+      "date": "2026-12-03T23:13:29Z"
+    }
+  },
+  "cliffordmanasseh/moth-sdk": {
+    "fetchedAt": "2026-12-04T16:46:09.028Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-12-02T18:21:34Z",
+    "createdAt": "2026-12-02T18:21:27Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Board support package, simulator, and flashing tools for the Polyend Play (Moth firmware)",
+    "release": null
+  },
+  "pocketmidi/kb1": {
+    "fetchedAt": "2026-12-04T16:46:09.754Z",
+    "stars": 40,
+    "license": "MIT",
+    "pushedAt": "2026-10-09T15:27:48Z",
+    "createdAt": "2024-05-31T23:54:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://pocketmidi.com",
+    "description": "Open-source MIDI keyboard controller with built-in speakers that transforms the Polyend Tracker Mini into a complete portable music production setup. Includes hardware schematics and ESP32-based firmware.",
+    "release": {
+      "tag": "v2.3.3",
+      "date": "2026-08-16T22:14:24Z"
+    }
+  },
+  "sandlbn/sidtracker": {
+    "fetchedAt": "2026-12-04T16:46:10.354Z",
+    "stars": 20,
+    "license": "MIT",
+    "pushedAt": "2026-10-25T05:17:40Z",
+    "createdAt": "2026-10-17T02:58:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Alternative firmware for the original Polyend Tracker hardware - 2 sids, drum machine, effects ",
+    "release": {
+      "tag": "v0.2",
+      "date": "2026-10-25T05:17:40Z"
+    }
+  },
+  "mranthropology/tracker-firmware-mod": {
+    "fetchedAt": "2026-12-04T16:46:10.982Z",
+    "stars": 9,
+    "license": null,
+    "pushedAt": "2026-10-21T17:22:44Z",
+    "createdAt": "2026-10-13T14:23:56Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Polyend Tracker 1.9.2 firmware findings, audio-engine emulator, and a master EQ + DJ filter patch",
+    "release": null
+  },
+  "lark-tracker/lark-os": {
+    "fetchedAt": "2026-12-04T16:46:11.639Z",
+    "stars": 4,
+    "license": "MIT",
+    "pushedAt": "2026-12-03T19:32:56Z",
+    "createdAt": "2026-11-25T01:17:50Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Firmware specifically for the Polyend Tracker Mini",
+    "release": null
+  },
+  "llozd/tracker-enhanced": {
+    "fetchedAt": "2026-12-04T16:46:12.521Z",
+    "stars": 4,
+    "license": null,
+    "pushedAt": "2026-11-24T07:53:26Z",
+    "createdAt": "2026-11-07T22:59:05Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Polyend Tracker CE firmware, with LPB settings, enhanced MIDI, and more",
+    "release": {
+      "tag": "v0.1.0-beta.1",
+      "date": "2026-11-11T09:20:42Z"
+    }
+  },
+  "5ckmmz97rw-svg/alpaca": {
+    "fetchedAt": "2026-12-04T16:46:13.163Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-11-18T13:19:20Z",
+    "createdAt": "2026-11-14T09:25:32Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://5ckmmz97rw-svg.github.io/Alpaca/",
+    "description": "NDLR-style chord machine firmware for the Polyend Tracker Mini, built on Tracker CE (Community Edition). Eight encoders, seven chord buttons and four parts on the Mini's screen, played with the dpad, driving the internal synths.  Fan-made and unofficial. Not made, sold or endorsed by Conductive Labs or Polyend.",
+    "release": {
+      "tag": "v0.1",
+      "date": "2026-11-14T10:06:27Z"
+    }
+  },
+  "iamsolmare/ephemera-engine-tracker": {
+    "fetchedAt": "2026-12-04T16:46:13.846Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-12-04T08:35:21Z",
+    "createdAt": "2026-12-03T06:36:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://iamsolmare.github.io/ephemera-engine-tracker/",
+    "description": "Ephemera Engine: firmware for the Polyend Tracker Mini that helps you turn loops into songs",
+    "release": null
+  },
+  "hostingghosts/ptsdj": {
+    "fetchedAt": "2026-12-04T16:46:14.587Z",
+    "stars": 1,
+    "license": null,
+    "pushedAt": "2026-11-13T06:48:43Z",
+    "createdAt": "2026-11-11T21:37:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LSDJ-style Game Boy tracker firmware for the original Polyend Tracker (MK66): two linked Game Boy sound engines (8 tracks), the LSDJ pages and workflow, drum kits and sampling, WAV export, and export of songs and ROMs for a real Game Boy.",
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-11-12T23:57:13Z"
+    }
+  },
+  "keebz/ptsdj": {
+    "fetchedAt": "2026-12-04T16:46:15.258Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-21T04:22:34Z",
+    "createdAt": "2026-11-21T04:18:58Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "LSDJ-style Game Boy tracker firmware for the original Polyend Tracker (experimental)",
+    "release": {
+      "tag": "v1.0.3",
+      "date": "2026-11-21T04:22:34Z"
+    }
+  },
+  "jayveechen1984/sculpt-og-manual": {
+    "fetchedAt": "2026-12-04T16:46:15.825Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-19T10:12:40Z",
+    "createdAt": "2026-11-19T09:56:06Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SCULPT OG 0.19 firmware guide and screenshots for the original Polyend Tracker",
+    "release": null
+  },
+  "hannibalpeck/polytracker": {
+    "fetchedAt": "2026-12-04T16:46:16.559Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-23T19:07:43Z",
+    "createdAt": "2026-11-08T16:13:45Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A 100% claude assisted Amiga Protracker version of the Polyend Tracker Community Edition firmware.",
+    "release": {
+      "tag": "PolyTracker0.9.30",
+      "date": "2026-11-22T12:26:48Z"
+    }
+  },
+  "marekstodolny/libre-tr8s": {
+    "fetchedAt": "2026-12-04T16:46:17.135Z",
+    "stars": 2,
+    "license": null,
+    "pushedAt": "2026-12-04T15:02:29Z",
+    "createdAt": "2026-12-02T18:46:57Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Community-driven, open-source patching tools and maintenance utilities for the Roland TR-8S. Built in the spirit of Right to Repair to fix legacy bugs and improve workflow. Contains zero proprietary code - bring your own official firmware.",
+    "release": null
+  },
+  "sp-1200/mod_pr4x1s": {
+    "fetchedAt": "2026-12-04T16:46:17.846Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-10-09T21:00:33Z",
+    "createdAt": "2026-10-09T20:15:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://sp1200.pr4x1s.fm",
+    "description": "mod_pr4x1s web patcher for the Rossum SP-1200 (built in your browser from your own firmware)",
+    "release": null
+  },
+  "bagofwaffles/ferret": {
+    "fetchedAt": "2026-12-04T16:46:18.598Z",
+    "stars": 14,
+    "license": "MIT",
+    "pushedAt": "2026-11-21T18:47:48Z",
+    "createdAt": "2026-10-19T16:47:52Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "A utility for the OP-1 Field, OP-XY and TX-6 to enable dev mode or upload patched firmware.",
+    "release": null
+  },
+  "peteranthony1st/pzd-daisy-pod-groovebox": {
+    "fetchedAt": "2026-12-04T16:46:19.232Z",
+    "stars": 9,
+    "license": null,
+    "pushedAt": "2026-11-29T15:47:12Z",
+    "createdAt": "2026-08-29T12:36:28Z",
+    "archived": false,
+    "topics": [
+      "daisy-pod",
+      "daisy-seed",
+      "dexed",
+      "drawbar-organ",
+      "dx7",
+      "electrosmith",
+      "fm-synthesis",
+      "grains",
+      "granular-synthesis",
+      "groovebox",
+      "looper",
+      "midi",
+      "multitimbral",
+      "op-1",
+      "op-1-field",
+      "op-xy",
+      "organ",
+      "sampler",
+      "stm32",
+      "synth"
+    ],
+    "homepage": null,
+    "description": "Multitimbral groovebox firmware for the Electrosmith Daisy Pod: 4-layer looper, two DX7 FM synths (Dexed A/B), granular, string ensemble, drawbar organ, and a drum/sound sampler that imports OP-1 packs, all playing at once, with presets and samples on SD card.",
+    "release": {
+      "tag": "v4.0.8",
+      "date": "2026-11-29T10:48:34Z"
+    }
+  },
+  "codebrulee/opxy-performance-recorder": {
+    "fetchedAt": "2026-12-04T16:46:19.816Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T11:32:50Z",
+    "createdAt": "2026-11-18T11:32:44Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Open-XY firmware extension for the OP-XY: record scene switches, mutes and punch-ins as a new song",
+    "release": null
+  },
+  "codebrulee/opxy-cpu-warning": {
+    "fetchedAt": "2026-12-04T16:46:20.558Z",
+    "stars": 1,
+    "license": "MIT",
+    "pushedAt": "2026-11-18T11:32:57Z",
+    "createdAt": "2026-11-18T11:32:51Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Open-XY firmware extension for the OP-XY: a red cpu chip naming the heaviest part when the DSP overruns",
+    "release": null
+  },
+  "mmockett/op-xy-extensions": {
+    "fetchedAt": "2026-12-04T16:46:21.234Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T16:08:05Z",
+    "createdAt": "2026-11-10T02:29:13Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Firmware extensions for the teenage engineering OP-XY (Open-XY SDK): Drumline page 2",
+    "release": null
+  },
+  "blen2r/open-xy-bar-tools": {
+    "fetchedAt": "2026-12-04T16:46:21.937Z",
+    "stars": 0,
+    "license": "MIT",
+    "pushedAt": "2026-11-10T21:42:29Z",
+    "createdAt": "2026-11-05T02:13:16Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Open-XY firmware extension for the OP-XY: loop a bar, play or record from a bar, see the playing bar",
+    "release": null
+  },
+  "luisga521/galax-z": {
+    "fetchedAt": "2026-12-04T16:46:22.584Z",
+    "stars": 6,
+    "license": "MIT",
+    "pushedAt": "2026-11-24T11:09:04Z",
+    "createdAt": "2026-11-23T03:26:56Z",
+    "archived": false,
+    "topics": [
+      "blackfin",
+      "firmware",
+      "metal",
+      "midi",
+      "music",
+      "op-z",
+      "opz",
+      "sequencer",
+      "swift",
+      "swiftui",
+      "synthesizer",
+      "teenage-engineering"
+    ],
+    "homepage": null,
+    "description": "The OS the OP-Z never had: a dot-matrix companion app for iPad, iPhone and Mac, and an unofficial OS for it. Work in progress, help welcome.",
+    "release": {
+      "tag": "galaxz-v13",
+      "date": "2026-11-23T03:27:32Z"
+    }
+  },
+  "olegglzr-tech/smc-mixer-opz": {
+    "fetchedAt": "2026-12-04T16:46:23.181Z",
+    "stars": 0,
+    "license": null,
+    "pushedAt": "2026-11-02T16:43:52Z",
+    "createdAt": "2026-11-02T16:42:28Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "SMC-Mixer → OP-Z: track volume faders, Mute, and setup guide (stock firmware profile)",
+    "release": null
+  },
+  "hanz-tech/midi-adapter-software": {
+    "fetchedAt": "2026-12-04T16:46:23.891Z",
+    "stars": 35,
+    "license": null,
+    "pushedAt": "2023-12-10T20:45:14Z",
+    "createdAt": "2019-04-04T19:09:46Z",
+    "archived": false,
+    "topics": [],
+    "homepage": "https://www.tindie.com/products/21446/",
+    "description": "Firmware and user manual for the pocket operator midi adapter",
+    "release": {
+      "tag": "2.4.2",
+      "date": "2023-12-10T20:46:34Z"
+    }
+  },
+  "jay-maculate/zo-33": {
+    "fetchedAt": "2026-12-04T16:46:24.563Z",
+    "stars": 1,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-11-17T02:49:40Z",
+    "createdAt": "2026-10-27T17:39:42Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Zeptocore custom firmware. Changes Zeptocore to behave like a PO-33 Pocket Operator",
+    "release": {
+      "tag": "v0.1.3",
+      "date": "2026-11-17T02:20:08Z"
+    }
+  },
+  "timknapen/sp-1-dev": {
+    "fetchedAt": "2026-12-04T16:46:25.115Z",
+    "stars": 122,
+    "license": "MIT",
+    "pushedAt": "2026-05-29T08:04:40Z",
+    "createdAt": "2026-03-03T07:57:33Z",
+    "archived": false,
+    "topics": [],
+    "homepage": null,
+    "description": "Developer documentation for writing new firmware for the SP-1 stem player by Teenage Engineering.",
+    "release": null
   }
 }
