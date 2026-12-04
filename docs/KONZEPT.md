@@ -34,7 +34,16 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   machen?), „Magazin“ als Startseite (Firmware der Woche, Updates, Maker des Monats) und Hörproben
   (zurückgestellt, siehe unten). Entwürfe liegen nur lokal in `reflash-fm-screens/vorschlaege`
   (2, 5, 6, 7). Umsetzung noch nicht freigegeben.
-- **[entschieden]** 2026-12-04 Startseite = oben Finder „What do you want to make?“, darunter das
+- **[entschieden]** 2026-12-04 Startseite = **nur Magazin, Variante 1** („Zeitung mit Ressorts“,
+  Entwurf `magazin/m1-zeitung-ressorts.png`). Der Finder oben fällt weg (gefiel nicht). Oben keine
+  Zeitungsüberschrift („The Weekly“ abgelehnt), sondern ein Claim, der Besucher ins Thema holt:
+  vorerst „Same hardware. / New instrument.“ (Konstante `CLAIM` in `StartPage.tsx`, Alternativen zur
+  Auswahl gezeigt). Darunter Geräte-Ressorts als Leiste (Meine Geräte zuerst, dann beliebte), die die
+  ganze Seite zur Ausgabe dieses Geräts machen; Titelgeschichte links, „This week“-Liste rechts;
+  „From the device desks“ mit vier Spalten (bei allen Geräten die aktivsten Geräte der Woche, bei
+  einem Gerät die Firmware-Arten aus `goals.ts`); Maker des Monats als grünes Band. Ersetzt den
+  folgenden Eintrag.
+- **[überholt]** 2026-12-04 Startseite = oben Finder „What do you want to make?“, darunter das
   Magazin „The Weekly“ (Entwürfe 8 und 9). Damit die Seite nicht nur aufs FM-1 schaut: eine Zeile
   „ON …“ unter der Überschrift wählt das Gerät, alles darunter richtet sich danach. Neue Besucher
   sehen „Any device“ mit den beliebtesten Geräten; wer „Meine Geräte“ gesetzt hat, sieht zuerst
