@@ -84,7 +84,8 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
     setDrafts(toDrafts(r.curation));
     setHidden(r.curation.hidden);
     setSha(r.sha);
-    setSaved(JSON.stringify(r.curation));
+    // Compare in the editor's own shape, so field order or spacing in the file never counts as a change.
+    setSaved(JSON.stringify(toCuration(toDrafts(r.curation), r.curation.hidden)));
     setLog([]);
   }
 
