@@ -10,6 +10,14 @@
         "The repository is not four weeks old and already at version 0.12. Its maker, keremimo, also wrote Melodee for the M-VAVE FM-1. Open source under AGPL-3.0."
       ],
       "until": "2026-12-18"
+    },
+    {
+      "id": "m-vave/fm-1/fm1-dock",
+      "kicker": "M-VAVE FM-1",
+      "article": [
+        "Joakim Eriksson's one-install firmware: synths are modules in flash slots that you pick from the HOME screen and deploy over USB MIDI, with a browser console for log and crash records. [Page](https://joakimeriksson.github.io/fm1-dock/). Based on Dinghy. GPL-3.0."
+      ],
+      "until": "2026-12-18"
     }
   ],
   "hidden": []
