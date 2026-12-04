@@ -7,7 +7,6 @@ import {
   CLAIM_A,
   SITE_NAME,
   SITE_URL,
-  allDevices,
   deviceTitle,
   deviceTotal,
   firmwareHref,
@@ -16,6 +15,7 @@ import {
   getDevice,
   mostStarred,
   playable,
+  popularDevices,
   recentlyUpdated,
   relativeDays,
   toCard,
@@ -38,9 +38,8 @@ function heroScreens() {
 
 export default function Home() {
   const cards = firmwares.map(toCard);
-  const choices: DeviceChoice[] = allDevices()
+  const choices: DeviceChoice[] = popularDevices()
     .filter(({ device }) => !device.name.startsWith("Various"))
-    .sort((a, b) => b.device.firmwareCount - a.device.firmwareCount || b.device.count - a.device.count)
     .map(({ brand, device }) => ({
       key: `${brand.slug}/${device.slug}`,
       brand: brand.name,

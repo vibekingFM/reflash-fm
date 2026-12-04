@@ -157,6 +157,25 @@ export function allDevices() {
   return brands.flatMap((brand) => brand.devices.map((device) => ({ brand, device })));
 }
 
+/**
+ * Devices ranked by how much the community does with them: the number of firmwares counts most,
+ * GitHub stars across those firmwares stand in for users until we count installs ourselves.
+ */
+export function popularDevices() {
+  const stars = new Map<string, number>();
+  for (const f of firmwares) {
+    if (f.kind !== "firmware") continue;
+    const k = `${f.brand}/${f.device}`;
+    stars.set(k, (stars.get(k) ?? 0) + (f.github?.stars ?? 0));
+  }
+  return allDevices()
+    .map((x) => {
+      const total = stars.get(`${x.brand.slug}/${x.device.slug}`) ?? 0;
+      return { ...x, stars: total, score: x.device.firmwareCount * 4 + Math.sqrt(total) + x.device.count * 0.5 };
+    })
+    .sort((a, b) => b.score - a.score || a.device.name.localeCompare(b.device.name));
+}
+
 export function topDevices(n: number) {
   return allDevices()
     .sort((a, b) => b.device.firmwareCount - a.device.firmwareCount || b.device.count - a.device.count)

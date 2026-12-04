@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DeviceTile } from "@/components/DeviceTile";
-import { brands, getBrand } from "@/lib/catalog";
+import { DeviceGrid } from "@/components/MyDevices";
+import { brands, getBrand, popularDevices } from "@/lib/catalog";
 
 // Fully static, so unknown slugs return a real 404 instead of a streamed one.
 export const ensureStatic = "navigation";
@@ -32,17 +32,22 @@ export default async function BrandPage({ params }: { params: Params }) {
       <p className="crumbs">
         <Link href="/">synthcoders</Link> / <Link href="/devices">Devices</Link> / {brand.name}
       </p>
-      <section className="hero" style={{ paddingTop: 16 }}>
-        <h1>{brand.name} custom firmware</h1>
-        <p className="lead">Pick a {brand.name} device to see its firmwares, mods and tools.</p>
+      <section className="pt-4">
+        <h1 className="m-0 text-4xl font-semibold tracking-tight">{brand.name} custom firmware</h1>
+        <p className="mt-3 max-w-[65ch] text-lg text-fg-2">Pick a {brand.name} device to see its firmwares, mods and tools.</p>
       </section>
-      <ul className="device-grid">
-        {brand.devices.map((d) => (
-          <li key={d.slug}>
-            <DeviceTile brand={brand} device={d} />
-          </li>
-        ))}
-      </ul>
+      <DeviceGrid
+        choices={popularDevices()
+          .filter((x) => x.brand.slug === brand.slug)
+          .map(({ device }) => ({
+            key: `${brand.slug}/${device.slug}`,
+            brand: brand.name,
+            name: device.name.startsWith("Various") ? "Other devices" : device.name,
+            form: device.form,
+            firmwareCount: device.firmwareCount,
+            toolCount: device.count - device.firmwareCount,
+          }))}
+      />
     </>
   );
 }

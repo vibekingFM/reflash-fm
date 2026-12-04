@@ -38,7 +38,7 @@ export function OwnToggle({ deviceKey, label, compact = false }: { deviceKey: st
   );
 }
 
-function DeviceGrid({ choices }: { choices: DeviceChoice[] }) {
+export function DeviceGrid({ choices }: { choices: DeviceChoice[] }) {
   return (
     <ul className="mt-4 grid list-none grid-cols-2 gap-3 p-0 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
       {choices.map((d) => (
