@@ -8,7 +8,7 @@ import { createHash } from "node:crypto";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
-import { repoRef } from "./images.mjs";
+import { listRepoFiles, repoRef } from "./images.mjs";
 
 const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
@@ -56,28 +56,44 @@ async function latestReleaseAssets(ref) {
   return out;
 }
 
-async function repoPackages(ref) {
-  const branches = ref.branch === "HEAD" ? ["main", "master"] : [ref.branch];
-  for (const branch of branches) {
-    const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA, signal: AbortSignal.timeout(20000) });
-    if (!res.ok) continue;
-    const j = await res.json();
-    if (!Array.isArray(j.files)) continue;
-    const dir = ref.dir ? `/${ref.dir}/` : "/";
-    return j.files
-      .filter((f) => /\.fwsc$/i.test(f.name) && f.name.startsWith(dir) && f.size >= MIN_SIZE && f.size <= MAX_SIZE)
-      .filter((f) => !/(^|\/)(tests?|fixtures|sdk|vendor)\//i.test(f.name))
-      .map((f) => {
-        const p = f.name.slice(1);
-        return {
-          url: `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${branch}/${p.split("/").map(encodeURIComponent).join("/")}`,
-          file: p.split("/").pop(),
-          version: (p.match(/(\d+(?:\.\d+)+)/) || [])[1] || "",
-          source: "repo",
-        };
-      });
+/**
+ * "Latest release" skips pre-releases, and many makers only publish betas. The newest release
+ * of any kind that carries a package, from the API (with the import's token when there is one).
+ */
+async function anyReleaseAssets(ref) {
+  const res = await fetch(`https://api.github.com/repos/${ref.owner}/${ref.repo}/releases?per_page=10`, {
+    headers: { ...UA, Accept: "application/vnd.github+json", ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}) },
+    signal: AbortSignal.timeout(20000),
+  }).catch(() => null);
+  if (!res?.ok) return [];
+  const releases = await res.json();
+  for (const r of Array.isArray(releases) ? releases : []) {
+    if (r.draft) continue;
+    const out = (r.assets ?? [])
+      .filter((a) => /\.fwsc$/i.test(a.name))
+      .map((a) => ({ url: a.browser_download_url, file: a.name, version: r.tag_name, source: "release" }));
+    if (rank(out, "fm-1").length || rank(out, "smk-37").length) return out;
   }
   return [];
+}
+
+/** Packages committed to the repo itself (jsDelivr listing, or GitHub's tree for big repos). */
+async function repoPackages(ref) {
+  const listing = await listRepoFiles(ref);
+  if (!listing) return [];
+  const dir = ref.dir ? `/${ref.dir}/` : "/";
+  return listing.files
+    .filter((f) => /\.fwsc$/i.test(f.name) && f.name.startsWith(dir) && f.size >= MIN_SIZE && f.size <= MAX_SIZE)
+    .filter((f) => !/(^|\/)(tests?|fixtures|sdk|vendor|diagnostics?)\//i.test(f.name) && !/\.app\//i.test(f.name))
+    .map((f) => {
+      const p = f.name.slice(1);
+      return {
+        url: `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${listing.branch}/${p.split("/").map(encodeURIComponent).join("/")}`,
+        file: p.split("/").pop(),
+        version: (p.match(/(\d+(?:\.\d+)+)/) || [])[1] || "",
+        source: "repo",
+      };
+    });
 }
 
 function versionKey(s) {
@@ -110,7 +126,8 @@ async function check(cand, model) {
 }
 
 async function findPackage(ref, device, model) {
-  for (const list of [await latestReleaseAssets(ref), await repoPackages(ref)]) {
+  for (const get of [latestReleaseAssets, anyReleaseAssets, repoPackages]) {
+    const list = await get(ref);
     for (const cand of rank(list, device).slice(0, 3)) {
       const ok = await check(cand, model).catch(() => null);
       if (ok) return ok;

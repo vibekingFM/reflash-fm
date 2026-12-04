@@ -104,7 +104,7 @@ export function FirmwareBrowser({
       {shown.length === 0 ? (
         <p className="muted">No firmware matches. Try another filter.</p>
       ) : (
-        <ul className="mt-4 grid list-none grid-cols-2 gap-4 p-0 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
+        <ul className="mt-4 grid list-none grid-cols-2 gap-4 p-0 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
           {shown.map((c) => (
             <li key={c.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-colors focus-within:border-accent hover:border-accent">
               <Link href={`/${c.id}`} className="flex flex-1 flex-col text-fg no-underline">
@@ -148,7 +148,7 @@ export function FirmwareBrowser({
                   </span>
                 </span>
               </Link>
-              <div className="flex min-h-12 items-center gap-1 px-3 pb-3 [&_.fw-links]:flex-nowrap [&_.link-icon]:min-w-6 [&_.link-icon]:px-1">
+              <div className="flex min-h-14 items-center gap-1 px-3 pb-3 [&_.fw-links]:flex-nowrap [&_.fw-links]:gap-0.5 [&_.link-icon]:h-10 [&_.link-icon]:min-w-10 [&_.link-icon]:rounded-lg [&_.link-icon]:px-1 [&_.link-icon_svg]:size-5">
                 <FirmwareLinks
                   name={c.name}
                   set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
@@ -157,11 +157,11 @@ export function FirmwareBrowser({
                 {installDevice && c.install && (
                   <button
                     type="button"
-                    className="ml-auto inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border-accent bg-accent px-3 text-sm font-semibold text-white hover:brightness-110 active:scale-[0.98]"
+                    className="ml-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-lg border-accent bg-accent px-4 text-[15px] font-semibold text-white hover:brightness-110 active:scale-[0.98]"
                     onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
                     aria-label={`Install ${c.name} on your ${installDevice.label}`}
                   >
-                    <DownloadSimple size={16} weight="bold" aria-hidden="true" />
+                    <DownloadSimple size={18} weight="bold" aria-hidden="true" />
                     Install
                   </button>
                 )}

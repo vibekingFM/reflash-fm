@@ -104,7 +104,7 @@ function nameScore(p) {
   return score;
 }
 
-async function listRepoFiles(ref) {
+export async function listRepoFiles(ref) {
   const branches = ref.branch === "HEAD" ? ["main", "master"] : [ref.branch];
   for (const branch of branches) {
     const res = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${ref.owner}/${ref.repo}@${encodeURIComponent(branch)}?structure=flat`, { headers: UA, signal: AbortSignal.timeout(20000) });

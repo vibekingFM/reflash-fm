@@ -156,3 +156,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   oder der Schriftzug der Firmware aus dem GitHub-Repo (ganz gezeigt, auf hellem oder dunklem Grund
   je nach Logo). Erst danach das Titelbild. Emulator-Aufnahmen neuer Firmwares entstehen erst, wenn
   sie live sind; das Aufnahme-Skript speichert nie ein Bild, wenn die Firmware-Datei nicht geladen hat.
+- 2026-12-04: Firmware-Kacheln höchstens 5 pro Reihe, Schnellknöpfe (Spielen, Handbuch, Video,
+  Installieren) größer. Installieren-Knopf jetzt auch für Firmwares mit nur Beta-Releases und für
+  Pakete in großen Repos (GitHub-Dateibaum statt jsDelivr): 270 von 347 statt 238. Rest: nur
+  Quellcode ohne fertige Datei (63), nicht auf GitHub (6), Paket nur im Zip (2), Paketformat
+  unbekannt (9, v. a. SMK-37-Eigenbauten).

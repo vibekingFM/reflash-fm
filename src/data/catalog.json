@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:45:56.078Z",
+ "generatedAt": "2026-12-04T17:54:14.382Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -6991,7 +6991,15 @@
     "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/party.jpg",
     "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/media/playlist.jpg"
    ],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/release/winampfm-0.12.fwsc",
+    "file": "winampfm-0.12.fwsc",
+    "version": "0.12",
+    "source": "repo",
+    "size": 610019,
+    "sha256": "32a78b18132be64b83557886f9fc1c8c4419adb8932a2b8bc83bb5fb7e681b0b",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/mutable-dreams",
@@ -12497,7 +12505,15 @@
     "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-env.png",
     "https://raw.githubusercontent.com/apiel/fm1-tribe/main/docs/img/screen-fx.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/apiel/fm1-tribe/releases/download/v0.3-beta/tribe-0.3-beta.fwsc",
+    "file": "tribe-0.3-beta.fwsc",
+    "version": "v0.3-beta",
+    "source": "release",
+    "size": 609680,
+    "sha256": "daa953ea5c37a5612d6db6f508a86879a79214768acc79d6ae04f2e0b93b6f6b",
+    "product": "FM-1_9000300"
+   }
   },
   {
    "id": "m-vave/fm-1/felucca-salt",
@@ -12530,7 +12546,15 @@
     "alt": "Felucca Salt Studio in Stage Red, with browser audio and oscilloscope"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/ChanceTheMaker/Felucca/releases/download/v0.9-salt14/felucca-0.9-salt14.fwsc",
+    "file": "felucca-0.9-salt14.fwsc",
+    "version": "v0.9-salt14",
+    "source": "release",
+    "size": 609662,
+    "sha256": "efb516a7131d12eb5c008ff9af5a380d07e82eb1040bd03990f28d1233417e28",
+    "product": "FM-1_909"
+   }
   },
   {
    "id": "m-vave/fm-1/monk-1",
@@ -12745,7 +12769,15 @@
     "https://raw.githubusercontent.com/echoe/Felucca_seq_per_track/main/docs/pics/patterns.png",
     "https://raw.githubusercontent.com/echoe/Felucca_seq_per_track/main/docs/pics/preset_swap.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/echoe/argo_fm1/releases/download/v1.8.6/argo-1.8.6.fwsc",
+    "file": "argo-1.8.6.fwsc",
+    "version": "v1.8.6",
+    "source": "release",
+    "size": 610286,
+    "sha256": "08eeb6a0ed015e48704c792014ba35a7506fd0b12afa3437653f77d3dcdf14b3",
+    "product": "FM-1_050"
+   }
   },
   {
    "id": "m-vave/fm-1/bubba-machine",
@@ -13383,7 +13415,15 @@
    "screens": [
     "https://raw.githubusercontent.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware/main/web/unholy-drone-preview.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware/releases/download/v0.2.3/unholyunion-permutation-0.2.3.fwsc",
+    "file": "unholyunion-permutation-0.2.3.fwsc",
+    "version": "v0.2.3",
+    "source": "release",
+    "size": 610567,
+    "sha256": "025bec05d71da1b106ecb05d52e165ea6592812e92209cfe2626278047f7abba",
+    "product": "FM-1_80023"
+   }
   },
   {
    "id": "m-vave/fm-1/tripdeck",
@@ -13446,7 +13486,15 @@
    },
    "image": null,
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/AlexanderSeel/TheReFmB1rth/releases/download/v0.1.0-beta.18/TheReFmB1rth-experimental.fwsc",
+    "file": "TheReFmB1rth-experimental.fwsc",
+    "version": "v0.1.0-beta.18",
+    "source": "release",
+    "size": 609849,
+    "sha256": "5f9182ee31762088ab01dc6bc00913e6705b896c97182c09221cd3bd29fcb031",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/ind-1",
@@ -13995,7 +14043,15 @@
     "alt": "MYCELIUM running on a real FM-1"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/megagott/mycelium-fm1/releases/download/v1.0-test/Mycelium-FM1-1.0.fwsc",
+    "file": "Mycelium-FM1-1.0.fwsc",
+    "version": "v1.0-test",
+    "source": "release",
+    "size": 609999,
+    "sha256": "9aa2802a0ac07f412e36c079c8034820b7405e3477468d0b3cfc7fd3f93e0da8",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/reggae-os",
@@ -14551,7 +14607,15 @@
     "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-settings.png",
     "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/browse.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/docs/firmware/field-0.1.19-alpha.fwsc",
+    "file": "field-0.1.19-alpha.fwsc",
+    "version": "0.1.19",
+    "source": "repo",
+    "size": 611904,
+    "sha256": "4ead6ebca23430268f22be0ede2b4569c0a6013830ec24d628d01dec4308fc49",
+    "product": "FM-1_84000119"
+   }
   },
   {
    "id": "m-vave/fm-1/hera",
@@ -14854,7 +14918,15 @@
    },
    "image": null,
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/chmess/fm1-keyboard-academy/releases/download/v0.1.2/FM1_KEYBOARD_ACADEMY_V04.fwsc",
+    "file": "FM1_KEYBOARD_ACADEMY_V04.fwsc",
+    "version": "v0.1.2",
+    "source": "release",
+    "size": 492084,
+    "sha256": "c65d04439f57011d43483d336c501472a3e38ac51ebed327093225b5b30bff7c",
+    "product": "FM-1_8241004"
+   }
   },
   {
    "id": "m-vave/fm-1/loom-fm-1",
@@ -15582,7 +15654,15 @@
     "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/glo2.png",
     "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/glo4.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/dzwerg/Golana-DZ/releases/download/v0.2.2-beta1/felucca-0.2.2-beta1.fwsc",
+    "file": "felucca-0.2.2-beta1.fwsc",
+    "version": "v0.2.2-beta1",
+    "source": "release",
+    "size": 610086,
+    "sha256": "12515f4f33ac2f323b1c6b998117ab7aa5a0cde30bf7caa2a64cc68a114e67ed",
+    "product": "FM-1_902"
+   }
   },
   {
    "id": "m-vave/fm-1/mini-tone",
@@ -16424,7 +16504,15 @@
    "screens": [
     "https://raw.githubusercontent.com/ImpossibleKnot/bongo-cat-studio/main/docs/media/cat-cafe.gif"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/ImpossibleKnot/bongo-cat-studio/releases/download/v0.4.0-rc1/bongo-cat-studio-0.4.0-rc1.fwsc",
+    "file": "bongo-cat-studio-0.4.0-rc1.fwsc",
+    "version": "v0.4.0-rc1",
+    "source": "release",
+    "size": 610090,
+    "sha256": "6796ac71b56b2bffbd35a18ee6df5a0e8010ee9a16714c9c64a716b10c6c3a39",
+    "product": "FM-1_980"
+   }
   },
   {
    "id": "m-vave/fm-1/demake-synth",
@@ -16664,7 +16752,15 @@
     "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_drum.png",
     "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_fm6_knobs.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/firmware-candidates/studio-melodee-tess-1.4.1-dual-performance6.fwsc",
+    "file": "studio-melodee-tess-1.4.1-dual-performance6.fwsc",
+    "version": "1.4.1",
+    "source": "repo",
+    "size": 610534,
+    "sha256": "cbdb622e701e662c3afce0b5ebe4375d792f3c1fdff40444f74edf5caf10fbff",
+    "product": "FM-1_91041"
+   }
   },
   {
    "id": "m-vave/fm-1/fm1-gm",
@@ -17135,7 +17231,15 @@
     "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-ask.png",
     "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-break.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/keyboy250/fm1-x0x-acultur8/releases/download/v0.1.60-stoppedtrace/x0x-0.1.59-monosteady.fwsc",
+    "file": "x0x-0.1.59-monosteady.fwsc",
+    "version": "v0.1.60-stoppedtrace",
+    "source": "release",
+    "size": 609689,
+    "sha256": "1d166b2db82f5013e621dd2e08c5833d7ddf30ec28bd32420da7405ed39bec9e",
+    "product": "FM-1_9000159"
+   }
   },
   {
    "id": "m-vave/fm-1/amb-1-evolved",
@@ -17649,7 +17753,15 @@
    "screens": [
     "https://raw.githubusercontent.com/megagott/launchparty-fm1/main/docs/boot-render.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/megagott/launchparty-fm1/releases/download/v0.3.2-public/launchparty-0.3.2-public.fwsc",
+    "file": "launchparty-0.3.2-public.fwsc",
+    "version": "v0.3.2-public",
+    "source": "release",
+    "size": 609999,
+    "sha256": "83b4a2ee4aa539c8946e8b9660a51b0bc6eff5abd1677fab0f3b55712429873e",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/ambwave",
@@ -18926,7 +19038,15 @@
     "logo": "dark"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/rosen-wav/more-chords-M-VAVE-FM-1-Custom-Firmware/HEAD/site/firmware/more-chords-v61-94860e05c005.fwsc",
+    "file": "more-chords-v61-94860e05c005.fwsc",
+    "version": "",
+    "source": "repo",
+    "size": 610297,
+    "sha256": "94860e05c005b5d41a314c265d882d8fd3b6a32c438b02a1c2c3c9eb2b918ff2",
+    "product": "FM-1_920"
+   }
   },
   {
    "id": "m-vave/fm-1/fmini-1",
@@ -19280,7 +19400,15 @@
     "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/04_lasers.png",
     "https://raw.githubusercontent.com/slothpallas/mope-1/main/docs/img/05_tears_chorus.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/slothpallas/mope-1/releases/download/v0.5.0/mope-0.5.0.fwsc",
+    "file": "mope-0.5.0.fwsc",
+    "version": "v0.5.0",
+    "source": "release",
+    "size": 609657,
+    "sha256": "fe51bcf00364b86b4fea8f23f602b7213f16df1a079d6e5de3b09ae25670520e",
+    "product": "FM-1_6673000500"
+   }
   },
   {
    "id": "m-vave/fm-1/noiz-demons",
@@ -20357,7 +20485,15 @@
     "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/drum.png",
     "https://raw.githubusercontent.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/main/docs/screens/env.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/releases/download/v0.5.2-beta/RED-MASS-VAMPIRE-OS-v0.5.2-beta-FM1.fwsc",
+    "file": "RED-MASS-VAMPIRE-OS-v0.5.2-beta-FM1.fwsc",
+    "version": "v0.5.2-beta",
+    "source": "release",
+    "size": 609856,
+    "sha256": "3ed689e102facb29db4f6aa742dfffd17982326bc63e5edc0135e8d26a40645b",
+    "product": "FM-1_907"
+   }
   },
   {
    "id": "m-vave/fm-1/one-click-fm-1",
@@ -20546,7 +20682,15 @@
     "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/3-both-rule.png",
     "https://raw.githubusercontent.com/jaeggerr/moondaw-fm1/main/proto/home/5-chosen.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/jaeggerr/moondaw-fm1/releases/download/v0.3/moondaw-0.3.fwsc",
+    "file": "moondaw-0.3.fwsc",
+    "version": "v0.3",
+    "source": "release",
+    "size": 610257,
+    "sha256": "47b9e58ac3a6b3b4796c9aa3fffecd1b3375cb5c53ceebc119ffc1d34c55cc13",
+    "product": "FM-1_9330003"
+   }
   },
   {
    "id": "m-vave/fm-1/lax-32",
@@ -21093,7 +21237,15 @@
     "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/fx.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-radio/main/app/docs/img/help.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/charlesvestal/fm1-radio/releases/download/v1.3.1/radio-1.3.1.fwsc",
+    "file": "radio-1.3.1.fwsc",
+    "version": "v1.3.1",
+    "source": "release",
+    "size": 611496,
+    "sha256": "edac18cbb889dfd31729afba47b879e34d2e31c093edf6a422c783e6e6742247",
+    "product": "FM-1_13010301"
+   }
   },
   {
    "id": "m-vave/fm-1/fm1-doom-deadlock",
@@ -24006,7 +24158,15 @@
     "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/patterns.png",
     "https://raw.githubusercontent.com/echoe/Felucca_8_patterns/main/docs/pics/preset_swap.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/echoe/argo_fm1/releases/download/v1.8.6/argo-1.8.6.fwsc",
+    "file": "argo-1.8.6.fwsc",
+    "version": "v1.8.6",
+    "source": "release",
+    "size": 610286,
+    "sha256": "08eeb6a0ed015e48704c792014ba35a7506fd0b12afa3437653f77d3dcdf14b3",
+    "product": "FM-1_050"
+   }
   },
   {
    "id": "m-vave/fm-1/felucca-wavetable-odeath-mod",
@@ -24192,7 +24352,15 @@
     "https://raw.githubusercontent.com/jrdntnnr/sardab/main/docs/guide/presets.png",
     "https://raw.githubusercontent.com/jrdntnnr/sardab/main/docs/guide/roll.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/jrdntnnr/sardab/releases/download/microtonal-v1.4-preview2/ghoulbox-1.4-microtonal-preview2.fwsc",
+    "file": "ghoulbox-1.4-microtonal-preview2.fwsc",
+    "version": "microtonal-v1.4-preview2",
+    "source": "release",
+    "size": 610086,
+    "sha256": "f8eaf0b27c35ecc9ded8e319d7a977a3f8615275ec2c3cb4d44b9ed1e939620d",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/simorgh",
@@ -24390,7 +24558,15 @@
     "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-filter.png",
     "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/docs/manual/chord.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/EremanSim/ChoralRootj-6/releases/download/v0.23-j6/choralroot-0.23-j6.fwsc",
+    "file": "choralroot-0.23-j6.fwsc",
+    "version": "v0.23-j6",
+    "source": "release",
+    "size": 610313,
+    "sha256": "ec84b99aac5b00e6a4d43bdaaf48ec804fe8930050a1581217683feb10bddb2b",
+    "product": "FM-1_920"
+   }
   },
   {
    "id": "m-vave/fm-1/tessera-melodee-tess",
@@ -24436,7 +24612,15 @@
     "https://raw.githubusercontent.com/Rastapopolix/melodee-tess/HEAD/assets/gallery/home.png",
     "https://raw.githubusercontent.com/Rastapopolix/melodee-tess/HEAD/assets/gallery/mods_live.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/Rastapopolix/tessera/releases/download/v3.7.7/tessera-3.7.7-1core.fwsc",
+    "file": "tessera-3.7.7-1core.fwsc",
+    "version": "v3.7.7",
+    "source": "release",
+    "size": 610617,
+    "sha256": "3eea6c001bba7c6d11facc003ac4cb5cddbb314532e8e0e9c732c25e1b0f4b28",
+    "product": "FM-1_837"
+   }
   },
   {
    "id": "m-vave/fm-1/1971",
@@ -24688,7 +24872,15 @@
     "https://raw.githubusercontent.com/emilystgeist/fiendbox/main/docs/guide/presets.png",
     "https://raw.githubusercontent.com/emilystgeist/fiendbox/main/docs/guide/roll.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/emilystgeist/fiendbox/releases/download/fiendbox-0.4/fiendbox-0.4.fwsc",
+    "file": "fiendbox-0.4.fwsc",
+    "version": "fiendbox-0.4",
+    "source": "release",
+    "size": 610086,
+    "sha256": "391d09d4aace285b8e9a8cfcdee188f6ff75abc665c9318b25b75eb54d125fee",
+    "product": "FM-1_900"
+   }
   },
   {
    "id": "m-vave/fm-1/fm80s",
@@ -25275,7 +25467,15 @@
    },
    "image": null,
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://raw.githubusercontent.com/friendsmakenoise-prog/fm1-pocket-sampler/HEAD/hardware/ac791n/reference/FM803_authenticated_playable.fwsc",
+    "file": "FM803_authenticated_playable.fwsc",
+    "version": "",
+    "source": "repo",
+    "size": 699956,
+    "sha256": "cf224c899a60fd878f75840dc501f8750844787c4b53cd9ed59ea4214fd8137e",
+    "product": "FM-1_803"
+   }
   },
   {
    "id": "m-vave/fm-1/terkinstein",
@@ -25316,7 +25516,15 @@
     "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-240.gif",
     "https://raw.githubusercontent.com/TerkWerX/FM1-TERKINSTEIN-Firmware/main/assets/crepuscular-homunculus/bubbling-v1/crepuscular-homunculus-bubbling-480.gif"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/TerkWerX/Crepuscular_Homunculus/releases/download/v0.26.24-usb1/Crepuscular-Homunculus-0.26.24-usb1.fwsc",
+    "file": "Crepuscular-Homunculus-0.26.24-usb1.fwsc",
+    "version": "v0.26.24-usb1",
+    "source": "release",
+    "size": 610155,
+    "sha256": "e37db311dd44d9dc724e8dbf4b2123264d06209ace7e9137c950ffdd4c2875bc",
+    "product": "FM-1_986"
+   }
   },
   {
    "id": "m-vave/fm-1/p6",
@@ -25487,7 +25695,15 @@
     "alt": "GLIDER on the FM-1 (browser simulator): four tones latched, glides on the black keys"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/ttreu/fm1-glider/releases/download/v0.5.0-beta/FM1-GLIDER.fwsc",
+    "file": "FM1-GLIDER.fwsc",
+    "version": "v0.5.0-beta",
+    "source": "release",
+    "size": 487988,
+    "sha256": "ffddad082da13cad5dfaa32efbf211865fe32db0fbb59a7fcdab5ebee118946d",
+    "product": "FM-1_8730100"
+   }
   },
   {
    "id": "m-vave/fm-1/glitch",
@@ -25520,7 +25736,15 @@
     "alt": "GLITCH on the FM-1 (browser simulator): a microsound beat running"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/ttreu/fm1-glitch/releases/download/v0.3.0-beta/FM1-GLITCH.fwsc",
+    "file": "FM1-GLITCH.fwsc",
+    "version": "v0.3.0-beta",
+    "source": "release",
+    "size": 471604,
+    "sha256": "173f7792a6f737a5c46c0328a2347be613b9b8bd875a82d738c5437cf3457e06",
+    "product": "FM-1_8730200"
+   }
   },
   {
    "id": "m-vave/fm-1/arphony",
@@ -25553,7 +25777,15 @@
     "alt": "ARPHONY on the FM-1 (browser simulator): the display coloured by the chord, the knob boxes and the riff"
    },
    "screens": [],
-   "install": null
+   "install": {
+    "url": "https://github.com/ttreu/fm1-arphony/releases/download/v0.4.0-beta/FM1-ARPHONY.fwsc",
+    "file": "FM1-ARPHONY.fwsc",
+    "version": "v0.4.0-beta",
+    "source": "release",
+    "size": 483892,
+    "sha256": "7b7b8ff8e88efac0f8ee3e4e8a15f7dbbf3a84460b71d471f4d5566cc5074237",
+    "product": "FM-1_8730300"
+   }
   },
   {
    "id": "m-vave/fm-1/cyma-1",
@@ -26300,7 +26532,15 @@
     "https://raw.githubusercontent.com/78Hz/kist/main/docs/img/screen-tuning.png",
     "https://raw.githubusercontent.com/78Hz/kist/main/docs/img/screen.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/78Hz/kist/releases/download/v0.3/kist-0.3.fwsc",
+    "file": "kist-0.3.fwsc",
+    "version": "v0.3",
+    "source": "release",
+    "size": 614938,
+    "sha256": "6aa095ba393e6c8dfff5926d4d9b2ac9f72de3a6d484af64f128334716e338ec",
+    "product": "FM-1_57000300"
+   }
   },
   {
    "id": "m-vave/fm-1/satie-1",
@@ -26336,7 +26576,15 @@
    "screens": [
     "https://raw.githubusercontent.com/OCKM-STUDIO/SATIE-1/main/satie/art/startup.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/OCKM-STUDIO/SATIE-1/releases/download/v0.1.3-beta/satie-1-0.1.3-beta.fwsc",
+    "file": "satie-1-0.1.3-beta.fwsc",
+    "version": "v0.1.3-beta",
+    "source": "release",
+    "size": 610732,
+    "sha256": "1714f65080b5f3adef44afa84b3287b2a06f2e3299d8f709b0d5fff0f6cc1d46",
+    "product": "FM-1_9980100"
+   }
   },
   {
    "id": "m-vave/fm-1/adrift",
@@ -27531,7 +27779,15 @@
     "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-midi.png",
     "https://raw.githubusercontent.com/nasonliu/retrodash/main/docs/screens/fw-results.png"
    ],
-   "install": null
+   "install": {
+    "url": "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc",
+    "file": "retrodash-0.2.0-beta.fwsc",
+    "version": "v0.2.0-beta",
+    "source": "release",
+    "size": 612230,
+    "sha256": "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
+    "product": "FM-1_91720102"
+   }
   },
   {
    "id": "m-vave/fm-1/fm-1-midi-mania",
