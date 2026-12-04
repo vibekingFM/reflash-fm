@@ -151,3 +151,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Handbuch des Makers, mit Link zum Original. Erste Firmwares: Polly und LOOM-8. Auf der
   Firmware- und der Spielseite: Zeichnung mit Nummern, Zeigen auf eine Zeile markiert das Element.
   Weitere Geräte und Firmwares folgen nach und nach.
+- 2026-12-04: **[entschieden]** Bilder in dieser Reihenfolge: eigene Screenshots des Makers (README,
+  Repo, Projektseite, Video), dann unsere Emulator-Aufnahmen, und wenn es gar nichts gibt, das Logo
+  oder der Schriftzug der Firmware aus dem GitHub-Repo (ganz gezeigt, auf hellem oder dunklem Grund
+  je nach Logo). Erst danach das Titelbild. Emulator-Aufnahmen neuer Firmwares entstehen erst, wenn
+  sie live sind; das Aufnahme-Skript speichert nie ein Bild, wenn die Firmware-Datei nicht geladen hat.

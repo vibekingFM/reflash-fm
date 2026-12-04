@@ -56,7 +56,8 @@ export type Firmware = {
   paid: boolean;
   homepage?: string | null;
   github: GitHubFacts | null;
-  image?: { src: string; alt: string; display?: boolean } | null;
+  /** logo: the project's logo instead of a screenshot, and the background it needs. */
+  image?: { src: string; alt: string; display?: boolean; logo?: "light" | "dark" } | null;
   /** Raw captures of the device screen found in the repo (only for devices with a known display). */
   screens?: string[];
   /** Installable straight from the browser over USB MIDI. */
@@ -231,6 +232,7 @@ export type FirmwareCard = Pick<
   form?: Form;
   image: string | null;
   display: boolean;
+  logo: "light" | "dark" | null;
   installable: boolean;
   install: Package | null;
   links?: FirmwareLinks;
@@ -292,6 +294,7 @@ export function toCard(f: Firmware): FirmwareCard {
     form: d?.device.form,
     image: f.image?.src ?? null,
     display: Boolean(f.image?.display),
+    logo: f.image?.logo ?? null,
     installable: Boolean(f.install),
     install: f.install ?? null,
     url: f.url,

@@ -235,6 +235,64 @@ async function fetchOgImage(homepage) {
   return { src, alt: "" };
 }
 
+// ---------- last resort: the project's own logo or wordmark ----------
+
+const LOGO_NAME = /(^|[/_\-.])(logo|wordmark|logotype|title|banner|brand|icon)([/_\-.\d]|$)/i;
+const LOGO_PATH = /\.(png|svg|webp|jpe?g)$/i;
+const looksLikeLogo = (url) => LOGO_NAME.test(decodeURIComponent(url.split("?")[0].split("/").pop() ?? ""));
+
+/** A logo in the repo, preferring a named logo or wordmark over a banner and a small icon. */
+async function findRepoLogo(ref) {
+  const listing = await listRepoFiles(ref);
+  if (!listing) return null;
+  const dir = ref.dir ? `/${ref.dir}/` : "/";
+  const rank = (n) => (/logo|wordmark|logotype/i.test(n) ? 0 : /title|banner|brand/i.test(n) ? 1 : 2);
+  const candidates = listing.files
+    .filter((f) => LOGO_PATH.test(f.name) && f.name.startsWith(dir) && f.size > 600 && f.size < 2_000_000)
+    .filter((f) => !BAD_PATH.test(f.name) && !/favicon|badge|apple-touch|android-chrome|font|(^|\/)(packages|libs?|deps|external|third[-_]?party)\//i.test(f.name) && LOGO_NAME.test(f.name.split("/").pop()))
+    .sort((a, b) => rank(a.name) - rank(b.name) || a.name.split("/").length - b.name.split("/").length || b.size - a.size)
+    .slice(0, 6);
+  for (const c of candidates) {
+    const src = rawUrl(ref, listing.branch, c.name.slice(1));
+    if (/\.svg$/i.test(c.name)) return { src, alt: "" };
+    const size = await fetchSize(src).catch(() => null);
+    if (size && size[0] >= 64 && size[1] >= 32) return { src, alt: "" };
+  }
+  return null;
+}
+
+/**
+ * Which background a logo needs. Transparent logos are mostly dark ink (needs a light card) or
+ * white (needs a dark one); a logo with its own background keeps the dark card.
+ */
+async function logoBackground(src) {
+  try {
+    const { default: sharp } = await import("sharp");
+    const res = await fetch(src, { headers: UA, signal: AbortSignal.timeout(15000) });
+    if (!res.ok) return "dark";
+    const { data, info } = await sharp(Buffer.from(await res.arrayBuffer()), { density: 72 })
+      .resize(96, 96, { fit: "inside" })
+      .ensureAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    let ink = 0;
+    let lum = 0;
+    let clear = 0;
+    for (let i = 0; i < data.length; i += info.channels) {
+      if (data[i + 3] < 128) {
+        clear++;
+        continue;
+      }
+      ink++;
+      lum += (0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2]) / 255;
+    }
+    if (!ink || clear < (ink + clear) * 0.1) return "dark";
+    return lum / ink < 0.5 ? "light" : "dark";
+  } catch {
+    return "light";
+  }
+}
+
 function youtubeThumb(video) {
   const id = video?.match(/(?:youtu\.be\/|[?&]v=|\/(?:embed|shorts)\/)([\w-]{11})/)?.[1];
   return id ? { src: `https://img.youtube.com/vi/${id}/hqdefault.jpg`, alt: "" } : null;
@@ -247,6 +305,7 @@ export async function findImages(entries, cacheFile) {
   cache.firmware ??= {};
   cache.display ??= {};
   cache.extra ??= {};
+  cache.logo ??= {};
   const now = Date.now();
   const fresh = (c) => c && now - Date.parse(c.fetchedAt) < MAX_AGE_MS;
 
@@ -254,6 +313,7 @@ export async function findImages(entries, cacheFile) {
   let readmeHits = 0;
   let displayHits = 0;
   let extraHits = 0;
+  let logoHits = 0;
   await pool(repoEntries, 8, async ({ e, ref }) => {
     const key = `${ref.owner}/${ref.repo}/${ref.branch}/${ref.dir}`.toLowerCase();
     if (!fresh(cache.firmware[key])) {
@@ -280,6 +340,25 @@ export async function findImages(entries, cacheFile) {
       if (e.image) extraHits++;
     }
 
+    // No published picture: the project's logo or wordmark, shown whole on a fitting background.
+    if (!e.image || looksLikeLogo(e.image.src)) {
+      if (!fresh(cache.logo[key])) {
+        let image = e.image ? { ...e.image } : null;
+        try {
+          image ??= await findRepoLogo(ref);
+          if (image) image.logo = await logoBackground(image.src);
+        } catch {
+          /* keep the title card */
+        }
+        cache.logo[key] = { fetchedAt: new Date().toISOString(), image };
+      }
+      const logo = cache.logo[key]?.image ?? null;
+      if (logo && (!e.image || e.image.src === logo.src)) {
+        if (!e.image) logoHits++;
+        e.image = logo;
+      }
+    }
+
     const display = DISPLAYS[`${e.brand}/${e.device}`];
     if (display) {
       if (!fresh(cache.display[key])) {
@@ -302,5 +381,5 @@ export async function findImages(entries, cacheFile) {
 
   await mkdir(path.dirname(cacheFile), { recursive: true });
   await writeFile(cacheFile, JSON.stringify(cache, null, 1));
-  console.log(`Images: ${readmeHits}/${repoEntries.length} with a picture, ${displayHits} of them real display captures, ${extraHits} from repo photos, websites or videos`);
+  console.log(`Images: ${readmeHits}/${repoEntries.length} with a picture, ${displayHits} of them real display captures, ${extraHits} from repo photos, websites or videos, ${logoHits} logos`);
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:54:02.861Z",
+ "generatedAt": "2026-12-04T17:45:56.078Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -1297,7 +1297,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/possan/ableton-move-hacks/HEAD/banner.jpg",
-    "alt": "Hello World"
+    "alt": "Hello World",
+    "logo": "dark"
    }
   },
   {
@@ -1326,7 +1327,11 @@
    "links": {
     "manual": "https://github.com/federico-pepe/push-tethered-app/blob/HEAD/MANUAL.md"
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/federico-pepe/push-tethered-app/main/cmd/pushapp-ui/build/appicon.icon/Assets/icon.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-bcaseq",
@@ -2427,7 +2432,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/cyriux/mpcmaid/master/MpcMaid/packaging/icon128.png",
-    "alt": ""
+    "alt": "",
+    "logo": "dark"
    }
   },
   {
@@ -2533,7 +2539,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/maseology/pyMPC2000xl/HEAD/icon/icon1_col.png",
-    "alt": ""
+    "alt": "",
+    "logo": "light"
    }
   },
   {
@@ -3058,7 +3065,11 @@
     "archived": true,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/francoisgeorgy/microfreak-reverse/master/public/logo512.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "behringer/various-behringer-devices/neutron-alternate-firmware",
@@ -4539,7 +4550,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/main/docs/img/mod-logo-concept.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "elektron/digitone-ii/dn2-cfw",
@@ -5292,7 +5307,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/KaiDrange/OctaChainer/master/resources/octachainer-logo.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "elektron/octatrack/octemu",
@@ -5778,7 +5797,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/aleph-void/Korg-SQ-64-Emulator/main/web/assets/icon-512.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "korg/volca/hj-firmware",
@@ -8563,7 +8586,11 @@
      "date": "2015-04-26T02:22:42Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/timchurches/Mutated-Mutables/master/yarns/scale_editor/static/logo.jpg",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/lylepmills-alt-firmwares",
@@ -8616,7 +8643,11 @@
      "date": "2024-04-17T03:01:50Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/qiemem/eurorack/master/yarns/scale_editor/static/logo.jpg",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "novation/circuit/circuit-extended",
@@ -9444,7 +9475,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/natebosch/aira_pattern_editor/main/web/icons/Icon-maskable-512.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "roland/aira-modular/system-oscillator",
@@ -9841,7 +9876,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/iare-digital/open404/HEAD/assets/logo.jpg",
-    "alt": "open404 logo"
+    "alt": "open404 logo",
+    "logo": "dark"
    }
   },
   {
@@ -9926,7 +9962,11 @@
      "date": "2026-10-22T03:56:35Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/nickpetty/dm-404/main/frontend/Resources/icon.png",
+    "alt": "",
+    "logo": "light"
+   }
   },
   {
    "id": "roland/tr-8s/tr-8s-sysex",
@@ -10063,7 +10103,11 @@
    "links": {
     "manual": "https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide"
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/SynthstromAudible/DelugeFirmware/HEAD/website/src/assets/deluge_community_firmware_logo_inverted.png",
+    "alt": "",
+    "logo": "light"
+   }
   },
   {
    "id": "synthstrom/various-synthstrom-devices/deluge-community",
@@ -10141,7 +10185,11 @@
      "date": "2022-11-08T23:33:17Z"
     }
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/jamiefaye/downrush/master/DR/codemirror-5.30.0/doc/logo.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "synthstrom/various-synthstrom-devices/delugemu",
@@ -10455,7 +10503,11 @@
    "links": {
     "manual": "https://github.com/LaP0573/open-field/blob/HEAD/docs/guide.md"
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/LaP0573/open-field/main/docs/readme/banner-dark.svg",
+    "alt": "",
+    "logo": "light"
+   }
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1repacker",
@@ -11148,7 +11200,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Worldwave/Wakes/HEAD/docs/images/wakes-logo.png",
-    "alt": "Wakes: a love letter to Mutable Instruments, by Worldwave"
+    "alt": "Wakes: a love letter to Mutable Instruments, by Worldwave",
+    "logo": "light"
    }
   },
   {
@@ -11483,7 +11536,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-midistomp/HEAD/docs/img/banner.jpg",
-    "alt": "MIDISTOMP MOD v2.0 on the screen of a Zoom MultiStomp"
+    "alt": "MIDISTOMP MOD v2.0 on the screen of a Zoom MultiStomp",
+    "logo": "dark"
    }
   },
   {
@@ -11514,7 +11568,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/matujuice/zoom-ms-zdl-effects-pack/HEAD/docs/images/banner.jpg",
-    "alt": "MATUJUICE EFFECT PACK v2.0 on the screen of a Zoom MultiStomp"
+    "alt": "MATUJUICE EFFECT PACK v2.0 on the screen of a Zoom MultiStomp",
+    "logo": "dark"
    }
   },
   {
@@ -11540,7 +11595,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/j3threejay/blackbox-mod/main/host/splash/logo.svg",
+    "alt": "",
+    "logo": "light"
+   }
   },
   {
    "id": "1010music/various-1010music-devices/pocketrave-blackbox-mod",
@@ -13182,7 +13241,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/SikkenWorks/ETCH/main/banner.png",
-    "alt": ""
+    "alt": "",
+    "logo": "light"
    },
    "screens": [],
    "install": {
@@ -15310,7 +15370,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/delirioux/tuna/HEAD/docs/tuna-logo.png",
-    "alt": "Tuna"
+    "alt": "Tuna",
+    "logo": "dark"
    },
    "screens": [],
    "install": {
@@ -16966,7 +17027,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/justynroberts/fm1-finton/main/assets/logo.png",
+    "alt": "",
+    "logo": "light"
+   },
    "screens": [],
    "install": {
     "url": "https://raw.githubusercontent.com/justynroberts/fm1-finton/main/web/firmware/finton.fwsc",
@@ -17451,7 +17516,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/MarcoCasanova00/amaru-os/HEAD/firmware/web/emu/logos/logo-splash.png",
-    "alt": "AMARU OS splash — monochromatic Bunker HOME identity with canary-yellow Mesoamerican accents"
+    "alt": "AMARU OS splash — monochromatic Bunker HOME identity with canary-yellow Mesoamerican accents",
+    "logo": "light"
    },
    "screens": [],
    "install": null
@@ -18250,7 +18316,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/OllieNicklinUK/switchblade/main/assets/switchblade_logo.jpg",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": [],
    "install": null
   },
@@ -18850,7 +18920,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/rosen-wav/more-chords-M-VAVE-FM-1-Custom-Firmware/HEAD/site/logo.png",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": [],
    "install": null
   },
@@ -19446,7 +19520,11 @@
      "date": "2026-10-25T04:13:48Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/thecemeterygates/masif-fm1/main/assets/logo/sloop-logo.png",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": [],
    "install": {
     "url": "https://github.com/thecemeterygates/masif-fm1/releases/download/v0.1/masif-0.1.fwsc",
@@ -21798,7 +21876,8 @@
    },
    "image": {
     "src": "https://doc.zh-jieli.com/static/image/logo.png",
-    "alt": "JL_TECH_CHIP_DELITE_DA_WORLD"
+    "alt": "JL_TECH_CHIP_DELITE_DA_WORLD",
+    "logo": "light"
    },
    "screens": []
   },
@@ -22659,7 +22738,11 @@
      "date": "2026-11-26T04:09:21Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/HyruleanHero1988/FM-1-Swap/main/docs/images/logo.png",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": []
   },
   {
@@ -23537,7 +23620,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/Prado-Design/fm1-pocket/main/icon-512.png",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": []
   },
   {
@@ -23944,7 +24031,11 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/gybe808-dotcom/FeluccaWavetableOdeathMod/main/felucca-odeath-logo.svg",
+    "alt": "",
+    "logo": "dark"
+   },
    "screens": [],
    "install": {
     "url": "https://raw.githubusercontent.com/gybe808-dotcom/FeluccaWavetableOdeathMod/main/firmware/felucca.fwsc",
@@ -28153,7 +28244,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/alisomay/rytm-rs/main/assets/logo.png",
-    "alt": ""
+    "alt": "",
+    "logo": "light"
    }
   },
   {
@@ -28348,7 +28440,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/irpina/digiscreen/main/icon-512.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "elektron/digitakt/digimod",
@@ -28517,7 +28613,11 @@
    "links": {
     "manual": "https://github.com/michaeltietjen/digiglide/blob/HEAD/MANUAL.md"
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/michaeltietjen/digiglide/main/assets/logo/digiglide-wordmark-on-dark.svg",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "elektron/digitone/fracture-os",
@@ -28625,7 +28725,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/HEAD/docs/banner.jpg",
-    "alt": "Machinedrum USR by Drelva"
+    "alt": "Machinedrum USR by Drelva",
+    "logo": "dark"
    }
   },
   {
@@ -29137,7 +29238,11 @@
    "links": {
     "manual": "https://github.com/labestiaroot/vbassreworkd/blob/HEAD/USAGE.md"
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/labestiaroot/vbassreworkd/main/assets/banner.svg",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "m-vave/pocket-amp/pocket-onyx",
@@ -29322,7 +29427,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/llcoolkm/arrhythmia/HEAD/docs/img/arrhythmia-logo.png",
-    "alt": "ARRHYTHMIA logo"
+    "alt": "ARRHYTHMIA logo",
+    "logo": "dark"
    }
   },
   {
@@ -29373,7 +29479,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/nzimas/steamroller/main/website/assets/apps/vascular/icon.png",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "novation/circuit/launchpad-pro-circuit",
@@ -29456,7 +29566,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/envyuu/play-envyu/HEAD/docs/img/banner.png",
-    "alt": "More play in your Play: open the interactive guide and browser patcher"
+    "alt": "More play in your Play: open the interactive guide and browser patcher",
+    "logo": "dark"
    }
   },
   {
@@ -29892,7 +30003,11 @@
     "archived": false,
     "release": null
    },
-   "image": null
+   "image": {
+    "src": "https://raw.githubusercontent.com/bagofwaffles/ferret/main/assets/logo.svg",
+    "alt": "",
+    "logo": "dark"
+   }
   },
   {
    "id": "teenage-engineering/op-xy/opxy-performance-recorder",
@@ -30025,7 +30140,8 @@
    },
    "image": {
     "src": "https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/title.jpg",
-    "alt": "PO-MA"
+    "alt": "PO-MA",
+    "logo": "dark"
    }
   },
   {

@@ -18,6 +18,7 @@ import {
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
+import { imageClass } from "@/lib/imageClass";
 import { layoutFor } from "@/lib/layouts";
 import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
@@ -139,7 +140,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
       <div className="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] lg:gap-12">
         <div className="mx-auto w-full max-w-[480px]">
           {images.length ? (
-            <Gallery name={f.name} images={images} pixel={pixel} />
+            <Gallery name={f.name} images={images} pixel={pixel} logo={screens.length ? null : (f.image?.logo ?? null)} />
           ) : (
             <div className="overflow-hidden rounded-2xl border border-line [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
               <Thumb name={f.name} category={f.category} owner={g?.owner} form={device.form} height={480} />
@@ -148,7 +149,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
           <p className="mt-3 text-sm text-fg-3">
             {images.length ? (
               <>
-                {pixel ? "Screen captures" : "Image"} from{" "}
+                {pixel ? "Screen captures" : !screens.length && f.image?.logo ? "Logo" : "Image"} from{" "}
                 <a href={f.url} rel="noopener" className="text-fg-2">
                   the project&apos;s repository
                 </a>
@@ -304,7 +305,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                   <span className="block aspect-[4/3] w-full overflow-hidden bg-[#0b0b0a] [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
                     {r.image?.src ? (
                       // eslint-disable-next-line @next/next/no-img-element -- hotlinked from the project's repo
-                      <img src={r.image.src} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-full w-full ${r.image.display ? "object-contain [image-rendering:pixelated]" : "object-cover"}`} />
+                      <img src={r.image.src} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-full w-full ${imageClass(r.image)}`} />
                     ) : (
                       <Thumb name={r.name} category={r.category} owner={r.github?.owner} form={device.form} height="100%" />
                     )}

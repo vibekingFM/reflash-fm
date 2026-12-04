@@ -17,6 +17,7 @@ export function Thumb({
   display = false,
   owner,
   form,
+  logo,
 }: {
   name: string;
   category: string;
@@ -28,11 +29,13 @@ export function Thumb({
   display?: boolean;
   owner?: string | null;
   form?: Form;
+  /** The project's logo instead of a screenshot: shown whole on the background it needs. */
+  logo?: "light" | "dark" | null;
 }) {
   return (
     <span className={`thumb ${src ? (display ? "thumb-display" : "") : "thumb-illustration"}`} style={{ height }}>
       {src ? (
-        <img src={src} alt={alt || `Screenshot of ${name}`} loading="lazy" decoding="async" referrerPolicy="no-referrer" style={{ objectFit: display ? "contain" : fit }} />
+        <img src={src} alt={alt || `${logo ? "Logo" : "Screenshot"} of ${name}`} loading="lazy" decoding="async" referrerPolicy="no-referrer" style={{ objectFit: display || logo ? "contain" : fit, ...(logo ? { padding: "14%", background: logo === "light" ? "#f2f1ee" : undefined } : {}) }} />
       ) : (
         <Cover name={name} category={category} owner={owner} form={form} />
       )}

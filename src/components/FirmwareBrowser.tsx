@@ -2,6 +2,7 @@
 
 import { DownloadSimple, Star } from "@phosphor-icons/react";
 import Link from "next/link";
+import { imageClass } from "@/lib/imageClass";
 import { useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
@@ -112,11 +113,11 @@ export function FirmwareBrowser({
                     // eslint-disable-next-line @next/next/no-img-element -- hotlinked from the project's repository
                     <img
                       src={c.image}
-                      alt={`Screenshot of ${c.name}`}
+                      alt={`${c.logo ? "Logo" : "Screenshot"} of ${c.name}`}
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
-                      className={`h-full w-full ${c.display ? "object-contain [image-rendering:pixelated]" : "object-cover"}`}
+                      className={`h-full w-full ${imageClass(c)}`}
                     />
                   ) : (
                     <span className="flex h-full w-full items-center [&_.thumb]:mb-0 [&_.thumb]:rounded-none">

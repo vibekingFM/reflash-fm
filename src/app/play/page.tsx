@@ -41,7 +41,7 @@ export default function PlayIndex() {
               {list.map((f) => (
                 <li key={f.id}>
                   <Link href={playerHref(f)!} className="fw-card">
-                    <Thumb name={f.name} category={f.category} src={f.image?.src} display={f.image?.display} owner={f.github?.owner} height={118} />
+                    <Thumb name={f.name} category={f.category} src={f.image?.src} display={f.image?.display} logo={f.image?.logo} owner={f.github?.owner} height={118} />
                     <span className="fw-name">{f.name}</span>
                     <span className="fw-meta">{f.category}</span>
                     <span className="fw-desc">{f.description}</span>

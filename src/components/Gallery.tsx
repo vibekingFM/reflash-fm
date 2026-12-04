@@ -5,11 +5,11 @@ import { ArrowsOut, CaretLeft, CaretRight, X } from "@phosphor-icons/react";
 import { Dialog, DialogBackdrop, DialogClose, DialogContent, DialogTitle, DialogTrigger } from "@ui-sdk/react/dialog";
 import { useState } from "react";
 
-export function Gallery({ name, images, pixel }: { name: string; images: string[]; pixel: boolean }) {
+export function Gallery({ name, images, pixel, logo = null }: { name: string; images: string[]; pixel: boolean; logo?: "light" | "dark" | null }) {
   const [index, setIndex] = useState(0);
   const count = images.length;
   const step = (d: number) => setIndex((i) => (i + d + count) % count);
-  const imgClass = `h-full w-full object-contain ${pixel ? "[image-rendering:pixelated]" : ""}`;
+  const imgClass = `h-full w-full object-contain ${pixel ? "[image-rendering:pixelated]" : ""} ${logo ? `p-[14%] ${logo === "light" ? "bg-[#f2f1ee]" : ""}` : ""}`;
 
   return (
     <div className="flex flex-col gap-3">

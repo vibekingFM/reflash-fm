@@ -75,7 +75,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
         <EmulatorFrame base={base} packagePath={`/api/package/${f.id}`} name={f.name} />
 
         <aside className="player-side" aria-label={`About ${f.name}`}>
-          <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} height={150} fit="contain" />
+          <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
           <p className="small muted" style={{ margin: "10px 0 2px" }}>
             {title} · {f.category}
           </p>
