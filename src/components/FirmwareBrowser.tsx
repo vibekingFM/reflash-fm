@@ -103,7 +103,7 @@ export function FirmwareBrowser({
       {shown.length === 0 ? (
         <p className="muted">No firmware matches. Try another filter.</p>
       ) : (
-        <ul className="mt-4 grid list-none grid-cols-1 gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+        <ul className="mt-4 grid list-none grid-cols-2 gap-4 p-0 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5">
           {shown.map((c) => (
             <li key={c.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-colors focus-within:border-accent hover:border-accent">
               <Link href={`/${c.id}`} className="flex flex-1 flex-col text-fg no-underline">
@@ -124,9 +124,9 @@ export function FirmwareBrowser({
                     </span>
                   )}
                 </span>
-                <span className="flex flex-1 flex-col gap-1.5 p-5 pb-3">
+                <span className="flex flex-1 flex-col gap-1 p-4 pb-2">
                   <span className="flex items-baseline justify-between gap-3">
-                    <span className="text-lg font-semibold leading-tight">{c.name}</span>
+                    <span className="text-base font-semibold leading-tight">{c.name}</span>
                     {c.stars != null && (
                       <span className="flex shrink-0 items-center gap-1 text-sm text-fg-3" title="GitHub stars">
                         <Star size={14} aria-hidden="true" />
@@ -138,7 +138,7 @@ export function FirmwareBrowser({
                     {c.category}
                     {showDevice && c.deviceLabel ? `, ${c.deviceLabel}` : ""}
                   </span>
-                  <span className="line-clamp-3 text-fg-2">{c.description}</span>
+                  <span className="line-clamp-3 text-sm text-fg-2">{c.description}</span>
                   <span className="mt-auto flex flex-wrap gap-1.5 pt-2 text-xs">
                     {c.installable && !installDevice && <span className="badge badge-accent">Installs in browser</span>}
                     {STATUS_CLASS[c.status] && <span className={`badge ${STATUS_CLASS[c.status]}`}>{c.status}</span>}
@@ -147,7 +147,7 @@ export function FirmwareBrowser({
                   </span>
                 </span>
               </Link>
-              <div className="flex min-h-14 items-center gap-2 px-4 pb-4">
+              <div className="flex min-h-12 items-center gap-2 px-3 pb-3">
                 <FirmwareLinks
                   name={c.name}
                   set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
@@ -156,7 +156,7 @@ export function FirmwareBrowser({
                 {installDevice && c.install && (
                   <button
                     type="button"
-                    className="ml-auto inline-flex h-10 items-center gap-1.5 rounded-lg border-accent bg-accent px-4 text-sm font-semibold text-white hover:brightness-110 active:scale-[0.98]"
+                    className="ml-auto inline-flex h-9 items-center gap-1.5 rounded-lg border-accent bg-accent px-4 text-sm font-semibold text-white hover:brightness-110 active:scale-[0.98]"
                     onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
                     aria-label={`Install ${c.name} on your ${installDevice.label}`}
                   >
