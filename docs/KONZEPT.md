@@ -89,6 +89,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[vorgeschlagen]** Vorerst Vercel. Wechsel zu Cloudflare, sobald es kommerziell wird oder viel
   Traffic kommt (Vercel Hobby ist nur nicht-kommerziell erlaubt).
 
+## Stand der Umsetzung
+
+- 2026-12-04: Konzept vom Inhaber freigegeben („loslegen“).
+- 2026-12-04: Branch `redesign-detail`: Firmware-Detailseite neu (volle Breite, große Galerie mit
+  Vollbild, Maker-Box mit „Make your own version“ = GitHub-Fork), Tailwind v4, Geist-Schrift,
+  Phosphor-Icons, UI SDK (Dialog). Wartet auf das Urteil des Inhabers, noch nicht auf `main`.
+  Technik: Die alten Styles liegen in `@layer legacy` unter Tailwind, damit neue Seiten sie
+  überschreiben können; Tailwind ohne Preflight, damit alte Seiten unverändert bleiben.
+
 ## Arbeitsweise
 - **[entschieden]** Nach jedem Schritt committen und zu GitHub pushen; Gedächtnis liegt im Repo
   (`CLAUDE.md`, diese Datei), damit jeder Rechner denselben Stand hat.

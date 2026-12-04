@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, source } from "@/lib/catalog";
@@ -14,9 +15,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const geistSans = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" });
+const geistMono = Geist_Mono({ subsets: ["latin"], display: "swap", variable: "--font-geist-mono" });
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
         <header className="site-header">
           <div className="wrap header-row">
