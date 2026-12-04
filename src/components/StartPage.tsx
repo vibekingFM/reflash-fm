@@ -4,7 +4,7 @@
 import { ArrowRight, BookOpen, CheckCircle, DownloadSimple, GithubLogo, MagnifyingGlass, Play } from "@phosphor-icons/react";
 import Link from "next/link";
 import type { FirmwareCard } from "@/lib/catalog";
-import { FEATURE } from "@/lib/feature";
+import type { CuratedFeature } from "@/lib/curation";
 import { imageClass } from "@/lib/imageClass";
 import { useMyDevices } from "@/lib/myDevices";
 
@@ -87,7 +87,20 @@ function Picture({ c, className }: { c: FirmwareCard; className: string }) {
   );
 }
 
-export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard[]; devices: DeviceOption[]; generatedAt: string }) {
+/** A firmware the owner picked on /admin, with its article. */
+export type Pick = { feature: CuratedFeature; card: FirmwareCard };
+
+export function StartPage({
+  cards,
+  devices,
+  picks,
+  generatedAt,
+}: {
+  cards: FirmwareCard[];
+  devices: DeviceOption[];
+  picks: Pick[];
+  generatedAt: string;
+}) {
   const { devices: mine, ready } = useMyDevices();
 
   const now = Date.parse(generatedAt);
@@ -104,13 +117,14 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
   const group = deviceOf;
 
   const coverPool = [week, scope.filter(inMonth), scope].find((l) => l.some(hasPicture)) ?? scope;
-  // A cover story chosen by hand wins until its end date.
-  const pick = FEATURE && now <= Date.parse(FEATURE.until) + DAY ? FEATURE.id : null;
-  const featured = pick ? cards.find((c) => c.id === pick) : undefined;
-  const feature = featured ? FEATURE : null;
-  const cover = (feature && featured) || coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
-  const list = spread(picturesFirst(week.filter((c) => c !== cover)), 6, group);
+  // The owner's first pick is the cover story, the next three a row below; else the week decides.
+  const feature = picks[0]?.feature ?? null;
+  const more = picks.slice(1, 4);
+  const picked = new Set(picks.map((p) => p.card.id));
+  const cover = picks[0]?.card ?? coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
+  const list = spread(picturesFirst(week.filter((c) => c !== cover && !picked.has(c.id))), 6, group);
   const shown = new Set([cover, ...list].filter(Boolean).map((c) => c!.id));
+  for (const id of picked) shown.add(id);
 
   // Desks: the devices with the most updates this week.
   const fill = (pool: FirmwareCard[]) => {
@@ -214,7 +228,7 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
             {feature ? (
               <div className="mt-3 max-w-[62ch] text-lg leading-relaxed text-fg-2 [&>p+p]:mt-3">
                 <p className="m-0 text-xl leading-snug text-fg">{clean(cover.description)}</p>
-                {feature.article.map((t) => (
+                {feature.article.map((t: string) => (
                   <p key={t} className="m-0">
                     {t}
                   </p>
@@ -286,6 +300,32 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
           </ol>
         </section>
       </div>
+
+      {/* ------------------------------------------------------------ more picks */}
+      {more.length > 0 && (
+        <section aria-labelledby="picks-h" className="mt-14">
+          <h2 id="picks-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+            Also picked by synthcoders
+          </h2>
+          <div className={`mt-5 grid gap-8 sm:grid-cols-2 ${more.length === 3 ? "lg:grid-cols-3" : ""}`}>
+            {more.map(({ feature: f, card: c }) => (
+              <article key={c.id}>
+                <Link href={`/${c.id}`} className="group block text-fg no-underline">
+                  <Picture c={c} className={`aspect-[16/10] w-full rounded ${c.display || c.logo ? "" : "object-cover"}`} />
+                  <span className="mt-3 block font-mono text-xs font-semibold tracking-[0.08em] text-accent uppercase">
+                    {f.kicker || c.deviceLabel}
+                  </span>
+                  <span className="mt-1 block text-2xl leading-tight font-bold tracking-tight group-hover:text-accent">{c.name}</span>
+                </Link>
+                <p className="m-0 mt-2 line-clamp-5 text-[15px] leading-relaxed text-fg-2">{f.article[0] || clean(c.description)}</p>
+                <Link href={`/${c.id}`} className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-accent no-underline">
+                  Read more <ArrowRight size={14} aria-hidden="true" />
+                </Link>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* ------------------------------------------------------------ desks */}
       {desks.length > 0 && (

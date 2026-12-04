@@ -1,0 +1,419 @@
+"use client";
+
+/* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
+import {
+  ArrowDown,
+  ArrowSquareOut,
+  ArrowUp,
+  CheckCircle,
+  Eye,
+  EyeSlash,
+  FloppyDisk,
+  MagnifyingGlass,
+  SignOut,
+  Star,
+  WarningCircle,
+  X,
+} from "@phosphor-icons/react";
+import Link from "next/link";
+import { startTransition, useEffect, useState } from "react";
+import { load, login, logout, save, type LoadResult } from "@/app/admin/actions";
+import type { Curation } from "@/lib/curation";
+
+export type AdminEntry = {
+  id: string;
+  name: string;
+  device: string;
+  description: string;
+  image: string | null;
+  kind: "firmware" | "tool";
+  owner: string | null;
+};
+
+/** A feature while it is being edited: the article as one text, paragraphs split by a blank line. */
+type Draft = { id: string; kicker: string; until: string; text: string };
+type Hidden = Curation["hidden"][number];
+
+const today = () => new Date().toISOString().slice(0, 10);
+const inDays = (n: number) => new Date(Date.now() + n * 86_400_000).toISOString().slice(0, 10);
+const toDrafts = (c: Curation): Draft[] => c.features.map((f) => ({ id: f.id, kicker: f.kicker, until: f.until, text: f.article.join("\n\n") }));
+const toCuration = (drafts: Draft[], hidden: Hidden[]): Curation => ({
+  features: drafts.map((d) => ({
+    id: d.id,
+    kicker: d.kicker.trim(),
+    until: d.until,
+    article: d.text
+      .split(/\n\s*\n/)
+      .map((p) => p.replace(/\s+/g, " ").trim())
+      .filter(Boolean),
+  })),
+  hidden,
+});
+
+const input =
+  "w-full rounded-lg border border-line-strong bg-bg px-3 py-2 text-[15px] text-fg outline-none placeholder:text-fg-3 focus:border-accent";
+const small = "inline-flex h-9 items-center gap-1.5 rounded-lg border border-line-strong bg-transparent px-3 text-sm text-fg-2 hover:text-fg disabled:opacity-40";
+
+function Thumb({ e }: { e?: AdminEntry }) {
+  return e?.image ? (
+    <img src={e.image} alt="" loading="lazy" referrerPolicy="no-referrer" className="size-14 shrink-0 rounded bg-black object-cover" />
+  ) : (
+    <span className="flex size-14 shrink-0 items-center justify-center rounded bg-surface p-1 text-center font-mono text-[9px] leading-tight text-fg-3">
+      {e?.name ?? "?"}
+    </span>
+  );
+}
+
+export function AdminApp({ entries }: { entries: AdminEntry[] }) {
+  const byId = new Map(entries.map((e) => [e.id, e]));
+  const [status, setStatus] = useState<LoadResult | null>(null);
+  const [drafts, setDrafts] = useState<Draft[]>([]);
+  const [hidden, setHidden] = useState<Hidden[]>([]);
+  const [sha, setSha] = useState<string | null>(null);
+  const [saved, setSaved] = useState("");
+  const [log, setLog] = useState<string[]>([]);
+  const [query, setQuery] = useState("");
+  const [hiding, setHiding] = useState<{ id: string; reason: string } | null>(null);
+  const [password, setPassword] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ ok: boolean; text: string; link?: string } | null>(null);
+
+  function apply(r: LoadResult) {
+    setStatus(r);
+    if (r.state !== "ok") return;
+    setDrafts(toDrafts(r.curation));
+    setHidden(r.curation.hidden);
+    setSha(r.sha);
+    setSaved(JSON.stringify(r.curation));
+    setLog([]);
+  }
+
+  useEffect(() => {
+    startTransition(async () => apply(await load()));
+  }, []);
+
+  const current = toCuration(drafts, hidden);
+  const dirty = status?.state === "ok" && JSON.stringify(current) !== saved;
+  const note = (s: string) => setLog((l) => (l.includes(s) ? l : [...l, s]));
+  const featured = new Set(drafts.map((d) => d.id));
+  const hiddenSet = new Set(hidden.map((h) => h.id));
+  const name = (id: string) => byId.get(id)?.name ?? id;
+
+  // ---------------------------------------------------------------- actions
+  const feature = (e: AdminEntry) => {
+    setDrafts((d) => [...d, { id: e.id, kicker: e.device, until: inDays(14), text: e.description }]);
+    note(`Feature: ${e.name}`);
+    setMessage(null);
+  };
+  const unfeature = (id: string) => {
+    setDrafts((d) => d.filter((x) => x.id !== id));
+    note(`Feature entfernt: ${name(id)}`);
+  };
+  const move = (i: number, by: number) =>
+    setDrafts((d) => {
+      const n = [...d];
+      [n[i], n[i + by]] = [n[i + by], n[i]];
+      return n;
+    });
+  const edit = (id: string, patch: Partial<Draft>) => {
+    setDrafts((d) => d.map((x) => (x.id === id ? { ...x, ...patch } : x)));
+    note(`Text: ${name(id)}`);
+  };
+  const hide = () => {
+    if (!hiding) return;
+    setHidden((h) => [...h, { id: hiding.id, reason: hiding.reason.trim(), at: today() }]);
+    setDrafts((d) => d.filter((x) => x.id !== hiding.id));
+    note(`Ausgeblendet: ${name(hiding.id)}`);
+    setHiding(null);
+  };
+  const unhide = (id: string) => {
+    setHidden((h) => h.filter((x) => x.id !== id));
+    note(`Wieder sichtbar: ${name(id)}`);
+  };
+
+  async function onSave() {
+    setBusy(true);
+    setMessage(null);
+    const r = await save(current, sha, log.join(", "));
+    setBusy(false);
+    if (!r.ok) return setMessage({ ok: false, text: r.error });
+    setSha(r.sha);
+    setSaved(JSON.stringify(current));
+    setLog([]);
+    setMessage({ ok: true, text: `Gespeichert (${r.branch}). In etwa zwei Minuten ist es auf der Seite.`, link: r.commit });
+  }
+
+  async function onLogin(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    const ok = await login(password);
+    setBusy(false);
+    setPassword("");
+    if (!ok) return setMessage({ ok: false, text: "Falsches Passwort." });
+    setMessage(null);
+    apply(await load());
+  }
+
+  // ---------------------------------------------------------------- not logged in
+  if (!status) return <p className="mt-16 text-fg-3">Lädt…</p>;
+  if (status.state === "no-password")
+    return (
+      <section className="mx-auto mt-16 max-w-[56ch]">
+        <h1 className="m-0 text-3xl font-bold tracking-tight">Admin ist noch nicht eingerichtet</h1>
+        <p className="mt-3 text-fg-2">
+          Trag <code>ADMIN_PASSWORD</code> in Vercel ein (Settings, Environment Variables) und lass die Seite neu bauen.
+        </p>
+      </section>
+    );
+  if (status.state === "login")
+    return (
+      <form onSubmit={onLogin} className="mx-auto mt-16 flex max-w-sm flex-col gap-3">
+        <h1 className="m-0 text-3xl font-bold tracking-tight">Admin</h1>
+        <label className="text-sm text-fg-2" htmlFor="pw">
+          Passwort
+        </label>
+        <input id="pw" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className={input} autoFocus />
+        <button type="submit" disabled={busy || !password} className="h-11 rounded-[10px] border-0 bg-accent font-semibold text-on-accent disabled:opacity-50">
+          {busy ? "Prüfe…" : "Anmelden"}
+        </button>
+        {message && <p className="m-0 text-sm text-[#ff8a7a]">{message.text}</p>}
+      </form>
+    );
+
+  // ---------------------------------------------------------------- editor
+  const q = query.trim().toLowerCase();
+  const results = q
+    ? entries.filter((e) => `${e.name} ${e.device} ${e.owner ?? ""} ${e.id}`.toLowerCase().includes(q)).slice(0, 40)
+    : [];
+
+  return (
+    <div className="pb-28">
+      <header className="mt-10 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="m-0 text-4xl font-black tracking-[-0.04em]">Redaktion</h1>
+          <p className="m-0 mt-2 max-w-[70ch] text-fg-2">
+            Firmwares für die Startseite auswählen und schlechte Einträge ausblenden. Erst „Speichern“ ändert etwas, die Seite
+            zeigt es dann nach etwa zwei Minuten.
+          </p>
+        </div>
+        <button type="button" onClick={() => startTransition(async () => { await logout(); apply(await load()); })} className={small}>
+          <SignOut size={16} aria-hidden="true" />
+          Abmelden
+        </button>
+      </header>
+
+      {!status.canSave && (
+        <p className="mt-6 flex items-center gap-2 rounded-lg border border-[#ff8a7a]/40 px-4 py-3 text-sm text-[#ffb3a8]">
+          <WarningCircle size={18} aria-hidden="true" />
+          Speichern ist noch nicht eingerichtet: <code>ADMIN_GITHUB_TOKEN</code> fehlt in Vercel. Ausprobieren geht, Speichern nicht.
+        </p>
+      )}
+
+      {/* -------------------------------------------------------------- features */}
+      <section aria-labelledby="f-h" className="mt-10">
+        <h2 id="f-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+          Auf der Startseite · {drafts.length}
+        </h2>
+        <p className="m-0 mt-2 text-sm text-fg-3">Nummer 1 ist die große Titelgeschichte, 2 bis 4 stehen als Reihe darunter. Absätze: eine Leerzeile dazwischen. Die Texte erscheinen auf der englischen Seite, also am besten auf Englisch.</p>
+        {drafts.length === 0 && <p className="mt-4 text-fg-2">Keine Features. Die Startseite wählt die Titelgeschichte dann selbst aus den Updates der Woche. Unten suchen und hinzufügen.</p>}
+        <ol className="m-0 list-none p-0">
+          {drafts.map((d, i) => {
+            const e = byId.get(d.id);
+            const over = d.until && d.until < today();
+            return (
+              <li key={d.id} className="grid gap-4 border-b border-line py-5 md:grid-cols-[40px_minmax(0,1fr)]">
+                <span className="text-[28px] font-extrabold text-accent">{i + 1}</span>
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <Thumb e={e} />
+                    <div className="min-w-0 flex-1">
+                      <Link href={`/${d.id}`} target="_blank" className="text-lg font-bold text-fg no-underline hover:text-accent">
+                        {e?.name ?? d.id}
+                      </Link>
+                      <span className="block text-sm text-fg-3">
+                        {e?.device}
+                        {i === 0 ? " · Titelgeschichte" : i < 4 ? " · Reihe darunter" : " · wartet (nur 4 werden gezeigt)"}
+                        {over && " · abgelaufen, nicht sichtbar"}
+                      </span>
+                    </div>
+                    <span className="flex gap-1.5">
+                      <button type="button" aria-label="Nach oben" disabled={i === 0} onClick={() => move(i, -1)} className={small}>
+                        <ArrowUp size={16} />
+                      </button>
+                      <button type="button" aria-label="Nach unten" disabled={i === drafts.length - 1} onClick={() => move(i, 1)} className={small}>
+                        <ArrowDown size={16} />
+                      </button>
+                      <button type="button" onClick={() => unfeature(d.id)} className={small}>
+                        <X size={16} aria-hidden="true" />
+                        Entfernen
+                      </button>
+                    </span>
+                  </div>
+                  <div className="mt-3 grid gap-3 sm:grid-cols-[minmax(0,1fr)_180px]">
+                    <label className="text-sm text-fg-2">
+                      Kleine Zeile über dem Titel
+                      <input value={d.kicker} maxLength={80} onChange={(ev) => edit(d.id, { kicker: ev.target.value })} className={`${input} mt-1`} />
+                    </label>
+                    <label className="text-sm text-fg-2">
+                      Zeigen bis
+                      <input type="date" value={d.until} onChange={(ev) => edit(d.id, { until: ev.target.value })} className={`${input} mt-1 [color-scheme:dark]`} />
+                    </label>
+                  </div>
+                  <label className="mt-3 block text-sm text-fg-2">
+                    Artikel
+                    <textarea
+                      value={d.text}
+                      rows={i === 0 ? 14 : 5}
+                      onChange={(ev) => edit(d.id, { text: ev.target.value })}
+                      className={`${input} mt-1 resize-y font-[inherit] leading-relaxed`}
+                    />
+                  </label>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+
+      {/* -------------------------------------------------------------- search */}
+      <section aria-labelledby="s-h" className="mt-12">
+        <h2 id="s-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+          Eintrag suchen
+        </h2>
+        <label className="relative mt-4 block">
+          <MagnifyingGlass size={18} className="absolute top-1/2 left-3 -translate-y-1/2 text-fg-3" aria-hidden="true" />
+          <input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={`${entries.length} Einträge durchsuchen: Name, Gerät oder Maker`}
+            className={`${input} h-12 pl-10`}
+          />
+        </label>
+        <ul className="m-0 list-none p-0">
+          {results.map((e) => (
+            <li key={e.id} className="border-b border-line py-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <Thumb e={e} />
+                <div className="min-w-0 flex-1">
+                  <span className="font-semibold">{e.name}</span>{" "}
+                  {featured.has(e.id) && <span className="ml-1 rounded bg-accent-bg px-1.5 py-px font-mono text-[11px] text-accent-ink">FEATURE</span>}
+                  {hiddenSet.has(e.id) && <span className="ml-1 rounded bg-surface px-1.5 py-px font-mono text-[11px] text-fg-3">AUSGEBLENDET</span>}
+                  <span className="block truncate text-sm text-fg-3">
+                    {e.device}
+                    {e.owner && ` · ${e.owner}`}
+                    {e.kind === "tool" && " · tool"} · {e.description}
+                  </span>
+                </div>
+                <span className="flex gap-1.5">
+                  <Link href={`/${e.id}`} target="_blank" aria-label={`${e.name} öffnen`} className={`${small} no-underline`}>
+                    <ArrowSquareOut size={16} />
+                  </Link>
+                  {!hiddenSet.has(e.id) && !featured.has(e.id) && (
+                    <button type="button" onClick={() => feature(e)} className={`${small} border-accent text-accent`}>
+                      <Star size={16} aria-hidden="true" />
+                      Feature
+                    </button>
+                  )}
+                  {hiddenSet.has(e.id) ? (
+                    <button type="button" onClick={() => unhide(e.id)} className={small}>
+                      <Eye size={16} aria-hidden="true" />
+                      Wieder zeigen
+                    </button>
+                  ) : (
+                    <button type="button" onClick={() => setHiding({ id: e.id, reason: "" })} className={small}>
+                      <EyeSlash size={16} aria-hidden="true" />
+                      Ausblenden
+                    </button>
+                  )}
+                </span>
+              </div>
+              {hiding?.id === e.id && (
+                <form
+                  onSubmit={(ev) => {
+                    ev.preventDefault();
+                    hide();
+                  }}
+                  className="mt-3 flex flex-wrap gap-2 sm:pl-[68px]"
+                >
+                  <input
+                    autoFocus
+                    value={hiding.reason}
+                    maxLength={200}
+                    onChange={(ev) => setHiding({ id: e.id, reason: ev.target.value })}
+                    placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
+                    className={`${input} min-w-[240px] flex-1`}
+                  />
+                  <button type="submit" className={`${small} border-[#ff8a7a]/60 text-[#ffb3a8]`}>
+                    <EyeSlash size={16} aria-hidden="true" />
+                    Von der Seite nehmen
+                  </button>
+                  <button type="button" onClick={() => setHiding(null)} className={small}>
+                    Abbrechen
+                  </button>
+                </form>
+              )}
+            </li>
+          ))}
+        </ul>
+        {q && results.length === 0 && <p className="mt-4 text-fg-2">Nichts gefunden.</p>}
+      </section>
+
+      {/* -------------------------------------------------------------- hidden */}
+      <section aria-labelledby="h-h" className="mt-12">
+        <h2 id="h-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+          Ausgeblendet · {hidden.length}
+        </h2>
+        <p className="m-0 mt-2 text-sm text-fg-3">Ausgeblendete Einträge verschwinden von allen Seiten, und der tägliche Import holt sie nicht zurück. Gelöscht wird nichts.</p>
+        <ul className="m-0 list-none p-0">
+          {hidden.map((h) => (
+            <li key={h.id} className="flex flex-wrap items-center gap-3 border-b border-line py-3">
+              <Thumb e={byId.get(h.id)} />
+              <div className="min-w-0 flex-1">
+                <span className="font-semibold">{name(h.id)}</span>
+                <span className="block text-sm text-fg-3">
+                  {byId.get(h.id)?.device} · {h.at || "?"} · {h.reason || "kein Grund angegeben"}
+                </span>
+              </div>
+              <button type="button" onClick={() => unhide(h.id)} className={small}>
+                <Eye size={16} aria-hidden="true" />
+                Wieder zeigen
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* -------------------------------------------------------------- save bar */}
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line-strong bg-bg/95 backdrop-blur">
+        <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-4 px-6 py-3">
+          <span className="min-w-0 flex-1 text-sm">
+            {message ? (
+              <span className={`inline-flex items-center gap-2 ${message.ok ? "text-accent" : "text-[#ffb3a8]"}`}>
+                {message.ok ? <CheckCircle size={18} weight="fill" aria-hidden="true" /> : <WarningCircle size={18} aria-hidden="true" />}
+                {message.text}
+                {message.link && (
+                  <a href={message.link} target="_blank" rel="noopener" className="text-fg-2">
+                    Änderung ansehen
+                  </a>
+                )}
+              </span>
+            ) : dirty ? (
+              <span className="text-fg-2">Nicht gespeichert: {log.join(", ") || "Änderungen"}</span>
+            ) : (
+              <span className="text-fg-3">Alles gespeichert.</span>
+            )}
+          </span>
+          <button
+            type="button"
+            onClick={onSave}
+            disabled={!dirty || busy}
+            className="inline-flex h-11 items-center gap-2 rounded-[10px] border-0 bg-accent px-5 font-semibold text-on-accent disabled:opacity-40"
+          >
+            <FloppyDisk size={18} aria-hidden="true" />
+            {busy ? "Speichert…" : "Speichern und veröffentlichen"}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,121 @@
+// Server only: the /admin password check and saving src/data/curation.json through GitHub.
+import { createHmac, timingSafeEqual } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { cookies } from "next/headers";
+import { allFirmwares } from "@/lib/catalog";
+import type { Curation } from "@/lib/curation";
+
+/**
+ * Two secrets, set by the owner in Vercel (Settings, Environment Variables):
+ * ADMIN_PASSWORD for /admin, ADMIN_GITHUB_TOKEN (fine-grained, Contents read and write on this
+ * repository only) to save. Saving commits to the branch the deployment was built from, so a
+ * preview saves to its branch and production to main; Vercel then builds the site again.
+ */
+const COOKIE = "sc_admin";
+const FILE = "src/data/curation.json";
+const REPO = `${process.env.VERCEL_GIT_REPO_OWNER ?? "vibekingFM"}/${process.env.VERCEL_GIT_REPO_SLUG ?? "reflash-fm"}`;
+const BRANCH = process.env.VERCEL_GIT_COMMIT_REF ?? "main";
+
+function token(password: string) {
+  return createHmac("sha256", password).update("synthcoders-admin-v1").digest("hex");
+}
+
+function same(a: string, b: string) {
+  const x = Buffer.from(a);
+  const y = Buffer.from(b);
+  return x.length === y.length && timingSafeEqual(x, y);
+}
+
+export const passwordSet = () => Boolean(process.env.ADMIN_PASSWORD);
+export const savingSet = () => Boolean(process.env.ADMIN_GITHUB_TOKEN);
+
+export async function isAdmin() {
+  const password = process.env.ADMIN_PASSWORD;
+  if (!password) return false;
+  const value = (await cookies()).get(COOKIE)?.value;
+  return Boolean(value && same(value, token(password)));
+}
+
+/** Checks the password and sets the login cookie for 30 days. */
+export async function logIn(password: string) {
+  const real = process.env.ADMIN_PASSWORD;
+  if (!real || !same(token(password), token(real))) {
+    await new Promise((r) => setTimeout(r, 1200)); // slows down guessing
+    return false;
+  }
+  (await cookies()).set(COOKIE, token(real), { httpOnly: true, secure: true, sameSite: "strict", path: "/", maxAge: 60 * 60 * 24 * 30 });
+  return true;
+}
+
+export async function logOut() {
+  (await cookies()).delete(COOKIE);
+}
+
+const api = (url: string, init?: RequestInit) =>
+  fetch(`https://api.github.com/repos/${REPO}/${url}`, {
+    ...init,
+    cache: "no-store",
+    headers: {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${process.env.ADMIN_GITHUB_TOKEN}`,
+      "X-GitHub-Api-Version": "2022-11-28",
+      ...init?.headers,
+    },
+  });
+
+/** The latest saved picks: from GitHub when saving is set up (it may be newer than this build), else the local file. */
+export async function readCuration(): Promise<{ curation: Curation; sha: string | null }> {
+  if (savingSet()) {
+    const res = await api(`contents/${FILE}?ref=${encodeURIComponent(BRANCH)}`);
+    if (res.ok) {
+      const body = (await res.json()) as { content: string; sha: string };
+      return { curation: JSON.parse(Buffer.from(body.content, "base64").toString("utf8")), sha: body.sha };
+    }
+  }
+  const text = await readFile(path.join(process.cwd(), FILE), "utf8");
+  return { curation: JSON.parse(text), sha: null };
+}
+
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+
+/** Accepts only well-formed picks for entries that exist; anything else is dropped. */
+export function cleanCuration(input: unknown): Curation {
+  const known = new Set(allFirmwares.map((f) => f.id));
+  const raw = (input ?? {}) as Partial<Record<keyof Curation, unknown[]>>;
+  const seen = new Set<string>();
+  const once = (id: string) => known.has(id) && !seen.has(id) && Boolean(seen.add(id));
+  const features = (Array.isArray(raw.features) ? raw.features : [])
+    .map((f) => f as Record<string, unknown>)
+    .filter((f) => typeof f.id === "string" && once(f.id))
+    .slice(0, 12)
+    .map((f) => ({
+      id: f.id as string,
+      kicker: text(f.kicker, 80),
+      article: (Array.isArray(f.article) ? f.article : []).map((p) => text(p, 1500)).filter(Boolean).slice(0, 8),
+      until: typeof f.until === "string" && DATE.test(f.until) ? f.until : "",
+    }));
+  seen.clear();
+  const hidden = (Array.isArray(raw.hidden) ? raw.hidden : [])
+    .map((h) => h as Record<string, unknown>)
+    .filter((h) => typeof h.id === "string" && once(h.id))
+    .map((h) => ({ id: h.id as string, reason: text(h.reason, 200), at: typeof h.at === "string" && DATE.test(h.at) ? h.at : "" }));
+  return { features, hidden };
+}
+
+/** Commits the picks to GitHub. Fails when someone saved in between (sha changed). */
+export async function writeCuration(curation: Curation, sha: string | null, message: string) {
+  const res = await api(`contents/${FILE}`, {
+    method: "PUT",
+    body: JSON.stringify({
+      message,
+      branch: BRANCH,
+      content: Buffer.from(`${JSON.stringify(curation, null, 2)}\n`).toString("base64"),
+      ...(sha ? { sha } : {}),
+    }),
+  });
+  if (!res.ok) return { ok: false as const, status: res.status };
+  const body = (await res.json()) as { content: { sha: string }; commit: { html_url: string } };
+  return { ok: true as const, sha: body.content.sha, commit: body.commit.html_url, branch: BRANCH };
+}

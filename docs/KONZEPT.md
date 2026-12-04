@@ -123,13 +123,21 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Wunsch]** 2026-12-04 Der Inhaber will selbst gute Firmwares auswählen, die auf der Startseite
   als Feature mit kurzem Text stehen, und zwar mehrere gleichzeitig. Außerdem schlechte Einträge
   löschen können.
-- **[vorgeschlagen]** 2026-12-04 Kleine Admin-Seite `/admin` mit Passwort (setzt der Inhaber selbst
+- **[entschieden]** 2026-12-04 (Inhaber: „Ja, so bauen“) Kleine Admin-Seite `/admin` mit Passwort (setzt der Inhaber selbst
   in Vercel). Dort: Firmware suchen, „Feature“ anklicken, Text schreiben, Reihenfolge und Enddatum;
   „Ausblenden“ mit Grund, rückgängig machbar. Gespeichert wird in einer Datei
   `src/data/curation.json` im Repo: Die Admin-Seite schreibt sie über GitHub, Vercel baut neu, nach
   etwa 2 Minuten live. Keine Datenbank nötig, jede Änderung bleibt in der Historie. Ausgeblendete
   Einträge holt der tägliche Import nicht zurück. Startseite: erstes Feature als große
-  Titelgeschichte, die nächsten 2 bis 3 als Reihe darunter. Noch nicht freigegeben.
+  Titelgeschichte, die nächsten 2 bis 3 als Reihe darunter („Also picked by synthcoders“).
+  Umsetzung auf Branch `redaktion`: `src/app/admin` (Seite und Server-Aktionen), `src/lib/admin.ts`
+  (Passwort-Cookie, Lesen und Schreiben über die GitHub-API), `src/lib/curation.ts`,
+  `src/components/AdminApp.tsx` (auf Deutsch, nur für den Inhaber). Geheimnisse in Vercel:
+  `ADMIN_PASSWORD` und `ADMIN_GITHUB_TOKEN` (fein abgestufter Schlüssel, nur dieses Repo, Contents
+  lesen und schreiben). Gespeichert wird auf den Branch, aus dem die Seite gebaut wurde. Ausgeblendete
+  Einträge filtert `src/lib/catalog.ts` heraus, auch aus den Zählern. `src/lib/feature.ts` ist
+  dadurch ersetzt. Nach Speichern im Admin liegt ein neuer Commit auf GitHub: vor lokaler Arbeit
+  `git pull`.
 
 ### Katalog-Import
 - **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,

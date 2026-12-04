@@ -1,7 +1,8 @@
 import { PlayCircle } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import { GlobalSearch } from "@/components/GlobalSearch";
-import { StartPage, type DeviceOption } from "@/components/StartPage";
+import { StartPage, type DeviceOption, type Pick } from "@/components/StartPage";
+import { activeFeatures } from "@/lib/curation";
 import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, firmwares, generatedAt, playable, popularDevices, toCard } from "@/lib/catalog";
 
 export default function Home() {
@@ -18,6 +19,11 @@ export default function Home() {
         choice: !various,
       };
     });
+  const byId = new Map(firmwares.map((f) => [f.id, f]));
+  const picks: Pick[] = activeFeatures(Date.parse(generatedAt)).flatMap((feature) => {
+    const f = byId.get(feature.id);
+    return f ? [{ feature, card: toCard(f) }] : [];
+  });
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -30,7 +36,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <StartPage cards={cards} devices={devices} generatedAt={generatedAt} />
+      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} />
 
       <section aria-labelledby="search-h" className="mt-16 grid gap-8 lg:grid-cols-2">
         <div>

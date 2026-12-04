@@ -1,4 +1,5 @@
 import data from "@/data/catalog.json";
+import { hiddenIds } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
 
@@ -95,8 +96,19 @@ export const CATEGORIES = [
 export const generatedAt = catalog.generatedAt;
 export const source = catalog.source;
 export const sources = catalog.sources?.length ? catalog.sources : [catalog.source];
-export const brands = catalog.brands;
-export const firmwares = catalog.firmwares;
+/** Every entry, including the ones the owner hid on /admin. */
+export const allFirmwares = catalog.firmwares;
+/** What the site shows: the catalog without hidden entries. */
+export const firmwares = allFirmwares.filter((f) => !hiddenIds.has(f.id));
+const hidden = allFirmwares.filter((f) => hiddenIds.has(f.id));
+export const brands: Brand[] = catalog.brands.map((b) => ({
+  ...b,
+  devices: b.devices.map((d) => {
+    const gone = hidden.filter((f) => f.brand === b.slug && f.device === d.slug);
+    if (!gone.length) return d;
+    return { ...d, count: d.count - gone.length, firmwareCount: d.firmwareCount - gone.filter((f) => f.kind === "firmware").length };
+  }),
+}));
 
 /** Devices with the browser installer: the model name the device and its packages report. */
 export const INSTALL_DEVICES: Record<string, { model: string; label: string }> = {
