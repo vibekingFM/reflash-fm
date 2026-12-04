@@ -44,6 +44,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   „From the device desks“ mit vier Spalten (bei allen Geräten die aktivsten Geräte der Woche, bei
   einem Gerät die Firmware-Arten aus `goals.ts`); Maker des Monats als grünes Band. Ersetzt den
   folgenden Eintrag.
+- **[entschieden]** 2026-12-04 Nachbesserung Startseite (Wunsch des Inhabers): Claim kleiner. Die
+  Geräte-Leiste unter dem Claim wechselt nicht mehr die Magazin-Ausgabe, sondern führt direkt zur
+  Firmware-Liste des Geräts (mit Anzahl). Das Magazin zeigt immer alle Geräte; „Meine Geräte“ stehen
+  in der Leiste vorne. Auch „Alle für das …“ unter den Geräte-Spalten führt zur Liste.
 - **[entschieden]** 2026-12-04 Titelgeschichte kann von Hand gesetzt werden: `src/lib/feature.ts`
   (Firmware-ID, kleine Zeile über dem Titel, kurzer Artikel in Absätzen, Enddatum). Sie steht bei
   „All devices“ und beim eigenen Gerät; nach dem Enddatum wählt die Seite wieder automatisch. Erste

@@ -1,14 +1,12 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
-import { ArrowRight, BookOpen, CheckCircle, DownloadSimple, GithubLogo, MagnifyingGlass, Play, Plus } from "@phosphor-icons/react";
+import { ArrowRight, BookOpen, CheckCircle, DownloadSimple, GithubLogo, MagnifyingGlass, Play } from "@phosphor-icons/react";
 import Link from "next/link";
-import { useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FEATURE } from "@/lib/feature";
-import { GOALS } from "@/lib/goals";
 import { imageClass } from "@/lib/imageClass";
-import { toggleMyDevice, useMyDevices } from "@/lib/myDevices";
+import { useMyDevices } from "@/lib/myDevices";
 
 export type DeviceOption = {
   key: string; // "brand/device"
@@ -91,58 +89,42 @@ function Picture({ c, className }: { c: FirmwareCard; className: string }) {
 
 export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard[]; devices: DeviceOption[]; generatedAt: string }) {
   const { devices: mine, ready } = useMyDevices();
-  const [picked, setPicked] = useState<string | null>(null);
 
   const now = Date.parse(generatedAt);
   const byKey = new Map(devices.map((d) => [d.key, d]));
   const myOptions = ready ? mine.map((k) => byKey.get(k)).filter((d): d is DeviceOption => Boolean(d)) : [];
-  const sel = picked ?? (myOptions[0]?.key ?? "all");
-  const selDevice = byKey.get(sel);
-  const isMine = myOptions.some((d) => d.key === sel);
   const short = (c: FirmwareCard) => byKey.get(deviceOf(c))?.short ?? "";
 
-  // The issue: everything, or one device. Visitors with devices land on the first of theirs.
-  const scope = sel === "all" ? cards : cards.filter((c) => deviceOf(c) === sel);
+  // One issue for all devices; the device bar leads to each device's full list.
+  const scope = cards;
   const inWeek = (c: FirmwareCard) => now - time(c) <= 7 * DAY;
   const inMonth = (c: FirmwareCard) => now - time(c) <= 30 * DAY;
   const allWeek = cards.filter(inWeek);
   const week = scope.filter(inWeek).sort((a, b) => time(b) - time(a));
-  const group = sel === "all" ? deviceOf : byOwner;
+  const group = deviceOf;
 
   const coverPool = [week, scope.filter(inMonth), scope].find((l) => l.some(hasPicture)) ?? scope;
-  // A cover story chosen by hand wins on "All devices" and on its own device, until its end date.
+  // A cover story chosen by hand wins until its end date.
   const pick = FEATURE && now <= Date.parse(FEATURE.until) + DAY ? FEATURE.id : null;
   const featured = pick ? cards.find((c) => c.id === pick) : undefined;
-  const feature = featured && (sel === "all" || sel === deviceOf(featured)) ? FEATURE : null;
+  const feature = featured ? FEATURE : null;
   const cover = (feature && featured) || coverPool.filter(hasPicture).sort((a, b) => Number(b.display) - Number(a.display) || byStars(a, b))[0];
   const list = spread(picturesFirst(week.filter((c) => c !== cover)), 6, group);
   const shown = new Set([cover, ...list].filter(Boolean).map((c) => c!.id));
 
-  // Desks: per device across everything, per kind of firmware for one device.
-  type Desk = { id: string; title: string; note: string; items: FirmwareCard[]; device?: string };
+  // Desks: the devices with the most updates this week.
   const fill = (pool: FirmwareCard[]) => {
     const fresh = pool.filter((c) => inWeek(c) && !shown.has(c.id)).sort((a, b) => time(b) - time(a));
     const rest = pool.filter((c) => !inWeek(c) && !shown.has(c.id)).sort(byStars);
     return spread(picturesFirst([...fresh, ...rest]), 3, byOwner);
   };
-  let desks: Desk[];
-  if (sel === "all") {
-    const counts = new Map<string, number>();
-    for (const c of allWeek) counts.set(deviceOf(c), (counts.get(deviceOf(c)) ?? 0) + 1);
-    desks = [...counts]
-      .filter(([k]) => byKey.get(k)?.choice)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 4)
-      .map(([k, n]) => ({ id: k, device: k, title: byKey.get(k)!.label, note: `${n} this week`, items: fill(cards.filter((c) => deviceOf(c) === k)) }));
-  } else {
-    desks = GOALS.map((g) => {
-      const pool = scope.filter((c) => g.categories.includes(c.category));
-      return { id: g.id, title: g.title, note: `${pool.length} firmware${pool.length === 1 ? "" : "s"}`, items: fill(pool), size: pool.length };
-    })
-      .filter((d) => d.items.length > 0)
-      .sort((a, b) => b.size - a.size)
-      .slice(0, 4);
-  }
+  const counts = new Map<string, number>();
+  for (const c of allWeek) counts.set(deviceOf(c), (counts.get(deviceOf(c)) ?? 0) + 1);
+  const desks = [...counts]
+    .filter(([k]) => byKey.get(k)?.choice)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 4)
+    .map(([k, n]) => ({ key: k, device: byKey.get(k)!, note: `${n} this week`, items: fill(cards.filter((c) => deviceOf(c) === k)) }));
 
   const maker = (() => {
     const score = new Map<string, { n: number; recent: number; stars: number }>();
@@ -164,21 +146,19 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
   const date = new Date(now);
   const issue = `No. ${isoWeek(date)} · ${date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}`;
   const choices = devices.filter((d) => d.choice);
-  const tabs = choices.filter((d) => !myOptions.some((m) => m.key === d.key)).slice(0, myOptions.length ? 6 : 8);
-  if (selDevice?.choice && !isMine && !tabs.includes(selDevice)) tabs.push(selDevice);
+  const tabs = choices.filter((d) => d.short.length <= 14 && !myOptions.some((m) => m.key === d.key)).slice(0, myOptions.length ? 5 : 7);
   const restCount = choices.length - tabs.length - myOptions.length;
 
-  const tab = (on: boolean) =>
-    `inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border-0 px-3.5 text-[15px] whitespace-nowrap transition-colors ${
-      on ? "bg-fg font-semibold text-bg" : "bg-transparent text-fg-2 hover:text-fg"
-    }`;
+  const tab =
+    "inline-flex h-9 shrink-0 items-center gap-2 rounded-full px-3.5 text-[15px] whitespace-nowrap text-fg-2 no-underline transition-colors hover:bg-surface hover:text-fg";
+  const count = (d: DeviceOption) => <span className="font-mono text-xs text-fg-3">{d.firmwareCount}</span>;
   const button = "inline-flex h-11 items-center gap-2 rounded-[10px] px-4 font-semibold no-underline active:scale-[0.98]";
 
   return (
     <>
       {/* ------------------------------------------------------------ claim */}
-      <section aria-labelledby="claim-h" className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 border-b-[3px] border-fg pt-12 pb-5">
-        <h1 id="claim-h" className="m-0 text-6xl leading-[0.92] font-black tracking-[-0.055em] md:text-[88px]">
+      <section aria-labelledby="claim-h" className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 border-b-[3px] border-fg pt-10 pb-5">
+        <h1 id="claim-h" className="m-0 text-[40px] leading-[0.95] font-black tracking-[-0.05em] md:text-[56px]">
           {CLAIM[0]}
           <br />
           <span className="text-accent">{CLAIM[1]}</span>
@@ -195,32 +175,25 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
       </section>
 
       {/* ------------------------------------------------------------ device sections */}
-      <nav aria-label="Device" className="-mx-2 flex items-center gap-1 overflow-x-auto border-b border-line px-2 py-3">
+      <nav aria-label="Firmware by device" className="-mx-2 flex items-center gap-1 overflow-x-auto border-b border-line px-2 py-3">
         {myOptions.map((d) => (
-          <button key={d.key} type="button" aria-pressed={sel === d.key} onClick={() => setPicked(d.key)} className={`${tab(sel === d.key)} ${sel === d.key ? "" : "ring-1 ring-accent ring-inset"}`}>
-            {sel === d.key && <CheckCircle size={16} weight="fill" aria-hidden="true" />}
-            {d.short}
-          </button>
-        ))}
-        <button type="button" aria-pressed={sel === "all"} onClick={() => setPicked("all")} className={tab(sel === "all")}>
-          All devices
-        </button>
-        {tabs.map((d) => (
-          <button key={d.key} type="button" aria-pressed={sel === d.key} onClick={() => setPicked(d.key)} className={tab(sel === d.key)}>
-            {d.short}
-          </button>
-        ))}
-        <span className="ml-auto flex shrink-0 items-center gap-2">
-          {ready && selDevice && !isMine && (
-            <button type="button" onClick={() => toggleMyDevice(sel)} className="inline-flex h-9 items-center gap-1.5 rounded-full border border-accent bg-transparent px-3.5 text-sm whitespace-nowrap text-accent">
-              <Plus size={15} weight="bold" aria-hidden="true" />I own the {selDevice.short}
-            </button>
-          )}
-          <Link href="/devices" className="inline-flex h-9 items-center gap-1.5 rounded-full border border-dashed border-line-strong px-3.5 text-sm whitespace-nowrap text-fg-2 no-underline hover:text-fg">
-            <MagnifyingGlass size={15} aria-hidden="true" />
-            {restCount} more devices
+          <Link key={d.key} href={`/${d.key}`} className={`${tab} font-semibold text-fg ring-1 ring-accent ring-inset`}>
+            <CheckCircle size={16} weight="fill" className="text-accent" aria-hidden="true" />
+            {d.short} {count(d)}
           </Link>
-        </span>
+        ))}
+        {tabs.map((d) => (
+          <Link key={d.key} href={`/${d.key}`} className={tab}>
+            {d.short} {count(d)}
+          </Link>
+        ))}
+        <Link
+          href="/devices"
+          className="ml-auto inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-dashed border-line-strong px-3.5 text-sm whitespace-nowrap text-fg-2 no-underline hover:text-fg"
+        >
+          <MagnifyingGlass size={15} aria-hidden="true" />
+          {restCount} more devices
+        </Link>
       </nav>
 
       {/* ------------------------------------------------------------ cover and this week */}
@@ -288,7 +261,7 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
 
         <section aria-labelledby="week-h">
           <h2 id="week-h" className="m-0 flex justify-between border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
-            This week, {sel === "all" ? "all devices" : selDevice?.short}
+            This week, all devices
             <Link href="/new" className="font-medium text-fg-3 no-underline hover:text-fg">
               all {week.length} →
             </Link>
@@ -302,11 +275,9 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
                   <Picture c={c} className="size-[76px] rounded" />
                   <span>
                     <span className="text-lg font-bold tracking-tight group-hover:text-accent">{c.name}</span>{" "}
-                    {sel === "all" && (
-                      <span className="ml-1 inline-block rounded-md border border-accent/40 px-1.5 py-px align-[2px] font-mono text-[11px] text-accent uppercase">
-                        {short(c)}
-                      </span>
-                    )}
+                    <span className="ml-1 inline-block rounded-md border border-accent/40 px-1.5 py-px align-[2px] font-mono text-[11px] text-accent uppercase">
+                      {short(c)}
+                    </span>
                     <span className="mt-1 line-clamp-2 text-sm leading-snug text-fg-2">{clean(c.description)}</span>
                   </span>
                 </Link>
@@ -320,18 +291,16 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
       {desks.length > 0 && (
         <section aria-labelledby="desks-h" className="mt-14">
           <h2 id="desks-h" className="m-0 text-3xl font-bold tracking-tight">
-            {sel === "all" ? "From the device desks" : `More for the ${selDevice?.short}`}
+            From the device desks
           </h2>
           <p className="m-0 mt-1.5 text-fg-2">
-            {sel === "all"
-              ? "Every device is a section. Pick yours above and the whole page is about it."
-              : `All ${scope.length} firmwares for the ${selDevice?.label}, by what they do.`}
+            The busiest devices this week. Every device has its full list, one click away in the bar above.
           </p>
           <div className="mt-5 grid gap-7 sm:grid-cols-2 xl:grid-cols-4">
             {desks.map((d) => (
-              <div key={d.id}>
+              <div key={d.key}>
                 <h3 className="m-0 flex justify-between border-t-[3px] border-accent pt-2.5 font-mono text-[13px] font-semibold tracking-[0.06em] uppercase">
-                  {d.title}
+                  {d.device.label}
                   <span className="font-medium text-fg-3">{d.note}</span>
                 </h3>
                 <ul className="m-0 list-none p-0">
@@ -347,15 +316,9 @@ export function StartPage({ cards, devices, generatedAt }: { cards: FirmwareCard
                     </li>
                   ))}
                 </ul>
-                {d.device ? (
-                  <button type="button" onClick={() => setPicked(d.device!)} className="mt-2.5 inline-flex items-center gap-1 border-0 bg-transparent p-0 text-sm font-semibold text-accent">
-                    {byKey.get(d.device)?.short} section <ArrowRight size={14} aria-hidden="true" />
-                  </button>
-                ) : (
-                  <Link href={`/${sel}`} className="mt-2.5 inline-flex items-center gap-1 text-sm font-semibold text-accent no-underline">
-                    All {d.note} <ArrowRight size={14} aria-hidden="true" />
-                  </Link>
-                )}
+                <Link href={`/${d.key}`} className="mt-2.5 inline-flex items-center gap-1 text-sm font-semibold text-accent no-underline">
+                  All {d.device.firmwareCount} for the {d.device.short} <ArrowRight size={14} aria-hidden="true" />
+                </Link>
               </div>
             ))}
           </div>
