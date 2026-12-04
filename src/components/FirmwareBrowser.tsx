@@ -148,23 +148,25 @@ export function FirmwareBrowser({
                   </span>
                 </span>
               </Link>
-              <div className="flex min-h-14 items-center gap-1 px-3 pb-3 [&_.fw-links]:flex-nowrap [&_.fw-links]:gap-0.5 [&_.link-icon]:h-10 [&_.link-icon]:min-w-10 [&_.link-icon]:rounded-lg [&_.link-icon]:px-1 [&_.link-icon_svg]:size-5">
-                <FirmwareLinks
-                  name={c.name}
-                  set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
-                  onPlay={(url) => setPlaying({ url, name: c.name })}
-                />
-                {installDevice && c.install && (
+              {installDevice && c.install && (
+                <div className="px-3">
                   <button
                     type="button"
-                    className="ml-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-lg border-accent bg-accent px-4 text-[15px] font-semibold text-white hover:brightness-110 active:scale-[0.98]"
+                    className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-lg border-accent bg-accent px-4 text-[15px] font-semibold text-on-accent hover:brightness-110 active:scale-[0.98]"
                     onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
                     aria-label={`Install ${c.name} on your ${installDevice.label}`}
                   >
                     <DownloadSimple size={18} weight="bold" aria-hidden="true" />
                     Install
                   </button>
-                )}
+                </div>
+              )}
+              <div className="flex min-h-14 items-center gap-1 px-3 pb-3 [&_.fw-links]:flex-nowrap [&_.fw-links]:gap-0.5 [&_.link-icon]:h-10 [&_.link-icon]:min-w-10 [&_.link-icon]:rounded-lg [&_.link-icon]:px-1 [&_.link-icon_svg]:size-5">
+                <FirmwareLinks
+                  name={c.name}
+                  set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
+                  onPlay={(url) => setPlaying({ url, name: c.name })}
+                />
               </div>
             </li>
           ))}

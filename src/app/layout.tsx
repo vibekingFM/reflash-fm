@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { MyGear } from "@/components/MyGear";
 import { SourceCredit } from "@/components/SourceCredit";
-import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly } from "@/lib/catalog";
+import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -19,6 +20,11 @@ export const metadata: Metadata = {
 const geistSans = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" });
 const geistMono = Geist_Mono({ subsets: ["latin"], display: "swap", variable: "--font-geist-mono" });
 
+/** Device names for the header's "My gear": the short name, the brand for catch-all entries. */
+const gearNames = Object.fromEntries(
+  brands.flatMap((b) => b.devices.map((d) => [`${b.slug}/${d.slug}`, d.name.startsWith("Various") ? b.name : d.name])),
+);
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
@@ -26,7 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
-              synth<span className="accent">coders</span>
+              synth<span className="text-accent">coders</span>
             </Link>
             <nav aria-label="Main">
               <Link href="/devices">Devices</Link>
@@ -35,6 +41,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/build">Build</Link>
               <Link href="/about">About</Link>
             </nav>
+            <MyGear names={gearNames} />
             <Link href="/submit" className="button">
               Submit firmware
             </Link>

@@ -30,7 +30,7 @@ export function OwnToggle({ deviceKey, label, compact = false }: { deviceKey: st
       title={own ? `Remove ${label} from your devices` : `Add ${label} to your devices`}
       className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border text-sm font-medium transition-colors active:scale-[0.97] disabled:opacity-0 ${
         compact ? "size-8 justify-center" : "h-9 px-3.5"
-      } ${own ? "border-accent bg-accent text-white" : "border-line-strong bg-surface text-fg-2 hover:border-accent hover:text-accent-ink"}`}
+      } ${own ? "border-accent bg-accent text-on-accent" : "border-line-strong bg-surface text-fg-2 hover:border-accent hover:text-accent-ink"}`}
     >
       {own ? <Check size={16} weight="bold" aria-hidden="true" /> : <Plus size={16} weight="bold" aria-hidden="true" />}
       {compact ? <span className="sr-only">{own ? `${label}: yours` : `I own the ${label}`}</span> : own ? "My device" : "I own this"}

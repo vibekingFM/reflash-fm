@@ -115,7 +115,7 @@ export default function BuildPage() {
             <a
               href="/skills/fm1-firmware.zip"
               download
-              className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-semibold text-white no-underline active:scale-[0.98]"
+              className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-semibold text-on-accent no-underline active:scale-[0.98]"
             >
               <DownloadSimple size={20} weight="bold" aria-hidden="true" />
               Download skill (.zip)

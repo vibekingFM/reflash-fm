@@ -50,7 +50,7 @@ export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; s
                   onBlur={() => setActive(null)}
                   className={`flex w-full items-baseline gap-3 rounded-xl border px-3 py-2 text-left ${on ? "border-accent bg-accent-bg" : "border-transparent bg-transparent"}`}
                 >
-                  <span className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-accent text-xs font-semibold text-white">
+                  <span className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-accent text-xs font-semibold text-on-accent">
                     {i + 1}
                   </span>
                   <span>

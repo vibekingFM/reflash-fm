@@ -34,6 +34,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   machen?), „Magazin“ als Startseite (Firmware der Woche, Updates, Maker des Monats) und Hörproben
   (zurückgestellt, siehe unten). Entwürfe liegen nur lokal in `reflash-fm-screens/vorschlaege`
   (2, 5, 6, 7). Umsetzung noch nicht freigegeben.
+- **[entschieden]** 2026-12-04 Startseite = oben Finder „What do you want to make?“, darunter das
+  Magazin „The Weekly“ (Entwürfe 8 und 9). Damit die Seite nicht nur aufs FM-1 schaut: eine Zeile
+  „ON …“ unter der Überschrift wählt das Gerät, alles darunter richtet sich danach. Neue Besucher
+  sehen „Any device“ mit den beliebtesten Geräten; wer „Meine Geräte“ gesetzt hat, sieht zuerst
+  seine Geräte, das Magazin als eigene Ausgabe plus „Elsewhere this week“. Nacht-Farben für die
+  ganze Seite. Gebaut auf Branch `startseite-nacht` (Vorschau), Merge erst nach OK.
+  Umsetzung: `src/components/StartPage.tsx` (Finder und Magazin, rechnet alles im Browser aus den
+  Katalogdaten), Ziele in `src/lib/goals.ts`, „My gear“ im Kopf (`MyGear.tsx`). Firmware der Woche =
+  meiste Sterne unter den in 7 Tagen aktualisierten mit Bild; Listen mischen Geräte (bzw. Maker),
+  damit das FM-1 nicht alles füllt; Maker des Monats = meiste Updates in 30 Tagen. Auf Geräteseiten
+  hat der Install-Knopf jetzt eine eigene Zeile, damit er bei fünf Karten pro Reihe nicht abgeschnitten wird.
 - **[entschieden]** 2026-12-04 Farbkonzept für diesen Stil: **A · Nacht**. Fast schwarzer
   Hintergrund `#0f0f0e`, Text `#f2f1ec`, gedämpfter Text `#a8a79f`, Linien `#2b2b28`, Karten
   `#1a1a18`, eine Akzentfarbe Neon-Grün `#c8f03c` (Text darauf fast schwarz). Grund: Die bunten

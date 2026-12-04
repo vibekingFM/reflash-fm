@@ -189,7 +189,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
 
           <div className="grid grid-cols-2 gap-3">
             {installDevice && (
-              <a href="#install" className="col-span-2 inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-base font-semibold text-white no-underline transition-transform hover:brightness-110 active:scale-[0.98]">
+              <a href="#install" className="col-span-2 inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-base font-semibold text-on-accent no-underline transition-transform hover:brightness-110 active:scale-[0.98]">
                 <DownloadSimple size={20} weight="bold" aria-hidden="true" />
                 Install on your {installDevice.label}
               </a>
@@ -200,7 +200,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 Try it in the browser
               </Link>
             )}
-            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-white"}`}>
+            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
               {website ? <Globe size={20} aria-hidden="true" /> : isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
               {website ? "Website" : isGitHub ? "Source on GitHub" : "Project page"}
             </a>

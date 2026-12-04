@@ -41,7 +41,7 @@ export function DeviceDrawing({ layout, height = 96, label, labels = false, mark
     return (
       <g aria-hidden="true">
         <circle cx={x} cy={y} r={r} fill={ACCENT} />
-        {text(x, y, String(n), r * 1.15, "white")}
+        {text(x, y, String(n), r * 1.15, "var(--on-accent)")}
       </g>
     );
   };
