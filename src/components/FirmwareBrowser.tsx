@@ -1,5 +1,6 @@
 "use client";
 
+import { DownloadSimple, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
@@ -102,26 +103,51 @@ export function FirmwareBrowser({
       {shown.length === 0 ? (
         <p className="muted">No firmware matches. Try another filter.</p>
       ) : (
-        <ul className="card-grid">
+        <ul className="mt-4 grid list-none grid-cols-2 gap-4 p-0 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
           {shown.map((c) => (
-            <li key={c.id} className="fw-item">
-              <Link href={`/${c.id}`} className="fw-card">
-                <Thumb name={c.name} category={c.category} src={c.image} display={c.display} height={118} />
-                <span className="fw-name">{c.name}</span>
-                <span className="fw-meta">
-                  {c.category}
-                  {showDevice && c.deviceLabel ? ` · ${c.deviceLabel}` : ""}
+            <li key={c.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-colors focus-within:border-accent hover:border-accent">
+              <Link href={`/${c.id}`} className="flex flex-1 flex-col text-fg no-underline">
+                <span className="block aspect-square w-full overflow-hidden bg-[#0b0b0a]">
+                  {c.image ? (
+                    // eslint-disable-next-line @next/next/no-img-element -- hotlinked from the project's repository
+                    <img
+                      src={c.image}
+                      alt={`Screenshot of ${c.name}`}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className={`h-full w-full ${c.display ? "object-contain [image-rendering:pixelated]" : "object-cover"}`}
+                    />
+                  ) : (
+                    <span className="flex h-full w-full items-center [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
+                      <Thumb name={c.name} category={c.category} height={320} />
+                    </span>
+                  )}
                 </span>
-                <span className="fw-desc">{c.description}</span>
-                <span className="fw-foot">
-                  {c.installable && !installDevice && <span className="badge badge-accent">Installs in browser</span>}
-                  {c.stars != null && <span title="GitHub stars">★ {c.stars}</span>}
-                  {STATUS_CLASS[c.status] && <span className={`badge ${STATUS_CLASS[c.status]}`}>{c.status}</span>}
-                  {c.paid && <span className="badge badge-muted">Paid</span>}
-                  {c.external && <span className="badge badge-muted">External</span>}
+                <span className="flex flex-1 flex-col gap-1 p-4 pb-2">
+                  <span className="flex items-baseline justify-between gap-3">
+                    <span className="text-base font-semibold leading-tight">{c.name}</span>
+                    {c.stars != null && (
+                      <span className="flex shrink-0 items-center gap-1 text-sm text-fg-3" title="GitHub stars">
+                        <Star size={14} aria-hidden="true" />
+                        {c.stars}
+                      </span>
+                    )}
+                  </span>
+                  <span className="text-sm text-fg-3">
+                    {c.category}
+                    {showDevice && c.deviceLabel ? `, ${c.deviceLabel}` : ""}
+                  </span>
+                  <span className="line-clamp-3 text-sm text-fg-2">{c.description}</span>
+                  <span className="mt-auto flex flex-wrap gap-1.5 pt-2 text-xs">
+                    {c.installable && !installDevice && <span className="badge badge-accent">Installs in browser</span>}
+                    {STATUS_CLASS[c.status] && <span className={`badge ${STATUS_CLASS[c.status]}`}>{c.status}</span>}
+                    {c.paid && <span className="badge badge-muted">Paid</span>}
+                    {c.external && <span className="badge badge-muted">External</span>}
+                  </span>
                 </span>
               </Link>
-              <div className="fw-actions">
+              <div className="flex min-h-12 items-center gap-1 px-3 pb-3 [&_.fw-links]:flex-nowrap [&_.link-icon]:min-w-6 [&_.link-icon]:px-1">
                 <FirmwareLinks
                   name={c.name}
                   set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
@@ -130,10 +156,11 @@ export function FirmwareBrowser({
                 {installDevice && c.install && (
                   <button
                     type="button"
-                    className="button button-primary fw-install"
+                    className="ml-auto inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border-accent bg-accent px-3 text-sm font-semibold text-white hover:brightness-110 active:scale-[0.98]"
                     onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
                     aria-label={`Install ${c.name} on your ${installDevice.label}`}
                   >
+                    <DownloadSimple size={16} weight="bold" aria-hidden="true" />
                     Install
                   </button>
                 )}

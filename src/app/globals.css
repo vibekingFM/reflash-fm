@@ -1,3 +1,25 @@
+@import "@ui-sdk/core/layer.css";
+@layer theme, legacy, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--text);
+  --color-fg-2: var(--text-2);
+  --color-fg-3: var(--text-3);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-bg: var(--accent-bg);
+  --color-accent-ink: var(--accent-ink);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+/* The original site styles. Layered below Tailwind utilities so new components can override them. */
+@layer legacy {
 :root {
   --bg: #faf9f6;
   --surface: #ffffff;
@@ -16,8 +38,8 @@
   --danger-bg: #fcebeb;
   --danger-ink: #791f1f;
   --radius: 8px;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
   color-scheme: light dark;
 }
 
@@ -51,7 +73,7 @@ h2 { font-size: 20px; margin: 40px 0 12px; }
 h3 { font-size: 16px; margin: 0 0 6px; }
 p { margin: 0 0 12px; }
 
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 1680px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 48px); }
 .muted { color: var(--text-3); }
 .small { font-size: 13px; }
 .accent { color: var(--accent); }
@@ -232,3 +254,4 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 .play-teaser { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 24px; padding: 14px 18px; border-radius: 12px; background: var(--accent-bg); color: var(--accent-ink); }
 .play-teaser h2 { margin: 0 0 4px; }
 .play-teaser p { margin: 0; max-width: 620px; }
+}
