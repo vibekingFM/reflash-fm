@@ -1,0 +1,85 @@
+# reflash.fm – Konzept, Entscheidungen, offene Fragen
+
+Stand: 2026-12-04. Diese Datei ist das Produktgedächtnis. Neue Wünsche und Entscheidungen sofort
+hier eintragen und committen (siehe `CLAUDE.md`).
+
+Legende: **[entschieden]** vom Inhaber bestätigt · **[vorgeschlagen]** wartet auf sein OK ·
+**[offen]** Frage an den Inhaber
+
+## Ziel
+
+Marktführer für Custom-Firmware für Synthesizer. Vorbild und Messlatte: thefirmwarehub.com, aber
+ohne KI-Slop, durchdachter und polierter. Für Einsteiger („Vibe-Coder“) selbsterklärend, für
+Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfang an.
+
+## Wünsche des Inhabers (2026-12-04)
+
+### Layout und Optik
+- **[entschieden]** Am PC volle Bildschirmbreite nutzen.
+- **[entschieden]** Firmware-Screenshots groß, mindestens so groß wie auf thefirmwarehub.com.
+- **[entschieden]** Echte Icon-Bibliothek statt selbst gezeichneter SVG-Icons.
+- **[entschieden]** Geräte-Darstellung soll wie das echte Gerät aussehen (heute: Strichzeichnungen).
+- **[entschieden]** „All devices“ sortiert nach Beliebtheit (Anzahl Firmwares und Nutzer), die
+  wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
+- **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
+  als Vorher/Nachher, dann der Rest.
+- **[offen]** Welche „UI SDK“ von Vercel ist gemeint? (Nicht Geist.) Kandidaten: „AI Elements“
+  (shadcn-basierte Komponenten von Vercel), „AI SDK UI“, v0.
+- **[offen]** Geräte realistisch: Herstellerfotos sind urheberrechtlich geschützt. Wege: Pressefotos
+  mit Erlaubnis der Hersteller, eigene Fotos, oder hochwertige eigene Renderings.
+
+### Mein Gerät merken
+- **[entschieden]** Die zuletzt gewählten Synths merken, damit man direkt dort landet.
+- **[vorgeschlagen]** „Meine Geräte“ zum Ankreuzen (mehrere möglich), im Browser gespeichert;
+  Startseite zeigt dann zuerst Firmwares für diese Geräte. Mit Anmeldung auch geräteübergreifend.
+
+### Cheat Sheet im Emulator
+- **[entschieden]** Keine KI-generierten Anleitungen. Stattdessen das vorhandene Cheat Sheet des
+  Makers nutzen und im Emulator direkt an jeder Taste anzeigen, was sie tut (Hover/Tippen).
+- **[vorgeschlagen]** Tastenbelegung als Datei je Firmware (`controls`: Taste → Funktion), aus dem
+  Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`reflash.json`).
+  Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
+
+### Bewertungen und Anmeldung
+- **[entschieden]** Nutzer können pro Firmware Sterne vergeben, Ranking nach Sternen.
+- **[vorgeschlagen]** Anmeldung mit einem Klick über GitHub (passt zur Zielgruppe und zum
+  GitHub-Fokus), optional zusätzlich Google. Kein eigenes Passwort-Konto. Stöbern, Spielen und
+  Installieren immer ohne Anmeldung. Ranking mit gewichtetem Durchschnitt, damit eine einzelne
+  5-Sterne-Wertung nicht ganz oben landet. Dazu „läuft auf meinem Gerät“-Berichte.
+- **[vorgeschlagen]** Datenbank: Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
+  Cloudflare).
+
+### GitHub als Fundament
+- **[entschieden]** Überall direkt auf die GitHub-Repos der Maker verlinken.
+- **[entschieden]** Unterversionen („Varianten“) einer Firmware ermöglichen.
+- **[vorgeschlagen]** Forks einer Firmware auf GitHub automatisch als Varianten anzeigen (nur
+  welche mit eigenen Änderungen), plus Button „Eigene Variante erstellen“ (Fork auf GitHub).
+- **[vorgeschlagen]** Installationen selbst zählen und öffentlich zeigen, Statistik und Badge für
+  Maker, weil unsere Paket-Zwischenstation den GitHub-Downloadzähler umgeht.
+
+### Katalog-Import
+- **[vorgeschlagen]** Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
+  täglich per API: Topic `reflash-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
+  Repos mit `.fwsc`-Releases, Suchbegriffe je Gerät. Neue Funde mit Qualitätsfilter, Updates
+  automatisch.
+
+### KI-Skills und Lernen (Wachstumshebel)
+- **[entschieden]** Fertige KI-Prompts/Skills auf der Seite zum Kopieren, mit denen eine KI direkt
+  gute Firmware für ein Gerät baut. Bestehende Skills als Grundlage (der Inhaber hat bereits einen
+  FM-1-Firmware-Skill).
+- **[entschieden]** Für Profis: erklären, wie man Firmware für andere Hardware baut/portiert.
+  Für Einsteiger: ganz einfach erklärt.
+- **[entschieden]** Ein Skill, mit dem die KI auch für andere Synthesizer Firmware bauen kann.
+
+### Open Source
+- **[vorgeschlagen]** Lizenz GPL-3.0 oder AGPL-3.0 fürs ganze Projekt (der Installer ist schon
+  GPL-3.0). Das Repo ist bereits öffentlich, aber ohne Lizenz.
+
+### Hosting
+- **[vorgeschlagen]** Vorerst Vercel. Wechsel zu Cloudflare, sobald es kommerziell wird oder viel
+  Traffic kommt (Vercel Hobby ist nur nicht-kommerziell erlaubt).
+
+## Arbeitsweise
+- **[entschieden]** Nach jedem Schritt committen und zu GitHub pushen; Gedächtnis liegt im Repo
+  (`CLAUDE.md`, diese Datei), damit jeder Rechner denselben Stand hat.
+- **[entschieden]** Umsetzung erst nach OK des Inhabers.
