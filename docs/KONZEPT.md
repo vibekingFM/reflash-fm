@@ -37,7 +37,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** 2026-12-04 Startseite = **nur Magazin, Variante 1** („Zeitung mit Ressorts“,
   Entwurf `magazin/m1-zeitung-ressorts.png`). Der Finder oben fällt weg (gefiel nicht). Oben keine
   Zeitungsüberschrift („The Weekly“ abgelehnt), sondern ein Claim, der Besucher ins Thema holt:
-  „Same hardware. / New instrument.“ (Konstante `CLAIM` in `StartPage.tsx`). Vom Inhaber gewählt
+  „The biggest firmware inventory / for your music gear.“ (Konstante `CLAIM` in `StartPage.tsx`,
+  vom Inhaber am 2026-12-04 so vorgegeben). Davor: „Same hardware. / New instrument.“, gewählt
   aus vier Vorschlägen (verworfen: „Teach your synth new tricks.“, „Your gear can do more than the
   box says.“, „Flash it. Play something nobody sold you.“). Darunter Geräte-Ressorts als Leiste (Meine Geräte zuerst, dann beliebte), die die
   ganze Seite zur Ausgabe dieses Geräts machen; Titelgeschichte links, „This week“-Liste rechts;
