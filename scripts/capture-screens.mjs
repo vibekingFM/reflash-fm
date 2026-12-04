@@ -7,6 +7,7 @@
 // Env:    PACKAGE_ORIGIN  where the emulator fetches packages (default: the live site)
 //         CAPTURE_CHANNEL a locally installed browser instead of Playwright's Chromium, e.g. msedge
 
+import { createHash } from "node:crypto";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,10 +30,19 @@ const force = args.includes("--all");
 const only = args.filter((a) => !a.startsWith("--"));
 
 async function capture(page, f) {
-  const params = new URLSearchParams({ package: `${ORIGIN}/api/package/${f.id}`, name: f.name, mhz: "200" });
+  const pkgUrl = `${ORIGIN}/api/package/${f.id}`;
+  const params = new URLSearchParams({ package: pkgUrl, name: f.name, mhz: "200" });
+  // If the package can't be fetched (not on the live site yet, blocked), the emulator boots its own
+  // built-in firmware instead, and every capture would show that. Only go on once ours has arrived.
+  let loaded = false;
+  page.on("response", (r) => {
+    if (r.url() === pkgUrl && r.ok()) loaded = true;
+  });
   await page.goto(`${EMULATOR[`${f.brand}/${f.device}`]}?${params}`, { waitUntil: "load", timeout: 60000 });
   // The page fetches the package after load; Start before that boots nothing.
   await page.waitForTimeout(3500);
+  for (let i = 0; !loaded && i < 10; i++) await page.waitForTimeout(1000);
+  if (!loaded) throw new Error(`package did not load from ${ORIGIN}`);
   await page.click("#start");
   const started = Date.now();
   await page.waitForTimeout(2500);
@@ -93,13 +103,19 @@ async function main() {
     args: ["--autoplay-policy=no-user-gesture-required", "--mute-audio"],
   });
   let ok = 0;
+  const seen = new Map();
   try {
     const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     for (const f of todo) {
       const page = await context.newPage();
       try {
         const png = await capture(page, f);
-        if (png) {
+        const hash = png && createHash("sha256").update(png).digest("hex");
+        if (png && seen.has(hash) && seen.get(hash) !== f.install.sha256) {
+          // Same picture as a different firmware: almost always the emulator's own firmware.
+          console.log(`  none ${f.id} (same screen as another firmware)`);
+        } else if (png) {
+          seen.set(hash, f.install.sha256);
           const file = `screens/${f.id}.png`;
           await mkdir(path.dirname(path.join(SCREENS_DIR, "..", file)), { recursive: true });
           await writeFile(path.join(SCREENS_DIR, "..", file), png);
