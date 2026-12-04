@@ -129,8 +129,8 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         <span aria-current="page">{f.name}</span>
       </nav>
 
-      <div className="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-7">
+      <div className="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] lg:gap-12">
+        <div className="mx-auto w-full max-w-[480px]">
           {images.length ? (
             <Gallery name={f.name} images={images} pixel={pixel} />
           ) : (
@@ -153,7 +153,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
           </p>
         </div>
 
-        <div className="flex flex-col gap-6 lg:col-span-5">
+        <div className="flex max-w-[640px] flex-col gap-6">
           <div>
             <div className="flex flex-wrap items-center gap-2 text-sm">
               <Link href={deviceHref(b, d)} className="rounded-full bg-accent-bg px-3 py-1 font-medium text-accent-ink no-underline">

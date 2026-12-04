@@ -16,7 +16,7 @@ export function Gallery({ name, images, pixel }: { name: string; images: string[
       <Dialog>
         <DialogTrigger
           aria-label={`Show ${name} screenshot ${index + 1} full size`}
-          className="group relative block aspect-[4/3] w-full cursor-zoom-in overflow-hidden rounded-2xl border border-line bg-[#0b0b0a] p-0 hover:border-line"
+          className={`group relative block ${pixel ? "aspect-square" : "aspect-[4/3]"} w-full cursor-zoom-in overflow-hidden rounded-2xl border border-line bg-[#0b0b0a] p-0 hover:border-line`}
         >
           <img src={images[index]} alt={`${name}, screen ${index + 1} of ${count}`} referrerPolicy="no-referrer" className={imgClass} />
           <span className="absolute right-3 bottom-3 flex size-9 items-center justify-center rounded-full bg-black/60 text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
