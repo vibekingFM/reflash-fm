@@ -10,6 +10,14 @@
         "The repository is not four weeks old and already at version 0.12. Its maker, keremimo, also wrote Melodee for the M-VAVE FM-1. Open source under AGPL-3.0."
       ],
       "until": "2026-12-18"
+    },
+    {
+      "id": "akai/mpc-sample/sampqol-os",
+      "kicker": "Akai MPC Sample",
+      "article": [
+        "SampQOL OS: a free SD-card mod for the Akai MPC Sample (firmware 1.3.0)"
+      ],
+      "until": "2026-12-18"
     }
   ],
   "hidden": []
