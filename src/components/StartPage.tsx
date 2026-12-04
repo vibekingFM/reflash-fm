@@ -176,7 +176,7 @@ export function StartPage({
     <>
       {/* ------------------------------------------------------------ claim */}
       <section aria-labelledby="claim-h" className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 border-b-[3px] border-fg pt-10 pb-5">
-        <h1 id="claim-h" className="m-0 text-[40px] leading-[0.95] font-black tracking-[-0.05em] md:text-[56px]">
+        <h1 id="claim-h" className="m-0 text-[30px] leading-[1] font-black tracking-[-0.045em] md:text-[40px]">
           {CLAIM[0]}
           <br />
           <span className="text-accent">{CLAIM[1]}</span>
