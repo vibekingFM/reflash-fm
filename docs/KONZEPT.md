@@ -146,7 +146,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `#0f1213`, Karten `#171b1c`, Text `#e9eeee`, gedämpfter Text `#a6b1b1`, Linien `#242b2c`, Akzent Petrol
   `#6fa3a0` mit dunkler Schrift `#0c1514`, helles Petrol `#a9d1ce` für Text-Hervorhebungen. Aufbau, Schrift (Plus
   Jakarta Sans) und runde Ecken wie Lavendel. Ersetzt das kräftige Violett. Nebenbei: Auf Tool-Seiten stand
-  „Tool“ doppelt, jetzt einmal. Merge auf main erst nach OK.
+  „Tool“ doppelt, jetzt einmal.
+- **[entschieden, live]** 2026-12-06 Inhaber: „Ja, live schalten“. Branch `lavendel` ist auf `main` und live
+  (Commit 08cb8f6): Petrol-Farben, Startseite mit Auswahl erst Hersteller dann Gerät, Qualitätsstufen und
+  Prüfliste, Besucher-Sterne und Redaktions-Wertung (auch in der Liste), nur noch Geräte mit genug brauchbaren
+  Firmwares, größere Zeilen, Detailseite mit großen Link-Knöpfen. Die Neon-Datenbank antwortet auch live.
+  Damit sind die Vorschau-Einträge oben zu Startseite W, Stufen, Sternen, Redaktions-Wertung, Geräte-Filter,
+  Lavendel/Petrol und P4 umgesetzt. Die Branches `beste-neueste`, `qualitaet` und `lavendel` sind darin
+  enthalten; `zeitstrahl` bleibt verworfen.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
