@@ -1,9 +1,9 @@
 "use client";
 
-import { CaretDown, CaretUp, DownloadSimple, MagnifyingGlass, Star } from "@phosphor-icons/react";
+import { CaretDown, CaretUp, DownloadSimple, GithubLogo, MagnifyingGlass, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
@@ -24,6 +24,24 @@ const STATUS_CLASS: Record<string, string> = {
   "In development": "badge-danger",
   Archived: "badge-muted",
 };
+
+type Ratings = Record<string, { average: number; count: number }>;
+
+/** Visitors' average as five small stars, then the number and how many rated. */
+function VisitorStars({ average, count }: { average: number; count: number }) {
+  const full = Math.round(average);
+  return (
+    <span className="inline-flex items-center gap-1.5 font-sans text-sm text-fg" title={`Rated ${average.toFixed(1)} of 5 by ${count} visitor${count === 1 ? "" : "s"}`}>
+      <span className="inline-flex text-accent-ink" aria-hidden="true">
+        {[1, 2, 3, 4, 5].map((n) => (
+          <Star key={n} size={14} weight={n <= full ? "fill" : "regular"} className={n <= full ? "" : "text-fg-3"} />
+        ))}
+      </span>
+      <span className="font-semibold">{average.toFixed(1)}</span>
+      <span className="text-fg-3">({count})</span>
+    </span>
+  );
+}
 
 /** Rows shown before "Show all": the ranking stays readable, the rest is one click away. */
 const PAGE = 40;
@@ -102,6 +120,19 @@ export function FirmwareBrowser({
   const sort: Sort = picked ?? urlSort ?? "stars";
   const [all, setAll] = useState(false);
   const [showRest, setShowRest] = useState(false);
+  const [ratings, setRatings] = useState<Ratings>({});
+
+  // Visitors' star ratings (src/app/api/rating). Without the database the list simply shows none.
+  useEffect(() => {
+    let live = true;
+    fetch("/api/rating?all=1")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((r: Ratings | null) => live && r && setRatings(r))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, []);
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
@@ -160,9 +191,15 @@ export function FirmwareBrowser({
         </p>
         <p className="m-0 mt-2 line-clamp-3 max-w-[70ch] text-base leading-relaxed text-fg-2 sm:line-clamp-4">{c.description}</p>
         <p className="m-0 mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-fg-3">
+          {ratings[c.id] && <VisitorStars {...ratings[c.id]} />}
+          {c.editor && (
+            <span className="font-sans text-sm text-fg-2" title="The synthcoders team's own rating">
+              Editor <span className="font-semibold text-fg">{c.editor}/5</span>
+            </span>
+          )}
           {c.stars != null && (
             <span className="inline-flex items-center gap-1" title="GitHub stars">
-              <Star size={13} aria-hidden="true" />
+              <GithubLogo size={13} aria-hidden="true" />
               {c.stars}
             </span>
           )}

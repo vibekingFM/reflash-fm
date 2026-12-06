@@ -132,6 +132,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   die Geräte dieses Herstellers als Kacheln (Zeichnung, Name, Zahl der Firmwares); Klick auf ein Gerät führt zur
   Geräteseite und merkt es. Ohne Wahl nur die Knöpfe und ein Hinweis; wer schon ein Gerät hat, findet dessen
   Hersteller offen und das Gerät als „Yours“ markiert.
+- **[Vorschau]** 2026-12-06 Sterne auch in der Übersichtsliste (Inhaber: „die Sterne auch noch auf der
+  Übersichtsliste anzeigen“), Branch `lavendel`: Jede Zeile zeigt die Besucher-Wertung als fünf kleine Sterne,
+  Durchschnitt und Anzahl, dazu „Editor 4/5“, wenn die Redaktion bewertet hat. Ohne Wertung steht nichts da.
+  GitHub-Sterne stehen jetzt mit GitHub-Zeichen statt Stern, damit sie nicht verwechselt werden. Daten kommen
+  aus `/api/rating?all=1` (eine Abfrage für die ganze Liste, eine Minute zwischengespeichert).
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

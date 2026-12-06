@@ -1,12 +1,13 @@
 import { randomUUID } from "node:crypto";
 import { cookies } from "next/headers";
 import { firmwares } from "@/lib/catalog";
-import { hashIp, myRating, rate, ratingsSet, summary } from "@/lib/ratings";
+import { allSummaries, hashIp, myRating, rate, ratingsSet, summary } from "@/lib/ratings";
 
 /**
  * Star ratings without an account.
  *
  *   GET  /api/rating?id=<brand/device/slug>   { average, count, mine }
+ *   GET  /api/rating?all=1                     { [id]: { average, count } } for lists, cached a minute
  *   POST /api/rating  { id, stars: 1..5 }       saves or changes this browser's rating
  *
  * "sc_voter" is a random id that only says "this browser rated before"; nothing else is stored
@@ -20,7 +21,16 @@ const json = (body: unknown, status = 200) =>
 
 export async function GET(req: Request) {
   if (!ratingsSet()) return json({ error: "Ratings are not set up yet." }, 503);
-  const id = new URL(req.url).searchParams.get("id") ?? "";
+  const params = new URL(req.url).searchParams;
+  if (params.has("all")) {
+    try {
+      // The same for everyone, so the CDN may keep it for a minute.
+      return Response.json(await allSummaries(), { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } });
+    } catch {
+      return json({ error: "Ratings are unavailable right now." }, 503);
+    }
+  }
+  const id = params.get("id") ?? "";
   if (!known.has(id)) return json({ error: "Unknown firmware." }, 404);
   const voter = (await cookies()).get(COOKIE)?.value;
   try {
