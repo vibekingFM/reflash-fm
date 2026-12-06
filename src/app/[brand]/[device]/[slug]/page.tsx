@@ -172,7 +172,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 {title}
               </Link>
               <span className="rounded-full border border-line px-3 py-1 text-fg-2">{f.category}</span>
-              {f.kind === "tool" && <span className="rounded-full border border-line px-3 py-1 text-fg-2">Tool</span>}
+              {f.kind === "tool" && f.category !== "Tool" && <span className="rounded-full border border-line px-3 py-1 text-fg-2">Tool</span>}
               {f.paid && <span className="rounded-full border border-line px-3 py-1 text-fg-2">Paid</span>}
             </div>
             <h1 className="mt-4 mb-0 flex flex-wrap items-baseline gap-x-3 text-4xl font-semibold tracking-tight md:text-5xl">

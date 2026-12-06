@@ -18,7 +18,7 @@ export function Cover({ name, category, owner, form }: { name: string; category:
           <DeviceArt form={form} height={200} />
         </span>
       )}
-      <span className="relative text-[4.5cqw] font-medium tracking-wide text-[#b69cff] uppercase">{category}</span>
+      <span className="relative text-[4.5cqw] font-medium tracking-wide text-[#a9d1ce] uppercase">{category}</span>
       <span className="relative font-semibold leading-[1.05] tracking-tight [overflow-wrap:anywhere]" style={{ fontSize }}>
         {name}
       </span>

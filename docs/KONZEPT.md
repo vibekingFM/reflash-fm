@@ -141,7 +141,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Lavendel-Aufbau dunkel, nur Farben getauscht, lokal `reflash-fm-screens/vorschlaege/farben-3`: B Staub-Lavendel
   (`#9d8fd0`), C Salbei (`#8fae94`), D Schieferblau (`#7f95b8`), E Malve (`#b58a9a`), F Sand (`#b8a68a`),
   G Petrol (`#6fa3a0`), H Graphit (`#c9c6d2`, ohne Farbe). Alle mit dunkler Schrift auf den Knöpfen, Kontrast
-  mindestens 6:1. Entscheidung steht aus; in der Vorschau gilt weiter das kräftige Violett `#7c5cff`.
+  mindestens 6:1.
+- **[Vorschau]** 2026-12-06 Farbe gewählt: **Petrol** (Inhaber: „Petrol ist wunderbar“), Branch `lavendel`. Grund
+  `#0f1213`, Karten `#171b1c`, Text `#e9eeee`, gedämpfter Text `#a6b1b1`, Linien `#242b2c`, Akzent Petrol
+  `#6fa3a0` mit dunkler Schrift `#0c1514`, helles Petrol `#a9d1ce` für Text-Hervorhebungen. Aufbau, Schrift (Plus
+  Jakarta Sans) und runde Ecken wie Lavendel. Ersetzt das kräftige Violett. Nebenbei: Auf Tool-Seiten stand
+  „Tool“ doppelt, jetzt einmal. Merge auf main erst nach OK.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

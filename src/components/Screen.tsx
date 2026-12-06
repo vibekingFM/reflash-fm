@@ -9,7 +9,7 @@ function hash(s: string) {
 }
 
 const INK = "#ECEAE4";
-const ACCENT = "#b69cff";
+const ACCENT = "#a9d1ce";
 
 export function Screen({ name, category, height = 72 }: { name: string; category: string; height?: number }) {
   const h = hash(name);

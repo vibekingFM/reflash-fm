@@ -29,19 +29,19 @@
 /* The original site styles. Layered below Tailwind utilities so new components can override them. */
 @layer legacy {
 :root {
-  /* Colour concept "L · Lavendel" in dark (docs/KONZEPT.md): near black with a violet tint, one violet
-     accent with white text on it, Plus Jakarta Sans, round corners. Dark only. */
-  --bg: #0f0d16;
-  --surface: #181522;
-  --text: #f2effb;
-  --text-2: #b3aacb;
-  --text-3: #8a82a3;
-  --border: #2a2538;
-  --border-strong: #3e3752;
-  --accent: #7c5cff;
-  --on-accent: #ffffff;
-  --accent-bg: #241d3d;
-  --accent-ink: #c9b8ff;
+  /* Colour concept "Petrol" (docs/KONZEPT.md): the Lavendel layout in dark with muted colours. Near black
+     with a blue-green tint, one muted petrol accent with dark text on it, Plus Jakarta Sans, round corners. */
+  --bg: #0f1213;
+  --surface: #171b1c;
+  --text: #e9eeee;
+  --text-2: #a6b1b1;
+  --text-3: #7f8b8b;
+  --border: #242b2c;
+  --border-strong: #354041;
+  --accent: #6fa3a0;
+  --on-accent: #0c1514;
+  --accent-bg: #18292a;
+  --accent-ink: #a9d1ce;
   --ok-bg: #0f2e1d;
   --ok-ink: #8fe0b0;
   --warn-bg: #33240a;
