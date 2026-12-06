@@ -121,6 +121,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Die Filterung der Startseite nach Gerät entfällt, dafür gibt es die Geräteseite.
   Rangliste: Bild 240 × 180, Name 26 px, bis 4 Zeilen Beschreibung, Install-Knopf 48 px hoch, Link-Knöpfe 44 px.
   Detailseite: Fakten als kleine Zeile unter den Knöpfen; Link-Knöpfe 48 px hoch, zwei pro Reihe.
+- **[Vorschlag]** 2026-12-06 Synth-Auswahl kompakter (Inhaber: „nimmt zu viel Platz ein und ist zu
+  unübersichtlich, mehrere Ideen“). Entwürfe in der echten Startseite, lokal `reflash-fm-screens/vorschlaege/auswahl`:
+  P1 Suchfeld zuerst (Vorschläge mit Zeichnung beim Tippen, darunter 8 beliebte als Chips), P2 Top 6 als Kacheln
+  plus Suchfeld und „Alle Geräte“, P3 Verzeichnis nach Hersteller (Textspalten mit Zahl), P4 erst Hersteller,
+  dann dessen Geräte, P5 ein seitlich wischbarer Streifen, P6 für Wiederkehrer nur „Your synth: FM-1, Open its
+  256 firmwares“ (kombinierbar). Entscheidung steht aus.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
