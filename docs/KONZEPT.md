@@ -155,6 +155,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   bleiben die Sterne unsichtbar. Code: `src/lib/ratings.ts`, `src/app/api/rating/route.ts`,
   `src/components/RatingStars.tsx`. Gewichteter Durchschnitt für die Rangfolge ist vorbereitet (`weighted`),
   fließt aber erst ein, wenn es genug Wertungen gibt.
+- **[Wunsch, offen]** 2026-12-06 Inhaber fragt, ob wir zum Start die Sterne von thefirmwarehub.com übernehmen
+  (dort z. B. SLOOP 4.3 aus 184 Wertungen). Rat von Claude: nicht als unsere eigenen Wertungen eintragen. Das
+  wären fremde Stimmen unter unserem Namen (täuscht Besucher, Daten gehören der Hub-Seite, fällt sofort auf).
+  Ehrliche Wege: (a) den Betreiber fragen, ob wir „4.3 auf The Firmware Hub“ mit Link anzeigen dürfen,
+  getrennt von unseren Sternen; (b) bis genug eigene Wertungen da sind, weiter GitHub-Sterne und Qualitätsstufe
+  zeigen. Entscheidung steht aus.
 - **[entschieden]** 2026-12-04 Datenbank (für Sterne und Installationen): Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
   Cloudflare).
 
