@@ -20,8 +20,8 @@ export async function GET(req: Request) {
   if (!likesSet()) return json({ error: "Likes are not set up yet." }, 503);
   try {
     if (new URL(req.url).searchParams.has("all")) {
-      // The same for everyone, so the CDN may keep it for a minute.
-      return Response.json(await allLikes(), { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } });
+      // The same for everyone: the CDN answers at once and refreshes it in the background after a minute.
+      return Response.json(await allLikes(), { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=86400" } });
     }
     const voter = await readVoter();
     return json({ mine: voter ? await myLikes(voter) : [] });

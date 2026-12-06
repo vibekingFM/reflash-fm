@@ -3,6 +3,7 @@
 import { CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, MagnifyingGlass, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
+import { keep, recall } from "@/lib/remembered";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
@@ -148,33 +149,48 @@ export function FirmwareBrowser({
   const [all, setAll] = useState(false);
   const [showRest, setShowRest] = useState(false);
   const [ratings, setRatings] = useState<Ratings>({});
-  const [likes, setLikes] = useState<Likes>(null);
+  // The heart is there from the first moment; the numbers fill in. It goes away only if likes are off.
+  const [likes, setLikes] = useState<Likes>({ counts: {}, mine: new Set() });
 
-  // Visitors' star ratings (src/app/api/rating). Without the database the list simply shows none.
+  // Visitors' star ratings (src/app/api/rating). The last ones seen show at once, the fresh ones
+  // replace them. Without the database the list simply shows none.
   useEffect(() => {
     let live = true;
+    Promise.resolve(recall<Ratings>("ratings")).then((old) => live && old && setRatings(old));
     fetch("/api/rating?all=1")
       .then((r) => (r.ok ? r.json() : null))
-      .then((r: Ratings | null) => live && r && setRatings(r))
-      .catch(() => {});
-    return () => {
-      live = false;
-    };
-  }, []);
-
-  // Likes: the counts (cached for everyone) and this browser's own (by its cookie).
-  useEffect(() => {
-    let live = true;
-    const get = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : null));
-    Promise.all([get("/api/like?all=1"), get("/api/like")])
-      .then(([counts, me]: [Record<string, number> | null, { mine: string[] } | null]) => {
-        if (live && counts) setLikes({ counts, mine: new Set(me?.mine ?? []) });
+      .then((r: Ratings | null) => {
+        if (!live || !r) return;
+        setRatings(r);
+        keep("ratings", r);
       })
       .catch(() => {});
     return () => {
       live = false;
     };
   }, []);
+
+  // Likes: the counts (cached for everyone) and this browser's own (by its cookie), the last ones
+  // seen first.
+  useEffect(() => {
+    let live = true;
+    type Kept = { counts: Record<string, number>; mine: string[] };
+    Promise.resolve(recall<Kept>("likes")).then((old) => live && old && setLikes({ counts: old.counts, mine: new Set(old.mine) }));
+    const get = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : null));
+    Promise.all([get("/api/like?all=1"), get("/api/like")])
+      .then(([counts, me]: [Record<string, number> | null, { mine: string[] } | null]) => {
+        if (!live) return;
+        if (!counts) return setLikes(null);
+        setLikes({ counts, mine: new Set(me?.mine ?? []) });
+      })
+      .catch(() => live && setLikes(null));
+    return () => {
+      live = false;
+    };
+  }, []);
+  useEffect(() => {
+    if (likes && (Object.keys(likes.counts).length || likes.mine.size)) keep("likes", { counts: likes.counts, mine: [...likes.mine] });
+  }, [likes]);
   const likeCounts = likes?.counts ?? {};
 
   function toggleLike(id: string) {

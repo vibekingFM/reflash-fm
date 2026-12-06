@@ -183,6 +183,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
     täglichen Import). Alles, was heute schon da war, kam in einem Rutsch; dafür zählt der Tag, an dem der Maker
     das Projekt auf GitHub veröffentlicht hat. Die Zeile zeigt dann „added …“ oder „published …“.
   - Ab 5 Likes wird ein Experiment in der Liste nicht mehr eingeklappt (wie bei guten Sternen).
+  - Inhaber: „warum kommt das herz erst nach kurzer zeit? auch die sterne“. Grund: Die Seite ist fertig
+    vorgebaut, Sterne und Likes kommen danach aus der Datenbank; nach ein paar Minuten ohne Besucher schlafen
+    Server und Datenbank, das erste Aufwachen dauerte 2,7 Sekunden (aus dem Zwischenspeicher 0,2). Darum: Herz
+    und Sterne stehen sofort da, die Zahlen kommen dazu; der Browser merkt sich die zuletzt gesehenen Zahlen und
+    eigenen Likes/Sterne (localStorage) und zeigt sie beim nächsten Besuch sofort; der Zwischenspeicher bei
+    Vercel liefert die Zahlen jetzt immer sofort und frischt sie im Hintergrund auf (bis zu einem Tag alt).
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

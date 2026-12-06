@@ -21,8 +21,8 @@ export async function GET(req: Request) {
   const params = new URL(req.url).searchParams;
   if (params.has("all")) {
     try {
-      // The same for everyone, so the CDN may keep it for a minute.
-      return Response.json(await allSummaries(), { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } });
+      // The same for everyone: the CDN answers at once and refreshes it in the background after a minute.
+      return Response.json(await allSummaries(), { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=86400" } });
     } catch {
       return json({ error: "Ratings are unavailable right now." }, 503);
     }
