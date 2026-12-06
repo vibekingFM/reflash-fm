@@ -191,10 +191,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
     Vercel liefert die Zahlen jetzt immer sofort und frischt sie im Hintergrund auf (bis zu einem Tag alt).
   - Inhaber: „Ja, live schalten“. Branch `likes` am 2026-12-06 in `main` gemergt (Commit b491e9a), live; die
     Tabelle `likes` hat sich in der Neon-Datenbank selbst angelegt.
-- **[Vorschau]** 2026-12-06 Inhaber danach: „e ist am besten“. Stil E (Umriss) auf Branch `umriss`: Sora statt
+- **[entschieden, live]** 2026-12-06 Inhaber danach: „e ist am besten“. Stil E (Umriss) auf Branch `umriss`: Sora statt
   Plus Jakarta Sans, Karten und Kästen ohne Füllung (nur Linie, etwas heller `#2c3637`), Ecken überall 10px,
   Rahmen-Knöpfe statt gefüllter (Install-Knöpfe bleiben gefüllt wie im Bild). Dialoge behalten einen festen
   Grund (`--raised`). Merge erst nach OK.
+  Inhaber: „e noch einarbeiten“. Branch `umriss` am 2026-12-06 in `main` gemergt, live.
+- **[entschieden, live]** 2026-12-06 Inhaber: „die sortierung effect herausnehmen das ist zu wenig trennscharf“.
+  In der Firmware-Liste gibt es keinen Filter-Knopf „Effects“ mehr; die Einträge bleiben unter „All“ und in der
+  Suche. Die Kategorie selbst (Detailseite, Startseiten-Ziel „Effects“) bleibt.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

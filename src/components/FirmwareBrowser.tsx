@@ -67,6 +67,9 @@ function VisitorStars({ average, count }: { average: number; count: number }) {
   );
 }
 
+/** Categories without their own filter button (owner: "Effects" says too little); they stay under All. */
+const NO_FILTER = new Set(["Effects"]);
+
 /** Rows shown before "Show all": the ranking stays readable, the rest is one click away. */
 const PAGE = 40;
 
@@ -212,7 +215,7 @@ export function FirmwareBrowser({
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
-  const categories = ["All", ...[...new Set(ofKind.map((c) => c.category))].sort()];
+  const categories = ["All", ...[...new Set(ofKind.map((c) => c.category))].filter((c) => !NO_FILTER.has(c)).sort()];
 
   const q = query.trim().toLowerCase();
   const shown = ofKind
