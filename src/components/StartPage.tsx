@@ -184,7 +184,7 @@ export function StartPage({
 
   const card = (c: FirmwareCard, meta: ReactNode) => (
     <li key={c.id} className="min-w-0">
-      <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[14px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
+      <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[16px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
         <span className="relative block">
           <Picture c={c} />
           {pickIds.has(c.id) && (

@@ -93,7 +93,7 @@ export function AdminBar({ id }: { id: string }) {
             placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
             className="min-w-[240px] flex-1 rounded-lg border border-line-strong bg-bg px-3 py-2 text-[15px] text-fg outline-none placeholder:text-fg-3 focus:border-accent"
           />
-          <button type="submit" disabled={busy} className={`${button} border-[#ff8a7a]/60! text-[#ffb3a8]!`}>
+          <button type="submit" disabled={busy} className={`${button} border-danger/50! text-danger!`}>
             <EyeSlash size={16} aria-hidden="true" />
             Von der Seite nehmen
           </button>
@@ -103,12 +103,12 @@ export function AdminBar({ id }: { id: string }) {
         </form>
       )}
       {message && (
-        <p className={`m-0 mt-2 flex items-center gap-2 text-sm ${message.ok ? "text-accent" : "text-[#ffb3a8]"}`}>
+        <p className={`m-0 mt-2 flex items-center gap-2 text-sm ${message.ok ? "text-accent" : "text-danger"}`}>
           {message.ok ? <CheckCircle size={16} weight="fill" aria-hidden="true" /> : <WarningCircle size={16} aria-hidden="true" />}
           {message.text}
         </p>
       )}
-      {!status.canSave && <p className="m-0 mt-2 text-sm text-[#ffb3a8]">Speichern ist noch nicht eingerichtet (ADMIN_GITHUB_TOKEN fehlt).</p>}
+      {!status.canSave && <p className="m-0 mt-2 text-sm text-danger">Speichern ist noch nicht eingerichtet (ADMIN_GITHUB_TOKEN fehlt).</p>}
     </aside>
   );
 }

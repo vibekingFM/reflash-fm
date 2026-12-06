@@ -30,7 +30,7 @@ export function DeviceDrawing({ layout, height = 96, label, labels = false, mark
       ? { onMouseEnter: () => onPick(id), onMouseLeave: () => onPick(null), onClick: () => onPick(id), style: { cursor: "pointer" } }
       : {};
   const text = (x: number, y: number, t: string, size = fs, fill = "currentColor") => (
-    <text x={x} y={y} fontSize={size} textAnchor="middle" dominantBaseline="central" fill={fill} fontFamily="var(--font-geist-mono), monospace" opacity={0.85}>
+    <text x={x} y={y} fontSize={size} textAnchor="middle" dominantBaseline="central" fill={fill} fontFamily="var(--font-mono), monospace" opacity={0.85}>
       {t}
     </text>
   );

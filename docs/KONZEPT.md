@@ -102,6 +102,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Ziegelrot, Sora). A Nacht gilt weiter, bis L als Vorschau gebaut und freigegeben ist.
 - **[Wunsch]** 2026-12-06 Inhaber zu den Konzepten: „L gefällt mir gut“ (Lavendel hell: Grund `#f5f3fc`, Karten
   weiß, Text `#17142a`, Akzent Violett `#6d4aff` mit weißer Schrift, Plus Jakarta Sans, Ecken 16 px).
+- **[Vorschau]** 2026-12-06 L als ganze Seite gebaut (Inhaber: „Ja, Vorschau bauen“), Branch `lavendel` (auf
+  `qualitaet`, also mit Startseite W, Stufen, Sternen und Redaktions-Wertung). Farben in `globals.css`, Schrift
+  Plus Jakarta Sans und DM Mono (`layout.tsx`), Ecken etwas runder, Fehlertexte über die neue Farbe `danger`.
+  Firmware-Bilder, Platzhalter-Cover und Emulator bleiben dunkel gerahmt, damit die Bildschirme leuchten; das
+  Orange der Platzhalter ist jetzt helles Violett. Der alte Hinweis „Ratings open with user accounts“ auf der
+  Firmware-Seite heißt jetzt „Does it work on your unit?“. Merge erst nach OK.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

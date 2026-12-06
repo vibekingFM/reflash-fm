@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { MyGear } from "@/components/MyGear";
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const geistSans = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" });
-const geistMono = Geist_Mono({ subsets: ["latin"], display: "swap", variable: "--font-geist-mono" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], display: "swap", variable: "--font-jakarta" });
+const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
 
 /** Device names for the header's "My gear": the short name, the brand for catch-all entries. */
 const gearNames = Object.fromEntries(
@@ -27,7 +27,7 @@ const gearNames = Object.fromEntries(
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={`${jakarta.variable} ${dmMono.variable}`}>
       <body>
         <header className="site-header">
           <div className="wrap header-row">

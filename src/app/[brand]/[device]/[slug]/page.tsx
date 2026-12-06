@@ -273,10 +273,10 @@ export default async function FirmwarePage({ params }: { params: Params }) {
 
           <section aria-labelledby="reports-h" className="rounded-2xl border border-dashed border-line-strong p-6">
             <h2 id="reports-h" className="m-0 text-lg">
-              Ratings and &quot;works on my unit&quot;
+              Does it work on your unit?
             </h2>
             <p className="mt-2 mb-0 text-fg-2">
-              Ratings open with user accounts. Until then, check the{" "}
+              Reports from other owners are coming. Until then, check the{" "}
               {isGitHub ? (
                 <a href={`${f.url}/issues`} rel="noopener">
                   open issues on GitHub

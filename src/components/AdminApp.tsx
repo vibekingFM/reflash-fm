@@ -228,7 +228,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
         <button type="submit" disabled={busy || !password} className="h-11 rounded-[10px] border-0 bg-accent font-semibold text-on-accent disabled:opacity-50">
           {busy ? "Prüfe…" : "Anmelden"}
         </button>
-        {message && <p className="m-0 text-sm text-[#ff8a7a]">{message.text}</p>}
+        {message && <p className="m-0 text-sm text-danger">{message.text}</p>}
       </form>
     );
 
@@ -255,7 +255,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
       </header>
 
       {!status.canSave && (
-        <p className="mt-6 flex items-center gap-2 rounded-lg border border-[#ff8a7a]/40 px-4 py-3 text-sm text-[#ffb3a8]">
+        <p className="mt-6 flex items-center gap-2 rounded-lg border border-danger/40 px-4 py-3 text-sm text-danger">
           <WarningCircle size={18} aria-hidden="true" />
           Speichern ist noch nicht eingerichtet: <code>ADMIN_GITHUB_TOKEN</code> fehlt in Vercel. Ausprobieren geht, Speichern nicht.
         </p>
@@ -395,7 +395,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
                     placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
                     className={`${input} min-w-[240px] flex-1`}
                   />
-                  <button type="submit" className={`${small} border-[#ff8a7a]/60! text-[#ffb3a8]!`}>
+                  <button type="submit" className={`${small} border-danger/50! text-danger!`}>
                     <EyeSlash size={16} aria-hidden="true" />
                     Von der Seite nehmen
                   </button>
@@ -546,7 +546,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
                           placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
                           className={`${input} min-w-[240px] flex-1`}
                         />
-                        <button type="submit" className={`${small} border-[#ff8a7a]/60! text-[#ffb3a8]!`}>
+                        <button type="submit" className={`${small} border-danger/50! text-danger!`}>
                           <EyeSlash size={16} aria-hidden="true" />
                           Von der Seite nehmen
                         </button>
@@ -599,7 +599,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-4 px-6 py-3">
           <span className="min-w-0 flex-1 text-sm">
             {message ? (
-              <span className={`inline-flex items-center gap-2 ${message.ok ? "text-accent" : "text-[#ffb3a8]"}`}>
+              <span className={`inline-flex items-center gap-2 ${message.ok ? "text-accent" : "text-danger"}`}>
                 {message.ok ? <CheckCircle size={18} weight="fill" aria-hidden="true" /> : <WarningCircle size={18} aria-hidden="true" />}
                 {message.text}
                 {message.link && (

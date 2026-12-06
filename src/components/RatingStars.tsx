@@ -76,7 +76,7 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
         )}
         {state.mine && (thanks ? ` · Thanks, you gave ${state.mine}. You can change it anytime.` : ` · You gave ${state.mine}.`)}
       </p>
-      {error && <p className="m-0 w-full text-sm text-[#ffb3a8]">{error}</p>}
+      {error && <p className="m-0 w-full text-sm text-danger">{error}</p>}
     </div>
   );
 }
