@@ -10,6 +10,7 @@
     "import": "node scripts/import-catalog.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@phosphor-icons/react": "^2.1.10",
     "@tailwindcss/postcss": "^4.3.5",
     "@ui-sdk/core": "^0.1.0-beta.24",

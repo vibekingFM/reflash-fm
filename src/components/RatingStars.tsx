@@ -1,0 +1,82 @@
+"use client";
+
+import { Star } from "@phosphor-icons/react";
+import { useEffect, useState } from "react";
+
+type State = { average: number; count: number; mine: number | null };
+
+/**
+ * Visitors rate a firmware with 1 to 5 stars, no account needed (see src/app/api/rating). Shows
+ * nothing until the ratings database is connected, so the page never offers a broken button.
+ */
+export function RatingStars({ id, name }: { id: string; name: string }) {
+  const [state, setState] = useState<State | null>(null);
+  const [hover, setHover] = useState(0);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [thanks, setThanks] = useState(false);
+
+  useEffect(() => {
+    let live = true;
+    fetch(`/api/rating?id=${encodeURIComponent(id)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((s: State | null) => live && s && setState(s))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [id]);
+
+  if (!state) return null;
+
+  async function send(stars: number) {
+    setBusy(true);
+    setError("");
+    const res = await fetch("/api/rating", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, stars }),
+    }).catch(() => null);
+    setBusy(false);
+    const body = res ? await res.json().catch(() => null) : null;
+    if (!res?.ok || !body) return setError(body?.error ?? "Your rating could not be saved. Try again in a minute.");
+    setState(body as State);
+    setThanks(true);
+  }
+
+  const shown = hover || state.mine || 0;
+  return (
+    <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+      <div role="radiogroup" aria-label={`Rate ${name}`} className="flex" onMouseLeave={() => setHover(0)}>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button
+            key={n}
+            type="button"
+            role="radio"
+            aria-checked={state.mine === n}
+            aria-label={`${n} star${n === 1 ? "" : "s"}`}
+            disabled={busy}
+            onMouseEnter={() => setHover(n)}
+            onFocus={() => setHover(n)}
+            onBlur={() => setHover(0)}
+            onClick={() => send(n)}
+            className="inline-flex size-9 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-0 text-accent transition-transform hover:scale-110 disabled:opacity-50"
+          >
+            <Star size={26} weight={n <= shown ? "fill" : "regular"} className={n <= shown ? "" : "text-fg-3"} aria-hidden="true" />
+          </button>
+        ))}
+      </div>
+      <p className="m-0 text-sm text-fg-2" aria-live="polite">
+        {state.count > 0 ? (
+          <>
+            <span className="font-semibold text-fg">{state.average.toFixed(1)}</span> from {state.count} rating{state.count === 1 ? "" : "s"}
+          </>
+        ) : (
+          "No ratings yet. Be the first."
+        )}
+        {state.mine && (thanks ? ` · Thanks, you gave ${state.mine}. You can change it anytime.` : ` · You gave ${state.mine}.`)}
+      </p>
+      {error && <p className="m-0 w-full text-sm text-[#ffb3a8]">{error}</p>}
+    </div>
+  );
+}
