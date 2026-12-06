@@ -1,20 +1,21 @@
 {
   "charlesvestal/schwung": {
-    "fetchedAt": "2026-12-04T13:54:37.612Z",
-    "stars": 532,
+    "fetchedAt": "2026-12-06T13:37:12.118Z",
+    "stars": 533,
     "license": null,
-    "pushedAt": "2026-12-02T21:04:35Z",
+    "pushedAt": "2026-12-05T13:13:15Z",
     "createdAt": "2025-09-20T13:39:11Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An open framework for additional synths, FX and tools for the Ableton Move",
     "release": {
       "tag": "v1.9.5",
       "date": "2026-12-02T21:04:05Z"
     }
   },
   "charlesvestal/schwung-installer": {
-    "fetchedAt": "2026-12-04T13:54:38.114Z",
+    "fetchedAt": "2026-12-06T13:37:12.869Z",
     "stars": 42,
     "license": "MIT",
     "pushedAt": "2026-11-14T06:12:31Z",
@@ -22,24 +23,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Cross-platform installer for Schwung",
     "release": {
       "tag": "v0.4.12",
       "date": "2026-11-14T06:39:49Z"
     }
   },
   "charlesvestal/schwung-catalog-site": {
-    "fetchedAt": "2026-12-04T13:54:38.635Z",
+    "fetchedAt": "2026-12-06T13:37:13.373Z",
     "stars": 3,
     "license": null,
-    "pushedAt": "2026-12-04T07:11:42Z",
+    "pushedAt": "2026-12-06T13:09:59Z",
     "createdAt": "2026-03-28T14:28:47Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Browse Schwung modules for Ableton Move",
     "release": null
   },
   "bobbydigitales/move-anything": {
-    "fetchedAt": "2026-12-04T13:54:39.268Z",
+    "fetchedAt": "2026-12-06T13:37:13.858Z",
     "stars": 134,
     "license": null,
     "pushedAt": "2026-03-14T19:25:59Z",
@@ -47,10 +50,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "control_surface_move",
     "release": null
   },
   "dimadake/schwung-movy": {
-    "fetchedAt": "2026-12-04T13:54:39.811Z",
+    "fetchedAt": "2026-12-06T13:37:14.340Z",
     "stars": 83,
     "license": "MIT",
     "pushedAt": "2026-11-28T13:11:42Z",
@@ -58,16 +62,17 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Elektron-style knob UI + 16-track step sequencer for Schwung modules on Ableton Move",
     "release": {
       "tag": "v0.38.1",
       "date": "2026-11-28T11:26:23Z"
     }
   },
   "legsmechanical/dbxhost": {
-    "fetchedAt": "2026-12-04T13:54:40.283Z",
+    "fetchedAt": "2026-12-06T13:37:14.823Z",
     "stars": 6,
     "license": null,
-    "pushedAt": "2026-11-27T13:20:08Z",
+    "pushedAt": "2026-12-06T13:28:42Z",
     "createdAt": "2026-08-03T13:51:55Z",
     "archived": false,
     "topics": [
@@ -76,13 +81,14 @@
       "sequencer"
     ],
     "homepage": null,
+    "description": "dAVEBOx — a standalone 8-track MIDI sequencer and live environment for Ableton Move, with a full browser editor. Ships its own Schwung-based host; the official install is never modified.",
     "release": {
       "tag": "v2.0.1",
       "date": "2026-11-20T22:00:29Z"
     }
   },
   "taktonmusic/taktile": {
-    "fetchedAt": "2026-12-04T13:54:40.814Z",
+    "fetchedAt": "2026-12-06T13:37:15.345Z",
     "stars": 4,
     "license": "MIT",
     "pushedAt": "2026-11-25T07:16:53Z",
@@ -90,24 +96,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A groovebox module for Ableton Move (Schwung): 16 tracks of synths and drums with a step sequencer, sounds, effects and live performance tools.",
     "release": {
       "tag": "latest",
       "date": "2026-10-19T08:20:31Z"
     }
   },
   "charlesvestal/schwung-rnbo": {
-    "fetchedAt": "2026-12-04T13:54:41.293Z",
-    "stars": 5,
+    "fetchedAt": "2026-12-06T13:37:15.863Z",
+    "stars": 6,
     "license": null,
     "pushedAt": "2026-10-09T17:12:51Z",
     "createdAt": "2026-03-07T07:19:14Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "RNBO host module for Move Anything - run Max/MSP RNBO C++ exports on Ableton Move",
     "release": null
   },
   "charlesvestal/schwung-organelle": {
-    "fetchedAt": "2026-12-04T13:54:41.913Z",
+    "fetchedAt": "2026-12-06T13:37:16.344Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-11-20T17:49:35Z",
@@ -115,10 +123,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Critter & Guitari Organelle Pure Data patch host for Ableton Move (Schwung sound generator module)",
     "release": null
   },
   "charlesvestal/schwung-jv880": {
-    "fetchedAt": "2026-12-04T13:54:42.526Z",
+    "fetchedAt": "2026-12-06T13:37:16.815Z",
     "stars": 14,
     "license": null,
     "pushedAt": "2026-11-02T21:19:34Z",
@@ -126,24 +135,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Roland JV-880 module for Move Anything",
     "release": {
       "tag": "v0.6.2",
       "date": "2026-10-03T08:09:10Z"
     }
   },
   "legsmechanical/schwung-monomodule": {
-    "fetchedAt": "2026-12-04T13:54:43.038Z",
-    "stars": 4,
+    "fetchedAt": "2026-12-06T13:37:17.239Z",
+    "stars": 5,
     "license": "AGPL-3.0",
     "pushedAt": "2026-09-28T03:03:42Z",
     "createdAt": "2026-09-25T03:17:27Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Monomodule (Monomachine emulation) for Schwung on Ableton Move",
     "release": null
   },
   "charlesvestal/schwung-303": {
-    "fetchedAt": "2026-12-04T13:54:43.582Z",
+    "fetchedAt": "2026-12-06T13:37:17.661Z",
     "stars": 11,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-02T21:14:23Z",
@@ -151,13 +162,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "TB-303 emulator for Schwung on Ableton Move — Open303 + Devilfish + GuitarML neural overdrive",
     "release": {
       "tag": "v0.3.3",
       "date": "2026-08-31T09:42:01Z"
     }
   },
   "athousanddetails/schwung-9w9": {
-    "fetchedAt": "2026-12-04T13:54:44.000Z",
+    "fetchedAt": "2026-12-06T13:37:18.126Z",
     "stars": 3,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-27T12:54:05Z",
@@ -165,13 +177,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Move Schwung's 909 with a twist",
     "release": {
       "tag": "v2.7.2",
       "date": "2026-10-27T12:55:11Z"
     }
   },
   "chaolue/schwung-m8": {
-    "fetchedAt": "2026-12-04T13:54:44.788Z",
+    "fetchedAt": "2026-12-06T13:37:18.541Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-09-22T03:27:10Z",
@@ -179,13 +192,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "M8 LPP Emulator for Ableton Move: the Dirtywave M8's Launchpad Pro integration on Move's pads, plus named CC-mapped knobs, songs and graphics.",
     "release": {
       "tag": "v1.2.0",
       "date": "2026-09-19T20:07:53Z"
     }
   },
   "simon818/schwung-eloquence": {
-    "fetchedAt": "2026-12-04T13:54:45.294Z",
+    "fetchedAt": "2026-12-06T13:37:18.978Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-10-03T19:10:59Z",
@@ -201,11 +215,12 @@
       "tts"
     ],
     "homepage": null,
+    "description": "Replace Flite with Eloquence in Schwung's screen reader on the Ableton Move.",
     "release": null
   },
   "charlesvestal/extending-move": {
-    "fetchedAt": "2026-12-04T13:54:45.926Z",
-    "stars": 185,
+    "fetchedAt": "2026-12-06T13:37:19.435Z",
+    "stars": 186,
     "license": "MIT",
     "pushedAt": "2026-10-09T16:59:37Z",
     "createdAt": "2025-01-27T08:23:58Z",
@@ -218,10 +233,11 @@
       "samples"
     ],
     "homepage": null,
+    "description": "Tools for extending the Ableton Move. ",
     "release": null
   },
   "m-dwyer/moveforge": {
-    "fetchedAt": "2026-12-04T13:54:46.574Z",
+    "fetchedAt": "2026-12-06T13:37:19.884Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-09-08T13:03:28Z",
@@ -233,10 +249,11 @@
       "schwung"
     ],
     "homepage": null,
+    "description": "Platform for Ableton Move development",
     "release": null
   },
   "vratislav/move-set-manager": {
-    "fetchedAt": "2026-12-04T13:54:47.113Z",
+    "fetchedAt": "2026-12-06T13:37:20.299Z",
     "stars": 8,
     "license": "MIT",
     "pushedAt": "2025-09-05T10:29:16Z",
@@ -247,13 +264,14 @@
       "ableton-move"
     ],
     "homepage": null,
+    "description": "The Set Manager you wish came with Ableton Move.",
     "release": {
       "tag": "v0.4.2",
       "date": "2025-05-17T23:14:53Z"
     }
   },
   "charlesvestal/schwung-spi": {
-    "fetchedAt": "2026-12-04T13:54:47.622Z",
+    "fetchedAt": "2026-12-06T13:37:20.714Z",
     "stars": 2,
     "license": "MIT",
     "pushedAt": "2026-10-09T17:13:59Z",
@@ -261,10 +279,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "MIT-licensed LD_PRELOAD SPI interception library for Ableton Move",
     "release": null
   },
   "simoianni/ableton-move-lab": {
-    "fetchedAt": "2026-12-04T13:54:48.153Z",
+    "fetchedAt": "2026-12-06T13:37:21.206Z",
     "stars": 27,
     "license": "AGPL-3.0",
     "pushedAt": "2026-07-28T01:55:46Z",
@@ -272,10 +291,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Open tooling for running Ableton Move OS docker/raspberry PI with a browser-based control surface",
     "release": null
   },
   "possan/ableton-move-hacks": {
-    "fetchedAt": "2026-12-04T13:54:48.676Z",
+    "fetchedAt": "2026-12-06T13:37:21.726Z",
     "stars": 11,
     "license": null,
     "pushedAt": "2024-11-28T20:37:54Z",
@@ -283,11 +303,12 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "federico-pepe/push-tethered-app": {
-    "fetchedAt": "2026-12-04T13:54:49.217Z",
-    "stars": 18,
+    "fetchedAt": "2026-12-06T13:37:22.167Z",
+    "stars": 20,
     "license": null,
     "pushedAt": "2026-11-08T10:44:25Z",
     "createdAt": "2026-08-09T14:28:42Z",
@@ -299,10 +320,11 @@
       "ableton-push-hack"
     ],
     "homepage": null,
+    "description": "Desktop app to own an Ableton Push 2 / Push 3 in tethered controller mode — display, pads, buttons, encoders, LEDs",
     "release": null
   },
   "federico-pepe/pta-module-bcaseq": {
-    "fetchedAt": "2026-12-04T13:54:49.891Z",
+    "fetchedAt": "2026-12-06T13:37:22.618Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-10-10T14:23:42Z",
@@ -310,13 +332,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "BCA Seq: multi-layout MIDI step sequencer for Push (PTA module)",
     "release": {
       "tag": "v0.3.2",
       "date": "2026-10-10T14:24:01Z"
     }
   },
   "federico-pepe/pta-module-gridseq": {
-    "fetchedAt": "2026-12-04T13:54:50.359Z",
+    "fetchedAt": "2026-12-06T13:37:23.120Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-10-05T11:23:10Z",
@@ -324,10 +347,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "federico-pepe/pta-module-knobs": {
-    "fetchedAt": "2026-12-04T13:54:50.883Z",
+    "fetchedAt": "2026-12-06T13:37:23.620Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-09-30T08:45:17Z",
@@ -335,14 +359,15 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Knobs — a Node.js process module example for push-tethered-app",
     "release": {
       "tag": "v1.0.0",
       "date": "2026-08-29T12:42:28Z"
     }
   },
   "federico-pepe/ableton-push-hack": {
-    "fetchedAt": "2026-12-04T13:54:51.358Z",
-    "stars": 51,
+    "fetchedAt": "2026-12-06T13:37:24.109Z",
+    "stars": 54,
     "license": "MIT",
     "pushedAt": "2026-11-25T13:35:24Z",
     "createdAt": "2026-07-29T09:35:26Z",
@@ -353,10 +378,11 @@
       "ableton-push-hack"
     ],
     "homepage": null,
+    "description": "An unofficial extensible hack framework for Ableton Push 3 Standalone.",
     "release": null
   },
   "federico-pepe/push-hack-installer": {
-    "fetchedAt": "2026-12-04T13:54:51.954Z",
+    "fetchedAt": "2026-12-06T13:37:24.620Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-11-05T07:28:40Z",
@@ -368,10 +394,11 @@
       "ableton-push-hack"
     ],
     "homepage": null,
+    "description": "Cross-platform desktop installer for push-hack (Ableton Push 3 Standalone)",
     "release": null
   },
   "szphynx/puxenia": {
-    "fetchedAt": "2026-12-04T13:54:52.563Z",
+    "fetchedAt": "2026-12-06T13:37:25.099Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-09-24T11:50:24Z",
@@ -379,10 +406,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "running the usual suspect's waldorfXT emulation on the push 3 standalone.",
     "release": null
   },
   "federico-pepe/push-hack-braids": {
-    "fetchedAt": "2026-12-04T13:54:53.247Z",
+    "fetchedAt": "2026-12-06T13:37:25.492Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-11-08T11:34:24Z",
@@ -390,13 +418,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Standalone Braids DSP host for Ableton Push 3 - a push-hack module.",
     "release": {
       "tag": "v0.4.3-alpha",
       "date": "2026-11-08T11:34:22Z"
     }
   },
   "federico-pepe/push-hack-audio-loopback": {
-    "fetchedAt": "2026-12-04T13:54:53.844Z",
+    "fetchedAt": "2026-12-06T13:37:25.901Z",
     "stars": 0,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-07T18:00:18Z",
@@ -404,13 +433,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Virtual audio loopback device for Ableton Push 3 - a push-hack module.",
     "release": {
       "tag": "v0.3.0-alpha",
       "date": "2026-11-07T18:00:16Z"
     }
   },
   "federico-pepe/push-hack-keyboard-visualizer": {
-    "fetchedAt": "2026-12-04T13:54:54.355Z",
+    "fetchedAt": "2026-12-06T13:37:26.329Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-11-08T10:45:05Z",
@@ -418,13 +448,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Live piano-keyboard on Push 3's screen, from Live's actual sounding notes. A push-hack module, installable via Push Store.",
     "release": {
       "tag": "v0.1.9",
       "date": "2026-11-04T10:58:46Z"
     }
   },
   "federico-pepe/push-hack-automation": {
-    "fetchedAt": "2026-12-04T13:54:54.813Z",
+    "fetchedAt": "2026-12-06T13:37:26.837Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-11-08T10:44:54Z",
@@ -432,13 +463,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "LFO-style MIDI CC automation sequencer for Push 3. A push-hack module, installable via Push Hack Catalog.",
     "release": {
       "tag": "v0.1.5",
       "date": "2026-10-27T21:14:01Z"
     }
   },
   "itsrave/push-mixxx-mode": {
-    "fetchedAt": "2026-12-04T13:54:55.227Z",
+    "fetchedAt": "2026-12-06T13:37:27.266Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-10-19T17:07:17Z",
@@ -446,13 +478,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Mixxx Mode for Ableton Push 3: DJ with Mixxx on the Push in standalone mode",
     "release": {
       "tag": "v0.1.1",
       "date": "2026-10-19T17:07:10Z"
     }
   },
   "itsrave/push-random-preset": {
-    "fetchedAt": "2026-12-04T13:54:55.699Z",
+    "fetchedAt": "2026-12-06T13:37:27.626Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-09-01T15:48:50Z",
@@ -460,13 +493,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "v0.2.1",
       "date": "2026-09-01T15:48:47Z"
     }
   },
   "jguzak/tiny-push-utility": {
-    "fetchedAt": "2026-12-04T13:54:56.131Z",
+    "fetchedAt": "2026-12-06T13:37:28.104Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-10-03T00:50:46Z",
@@ -476,10 +510,11 @@
       "ableton-push-3-standalone"
     ],
     "homepage": null,
+    "description": "A utility for managing 3rd party apps running on Push 3 Standalone.",
     "release": null
   },
   "jguzak/push3-standalone-app-example": {
-    "fetchedAt": "2026-12-04T13:54:56.856Z",
+    "fetchedAt": "2026-12-06T13:37:28.531Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-09-05T20:07:43Z",
@@ -487,11 +522,12 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A boilerplate dev container and example for building user space apps for AbletonOS. ",
     "release": null
   },
   "jguzak/push-dev-tools": {
-    "fetchedAt": "2026-12-04T13:54:57.403Z",
-    "stars": 14,
+    "fetchedAt": "2026-12-06T13:37:29.035Z",
+    "stars": 15,
     "license": null,
     "pushedAt": "2026-11-18T21:47:22Z",
     "createdAt": "2025-04-30T02:14:06Z",
@@ -502,24 +538,26 @@
       "linux"
     ],
     "homepage": null,
+    "description": "Explorations and insights for the OS running on Ableton Push 3 Standalone",
     "release": {
       "tag": "2.4.2",
       "date": "2026-06-23T01:55:05Z"
     }
   },
   "thekikgen/mpc-livexplore": {
-    "fetchedAt": "2026-12-04T13:54:57.918Z",
-    "stars": 338,
+    "fetchedAt": "2026-12-06T13:37:29.548Z",
+    "stars": 339,
     "license": null,
     "pushedAt": "2026-11-11T15:40:16Z",
     "createdAt": "2019-03-19T18:37:15Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Akai MPC Live/X/Force/One  technical explorations and hacks",
     "release": null
   },
   "thekikgen/mpc-livexplore-bootstrap": {
-    "fetchedAt": "2026-12-04T13:54:58.459Z",
+    "fetchedAt": "2026-12-06T13:37:30.062Z",
     "stars": 34,
     "license": null,
     "pushedAt": "2023-11-30T16:54:29Z",
@@ -527,10 +565,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Bootstrap for Akai MPCs and Force",
     "release": null
   },
   "thekikgen/mpclivexplore-libs": {
-    "fetchedAt": "2026-12-04T13:54:58.972Z",
+    "fetchedAt": "2026-12-06T13:37:30.438Z",
     "stars": 30,
     "license": "CC0-1.0",
     "pushedAt": "2023-12-13T08:41:32Z",
@@ -538,10 +577,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Special libraries and code for MPC and Force devices",
     "release": null
   },
   "bonsaipanda/mpc-force-ssh-firmwares": {
-    "fetchedAt": "2026-12-04T13:54:59.466Z",
+    "fetchedAt": "2026-12-06T13:37:30.912Z",
     "stars": 30,
     "license": "Unlicense",
     "pushedAt": "2026-06-20T11:52:44Z",
@@ -549,10 +589,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Modified AKAI MPC and FORCE firmwares with SSH and mouse control enabled.",
     "release": null
   },
   "mockbatheborg/mockbamod": {
-    "fetchedAt": "2026-12-04T13:55:00.039Z",
+    "fetchedAt": "2026-12-06T13:37:31.347Z",
     "stars": 73,
     "license": null,
     "pushedAt": "2025-11-10T20:31:04Z",
@@ -560,10 +601,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Akai Force Modded Firmware",
     "release": null
   },
   "nzimas/granola-openmpc": {
-    "fetchedAt": "2026-12-04T13:55:00.621Z",
+    "fetchedAt": "2026-12-06T13:37:31.789Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-08-26T09:33:52Z",
@@ -571,10 +613,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Granola MPC - Multitrack granular synthesizer for the Akai MPC One (Gen 1)",
     "release": null
   },
   "mmiroshnikov/akai_standalone_remap": {
-    "fetchedAt": "2026-12-04T13:55:01.339Z",
+    "fetchedAt": "2026-12-06T13:37:32.271Z",
     "stars": 4,
     "license": "MIT",
     "pushedAt": "2026-10-05T22:26:49Z",
@@ -582,38 +625,41 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Remap hardware buttons on standalone Akai MPC / Force: any screen from any button, double taps, long presses, Shift layers (LD_PRELOAD MIDI shim)",
     "release": null
   },
   "sd88me/mpc-vst-plugins": {
-    "fetchedAt": "2026-12-04T13:55:02.151Z",
-    "stars": 232,
+    "fetchedAt": "2026-12-06T13:37:32.902Z",
+    "stars": 237,
     "license": null,
-    "pushedAt": "2026-12-04T12:31:33Z",
+    "pushedAt": "2026-12-06T13:05:22Z",
     "createdAt": "2026-09-23T12:38:55Z",
     "archived": false,
     "topics": [],
     "homepage": "https://open-mpc.github.io/mpc-vst-plugins/",
+    "description": "Native VST2 plugins with MPC screen skins for Akai MPC OS standalone.",
     "release": {
       "tag": "desktop-v2.0.1",
       "date": "2026-11-13T03:02:10Z"
     }
   },
   "poloq-instruments/mpc-vst-manager": {
-    "fetchedAt": "2026-12-04T13:55:02.977Z",
-    "stars": 4,
+    "fetchedAt": "2026-12-06T13:37:33.473Z",
+    "stars": 5,
     "license": "MIT",
     "pushedAt": "2026-10-11T17:26:36Z",
     "createdAt": "2026-10-02T22:30:17Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Plugin Manager for MPC / Force: install, update and remove mpc-vst-plugins catalog plugins from the MPC screen",
     "release": {
       "tag": "v1.2.0",
       "date": "2026-10-11T17:26:36Z"
     }
   },
   "sd88me/mpc-vst-machinedrum": {
-    "fetchedAt": "2026-12-04T13:55:03.463Z",
+    "fetchedAt": "2026-12-06T13:37:33.874Z",
     "stars": 26,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-22T09:56:21Z",
@@ -621,27 +667,29 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Machinedrum SPS-1 UW sound engine as a native VST2 instrument for Akai MPC OS standalone devices",
     "release": {
       "tag": "v1.0.5",
       "date": "2026-11-11T23:56:13Z"
     }
   },
   "sd88me/mpc-vst-monomodule": {
-    "fetchedAt": "2026-12-04T13:55:04.016Z",
-    "stars": 24,
+    "fetchedAt": "2026-12-06T13:37:34.238Z",
+    "stars": 25,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-22T09:55:39Z",
     "createdAt": "2026-09-26T03:10:13Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Monomodule (Monomachine DSP56300 emulation) as an Akai Force/MPC OS VST2 plugin, via mpc-vst-plugins",
     "release": {
       "tag": "v1.0.4",
       "date": "2026-11-04T12:20:07Z"
     }
   },
   "sd88me/mpc-vst-jv880": {
-    "fetchedAt": "2026-12-04T13:55:04.470Z",
+    "fetchedAt": "2026-12-06T13:37:34.672Z",
     "stars": 21,
     "license": null,
     "pushedAt": "2026-11-22T01:27:05Z",
@@ -649,13 +697,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "JV-880 Emulator VST Plugin for MPC OS",
     "release": {
       "tag": "v2.0.4",
       "date": "2026-11-22T01:27:10Z"
     }
   },
   "sunskiefer/lxr02xxl": {
-    "fetchedAt": "2026-12-04T13:55:04.969Z",
+    "fetchedAt": "2026-12-06T13:37:35.139Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2026-10-25T07:44:59Z",
@@ -663,13 +712,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "The Sonic Potions + Erica Synths LXR-02 drum machine, modded, as a plugin instrument for the Akai Force / MPC: the whole panel on one page, LXR02Open’s voices, randomizers and the Hrtl DLC presets.",
     "release": {
       "tag": "v0.6.1",
       "date": "2026-10-23T16:22:37Z"
     }
   },
   "stampman3000-jpg/mpc-tributary": {
-    "fetchedAt": "2026-12-04T13:55:05.399Z",
+    "fetchedAt": "2026-12-06T13:37:35.579Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-04T09:13:11Z",
@@ -677,13 +727,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Tributary plays one Elektron Overbridge output per Akai MPC plugin track over USB.",
     "release": {
       "tag": "v1.3.0",
       "date": "2026-11-25T18:46:13Z"
     }
   },
   "macdigi/force-link-audio": {
-    "fetchedAt": "2026-12-04T13:55:05.850Z",
+    "fetchedAt": "2026-12-06T13:37:36.002Z",
     "stars": 5,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-14T21:32:25Z",
@@ -691,13 +742,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Stream the Akai Force's audio over the network as an Ableton Link Audio channel, with the Force fully standalone and its pads lit. A MockbaMod addon.",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-10-14T14:46:12Z"
     }
   },
   "frankvonwelt/mpcprojectmanager": {
-    "fetchedAt": "2026-12-04T13:55:06.347Z",
+    "fetchedAt": "2026-12-06T13:37:36.406Z",
     "stars": 17,
     "license": null,
     "pushedAt": "2026-04-14T01:36:47Z",
@@ -713,10 +765,11 @@
       "synthesizer"
     ],
     "homepage": null,
+    "description": "Tool to manage latest generation of Akai MPC Project files like MPC Live 1/2, MPC X or MPC one. ",
     "release": null
   },
   "steven-law/forcemodding": {
-    "fetchedAt": "2026-12-04T13:55:06.911Z",
+    "fetchedAt": "2026-12-06T13:37:36.835Z",
     "stars": 2,
     "license": null,
     "pushedAt": "2025-03-02T15:22:28Z",
@@ -724,10 +777,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "a collection of instructions to mod the akai force (probably also mpc range)",
     "release": null
   },
   "bcrowe306/mpc-one-control-mode-midi-protocol": {
-    "fetchedAt": "2026-12-04T13:55:07.531Z",
+    "fetchedAt": "2026-12-06T13:37:37.300Z",
     "stars": 5,
     "license": null,
     "pushedAt": "2024-09-03T01:45:33Z",
@@ -735,24 +789,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "keremimo/melodee-sample": {
-    "fetchedAt": "2026-12-04T13:55:08.137Z",
-    "stars": 99,
+    "fetchedAt": "2026-12-06T13:37:37.742Z",
+    "stars": 101,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-04T08:19:11Z",
+    "pushedAt": "2026-12-06T12:24:44Z",
     "createdAt": "2026-11-10T20:47:14Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Melodee groovebox for the Akai MPC Sample, on sample-base",
     "release": {
-      "tag": "v0.12.0",
-      "date": "2026-12-03T20:53:31Z"
+      "tag": "v0.13.1",
+      "date": "2026-12-06T12:25:31Z"
     }
   },
   "keremimo/mpc-vst-plaits": {
-    "fetchedAt": "2026-12-04T13:55:08.633Z",
+    "fetchedAt": "2026-12-06T13:37:38.230Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-11-22T14:58:27Z",
@@ -760,13 +816,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Mutable Instruments Plaits for MPC OS: all 24 models, polyphonic, mod matrix, touchscreen skin.",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-11-12T20:15:40Z"
     }
   },
   "ioma8/mpc-minimod": {
-    "fetchedAt": "2026-12-04T13:55:09.083Z",
+    "fetchedAt": "2026-12-06T13:37:38.690Z",
     "stars": 17,
     "license": "MIT",
     "pushedAt": "2026-12-04T11:31:09Z",
@@ -779,13 +836,14 @@
       "sampler"
     ],
     "homepage": null,
+    "description": "A Rust mod for the Akai MPC Sample, built on mpc-sample-sdk. AutoTrim, Recent Samples, chopping, effects, synth, looper, and optional Moonshine voice dictation.",
     "release": {
       "tag": "v0.12.0",
       "date": "2026-12-01T22:03:25Z"
     }
   },
   "m45k/open500": {
-    "fetchedAt": "2026-12-04T13:55:09.582Z",
+    "fetchedAt": "2026-12-06T13:37:39.129Z",
     "stars": 25,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T23:57:47Z",
@@ -793,10 +851,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://m45k.github.io/open500/",
+    "description": "Native add-ons for the Akai MPC500 (OS 1.31): in-browser patcher, HUB, Auto Chop",
     "release": null
   },
   "cyriux/mpcmaid": {
-    "fetchedAt": "2026-12-04T13:55:10.119Z",
+    "fetchedAt": "2026-12-06T13:37:39.537Z",
     "stars": 46,
     "license": "LGPL-2.1",
     "pushedAt": "2020-04-24T14:07:38Z",
@@ -804,10 +863,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "MPC Maid is a software editor for the Akai MPC 1000, MPC 2500, and MPC 500, for Mac, PC, and other platforms (Java) ",
     "release": null
   },
   "joj0/mpc1k-seq": {
-    "fetchedAt": "2026-12-04T13:55:10.684Z",
+    "fetchedAt": "2026-12-06T13:37:39.982Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2020-01-18T10:23:28Z",
@@ -815,13 +875,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "an AKAI MPC 1000 sequence file command line utility",
     "release": {
       "tag": "v1.2",
       "date": "2020-01-17T07:55:22Z"
     }
   },
   "dariuszchynek/mpc2000_2000xl_mod_pack": {
-    "fetchedAt": "2026-12-04T13:55:11.413Z",
+    "fetchedAt": "2026-12-06T13:37:40.529Z",
     "stars": 23,
     "license": null,
     "pushedAt": "2026-09-20T19:37:35Z",
@@ -829,10 +890,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eight MPC2000 Classic and MPC2000XL firmware modification sources. ",
     "release": null
   },
   "izzyreal/akaifat": {
-    "fetchedAt": "2026-12-04T13:55:12.012Z",
+    "fetchedAt": "2026-12-06T13:37:40.945Z",
     "stars": 5,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-20T20:00:14Z",
@@ -840,10 +902,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "C++ library to read/write Akai FAT16 volumes with 16.3 file names (MPC2000/MPC2000XL)",
     "release": null
   },
   "maseology/pympc2000xl": {
-    "fetchedAt": "2026-12-04T13:55:12.554Z",
+    "fetchedAt": "2026-12-06T13:37:41.366Z",
     "stars": 8,
     "license": "MIT",
     "pushedAt": "2022-09-27T13:56:12Z",
@@ -851,10 +914,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A Python reader/writer of Akai MPC2000XL *.PGM and *.SND files.",
     "release": null
   },
   "p3r7/mpc-2000-floppy-extractor": {
-    "fetchedAt": "2026-12-04T13:55:13.140Z",
+    "fetchedAt": "2026-12-06T13:37:41.820Z",
     "stars": 8,
     "license": "MIT",
     "pushedAt": "2021-04-14T12:43:43Z",
@@ -867,13 +931,14 @@
       "kaitai"
     ],
     "homepage": null,
+    "description": "💾 Extract files from an Akai MPC 2000 floppy ",
     "release": null
   },
   "izzyreal/vmpc-juce": {
-    "fetchedAt": "2026-12-04T13:55:13.712Z",
+    "fetchedAt": "2026-12-06T13:37:42.259Z",
     "stars": 265,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-02T16:02:06Z",
+    "pushedAt": "2026-12-04T17:15:25Z",
     "createdAt": "2018-01-11T18:42:31Z",
     "archived": false,
     "topics": [
@@ -888,13 +953,14 @@
       "virtual"
     ],
     "homepage": null,
+    "description": "JUCE implementation of VMPC2000XL",
     "release": {
       "tag": "v0.9.21",
       "date": "2026-11-20T19:55:16Z"
     }
   },
   "dariuszchynek/mpc2000xl-emulator": {
-    "fetchedAt": "2026-12-04T13:55:14.165Z",
+    "fetchedAt": "2026-12-06T13:37:42.678Z",
     "stars": 16,
     "license": null,
     "pushedAt": "2026-09-18T09:02:55Z",
@@ -902,10 +968,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Experimental MPC2000XL emulator with a MAME-based engine.",
     "release": null
   },
   "tuth/mpc3k-vst": {
-    "fetchedAt": "2026-12-04T13:55:14.780Z",
+    "fetchedAt": "2026-12-06T13:37:43.118Z",
     "stars": 18,
     "license": "GPL-3.0",
     "pushedAt": "2026-08-04T17:13:30Z",
@@ -913,13 +980,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "MPC3K-VST - independent VST3/AU emulation of the Akai MPC3000 (MAME + JUCE). Personal/preservation use; no ROMs included.",
     "release": {
       "tag": "v1.2",
       "date": "2026-08-04T17:13:30Z"
     }
   },
   "angellinares/bstp_firmware_explore": {
-    "fetchedAt": "2026-12-04T13:55:15.196Z",
+    "fetchedAt": "2026-12-06T13:37:43.621Z",
     "stars": 9,
     "license": null,
     "pushedAt": "2026-10-17T04:11:38Z",
@@ -927,10 +995,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A repository to explore the bstp firmware",
     "release": null
   },
   "konsumer/beatstep-cli": {
-    "fetchedAt": "2026-12-04T13:55:15.817Z",
+    "fetchedAt": "2026-12-06T13:37:44.023Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2022-12-09T02:30:17Z",
@@ -938,13 +1007,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Cross-platform CLI program to control Arturia BeatStep",
     "release": {
       "tag": "v0.0.1",
       "date": "2022-12-07T14:03:08Z"
     }
   },
   "jamisonx-dev/beatstep-pro-handler": {
-    "fetchedAt": "2026-12-04T13:55:16.330Z",
+    "fetchedAt": "2026-12-06T13:37:44.488Z",
     "stars": 3,
     "license": "MIT",
     "pushedAt": "2026-11-05T23:09:54Z",
@@ -952,10 +1022,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Read/write every Arturia BeatStep Pro config parameter over USB SysEx, headless — Python + CLI. Verified against real hardware.",
     "release": null
   },
   "konsumer/beatstep-analysis": {
-    "fetchedAt": "2026-12-04T13:55:16.948Z",
+    "fetchedAt": "2026-12-06T13:37:44.920Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2025-01-31T03:20:15Z",
@@ -963,10 +1034,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Looking into making custom firmware for Arturia Beatstep",
     "release": null
   },
   "rndpatch/keystep37-research": {
-    "fetchedAt": "2026-12-04T13:55:17.626Z",
+    "fetchedAt": "2026-12-06T13:37:45.397Z",
     "stars": 10,
     "license": "MIT",
     "pushedAt": "2026-09-20T11:48:08Z",
@@ -974,10 +1046,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Arturia KeyStep 37 firmware research project",
     "release": null
   },
   "bauerc/keystepproplus": {
-    "fetchedAt": "2026-12-04T13:55:18.171Z",
+    "fetchedAt": "2026-12-06T13:37:45.882Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-09-12T15:39:04Z",
@@ -985,10 +1058,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A tool that aims to take Keystep Pro project files and transform them into midi files and vice versa",
     "release": null
   },
   "jim-bitbot/keystep37-mod-1-public": {
-    "fetchedAt": "2026-12-04T13:55:18.648Z",
+    "fetchedAt": "2026-12-06T13:37:46.312Z",
     "stars": 4,
     "license": "MIT",
     "pushedAt": "2026-09-23T21:16:17Z",
@@ -996,10 +1070,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Arturia KeyStep 37 firmware 1.1.6 reverse-engineering notes (derived, not vendor material)",
     "release": null
   },
   "dagargo/microdude": {
-    "fetchedAt": "2026-12-04T13:55:19.150Z",
+    "fetchedAt": "2026-12-06T13:37:46.705Z",
     "stars": 22,
     "license": "GPL-3.0",
     "pushedAt": "2025-09-07T08:01:02Z",
@@ -1007,10 +1082,11 @@
     "archived": true,
     "topics": [],
     "homepage": null,
+    "description": "Editor for Arturia MicroBrute",
     "release": null
   },
   "mebitek/midi2mbseq": {
-    "fetchedAt": "2026-12-04T13:55:19.657Z",
+    "fetchedAt": "2026-12-06T13:37:47.166Z",
     "stars": 4,
     "license": "Apache-2.0",
     "pushedAt": "2018-02-17T10:26:13Z",
@@ -1018,10 +1094,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "mid file to mbseq (Microbrute sequence) converter",
     "release": null
   },
   "doriamxyz/freakswap": {
-    "fetchedAt": "2026-12-04T13:55:20.217Z",
+    "fetchedAt": "2026-12-06T13:37:47.650Z",
     "stars": 7,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-21T19:22:55Z",
@@ -1029,10 +1106,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial browser tool to swap one MicroFreak synth engine with an engine adapted from Mutable Instruments Plaits.",
     "release": null
   },
   "thisfreakdoesntexist/thisfirmwaredoesnotexist": {
-    "fetchedAt": "2026-12-04T13:55:20.751Z",
+    "fetchedAt": "2026-12-06T13:37:48.039Z",
     "stars": 21,
     "license": "MIT",
     "pushedAt": "2026-10-29T13:48:50Z",
@@ -1047,35 +1125,38 @@
       "synthesizer"
     ],
     "homepage": null,
+    "description": "ThisFirmwareDoesNotExist presents freakpatch: community firmware patches for the Arturia MicroFreak, applied to your own official update file. Plus docs for building your own.",
     "release": null
   },
   "kmorrill/freakout": {
-    "fetchedAt": "2026-12-04T13:55:21.237Z",
-    "stars": 20,
+    "fetchedAt": "2026-12-06T13:37:48.554Z",
+    "stars": 21,
     "license": "MIT",
     "pushedAt": "2026-08-02T15:27:54Z",
     "createdAt": "2026-08-02T14:57:54Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Open lossless JSON patch tools and direct USB/MIDI transport for Arturia MiniFreak and MicroFreak",
     "release": null
   },
   "giovannibitbybit/managefreak": {
-    "fetchedAt": "2026-12-04T13:55:21.812Z",
-    "stars": 47,
+    "fetchedAt": "2026-12-06T13:37:49.007Z",
+    "stars": 48,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-07T15:25:38Z",
     "createdAt": "2026-08-26T19:45:29Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Feature complete open-source preset manager for the Arturia MicroFreak. It supports Windows (also portable), Linux and MacOS.",
     "release": {
       "tag": "v1.2.3",
       "date": "2026-10-07T15:30:21Z"
     }
   },
   "mtizim/minifreak_sample_conv": {
-    "fetchedAt": "2026-12-04T13:55:22.377Z",
+    "fetchedAt": "2026-12-06T13:37:49.432Z",
     "stars": 13,
     "license": null,
     "pushedAt": "2025-06-11T11:19:45Z",
@@ -1083,10 +1164,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A minifreak sample converter to enable user samples",
     "release": null
   },
   "francoisgeorgy/microfreak-reverse": {
-    "fetchedAt": "2026-12-04T13:55:22.925Z",
+    "fetchedAt": "2026-12-06T13:37:49.795Z",
     "stars": 7,
     "license": null,
     "pushedAt": "2023-01-04T09:17:07Z",
@@ -1094,10 +1176,11 @@
     "archived": true,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "mrf-r/neutron": {
-    "fetchedAt": "2026-12-04T13:55:23.503Z",
+    "fetchedAt": "2026-12-06T13:37:50.263Z",
     "stars": 30,
     "license": "GPL-3.0",
     "pushedAt": "2026-06-23T14:14:31Z",
@@ -1105,13 +1188,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Alternate firmware for Behringer Neutron synthesizer",
     "release": {
       "tag": "r15f",
       "date": "2026-06-23T13:52:20Z"
     }
   },
   "tracelistener/rd6-scatter": {
-    "fetchedAt": "2026-12-04T13:55:23.953Z",
+    "fetchedAt": "2026-12-06T13:37:50.694Z",
     "stars": 15,
     "license": null,
     "pushedAt": "2026-10-23T15:51:45Z",
@@ -1119,10 +1203,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://tracelistener.github.io/rd6-scatter/",
+    "description": "Custom firmware for the Behringer RD-6: Roll, Ratchet, Slice and Cut effects, playback directions and a mute and roll mode, installed from a browser updater.",
     "release": null
   },
   "masc4ii/configuratormodeld": {
-    "fetchedAt": "2026-12-04T13:55:24.584Z",
+    "fetchedAt": "2026-12-06T13:37:51.172Z",
     "stars": 22,
     "license": "GPL-3.0",
     "pushedAt": "2018-08-17T20:18:37Z",
@@ -1130,10 +1215,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A easy configurator for Behringer Model D",
     "release": null
   },
   "dominotree/moskito": {
-    "fetchedAt": "2026-12-04T13:55:25.074Z",
+    "fetchedAt": "2026-12-06T13:37:51.548Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2021-04-24T22:09:36Z",
@@ -1141,10 +1227,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "From-scratch Casio SK-1 reimplementation",
     "release": null
   },
   "freemark/eyesy-stereopsis": {
-    "fetchedAt": "2026-12-04T13:55:25.687Z",
+    "fetchedAt": "2026-12-06T13:37:51.917Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-10-20T00:24:36Z",
@@ -1152,11 +1239,12 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A faster engine and thirteen new audio-reactive modes for the Critter & Guitari EYESY (OS v3.1), installed over WiFi with one command. Unofficial.",
     "release": null
   },
   "laamaa/m8c": {
-    "fetchedAt": "2026-12-04T13:55:26.293Z",
-    "stars": 625,
+    "fetchedAt": "2026-12-06T13:37:52.364Z",
+    "stars": 626,
     "license": null,
     "pushedAt": "2026-11-12T17:47:46Z",
     "createdAt": "2021-04-14T14:38:58Z",
@@ -1165,13 +1253,14 @@
       "m8tracker"
     ],
     "homepage": null,
+    "description": "Cross-platform M8 tracker headless client",
     "release": {
       "tag": "v2.2.3",
       "date": "2026-01-14T11:36:09Z"
     }
   },
   "asynkayo/rm8": {
-    "fetchedAt": "2026-12-04T13:55:26.775Z",
+    "fetchedAt": "2026-12-06T13:37:52.751Z",
     "stars": 62,
     "license": "MIT",
     "pushedAt": "2023-05-24T20:10:15Z",
@@ -1183,13 +1272,14 @@
       "rust"
     ],
     "homepage": null,
+    "description": "M8 headless display - Rust",
     "release": {
       "tag": "v0.5.3",
       "date": "2022-01-09T09:20:44Z"
     }
   },
   "rowdyvoyeur/m8c-rpi4": {
-    "fetchedAt": "2026-12-04T13:55:27.517Z",
+    "fetchedAt": "2026-12-06T13:37:53.341Z",
     "stars": 195,
     "license": null,
     "pushedAt": "2026-06-12T23:13:35Z",
@@ -1205,10 +1295,11 @@
       "synthesizer"
     ],
     "homepage": "https://www.m8tracker.top/",
+    "description": "M8 Tracker Headless Client for Raspberry Pi 4 Model B.",
     "release": null
   },
   "adwuard/trackerkb": {
-    "fetchedAt": "2026-12-04T13:55:28.095Z",
+    "fetchedAt": "2026-12-06T13:37:53.742Z",
     "stars": 131,
     "license": "MIT",
     "pushedAt": "2025-01-03T12:51:47Z",
@@ -1224,13 +1315,14 @@
       "openhardware"
     ],
     "homepage": null,
+    "description": "Tracker Keyboard. A Dirtywave M8 Headless Build",
     "release": {
       "tag": "1.1.0_HW_REV-C",
       "date": "2024-07-10T05:03:09Z"
     }
   },
   "whitlockjc/m8-js": {
-    "fetchedAt": "2026-12-04T13:55:28.546Z",
+    "fetchedAt": "2026-12-06T13:37:54.139Z",
     "stars": 54,
     "license": "Apache-2.0",
     "pushedAt": "2023-03-23T21:28:33Z",
@@ -1238,10 +1330,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "JavaScript library for parsing Dirtywave M8 files, complete with a CLI for interacting with M8 files.",
     "release": null
   },
   "karimkfoure/m8emu": {
-    "fetchedAt": "2026-12-04T13:55:29.095Z",
+    "fetchedAt": "2026-12-06T13:37:54.623Z",
     "stars": 19,
     "license": null,
     "pushedAt": "2026-11-23T15:23:18Z",
@@ -1254,16 +1347,17 @@
       "teensy"
     ],
     "homepage": "https://m8.sidequesting.online/",
+    "description": "Experimental emulator for Dirtywave M8 Headless firmware 6.5.2C",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-10-29T08:31:36Z"
     }
   },
   "elekloader/elekloader": {
-    "fetchedAt": "2026-12-04T13:55:29.543Z",
-    "stars": 142,
+    "fetchedAt": "2026-12-06T13:37:55.085Z",
+    "stars": 143,
     "license": "GPL-2.0",
-    "pushedAt": "2026-12-04T12:59:20Z",
+    "pushedAt": "2026-12-06T11:25:51Z",
     "createdAt": "2026-09-26T02:50:26Z",
     "archived": false,
     "topics": [
@@ -1279,38 +1373,41 @@
       "sysex"
     ],
     "homepage": "https://elekloader.github.io/elekloader/",
+    "description": "An open modding platform for Elektron instruments: a shop of mods, a builder (in your browser or on your computer) that makes a custom OS from your own stock file, and an SDK and shared core for mod makers. Digitakt, Digitone, Octatrack, Model:Cycles/Samples, Analog Rytm and Four, Digitakt II, Digitone II.",
     "release": {
       "tag": "v0.12.1",
       "date": "2026-12-04T05:46:48Z"
     }
   },
   "repeat98/modwerk": {
-    "fetchedAt": "2026-12-04T13:55:30.114Z",
-    "stars": 73,
+    "fetchedAt": "2026-12-06T13:37:55.472Z",
+    "stars": 74,
     "license": null,
-    "pushedAt": "2026-12-04T12:58:45Z",
+    "pushedAt": "2026-12-06T13:37:16Z",
     "createdAt": "2026-10-01T06:53:42Z",
     "archived": false,
     "topics": [],
     "homepage": "https://modwerk.app/",
+    "description": null,
     "release": null
   },
   "mischa85/elektron-firmware-tool": {
-    "fetchedAt": "2026-12-04T13:55:30.680Z",
-    "stars": 144,
+    "fetchedAt": "2026-12-06T13:37:55.859Z",
+    "stars": 145,
     "license": "MIT",
     "pushedAt": "2026-09-08T19:49:36Z",
     "createdAt": "2026-07-22T17:03:49Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "dagargo/elektroid": {
-    "fetchedAt": "2026-12-04T13:55:31.218Z",
-    "stars": 446,
+    "fetchedAt": "2026-12-06T13:37:56.347Z",
+    "stars": 448,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-02T06:14:32Z",
+    "pushedAt": "2026-12-05T11:04:32Z",
     "createdAt": "2019-09-25T20:24:56Z",
     "archived": false,
     "topics": [
@@ -1318,14 +1415,15 @@
       "midi"
     ],
     "homepage": "https://dagargo.github.io/elektroid/",
+    "description": "Sample and MIDI device manager",
     "release": {
       "tag": "3.4",
       "date": "2026-08-22T07:27:45Z"
     }
   },
   "dagargo/overwitch": {
-    "fetchedAt": "2026-12-04T13:55:31.725Z",
-    "stars": 246,
+    "fetchedAt": "2026-12-06T13:37:56.798Z",
+    "stars": 247,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-02T06:40:26Z",
     "createdAt": "2021-04-11T11:13:36Z",
@@ -1337,13 +1435,14 @@
       "usb"
     ],
     "homepage": "https://dagargo.github.io/overwitch/",
+    "description": "JACK client for Overbridge devices",
     "release": {
       "tag": "2.2",
       "date": "2025-12-21T11:17:26Z"
     }
   },
   "roblg/ghidra-dsp56300": {
-    "fetchedAt": "2026-12-04T13:55:32.190Z",
+    "fetchedAt": "2026-12-06T13:37:57.307Z",
     "stars": 3,
     "license": "Apache-2.0",
     "pushedAt": "2026-10-08T13:41:36Z",
@@ -1359,13 +1458,14 @@
       "sleigh"
     ],
     "homepage": null,
+    "description": "Ghidra processor extension for the Motorola/Freescale DSP56300 family (DSP5630x/5636x/5672x): SLEIGH language, hardware loops, loop-end analyzer",
     "release": {
       "tag": "v0.0.7",
       "date": "2026-10-08T13:42:39Z"
     }
   },
   "gdeo607/rytm1_mods": {
-    "fetchedAt": "2026-12-04T13:55:32.678Z",
+    "fetchedAt": "2026-12-06T13:37:57.744Z",
     "stars": 15,
     "license": null,
     "pushedAt": "2026-09-28T14:04:18Z",
@@ -1373,10 +1473,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial community firmware mods for the Analog Rytm MK1 (OS 1.73): SMP CUT per-track low/high cut, euclid accents, velocity humanise",
     "release": null
   },
   "bandersong/chopshop": {
-    "fetchedAt": "2026-12-04T13:55:33.189Z",
+    "fetchedAt": "2026-12-06T13:37:58.171Z",
     "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T13:29:43Z",
@@ -1384,21 +1485,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Browser firmware builder for Elektron Analog Rytm MK1/MKII and Analog Keys mods. Unofficial. Your own OS file never leaves your computer.",
     "release": null
   },
   "trigcondition/sidecar-expander": {
-    "fetchedAt": "2026-12-04T13:55:33.741Z",
+    "fetchedAt": "2026-12-06T13:37:58.549Z",
     "stars": 14,
     "license": "GPL-2.0",
-    "pushedAt": "2026-12-03T07:33:41Z",
+    "pushedAt": "2026-12-05T18:21:05Z",
     "createdAt": "2026-10-19T12:30:14Z",
     "archived": false,
     "topics": [],
     "homepage": "https://trigcondition.github.io/sidecar-expander/",
+    "description": "Sidecar | Expander: a Raspberry Pi 4 or Teensy 4.1 voice and effects expander for the Analog Rytm MKII (unofficial)",
     "release": null
   },
   "connorway32/rytm-mods-src": {
-    "fetchedAt": "2026-12-04T13:55:34.477Z",
+    "fetchedAt": "2026-12-06T13:37:59.184Z",
     "stars": 5,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-29T15:22:16Z",
@@ -1406,21 +1509,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Source code for MrScruff's ARMkII Modifications",
     "release": null
   },
   "stampman3000-jpg/rytm-builder": {
-    "fetchedAt": "2026-12-04T13:55:35.262Z",
-    "stars": 2,
+    "fetchedAt": "2026-12-06T13:37:59.791Z",
+    "stars": 3,
     "license": null,
     "pushedAt": "2026-11-28T08:41:53Z",
     "createdAt": "2026-10-04T15:53:38Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Mac app to compose Analog Rytm patterns and kits from sysex dumps into a new project .syx",
     "release": null
   },
   "bsp2/libanalogrytm": {
-    "fetchedAt": "2026-12-04T13:55:35.834Z",
+    "fetchedAt": "2026-12-06T13:38:00.211Z",
     "stars": 72,
     "license": "MIT",
     "pushedAt": "2023-12-21T13:43:48Z",
@@ -1428,10 +1533,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Portable Sysex Library for the Elektron Analog Rytm Drum Computer",
     "release": null
   },
   "ethernet8023/rytm-fw-re": {
-    "fetchedAt": "2026-12-04T13:55:36.337Z",
+    "fetchedAt": "2026-12-06T13:38:00.613Z",
     "stars": 9,
     "license": null,
     "pushedAt": "2026-10-13T19:03:52Z",
@@ -1446,10 +1552,11 @@
       "reverse-engineering"
     ],
     "homepage": null,
+    "description": "Reverse engineering the Elektron Analog Rytm MKII OS (1.74): container format, boot contract, display pipeline — plus a from-source replacement firmware. Facts and own code only, no Elektron firmware.",
     "release": null
   },
   "genosdk/analog-rytm-mkii-research": {
-    "fetchedAt": "2026-12-04T13:55:36.899Z",
+    "fetchedAt": "2026-12-06T13:38:01.049Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-09-25T08:48:11Z",
@@ -1457,10 +1564,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "gdeo607/digi1_mods": {
-    "fetchedAt": "2026-12-04T13:55:37.530Z",
+    "fetchedAt": "2026-12-06T13:38:01.500Z",
     "stars": 36,
     "license": null,
     "pushedAt": "2026-10-21T08:26:10Z",
@@ -1468,11 +1576,12 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "soejrd/digisophie": {
-    "fetchedAt": "2026-12-04T13:55:38.073Z",
-    "stars": 69,
+    "fetchedAt": "2026-12-06T13:38:01.918Z",
+    "stars": 70,
     "license": "MIT",
     "pushedAt": "2026-10-26T16:08:25Z",
     "createdAt": "2026-09-30T20:54:32Z",
@@ -1482,13 +1591,14 @@
       "elektron"
     ],
     "homepage": null,
+    "description": "Digitakt 1 machine based on Sophie-for-schwung",
     "release": {
       "tag": "v1.2.0",
       "date": "2026-10-26T16:08:36Z"
     }
   },
   "alez22/digistring": {
-    "fetchedAt": "2026-12-04T13:55:38.541Z",
+    "fetchedAt": "2026-12-06T13:38:02.341Z",
     "stars": 10,
     "license": "MIT",
     "pushedAt": "2026-10-29T09:02:39Z",
@@ -1499,13 +1609,14 @@
       "elektron"
     ],
     "homepage": "https://alez22.github.io/digistring/",
+    "description": "STRING: a Karplus-Strong plucked string machine for the original Digitakt (elekloader mod)",
     "release": {
       "tag": "v0.8.0",
       "date": "2026-10-05T22:15:32Z"
     }
   },
   "mtalikka/dt-fm": {
-    "fetchedAt": "2026-12-04T13:55:39.050Z",
+    "fetchedAt": "2026-12-06T13:38:02.811Z",
     "stars": 20,
     "license": "MIT",
     "pushedAt": "2026-11-19T17:41:17Z",
@@ -1513,13 +1624,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "4-op FM synthesis for Digitakt 1, based on digisophie by soejrd",
     "release": {
       "tag": "v1.2.1",
       "date": "2026-10-09T21:17:00Z"
     }
   },
   "lucykowal/digigrain": {
-    "fetchedAt": "2026-12-04T13:55:39.512Z",
+    "fetchedAt": "2026-12-06T13:38:03.241Z",
     "stars": 6,
     "license": null,
     "pushedAt": "2026-10-04T07:33:13Z",
@@ -1527,10 +1639,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Granular SRC engine for a certain 8 voice drum computer and sampler",
     "release": null
   },
   "irpina/digislicer": {
-    "fetchedAt": "2026-12-04T13:55:40.010Z",
+    "fetchedAt": "2026-12-06T13:38:03.709Z",
     "stars": 51,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-20T01:38:07Z",
@@ -1538,13 +1651,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Slicer for the Digitakt Mk1",
     "release": {
       "tag": "v2.5",
       "date": "2026-10-20T01:38:07Z"
     }
   },
   "irpina/digineighbor": {
-    "fetchedAt": "2026-12-04T13:55:40.732Z",
+    "fetchedAt": "2026-12-06T13:38:04.133Z",
     "stars": 11,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-09T03:31:13Z",
@@ -1552,13 +1666,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Neighbor Machine for the Digitakt Mk1 ",
     "release": {
       "tag": "v0.6",
       "date": "2026-10-02T00:45:19Z"
     }
   },
   "digialchemydsp/digifilter": {
-    "fetchedAt": "2026-12-04T13:55:41.245Z",
+    "fetchedAt": "2026-12-06T13:38:04.598Z",
     "stars": 24,
     "license": null,
     "pushedAt": "2026-10-24T11:44:37Z",
@@ -1566,13 +1681,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Extra per-track filter modes (BP/BP2/COMB/TRASH) for the Elektron Digitakt mk1 (OS 1.53), as an elekloader mod.",
     "release": {
       "tag": "v1.3",
       "date": "2026-10-24T11:44:47Z"
     }
   },
   "alez22/digirta": {
-    "fetchedAt": "2026-12-04T13:55:41.760Z",
+    "fetchedAt": "2026-12-06T13:38:05.107Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-10-04T11:33:20Z",
@@ -1580,10 +1696,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "This is a RTA meter for Digitakt I ",
     "release": null
   },
   "irpina/digihealth": {
-    "fetchedAt": "2026-12-04T13:55:42.536Z",
+    "fetchedAt": "2026-12-06T13:38:05.749Z",
     "stars": 10,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-07T20:23:24Z",
@@ -1591,13 +1708,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A Performance and Diagnostic Mod for Elektron Digitakt Mk1 ",
     "release": {
       "tag": "v1.1.1",
       "date": "2026-10-14T14:21:23Z"
     }
   },
   "digialchemydsp/digicandy": {
-    "fetchedAt": "2026-12-04T13:55:43.162Z",
+    "fetchedAt": "2026-12-06T13:38:06.309Z",
     "stars": 8,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-08T00:29:47Z",
@@ -1605,13 +1723,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eye Candy for your digis, on command...",
     "release": {
       "tag": "v1.0",
       "date": "2026-09-30T14:28:54Z"
     }
   },
   "digialchemydsp/digisplash": {
-    "fetchedAt": "2026-12-04T13:55:43.736Z",
+    "fetchedAt": "2026-12-06T13:38:06.680Z",
     "stars": 8,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-07T22:23:14Z",
@@ -1628,13 +1747,14 @@
       "splash-screen"
     ],
     "homepage": null,
+    "description": "Boot-splash mods for the Elektron Digitakt mk1 (OS 1.53) and Digitone mk1 / Digitone Keys (OS 1.43), built for elekloader: the unreachable rare stock animation, plus animated splash screens and a PNG/GIF generator.",
     "release": {
       "tag": "v1.2",
       "date": "2026-11-07T22:23:14Z"
     }
   },
   "jakobbak/screendump": {
-    "fetchedAt": "2026-12-04T13:55:44.161Z",
+    "fetchedAt": "2026-12-06T13:38:07.164Z",
     "stars": 16,
     "license": "MIT",
     "pushedAt": "2026-09-19T20:20:53Z",
@@ -1642,24 +1762,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Terminal tool for dumping the screenbuffer from Elektron instruments",
     "release": null
   },
   "irpina/digiemu": {
-    "fetchedAt": "2026-12-04T13:55:44.965Z",
-    "stars": 94,
+    "fetchedAt": "2026-12-06T13:38:07.823Z",
+    "stars": 95,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-06T05:10:21Z",
     "createdAt": "2026-09-24T04:56:55Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Elektron Digitakt, Digitone (mk1), Model:Cycles and Model:Samples emulator: runs their own firmware behind a clickable front panel, with live audio and MIDI. Apps for Windows and Apple silicon Macs; bring your own .syx. Unofficial.",
     "release": {
       "tag": "v0.4.1",
       "date": "2026-10-09T15:30:17Z"
     }
   },
   "karigardarsson/digitakt-ii-research": {
-    "fetchedAt": "2026-12-04T13:55:45.688Z",
+    "fetchedAt": "2026-12-06T13:38:08.475Z",
     "stars": 30,
     "license": "MIT",
     "pushedAt": "2026-12-03T17:13:44Z",
@@ -1667,63 +1789,68 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "dt2-qol-v1.0.0",
       "date": "2026-12-03T17:13:44Z"
     }
   },
   "lalzart/dt2-machine-lab": {
-    "fetchedAt": "2026-12-04T13:55:46.135Z",
-    "stars": 4,
+    "fetchedAt": "2026-12-06T13:38:08.896Z",
+    "stars": 5,
     "license": null,
     "pushedAt": "2026-11-13T09:45:51Z",
     "createdAt": "2026-10-05T11:41:33Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "toonst/digitakt2-perform": {
-    "fetchedAt": "2026-12-04T13:55:46.701Z",
-    "stars": 2,
+    "fetchedAt": "2026-12-06T13:38:09.329Z",
+    "stars": 3,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-04T22:47:18Z",
     "createdAt": "2026-10-04T22:47:04Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "elekloader mods for PERFORM KIT mode on the Digitakt II: [PRESET] toggles it directly, and track levels survive leaving it",
     "release": {
       "tag": "v1.0",
       "date": "2026-10-04T22:47:18Z"
     }
   },
   "fadedlimes/digisplash-ii": {
-    "fetchedAt": "2026-12-04T13:55:47.188Z",
-    "stars": 0,
+    "fetchedAt": "2026-12-06T13:38:09.840Z",
+    "stars": 1,
     "license": null,
     "pushedAt": "2026-10-05T22:00:50Z",
     "createdAt": "2026-10-03T07:57:42Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom Boot Splash & Animation Tool for Elektron Digitakt II ",
     "release": null
   },
   "zooloo303/digi-roll": {
-    "fetchedAt": "2026-12-04T13:55:47.711Z",
-    "stars": 10,
+    "fetchedAt": "2026-12-06T13:38:10.227Z",
+    "stars": 11,
     "license": null,
     "pushedAt": "2026-11-25T15:30:10Z",
     "createdAt": "2026-08-01T22:39:16Z",
     "archived": false,
     "topics": [],
     "homepage": "https://zooloo303.github.io/digi-roll/",
+    "description": "Browser piano roll for Elektron boxes — draw MIDI patterns and capture them into a Digitakt 2 / Digitone 2",
     "release": null
   },
   "m-dwyer/digikit": {
-    "fetchedAt": "2026-12-04T13:55:48.398Z",
-    "stars": 62,
+    "fetchedAt": "2026-12-06T13:38:10.887Z",
+    "stars": 63,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-04T13:37:23Z",
+    "pushedAt": "2026-12-06T11:28:57Z",
     "createdAt": "2026-09-08T08:31:54Z",
     "archived": false,
     "topics": [
@@ -1738,21 +1865,23 @@
       "wasm"
     ],
     "homepage": "https://eleklabs.github.io/digikit/",
+    "description": "Custom patching and tooling for Elektron devices",
     "release": null
   },
   "lalzart/digitakt-ii-firmware-research-public": {
-    "fetchedAt": "2026-12-04T13:55:49.216Z",
-    "stars": 16,
+    "fetchedAt": "2026-12-06T13:38:11.452Z",
+    "stars": 17,
     "license": "CC0-1.0",
     "pushedAt": "2026-09-15T12:46:32Z",
     "createdAt": "2026-08-10T12:39:16Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Sanitized documentation of independent Digitakt II OS 1.15C firmware architecture research",
     "release": null
   },
   "irpina/digitables": {
-    "fetchedAt": "2026-12-04T13:55:49.775Z",
+    "fetchedAt": "2026-12-06T13:38:11.912Z",
     "stars": 5,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-07T22:39:30Z",
@@ -1760,13 +1889,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "M8-style pitch tables for the Digitone mk1: an elekloader mod (TBL page, table editor, up to 1500 steps a second)",
     "release": {
       "tag": "v1.3",
       "date": "2026-10-04T19:54:12Z"
     }
   },
   "digialchemydsp/tone-fx": {
-    "fetchedAt": "2026-12-04T13:55:50.244Z",
+    "fetchedAt": "2026-12-06T13:38:12.325Z",
     "stars": 20,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-14T11:02:32Z",
@@ -1774,13 +1904,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A master effect suite for the Elektron Digitone mk1 / Digitone Keys (OS 1.43 and 1.44) and, via a community port, the Elektron Digitakt mk1 (OS 1.53 and 1.54)",
     "release": {
       "tag": "v4.3b",
       "date": "2026-11-13T15:35:25Z"
     }
   },
   "irpina/digicosm": {
-    "fetchedAt": "2026-12-04T13:55:50.816Z",
+    "fetchedAt": "2026-12-06T13:38:12.871Z",
     "stars": 20,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-18T18:42:22Z",
@@ -1788,10 +1919,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An effects engine for the Digitone mk1's audio inputs, grains, micro-loops and a looper: an elekloader mod (core-dn1 3.2)",
     "release": null
   },
   "irpina/digichroma": {
-    "fetchedAt": "2026-12-04T13:55:51.765Z",
+    "fetchedAt": "2026-12-06T13:38:13.677Z",
     "stars": 4,
     "license": "GPL-2.0",
     "pushedAt": "2026-10-18T18:42:25Z",
@@ -1799,10 +1931,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An effects pedal for the Digitone mk1's audio inputs, four reorderable modules of effects: an elekloader mod (core-dn1 3.2)",
     "release": null
   },
   "complex-ping/overtone": {
-    "fetchedAt": "2026-12-04T13:55:52.468Z",
+    "fetchedAt": "2026-12-06T13:38:14.216Z",
     "stars": 48,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-26T20:01:34Z",
@@ -1810,13 +1943,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://complex-ping.github.io/overtone/",
+    "description": "Custom firmware for the Elektron Digitone II (OS 1.12): per-track inserts, THRU / SOPHIE / LOOP / MACHINEDRUM machines, envelope followers, two arps, slides, GROOVE. A patcher; no Elektron firmware included.",
     "release": {
       "tag": "v1.15",
       "date": "2026-11-26T20:01:47Z"
     }
   },
   "angellinares/dn2_firmware_explore": {
-    "fetchedAt": "2026-12-04T13:55:52.923Z",
+    "fetchedAt": "2026-12-06T13:38:14.673Z",
     "stars": 28,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-02T20:34:49Z",
@@ -1824,10 +1958,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A repository to experiment on the Elektron DN2 firmware",
     "release": null
   },
   "naturarum/dn2-cfw": {
-    "fetchedAt": "2026-12-04T13:55:53.391Z",
+    "fetchedAt": "2026-12-06T13:38:15.128Z",
     "stars": 24,
     "license": "GPL-2.0",
     "pushedAt": "2026-12-03T19:28:59Z",
@@ -1843,13 +1978,14 @@
       "sharc"
     ],
     "homepage": null,
+    "description": "Custom firmware research for the Elektron Digitone II (OS 1.12): notes, tools and new effects. No Elektron firmware included.",
     "release": {
       "tag": "v0.3.0",
       "date": "2026-11-04T19:07:05Z"
     }
   },
   "emuyia/ems-machinedrum-firmware": {
-    "fetchedAt": "2026-12-04T13:55:53.849Z",
+    "fetchedAt": "2026-12-06T13:38:15.505Z",
     "stars": 38,
     "license": null,
     "pushedAt": "2026-10-12T01:29:37Z",
@@ -1857,10 +1993,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://www.junes.website/goodies/fw-patcher",
+    "description": "Custom firmware for the Elektron Machinedrum. Per-track lengths, speeds, trig conditions and more.",
     "release": null
   },
   "jmamma/mcl": {
-    "fetchedAt": "2026-12-04T13:55:54.408Z",
+    "fetchedAt": "2026-12-06T13:38:15.920Z",
     "stars": 97,
     "license": null,
     "pushedAt": "2026-11-26T14:23:10Z",
@@ -1868,13 +2005,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "MCL firmware for the MegaCommand MIDI Controller.",
     "release": {
       "tag": "5.10",
       "date": "2026-11-26T13:23:23Z"
     }
   },
   "etcetc000/kitbasher": {
-    "fetchedAt": "2026-12-04T13:55:54.893Z",
+    "fetchedAt": "2026-12-06T13:38:16.340Z",
     "stars": 13,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-19T06:47:39Z",
@@ -1888,10 +2026,11 @@
       "synthesizer"
     ],
     "homepage": "https://kitbasher.xyz",
+    "description": "Add new sound models to your Machinedrum's OS, in the browser.",
     "release": null
   },
   "jmamma/mds": {
-    "fetchedAt": "2026-12-04T13:55:55.550Z",
+    "fetchedAt": "2026-12-06T13:38:16.749Z",
     "stars": 7,
     "license": null,
     "pushedAt": "2026-11-05T13:06:46Z",
@@ -1899,10 +2038,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "MDS - Machine Dump Standard",
     "release": null
   },
   "murdenihcam/murdenihcam-usr-machines": {
-    "fetchedAt": "2026-12-04T13:55:56.101Z",
+    "fetchedAt": "2026-12-06T13:38:17.126Z",
     "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-15T18:33:20Z",
@@ -1910,10 +2050,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom machines for sample-mangling and effects processing in the Machinedrum",
     "release": null
   },
   "joelanders/gearmulator-md-mm": {
-    "fetchedAt": "2026-12-04T13:55:56.687Z",
+    "fetchedAt": "2026-12-06T13:38:17.527Z",
     "stars": 544,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-02T00:16:52Z",
@@ -1921,10 +2062,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://discord.gg/BnkTKpmp8",
+    "description": "Emulations of Elektron's Machinedrum + Monomachine. My fork of TUS's gearmulator. Please don't bug them for support :)",
     "release": null
   },
   "janne808/machinedrum-kit": {
-    "fetchedAt": "2026-12-04T13:55:57.228Z",
+    "fetchedAt": "2026-12-06T13:38:17.935Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-19T07:49:33Z",
@@ -1932,21 +2074,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Machinedrum reverse engineering documentation and machine development kit",
     "release": null
   },
   "18nelli18/modded-cycles": {
-    "fetchedAt": "2026-12-04T13:55:57.760Z",
-    "stars": 142,
+    "fetchedAt": "2026-12-06T13:38:18.442Z",
+    "stars": 143,
     "license": "MIT",
     "pushedAt": "2026-10-28T21:13:38Z",
     "createdAt": "2026-09-24T23:07:33Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "aveycole/modded-cycles": {
-    "fetchedAt": "2026-12-04T13:55:58.590Z",
+    "fetchedAt": "2026-12-06T13:38:19.089Z",
     "stars": 25,
     "license": "MIT",
     "pushedAt": "2026-12-02T05:10:56Z",
@@ -1954,13 +2098,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://aveycole.github.io/Supermodel/",
+    "description": null,
     "release": {
       "tag": "wavetable-pack",
       "date": "2026-10-24T21:16:16Z"
     }
   },
   "tinygregaudio/model-tg": {
-    "fetchedAt": "2026-12-04T13:55:59.530Z",
+    "fetchedAt": "2026-12-06T13:38:19.752Z",
     "stars": 153,
     "license": null,
     "pushedAt": "2026-10-02T11:27:49Z",
@@ -1968,13 +2113,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial firmware additions for the Elektron Model:Cycles (OS 1.13): a full Sampler machine, resampling, beat-repeat with master FX, and more",
     "release": {
       "tag": "v1.0.0",
       "date": "2026-10-01T16:19:48Z"
     }
   },
   "drumkilla/elektron-model-tweaks": {
-    "fetchedAt": "2026-12-04T13:56:00.041Z",
+    "fetchedAt": "2026-12-06T13:38:20.161Z",
     "stars": 32,
     "license": "MIT",
     "pushedAt": "2026-10-15T17:11:15Z",
@@ -1982,10 +2128,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://drumkilla.github.io/elektron-model-tweaks/flasher",
+    "description": "Firmware tweaks for Elektron Model:Cycles and Model:Samples",
     "release": null
   },
   "scottmetoyer/ms-multi-output": {
-    "fetchedAt": "2026-12-04T13:56:00.573Z",
+    "fetchedAt": "2026-12-06T13:38:20.633Z",
     "stars": 23,
     "license": "MIT",
     "pushedAt": "2026-09-19T21:22:04Z",
@@ -2000,10 +2147,11 @@
       "usb-audio"
     ],
     "homepage": null,
+    "description": "Six channels of per-track USB audio for the Elektron Model:Samples and Model:Cycles. Ships patches, not firmware.",
     "release": null
   },
   "dmdaudio/plaits-on-models": {
-    "fetchedAt": "2026-12-04T13:56:01.128Z",
+    "fetchedAt": "2026-12-06T13:38:21.016Z",
     "stars": 5,
     "license": null,
     "pushedAt": "2026-10-08T19:30:53Z",
@@ -2011,41 +2159,44 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Mutable Instruments Plaits engines in fixed point for the Elektron Model:Cycles and Model:Samples (as a PLAITS machine)",
     "release": null
   },
   "emuyia/ems-monomachine-firmware": {
-    "fetchedAt": "2026-12-04T13:56:01.590Z",
-    "stars": 71,
+    "fetchedAt": "2026-12-06T13:38:21.392Z",
+    "stars": 72,
     "license": null,
     "pushedAt": "2026-11-09T09:50:11Z",
     "createdAt": "2026-05-10T10:36:09Z",
     "archived": false,
     "topics": [],
     "homepage": "https://www.junes.website/goodies/fw-patcher",
+    "description": "Custom firmware for the Elektron Monomachine. Per-track lengths, speeds, trig conditions and more.",
     "release": {
       "tag": "26910-release",
       "date": "2026-09-10T20:07:29Z"
     }
   },
   "shnolk/monomodule": {
-    "fetchedAt": "2026-12-04T13:56:02.000Z",
-    "stars": 182,
+    "fetchedAt": "2026-12-06T13:38:21.819Z",
+    "stars": 183,
     "license": "AGPL-3.0",
     "pushedAt": "2026-10-10T15:32:10Z",
     "createdAt": "2026-09-24T06:00:15Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "release",
       "date": "2026-09-24T08:29:25Z"
     }
   },
   "sambanks/octabam": {
-    "fetchedAt": "2026-12-04T13:56:02.432Z",
-    "stars": 319,
+    "fetchedAt": "2026-12-06T13:38:22.226Z",
+    "stars": 320,
     "license": null,
-    "pushedAt": "2026-12-04T08:01:20Z",
+    "pushedAt": "2026-12-05T03:11:34Z",
     "createdAt": "2026-08-07T22:17:45Z",
     "archived": false,
     "topics": [
@@ -2065,13 +2216,14 @@
       "usb-midi"
     ],
     "homepage": "https://sambanks.github.io/octabam/",
+    "description": "A remixer for the Elektron Octatrack's OS: modules (custom DSP56300 effects, ColdFire mods, ports of community mods) composed into one firmware image built from your own 1.40C. No firmware distributed.",
     "release": {
       "tag": "v0.6.3",
       "date": "2026-12-02T07:46:33Z"
     }
   },
   "timhastie/octa-panel": {
-    "fetchedAt": "2026-12-04T13:56:02.847Z",
+    "fetchedAt": "2026-12-06T13:38:22.679Z",
     "stars": 7,
     "license": null,
     "pushedAt": "2026-10-13T15:27:38Z",
@@ -2079,10 +2231,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "The Octatrack emulator running in real time with sound: both DSP cores, CoreAudio output, persistent card images, and a virtual front panel in the browser. For developing and testing OS 1.40C firmware mods before flashing. Built on sambanks/octabam. For the Octatrick modules, see timhastie/octatrick.",
     "release": null
   },
   "timhastie/octatrick": {
-    "fetchedAt": "2026-12-04T13:56:03.397Z",
+    "fetchedAt": "2026-12-06T13:38:23.056Z",
     "stars": 20,
     "license": "MIT",
     "pushedAt": "2026-11-14T19:45:29Z",
@@ -2090,10 +2243,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Build Octatrick for your Octatrack in one command from your own OS 1.40C file. Adds an FM synth machine, a scale quantizer with glide, direct pattern jump, a tuner, USB MIDI and USB audio. Built with sambanks/octabam. No firmware included.",
     "release": null
   },
   "lyingdalai/ems-octakit": {
-    "fetchedAt": "2026-12-04T13:56:04.083Z",
+    "fetchedAt": "2026-12-06T13:38:23.471Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-10-05T21:44:17Z",
@@ -2101,13 +2255,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://www.junes.website/goodies/octakit",
+    "description": "Custom firmware mod for the Elektron Octatrack. Replaces 4 Parts per Bank with 256 Kits per Project.",
     "release": null
   },
   "zac-kyoti/octatrack-kyoti-fw": {
-    "fetchedAt": "2026-12-04T13:56:04.629Z",
+    "fetchedAt": "2026-12-06T13:38:23.906Z",
     "stars": 20,
     "license": null,
-    "pushedAt": "2026-12-04T09:00:07Z",
+    "pushedAt": "2026-12-06T07:38:20Z",
     "createdAt": "2026-09-01T23:03:50Z",
     "archived": false,
     "topics": [
@@ -2119,10 +2274,11 @@
       "reverse-engineering"
     ],
     "homepage": null,
+    "description": "OT Kyoti FW — Octatrack OS reverse-engineering workspace. New features (Sidechain Compressor, Mute + FX Tails, BlackPyramids 303, Direct Jump, Varispeed + S900/950 and SP-1200 emulation); various QOL enhancements and bug fixes. Educational; no binaries redistributed.",
     "release": null
   },
   "bkkbrls-del/midisc": {
-    "fetchedAt": "2026-12-04T13:56:05.121Z",
+    "fetchedAt": "2026-12-06T13:38:24.376Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2026-10-15T14:47:08Z",
@@ -2130,10 +2286,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://bkkbrls-del.github.io/midisc-patcher/",
+    "description": "Octatrack 1.40C MIDI scene locks (MIDISC2.1) — rebuild from your own stock OS",
     "release": null
   },
   "bkkbrls-del/midisc-patcher": {
-    "fetchedAt": "2026-12-04T13:56:05.711Z",
+    "fetchedAt": "2026-12-06T13:38:24.766Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-09-17T17:54:15Z",
@@ -2141,10 +2298,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Browser patcher: build Octatrack 1.40MIDISC8.1 from your own stock OS 1.40C",
     "release": null
   },
   "devilfish707/octaplay": {
-    "fetchedAt": "2026-12-04T13:56:06.243Z",
+    "fetchedAt": "2026-12-06T13:38:25.262Z",
     "stars": 4,
     "license": "MIT",
     "pushedAt": "2026-10-08T13:19:00Z",
@@ -2152,10 +2310,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Playhead modes for the Elektron Octatrack (OS 1.40C): normal, reversed, pingpong, random, shuffle, shared or per track. An octabam/octamod firmware module.",
     "release": null
   },
   "theremoteviewer/octa-passos": {
-    "fetchedAt": "2026-12-04T13:56:06.797Z",
+    "fetchedAt": "2026-12-06T13:38:25.674Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-10-09T17:26:34Z",
@@ -2163,10 +2322,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "octatrack os mods",
     "release": null
   },
   "davidferlay/octatrack-manager": {
-    "fetchedAt": "2026-12-04T13:56:07.428Z",
+    "fetchedAt": "2026-12-06T13:38:26.076Z",
     "stars": 55,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-16T19:58:11Z",
@@ -2183,13 +2343,14 @@
       "user-interface"
     ],
     "homepage": "https://davidferlay.github.io/octatrack-manager/",
+    "description": "A desktop application for managing, visualizing and editing Elektron Octatrack projects, built with Tauri and React",
     "release": {
       "tag": "v0.50.0",
       "date": "2026-11-11T17:50:13Z"
     }
   },
   "kaidrange/octachainer": {
-    "fetchedAt": "2026-12-04T13:56:08.008Z",
+    "fetchedAt": "2026-12-06T13:38:26.472Z",
     "stars": 91,
     "license": "Unlicense",
     "pushedAt": "2026-08-14T11:40:05Z",
@@ -2197,10 +2358,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A QT GUI tool for chaining audio files into a long wav file and an \".ot\" file used by the Elektron Octatrack sampler.",
     "release": null
   },
   "markandrus/octemu": {
-    "fetchedAt": "2026-12-04T13:56:08.615Z",
+    "fetchedAt": "2026-12-06T13:38:26.861Z",
     "stars": 50,
     "license": null,
     "pushedAt": "2026-09-26T08:47:41Z",
@@ -2212,10 +2374,11 @@
       "qemu"
     ],
     "homepage": null,
+    "description": "Octatrack emulator and development environment for firmware customizations",
     "release": null
   },
   "mxldyn/octamax": {
-    "fetchedAt": "2026-12-04T13:56:09.117Z",
+    "fetchedAt": "2026-12-06T13:38:27.274Z",
     "stars": 81,
     "license": null,
     "pushedAt": "2026-11-11T16:21:18Z",
@@ -2223,21 +2386,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Educational reverse engineering of the Elektron Octatrack MKII firmware (OS 1.40C, ColdFire + DSP56xxx) — tooling, notes and behavior patches",
     "release": null
   },
   "angelo-politek/synthack-os": {
-    "fetchedAt": "2026-12-04T13:56:09.672Z",
+    "fetchedAt": "2026-12-06T13:38:27.669Z",
     "stars": 34,
     "license": null,
-    "pushedAt": "2026-11-13T17:05:01Z",
+    "pushedAt": "2026-12-04T14:53:57Z",
     "createdAt": "2026-10-05T12:10:40Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "karigardarsson/synthack-os": {
-    "fetchedAt": "2026-12-04T13:56:10.262Z",
+    "fetchedAt": "2026-12-06T13:38:28.159Z",
     "stars": 34,
     "license": null,
     "pushedAt": "2026-12-03T17:14:50Z",
@@ -2245,13 +2410,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "syntakt-qol-v1.0.0",
       "date": "2026-12-03T17:14:50Z"
     }
   },
   "bezronczek/syntakt-firmware-workbench": {
-    "fetchedAt": "2026-12-04T13:56:10.767Z",
+    "fetchedAt": "2026-12-06T13:38:28.614Z",
     "stars": 12,
     "license": "MIT",
     "pushedAt": "2026-10-19T23:02:46Z",
@@ -2259,10 +2425,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial browser workbench for Elektron Syntakt OS 1.41: put your own waves into SY CHORD. Works on your own official file, nothing is uploaded.",
     "release": null
   },
   "sinedied/sympakt": {
-    "fetchedAt": "2026-12-04T13:56:11.394Z",
+    "fetchedAt": "2026-12-06T13:38:29.012Z",
     "stars": 47,
     "license": "MIT",
     "pushedAt": "2026-05-26T14:52:46Z",
@@ -2270,21 +2437,23 @@
     "archived": false,
     "topics": [],
     "homepage": "https://sinedied.github.io/sympakt/",
+    "description": "Sample pack manager for the Elektron Syntakt",
     "release": null
   },
   "erica-synths/lxr-desktop-app": {
-    "fetchedAt": "2026-12-04T13:56:11.938Z",
+    "fetchedAt": "2026-12-06T13:38:29.435Z",
     "stars": 143,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-26T09:43:38Z",
+    "pushedAt": "2026-12-04T14:14:59Z",
     "createdAt": "2026-10-20T12:16:26Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Firmware for LXR desktop drum synthesizer",
     "release": null
   },
   "tunefish777/openelixir-02": {
-    "fetchedAt": "2026-12-04T13:56:12.513Z",
+    "fetchedAt": "2026-12-06T13:38:29.921Z",
     "stars": 20,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-15T14:04:49Z",
@@ -2292,13 +2461,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Firmware for LXR desktop drum synthesizer",
     "release": {
       "tag": "v1.4",
       "date": "2026-11-15T11:10:54Z"
     }
   },
   "thisisbribery/sealeggs_v1": {
-    "fetchedAt": "2026-12-04T13:56:13.009Z",
+    "fetchedAt": "2026-12-06T13:38:30.358Z",
     "stars": 2,
     "license": null,
     "pushedAt": "2026-11-22T02:58:29Z",
@@ -2306,11 +2476,12 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "korginc/logue-sdk": {
-    "fetchedAt": "2026-12-04T13:56:13.564Z",
-    "stars": 1065,
+    "fetchedAt": "2026-12-06T13:38:30.744Z",
+    "stars": 1064,
     "license": "BSD-3-Clause",
     "pushedAt": "2026-10-20T06:53:52Z",
     "createdAt": "2018-04-20T01:44:05Z",
@@ -2323,13 +2494,14 @@
       "wasm"
     ],
     "homepage": "https://korginc.github.io/logue-sdk/",
+    "description": "This repository contains all the files and tools needed to build custom oscillators and effects for the prologue synthesizer.",
     "release": {
       "tag": "2.1.0",
       "date": "2025-08-04T01:25:06Z"
     }
   },
   "peterall/eurorack-prologue": {
-    "fetchedAt": "2026-12-04T13:56:14.026Z",
+    "fetchedAt": "2026-12-06T13:38:31.126Z",
     "stars": 336,
     "license": null,
     "pushedAt": "2020-07-28T01:52:13Z",
@@ -2337,13 +2509,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eurorack Oscillators for Korg prologue, minilogue xd and Nu:tekt NTS-1",
     "release": {
       "tag": "1.6.1",
       "date": "2020-07-28T01:52:13Z"
     }
   },
   "dukesrg/logue-osc": {
-    "fetchedAt": "2026-12-04T13:56:14.741Z",
+    "fetchedAt": "2026-12-06T13:38:31.612Z",
     "stars": 124,
     "license": null,
     "pushedAt": "2025-10-29T22:16:22Z",
@@ -2365,13 +2538,14 @@
       "prologue"
     ],
     "homepage": "https://dukesrg.github.io/logue-osc/",
+    "description": "Custom oscillators for Korg logue-sdk compatible synths. Contains Oscillator API extensions and reusable header to create wavetable-based oscilator and example web page for user wave data injection.",
     "release": {
       "tag": "v.1.0",
       "date": "2022-11-06T16:09:13Z"
     }
   },
   "leandrob13/logue-hub": {
-    "fetchedAt": "2026-12-04T13:56:15.213Z",
+    "fetchedAt": "2026-12-06T13:38:32.085Z",
     "stars": 12,
     "license": "BSD-3-Clause",
     "pushedAt": "2023-12-23T14:46:38Z",
@@ -2379,13 +2553,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom Oscillators for the Logue multi-engine",
     "release": {
       "tag": "harmonik-v1-1-0",
       "date": "2023-12-23T14:46:38Z"
     }
   },
   "bvontob/key4": {
-    "fetchedAt": "2026-12-04T13:56:15.710Z",
+    "fetchedAt": "2026-12-06T13:38:32.532Z",
     "stars": 6,
     "license": "BSD-3-Clause",
     "pushedAt": "2023-05-01T19:58:12Z",
@@ -2403,10 +2578,11 @@
       "volca"
     ],
     "homepage": null,
+    "description": "Polyphonic custom oscillator for the Korg NTS-1 inspired by the Volca Keys",
     "release": null
   },
   "fractalysis/nts3-rs": {
-    "fetchedAt": "2026-12-04T13:56:16.342Z",
+    "fetchedAt": "2026-12-06T13:38:32.962Z",
     "stars": 2,
     "license": null,
     "pushedAt": "2026-10-03T05:09:45Z",
@@ -2414,10 +2590,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Compile audio effects for the Korg NTS-3 using rust",
     "release": null
   },
   "joelanders/profligacy": {
-    "fetchedAt": "2026-12-04T13:56:16.978Z",
+    "fetchedAt": "2026-12-06T13:38:33.378Z",
     "stars": 148,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-02T11:10:53Z",
@@ -2425,10 +2602,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Korg Prophecy emulation",
     "release": null
   },
   "aleph-void/korg-sq-64-emulator": {
-    "fetchedAt": "2026-12-04T13:56:17.710Z",
+    "fetchedAt": "2026-12-06T13:38:34.004Z",
     "stars": 9,
     "license": "GPL-2.0",
     "pushedAt": "2026-12-02T22:15:51Z",
@@ -2436,10 +2614,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://sq64.alephvoid.com/",
+    "description": null,
     "release": null
   },
   "hj-oja/vdcf": {
-    "fetchedAt": "2026-12-04T13:56:18.599Z",
+    "fetchedAt": "2026-12-06T13:38:34.646Z",
     "stars": 120,
     "license": null,
     "pushedAt": "2026-11-03T07:43:20Z",
@@ -2447,10 +2626,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A custom firmware for volca drum",
     "release": null
   },
   "pauloricca/beatroots": {
-    "fetchedAt": "2026-12-04T13:56:19.236Z",
+    "fetchedAt": "2026-12-06T13:38:35.098Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-09-17T11:19:34Z",
@@ -2458,10 +2638,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Browser-only BEATROOTS firmware patcher for Korg Volca Beats",
     "release": null
   },
   "korginc/volcasample": {
-    "fetchedAt": "2026-12-04T13:56:19.881Z",
+    "fetchedAt": "2026-12-06T13:38:35.453Z",
     "stars": 379,
     "license": "BSD-3-Clause",
     "pushedAt": "2023-10-13T21:47:22Z",
@@ -2469,10 +2650,11 @@
     "archived": false,
     "topics": [],
     "homepage": "http://korginc.github.io/volcasample/index.html",
+    "description": " volca sample SDK - a sample and sequence encoding library for volca sample.",
     "release": null
   },
   "pajen/volcafmpatchdecoder": {
-    "fetchedAt": "2026-12-04T13:56:20.416Z",
+    "fetchedAt": "2026-12-06T13:38:35.840Z",
     "stars": 29,
     "license": null,
     "pushedAt": "2022-12-28T12:04:40Z",
@@ -2480,13 +2662,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "transcodes wav files of volca fm patches to MIDI Sysex",
     "release": {
       "tag": "v1.1",
       "date": "2022-12-28T12:04:40Z"
     }
   },
   "rolodato/volca-keys-editor": {
-    "fetchedAt": "2026-12-04T13:56:20.890Z",
+    "fetchedAt": "2026-12-06T13:38:36.270Z",
     "stars": 9,
     "license": "GPL-3.0",
     "pushedAt": "2017-03-13T19:52:16Z",
@@ -2494,77 +2677,83 @@
     "archived": false,
     "topics": [],
     "homepage": "https://volcaeditor.com",
+    "description": "Web-based patch editor for Volca Keys synthesizers",
     "release": null
   },
   "jvitkauskas/m-flasher": {
-    "fetchedAt": "2026-12-04T13:56:21.490Z",
-    "stars": 307,
+    "fetchedAt": "2026-12-06T13:38:36.715Z",
+    "stars": 324,
     "license": null,
     "pushedAt": "2026-12-01T00:54:53Z",
     "createdAt": "2026-10-17T13:03:38Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "v0.12.1",
       "date": "2026-11-15T13:24:57Z"
     }
   },
   "m-vave/fm1_open": {
-    "fetchedAt": "2026-12-04T13:56:22.037Z",
-    "stars": 431,
+    "fetchedAt": "2026-12-06T13:38:37.165Z",
+    "stars": 433,
     "license": null,
     "pushedAt": "2026-10-21T03:14:01Z",
     "createdAt": "2026-10-13T08:59:19Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "V14",
       "date": "2026-10-19T10:49:51Z"
     }
   },
   "hugelton/felucca": {
-    "fetchedAt": "2026-12-04T13:56:22.507Z",
-    "stars": 814,
+    "fetchedAt": "2026-12-06T13:38:37.538Z",
+    "stars": 822,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T13:36:52Z",
     "createdAt": "2026-10-02T12:09:30Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
     "release": {
       "tag": "v1.8.4",
       "date": "2026-11-27T13:36:46Z"
     }
   },
   "juanjiant-bit/jiant": {
-    "fetchedAt": "2026-12-04T13:56:23.011Z",
-    "stars": 295,
+    "fetchedAt": "2026-12-06T13:38:37.960Z",
+    "stars": 301,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T12:45:58Z",
+    "pushedAt": "2026-12-06T12:35:06Z",
     "createdAt": "2026-10-08T14:00:08Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
     "release": null
   },
   "isod89/sloop-fm1": {
-    "fetchedAt": "2026-12-04T13:56:23.536Z",
-    "stars": 957,
+    "fetchedAt": "2026-12-06T13:38:38.381Z",
+    "stars": 970,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-04T02:36:41Z",
     "createdAt": "2026-10-04T15:07:43Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A live groovebox firmware for the M-VAVE FM-1",
     "release": {
       "tag": "v2.8.5",
       "date": "2026-11-04T02:36:41Z"
     }
   },
   "texasradio/bb1-firmware": {
-    "fetchedAt": "2026-12-04T13:56:23.995Z",
+    "fetchedAt": "2026-12-06T13:38:38.855Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-19T14:05:22Z",
@@ -2572,27 +2761,29 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Public BB1 firmware releases",
     "release": {
       "tag": "v2.3-hub.1",
       "date": "2026-11-19T14:05:57Z"
     }
   },
   "charlesvestal/fm1-x0x": {
-    "fetchedAt": "2026-12-04T13:56:24.434Z",
-    "stars": 272,
+    "fetchedAt": "2026-12-06T13:38:39.318Z",
+    "stars": 276,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T16:35:43Z",
     "createdAt": "2026-10-04T08:03:49Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "X0X: groovebox firmware for the M-VAVE FM-1 (909, 808, two 303s with TB-3PO, breakbeat generator, song mode). A fork of Felucca.",
     "release": {
       "tag": "v1.3.1",
       "date": "2026-11-29T16:31:49Z"
     }
   },
   "charlesvestal/fm1-fomni": {
-    "fetchedAt": "2026-12-04T13:56:24.895Z",
+    "fetchedAt": "2026-12-06T13:38:39.750Z",
     "stars": 88,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T16:35:49Z",
@@ -2600,41 +2791,44 @@
     "archived": false,
     "topics": [],
     "homepage": "https://charlesvestal.github.io/fm1-fomni/",
+    "description": "FoMni: a chord harp firmware for the M-VAVE FM-1, inspired by the Omnichord. Strum the white keys, pick chords on the black ones.",
     "release": {
       "tag": "v0.5.1",
       "date": "2026-11-29T16:30:29Z"
     }
   },
   "charlesvestal/fm1-amb": {
-    "fetchedAt": "2026-12-04T13:56:25.393Z",
-    "stars": 161,
+    "fetchedAt": "2026-12-06T13:38:40.183Z",
+    "stars": 163,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-29T16:43:26Z",
     "createdAt": "2026-10-07T10:26:22Z",
     "archived": false,
     "topics": [],
     "homepage": "https://charlesvestal.github.io/fm1-amb/",
+    "description": "AMB-1: a generative ambient machine for the M-VAVE FM-1, inspired by Music for Airports",
     "release": {
       "tag": "v1.3.3",
       "date": "2026-11-29T16:31:33Z"
     }
   },
   "dspaudio/orbit": {
-    "fetchedAt": "2026-12-04T13:56:25.859Z",
-    "stars": 44,
+    "fetchedAt": "2026-12-06T13:38:40.738Z",
+    "stars": 45,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-04T11:39:31Z",
     "createdAt": "2026-10-07T13:35:08Z",
     "archived": false,
     "topics": [],
     "homepage": "https://dspaudio.github.io/orbit/",
+    "description": "ORBIT groovebox firmware for FM-1: Event Tape, synths and drums. 1.0.0 standard; 1.0.1B Bluetooth MIDI and phone audio. Based on SLOOP.",
     "release": {
       "tag": "v1.0.0",
       "date": "2026-11-03T15:48:47Z"
     }
   },
   "zednaked/jangada": {
-    "fetchedAt": "2026-12-04T13:56:26.323Z",
+    "fetchedAt": "2026-12-06T13:38:41.190Z",
     "stars": 41,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-01T15:10:17Z",
@@ -2653,13 +2847,14 @@
       "synthesizer"
     ],
     "homepage": null,
+    "description": "Alternative firmware for the M-VAVE FM-1 pocket synth: superwave analog, modulation matrix, latched drones, ratchets, 4 tracks. A Felucca fork. 🛶",
     "release": {
       "tag": "v1.0.1",
       "date": "2026-10-16T13:17:09Z"
     }
   },
   "adamcharleswilsonmusic-code/fart-machine-one": {
-    "fetchedAt": "2026-12-04T13:56:26.713Z",
+    "fetchedAt": "2026-12-06T13:38:41.638Z",
     "stars": 26,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-23T01:10:39Z",
@@ -2667,13 +2862,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Turns your M-VAVE FM-1 into a questionable musical instrument. Ten artisanal farts, reverb, delay, and a sixteen-step sequencer.",
     "release": {
       "tag": "V1.1.0",
       "date": "2026-10-23T01:06:57Z"
     }
   },
   "okumurari2/maku": {
-    "fetchedAt": "2026-12-04T13:56:27.263Z",
+    "fetchedAt": "2026-12-06T13:38:42.058Z",
     "stars": 25,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-19T05:08:37Z",
@@ -2681,27 +2877,29 @@
     "archived": false,
     "topics": [],
     "homepage": "https://okumurari2.github.io/maku/",
+    "description": "Custom firmware for M-VAVE FM-1",
     "release": {
       "tag": "maku-v1.0",
       "date": "2026-10-16T06:04:51Z"
     }
   },
   "joshbartlettband-web/felucca-rainbow": {
-    "fetchedAt": "2026-12-04T13:56:27.841Z",
+    "fetchedAt": "2026-12-06T13:38:42.544Z",
     "stars": 31,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T14:33:32Z",
+    "pushedAt": "2026-12-04T17:04:51Z",
     "createdAt": "2026-10-08T02:53:55Z",
     "archived": false,
     "topics": [],
     "homepage": "https://joshbartlettband-web.github.io/felucca-rainbow/",
+    "description": "Rainbow mode: a music toy for little hands. Firmware for the M-VAVE FM-1, a fork of Felucca.",
     "release": {
       "tag": "rainbow-7",
       "date": "2026-12-03T14:33:32Z"
     }
   },
   "jasonpersinger/ghoulbox-fm1-dungeon-synth": {
-    "fetchedAt": "2026-12-04T13:56:28.322Z",
+    "fetchedAt": "2026-12-06T13:38:43.067Z",
     "stars": 98,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T19:58:35Z",
@@ -2715,30 +2913,32 @@
       "synthesizer"
     ],
     "homepage": "https://ghoulbox.messy.quest",
+    "description": "GHOULBOX: dungeon synth firmware for the M-VAVE FM-1 (a fork of Felucca): cathedral reverb, tape, hurdy-gurdy engine, 59 curated sounds, old-RPG screen",
     "release": {
       "tag": "ghoulbox-v2.4.1",
       "date": "2026-11-26T04:38:01Z"
     }
   },
   "quixotic7/choralrootfm1": {
-    "fetchedAt": "2026-12-04T13:56:28.894Z",
-    "stars": 116,
+    "fetchedAt": "2026-12-06T13:38:43.483Z",
+    "stars": 117,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T08:54:25Z",
     "createdAt": "2026-10-06T00:31:01Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Telepathic chord machine for the MVave FM-1",
     "release": {
       "tag": "v0.46",
       "date": "2026-11-24T07:37:16Z"
     }
   },
   "profikid/fm1-break-choppah": {
-    "fetchedAt": "2026-12-04T13:56:29.359Z",
-    "stars": 25,
+    "fetchedAt": "2026-12-06T13:38:43.899Z",
+    "stars": 26,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-04T10:46:17Z",
+    "pushedAt": "2026-12-06T13:31:37Z",
     "createdAt": "2026-10-30T06:19:30Z",
     "archived": false,
     "topics": [
@@ -2752,28 +2952,30 @@
       "midi",
       "open-source"
     ],
-    "homepage": "https://profikid.github.io/fm1-break-choppah/",
+    "homepage": "https://choppah.app",
+    "description": "CHOPPAH: an Amen break chopper for the M-VAVE FM-1. Eight classic breaks cut into 16 slices, a generator that rearranges the break live, a four-slot FX chain and a DJ filter. MPL-2.0, built on fm1-base.",
     "release": {
       "tag": "v1.6",
       "date": "2026-11-23T14:41:45Z"
     }
   },
   "charlesvestal/fm1-polly": {
-    "fetchedAt": "2026-12-04T13:56:29.870Z",
-    "stars": 30,
+    "fetchedAt": "2026-12-06T13:38:44.303Z",
+    "stars": 31,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T16:43:18Z",
     "createdAt": "2026-10-12T06:31:58Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Polly: a QY70-style pocket arranger firmware for the M-VAVE FM-1 (private)",
     "release": {
       "tag": "v0.6.5",
       "date": "2026-11-29T16:41:26Z"
     }
   },
   "hericdk/winampfm": {
-    "fetchedAt": "2026-12-04T13:56:30.313Z",
+    "fetchedAt": "2026-12-06T13:38:44.711Z",
     "stars": 12,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-02T19:25:44Z",
@@ -2788,38 +2990,41 @@
       "winamp"
     ],
     "homepage": "https://hericdk.github.io/winampFM/",
+    "description": "winampFM Synth: a Winamp 2.x-style firmware for the M-VAVE FM-1, based on SLOOP 2.6 (GPL-3.0)",
     "release": null
   },
   "kidbee85-beep/mutable-dreams": {
-    "fetchedAt": "2026-12-04T13:56:31.001Z",
-    "stars": 45,
+    "fetchedAt": "2026-12-06T13:38:45.243Z",
+    "stars": 46,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-25T09:25:52Z",
     "createdAt": "2026-10-18T19:40:30Z",
     "archived": false,
     "topics": [],
     "homepage": "https://kidbee85-beep.github.io/mutable-dreams/",
+    "description": "Mutable Dreams 2.3 for M-VAVE FM-1: six freely assignable tracks, 279 musical Biomes + Blank, 652 Tones, 24 sound models, Live List, Itinera dreams, per-track USB MIDI and six USB stems. Open-source firmware, Web Studio and illustrated guide.",
     "release": {
       "tag": "v2.4",
       "date": "2026-11-23T19:03:47Z"
     }
   },
   "dmajka/elixir": {
-    "fetchedAt": "2026-12-04T13:56:31.503Z",
-    "stars": 21,
+    "fetchedAt": "2026-12-06T13:38:45.661Z",
+    "stars": 23,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T16:45:11Z",
+    "pushedAt": "2026-12-04T20:21:17Z",
     "createdAt": "2026-10-24T15:45:11Z",
     "archived": false,
     "topics": [],
     "homepage": "https://dmajka.github.io/elixir/",
+    "description": "Elixir drum machine for M-Vave FM-1 - Ported and extended LXR-02 drum machine",
     "release": {
       "tag": "v1.7.1",
       "date": "2026-12-03T16:47:17Z"
     }
   },
   "keremimo/melodee": {
-    "fetchedAt": "2026-12-04T13:56:31.933Z",
+    "fetchedAt": "2026-12-06T13:38:46.033Z",
     "stars": 234,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T09:49:50Z",
@@ -2827,13 +3032,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://keremimo.github.io/melodee/",
+    "description": "Custom firmware for M-VAVE FM-1",
     "release": {
       "tag": "v1.6.1",
       "date": "2026-11-02T22:18:38Z"
     }
   },
   "keremimo/saadet": {
-    "fetchedAt": "2026-12-04T13:56:32.394Z",
+    "fetchedAt": "2026-12-06T13:38:46.502Z",
     "stars": 27,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-27T22:05:25Z",
@@ -2841,14 +3047,15 @@
     "archived": false,
     "topics": [],
     "homepage": "https://keremimo.github.io/saadet/",
+    "description": "Single-part synthesizer firmware for the M-VAVE FM-1, with Bluetooth MIDI and native 24-bit audio",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-11-28T08:33:04Z"
     }
   },
   "jakehandy/h1": {
-    "fetchedAt": "2026-12-04T13:56:32.836Z",
-    "stars": 43,
+    "fetchedAt": "2026-12-06T13:38:46.929Z",
+    "stars": 46,
     "license": "MIT",
     "pushedAt": "2026-11-27T14:03:10Z",
     "createdAt": "2026-11-18T01:22:48Z",
@@ -2860,38 +3067,41 @@
       "synthesizer"
     ],
     "homepage": "https://jakehandy.com/h1",
+    "description": "handy-1 (h1) is a fun, vibrant firmware for the M-VAVE FM-1",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-11-27T05:58:46Z"
     }
   },
   "charlesvestal/fm1-base": {
-    "fetchedAt": "2026-12-04T13:56:33.286Z",
-    "stars": 51,
+    "fetchedAt": "2026-12-06T13:38:47.336Z",
+    "stars": 53,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-04T10:34:35Z",
+    "pushedAt": "2026-12-06T12:31:12Z",
     "createdAt": "2026-10-17T09:17:39Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An MPL-2.0 base and template for M-VAVE FM-1 firmware, on felucca-bsp: platform, host simulator, browser emulator, Bluetooth MIDI, WiFi, USB audio",
     "release": null
   },
   "quixotic7/remotefm1": {
-    "fetchedAt": "2026-12-04T13:56:33.903Z",
-    "stars": 63,
+    "fetchedAt": "2026-12-06T13:38:47.736Z",
+    "stars": 65,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T07:29:54Z",
+    "pushedAt": "2026-12-05T09:34:09Z",
     "createdAt": "2026-10-18T07:39:29Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
-      "tag": "v0.4.0",
-      "date": "2026-11-20T03:53:39Z"
+      "tag": "v0.4.1",
+      "date": "2026-12-05T09:32:37Z"
     }
   },
   "texasradio/telegram-101-fm1-firmware": {
-    "fetchedAt": "2026-12-04T13:56:34.356Z",
+    "fetchedAt": "2026-12-06T13:38:48.190Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-24T20:44:18Z",
@@ -2899,13 +3109,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://thebigbeat.app/fm1/telegram-101/",
+    "description": "Telegram 101 by Big Beat Studio: a 101 lead, Dillo acid bass and an 808 drum machine on the M-VAVE FM-1.",
     "release": {
       "tag": "build-857",
       "date": "2026-11-23T19:45:25Z"
     }
   },
   "czietz/fm1-firmware-patcher": {
-    "fetchedAt": "2026-12-04T13:56:34.793Z",
+    "fetchedAt": "2026-12-06T13:38:48.596Z",
     "stars": 11,
     "license": "Unlicense",
     "pushedAt": "2026-10-28T18:17:11Z",
@@ -2913,13 +3124,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "M-VAVE FM-1 firmware patching utility",
     "release": null
   },
   "aroum/fm1-custom-fw": {
-    "fetchedAt": "2026-12-04T13:56:35.378Z",
-    "stars": 450,
+    "fetchedAt": "2026-12-06T13:38:49.050Z",
+    "stars": 452,
     "license": null,
-    "pushedAt": "2026-12-03T20:30:09Z",
+    "pushedAt": "2026-12-05T14:58:26Z",
     "createdAt": "2026-07-25T16:57:18Z",
     "archived": false,
     "topics": [
@@ -2932,10 +3144,11 @@
       "sysex"
     ],
     "homepage": null,
+    "description": "M-VAVE FM-1 resource hub: custom firmwares directory, docs, MIDI SysEx protocol tools & firmware flasher",
     "release": null
   },
   "jakehandy/fm1-browser-simulator": {
-    "fetchedAt": "2026-12-04T13:56:35.908Z",
+    "fetchedAt": "2026-12-06T13:38:49.421Z",
     "stars": 3,
     "license": "MIT",
     "pushedAt": "2026-11-27T14:02:50Z",
@@ -2948,24 +3161,26 @@
       "synthesizer"
     ],
     "homepage": "https://jakehandy.com/public/h1/simulator.html",
+    "description": "Play any M-VAVE FM-1 firmware in a web browser from an .rfm1 file, with the screen, sound, keys, encoders, buttons and lights.",
     "release": null
   },
   "quixotic7/fm1vst": {
-    "fetchedAt": "2026-12-04T13:56:36.661Z",
+    "fetchedAt": "2026-12-06T13:38:50.290Z",
     "stars": 12,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T03:13:14Z",
+    "pushedAt": "2026-12-06T08:08:35Z",
     "createdAt": "2026-10-08T04:31:50Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "VST for Felucca base FM-1 Firmware",
     "release": {
       "tag": "v0.8.0",
       "date": "2026-12-03T05:59:45Z"
     }
   },
   "keremimo/melodee-fx": {
-    "fetchedAt": "2026-12-04T13:56:37.115Z",
+    "fetchedAt": "2026-12-06T13:38:50.687Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-05T01:14:25Z",
@@ -2973,10 +3188,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom open-source firmware (Onyx) for M-VAVE / Donner Pocket Amp",
     "release": null
   },
   "hugelton/pendel": {
-    "fetchedAt": "2026-12-04T13:56:37.725Z",
+    "fetchedAt": "2026-12-06T13:38:51.178Z",
     "stars": 15,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-19T16:39:56Z",
@@ -2984,13 +3200,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Firmware for the M-VAVE Pocket AMP: effects, amp and tape loop (sibling of Felucca)",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-11-19T16:39:45Z"
     }
   },
   "genkigenki/makkuro37": {
-    "fetchedAt": "2026-12-04T13:56:38.217Z",
+    "fetchedAt": "2026-12-06T13:38:51.589Z",
     "stars": 22,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-17T17:26:05Z",
@@ -2998,13 +3215,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/makkuro37-sim/",
+    "description": "A microtonal drone synth for the M-Vave SMK-37",
     "release": {
       "tag": "v0.3",
       "date": "2026-10-17T17:09:45Z"
     }
   },
   "genkigenki/sloop-fm1": {
-    "fetchedAt": "2026-12-04T13:56:38.697Z",
+    "fetchedAt": "2026-12-06T13:38:52.066Z",
     "stars": 25,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T21:41:38Z",
@@ -3012,13 +3230,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "Snoop37: SLOOP by isod89 for the M-Vave SMK-37 (fork; branch snoop37). SMK-37 support offered upstream in #112.",
     "release": {
       "tag": "v2.8.5",
       "date": "2026-11-13T21:41:38Z"
     }
   },
   "genkigenki/fm1-x0x": {
-    "fetchedAt": "2026-12-04T13:56:39.296Z",
+    "fetchedAt": "2026-12-06T13:38:52.589Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T18:29:58Z",
@@ -3026,13 +3245,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "X0X: groovebox firmware for the M-VAVE FM-1 (909, 808, two 303s with TB-3PO, breakbeat generator, song mode). A fork of Felucca.",
     "release": {
       "tag": "smk37-v0.2",
       "date": "2026-10-13T11:27:16Z"
     }
   },
   "genkigenki/fm1-fomni": {
-    "fetchedAt": "2026-12-04T13:56:39.857Z",
+    "fetchedAt": "2026-12-06T13:38:53.023Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T18:30:01Z",
@@ -3040,13 +3260,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://charlesvestal.github.io/fm1-fomni/",
+    "description": "FoMni: a chord harp firmware for the M-VAVE FM-1, inspired by the Omnichord. Strum the white keys, pick chords on the black ones.",
     "release": {
       "tag": "smk37-v0.2",
       "date": "2026-10-13T11:27:20Z"
     }
   },
   "genkigenki/maku37": {
-    "fetchedAt": "2026-12-04T13:56:40.336Z",
+    "fetchedAt": "2026-12-06T13:38:53.431Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T19:26:07Z",
@@ -3054,13 +3275,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial SMK-37 build of MAKU by okumurari2 (upstream PR pending)",
     "release": {
       "tag": "v0.1",
       "date": "2026-10-12T11:14:12Z"
     }
   },
   "genkigenki/rainbow37": {
-    "fetchedAt": "2026-12-04T13:56:40.823Z",
+    "fetchedAt": "2026-12-06T13:38:53.955Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T19:26:16Z",
@@ -3068,13 +3290,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "Unofficial SMK-37 build of Rainbow mode by joshbartlettband-web (upstream PR pending)",
     "release": {
       "tag": "v0.2",
       "date": "2026-10-13T14:38:18Z"
     }
   },
   "genkigenki/felucca": {
-    "fetchedAt": "2026-12-04T13:56:41.376Z",
+    "fetchedAt": "2026-12-06T13:38:54.441Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T18:30:05Z",
@@ -3082,13 +3305,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Custom firmware for M-VAVE FM-1",
     "release": {
       "tag": "ghoulbox-smk37-v2.1",
       "date": "2026-10-13T11:25:49Z"
     }
   },
   "genkigenki/choralrootfm1": {
-    "fetchedAt": "2026-12-04T13:56:41.858Z",
+    "fetchedAt": "2026-12-06T13:38:54.933Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-16T23:14:52Z",
@@ -3096,13 +3320,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "Telepathic chord machine for the MVave FM-1",
     "release": {
       "tag": "smk37-v0.21",
       "date": "2026-10-13T16:43:23Z"
     }
   },
   "genkigenki/orbit": {
-    "fetchedAt": "2026-12-04T13:56:42.357Z",
+    "fetchedAt": "2026-12-06T13:38:55.407Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T18:30:08Z",
@@ -3110,13 +3335,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "ORBIT groovebox firmware for FM-1, based on SLOOP: sample tools, event tape editing, and OP-1-inspired screens.",
     "release": {
       "tag": "smk37-v0.7.0",
       "date": "2026-10-13T16:51:51Z"
     }
   },
   "genkigenki/fm1-amb": {
-    "fetchedAt": "2026-12-04T13:56:43.002Z",
+    "fetchedAt": "2026-12-06T13:38:55.850Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-30T11:55:08Z",
@@ -3124,13 +3350,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://genkigenki.github.io/smk37/",
+    "description": "AMB-1: a generative ambient machine for the M-VAVE FM-1, inspired by Music for Airports",
     "release": {
       "tag": "smk37-v1.1",
       "date": "2026-10-13T17:05:23Z"
     }
   },
   "genkigenki/fm1-polly": {
-    "fetchedAt": "2026-12-04T13:56:43.672Z",
+    "fetchedAt": "2026-12-06T13:38:56.362Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-30T11:55:15Z",
@@ -3138,13 +3365,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Polly: a QY70-style pocket arranger firmware for the M-VAVE FM-1 (private)",
     "release": {
       "tag": "smk37-v0.4.1",
       "date": "2026-10-13T20:29:38Z"
     }
   },
   "genkigenki/winampfm": {
-    "fetchedAt": "2026-12-04T13:56:44.268Z",
+    "fetchedAt": "2026-12-06T13:38:56.840Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T21:59:45Z",
@@ -3152,16 +3380,17 @@
     "archived": false,
     "topics": [],
     "homepage": "https://hericdk.github.io/winampFM/",
+    "description": "winampFM Synth: a Winamp 2.x-style firmware for the M-VAVE FM-1, based on SLOOP 2.6 (GPL-3.0)",
     "release": {
       "tag": "smk37-v0.1",
       "date": "2026-10-13T21:59:46Z"
     }
   },
   "milomeowzers/mewcoder-smk37": {
-    "fetchedAt": "2026-12-04T13:56:44.801Z",
-    "stars": 2,
+    "fetchedAt": "2026-12-06T13:38:57.276Z",
+    "stars": 3,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T01:57:48Z",
+    "pushedAt": "2026-12-05T06:14:51Z",
     "createdAt": "2026-10-28T08:11:48Z",
     "archived": false,
     "topics": [
@@ -3179,27 +3408,29 @@
       "vocoder"
     ],
     "homepage": "https://milomeowzers.github.io/mewcoder-smk37/",
+    "description": "Enhanced SLOOP firmware for the M-Vave SMK-37, in two flavours: multichannel USB audio (6 channels to your DAW, punch-ins on every one) and Mewcoder, a 20-channel vocoder + 3 Voice Harmoniser, with two routed USB audio inputs. Unofficial.",
     "release": {
       "tag": "mewcoder-v0.2.1",
       "date": "2026-11-24T01:51:59Z"
     }
   },
   "texasradio/smk37-elite-firmware": {
-    "fetchedAt": "2026-12-04T13:56:45.371Z",
+    "fetchedAt": "2026-12-06T13:38:57.676Z",
     "stars": 2,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-03T13:10:43Z",
+    "pushedAt": "2026-12-05T14:17:19Z",
     "createdAt": "2026-11-10T11:50:00Z",
     "archived": false,
     "topics": [],
     "homepage": "https://thebigbeat.app/elite/telegram-101/",
+    "description": "Telegram 101 by Big Beat Studio: a 101 lead, Dillo acid bass and an 808 on SMK-37 Elite, Pro and MKE-P37.",
     "release": {
       "tag": "build-860",
       "date": "2026-12-03T13:11:57Z"
     }
   },
   "genkigenki/fm1-to-smk37": {
-    "fetchedAt": "2026-12-04T13:56:45.837Z",
+    "fetchedAt": "2026-12-06T13:38:58.149Z",
     "stars": 59,
     "license": null,
     "pushedAt": "2026-10-17T14:12:49Z",
@@ -3207,10 +3438,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Migrate FM-1 firmwares to the SMK-37",
     "release": null
   },
   "thisisbribery/stolperbeats-ultra-v1": {
-    "fetchedAt": "2026-12-04T13:56:46.423Z",
+    "fetchedAt": "2026-12-06T13:38:58.696Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-11-22T08:19:34Z",
@@ -3218,10 +3450,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "thisisbribery/stolperbeats_v2": {
-    "fetchedAt": "2026-12-04T13:56:47.006Z",
+    "fetchedAt": "2026-12-06T13:38:59.168Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-11-22T11:10:26Z",
@@ -3229,21 +3462,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "victorvillena/all8": {
-    "fetchedAt": "2026-12-04T13:56:47.626Z",
-    "stars": 1,
+    "fetchedAt": "2026-12-06T13:38:59.622Z",
+    "stars": 2,
     "license": null,
     "pushedAt": "2026-11-12T21:41:19Z",
     "createdAt": "2026-10-21T15:49:00Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Collection of tools for Modal 8-series synths",
     "release": null
   },
   "brandon-tallent/subharmonicon-extended-firmware": {
-    "fetchedAt": "2026-12-04T13:56:48.109Z",
+    "fetchedAt": "2026-12-06T13:39:00.063Z",
     "stars": 5,
     "license": "MIT",
     "pushedAt": "2026-10-13T18:52:05Z",
@@ -3251,21 +3486,23 @@
     "archived": false,
     "topics": [],
     "homepage": "https://brandon-tallent.github.io/subharmonicon-extended-firmware/",
+    "description": "Unofficial extended firmware for the Moog Subharmonicon",
     "release": null
   },
   "pichenettes/eurorack": {
-    "fetchedAt": "2026-12-04T13:56:48.636Z",
-    "stars": 3389,
+    "fetchedAt": "2026-12-06T13:39:00.498Z",
+    "stars": 3391,
     "license": null,
     "pushedAt": "2026-10-12T06:39:16Z",
     "createdAt": "2013-08-26T15:53:40Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eurorack modules",
     "release": null
   },
   "mqtthiqs/parasites": {
-    "fetchedAt": "2026-12-04T13:56:49.222Z",
+    "fetchedAt": "2026-12-06T13:39:01.005Z",
     "stars": 131,
     "license": null,
     "pushedAt": "2023-06-26T10:54:03Z",
@@ -3273,13 +3510,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eurorack modules",
     "release": {
       "tag": "tides-v1.121",
       "date": "2017-08-09T19:40:14Z"
     }
   },
   "timchurches/mutated-mutables": {
-    "fetchedAt": "2026-12-04T13:56:49.805Z",
+    "fetchedAt": "2026-12-06T13:39:01.439Z",
     "stars": 171,
     "license": null,
     "pushedAt": "2022-04-21T21:05:05Z",
@@ -3287,24 +3525,26 @@
     "archived": false,
     "topics": [],
     "homepage": "http://timchurches.github.io/Mutated-Mutables/",
+    "description": "Various enhancements, experiments and outright hacks of Mutable instruments firmware code",
     "release": {
       "tag": "v4.1.1",
       "date": "2015-04-26T02:22:42Z"
     }
   },
   "lylepmills/eurorack": {
-    "fetchedAt": "2026-12-04T13:56:50.450Z",
+    "fetchedAt": "2026-12-06T13:39:01.975Z",
     "stars": 135,
     "license": null,
-    "pushedAt": "2026-12-04T01:13:21Z",
+    "pushedAt": "2026-12-06T04:31:00Z",
     "createdAt": "2020-07-15T00:28:43Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Eurorack modules",
     "release": null
   },
   "qiemem/eurorack": {
-    "fetchedAt": "2026-12-04T13:56:51.191Z",
+    "fetchedAt": "2026-12-06T13:39:02.536Z",
     "stars": 117,
     "license": null,
     "pushedAt": "2026-05-30T16:07:07Z",
@@ -3312,13 +3552,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Firmware customization for Mutable Instruments' Eurorack Modules.",
     "release": {
       "tag": "v1.3.0",
       "date": "2024-04-17T03:01:50Z"
     }
   },
   "tracelistener/tracelistener-circuit-extended": {
-    "fetchedAt": "2026-12-04T13:56:51.691Z",
+    "fetchedAt": "2026-12-06T13:39:02.939Z",
     "stars": 25,
     "license": "MIT",
     "pushedAt": "2026-10-10T01:38:33Z",
@@ -3326,13 +3567,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://tracelistener.github.io/tracelistener-circuit-extended/",
+    "description": "Custom firmware for the original Novation Circuit: Scale Follow, Sample Start, distortion selection, Filter LFO, and Shift-Macro automation.",
     "release": {
       "tag": "v0.4.2",
       "date": "2026-07-27T01:04:53Z"
     }
   },
   "ghillermo/circuits-hacks-rc": {
-    "fetchedAt": "2026-12-04T13:56:52.120Z",
+    "fetchedAt": "2026-12-06T13:39:03.368Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-10-22T21:58:30Z",
@@ -3340,10 +3582,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Moved to Circuit-Hacks-RC",
     "release": null
   },
   "martin-stone/ctpatch": {
-    "fetchedAt": "2026-12-04T13:56:52.607Z",
+    "fetchedAt": "2026-12-06T13:39:03.848Z",
     "stars": 8,
     "license": "MIT",
     "pushedAt": "2024-02-06T17:11:58Z",
@@ -3351,10 +3594,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Python module for reading, updating and writing Novation Circuit Tracks patches",
     "release": null
   },
   "userx14/circuittracksreverseengineering": {
-    "fetchedAt": "2026-12-04T13:56:53.212Z",
+    "fetchedAt": "2026-12-06T13:39:04.206Z",
     "stars": 14,
     "license": null,
     "pushedAt": "2025-10-03T10:26:30Z",
@@ -3362,10 +3606,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "dvhdr/launchpad-pro": {
-    "fetchedAt": "2026-12-04T13:56:53.818Z",
+    "fetchedAt": "2026-12-06T13:39:04.731Z",
     "stars": 476,
     "license": "BSD-3-Clause",
     "pushedAt": "2022-09-21T19:47:17Z",
@@ -3373,10 +3618,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Open source firmware for the Launchpad Pro grid controller",
     "release": null
   },
   "mat1jaczyyy/lpp-performance-cfw": {
-    "fetchedAt": "2026-12-04T13:56:54.378Z",
+    "fetchedAt": "2026-12-06T13:39:05.178Z",
     "stars": 121,
     "license": "BSD-3-Clause",
     "pushedAt": "2024-03-04T21:48:38Z",
@@ -3388,10 +3634,11 @@
       "midi-controller"
     ],
     "homepage": null,
+    "description": "Performance-optimized Launchpad Pro Firmware modification",
     "release": null
   },
   "perkowitz/issho-launchpad-firmware": {
-    "fetchedAt": "2026-12-04T13:56:54.863Z",
+    "fetchedAt": "2026-12-06T13:39:05.632Z",
     "stars": 6,
     "license": "BSD-3-Clause",
     "pushedAt": "2021-06-26T23:16:59Z",
@@ -3399,10 +3646,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Firmware for the Novation Launchpad Pro",
     "release": null
   },
   "mat1jaczyyy/lp-firmware-utility": {
-    "fetchedAt": "2026-12-04T13:56:55.420Z",
+    "fetchedAt": "2026-12-06T13:39:06.080Z",
     "stars": 53,
     "license": null,
     "pushedAt": "2026-03-16T17:08:06Z",
@@ -3410,24 +3658,26 @@
     "archived": false,
     "topics": [],
     "homepage": "https://fw.mat1jaczyyy.com/",
+    "description": "Novation Launchpad firmware updating and patching on the web",
     "release": null
   },
   "polyend/tracker-ce": {
-    "fetchedAt": "2026-12-04T13:56:55.985Z",
-    "stars": 378,
+    "fetchedAt": "2026-12-06T13:39:06.461Z",
+    "stars": 381,
     "license": null,
     "pushedAt": "2026-12-02T00:17:34Z",
     "createdAt": "2026-10-26T08:09:30Z",
     "archived": false,
     "topics": [],
     "homepage": "https://polyend.com/",
+    "description": "Official Polyend Tracker Community Edition, for the whole family of Tracker devices.",
     "release": {
       "tag": "v1.0.0",
       "date": "2026-11-02T14:10:33Z"
     }
   },
   "simoianni/tracker-ce-mods": {
-    "fetchedAt": "2026-12-04T13:56:56.508Z",
+    "fetchedAt": "2026-12-06T13:39:06.982Z",
     "stars": 7,
     "license": null,
     "pushedAt": "2026-11-13T00:42:07Z",
@@ -3435,10 +3685,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Modified Polyend Tracker CE firmware (.ptf) and manual",
     "release": null
   },
   "polyend/tracker-lib": {
-    "fetchedAt": "2026-12-04T13:56:57.000Z",
+    "fetchedAt": "2026-12-06T13:39:07.383Z",
     "stars": 100,
     "license": "MIT",
     "pushedAt": "2026-06-25T09:54:33Z",
@@ -3446,13 +3697,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://polyend.github.io/tracker-lib/",
+    "description": "A library for reading and writing Polyend Tracker compatible project files.",
     "release": {
       "tag": "v0.1.2",
       "date": "2026-06-25T09:55:08Z"
     }
   },
   "jaap3/pti-tools": {
-    "fetchedAt": "2026-12-04T13:56:57.486Z",
+    "fetchedAt": "2026-12-06T13:39:07.798Z",
     "stars": 89,
     "license": "ISC",
     "pushedAt": "2025-04-01T06:51:10Z",
@@ -3470,10 +3722,11 @@
       "pti"
     ],
     "homepage": "https://jaap3.github.io/pti-tools/",
+    "description": "Turn a collection of samples into a beat sliced Polyend Tracker instrument",
     "release": null
   },
   "alexcharlton/play-files": {
-    "fetchedAt": "2026-12-04T13:56:58.079Z",
+    "fetchedAt": "2026-12-06T13:39:08.223Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2023-03-05T03:06:38Z",
@@ -3481,10 +3734,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "A library for parsing Polyend Play projects into Rust structs",
     "release": null
   },
   "sandlbn/polyend-tracker-re": {
-    "fetchedAt": "2026-12-04T13:56:58.722Z",
+    "fetchedAt": "2026-12-06T13:39:08.706Z",
     "stars": 104,
     "license": "Apache-2.0",
     "pushedAt": "2026-11-30T19:19:31Z",
@@ -3492,13 +3746,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Reverse engineering, documentation, and experimental firmware development for the original Polyend Tracker.",
     "release": {
       "tag": "2.2.9",
       "date": "2026-11-27T17:13:59Z"
     }
   },
   "trak3r-os/track3r-os": {
-    "fetchedAt": "2026-12-04T13:56:59.215Z",
+    "fetchedAt": "2026-12-06T13:39:09.110Z",
     "stars": 33,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-18T23:39:20Z",
@@ -3506,13 +3761,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": {
       "tag": "v1.4.1",
       "date": "2026-11-18T23:42:58Z"
     }
   },
   "math0ne/retrack-tracker": {
-    "fetchedAt": "2026-12-04T13:56:59.687Z",
+    "fetchedAt": "2026-12-06T13:39:09.518Z",
     "stars": 39,
     "license": null,
     "pushedAt": "2026-11-24T20:36:22Z",
@@ -3520,27 +3776,29 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Retrack for Polyend Tracker: a from-scratch 4-track looper firmware for the original Polyend Tracker",
     "release": {
       "tag": "v1.1",
       "date": "2026-11-09T17:33:56Z"
     }
   },
   "sbialy/tracker-ff": {
-    "fetchedAt": "2026-12-04T13:57:00.191Z",
+    "fetchedAt": "2026-12-06T13:39:10.051Z",
     "stars": 24,
     "license": null,
-    "pushedAt": "2026-12-04T08:43:54Z",
+    "pushedAt": "2026-12-05T12:01:03Z",
     "createdAt": "2026-11-02T18:46:33Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "unofficial community firmware for the Polyend Tracker, built on Polyend’s open source tracker-ce (not affiliated with Polyend, free, non-commercial)",
     "release": {
       "tag": "tracker-ff-v1.4.0",
       "date": "2026-11-18T18:44:14Z"
     }
   },
   "trak3r-os/o3-303": {
-    "fetchedAt": "2026-12-04T13:57:00.674Z",
+    "fetchedAt": "2026-12-06T13:39:10.494Z",
     "stars": 8,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-17T20:05:32Z",
@@ -3548,10 +3806,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "sandlbn/polyend-tracker-doom": {
-    "fetchedAt": "2026-12-04T13:57:01.267Z",
+    "fetchedAt": "2026-12-06T13:39:10.898Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-10-25T06:11:59Z",
@@ -3559,13 +3818,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Doom for polyend tracker",
     "release": {
       "tag": "v0.3",
       "date": "2026-10-25T06:11:59Z"
     }
   },
   "opentracker-fw/opentracker-synths": {
-    "fetchedAt": "2026-12-04T13:57:01.724Z",
+    "fetchedAt": "2026-12-06T13:39:11.365Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-11-25T02:57:31Z",
@@ -3573,10 +3833,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Synth engine modules for OpenTracker 3",
     "release": null
   },
   "opentracker-fw/opentracker-fx": {
-    "fetchedAt": "2026-12-04T13:57:02.294Z",
+    "fetchedAt": "2026-12-06T13:39:11.787Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-11-29T17:27:41Z",
@@ -3584,10 +3845,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Effect modules for OpenTracker 3",
     "release": null
   },
   "patois/retracker": {
-    "fetchedAt": "2026-12-04T13:57:02.797Z",
+    "fetchedAt": "2026-12-06T13:39:12.240Z",
     "stars": 144,
     "license": null,
     "pushedAt": "2024-06-19T14:54:39Z",
@@ -3612,10 +3874,11 @@
       "tracker"
     ],
     "homepage": null,
+    "description": "Reverse Engineering Framework for the Polyend Tracker",
     "release": null
   },
   "p-n-e-m/tracker-ce": {
-    "fetchedAt": "2026-12-04T13:57:03.516Z",
+    "fetchedAt": "2026-12-06T13:39:12.677Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-11-26T20:48:55Z",
@@ -3623,13 +3886,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://github.com/P-N-E-M/tracker-ce/releases/latest",
+    "description": "PNEM CE: unofficial firmware for the Polyend Tracker+, built on Polyend's Tracker CE. Download the latest release under Releases.",
     "release": {
       "tag": "PNEMv2",
       "date": "2026-11-26T19:45:32Z"
     }
   },
   "fatrodzianko/modular-trackular": {
-    "fetchedAt": "2026-12-04T13:57:04.141Z",
+    "fetchedAt": "2026-12-06T13:39:13.165Z",
     "stars": 14,
     "license": "MIT",
     "pushedAt": "2026-11-02T19:28:33Z",
@@ -3637,10 +3901,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://fatrodzianko.github.io/Modular-Trackular/",
+    "description": "Firmware mods for Tracker+",
     "release": null
   },
   "drknackeratorstrikesagain/roland-structured-storage": {
-    "fetchedAt": "2026-12-04T13:57:04.724Z",
+    "fetchedAt": "2026-12-06T13:39:13.641Z",
     "stars": 6,
     "license": "MIT",
     "pushedAt": "2025-12-13T09:57:23Z",
@@ -3648,10 +3913,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "JS library for working with Roland files from MC-707/MC-101/SH-4d/Verselab MV-1/Fantom/Zencore",
     "release": null
   },
   "keithadler/openmk": {
-    "fetchedAt": "2026-12-04T13:57:05.326Z",
+    "fetchedAt": "2026-12-06T13:39:14.060Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-03T16:11:18Z",
@@ -3669,10 +3935,11 @@
       "webassembly"
     ],
     "homepage": "https://keithadler.github.io/openmk/",
+    "description": "A browser-based Rhodes MK-80 / Roland MKS-20 electric piano. Runs the rdpiano silicon-level SA-synthesis emulator compiled to WebAssembly in an AudioWorklet. All 16 patches, MIDI in; you supply the ROMs from an instrument you own.",
     "release": null
   },
   "sa48k/j6reader": {
-    "fetchedAt": "2026-12-04T13:57:05.847Z",
+    "fetchedAt": "2026-12-06T13:39:14.585Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2023-03-12T08:30:07Z",
@@ -3680,10 +3947,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Read sequence data from a Roland J-6 synthesiser",
     "release": null
   },
   "denzlobin/s1utility": {
-    "fetchedAt": "2026-12-04T13:57:06.334Z",
+    "fetchedAt": "2026-12-06T13:39:15.022Z",
     "stars": 28,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-31T18:17:25Z",
@@ -3695,13 +3963,14 @@
       "synth"
     ],
     "homepage": null,
+    "description": "A desktop editor and patch inspector for Roland AIRA Compact S-1 Tweak Synthesizer",
     "release": {
       "tag": "v1.2.0",
       "date": "2026-10-31T18:19:23Z"
     }
   },
   "natebosch/aira_pattern_editor": {
-    "fetchedAt": "2026-12-04T13:57:06.785Z",
+    "fetchedAt": "2026-12-06T13:39:15.453Z",
     "stars": 5,
     "license": "BSD-3-Clause",
     "pushedAt": "2025-07-10T00:13:54Z",
@@ -3709,10 +3978,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Editor for Roland Aira pattern backup files",
     "release": null
   },
   "tracelistener/aira-modular-system-osc": {
-    "fetchedAt": "2026-12-04T13:57:07.315Z",
+    "fetchedAt": "2026-12-06T13:39:15.879Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-10-01T00:42:10Z",
@@ -3720,10 +3990,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "SYSTEM-1m oscillator waves as a Customizer module on the Roland AIRA Modular SCOOPER (custom firmware, hardware-tested)",
     "release": null
   },
   "tracelistener/aira-switcher": {
-    "fetchedAt": "2026-12-04T13:57:07.827Z",
+    "fetchedAt": "2026-12-06T13:39:16.363Z",
     "stars": 6,
     "license": null,
     "pushedAt": "2026-10-01T00:06:36Z",
@@ -3731,10 +4002,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Offline experimental Roland AIRA personality switcher. Source only; no firmware included.",
     "release": null
   },
   "drewbharris/boutique-control": {
-    "fetchedAt": "2026-12-04T13:57:08.309Z",
+    "fetchedAt": "2026-12-06T13:39:16.776Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2016-03-15T21:15:42Z",
@@ -3742,10 +4014,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Translates Roland Boutique MIDI SYSEX control messages into normal CC messages.",
     "release": null
   },
   "douglas-carmichael/mc-programmer": {
-    "fetchedAt": "2026-12-04T13:57:08.977Z",
+    "fetchedAt": "2026-12-06T13:39:17.222Z",
     "stars": 10,
     "license": "MIT",
     "pushedAt": "2026-04-09T09:33:05Z",
@@ -3753,10 +4026,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": " Python and Swift libraries for programming the Roland MC-101, MC-707 and MV-1 grooveboxes over MIDI System Exclusive — sequencer, ZEN-Core synth parameters, scenes, clips, and full project save/restore.",
     "release": null
   },
   "locriana/mctools_sidechain": {
-    "fetchedAt": "2026-12-04T13:57:09.587Z",
+    "fetchedAt": "2026-12-06T13:39:17.617Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-08-16T14:42:20Z",
@@ -3764,21 +4038,23 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An experimental sidechain effect implementation for MC-707, MC-101, and MV-1",
     "release": null
   },
   "soobrosa/mc101-firmware-re": {
-    "fetchedAt": "2026-12-04T13:57:10.165Z",
-    "stars": 8,
+    "fetchedAt": "2026-12-06T13:39:18.019Z",
+    "stars": 9,
     "license": null,
     "pushedAt": "2026-08-17T17:52:09Z",
     "createdAt": "2026-08-17T17:47:05Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Roland MC-101/MC-707 SysEx parameter mapping, inter-core protocol analysis, and live MIDI probe tools",
     "release": null
   },
   "matthewcallis/super-pads": {
-    "fetchedAt": "2026-12-04T13:57:10.761Z",
+    "fetchedAt": "2026-12-06T13:39:18.437Z",
     "stars": 114,
     "license": "MIT",
     "pushedAt": "2026-11-20T20:32:43Z",
@@ -3790,13 +4066,14 @@
       "sp404sx"
     ],
     "homepage": "https://github.com/MatthewCallis/super-pads",
+    "description": "Super Pads helps manage samples on a SP-404SX.",
     "release": {
       "tag": "2.1.0",
       "date": "2026-10-30T17:50:04Z"
     }
   },
   "bobgonzalez/spedit404": {
-    "fetchedAt": "2026-12-04T13:57:11.241Z",
+    "fetchedAt": "2026-12-06T13:39:18.824Z",
     "stars": 24,
     "license": "GPL-3.0",
     "pushedAt": "2021-04-04T22:18:12Z",
@@ -3804,10 +4081,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "spEdit is a tool for modifying and creating binary pattern files for the Roland SP-404SX.",
     "release": null
   },
   "tyleroderkirk/ptn2midi": {
-    "fetchedAt": "2026-12-04T13:57:11.852Z",
+    "fetchedAt": "2026-12-06T13:39:19.220Z",
     "stars": 14,
     "license": "BSD-2-Clause",
     "pushedAt": "2014-07-04T13:44:11Z",
@@ -3815,24 +4093,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Export your Roland SP-404SX samples and patterns to MIDI and SoundFont files",
     "release": null
   },
   "klangfeld-labs/doom-os": {
-    "fetchedAt": "2026-12-04T13:57:12.425Z",
-    "stars": 217,
+    "fetchedAt": "2026-12-06T13:39:19.685Z",
+    "stars": 219,
     "license": null,
     "pushedAt": "2026-11-13T16:04:16Z",
     "createdAt": "2026-09-28T14:54:22Z",
     "archived": false,
     "topics": [],
     "homepage": "https://klangfeldlabs.com/doom-os/",
+    "description": "The Official DOOM OS repository",
     "release": {
       "tag": "v0.7.4-651C",
       "date": "2026-11-13T16:04:17Z"
     }
   },
   "tracelistener/doom-os-etc.": {
-    "fetchedAt": "2026-12-04T13:57:13.081Z",
+    "fetchedAt": "2026-12-06T13:39:20.343Z",
     "stars": 24,
     "license": "MIT",
     "pushedAt": "2026-11-12T23:15:31Z",
@@ -3840,13 +4120,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://tracelistener.github.io/SP-ETC/",
+    "description": "DOOM OS w/ sound generator improvements",
     "release": null
   },
   "danielmcc123/doom-os-midi-conductor": {
-    "fetchedAt": "2026-12-04T13:57:13.884Z",
+    "fetchedAt": "2026-12-06T13:39:20.883Z",
     "stars": 12,
     "license": null,
-    "pushedAt": "2026-12-03T23:35:22Z",
+    "pushedAt": "2026-12-06T06:44:20Z",
     "createdAt": "2026-10-09T05:43:46Z",
     "archived": false,
     "topics": [
@@ -3855,10 +4136,11 @@
       "sp404mk2"
     ],
     "homepage": null,
+    "description": "Browser patcher and guide for the MIDI Conductor, a DOOM OS add-on that lets the SP-404MKII control external synths over DIN MIDI.",
     "release": null
   },
   "mudb0y/tallfree": {
-    "fetchedAt": "2026-12-04T13:57:14.410Z",
+    "fetchedAt": "2026-12-06T13:39:21.345Z",
     "stars": 11,
     "license": "MIT",
     "pushedAt": "2026-10-06T20:47:38Z",
@@ -3866,13 +4148,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Talking custom firmware for the Roland SP-404MKII",
     "release": {
       "tag": "2026.10.06",
       "date": "2026-10-06T20:47:42Z"
     }
   },
   "iare-digital/open404": {
-    "fetchedAt": "2026-12-04T13:57:14.858Z",
+    "fetchedAt": "2026-12-06T13:39:21.808Z",
     "stars": 0,
     "license": "MIT",
     "pushedAt": "2026-09-09T09:11:43Z",
@@ -3880,13 +4163,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "An open-source, cross-platform Go library, toolkit, and CLI for the **Roland SP-404MKII** creative sampler and effector.",
     "release": {
       "tag": "v0.1.1",
       "date": "2026-09-09T08:55:47Z"
     }
   },
   "gsterlin/sp404mk2-tools": {
-    "fetchedAt": "2026-12-04T13:57:15.351Z",
+    "fetchedAt": "2026-12-06T13:39:22.293Z",
     "stars": 8,
     "license": null,
     "pushedAt": "2025-08-28T12:25:12Z",
@@ -3894,10 +4178,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Tools For Exploring and Dissecting the SP404 mk2 file formats",
     "release": null
   },
   "tuscanpl/sparkymk2": {
-    "fetchedAt": "2026-12-04T13:57:15.980Z",
+    "fetchedAt": "2026-12-06T13:39:22.764Z",
     "stars": 30,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-26T12:11:20Z",
@@ -3905,13 +4190,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Feature matched cross-platform app for the Roland SP404-MKII",
     "release": {
       "tag": "v0.7.3",
       "date": "2026-10-04T19:01:27Z"
     }
   },
   "nickpetty/dm-404": {
-    "fetchedAt": "2026-12-04T13:57:16.664Z",
+    "fetchedAt": "2026-12-06T13:39:23.290Z",
     "stars": 16,
     "license": null,
     "pushedAt": "2026-10-22T03:56:14Z",
@@ -3926,13 +4212,14 @@
       "vst3"
     ],
     "homepage": null,
+    "description": "An SP-404MKII emulator: Roland's own firmware (bring your own) on an emulated i.MX RT1060 in QEMU, with a hardware-style app and a DAW plugin",
     "release": {
       "tag": "v0.1.5",
       "date": "2026-10-22T03:56:35Z"
     }
   },
   "compuphonic/tr-8s-sysex": {
-    "fetchedAt": "2026-12-04T13:57:17.155Z",
+    "fetchedAt": "2026-12-06T13:39:23.813Z",
     "stars": 14,
     "license": null,
     "pushedAt": "2020-05-04T01:49:13Z",
@@ -3940,10 +4227,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Investigation and discovery of the Roland TR-8S SysEx implementation ",
     "release": null
   },
   "ideacompany/tr8s-studio": {
-    "fetchedAt": "2026-12-04T13:57:17.683Z",
+    "fetchedAt": "2026-12-06T13:39:24.229Z",
     "stars": 41,
     "license": null,
     "pushedAt": "2026-09-02T17:18:47Z",
@@ -3962,10 +4250,11 @@
       "tr-8s"
     ],
     "homepage": null,
+    "description": "Talk to your Roland TR-8S and get a track back: a live studio, reverse-engineered SysEx, and an AI assistant on your own Claude subscription",
     "release": null
   },
   "water-feature/px-re": {
-    "fetchedAt": "2026-12-04T13:57:18.283Z",
+    "fetchedAt": "2026-12-06T13:39:24.607Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-11-10T10:57:35Z",
@@ -3973,16 +4262,17 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "unofficial resources for Sequential Prophet X, including a new firmware with bugfixes and instructions for fitting a larger SSD.",
     "release": {
       "tag": "v2.2.2.2.2",
       "date": "2026-10-11T06:33:46Z"
     }
   },
   "synthstromaudible/delugefirmware": {
-    "fetchedAt": "2026-12-04T13:57:18.739Z",
-    "stars": 696,
+    "fetchedAt": "2026-12-06T13:39:25.040Z",
+    "stars": 697,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T05:12:31Z",
+    "pushedAt": "2026-12-06T06:17:03Z",
     "createdAt": "2023-05-03T23:36:29Z",
     "archived": false,
     "topics": [
@@ -3992,27 +4282,29 @@
       "firmware"
     ],
     "homepage": "https://delugecommunity.com/",
+    "description": "Firmware for the Synthstrom Audible Deluge",
     "release": {
       "tag": "v1.3.0",
       "date": "2026-11-04T19:30:48Z"
     }
   },
   "thisisbribery/deluge-bribes-v1": {
-    "fetchedAt": "2026-12-04T13:57:19.159Z",
+    "fetchedAt": "2026-12-06T13:39:25.471Z",
     "stars": 14,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T11:37:38Z",
+    "pushedAt": "2026-12-06T00:28:21Z",
     "createdAt": "2026-10-24T01:28:40Z",
     "archived": false,
     "topics": [],
     "homepage": "https://www.thisisbribery.com/bribeluge/",
+    "description": "BRIBELUGE: Deluge Bribes custom firmware, built on the Deluge Community Firmware. Releases and manual here; full source at thisisbribery/DelugeFirmware.",
     "release": {
-      "tag": "v1.56",
-      "date": "2026-12-04T11:37:38Z"
+      "tag": "v1.60",
+      "date": "2026-12-06T00:28:21Z"
     }
   },
   "jamiefaye/downrush": {
-    "fetchedAt": "2026-12-04T13:57:19.629Z",
+    "fetchedAt": "2026-12-06T13:39:25.905Z",
     "stars": 104,
     "license": null,
     "pushedAt": "2023-03-01T17:49:34Z",
@@ -4020,13 +4312,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "FlashAir manager for SynthStrom Deluge music synthesizer",
     "release": {
       "tag": "b24",
       "date": "2022-11-08T23:33:17Z"
     }
   },
   "gramster/delugemu": {
-    "fetchedAt": "2026-12-04T13:57:20.105Z",
+    "fetchedAt": "2026-12-06T13:39:26.386Z",
     "stars": 10,
     "license": "GPL-2.0",
     "pushedAt": "2026-11-26T23:54:27Z",
@@ -4034,13 +4327,14 @@
     "archived": true,
     "topics": [],
     "homepage": null,
+    "description": "Hardware emulator for Synthstrom Deluge",
     "release": {
       "tag": "v0.5.7",
       "date": "2026-07-24T15:48:42Z"
     }
   },
   "brian3kb/digichain": {
-    "fetchedAt": "2026-12-04T13:57:20.528Z",
+    "fetchedAt": "2026-12-06T13:39:26.768Z",
     "stars": 75,
     "license": "AGPL-3.0",
     "pushedAt": "2026-09-01T12:25:04Z",
@@ -4048,13 +4342,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://digichain.brianbar.net/",
+    "description": "DigiChain is a tool to create sample chains for use on synth/samplers like the OP-1 Field, OP-XY, OP-Z, Digitakt, Octatrack, M8 etc. The converted files can also be joined together with, or without padding to work better with the 1.5 firmware Digitakt slice grids.",
     "release": {
       "tag": "v1.6.0",
       "date": "2026-06-03T22:22:48Z"
     }
   },
   "seajaysec/ep-unity": {
-    "fetchedAt": "2026-12-04T13:57:21.010Z",
+    "fetchedAt": "2026-12-06T13:39:27.152Z",
     "stars": 13,
     "license": null,
     "pushedAt": "2026-09-29T00:39:13Z",
@@ -4062,10 +4357,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Browser tool for Teenage Engineering EP-133 / EP-40: SKU header rewrite, WebMIDI DFU, project + sample backup. Unsupported; can brick your device.",
     "release": null
   },
   "garrettjwilke/ep_133_sysex_thingy": {
-    "fetchedAt": "2026-12-04T13:57:21.600Z",
+    "fetchedAt": "2026-12-06T13:39:27.645Z",
     "stars": 17,
     "license": null,
     "pushedAt": "2024-10-16T00:20:16Z",
@@ -4073,10 +4369,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "EP-133 MIDI SysEx Thingy",
     "release": null
   },
   "phones24/ep133-export-to-daw": {
-    "fetchedAt": "2026-12-04T13:57:22.196Z",
+    "fetchedAt": "2026-12-06T13:39:28.066Z",
     "stars": 122,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-30T07:44:15Z",
@@ -4093,10 +4390,11 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "EP133: Export to DAW",
     "release": null
   },
   "trusch/ko2-io": {
-    "fetchedAt": "2026-12-04T13:57:22.659Z",
+    "fetchedAt": "2026-12-06T13:39:28.454Z",
     "stars": 2,
     "license": "MIT",
     "pushedAt": "2026-08-07T09:32:29Z",
@@ -4104,10 +4402,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Terminal sample I/O + FUSE filesystem for the Teenage Engineering EP-133 K.O. II",
     "release": null
   },
   "kmorrill/ep-series-sysex": {
-    "fetchedAt": "2026-12-04T13:57:23.230Z",
+    "fetchedAt": "2026-12-06T13:39:28.858Z",
     "stars": 15,
     "license": "MIT",
     "pushedAt": "2026-07-11T13:29:24Z",
@@ -4115,10 +4414,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial open-source EP-133 and EP-40 SysEx protocol documentation and tooling",
     "release": null
   },
   "pcppcp/op1r": {
-    "fetchedAt": "2026-12-04T13:57:23.775Z",
+    "fetchedAt": "2026-12-06T13:39:29.307Z",
     "stars": 131,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-03T16:03:45Z",
@@ -4126,10 +4426,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Patches for the original OP1 r246 firmware. New synths, drum, fxs, sequencers. Sample editor, improved tape tools and other cool features & bugfixes. Use at your own risk & have fun.",
     "release": null
   },
   "lizardman245/opus": {
-    "fetchedAt": "2026-12-04T13:57:24.302Z",
+    "fetchedAt": "2026-12-06T13:39:29.720Z",
     "stars": 52,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-01T21:18:52Z",
@@ -4142,35 +4443,38 @@
       "teenage-engineering"
     ],
     "homepage": "https://opus-op1.pages.dev",
+    "description": "Opus 2 beta: a plugin manager for the original OP-1 (firmware 246). By LizardMan.",
     "release": null
   },
   "hundekraft/op1-workshop": {
-    "fetchedAt": "2026-12-04T13:57:24.768Z",
+    "fetchedAt": "2026-12-06T13:39:30.157Z",
     "stars": 39,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T13:41:06Z",
+    "pushedAt": "2026-12-06T04:30:41Z",
     "createdAt": "2026-10-12T17:07:56Z",
     "archived": false,
     "topics": [],
     "homepage": "https://hundekraft.github.io/op1-workshop/",
+    "description": "Browser-based original OP-1 R246 firmware workshop with op1r and Hundekraft synths, effects and presets",
     "release": {
       "tag": "v3.1.4",
       "date": "2026-11-02T18:44:46Z"
     }
   },
   "lap0573/open-field": {
-    "fetchedAt": "2026-12-04T13:57:25.257Z",
-    "stars": 52,
+    "fetchedAt": "2026-12-06T13:39:30.522Z",
+    "stars": 56,
     "license": "MIT",
-    "pushedAt": "2026-12-04T13:27:55Z",
+    "pushedAt": "2026-12-06T09:49:35Z",
     "createdAt": "2026-11-18T19:24:36Z",
     "archived": false,
     "topics": [],
     "homepage": "https://lap0573.github.io/open-field/",
+    "description": "Unofficial extra features for the OP-1 Field, added to the firmware on an owner's own unit. Not affiliated with Teenage Engineering.",
     "release": null
   },
   "op1hacks/op1repacker": {
-    "fetchedAt": "2026-12-04T13:57:25.906Z",
+    "fetchedAt": "2026-12-06T13:39:30.931Z",
     "stars": 329,
     "license": "MIT",
     "pushedAt": "2026-05-05T19:39:32Z",
@@ -4178,13 +4482,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "🗜 Tool for unpacking, modifying and repacking firmware for the OP-1 synth by Teenage Engineering.",
     "release": {
       "tag": "0.2.5",
       "date": "2020-06-02T23:36:20Z"
     }
   },
   "epixjava/op1repackergui": {
-    "fetchedAt": "2026-12-04T13:57:26.525Z",
+    "fetchedAt": "2026-12-06T13:39:31.514Z",
     "stars": 21,
     "license": "MIT",
     "pushedAt": "2026-10-26T00:23:28Z",
@@ -4197,10 +4502,11 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "GUI for op1repacker tool from op1hacks GitHub + extras",
     "release": null
   },
   "nanobot567/op1-glitter": {
-    "fetchedAt": "2026-12-04T13:57:27.208Z",
+    "fetchedAt": "2026-12-06T13:39:31.937Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2025-04-04T21:57:14Z",
@@ -4211,10 +4517,11 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "teenage engineering op-1 color scheme modifier",
     "release": null
   },
   "lizardman245/op1-mod-registry": {
-    "fetchedAt": "2026-12-04T13:57:27.727Z",
+    "fetchedAt": "2026-12-06T13:39:32.336Z",
     "stars": 7,
     "license": "CC0-1.0",
     "pushedAt": "2026-10-27T19:36:10Z",
@@ -4226,10 +4533,11 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "Which names and numbers each mod for the original OP-1 (firmware 246) adds, so mods and their sounds don't clash.",
     "release": null
   },
   "schollz/teoperator": {
-    "fetchedAt": "2026-12-04T13:57:28.252Z",
+    "fetchedAt": "2026-12-06T13:39:32.727Z",
     "stars": 172,
     "license": "MIT",
     "pushedAt": "2022-11-15T22:31:26Z",
@@ -4246,13 +4554,14 @@
       "teenage-engineering"
     ],
     "homepage": "https://op1z.com",
+    "description": "Make OP-1 and OP-Z drum and synth patches from any sound. :musical_keyboard:",
     "release": {
       "tag": "v1.3.5",
       "date": "2022-11-15T22:31:26Z"
     }
   },
   "op1emu/op1emu": {
-    "fetchedAt": "2026-12-04T13:57:28.708Z",
+    "fetchedAt": "2026-12-06T13:39:33.151Z",
     "stars": 60,
     "license": "MIT",
     "pushedAt": "2026-11-03T10:03:45Z",
@@ -4260,10 +4569,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://op1emu.github.io/op1emu/",
+    "description": "OP-1 emulator",
     "release": null
   },
   "op1hacks/docs": {
-    "fetchedAt": "2026-12-04T13:57:29.311Z",
+    "fetchedAt": "2026-12-06T13:39:33.588Z",
     "stars": 54,
     "license": null,
     "pushedAt": "2022-09-06T11:19:45Z",
@@ -4271,24 +4581,26 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Documentation and research on the OP-1 firmware and hardware.",
     "release": null
   },
   "etcetc000/open-xy": {
-    "fetchedAt": "2026-12-04T13:57:29.877Z",
+    "fetchedAt": "2026-12-06T13:39:33.964Z",
     "stars": 107,
     "license": "MIT",
-    "pushedAt": "2026-12-04T11:16:09Z",
+    "pushedAt": "2026-12-06T10:06:25Z",
     "createdAt": "2026-10-22T23:29:25Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Open-XY: curated machines for the OP-XY, with an SDK and browser builder",
     "release": {
       "tag": "v0.0.7",
       "date": "2026-11-20T03:30:46Z"
     }
   },
   "mmockett/op-xy-mnmd": {
-    "fetchedAt": "2026-12-04T13:57:30.349Z",
+    "fetchedAt": "2026-12-06T13:39:34.313Z",
     "stars": 18,
     "license": "MIT",
     "pushedAt": "2026-11-13T17:26:49Z",
@@ -4296,13 +4608,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://mmockett.github.io/OP-XY/#mnmd",
+    "description": "The Elektron Machinedrum and Monomachine, written from scratch for the Teenage Engineering OP-XY on the Open-XY SDK. MD KIT and ten Monomachine synths are in the open-xy.com builder.",
     "release": {
       "tag": "v1.1.9",
       "date": "2026-10-31T14:06:58Z"
     }
   },
   "kmorrill/op-xy-vibing": {
-    "fetchedAt": "2026-12-04T13:57:30.824Z",
+    "fetchedAt": "2026-12-06T13:39:34.720Z",
     "stars": 17,
     "license": "MIT",
     "pushedAt": "2026-06-14T20:25:24Z",
@@ -4310,10 +4623,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": null,
     "release": null
   },
   "sixthlaw/opxy-multisampler-preset-builder": {
-    "fetchedAt": "2026-12-04T13:57:31.360Z",
+    "fetchedAt": "2026-12-06T13:39:35.178Z",
     "stars": 22,
     "license": null,
     "pushedAt": "2025-11-25T23:42:45Z",
@@ -4321,10 +4635,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Web-based OP-XY multisampler preset builder - create presets from your audio samples",
     "release": null
   },
   "kmorrill/xy-format": {
-    "fetchedAt": "2026-12-04T13:57:31.957Z",
+    "fetchedAt": "2026-12-06T13:39:35.605Z",
     "stars": 19,
     "license": "MIT",
     "pushedAt": "2026-10-23T23:29:02Z",
@@ -4332,10 +4647,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "OP-XY file format reverse engineering",
     "release": null
   },
   "mutlisensor/op-free": {
-    "fetchedAt": "2026-12-04T13:57:32.508Z",
+    "fetchedAt": "2026-12-06T13:39:35.969Z",
     "stars": 63,
     "license": "MIT",
     "pushedAt": "2026-11-13T17:10:20Z",
@@ -4343,10 +4659,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "OP-FREE: community synths, effects and research for the OP-Z. Independent project, not affiliated with teenage engineering.",
     "release": null
   },
   "patriciogonzalezvivo/libopz": {
-    "fetchedAt": "2026-12-04T13:57:33.053Z",
+    "fetchedAt": "2026-12-06T13:39:36.322Z",
     "stars": 81,
     "license": null,
     "pushedAt": "2026-09-30T20:14:51Z",
@@ -4354,10 +4671,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "non official API library for the OP-Z",
     "release": null
   },
   "bklronin/underbridge": {
-    "fetchedAt": "2026-12-04T13:57:33.550Z",
+    "fetchedAt": "2026-12-06T13:39:36.704Z",
     "stars": 135,
     "license": "GPL-3.0",
     "pushedAt": "2025-07-25T11:55:58Z",
@@ -4370,13 +4688,14 @@
       "synthesizer"
     ],
     "homepage": "https://app.raise-uav.com",
+    "description": "Multitrack exporter for OP-Z",
     "release": {
       "tag": "1.2.0",
       "date": "2025-07-24T19:24:29Z"
     }
   },
   "adwuard/op_manager": {
-    "fetchedAt": "2026-12-04T13:57:34.052Z",
+    "fetchedAt": "2026-12-06T13:39:37.157Z",
     "stars": 57,
     "license": "MIT",
     "pushedAt": "2022-11-22T03:31:35Z",
@@ -4395,10 +4714,11 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "Ultimate File Manager for Upload/ Backup TE OP1/OPZ patches and projects on the go.",
     "release": null
   },
   "kmorrill/op-z-sysex": {
-    "fetchedAt": "2026-12-04T13:57:34.569Z",
+    "fetchedAt": "2026-12-06T13:39:37.554Z",
     "stars": 8,
     "license": "MIT",
     "pushedAt": "2026-08-29T03:40:24Z",
@@ -4406,10 +4726,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Unofficial OP-Z SysEx documentation and cross-platform Python tooling",
     "release": null
   },
   "ioma8/opz-firmware-notes": {
-    "fetchedAt": "2026-12-04T13:57:35.196Z",
+    "fetchedAt": "2026-12-06T13:39:38.018Z",
     "stars": 20,
     "license": "MIT",
     "pushedAt": "2026-11-18T22:33:09Z",
@@ -4422,11 +4743,12 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "Notes from reverse-engineering the Teenage Engineering OP-Z firmware.",
     "release": null
   },
   "ericlewis/libpo32": {
-    "fetchedAt": "2026-12-04T13:57:35.955Z",
-    "stars": 218,
+    "fetchedAt": "2026-12-06T13:39:38.655Z",
+    "stars": 219,
     "license": "MIT",
     "pushedAt": "2026-11-21T23:25:10Z",
     "createdAt": "2026-03-28T00:56:42Z",
@@ -4439,13 +4761,14 @@
       "teenage-engineering"
     ],
     "homepage": null,
+    "description": "Freestanding C99 library for Pocket Operator data transfers and instrument synthesis. Supports PO-32, PO-33, PO-35, PO-133, PO-137.",
     "release": {
       "tag": "2.1.0",
       "date": "2026-11-21T23:25:11Z"
     }
   },
   "rileyjshaw/po-33": {
-    "fetchedAt": "2026-12-04T13:57:36.563Z",
+    "fetchedAt": "2026-12-06T13:39:39.223Z",
     "stars": 103,
     "license": "GPL-3.0",
     "pushedAt": "2022-10-31T14:38:10Z",
@@ -4460,13 +4783,14 @@
       "teenage-engineering"
     ],
     "homepage": "https://rileyjshaw.com/po-33",
+    "description": "A drum sample loader for my Pocket Operator K.O.",
     "release": {
       "tag": "v1.0.0",
       "date": "2020-07-30T19:03:51Z"
     }
   },
   "danielpradilla/po-backup-decode": {
-    "fetchedAt": "2026-12-04T13:57:37.301Z",
+    "fetchedAt": "2026-12-06T13:39:39.636Z",
     "stars": 4,
     "license": "MIT",
     "pushedAt": "2026-09-29T21:53:46Z",
@@ -4474,10 +4798,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Demodulate and decode Teenage Engineering PO-33 sound and pattern transfer WAVs",
     "release": null
   },
   "softmodded/marisko": {
-    "fetchedAt": "2026-12-04T13:57:37.853Z",
+    "fetchedAt": "2026-12-06T13:39:39.974Z",
     "stars": 16,
     "license": null,
     "pushedAt": "2026-07-07T17:37:55Z",
@@ -4485,27 +4810,29 @@
     "archived": true,
     "topics": [],
     "homepage": null,
+    "description": "community-built custom firmware for the te sp-01",
     "release": {
       "tag": "v0.0.1",
       "date": "2026-06-21T01:38:35Z"
     }
   },
   "chattock/sp1-tape-looper": {
-    "fetchedAt": "2026-12-04T13:57:38.298Z",
-    "stars": 60,
+    "fetchedAt": "2026-12-06T13:39:40.429Z",
+    "stars": 61,
     "license": "MIT",
     "pushedAt": "2026-11-26T01:25:06Z",
     "createdAt": "2026-06-13T12:46:24Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Four-track, tape-machine-style looper firmware for the Teenage Engineering SP-1 stem player.",
     "release": {
       "tag": "v4.0.0-official",
       "date": "2026-11-06T19:27:14Z"
     }
   },
   "worldwave/wakes": {
-    "fetchedAt": "2026-12-04T13:57:38.730Z",
+    "fetchedAt": "2026-12-06T13:39:40.835Z",
     "stars": 24,
     "license": "MIT",
     "pushedAt": "2026-10-30T20:47:23Z",
@@ -4513,13 +4840,14 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Wakes is a custom firmware for Teenage Engineering's unreleased SP-1 sample player. The project combines Mutable Instruments' modules Plaits and Marbles with new, unique custom features, into a wonderful standalone macro-synthesizer with depth-first sound exploration, happy accidents, live playability and interconnectivity as the headline features.",
     "release": {
       "tag": "v0.9.0",
       "date": "2026-10-30T20:42:17Z"
     }
   },
   "mortenwagner/sp1-remote": {
-    "fetchedAt": "2026-12-04T13:57:39.220Z",
+    "fetchedAt": "2026-12-06T13:39:41.284Z",
     "stars": 2,
     "license": null,
     "pushedAt": "2026-11-07T07:09:10Z",
@@ -4527,10 +4855,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Generic 4-fader/4-button TRS-MIDI controller firmware for the Teenage Engineering SP-1 stem player (nRF52840). Default profile targets the PopGoblin string synth.",
     "release": null
   },
   "jackiscool123123121/rome": {
-    "fetchedAt": "2026-12-04T13:57:39.709Z",
+    "fetchedAt": "2026-12-06T13:39:41.713Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-09-19T16:11:01Z",
@@ -4538,13 +4867,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://sp1.jackiscool.com",
+    "description": "cli companion for marisko — flash firmware and manage stems on the sp-1 stem player",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-09-02T18:13:02Z"
     }
   },
   "pizboese/t1-backup-file-format": {
-    "fetchedAt": "2026-12-04T13:57:40.360Z",
+    "fetchedAt": "2026-12-06T13:39:42.197Z",
     "stars": 11,
     "license": "MIT",
     "pushedAt": "2026-11-08T20:48:19Z",
@@ -4561,10 +4891,11 @@
       "torso-t1"
     ],
     "homepage": null,
+    "description": "Reverse-engineering the Torso T-1 sequencer backup (.t1) format: parser, .t1 -> MIDI exporter, and MIDI -> .t1 importer (chords, cycles, drum-split), hardware-verified.",
     "release": null
   },
   "thade/reface-dx-firmware": {
-    "fetchedAt": "2026-12-04T13:57:40.923Z",
+    "fetchedAt": "2026-12-06T13:39:42.649Z",
     "stars": 2,
     "license": "MIT",
     "pushedAt": "2026-10-20T07:42:28Z",
@@ -4572,13 +4903,14 @@
     "archived": false,
     "topics": [],
     "homepage": "https://thade.github.io/reface-dx-firmware/",
+    "description": "MIDI clock switch firmware for the Yamaha reface DX, with a browser patcher",
     "release": {
       "tag": "v0.1.0",
       "date": "2026-10-20T05:25:28Z"
     }
   },
   "christofmuc/knobkraft-orm": {
-    "fetchedAt": "2026-12-04T13:57:41.442Z",
+    "fetchedAt": "2026-12-06T13:39:43.113Z",
     "stars": 298,
     "license": "AGPL-3.0",
     "pushedAt": "2026-11-17T22:27:22Z",
@@ -4594,13 +4926,14 @@
       "sysex"
     ],
     "homepage": null,
+    "description": "The KnobKraft Orm - The free modern cross-platform MIDI Sysex Librarian",
     "release": {
       "tag": "2.10.2",
       "date": "2026-09-15T08:31:38Z"
     }
   },
   "copych/rdx-reface-dx-emu": {
-    "fetchedAt": "2026-12-04T13:57:41.928Z",
+    "fetchedAt": "2026-12-06T13:39:43.526Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2026-09-21T16:15:00Z",
@@ -4616,10 +4949,11 @@
       "yamaha"
     ],
     "homepage": null,
+    "description": "Yamaha Reface DX emu based on a ESP32-S3 / ESP32-P4",
     "release": null
   },
   "thade/zoom-l6-firmware": {
-    "fetchedAt": "2026-12-04T13:57:42.513Z",
+    "fetchedAt": "2026-12-06T13:39:43.987Z",
     "stars": 17,
     "license": null,
     "pushedAt": "2026-12-03T09:15:26Z",
@@ -4637,14 +4971,15 @@
       "zoom-l6"
     ],
     "homepage": "https://thade.github.io/zoom-l6-firmware/",
+    "description": "Unofficial firmware for the Zoom LiveTrak L6. It lets you overdub using only the mixer, and adds a switchable stereo AUX send. Not affiliated with Zoom.",
     "release": {
       "tag": "v0.3.1",
       "date": "2026-11-14T23:11:08Z"
     }
   },
   "derekstavis/zoom-l6-hacks": {
-    "fetchedAt": "2026-12-04T13:57:43.052Z",
-    "stars": 10,
+    "fetchedAt": "2026-12-06T13:39:44.368Z",
+    "stars": 11,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-03T02:52:47Z",
     "createdAt": "2026-10-02T00:42:17Z",
@@ -4654,13 +4989,14 @@
       "zooml6max"
     ],
     "homepage": "http://l6-patches.stavis.me/",
+    "description": "Zoom L6max study. Run stock firmware in a graphical emulator, create mods, repack it. Includes a mod to show knob values on screen.",
     "release": {
       "tag": "v1.0.0",
       "date": "2026-11-11T00:17:04Z"
     }
   },
   "thammer/stomphacks": {
-    "fetchedAt": "2026-12-04T13:57:43.536Z",
+    "fetchedAt": "2026-12-06T13:39:44.796Z",
     "stars": 31,
     "license": "MIT",
     "pushedAt": "2026-11-07T18:58:56Z",
@@ -4668,10 +5004,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Explorations of custom effects for the Zoom MS+ family of pedals",
     "release": null
   },
   "themanro/zoommultistompzdl": {
-    "fetchedAt": "2026-12-04T13:57:44.146Z",
+    "fetchedAt": "2026-12-06T13:39:45.234Z",
     "stars": 153,
     "license": null,
     "pushedAt": "2026-12-03T15:04:42Z",
@@ -4688,10 +5025,11 @@
       "zoom"
     ],
     "homepage": null,
+    "description": "Custom effects, Nam A2 Lite, IR, MIDI patch editor/controller for the Zoom MS series pedals",
     "release": null
   },
   "matujuice/zoom-ms-midistomp": {
-    "fetchedAt": "2026-12-04T13:57:44.730Z",
+    "fetchedAt": "2026-12-06T13:39:45.631Z",
     "stars": 58,
     "license": "MIT",
     "pushedAt": "2026-12-03T23:08:48Z",
@@ -4715,13 +5053,14 @@
       "zoom"
     ],
     "homepage": "https://github.com/matujuice/zoom-ms-midistomp/blob/main/docs/user-guide.md",
+    "description": "Custom firmware for the Zoom MS-50G, MS-60B and MS-70CDR: full MIDI control, clock sync, parallel routing, perform mode, 25s stereo looper, studio meters and more!",
     "release": {
       "tag": "v2.0.4.2",
       "date": "2026-11-25T10:50:17Z"
     }
   },
   "matujuice/zoom-ms-zdl-effects-pack": {
-    "fetchedAt": "2026-12-04T13:57:45.198Z",
+    "fetchedAt": "2026-12-06T13:39:46.064Z",
     "stars": 33,
     "license": null,
     "pushedAt": "2026-11-30T14:54:23Z",
@@ -4736,14 +5075,15 @@
       "zoom-multistomp"
     ],
     "homepage": null,
+    "description": "Seventeen free custom effects for Zoom MultiStomp pedals, made for synths and drum machines. Works best with Midistomp v2.0!",
     "release": {
       "tag": "v2.0.4.1",
       "date": "2026-11-23T21:19:38Z"
     }
   },
   "j3threejay/blackbox-mod": {
-    "fetchedAt": "2026-12-04T13:57:45.671Z",
-    "stars": 44,
+    "fetchedAt": "2026-12-06T13:39:46.452Z",
+    "stars": 45,
     "license": null,
     "pushedAt": "2026-10-30T23:41:45Z",
     "createdAt": "2026-10-03T18:46:55Z",
@@ -4754,21 +5094,23 @@
       "sampler"
     ],
     "homepage": "https://justinjoe.com/blackbox-mod",
+    "description": "Unofficial feature mod for the original 1010music Blackbox (patch only; bring your own stock 3.1.9 firmware). Not affiliated with 1010music.",
     "release": null
   },
   "pocketrave/blackbox": {
-    "fetchedAt": "2026-12-04T13:57:46.264Z",
-    "stars": 2,
+    "fetchedAt": "2026-12-06T13:39:46.915Z",
+    "stars": 3,
     "license": "MIT",
     "pushedAt": "2026-10-14T09:47:03Z",
     "createdAt": "2026-10-05T19:40:12Z",
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "New sequencer modification for original 1010music Blackbox firmware",
     "release": null
   },
   "lexnels/bluelex-bluebox-euro": {
-    "fetchedAt": "2026-12-04T13:57:46.869Z",
+    "fetchedAt": "2026-12-06T13:39:47.292Z",
     "stars": 7,
     "license": null,
     "pushedAt": "2026-11-03T19:28:58Z",
@@ -4776,10 +5118,11 @@
     "archived": false,
     "topics": [],
     "homepage": "https://lexnels.github.io/bluelex-bluebox-euro/",
+    "description": "Custom firmware mods for the 1010music bluebox eurorack edition: CPU meter, Room reverb",
     "release": null
   },
   "modularpatcher/bitbox-micro-fw-patch": {
-    "fetchedAt": "2026-12-04T13:57:47.415Z",
+    "fetchedAt": "2026-12-06T13:39:47.710Z",
     "stars": 15,
     "license": null,
     "pushedAt": "2026-11-22T08:37:56Z",
@@ -4793,24 +5136,26 @@
       "patcher"
     ],
     "homepage": null,
+    "description": "Bitbox Micro Firmware Patcher - Now with MIDI, Gate and CV Superpowers",
     "release": null
   },
   "vwal/bitbox-mkii-patcher": {
-    "fetchedAt": "2026-12-04T13:57:47.939Z",
+    "fetchedAt": "2026-12-06T13:39:48.129Z",
     "stars": 1,
     "license": null,
-    "pushedAt": "2026-12-02T21:58:30Z",
+    "pushedAt": "2026-12-06T06:08:14Z",
     "createdAt": "2026-10-29T21:31:02Z",
     "archived": false,
     "topics": [],
     "homepage": "https://vwal.github.io/bitbox-mkii-patcher/",
+    "description": "Browser-local patcher for the unofficial Bitbox MkII 2.3.4+c firmware customization. Firmware is never uploaded.",
     "release": {
       "tag": "2.3.4+c12",
       "date": "2026-11-24T03:09:30Z"
     }
   },
   "preskton/bitboxctl": {
-    "fetchedAt": "2026-12-04T13:57:48.458Z",
+    "fetchedAt": "2026-12-06T13:39:48.510Z",
     "stars": 2,
     "license": null,
     "pushedAt": "2023-02-23T11:46:40Z",
@@ -4818,10 +5163,11 @@
     "archived": false,
     "topics": [],
     "homepage": null,
+    "description": "Utility to help build presets for the Bitbox Micro eurorack sampling module -- https://1010music.com/product/bitbox-micro",
     "release": null
   },
   "zvenson/dxsloop": {
-    "fetchedAt": "2026-12-04T16:21:34.432Z",
+    "fetchedAt": "2026-12-06T13:39:48.999Z",
     "stars": 30,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-02T15:44:06Z",
@@ -4836,8 +5182,8 @@
     }
   },
   "deadactive/hortator": {
-    "fetchedAt": "2026-12-04T16:21:35.060Z",
-    "stars": 73,
+    "fetchedAt": "2026-12-06T13:39:49.426Z",
+    "stars": 75,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-11T13:02:01Z",
     "createdAt": "2026-10-07T10:56:30Z",
@@ -4851,7 +5197,7 @@
     }
   },
   "jadamsowers/fm1-fimba": {
-    "fetchedAt": "2026-12-04T16:21:35.850Z",
+    "fetchedAt": "2026-12-06T13:39:49.829Z",
     "stars": 24,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-09T18:41:59Z",
@@ -4872,7 +5218,7 @@
     "release": null
   },
   "zvenson/zp12": {
-    "fetchedAt": "2026-12-04T16:21:36.640Z",
+    "fetchedAt": "2026-12-06T13:39:50.268Z",
     "stars": 39,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T14:09:23Z",
@@ -4884,8 +5230,8 @@
     "release": null
   },
   "charlesvestal/fm1-ctl": {
-    "fetchedAt": "2026-12-04T16:21:37.323Z",
-    "stars": 31,
+    "fetchedAt": "2026-12-06T13:39:50.691Z",
+    "stars": 32,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-29T17:03:09Z",
     "createdAt": "2026-10-08T10:49:30Z",
@@ -4899,7 +5245,7 @@
     }
   },
   "cartesive/fumi-1": {
-    "fetchedAt": "2026-12-04T16:21:37.988Z",
+    "fetchedAt": "2026-12-06T13:39:51.126Z",
     "stars": 22,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-18T11:13:55Z",
@@ -4914,7 +5260,7 @@
     }
   },
   "math0ne/fm1-chord": {
-    "fetchedAt": "2026-12-04T16:21:38.664Z",
+    "fetchedAt": "2026-12-06T13:39:51.508Z",
     "stars": 16,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-16T17:02:00Z",
@@ -4929,7 +5275,7 @@
     }
   },
   "eli7vh/felucca": {
-    "fetchedAt": "2026-12-04T16:21:39.452Z",
+    "fetchedAt": "2026-12-06T13:39:51.977Z",
     "stars": 11,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T19:32:12Z",
@@ -4948,7 +5294,7 @@
     }
   },
   "quixotic7/purplemonkeyfm1": {
-    "fetchedAt": "2026-12-04T16:21:40.064Z",
+    "fetchedAt": "2026-12-06T13:39:52.342Z",
     "stars": 11,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-08T10:32:56Z",
@@ -4960,7 +5306,7 @@
     "release": null
   },
   "hericdk/fm1-quest": {
-    "fetchedAt": "2026-12-04T16:21:40.811Z",
+    "fetchedAt": "2026-12-06T13:39:52.862Z",
     "stars": 15,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-02T19:23:53Z",
@@ -4975,7 +5321,7 @@
     }
   },
   "shaw-core/sloop_alg02": {
-    "fetchedAt": "2026-12-04T16:21:41.402Z",
+    "fetchedAt": "2026-12-06T13:39:53.259Z",
     "stars": 5,
     "license": null,
     "pushedAt": "2026-10-07T06:22:40Z",
@@ -4987,7 +5333,7 @@
     "release": null
   },
   "ip2k/lunar-modulator": {
-    "fetchedAt": "2026-12-04T16:21:42.271Z",
+    "fetchedAt": "2026-12-06T13:39:53.718Z",
     "stars": 63,
     "license": "MIT",
     "pushedAt": "2026-11-15T05:50:52Z",
@@ -4999,7 +5345,7 @@
     "release": null
   },
   "novalenti/fm1-polyseq": {
-    "fetchedAt": "2026-12-04T16:21:42.951Z",
+    "fetchedAt": "2026-12-06T13:39:54.143Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-10-29T21:01:10Z",
@@ -5011,10 +5357,10 @@
     "release": null
   },
   "w0ts/optimist": {
-    "fetchedAt": "2026-12-04T16:21:43.730Z",
+    "fetchedAt": "2026-12-06T13:39:54.550Z",
     "stars": 42,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T07:32:00Z",
+    "pushedAt": "2026-12-06T11:55:03Z",
     "createdAt": "2026-10-08T13:39:09Z",
     "archived": false,
     "topics": [],
@@ -5026,7 +5372,7 @@
     }
   },
   "catacombius/notesorcery": {
-    "fetchedAt": "2026-12-04T16:21:44.609Z",
+    "fetchedAt": "2026-12-06T13:39:55.022Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-20T06:42:16Z",
@@ -5038,7 +5384,7 @@
     "release": null
   },
   "nicodesy06/fm1-move": {
-    "fetchedAt": "2026-12-04T16:21:45.383Z",
+    "fetchedAt": "2026-12-06T13:39:55.439Z",
     "stars": 15,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-15T15:44:58Z",
@@ -5050,7 +5396,7 @@
     "release": null
   },
   "apiel/fm1-tribe": {
-    "fetchedAt": "2026-12-04T16:21:46.064Z",
+    "fetchedAt": "2026-12-06T13:39:55.864Z",
     "stars": 14,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-23T20:46:32Z",
@@ -5062,7 +5408,7 @@
     "release": null
   },
   "chancethemaker/felucca": {
-    "fetchedAt": "2026-12-04T16:21:46.849Z",
+    "fetchedAt": "2026-12-06T13:39:56.389Z",
     "stars": 9,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-12T20:20:08Z",
@@ -5074,7 +5420,7 @@
     "release": null
   },
   "charlesvestal/fm1-monk": {
-    "fetchedAt": "2026-12-04T16:21:47.550Z",
+    "fetchedAt": "2026-12-06T13:39:56.747Z",
     "stars": 15,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-29T16:36:11Z",
@@ -5089,7 +5435,7 @@
     }
   },
   "charlesvestal/fm1-velocity": {
-    "fetchedAt": "2026-12-04T16:21:48.140Z",
+    "fetchedAt": "2026-12-06T13:39:57.174Z",
     "stars": 8,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-07T13:05:50Z",
@@ -5101,7 +5447,7 @@
     "release": null
   },
   "cmlarsen/fm1-rocket-os": {
-    "fetchedAt": "2026-12-04T16:21:48.879Z",
+    "fetchedAt": "2026-12-06T13:39:57.553Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-12T11:48:35Z",
@@ -5113,7 +5459,7 @@
     "release": null
   },
   "dspaudio/mc-1": {
-    "fetchedAt": "2026-12-04T16:21:49.612Z",
+    "fetchedAt": "2026-12-06T13:39:57.936Z",
     "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-20T15:50:54Z",
@@ -5128,7 +5474,7 @@
     }
   },
   "echoe/felucca_seq_per_track": {
-    "fetchedAt": "2026-12-04T16:21:50.579Z",
+    "fetchedAt": "2026-12-06T13:39:58.521Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-28T16:36:07Z",
@@ -5143,7 +5489,7 @@
     }
   },
   "erbubar23/bubba-machine": {
-    "fetchedAt": "2026-12-04T16:21:51.538Z",
+    "fetchedAt": "2026-12-06T13:39:59.127Z",
     "stars": 10,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-25T00:52:01Z",
@@ -5165,8 +5511,8 @@
     }
   },
   "illuminus5/skiff": {
-    "fetchedAt": "2026-12-04T16:21:52.197Z",
-    "stars": 231,
+    "fetchedAt": "2026-12-06T13:39:59.552Z",
+    "stars": 234,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-25T20:19:28Z",
     "createdAt": "2026-10-12T22:55:18Z",
@@ -5180,8 +5526,8 @@
     }
   },
   "nzimas/tonitor": {
-    "fetchedAt": "2026-12-04T16:21:52.781Z",
-    "stars": 35,
+    "fetchedAt": "2026-12-06T13:39:59.943Z",
+    "stars": 37,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-03T21:07:15Z",
     "createdAt": "2026-10-14T13:00:40Z",
@@ -5199,10 +5545,10 @@
     "release": null
   },
   "oscillr/duell": {
-    "fetchedAt": "2026-12-04T16:21:53.457Z",
+    "fetchedAt": "2026-12-06T13:40:00.362Z",
     "stars": 25,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-30T01:50:42Z",
+    "pushedAt": "2026-12-06T10:31:50Z",
     "createdAt": "2026-10-11T19:06:43Z",
     "archived": false,
     "topics": [
@@ -5214,15 +5560,15 @@
     "homepage": null,
     "description": "MultiMorphing Bi-timbral Synthesizer · by OSCILL/R for M-VAVE FM-1",
     "release": {
-      "tag": "v1.5.1",
-      "date": "2026-11-30T01:52:51Z"
+      "tag": "v1.5.4",
+      "date": "2026-12-06T10:34:19Z"
     }
   },
   "patttf/fm-106": {
-    "fetchedAt": "2026-12-04T16:21:54.386Z",
+    "fetchedAt": "2026-12-06T13:40:00.826Z",
     "stars": 24,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-14T23:09:21Z",
+    "pushedAt": "2026-12-04T17:10:09Z",
     "createdAt": "2026-10-11T04:14:43Z",
     "archived": false,
     "topics": [],
@@ -5234,10 +5580,10 @@
     }
   },
   "rustypawz/fm1-hyp1": {
-    "fetchedAt": "2026-12-04T16:21:55.059Z",
-    "stars": 35,
+    "fetchedAt": "2026-12-06T13:40:01.313Z",
+    "stars": 36,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-17T20:23:43Z",
+    "pushedAt": "2026-12-06T05:17:39Z",
     "createdAt": "2026-10-13T00:39:55Z",
     "archived": false,
     "topics": [],
@@ -5246,7 +5592,7 @@
     "release": null
   },
   "sikkenworks/beetle": {
-    "fetchedAt": "2026-12-04T16:21:55.753Z",
+    "fetchedAt": "2026-12-06T13:40:01.685Z",
     "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-26T12:07:13Z",
@@ -5261,7 +5607,7 @@
     }
   },
   "sikkenworks/etch": {
-    "fetchedAt": "2026-12-04T16:21:56.344Z",
+    "fetchedAt": "2026-12-06T13:40:02.245Z",
     "stars": 10,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-30T14:24:10Z",
@@ -5276,7 +5622,7 @@
     }
   },
   "twochannels/cs-1": {
-    "fetchedAt": "2026-12-04T16:21:56.936Z",
+    "fetchedAt": "2026-12-06T13:40:02.673Z",
     "stars": 12,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-22T14:44:17Z",
@@ -5291,7 +5637,7 @@
     }
   },
   "wulgaren/araminta": {
-    "fetchedAt": "2026-12-04T16:21:57.648Z",
+    "fetchedAt": "2026-12-06T13:40:03.325Z",
     "stars": 17,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-02T07:04:10Z",
@@ -5306,7 +5652,7 @@
     }
   },
   "actuallysparky/fm-1-unholy-union-generative-drone-firmware": {
-    "fetchedAt": "2026-12-04T16:21:58.300Z",
+    "fetchedAt": "2026-12-06T13:40:03.896Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-28T14:53:51Z",
@@ -5318,7 +5664,7 @@
     "release": null
   },
   "anonymousacademe/fm-1-tripdeck": {
-    "fetchedAt": "2026-12-04T16:21:59.109Z",
+    "fetchedAt": "2026-12-06T13:40:04.354Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-19T14:02:22Z",
@@ -5330,7 +5676,7 @@
     "release": null
   },
   "alexanderseel/therefmb1rth": {
-    "fetchedAt": "2026-12-04T16:21:59.768Z",
+    "fetchedAt": "2026-12-06T13:40:04.894Z",
     "stars": 4,
     "license": null,
     "pushedAt": "2026-10-16T07:44:58Z",
@@ -5342,7 +5688,7 @@
     "release": null
   },
   "devrvega/ind-1": {
-    "fetchedAt": "2026-12-04T16:22:00.680Z",
+    "fetchedAt": "2026-12-06T13:40:05.302Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T20:00:54Z",
@@ -5357,7 +5703,7 @@
     }
   },
   "devrvega/lcd-4": {
-    "fetchedAt": "2026-12-04T16:22:01.497Z",
+    "fetchedAt": "2026-12-06T13:40:05.737Z",
     "stars": 4,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T20:00:57Z",
@@ -5372,10 +5718,10 @@
     }
   },
   "dsablic/sidou": {
-    "fetchedAt": "2026-12-04T16:22:02.154Z",
-    "stars": 13,
+    "fetchedAt": "2026-12-06T13:40:06.278Z",
+    "stars": 14,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-01T23:46:00Z",
+    "pushedAt": "2026-12-05T10:25:22Z",
     "createdAt": "2026-10-14T19:51:41Z",
     "archived": false,
     "topics": [
@@ -5393,12 +5739,12 @@
     "homepage": "https://dsablic.github.io/sidou/",
     "description": "GPL firmware that turns the M-VAVE FM-1 into a C64 SID machine: two SIDs on two cores, measured against real chips, a GoatTracker 2 tracker and sequencer with swing, Euclid, ratchets, punch pads and a queued next pattern, .sid playback and .sid to song, LAB for sounds, multitimbral MIDI, songs from any AI chat, Bluetooth MIDI and a browser demo.",
     "release": {
-      "tag": "v2.1.0",
-      "date": "2026-12-01T23:45:20Z"
+      "tag": "v2.1.1",
+      "date": "2026-12-05T10:25:10Z"
     }
   },
   "erikdevos/glitchbox": {
-    "fetchedAt": "2026-12-04T16:22:02.862Z",
+    "fetchedAt": "2026-12-06T13:40:06.646Z",
     "stars": 3,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-16T14:27:25Z",
@@ -5410,8 +5756,8 @@
     "release": null
   },
   "evanyerburgh/niagara-drift": {
-    "fetchedAt": "2026-12-04T16:22:03.574Z",
-    "stars": 27,
+    "fetchedAt": "2026-12-06T13:40:07.054Z",
+    "stars": 28,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-01T06:58:27Z",
     "createdAt": "2026-10-14T15:39:59Z",
@@ -5444,7 +5790,7 @@
     }
   },
   "pjac1810/duodrone": {
-    "fetchedAt": "2026-12-04T16:22:04.220Z",
+    "fetchedAt": "2026-12-06T13:40:07.641Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-09T09:23:08Z",
@@ -5459,22 +5805,22 @@
     }
   },
   "ficusficusov/coralflower": {
-    "fetchedAt": "2026-12-04T16:22:04.929Z",
+    "fetchedAt": "2026-12-06T13:40:08.137Z",
     "stars": 36,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T14:15:09Z",
+    "pushedAt": "2026-12-05T10:50:06Z",
     "createdAt": "2026-10-14T23:03:51Z",
     "archived": false,
     "topics": [],
     "homepage": null,
     "description": "Chord-instrument firmware for the M-VAVE FM-1, after ChoralRoot FM-1 and Felucca (GPL-3.0)",
     "release": {
-      "tag": "v8.0",
-      "date": "2026-12-04T12:14:07Z"
+      "tag": "v8.0.1",
+      "date": "2026-12-05T08:35:00Z"
     }
   },
   "fvalente/gammawave-fm1": {
-    "fetchedAt": "2026-12-04T16:22:05.562Z",
+    "fetchedAt": "2026-12-06T13:40:08.607Z",
     "stars": 11,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-26T21:14:32Z",
@@ -5500,7 +5846,7 @@
     }
   },
   "gaumondp/patricktronics": {
-    "fetchedAt": "2026-12-04T16:22:06.188Z",
+    "fetchedAt": "2026-12-06T13:40:09.022Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-11T16:55:10Z",
@@ -5512,25 +5858,25 @@
     "release": null
   },
   "zvenson/obervave": {
-    "fetchedAt": "2026-12-04T16:22:06.814Z",
-    "stars": 75,
+    "fetchedAt": "2026-12-06T13:40:09.419Z",
+    "stars": 77,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T16:16:21Z",
+    "pushedAt": "2026-12-05T00:09:33Z",
     "createdAt": "2026-10-13T08:25:23Z",
     "archived": false,
     "topics": [],
     "homepage": null,
     "description": null,
     "release": {
-      "tag": "v3.7",
-      "date": "2026-12-04T16:02:37Z"
+      "tag": "v3.8",
+      "date": "2026-12-05T00:09:00Z"
     }
   },
   "rastapopolix/tessera": {
-    "fetchedAt": "2026-12-04T16:22:07.539Z",
+    "fetchedAt": "2026-12-06T13:40:09.844Z",
     "stars": 41,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T16:15:52Z",
+    "pushedAt": "2026-12-06T09:25:46Z",
     "createdAt": "2026-10-11T21:24:13Z",
     "archived": false,
     "topics": [
@@ -5552,7 +5898,7 @@
     }
   },
   "megagott/mycelium-fm1": {
-    "fetchedAt": "2026-12-04T16:22:08.211Z",
+    "fetchedAt": "2026-12-06T13:40:10.295Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-14T06:04:02Z",
@@ -5564,7 +5910,7 @@
     "release": null
   },
   "kemsthesage/reggae-os": {
-    "fetchedAt": "2026-12-04T16:22:08.881Z",
+    "fetchedAt": "2026-12-06T13:40:10.764Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-09T21:54:36Z",
@@ -5576,7 +5922,7 @@
     "release": null
   },
   "konsumer/fomajam": {
-    "fetchedAt": "2026-12-04T16:22:09.669Z",
+    "fetchedAt": "2026-12-06T13:40:11.336Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-10T02:29:37Z",
@@ -5591,11 +5937,11 @@
     }
   },
   "risseraka/fm1-tracker-ketch": {
-    "fetchedAt": "2026-12-04T16:22:10.189Z",
+    "fetchedAt": "2026-12-06T13:40:11.751Z",
     "notFound": true
   },
   "reytian/fm1-min1": {
-    "fetchedAt": "2026-12-04T16:22:10.565Z",
+    "fetchedAt": "2026-12-06T13:40:12.009Z",
     "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-05T14:44:40Z",
@@ -5617,7 +5963,7 @@
     }
   },
   "miketsak/evanders-music-box--fm-1-larp-firmware": {
-    "fetchedAt": "2026-12-04T16:22:11.185Z",
+    "fetchedAt": "2026-12-06T13:40:12.414Z",
     "stars": 3,
     "license": null,
     "pushedAt": "2026-10-16T23:24:57Z",
@@ -5632,8 +5978,8 @@
     }
   },
   "tensor-programming/fm1-t1": {
-    "fetchedAt": "2026-12-04T16:22:11.823Z",
-    "stars": 2,
+    "fetchedAt": "2026-12-06T13:40:12.858Z",
+    "stars": 3,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-14T09:02:19Z",
     "createdAt": "2026-10-14T08:35:57Z",
@@ -5644,7 +5990,7 @@
     "release": null
   },
   "johnskiller/driftseq": {
-    "fetchedAt": "2026-12-04T16:22:12.492Z",
+    "fetchedAt": "2026-12-06T13:40:13.313Z",
     "stars": 1,
     "license": null,
     "pushedAt": "2026-10-26T07:12:18Z",
@@ -5656,7 +6002,7 @@
     "release": null
   },
   "terkwerx/crepuscular_homunculus": {
-    "fetchedAt": "2026-12-04T16:22:13.181Z",
+    "fetchedAt": "2026-12-06T13:40:13.776Z",
     "stars": 3,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-16T22:26:27Z",
@@ -5671,7 +6017,7 @@
     }
   },
   "theshrimpblimp/pigeon": {
-    "fetchedAt": "2026-12-04T16:22:13.812Z",
+    "fetchedAt": "2026-12-06T13:40:14.190Z",
     "stars": 10,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-29T05:28:39Z",
@@ -5686,7 +6032,7 @@
     }
   },
   "tradiuz/fm1-barge": {
-    "fetchedAt": "2026-12-04T16:22:14.407Z",
+    "fetchedAt": "2026-12-06T13:40:14.782Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-14T13:21:37Z",
@@ -5698,7 +6044,7 @@
     "release": null
   },
   "aceyprime/zen-1": {
-    "fetchedAt": "2026-12-04T16:22:15.083Z",
+    "fetchedAt": "2026-12-06T13:40:15.252Z",
     "stars": 15,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-21T20:37:01Z",
@@ -5713,7 +6059,7 @@
     }
   },
   "andrewgg88/s1vave": {
-    "fetchedAt": "2026-12-04T16:22:15.671Z",
+    "fetchedAt": "2026-12-06T13:40:15.747Z",
     "stars": 20,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T18:43:14Z",
@@ -5728,8 +6074,8 @@
     }
   },
   "antonioaltea/fmel-1": {
-    "fetchedAt": "2026-12-04T16:22:16.413Z",
-    "stars": 11,
+    "fetchedAt": "2026-12-06T13:40:16.281Z",
+    "stars": 12,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-01T12:01:45Z",
     "createdAt": "2026-10-10T00:26:52Z",
@@ -5743,7 +6089,7 @@
     }
   },
   "aveycole/fm1-field": {
-    "fetchedAt": "2026-12-04T16:22:17.115Z",
+    "fetchedAt": "2026-12-06T13:40:16.712Z",
     "stars": 1,
     "license": "MPL-2.0",
     "pushedAt": "2026-10-26T00:26:26Z",
@@ -5755,7 +6101,7 @@
     "release": null
   },
   "benbadio/hera-fm1": {
-    "fetchedAt": "2026-12-04T16:22:17.808Z",
+    "fetchedAt": "2026-12-06T13:40:17.183Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-21T22:30:16Z",
@@ -5770,7 +6116,7 @@
     }
   },
   "benbadio/morpheus-fm1": {
-    "fetchedAt": "2026-12-04T16:22:18.479Z",
+    "fetchedAt": "2026-12-06T13:40:17.685Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-19T17:03:50Z",
@@ -5782,7 +6128,7 @@
     "release": null
   },
   "bonszaimusic/caravel": {
-    "fetchedAt": "2026-12-04T16:22:19.190Z",
+    "fetchedAt": "2026-12-06T13:40:18.136Z",
     "stars": 30,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-28T15:50:35Z",
@@ -5797,7 +6143,7 @@
     }
   },
   "bunglesociety/modular-one": {
-    "fetchedAt": "2026-12-04T16:22:19.792Z",
+    "fetchedAt": "2026-12-06T13:40:18.588Z",
     "stars": 8,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-26T15:00:32Z",
@@ -5812,22 +6158,22 @@
     }
   },
   "charlesvestal/fm1-loom": {
-    "fetchedAt": "2026-12-04T16:22:20.385Z",
-    "stars": 112,
+    "fetchedAt": "2026-12-06T13:40:18.998Z",
+    "stars": 114,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-03T21:09:56Z",
+    "pushedAt": "2026-12-05T09:01:48Z",
     "createdAt": "2026-10-16T06:35:42Z",
     "archived": false,
     "topics": [],
     "homepage": null,
     "description": "LOOM-8: a groovebox inspired by the OP-XY: eight tracks on nine engines, step tricks and locks, weave, a conductor and throws",
     "release": {
-      "tag": "v0.23",
-      "date": "2026-12-03T21:08:57Z"
+      "tag": "v0.25",
+      "date": "2026-12-05T08:59:12Z"
     }
   },
   "chinotto1/unibox": {
-    "fetchedAt": "2026-12-04T16:22:21.035Z",
+    "fetchedAt": "2026-12-06T13:40:19.535Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-17T03:01:27Z",
@@ -5839,7 +6185,7 @@
     "release": null
   },
   "chmess/fm1-keyboard-academy": {
-    "fetchedAt": "2026-12-04T16:22:21.753Z",
+    "fetchedAt": "2026-12-06T13:40:19.999Z",
     "stars": 10,
     "license": null,
     "pushedAt": "2026-10-24T23:30:13Z",
@@ -5863,7 +6209,7 @@
     "release": null
   },
   "co-oscillator/loom-fm-1": {
-    "fetchedAt": "2026-12-04T16:22:22.513Z",
+    "fetchedAt": "2026-12-06T13:40:20.403Z",
     "stars": 5,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-02T04:18:03Z",
@@ -5878,7 +6224,7 @@
     }
   },
   "cotrino/fm1-betis-mode": {
-    "fetchedAt": "2026-12-04T16:22:23.181Z",
+    "fetchedAt": "2026-12-06T13:40:20.844Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-10-18T20:57:04Z",
@@ -5890,7 +6236,7 @@
     "release": null
   },
   "cotrino/fm1-cofrade": {
-    "fetchedAt": "2026-12-04T16:22:23.841Z",
+    "fetchedAt": "2026-12-06T13:40:21.263Z",
     "stars": 0,
     "license": null,
     "pushedAt": "2026-10-24T09:13:01Z",
@@ -5907,7 +6253,7 @@
     "release": null
   },
   "d0pe1/md-one": {
-    "fetchedAt": "2026-12-04T16:22:24.503Z",
+    "fetchedAt": "2026-12-06T13:40:21.754Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-04T09:13:17Z",
@@ -5919,7 +6265,7 @@
     "release": null
   },
   "davidpryan/haunted-fm1": {
-    "fetchedAt": "2026-12-04T16:22:25.286Z",
+    "fetchedAt": "2026-12-06T13:40:22.228Z",
     "stars": 1,
     "license": "MIT",
     "pushedAt": "2026-10-21T05:31:04Z",
@@ -5934,7 +6280,7 @@
     }
   },
   "davidpryan/witchbox": {
-    "fetchedAt": "2026-12-04T16:22:25.871Z",
+    "fetchedAt": "2026-12-06T13:40:22.711Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-22T00:06:00Z",
@@ -5946,7 +6292,7 @@
     "release": null
   },
   "de-pattern/ravel_fm1": {
-    "fetchedAt": "2026-12-04T16:22:26.583Z",
+    "fetchedAt": "2026-12-06T13:40:23.197Z",
     "stars": 37,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-28T10:46:54Z",
@@ -5969,7 +6315,7 @@
     }
   },
   "deabrewcontato-code/selva1": {
-    "fetchedAt": "2026-12-04T16:22:27.224Z",
+    "fetchedAt": "2026-12-06T13:40:23.689Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-18T22:33:22Z",
@@ -5984,7 +6330,7 @@
     }
   },
   "deamonslinky/perf-1": {
-    "fetchedAt": "2026-12-04T16:22:27.922Z",
+    "fetchedAt": "2026-12-06T13:40:24.100Z",
     "stars": 18,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-25T22:12:47Z",
@@ -6010,7 +6356,7 @@
     }
   },
   "delirioux/flyfish": {
-    "fetchedAt": "2026-12-04T16:22:28.562Z",
+    "fetchedAt": "2026-12-06T13:40:24.519Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T17:01:22Z",
@@ -6025,7 +6371,7 @@
     }
   },
   "delirioux/makohai": {
-    "fetchedAt": "2026-12-04T16:22:29.155Z",
+    "fetchedAt": "2026-12-06T13:40:24.980Z",
     "stars": 3,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-09T20:53:45Z",
@@ -6040,7 +6386,7 @@
     }
   },
   "delirioux/tuna": {
-    "fetchedAt": "2026-12-04T16:22:29.821Z",
+    "fetchedAt": "2026-12-06T13:40:25.425Z",
     "stars": 5,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T17:01:17Z",
@@ -6055,7 +6401,7 @@
     }
   },
   "devrvega/bop-1": {
-    "fetchedAt": "2026-12-04T16:22:30.482Z",
+    "fetchedAt": "2026-12-06T13:40:25.842Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T20:00:48Z",
@@ -6070,7 +6416,7 @@
     }
   },
   "devrvega/rom-1": {
-    "fetchedAt": "2026-12-04T16:22:31.044Z",
+    "fetchedAt": "2026-12-06T13:40:26.266Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T20:00:59Z",
@@ -6085,7 +6431,7 @@
     }
   },
   "dpwe/fm1-amy": {
-    "fetchedAt": "2026-12-04T16:22:31.711Z",
+    "fetchedAt": "2026-12-06T13:40:26.681Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-10T14:02:56Z",
@@ -6105,7 +6451,7 @@
     }
   },
   "dzwerg/golana-dz": {
-    "fetchedAt": "2026-12-04T16:22:32.445Z",
+    "fetchedAt": "2026-12-06T13:40:27.118Z",
     "stars": 0,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-18T10:47:01Z",
@@ -6117,7 +6463,7 @@
     "release": null
   },
   "eldontyrellcorp/mini-tone": {
-    "fetchedAt": "2026-12-04T16:22:33.230Z",
+    "fetchedAt": "2026-12-06T13:40:27.608Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-26T10:13:19Z",
@@ -6132,7 +6478,7 @@
     }
   },
   "eldontyrellcorp/mini-vision": {
-    "fetchedAt": "2026-12-04T16:22:33.827Z",
+    "fetchedAt": "2026-12-06T13:40:27.997Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-26T09:03:14Z",
@@ -6147,7 +6493,7 @@
     }
   },
   "electro-dig/function-acid-fw": {
-    "fetchedAt": "2026-12-04T16:22:34.412Z",
+    "fetchedAt": "2026-12-06T13:40:28.442Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-25T07:44:39Z",
@@ -6159,7 +6505,7 @@
     "release": null
   },
   "eremansim/fm1dnbchatgpt": {
-    "fetchedAt": "2026-12-04T16:22:35.058Z",
+    "fetchedAt": "2026-12-06T13:40:28.862Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-24T12:05:10Z",
@@ -6171,11 +6517,11 @@
     "release": null
   },
   "fantasmoslam/paleotone": {
-    "fetchedAt": "2026-12-04T16:22:35.679Z",
+    "fetchedAt": "2026-12-06T13:40:29.168Z",
     "notFound": true
   },
   "fbnfrtg/drift-fm1": {
-    "fetchedAt": "2026-12-04T16:22:36.081Z",
+    "fetchedAt": "2026-12-06T13:40:29.413Z",
     "stars": 5,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-03T20:34:57Z",
@@ -6190,7 +6536,7 @@
     }
   },
   "gadlele/fantasma": {
-    "fetchedAt": "2026-12-04T16:22:36.694Z",
+    "fetchedAt": "2026-12-06T13:40:29.819Z",
     "stars": 6,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-01T17:44:11Z",
@@ -6205,8 +6551,8 @@
     }
   },
   "gadlele/golana": {
-    "fetchedAt": "2026-12-04T16:22:37.322Z",
-    "stars": 13,
+    "fetchedAt": "2026-12-06T13:40:30.280Z",
+    "stars": 14,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-26T11:17:52Z",
     "createdAt": "2026-10-12T21:42:24Z",
@@ -6220,7 +6566,7 @@
     }
   },
   "galfaroth/mnm1": {
-    "fetchedAt": "2026-12-04T16:22:37.947Z",
+    "fetchedAt": "2026-12-06T13:40:30.739Z",
     "stars": 9,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-27T13:15:28Z",
@@ -6235,8 +6581,8 @@
     }
   },
   "genkigenki/speak37": {
-    "fetchedAt": "2026-12-04T16:22:38.492Z",
-    "stars": 7,
+    "fetchedAt": "2026-12-06T13:40:31.202Z",
+    "stars": 8,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-17T15:21:59Z",
     "createdAt": "2026-10-17T12:40:25Z",
@@ -6257,8 +6603,8 @@
     }
   },
   "genkigenki/erik37": {
-    "fetchedAt": "2026-12-04T16:22:39.146Z",
-    "stars": 31,
+    "fetchedAt": "2026-12-06T13:40:31.642Z",
+    "stars": 32,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-13T08:33:36Z",
     "createdAt": "2026-10-18T01:08:33Z",
@@ -6272,23 +6618,23 @@
     }
   },
   "glvno/matryoshka": {
-    "fetchedAt": "2026-12-04T16:22:39.728Z",
+    "fetchedAt": "2026-12-06T13:40:32.146Z",
     "stars": 15,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-04T15:57:16Z",
+    "pushedAt": "2026-12-06T09:13:15Z",
     "createdAt": "2026-10-13T02:54:29Z",
     "archived": false,
     "topics": [],
     "homepage": "https://matryoshka.lol",
     "description": "Matryoshka: a transparent modular synth and nested assembly editor for the FM-1.",
     "release": {
-      "tag": "v1.35.0",
-      "date": "2026-12-04T15:36:33Z"
+      "tag": "v1.36.4",
+      "date": "2026-12-06T09:05:39Z"
     }
   },
   "grimmbient/grimm": {
-    "fetchedAt": "2026-12-04T16:22:40.294Z",
-    "stars": 68,
+    "fetchedAt": "2026-12-06T13:40:32.534Z",
+    "stars": 70,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-30T01:26:06Z",
     "createdAt": "2026-10-17T20:03:52Z",
@@ -6313,7 +6659,7 @@
     }
   },
   "guizmoh/kawa-tracker-fm1": {
-    "fetchedAt": "2026-12-04T16:22:40.905Z",
+    "fetchedAt": "2026-12-06T13:40:32.976Z",
     "stars": 19,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-09T21:30:45Z",
@@ -6328,7 +6674,7 @@
     }
   },
   "hericdk/nomanskyfm": {
-    "fetchedAt": "2026-12-04T16:22:41.534Z",
+    "fetchedAt": "2026-12-06T13:40:33.405Z",
     "stars": 9,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-02T23:00:09Z",
@@ -6343,7 +6689,7 @@
     }
   },
   "hirakos999/modelar": {
-    "fetchedAt": "2026-12-04T16:22:42.215Z",
+    "fetchedAt": "2026-12-06T13:40:33.816Z",
     "stars": 1,
     "license": "MPL-2.0",
     "pushedAt": "2026-10-22T12:27:08Z",
@@ -6358,7 +6704,7 @@
     }
   },
   "hiroikezawa/brutal-fm": {
-    "fetchedAt": "2026-12-04T16:22:42.861Z",
+    "fetchedAt": "2026-12-06T13:40:34.293Z",
     "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-22T07:31:37Z",
@@ -6373,7 +6719,7 @@
     }
   },
   "i-am-maxpower/drift-fm1": {
-    "fetchedAt": "2026-12-04T16:22:43.546Z",
+    "fetchedAt": "2026-12-06T13:40:34.714Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-21T16:51:47Z",
@@ -6385,7 +6731,7 @@
     "release": null
   },
   "impossibleknot/bongo-cat-studio": {
-    "fetchedAt": "2026-12-04T16:22:44.385Z",
+    "fetchedAt": "2026-12-06T13:40:35.212Z",
     "stars": 1,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-24T01:07:10Z",
@@ -6405,7 +6751,7 @@
     "release": null
   },
   "inigohernandez/demake-synth": {
-    "fetchedAt": "2026-12-04T16:22:45.200Z",
+    "fetchedAt": "2026-12-06T13:40:35.602Z",
     "stars": 4,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-23T09:57:17Z",
