@@ -165,6 +165,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Wunsch]** 2026-12-06 Inhaber: „petrol farbe passt grundsätzlich und auch das darkdesign. trotzdem noch
   verschiedene design varianten ausprobieren in der farbwelt“. Petrol und dunkel bleiben gesetzt; Varianten
   bei Form, Schrift, Dichte und Aufbau.
+- **[Vorschlag]** 2026-12-06 Stil-Varianten in Petrol, Bilder der echten Seite in
+  `reflash-fm-screens/vorschlaege/petrol-stile/0-uebersicht.html` (außerhalb des Repos): A heute,
+  B Messgerät (IBM Plex, eckig, Überschriften in Großbuchstaben), C Kissen (keine Linien, sehr rund, Outfit),
+  D Synth-Panel (Karten gewölbt mit Schatten, Space Grotesk), E Umriss (nur Linien, Knöpfe als Rahmen, Sora),
+  F Magazin (riesige Überschriften, keine Kästen, Schibsted Grotesk), G Tiefsee-Glanz (Petrol-Leuchten im
+  Hintergrund, halb durchsichtige Karten), H Schaltplan (Punktraster, gestrichelt, alles DM Mono).
+  Wahl offen.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
