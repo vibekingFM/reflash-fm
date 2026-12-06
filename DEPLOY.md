@@ -46,7 +46,10 @@ Die Domain `synthcoders.com` liegt bei **All-Inkl** (2026-12-06 gekauft).
 1. In Vercel: Projekt → **Settings → Domains** → `synthcoders.com` eintragen → Add.
    Dazu `www.synthcoders.com` hinzufügen und auf `synthcoders.com` umleiten lassen (Vercel schlägt das vor).
 2. Vercel zeigt die nötigen DNS-Einträge an: ein `A`-Eintrag für `synthcoders.com` (ohne Namen, „@“) und
-   ein `CNAME` für `www`. Immer die Werte nehmen, die Vercel dort anzeigt.
+   ein `CNAME` für `www`. Immer die Werte nehmen, die Vercel dort anzeigt. Stand 2026-12-06 (in Vercel
+   eingerichtet: `synthcoders.com` ist die Hauptadresse, `www` leitet dauerhaft mit 308 dorthin um):
+   - `A`, Name leer bzw. `@`, Wert `216.198.79.1`
+   - `CNAME`, Name `www`, Wert `c4fffd1775c049ae.vercel-dns-017.com.`
 3. Bei All-Inkl im **KAS** (kas.all-inkl.com) → **Tools → DNS-Einstellungen** → bei `synthcoders.com` auf
    **bearbeiten**:
    - Den `A`-Eintrag ohne Namen auf die IP von Vercel ändern.
