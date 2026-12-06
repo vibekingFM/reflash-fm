@@ -52,6 +52,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Geräte-Leiste unter dem Claim wechselt nicht mehr die Magazin-Ausgabe, sondern führt direkt zur
   Firmware-Liste des Geräts (mit Anzahl). Das Magazin zeigt immer alle Geräte; „Meine Geräte“ stehen
   in der Leiste vorne. Auch „Alle für das …“ unter den Geräte-Spalten führt zur Liste.
+- **[Wunsch]** 2026-12-06 Anforderungen an die Startseite (Inhaber, nach den Layout-Ideen M bis V):
+  1. Die Startseite zeigt die **besten** und die **neuesten** Firmwares.
+  2. Ein Klick auf „mehr“ führt zur bisherigen Übersicht in Tabellenform (Rangliste je Gerät).
+  3. Der Besucher muss klar erkennen, dass er **seinen Synthesizer auswählen** soll, sonst sieht er viel
+     zu viel, was er nicht braucht. Die Gerätewahl ist deshalb der erste, auffällige Schritt.
+  Entwurf dazu: Variante W (lokal in `reflash-fm-screens/vorschlaege/design`). Die Zeitstrahl-Vorschau
+  (Branch `zeitstrahl`) ist damit nicht mehr der Favorit.
 - **[entschieden]** 2026-12-04 Titelgeschichte kann von Hand gesetzt werden: `src/lib/feature.ts`
   (Firmware-ID, kleine Zeile über dem Titel, kurzer Artikel in Absätzen, Enddatum). Sie steht bei
   „All devices“ und beim eigenen Gerät; nach dem Enddatum wählt die Seite wieder automatisch. Erste
