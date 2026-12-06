@@ -1,8 +1,9 @@
 "use client";
 
-import { CaretDown, CaretUp, DownloadSimple, GithubLogo, MagnifyingGlass, Star } from "@phosphor-icons/react";
+import { CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, MagnifyingGlass, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
+import { keep, recall } from "@/lib/remembered";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
@@ -10,10 +11,12 @@ import { InstallDialog, type InstallTarget } from "./InstallDialog";
 import { PlayDialog } from "./PlayDialog";
 import { Thumb } from "./Thumb";
 
-type Sort = "stars" | "updated" | "az";
+type Sort = "stars" | "likes" | "new" | "updated" | "az";
 
 const SORTS: [Sort, string][] = [
   ["stars", "Most stars"],
+  ["likes", "Most liked"],
+  ["new", "Newly added"],
   ["updated", "Recently updated"],
   ["az", "A–Z"],
 ];
@@ -26,6 +29,27 @@ const STATUS_CLASS: Record<string, string> = {
 };
 
 type Ratings = Record<string, { average: number; count: number }>;
+
+/** Likes per firmware and the ones this browser likes (src/app/api/like). null: likes are off. */
+type Likes = { counts: Record<string, number>; mine: Set<string> } | null;
+
+/** The heart on a row's picture: shows the likes and toggles this browser's like. */
+function LikeButton({ name, count, on, onToggle }: { name: string; count: number; on: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-pressed={on}
+      aria-label={`${on ? "Unlike" : "Like"} ${name}, ${count} like${count === 1 ? "" : "s"}`}
+      className={`absolute top-1.5 right-1.5 inline-flex h-8 items-center gap-1 rounded-full border px-2 text-[13px] font-semibold tabular-nums backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm ${
+        on ? "border-accent bg-[rgba(12,21,20,0.85)] text-accent-ink" : "border-white/15 bg-[rgba(10,13,14,0.72)] text-fg hover:border-accent hover:text-accent-ink"
+      }`}
+    >
+      <Heart size={18} weight={on ? "fill" : "bold"} aria-hidden="true" />
+      {count > 0 && <span>{count}</span>}
+    </button>
+  );
+}
 
 /** Visitors' average as five small stars, then the number and how many rated. */
 function VisitorStars({ average, count }: { average: number; count: number }) {
@@ -53,10 +77,11 @@ const sortFromUrl = (): Sort | null => {
   return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
 };
 
-// Visitors lift an experiment: enough good ratings on this site count more than missing GitHub stars.
-const liked = (r: Ratings[string] | undefined) => Boolean(r && r.count >= 3 && r.average >= 4);
-const folded = (c: FirmwareCard, ratings: Ratings) =>
-  c.tier === "outdated" || (c.tier === "experiment" && !liked(ratings[c.id]));
+// Visitors lift an experiment: good ratings or enough likes on this site count more than missing GitHub stars.
+const LIFT_LIKES = 5;
+const liked = (r: Ratings[string] | undefined, likes = 0) => Boolean((r && r.count >= 3 && r.average >= 4) || likes >= LIFT_LIKES);
+const folded = (c: FirmwareCard, ratings: Ratings, likes: Record<string, number>) =>
+  c.tier === "outdated" || (c.tier === "experiment" && !liked(ratings[c.id], likes[c.id]));
 
 const time = (iso: string | null) => (iso ? Date.parse(iso) : 0);
 
@@ -124,18 +149,66 @@ export function FirmwareBrowser({
   const [all, setAll] = useState(false);
   const [showRest, setShowRest] = useState(false);
   const [ratings, setRatings] = useState<Ratings>({});
+  // The heart is there from the first moment; the numbers fill in. It goes away only if likes are off.
+  const [likes, setLikes] = useState<Likes>({ counts: {}, mine: new Set() });
 
-  // Visitors' star ratings (src/app/api/rating). Without the database the list simply shows none.
+  // Visitors' star ratings (src/app/api/rating). The last ones seen show at once, the fresh ones
+  // replace them. Without the database the list simply shows none.
   useEffect(() => {
     let live = true;
+    Promise.resolve(recall<Ratings>("ratings")).then((old) => live && old && setRatings(old));
     fetch("/api/rating?all=1")
       .then((r) => (r.ok ? r.json() : null))
-      .then((r: Ratings | null) => live && r && setRatings(r))
+      .then((r: Ratings | null) => {
+        if (!live || !r) return;
+        setRatings(r);
+        keep("ratings", r);
+      })
       .catch(() => {});
     return () => {
       live = false;
     };
   }, []);
+
+  // Likes: the counts (cached for everyone) and this browser's own (by its cookie), the last ones
+  // seen first.
+  useEffect(() => {
+    let live = true;
+    type Kept = { counts: Record<string, number>; mine: string[] };
+    Promise.resolve(recall<Kept>("likes")).then((old) => live && old && setLikes({ counts: old.counts, mine: new Set(old.mine) }));
+    const get = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : null));
+    Promise.all([get("/api/like?all=1"), get("/api/like")])
+      .then(([counts, me]: [Record<string, number> | null, { mine: string[] } | null]) => {
+        if (!live) return;
+        if (!counts) return setLikes(null);
+        setLikes({ counts, mine: new Set(me?.mine ?? []) });
+      })
+      .catch(() => live && setLikes(null));
+    return () => {
+      live = false;
+    };
+  }, []);
+  useEffect(() => {
+    if (likes && (Object.keys(likes.counts).length || likes.mine.size)) keep("likes", { counts: likes.counts, mine: [...likes.mine] });
+  }, [likes]);
+  const likeCounts = likes?.counts ?? {};
+
+  function toggleLike(id: string) {
+    if (!likes) return;
+    const on = !likes.mine.has(id);
+    const apply = (state: NonNullable<Likes>, yes: boolean, count?: number) => {
+      const mine = new Set(state.mine);
+      if (yes) mine.add(id);
+      else mine.delete(id);
+      const n = count ?? Math.max(0, (state.counts[id] ?? 0) + (yes ? 1 : -1));
+      return { counts: { ...state.counts, [id]: n }, mine };
+    };
+    setLikes((s) => (s ? apply(s, on) : s));
+    fetch("/api/like", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, liked: on }) })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r)))
+      .then((r: { count: number; liked: boolean }) => setLikes((s) => (s ? apply(s, r.liked, r.count) : s)))
+      .catch(() => setLikes((s) => (s ? apply(s, !on) : s)));
+  }
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
@@ -151,14 +224,16 @@ export function FirmwareBrowser({
     .sort((a, b) => {
       if (sort === "az") return a.name.localeCompare(b.name);
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
+      if (sort === "new") return time(b.newAt) - time(a.newAt);
+      if (sort === "likes") return (likeCounts[b.id] ?? 0) - (likeCounts[a.id] ?? 0) || (b.stars ?? -1) - (a.stars ?? -1);
       return (b.stars ?? -1) - (a.stars ?? -1);
     });
   // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
-  const main = q ? shown : shown.filter((c) => !folded(c, ratings));
-  const rest = q ? [] : shown.filter((c) => folded(c, ratings));
+  const main = q ? shown : shown.filter((c) => !folded(c, ratings, likeCounts));
+  const rest = q ? [] : shown.filter((c) => folded(c, ratings, likeCounts));
   const rows = all ? main : main.slice(0, PAGE);
-  const ranked = sort === "stars";
-  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
+  const ranked = sort === "stars" || sort === "likes";
+  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings, likeCounts)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
 
   const counts = {
     firmware: cards.filter((c) => c.kind === "firmware").length,
@@ -181,9 +256,12 @@ export function FirmwareBrowser({
           {i + 1}
         </span>
       )}
-      <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
-        <Picture c={c} className="h-[90px] w-[120px] sm:h-[180px] sm:w-[240px]" />
-      </Link>
+      <div className="relative">
+        <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
+          <Picture c={c} className="h-[90px] w-[120px] sm:h-[180px] sm:w-[240px]" />
+        </Link>
+        {likes && <LikeButton name={c.name} count={likeCounts[c.id] ?? 0} on={likes.mine.has(c.id)} onToggle={() => toggleLike(c.id)} />}
+      </div>
       <div className="min-w-0">
         <p className="m-0 leading-tight">
           {rank && <span className={`mr-1.5 font-mono text-sm font-semibold sm:hidden ${i < 3 ? "text-accent" : "text-fg-3"}`}>{i + 1}</span>}
@@ -208,10 +286,14 @@ export function FirmwareBrowser({
           )}
           <span>{c.category}</span>
           {showDevice && c.deviceLabel && <span>{c.deviceLabel}</span>}
-          {c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>}
+          {sort === "new" && c.newAt ? (
+            <span>{c.addedHere ? "added" : "published"} {ago(c.newAt, now)}</span>
+          ) : (
+            c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>
+          )}
           {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
           {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
-          {c.tier === "experiment" && !liked(ratings[c.id]) && <span className="badge badge-muted font-sans">Experiment</span>}
+          {c.tier === "experiment" && !liked(ratings[c.id], likeCounts[c.id]) && <span className="badge badge-muted font-sans">Experiment</span>}
         {c.tier === "outdated" && <span className="badge badge-muted font-sans">Outdated</span>}
         {c.paid && <span className="badge badge-muted font-sans">Paid</span>}
           {c.external && <span className="badge badge-muted font-sans">External</span>}

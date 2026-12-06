@@ -2,15 +2,27 @@
 
 import { Star } from "@phosphor-icons/react";
 import { useEffect, useState } from "react";
+import { keep, recall } from "@/lib/remembered";
 
 type State = { average: number; count: number; mine: number | null };
 
 /**
- * Visitors rate a firmware with 1 to 5 stars, no account needed (see src/app/api/rating). Shows
- * nothing until the ratings database is connected, so the page never offers a broken button.
+ * Visitors rate a firmware with 1 to 5 stars, no account needed (see src/app/api/rating). The stars
+ * are there at once, with the last numbers this browser saw; they hide only if ratings are off, so
+ * the page never offers a broken button.
  */
+/** Keeps this firmware's numbers and this browser's own stars for the next visit. */
+function remember(id: string, s: State) {
+  keep("ratings", { ...recall<Record<string, unknown>>("ratings"), [id]: { average: s.average, count: s.count } });
+  const mine = recall<Record<string, number>>("my-ratings") ?? {};
+  if (s.mine) mine[id] = s.mine;
+  else delete mine[id];
+  keep("my-ratings", mine);
+}
+
 export function RatingStars({ id, name }: { id: string; name: string }) {
-  const [state, setState] = useState<State | null>(null);
+  const [state, setState] = useState<State | null>({ average: 0, count: 0, mine: null });
+  const [loaded, setLoaded] = useState(false);
   const [hover, setHover] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -18,10 +30,20 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
 
   useEffect(() => {
     let live = true;
+    Promise.resolve().then(() => {
+      const all = recall<Record<string, { average: number; count: number }>>("ratings")?.[id];
+      const mine = recall<Record<string, number>>("my-ratings")?.[id] ?? null;
+      if (live && (all || mine)) setState({ average: all?.average ?? 0, count: all?.count ?? 0, mine });
+    });
     fetch(`/api/rating?id=${encodeURIComponent(id)}`)
       .then((r) => (r.ok ? r.json() : null))
-      .then((s: State | null) => live && s && setState(s))
-      .catch(() => {});
+      .then((s: State | null) => {
+        if (!live) return;
+        setState(s);
+        setLoaded(true);
+        if (s) remember(id, s);
+      })
+      .catch(() => live && setState(null));
     return () => {
       live = false;
     };
@@ -41,6 +63,7 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
     const body = res ? await res.json().catch(() => null) : null;
     if (!res?.ok || !body) return setError(body?.error ?? "Your rating could not be saved. Try again in a minute.");
     setState(body as State);
+    remember(id, body as State);
     setThanks(true);
   }
 
@@ -71,9 +94,9 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
           <>
             <span className="font-semibold text-fg">{state.average.toFixed(1)}</span> from {state.count} rating{state.count === 1 ? "" : "s"}
           </>
-        ) : (
+        ) : loaded ? (
           "No ratings yet. Be the first."
-        )}
+        ) : null}
         {state.mine && (thanks ? ` · Thanks, you gave ${state.mine}. You can change it anytime.` : ` · You gave ${state.mine}.`)}
       </p>
       {error && <p className="m-0 w-full text-sm text-danger">{error}</p>}
