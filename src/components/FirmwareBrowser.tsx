@@ -53,7 +53,10 @@ const sortFromUrl = (): Sort | null => {
   return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
 };
 
-const folded = (c: FirmwareCard) => c.tier === "experiment" || c.tier === "outdated";
+// Visitors lift an experiment: enough good ratings on this site count more than missing GitHub stars.
+const liked = (r: Ratings[string] | undefined) => Boolean(r && r.count >= 3 && r.average >= 4);
+const folded = (c: FirmwareCard, ratings: Ratings) =>
+  c.tier === "outdated" || (c.tier === "experiment" && !liked(ratings[c.id]));
 
 const time = (iso: string | null) => (iso ? Date.parse(iso) : 0);
 
@@ -151,11 +154,11 @@ export function FirmwareBrowser({
       return (b.stars ?? -1) - (a.stars ?? -1);
     });
   // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
-  const main = q ? shown : shown.filter((c) => !folded(c));
-  const rest = q ? [] : shown.filter(folded);
+  const main = q ? shown : shown.filter((c) => !folded(c, ratings));
+  const rest = q ? [] : shown.filter((c) => folded(c, ratings));
   const rows = all ? main : main.slice(0, PAGE);
   const ranked = sort === "stars";
-  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
+  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
 
   const counts = {
     firmware: cards.filter((c) => c.kind === "firmware").length,
@@ -208,7 +211,7 @@ export function FirmwareBrowser({
           {c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>}
           {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
           {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
-          {c.tier === "experiment" && <span className="badge badge-muted font-sans">Experiment</span>}
+          {c.tier === "experiment" && !liked(ratings[c.id]) && <span className="badge badge-muted font-sans">Experiment</span>}
         {c.tier === "outdated" && <span className="badge badge-muted font-sans">Outdated</span>}
         {c.paid && <span className="badge badge-muted font-sans">Paid</span>}
           {c.external && <span className="badge badge-muted font-sans">External</span>}

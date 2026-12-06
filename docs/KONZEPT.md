@@ -154,6 +154,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Damit sind die Vorschau-Einträge oben zu Startseite W, Stufen, Sternen, Redaktions-Wertung, Geräte-Filter,
   Lavendel/Petrol und P4 umgesetzt. Die Branches `beste-neueste`, `qualitaet` und `lavendel` sind darin
   enthalten; `zeitstrahl` bleibt verworfen.
+- **[entschieden, live]** 2026-12-06 Inhaber: „es werden zu viele neue firmwares ausgeblendet nur weil sie
+  noch keine bewertungen auf github haben. damit haben sie ja keine chance auf meiner seite hochgevotet zu
+  werden“. Darum: (1) Schonfrist in `scripts/quality.mjs`: Projekte jünger als 90 Tage werden nicht mehr
+  wegen fehlender GitHub-Sterne zum Experiment, wenn sie fertig aussehen (Release oder Installation,
+  brauchbares Bild, Beschreibung). Holt nur hoch, stuft nie herunter: 89 Firmwares von Experiment auf
+  normal (Grund „new, grace period“). Unfertige neue bleiben Experiment. (2) Besucher-Wertung schlägt
+  GitHub: ein Experiment mit mindestens 3 Wertungen und im Schnitt 4 Sternen oder mehr wird in der Liste
+  nicht mehr eingeklappt und verliert das Experiment-Schild. Gerätezahl bleibt 31.
+- **[Wunsch]** 2026-12-06 Inhaber: „petrol farbe passt grundsätzlich und auch das darkdesign. trotzdem noch
+  verschiedene design varianten ausprobieren in der farbwelt“. Petrol und dunkel bleiben gesetzt; Varianten
+  bei Form, Schrift, Dichte und Aufbau.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.

@@ -21,6 +21,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
 const MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
 const DAY = 86_400_000;
+// How long a new project is not judged by its GitHub stars.
+const GRACE_DAYS = 90;
 
 async function pool(items, n, fn) {
   let i = 0;
@@ -132,6 +134,14 @@ export function rate(f, picture, now) {
   } else if (stars < 20 && (score <= 4 || (!ready && stars < 10) || stars < 3)) {
     // Hardly anyone uses it yet: listed, but after the proven ones, until users or the owner lift it.
     tier = "experiment";
+    // Grace period: a young project cannot have GitHub stars yet, so that alone must not bury it.
+    // If it looks finished it is listed normally, where visitors can find and rate it.
+    const young = age != null && age < GRACE_DAYS;
+    const finished = ready && (picture === "good" || picture === "ok") && (f.description ?? "").length >= 40;
+    if (young && finished) {
+      tier = "normal";
+      reasons.unshift("new, grace period");
+    }
   }
   else if (picture === "good" && ready && stars >= 5 && score >= 9) tier = "top";
   else tier = "normal";
