@@ -95,7 +95,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (warmes Schwarz, Bernstein `#ffb000`, alles JetBrains Mono, eckig), C Tiefsee (Nachtblau, Cyan `#5ce1e6`,
   Space Grotesk, rund), D Labor hell (Weißgrau, Smaragd `#0a8f5a`, IBM Plex), E Schwarzweiß-Rohbau (keine
   Akzentfarbe, Archivo breit in Großbuchstaben), F Aubergine (Violett, Flieder `#c3a6ff`, Bricolage Grotesque,
-  sehr rund), G Tag (Nacht in hell, Neon-Grün als Marker). Entscheidung steht aus; A Nacht gilt weiter.
+  sehr rund), G Tag (Nacht in hell, Neon-Grün als Marker). Auf „mehr ideen“ dazu: H Blaupause (Blau mit
+  Raster, weiße Linien, Plex Mono, gestrichelt), I Schweizer Zeitung (Weiß, Schwarz, riesige enge Überschriften,
+  dicke Linien), J Handheld (vier Konsolen-Grüntöne, Pixelschrift), K Wald und Messing (Waldgrün, Sandton,
+  Outfit), L Lavendel hell (Violett, Plus Jakarta Sans, sehr rund), M Schiefer und Terrakotta (Grau,
+  Ziegelrot, Sora). Entscheidung steht aus; A Nacht gilt weiter.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
