@@ -1,6 +1,6 @@
 "use client";
 
-import { DownloadSimple, MagnifyingGlass, Star } from "@phosphor-icons/react";
+import { CaretDown, CaretUp, DownloadSimple, MagnifyingGlass, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
 import { useState, useSyncExternalStore } from "react";
@@ -34,6 +34,8 @@ const sortFromUrl = (): Sort | null => {
   const s = new URLSearchParams(location.search).get("sort");
   return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
 };
+
+const folded = (c: FirmwareCard) => c.tier === "experiment" || c.tier === "outdated";
 
 const time = (iso: string | null) => (iso ? Date.parse(iso) : 0);
 
@@ -99,6 +101,7 @@ export function FirmwareBrowser({
   const urlSort = useSyncExternalStore(noSubscribe, sortFromUrl, () => null);
   const sort: Sort = picked ?? urlSort ?? "stars";
   const [all, setAll] = useState(false);
+  const [showRest, setShowRest] = useState(false);
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
@@ -116,15 +119,84 @@ export function FirmwareBrowser({
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
       return (b.stars ?? -1) - (a.stars ?? -1);
     });
-  const rows = all ? shown : shown.slice(0, PAGE);
+  // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
+  const main = q ? shown : shown.filter((c) => !folded(c));
+  const rest = q ? [] : shown.filter(folded);
+  const rows = all ? main : main.slice(0, PAGE);
   const ranked = sort === "stars";
-  const fresh = sort === "updated" ? [] : [...ofKind].sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
+  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
 
   const counts = {
     firmware: cards.filter((c) => c.kind === "firmware").length,
     tool: cards.filter((c) => c.kind === "tool").length,
   };
   const pill = "inline-flex h-9 items-center rounded-full border px-3.5 text-sm whitespace-nowrap";
+
+  const row = (c: FirmwareCard, i: number, rank: boolean) => (
+    <li
+      key={c.id}
+      className={`grid grid-cols-[96px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 border-b border-line py-4 ${
+        rank ? "sm:grid-cols-[56px_150px_minmax(0,1fr)_auto]" : "sm:grid-cols-[150px_minmax(0,1fr)_auto]"
+      } sm:gap-x-5`}
+    >
+      {rank && (
+        <span
+          aria-label={`Rank ${i + 1}`}
+          className={`hidden text-[44px] leading-none font-black tracking-[-0.05em] tabular-nums sm:block ${i < 3 ? "text-accent" : "text-fg-3"}`}
+        >
+          {i + 1}
+        </span>
+      )}
+      <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
+        <Picture c={c} className="h-16 w-24 sm:h-[100px] sm:w-[150px]" />
+      </Link>
+      <div className="min-w-0">
+        <p className="m-0 leading-tight">
+          {rank && <span className={`mr-1.5 font-mono text-sm font-semibold sm:hidden ${i < 3 ? "text-accent" : "text-fg-3"}`}>{i + 1}</span>}
+          <Link href={`/${c.id}`} className="text-xl font-bold tracking-[-0.02em] text-fg no-underline hover:text-accent sm:text-[22px]">
+            {c.name}
+          </Link>
+          {c.owner && <span className="ml-1.5 text-sm text-fg-3">by {c.owner}</span>}
+        </p>
+        <p className="m-0 mt-1 line-clamp-2 text-[15px] text-fg-2 sm:line-clamp-1">{c.description}</p>
+        <p className="m-0 mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[13px] text-fg-3">
+          {c.stars != null && (
+            <span className="inline-flex items-center gap-1" title="GitHub stars">
+              <Star size={13} aria-hidden="true" />
+              {c.stars}
+            </span>
+          )}
+          <span>{c.category}</span>
+          {showDevice && c.deviceLabel && <span>{c.deviceLabel}</span>}
+          {c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>}
+          {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
+          {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
+          {c.tier === "experiment" && <span className="badge badge-muted font-sans">Experiment</span>}
+        {c.tier === "outdated" && <span className="badge badge-muted font-sans">Outdated</span>}
+        {c.paid && <span className="badge badge-muted font-sans">Paid</span>}
+          {c.external && <span className="badge badge-muted font-sans">External</span>}
+        </p>
+      </div>
+      <div className="col-span-full flex items-center gap-1 sm:col-span-1 sm:flex-col sm:items-end [&_.fw-links]:flex-nowrap [&_.fw-links]:gap-0.5 [&_.link-icon]:h-9 [&_.link-icon]:min-w-9 [&_.link-icon]:rounded-lg [&_.link-icon]:px-1 [&_.link-icon_svg]:size-5">
+        {installDevice && c.install && (
+          <button
+            type="button"
+            className="inline-flex h-10 items-center justify-center gap-2 rounded-lg border-accent bg-accent px-5 text-[15px] font-semibold whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-[132px]"
+            onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
+            aria-label={`Install ${c.name} on your ${installDevice.label}`}
+          >
+            <DownloadSimple size={18} weight="bold" aria-hidden="true" />
+            Install
+          </button>
+        )}
+        <FirmwareLinks
+          name={c.name}
+          set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
+          onPlay={(url) => setPlaying({ url, name: c.name })}
+        />
+      </div>
+    </li>
+  );
 
   return (
     <section aria-label="Firmware list" className="mt-8">
@@ -187,79 +259,38 @@ export function FirmwareBrowser({
             <p className="muted">No firmware matches. Try another filter.</p>
           ) : (
             <ol className="m-0 list-none p-0">
-              {rows.map((c, i) => (
-                <li
-                  key={c.id}
-                  className={`grid grid-cols-[96px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 border-b border-line py-4 ${
-                    ranked ? "sm:grid-cols-[56px_150px_minmax(0,1fr)_auto]" : "sm:grid-cols-[150px_minmax(0,1fr)_auto]"
-                  } sm:gap-x-5`}
-                >
-                  {ranked && (
-                    <span
-                      aria-label={`Rank ${i + 1}`}
-                      className={`hidden text-[44px] leading-none font-black tracking-[-0.05em] tabular-nums sm:block ${i < 3 ? "text-accent" : "text-fg-3"}`}
-                    >
-                      {i + 1}
-                    </span>
-                  )}
-                  <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
-                    <Picture c={c} className="h-16 w-24 sm:h-[100px] sm:w-[150px]" />
-                  </Link>
-                  <div className="min-w-0">
-                    <p className="m-0 leading-tight">
-                      {ranked && <span className={`mr-1.5 font-mono text-sm font-semibold sm:hidden ${i < 3 ? "text-accent" : "text-fg-3"}`}>{i + 1}</span>}
-                      <Link href={`/${c.id}`} className="text-xl font-bold tracking-[-0.02em] text-fg no-underline hover:text-accent sm:text-[22px]">
-                        {c.name}
-                      </Link>
-                      {c.owner && <span className="ml-1.5 text-sm text-fg-3">by {c.owner}</span>}
-                    </p>
-                    <p className="m-0 mt-1 line-clamp-2 text-[15px] text-fg-2 sm:line-clamp-1">{c.description}</p>
-                    <p className="m-0 mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[13px] text-fg-3">
-                      {c.stars != null && (
-                        <span className="inline-flex items-center gap-1" title="GitHub stars">
-                          <Star size={13} aria-hidden="true" />
-                          {c.stars}
-                        </span>
-                      )}
-                      <span>{c.category}</span>
-                      {showDevice && c.deviceLabel && <span>{c.deviceLabel}</span>}
-                      {c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>}
-                      {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
-                      {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
-                      {c.paid && <span className="badge badge-muted font-sans">Paid</span>}
-                      {c.external && <span className="badge badge-muted font-sans">External</span>}
-                    </p>
-                  </div>
-                  <div className="col-span-full flex items-center gap-1 sm:col-span-1 sm:flex-col sm:items-end [&_.fw-links]:flex-nowrap [&_.fw-links]:gap-0.5 [&_.link-icon]:h-9 [&_.link-icon]:min-w-9 [&_.link-icon]:rounded-lg [&_.link-icon]:px-1 [&_.link-icon_svg]:size-5">
-                    {installDevice && c.install && (
-                      <button
-                        type="button"
-                        className="inline-flex h-10 items-center justify-center gap-2 rounded-lg border-accent bg-accent px-5 text-[15px] font-semibold whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-[132px]"
-                        onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
-                        aria-label={`Install ${c.name} on your ${installDevice.label}`}
-                      >
-                        <DownloadSimple size={18} weight="bold" aria-hidden="true" />
-                        Install
-                      </button>
-                    )}
-                    <FirmwareLinks
-                      name={c.name}
-                      set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
-                      onPlay={(url) => setPlaying({ url, name: c.name })}
-                    />
-                  </div>
-                </li>
-              ))}
+              {rows.map((c, i) => row(c, i, ranked))}
             </ol>
           )}
-          {shown.length > rows.length && (
+          {main.length > rows.length && (
             <button
               type="button"
               onClick={() => setAll(true)}
               className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-lg border border-line-strong bg-transparent text-[15px] font-semibold text-fg hover:border-fg"
             >
-              Show all {shown.length}
+              Show all {main.length}
             </button>
+          )}
+          {rest.length > 0 && (
+            <div className="mt-8">
+              <button
+                type="button"
+                aria-expanded={showRest}
+                onClick={() => setShowRest(!showRest)}
+                className="flex w-full items-center justify-between gap-4 rounded-lg border border-dashed border-line-strong bg-transparent px-4 py-3 text-left text-fg-2 hover:text-fg"
+              >
+                <span>
+                  <span className="font-semibold text-fg">
+                    {showRest ? "Hide" : "Show"} {rest.length} experiments and outdated entries
+                  </span>
+                  <span className="mt-0.5 block text-sm">
+                    Unfinished, hardly used yet or abandoned. Some are worth a look, so they stay listed.
+                  </span>
+                </span>
+                {showRest ? <CaretUp size={18} aria-hidden="true" /> : <CaretDown size={18} aria-hidden="true" />}
+              </button>
+              {showRest && <ol className="m-0 list-none p-0 opacity-90">{rest.map((c, i) => row(c, i, false))}</ol>}
+            </div>
           )}
         </div>
 

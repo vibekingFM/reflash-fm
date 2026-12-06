@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cookies } from "next/headers";
 import { allFirmwares } from "@/lib/catalog";
-import type { Curation } from "@/lib/curation";
+import { TIERS, type Curation, type Tier } from "@/lib/curation";
 
 /**
  * Two secrets, set by the owner in Vercel (Settings, Environment Variables):
@@ -82,12 +82,15 @@ export async function readCuration(): Promise<{ curation: Curation; sha: string 
     const res = await api(`contents/${FILE}?ref=${encodeURIComponent(BRANCH)}`);
     if (res.ok) {
       const body = (await res.json()) as { content: string; sha: string };
-      return { curation: JSON.parse(Buffer.from(body.content, "base64").toString("utf8")), sha: body.sha };
+      return { curation: complete(JSON.parse(Buffer.from(body.content, "base64").toString("utf8"))), sha: body.sha };
     }
   }
   const text = await readFile(path.join(process.cwd(), FILE), "utf8");
-  return { curation: JSON.parse(text), sha: null };
+  return { curation: complete(JSON.parse(text)), sha: null };
 }
+
+/** Files saved before a field existed get it empty. */
+const complete = (c: Partial<Curation>): Curation => ({ features: c.features ?? [], hidden: c.hidden ?? [], tiers: c.tiers ?? [] });
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -113,7 +116,12 @@ export function cleanCuration(input: unknown): Curation {
     .map((h) => h as Record<string, unknown>)
     .filter((h) => typeof h.id === "string" && once(h.id))
     .map((h) => ({ id: h.id as string, reason: text(h.reason, 200), at: typeof h.at === "string" && DATE.test(h.at) ? h.at : "" }));
-  return { features, hidden };
+  seen.clear();
+  const tiers = (Array.isArray(raw.tiers) ? raw.tiers : [])
+    .map((t) => t as Record<string, unknown>)
+    .filter((t) => typeof t.id === "string" && TIERS.includes(t.tier as Tier) && once(t.id))
+    .map((t) => ({ id: t.id as string, tier: t.tier as Tier, at: typeof t.at === "string" && DATE.test(t.at) ? t.at : "" }));
+  return { features, hidden, tiers };
 }
 
 /** Commits the picks to GitHub. Fails when someone saved in between (sha changed). */

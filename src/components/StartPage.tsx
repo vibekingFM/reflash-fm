@@ -31,12 +31,10 @@ const QUICK = 11;
 
 const DAY = 86_400_000;
 const deviceOf = (c: FirmwareCard) => c.id.split("/").slice(0, 2).join("/");
-const hasPicture = (c: FirmwareCard) => Boolean(c.image) && !c.logo;
 const time = (c: FirmwareCard) => (c.pushedAt ? Date.parse(c.pushedAt) : 0);
 const byStars = (a: FirmwareCard, b: FirmwareCard) => (b.stars ?? 0) - (a.stars ?? 0);
 /** "Tessera" and "Tessera (Melodee Tess)" are the same project twice: show it once. */
 const stem = (c: FirmwareCard) => c.name.split(/[ (]/)[0].toLowerCase();
-const picturesFirst = (list: FirmwareCard[]) => [...list.filter(hasPicture), ...list.filter((c) => !hasPicture(c))];
 
 function relative(now: number, iso: string | null) {
   if (!iso) return "";
@@ -114,14 +112,17 @@ export function StartPage({
   const perDevice = chosen.length === 1 ? ROW : 2;
   const pickIds = new Set(picks.map((p) => p.card.id));
   const seen = new Set<string>();
+  // Only finished work with a good picture makes the start page (tiers from scripts/quality.mjs);
+  // the owner's picks always do. "Recommended" first, then the best of the rest.
+  const presentable = scope.filter((c) => c.picture === "good" && (c.tier === "top" || c.tier === "normal"));
+  const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
-    [...scope.filter((c) => pickIds.has(c.id)), ...picturesFirst([...scope].sort(byStars))],
+    [...scope.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || byStars(a, b))],
     ROW,
     perDevice,
     seen,
   );
-  const recent = [...scope].sort((a, b) => time(b) - time(a));
-  const newest = take([...picturesFirst(recent.slice(0, 40)), ...recent.slice(40)], ROW, perDevice, seen);
+  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, perDevice, seen);
 
   const showDevice = chosen.length !== 1;
   const pill =

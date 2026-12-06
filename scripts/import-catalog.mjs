@@ -14,6 +14,7 @@ import { findImages } from "./images.mjs";
 import { INSTALL_MODELS, findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
 import { applyCaptures } from "./captures.mjs";
+import { rateQuality } from "./quality.mjs";
 import { discover } from "./discover.mjs";
 import { FM1_HINTS, FM1_LIST, GAME, mergeFm1, parseAroum, parseAwesomeFm1 } from "./sources-fm1.mjs";
 
@@ -27,6 +28,7 @@ const IMG_CACHE = path.join(ROOT, "data", "images-cache.json");
 const PKG_CACHE = path.join(ROOT, "data", "packages-cache.json");
 const LINK_CACHE = path.join(ROOT, "data", "links-cache.json");
 const DISCOVER_CACHE = path.join(ROOT, "data", "discover-cache.json");
+const QUALITY_CACHE = path.join(ROOT, "data", "quality-cache.json");
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const SKIP_SECTIONS = new Set(["Latest additions", "Contents", "Communities", "Related lists", "Contributing"]);
@@ -262,7 +264,7 @@ async function main() {
       paid: /\bpaid\b/i.test(description),
       homepage: g?.homepage ?? null,
       github: repo && g && !g.notFound
-        ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, archived: !!g.archived, release: g.release ?? null }
+        ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, createdAt: g.createdAt ?? null, archived: !!g.archived, release: g.release ?? null }
         : repo ? { owner: repo.owner, repo: repo.repo, stars: null, license: null, pushedAt: null, archived: false, release: null } : null,
     };
     firmwares.push(fw);
@@ -287,6 +289,7 @@ async function main() {
   await findImages(catalog.firmwares, IMG_CACHE);
   await findPackages(catalog.firmwares, PKG_CACHE);
   await applyCaptures(catalog.firmwares);
+  await rateQuality(catalog.firmwares, QUALITY_CACHE);
 
   // On devices that install from the browser, only firmwares with a ready package are listed
   // (owner's decision): a project that is only source code can't be tried or installed here.

@@ -62,7 +62,7 @@ export async function quickChange(id: string, change: "feature" | "unfeature" | 
   const f = allFirmwares.find((x) => x.id === id);
   if (!f) return { ok: false, error: "Diesen Eintrag gibt es nicht." };
   const { curation, sha } = await readCuration();
-  const next: Curation = { features: curation.features.filter((x) => x.id !== id), hidden: curation.hidden };
+  const next: Curation = { features: curation.features.filter((x) => x.id !== id), hidden: curation.hidden, tiers: curation.tiers };
   let summary = "";
   if (change === "feature") {
     next.features.push({ id, kicker: toCard(f).deviceLabel, article: [f.description], until: day(14) });

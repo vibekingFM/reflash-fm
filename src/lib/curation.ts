@@ -23,10 +23,19 @@ export type HiddenEntry = {
   at: string;
 };
 
-export type Curation = { features: CuratedFeature[]; hidden: HiddenEntry[] };
+/** Quality tiers (set by the import, see scripts/quality.mjs). */
+export type Tier = "top" | "normal" | "experiment" | "outdated";
+export const TIERS: Tier[] = ["top", "normal", "experiment", "outdated"];
 
-export const curation = data as Curation;
+/** The owner checked an entry on /admin and set its tier; this wins over the automatic one. */
+export type TierEntry = { id: string; tier: Tier; at: string };
+
+export type Curation = { features: CuratedFeature[]; hidden: HiddenEntry[]; tiers: TierEntry[] };
+
+const raw = data as Partial<Curation>;
+export const curation: Curation = { features: raw.features ?? [], hidden: raw.hidden ?? [], tiers: raw.tiers ?? [] };
 export const hiddenIds = new Set(curation.hidden.map((h) => h.id));
+export const tierOverrides = new Map(curation.tiers.map((t) => [t.id, t.tier]));
 
 /** Features still running on the given day, in the owner's order. */
 export function activeFeatures(now: number) {

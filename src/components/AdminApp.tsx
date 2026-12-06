@@ -18,7 +18,7 @@ import {
 import Link from "next/link";
 import { startTransition, useEffect, useState } from "react";
 import { load, login, logout, save, type LoadResult } from "@/app/admin/actions";
-import type { Curation } from "@/lib/curation";
+import type { Curation, Tier, TierEntry } from "@/lib/curation";
 
 export type AdminEntry = {
   id: string;
@@ -28,7 +28,35 @@ export type AdminEntry = {
   image: string | null;
   kind: "firmware" | "tool";
   owner: string | null;
+  /** What the import decided, and why. */
+  autoTier: Tier;
+  reasons: string[];
+  picture: "good" | "ok" | "weak" | "none";
+  stars: number;
+  createdAt: string | null;
 };
+
+const TIER_LABEL: Record<Tier, string> = { top: "Empfohlen", normal: "Normal", experiment: "Experiment", outdated: "Veraltet" };
+const TIER_HELP: Record<Tier, string> = {
+  top: "Startseite und oben in den Listen",
+  normal: "in den Listen",
+  experiment: "zugeklappt am Ende der Listen",
+  outdated: "zugeklappt am Ende der Listen",
+};
+const PICTURE_LABEL = { good: "gutes Bild", ok: "Bild ok", weak: "schwaches Bild", none: "kein Bild" } as const;
+/** The import's reasons, in German for the owner. */
+const reasonDe = (r: string) =>
+  r
+    .replace("no release", "kein Release")
+    .replace("no picture", "kein Bild")
+    .replace("weak picture", "schwaches Bild")
+    .replace("no license", "keine Lizenz")
+    .replace("short description", "kurze Beschreibung")
+    .replace("brand new", "ganz neu")
+    .replace("archived by its maker", "vom Maker archiviert")
+    .replace(/no change for (\d+) years?/, "seit $1 Jahr(en) unverändert")
+    .replace(/^(\d+) stars$/, "$1 GitHub-Sterne");
+const REVIEW_PAGE = 30;
 
 /** A feature while it is being edited: the article as one text, paragraphs split by a blank line. */
 type Draft = { id: string; kicker: string; until: string; text: string };
@@ -37,7 +65,7 @@ type Hidden = Curation["hidden"][number];
 const today = () => new Date().toISOString().slice(0, 10);
 const inDays = (n: number) => new Date(Date.now() + n * 86_400_000).toISOString().slice(0, 10);
 const toDrafts = (c: Curation): Draft[] => c.features.map((f) => ({ id: f.id, kicker: f.kicker, until: f.until, text: f.article.join("\n\n") }));
-const toCuration = (drafts: Draft[], hidden: Hidden[]): Curation => ({
+const toCuration = (drafts: Draft[], hidden: Hidden[], tiers: TierEntry[]): Curation => ({
   features: drafts.map((d) => ({
     id: d.id,
     kicker: d.kicker.trim(),
@@ -48,27 +76,34 @@ const toCuration = (drafts: Draft[], hidden: Hidden[]): Curation => ({
       .filter(Boolean),
   })),
   hidden,
+  tiers,
 });
 
 const input =
   "w-full rounded-lg border border-line-strong bg-bg px-3 py-2 text-[15px] text-fg outline-none placeholder:text-fg-3 focus:border-accent";
 const small = "inline-flex h-9 items-center gap-1.5 rounded-lg border border-line-strong bg-transparent px-3 text-sm text-fg-2 hover:text-fg disabled:opacity-40";
 
-function Thumb({ e }: { e?: AdminEntry }) {
+function Thumb({ e, big = false }: { e?: AdminEntry; big?: boolean }) {
+  const size = big ? "h-24 w-32" : "size-14";
   return e?.image ? (
-    <img src={e.image} alt="" loading="lazy" referrerPolicy="no-referrer" className="size-14 shrink-0 rounded bg-black object-cover" />
+    <img src={e.image} alt="" loading="lazy" referrerPolicy="no-referrer" className={`${size} shrink-0 rounded bg-black ${big ? "object-contain" : "object-cover"}`} />
   ) : (
-    <span className="flex size-14 shrink-0 items-center justify-center rounded bg-surface p-1 text-center font-mono text-[9px] leading-tight text-fg-3">
+    <span className={`flex ${size} shrink-0 items-center justify-center rounded bg-surface p-1 text-center font-mono text-[9px] leading-tight text-fg-3`}>
       {e?.name ?? "?"}
     </span>
   );
 }
 
-export function AdminApp({ entries }: { entries: AdminEntry[] }) {
+export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; generatedAt: string }) {
   const byId = new Map(entries.map((e) => [e.id, e]));
   const [status, setStatus] = useState<LoadResult | null>(null);
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [hidden, setHidden] = useState<Hidden[]>([]);
+  const [tiers, setTiers] = useState<TierEntry[]>([]);
+  const [reviewTier, setReviewTier] = useState<Tier>("experiment");
+  const [onlyOpen, setOnlyOpen] = useState(true);
+  const [reviewQuery, setReviewQuery] = useState("");
+  const [reviewShown, setReviewShown] = useState(REVIEW_PAGE);
   const [sha, setSha] = useState<string | null>(null);
   const [saved, setSaved] = useState("");
   const [log, setLog] = useState<string[]>([]);
@@ -83,9 +118,10 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
     if (r.state !== "ok") return;
     setDrafts(toDrafts(r.curation));
     setHidden(r.curation.hidden);
+    setTiers(r.curation.tiers);
     setSha(r.sha);
     // Compare in the editor's own shape, so field order or spacing in the file never counts as a change.
-    setSaved(JSON.stringify(toCuration(toDrafts(r.curation), r.curation.hidden)));
+    setSaved(JSON.stringify(toCuration(toDrafts(r.curation), r.curation.hidden, r.curation.tiers)));
     setLog([]);
   }
 
@@ -93,7 +129,7 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
     startTransition(async () => apply(await load()));
   }, []);
 
-  const current = toCuration(drafts, hidden);
+  const current = toCuration(drafts, hidden, tiers);
   const dirty = status?.state === "ok" && JSON.stringify(current) !== saved;
   const note = (s: string) => setLog((l) => (l.includes(s) ? l : [...l, s]));
   const featured = new Set(drafts.map((d) => d.id));
@@ -126,6 +162,12 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
     setDrafts((d) => d.filter((x) => x.id !== hiding.id));
     note(`Ausgeblendet: ${name(hiding.id)}`);
     setHiding(null);
+  };
+  const mine = new Map(tiers.map((t) => [t.id, t.tier]));
+  const setTier = (e: AdminEntry, tier: Tier | null) => {
+    setTiers((t) => [...t.filter((x) => x.id !== e.id), ...(tier ? [{ id: e.id, tier, at: today() }] : [])]);
+    note(tier ? `${TIER_LABEL[tier]}: ${e.name}` : `Stufe automatisch: ${e.name}`);
+    setMessage(null);
   };
   const unhide = (id: string) => {
     setHidden((h) => h.filter((x) => x.id !== id));
@@ -358,6 +400,144 @@ export function AdminApp({ entries }: { entries: AdminEntry[] }) {
         </ul>
         {q && results.length === 0 && <p className="mt-4 text-fg-2">Nichts gefunden.</p>}
       </section>
+
+      {/* -------------------------------------------------------------- review */}
+      {(() => {
+        const now = Date.parse(generatedAt);
+        const firmwareEntries = entries.filter((e) => e.kind === "firmware" && !hiddenSet.has(e.id));
+        const tierOf = (e: AdminEntry) => mine.get(e.id) ?? e.autoTier;
+        const count = (t: Tier) => firmwareEntries.filter((e) => e.autoTier === t && (!onlyOpen || !mine.has(e.id))).length;
+        const rq = reviewQuery.trim().toLowerCase();
+        const list = firmwareEntries
+          .filter((e) => e.autoTier === reviewTier && (!onlyOpen || !mine.has(e.id)))
+          .filter((e) => !rq || `${e.name} ${e.device} ${e.owner ?? ""}`.toLowerCase().includes(rq))
+          .sort((a, b) => a.stars - b.stars || a.name.localeCompare(b.name));
+        const tab = "inline-flex h-9 items-center gap-1.5 rounded-full border px-3.5 text-sm";
+        return (
+          <section aria-labelledby="r-h" className="mt-12">
+            <h2 id="r-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
+              Prüfliste · {tiers.length} von dir geprüft
+            </h2>
+            <p className="m-0 mt-2 max-w-[90ch] text-sm text-fg-3">
+              Jede Firmware hat automatisch eine Stufe, aus Release, Bild, Sternen, Lizenz und Alter. Empfohlen steht auf der Startseite, Normal in
+              den Listen, Experiment und Veraltet zugeklappt am Ende der Listen. Deine Wahl gilt vor der Automatik, auch nach jedem Import.
+              Sortiert nach GitHub-Sternen, die wenigsten zuerst.
+            </p>
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              {(["experiment", "normal", "top", "outdated"] as Tier[]).map((t) => (
+                <button
+                  key={t}
+                  type="button"
+                  aria-pressed={reviewTier === t}
+                  onClick={() => {
+                    setReviewTier(t);
+                    setReviewShown(REVIEW_PAGE);
+                  }}
+                  className={`${tab} ${reviewTier === t ? "border-fg bg-fg font-semibold text-bg" : "border-line-strong bg-transparent text-fg-2 hover:text-fg"}`}
+                >
+                  Automatisch {TIER_LABEL[t]} <span className="font-mono text-xs opacity-70">{count(t)}</span>
+                </button>
+              ))}
+              <label className="ml-2 inline-flex items-center gap-2 text-sm text-fg-2">
+                <input type="checkbox" checked={onlyOpen} onChange={(e) => setOnlyOpen(e.target.checked)} className="accent-[var(--color-accent)]" />
+                nur ungeprüfte
+              </label>
+              <input
+                value={reviewQuery}
+                onChange={(e) => setReviewQuery(e.target.value)}
+                placeholder="Filtern: Name, Gerät, Maker"
+                className={`${input} ml-auto h-9 max-w-[260px] py-1`}
+              />
+            </div>
+            <ul className="m-0 mt-2 list-none p-0">
+              {list.slice(0, reviewShown).map((e) => {
+                const t = tierOf(e);
+                const days = e.createdAt ? Math.round((now - Date.parse(e.createdAt)) / 86_400_000) : null;
+                return (
+                  <li key={e.id} className="border-b border-line py-3">
+                    <div className="flex flex-wrap items-center gap-4">
+                      <Thumb e={e} big />
+                      <div className="min-w-[220px] flex-1">
+                        <Link href={`/${e.id}`} target="_blank" className="font-semibold text-fg no-underline hover:text-accent">
+                          {e.name}
+                        </Link>
+                        <span className="block text-sm text-fg-3">
+                          {e.device}
+                          {e.owner && ` · ${e.owner}`} · {e.stars} Sterne{days != null && ` · seit ${days} Tagen`} · {PICTURE_LABEL[e.picture]}
+                        </span>
+                        {e.reasons.length > 0 && (
+                          <span className="mt-1 flex flex-wrap gap-1">
+                            {e.reasons.map((r) => (
+                              <span key={r} className="rounded bg-surface px-1.5 py-px font-mono text-[11px] text-fg-3">
+                                {reasonDe(r)}
+                              </span>
+                            ))}
+                          </span>
+                        )}
+                        <span className="mt-1 line-clamp-1 block text-sm text-fg-2">{e.description}</span>
+                      </div>
+                      <span className="flex flex-wrap items-center gap-1.5">
+                        {(["top", "normal", "experiment", "outdated"] as Tier[]).map((x) => (
+                          <button
+                            key={x}
+                            type="button"
+                            title={TIER_HELP[x]}
+                            aria-pressed={t === x}
+                            onClick={() => setTier(e, x)}
+                            className={`${small} ${t === x ? (mine.has(e.id) ? "border-accent! bg-accent! font-semibold text-on-accent!" : "border-fg! text-fg!") : ""}`}
+                          >
+                            {TIER_LABEL[x]}
+                          </button>
+                        ))}
+                        {mine.has(e.id) && (
+                          <button type="button" onClick={() => setTier(e, null)} className={small}>
+                            Automatik
+                          </button>
+                        )}
+                        <button type="button" onClick={() => setHiding({ id: e.id, reason: "" })} className={small}>
+                          <EyeSlash size={16} aria-hidden="true" />
+                          Ausblenden
+                        </button>
+                      </span>
+                    </div>
+                    {hiding?.id === e.id && (
+                      <form
+                        onSubmit={(ev) => {
+                          ev.preventDefault();
+                          hide();
+                        }}
+                        className="mt-3 flex flex-wrap gap-2 sm:pl-[144px]"
+                      >
+                        <input
+                          autoFocus
+                          value={hiding.reason}
+                          maxLength={200}
+                          onChange={(ev) => setHiding({ id: e.id, reason: ev.target.value })}
+                          placeholder="Warum? (siehst nur du, z. B. kaputt, Spam, doppelt)"
+                          className={`${input} min-w-[240px] flex-1`}
+                        />
+                        <button type="submit" className={`${small} border-[#ff8a7a]/60! text-[#ffb3a8]!`}>
+                          <EyeSlash size={16} aria-hidden="true" />
+                          Von der Seite nehmen
+                        </button>
+                        <button type="button" onClick={() => setHiding(null)} className={small}>
+                          Abbrechen
+                        </button>
+                      </form>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+            {list.length === 0 && <p className="mt-4 text-fg-2">Hier ist nichts mehr offen.</p>}
+            {list.length > reviewShown && (
+              <button type="button" onClick={() => setReviewShown((n) => n + REVIEW_PAGE)} className={`${small} mt-4`}>
+                {Math.min(REVIEW_PAGE, list.length - reviewShown)} weitere zeigen ({list.length - reviewShown} übrig)
+              </button>
+            )}
+          </section>
+        );
+      })()}
 
       {/* -------------------------------------------------------------- hidden */}
       <section aria-labelledby="h-h" className="mt-12">

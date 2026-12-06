@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AdminApp, type AdminEntry } from "@/components/AdminApp";
-import { allFirmwares, toCard } from "@/lib/catalog";
+import { allFirmwares, generatedAt, toCard } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Admin",
@@ -15,10 +15,15 @@ export default function AdminPage() {
       name: f.name,
       device: c.deviceLabel,
       description: f.description,
-      image: c.image && !c.logo ? c.image : null,
+      image: c.image,
       kind: f.kind,
       owner: c.owner,
+      autoTier: f.quality?.tier ?? "normal",
+      reasons: f.quality?.reasons ?? [],
+      picture: f.quality?.picture ?? "none",
+      stars: f.github?.stars ?? 0,
+      createdAt: f.github?.createdAt ?? null,
     };
   });
-  return <AdminApp entries={entries} />;
+  return <AdminApp entries={entries} generatedAt={generatedAt} />;
 }

@@ -1,5 +1,5 @@
 import data from "@/data/catalog.json";
-import { hiddenIds } from "@/lib/curation";
+import { hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
 
@@ -23,6 +23,7 @@ export type GitHubFacts = {
   stars: number | null;
   license: string | null;
   pushedAt: string | null;
+  createdAt?: string | null;
   archived: boolean;
   release: { tag: string; date: string } | null;
 };
@@ -64,7 +65,17 @@ export type Firmware = {
   /** Installable straight from the browser over USB MIDI. */
   install?: Package | null;
   links?: FirmwareLinks;
+  /** Set by the import (scripts/quality.mjs). */
+  quality?: Quality;
 };
+
+/** How finished and presentable an entry looks. picture: good, ok, weak or none. */
+export type Quality = { tier: Tier; score: number; picture: "good" | "ok" | "weak" | "none"; reasons: string[] };
+
+/** The tier the site uses: the owner's choice on /admin, else the automatic one. */
+export function tierOf(f: Pick<Firmware, "id" | "quality">): Tier {
+  return tierOverrides.get(f.id) ?? f.quality?.tier ?? "normal";
+}
 
 type Catalog = {
   generatedAt: string;
@@ -254,6 +265,9 @@ export type FirmwareCard = Pick<
   feedback: string | null;
   /** Our web player, when the firmware can run in it. */
   player: string | null;
+  /** Quality tier (the owner's choice first) and how good the picture is. */
+  tier: Tier;
+  picture: Quality["picture"];
 };
 
 /** Our web player's page for a firmware, when the emulator can run its package. */
@@ -314,5 +328,7 @@ export function toCard(f: Firmware): FirmwareCard {
     notes: notesUrl(f),
     feedback: feedbackUrl(f),
     player: playerHref(f),
+    tier: tierOf(f),
+    picture: f.quality?.picture ?? (f.image ? "ok" : "none"),
   };
 }
