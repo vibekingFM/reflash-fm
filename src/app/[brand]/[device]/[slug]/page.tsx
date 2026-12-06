@@ -119,10 +119,10 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const version = g?.release?.tag ?? f.install?.version;
 
   const stats: { icon: React.ReactNode; label: string; value: string }[] = [
-    { icon: <Star size={18} />, label: "GitHub stars", value: g?.stars != null ? g.stars.toLocaleString("en-US") : "Not fetched" },
-    { icon: <Tag size={18} />, label: "Latest release", value: g?.release ? `${g.release.tag}, ${relativeDays(g.release.date)}` : "None yet" },
-    { icon: <ClockCounterClockwise size={18} />, label: "Last code change", value: relativeDays(g?.pushedAt) ?? "Not fetched" },
-    { icon: <Scales size={18} />, label: "License", value: g?.license ?? (isGitHub ? "Not stated" : "See project page") },
+    { icon: <Star size={15} />, label: "GitHub stars", value: g?.stars != null ? g.stars.toLocaleString("en-US") : "Not fetched" },
+    { icon: <Tag size={15} />, label: "Latest release", value: g?.release ? `${g.release.tag}, ${relativeDays(g.release.date)}` : "None yet" },
+    { icon: <ClockCounterClockwise size={15} />, label: "Last code change", value: relativeDays(g?.pushedAt) ?? "Not fetched" },
+    { icon: <Scales size={15} />, label: "License", value: g?.license ?? (isGitHub ? "Not stated" : "See project page") },
   ];
 
   return (
@@ -212,19 +212,19 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             </a>
           </div>
 
-          <dl className="m-0 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line">
+          <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
+
+          <dl className="m-0 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-fg-3">
             {stats.map((s) => (
-              <div key={s.label} className="flex flex-col gap-1 bg-surface p-4">
-                <dt className="flex items-center gap-1.5 text-sm text-fg-3">
+              <div key={s.label} className="flex items-center gap-1.5">
+                <dt className="flex items-center gap-1.5">
                   <span aria-hidden="true">{s.icon}</span>
                   {s.label}
                 </dt>
-                <dd className="m-0 font-medium">{s.value}</dd>
+                <dd className="m-0 text-fg-2">{s.value}</dd>
               </div>
             ))}
           </dl>
-
-          <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
 
           <p className="m-0 flex items-start gap-2 text-sm text-fg-2">
             <ShieldCheck size={18} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />

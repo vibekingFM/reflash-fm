@@ -15,6 +15,8 @@ export default function Home() {
         key: `${brand.slug}/${device.slug}`,
         label: various ? device.name : `${brand.name} ${device.name}`,
         short: various ? brand.name : device.name,
+        brand: brand.name,
+        form: device.form,
         firmwareCount: device.firmwareCount,
         choice: !various,
       };

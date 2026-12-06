@@ -29,29 +29,29 @@
 /* The original site styles. Layered below Tailwind utilities so new components can override them. */
 @layer legacy {
 :root {
-  /* Colour concept "L · Lavendel hell" (docs/KONZEPT.md): soft lavender ground, white cards, one violet
-     accent with white text on it. Firmware screens keep a dark frame so they still glow. Light only. */
-  --bg: #f5f3fc;
-  --surface: #ffffff;
-  --text: #17142a;
-  --text-2: #4e4866;
-  --text-3: #6a6582;
-  --border: #e3dff2;
-  --border-strong: #c7c0e3;
-  --accent: #6d4aff;
+  /* Colour concept "L · Lavendel" in dark (docs/KONZEPT.md): near black with a violet tint, one violet
+     accent with white text on it, Plus Jakarta Sans, round corners. Dark only. */
+  --bg: #0f0d16;
+  --surface: #181522;
+  --text: #f2effb;
+  --text-2: #b3aacb;
+  --text-3: #8a82a3;
+  --border: #2a2538;
+  --border-strong: #3e3752;
+  --accent: #7c5cff;
   --on-accent: #ffffff;
-  --accent-bg: #ece6ff;
-  --accent-ink: #4a2fd1;
-  --ok-bg: #e3f5ea;
-  --ok-ink: #146c3c;
-  --warn-bg: #fdf0d9;
-  --warn-ink: #8a4b00;
-  --danger-bg: #fde7e7;
-  --danger-ink: #b42318;
+  --accent-bg: #241d3d;
+  --accent-ink: #c9b8ff;
+  --ok-bg: #0f2e1d;
+  --ok-ink: #8fe0b0;
+  --warn-bg: #33240a;
+  --warn-ink: #f5c56b;
+  --danger-bg: #3a1414;
+  --danger-ink: #ff9b91;
   --radius: 12px;
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-dm-mono), ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -148,19 +148,21 @@ button { cursor: pointer; }
 .link-icon { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 28px; height: 28px; padding: 0 6px; border: 0; border-radius: 6px; background: transparent; color: var(--text-2); text-decoration: none; font-size: 13px; }
 .link-icon:hover { background: var(--accent-bg); color: var(--accent-ink); }
 .link-play { color: var(--accent); }
-.fw-links-labels { margin-top: 12px; gap: 6px; }
-.fw-links-labels .link-icon { border: 1px solid var(--border); padding: 0 10px; height: 32px; }
+/* Detail page: the firmware's own resources as big buttons, two per row. */
+.fw-links-labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.fw-links-labels .link-icon { justify-content: center; gap: 8px; height: 48px; padding: 0 16px; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--surface); color: var(--text); font-size: 16px; font-weight: 500; }
+.fw-links-labels .link-icon:hover { border-color: var(--accent); background: var(--accent-bg); color: var(--text); }
 
 /* play dialog */
 .play-dialog { border: 0; padding: 0; border-radius: 14px; width: min(1100px, calc(100% - 24px)); height: min(820px, calc(100vh - 32px)); background: var(--surface); color: var(--text); overflow: hidden; }
 .play-dialog[open] { display: flex; flex-direction: column; }
-.play-dialog::backdrop { background: rgba(23, 20, 42, 0.7); }
+.play-dialog::backdrop { background: rgba(8, 6, 14, 0.75); }
 .play-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
 .play-dialog iframe { flex: 1; width: 100%; border: 0; background: #000; }
 
 /* install dialog */
 .install-dialog { border: 0; padding: 0; border-radius: 14px; width: min(640px, calc(100% - 24px)); max-height: calc(100vh - 32px); background: var(--bg); color: var(--text); }
-.install-dialog::backdrop { background: rgba(23, 20, 42, 0.45); }
+.install-dialog::backdrop { background: rgba(8, 6, 14, 0.6); }
 .install-dialog .installer { max-width: none; border: 0; border-radius: 0; padding: 22px 22px 12px; }
 .install-dialog .installer-title { padding-right: 32px; }
 .dialog-close { position: absolute; top: 10px; right: 10px; border: 0; background: transparent; font-size: 24px; line-height: 1; padding: 4px 10px; color: var(--text-2); }

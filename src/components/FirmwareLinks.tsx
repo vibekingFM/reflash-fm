@@ -89,7 +89,7 @@ export function FirmwareLinks({
         const title = `${label}: ${name}`;
         const content = (
           <>
-            <Icon kind={kind} />
+            <Icon kind={kind} size={variant === "labels" ? 20 : 16} />
             {variant === "labels" && <span>{label}</span>}
           </>
         );

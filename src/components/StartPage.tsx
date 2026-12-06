@@ -1,18 +1,21 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
-import { ArrowRight, ArrowUp, CaretDown, CaretUp, CheckCircle, Plus, Star, X } from "@phosphor-icons/react";
+import { ArrowRight, ArrowUp, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
-import type { FirmwareCard } from "@/lib/catalog";
+import { DeviceArt } from "@/components/DeviceArt";
+import type { FirmwareCard, Form } from "@/lib/catalog";
 import type { CuratedFeature } from "@/lib/curation";
 import { imageClass } from "@/lib/imageClass";
-import { toggleMyDevice, useMyDevices } from "@/lib/myDevices";
+import { setMyDevices, useMyDevices } from "@/lib/myDevices";
 
 export type DeviceOption = {
   key: string; // "brand/device"
   label: string; // "M-VAVE FM-1"
   short: string; // "FM-1"
+  brand: string; // "M-VAVE"
+  form: Form;
   firmwareCount: number;
   /** Offered as a choice; catch-all entries such as "Various Polyend devices" only label cards. */
   choice: boolean;
@@ -26,8 +29,8 @@ const CLAIM = ["The biggest firmware inventory", "for your music gear."];
 
 /** Cards per list: one row on wide screens. */
 const ROW = 6;
-/** Devices offered right away in the picker; the rest are one click away. */
-const QUICK = 11;
+/** At most this many cards from one device per list, so the FM-1 doesn't fill everything. */
+const PER_DEVICE = 2;
 
 const DAY = 86_400_000;
 const deviceOf = (c: FirmwareCard) => c.id.split("/").slice(0, 2).join("/");
@@ -45,17 +48,14 @@ function relative(now: number, iso: string | null) {
   return `${Math.round(days / 30)} months ago`;
 }
 
-/**
- * Up to n cards in the given order, skipping a project already shown and, when several devices
- * share the list, more than `perDevice` from one device, so the FM-1 doesn't fill everything.
- */
-function take(list: FirmwareCard[], n: number, perDevice: number, skip: Set<string>) {
+/** Up to n cards in the given order, skipping a project already shown and more than PER_DEVICE per device. */
+function take(list: FirmwareCard[], n: number, skip: Set<string>) {
   const out: FirmwareCard[] = [];
   const count = new Map<string, number>();
   for (const c of list) {
     if (out.length >= n) break;
     const d = deviceOf(c);
-    if (skip.has(stem(c)) || (count.get(d) ?? 0) >= perDevice) continue;
+    if (skip.has(stem(c)) || (count.get(d) ?? 0) >= PER_DEVICE) continue;
     out.push(c);
     skip.add(stem(c));
     count.set(d, (count.get(d) ?? 0) + 1);
@@ -85,6 +85,10 @@ function Picture({ c }: { c: FirmwareCard }) {
   );
 }
 
+/**
+ * The start page: first the visitor picks a synth, which leads straight to that device's full list
+ * (and is remembered for "My gear"). Below, the best and newest firmwares across all devices.
+ */
 export function StartPage({
   cards,
   devices,
@@ -97,90 +101,27 @@ export function StartPage({
   generatedAt: string;
 }) {
   const { devices: mine, ready } = useMyDevices();
-  const [choosing, setChoosing] = useState(false);
-  const [allDevices, setAllDevices] = useState(false);
 
   const now = Date.parse(generatedAt);
   const byKey = new Map(devices.map((d) => [d.key, d]));
-  const choices = devices.filter((d) => d.choice);
-  const chosen = ready ? mine.map((k) => byKey.get(k)).filter((d): d is DeviceOption => Boolean(d)) : [];
-  const chosenKeys = new Set(chosen.map((d) => d.key));
+  const saved = ready ? mine.filter((k) => byKey.get(k)?.choice) : [];
+  // The visitor's own synths first, then by number of firmwares.
+  const choices = [...devices.filter((d) => d.choice)].sort((a, b) => Number(saved.includes(b.key)) - Number(saved.includes(a.key)));
   const short = (c: FirmwareCard) => byKey.get(deviceOf(c))?.short ?? c.deviceLabel;
+  const remember = (key: string) => setMyDevices([key, ...mine.filter((k) => k !== key)]);
 
-  // Everything below follows the chosen synths; without one, all devices, mixed.
-  const scope = chosen.length ? cards.filter((c) => chosenKeys.has(deviceOf(c))) : cards;
-  const perDevice = chosen.length === 1 ? ROW : 2;
   const pickIds = new Set(picks.map((p) => p.card.id));
   const seen = new Set<string>();
   // Only finished work with a good picture makes the start page (tiers from scripts/quality.mjs);
-  // the owner's picks always do. "Recommended" first, then the best of the rest.
-  const presentable = scope.filter((c) => c.picture === "good" && (c.tier === "top" || c.tier === "normal"));
+  // the owner's picks always do. "Recommended" first, then the editor's stars, then GitHub stars.
+  const presentable = cards.filter((c) => c.picture === "good" && (c.tier === "top" || c.tier === "normal"));
   const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
-    [...scope.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b))],
+    [...cards.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b))],
     ROW,
-    perDevice,
     seen,
   );
-  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, perDevice, seen);
-
-  const showDevice = chosen.length !== 1;
-  const pill =
-    "inline-flex h-10 shrink-0 items-center gap-2 rounded-full border px-4 text-[15px] whitespace-nowrap no-underline transition-colors active:scale-[0.98]";
-  const offered = allDevices ? choices : choices.slice(0, QUICK);
-
-  const chips = (
-    <div className="mt-5 flex flex-wrap gap-2">
-      {offered.map((d) => {
-        const on = chosenKeys.has(d.key);
-        return (
-          <button
-            key={d.key}
-            type="button"
-            aria-pressed={on}
-            onClick={() => {
-              toggleMyDevice(d.key);
-              if (!on) setChoosing(false);
-            }}
-            className={`${pill} cursor-pointer ${on ? "border-accent bg-accent font-semibold text-on-accent" : "border-line bg-transparent text-fg hover:border-fg-3"}`}
-          >
-            {on && <CheckCircle size={17} weight="fill" aria-hidden="true" />}
-            {d.short}
-            <span className={`font-mono text-xs ${on ? "text-on-accent/70" : "text-fg-3"}`}>{d.firmwareCount}</span>
-          </button>
-        );
-      })}
-      {choices.length > QUICK && (
-        <button
-          type="button"
-          aria-expanded={allDevices}
-          onClick={() => setAllDevices(!allDevices)}
-          className={`${pill} cursor-pointer border-line bg-transparent font-semibold text-accent hover:border-fg-3`}
-        >
-          {allDevices ? "Fewer devices" : `All ${choices.length} devices`}
-          {allDevices ? <CaretUp size={15} aria-hidden="true" /> : <CaretDown size={15} aria-hidden="true" />}
-        </button>
-      )}
-    </div>
-  );
-
-  /** "More" leads to the device's full list, already sorted; without a synth, back to the picker. */
-  const more = (sort: "stars" | "updated", text: string) =>
-    chosen.length === 0 ? (
-      <a href="#synth-h" className="inline-flex items-center gap-1.5 text-[15px] text-fg-2 no-underline hover:text-fg">
-        Choose your synth to see the full list
-        <ArrowUp size={15} className="text-accent" aria-hidden="true" />
-      </a>
-    ) : (
-      <span className="flex flex-wrap justify-end gap-x-5 gap-y-1">
-        {chosen.map((d) => (
-          <Link key={d.key} href={`/${d.key}?sort=${sort}`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-accent no-underline">
-            All {d.firmwareCount} {d.short} firmwares{chosen.length === 1 ? `, ${text}` : ""}
-            <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        ))}
-      </span>
-    );
+  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen);
 
   const card = (c: FirmwareCard, meta: ReactNode) => (
     <li key={c.id} className="min-w-0">
@@ -188,17 +129,17 @@ export function StartPage({
         <span className="relative block">
           <Picture c={c} />
           {pickIds.has(c.id) && (
-            <span className="absolute top-2 left-2 rounded-[5px] bg-accent px-1.5 py-0.5 font-mono text-[11px] font-bold tracking-[0.04em] text-on-accent uppercase">
+            <span className="absolute top-2 left-2 rounded-[6px] bg-accent px-1.5 py-0.5 font-mono text-[11px] font-bold tracking-[0.04em] text-on-accent uppercase">
               Editor&apos;s pick
             </span>
           )}
         </span>
         <span className="block px-3 py-2.5">
-          <span className="block truncate font-bold tracking-tight group-hover:text-accent">{c.name}</span>
+          <span className="block truncate font-bold tracking-tight group-hover:text-accent-ink">{c.name}</span>
           <span className="mt-0.5 flex justify-between gap-2 text-[13px] text-fg-3">
             <span className="truncate">
-              {showDevice && <span className="text-fg-2">{short(c)} · </span>}
-              {c.owner ? `by ${c.owner}` : ""}
+              <span className="text-fg-2">{short(c)}</span>
+              {c.owner ? ` · by ${c.owner}` : ""}
             </span>
             <span className="shrink-0 font-mono text-xs">{meta}</span>
           </span>
@@ -207,95 +148,92 @@ export function StartPage({
     </li>
   );
 
-  const list = (id: string, title: string, note: string, items: FirmwareCard[], link: ReactNode, meta: (c: FirmwareCard) => ReactNode) =>
+  const toPicker = (
+    <a href="#synth-h" className="inline-flex items-center gap-1.5 text-[15px] text-fg-2 no-underline hover:text-fg">
+      Pick your synth for its full list
+      <ArrowUp size={15} className="text-accent" aria-hidden="true" />
+    </a>
+  );
+
+  const list = (id: string, title: string, note: string, items: FirmwareCard[], meta: (c: FirmwareCard) => ReactNode) =>
     items.length > 0 && (
-      <section aria-labelledby={id} className="mt-12">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-fg pb-2">
-          <h2 id={id} className="m-0 text-[26px] leading-tight font-bold tracking-[-0.035em]">
+      <section aria-labelledby={id} className="mt-14">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-2">
+          <h2 id={id} className="m-0 text-[26px] leading-tight font-bold tracking-[-0.03em]">
             {title}
             <span className="ml-3 font-mono text-[13px] font-normal tracking-normal text-fg-3">{note}</span>
           </h2>
-          {link}
+          {toPicker}
         </div>
         <ul className="m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
       </section>
     );
 
-  const forWhom = chosen.length === 1 ? ` for the ${chosen[0].short}` : chosen.length ? " for your synths" : " firmwares";
-  const where = chosen.length ? "" : " · all devices";
-
   return (
     <>
       {/* ------------------------------------------------------------ claim */}
       <section aria-labelledby="claim-h" className="pt-10">
-        <h1 id="claim-h" className="m-0 text-[30px] leading-[1] font-black tracking-[-0.045em] md:text-[38px]">
+        <h1 id="claim-h" className="m-0 text-[30px] leading-[1.05] font-extrabold tracking-[-0.035em] md:text-[40px]">
           {CLAIM[0]}
           <br />
-          <span className="text-accent">{CLAIM[1]}</span>
+          <span className="text-accent-ink">{CLAIM[1]}</span>
         </h1>
       </section>
 
-      {/* ------------------------------------------------------------ your synth */}
-      {chosen.length === 0 ? (
-        <section aria-labelledby="synth-h" className="mt-6 scroll-mt-6 rounded-[18px] border-2 border-accent bg-surface px-6 py-6">
-          <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
-            <div>
-              <p className="m-0 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent uppercase">Start here</p>
-              <h2 id="synth-h" className="m-0 mt-1.5 text-[30px] leading-[1.05] font-bold tracking-[-0.04em]">
-                Which synth do you have?
-              </h2>
-              <p className="m-0 mt-2 max-w-[62ch] text-fg-2">
-                Pick it and you only see firmware that runs on it. Right now you see all {choices.length} devices.
-              </p>
-            </div>
-            <p className="m-0 font-mono text-xs text-fg-3">Remembered in this browser</p>
-          </div>
-          {chips}
-        </section>
-      ) : (
-        <section aria-labelledby="synth-h" className="mt-6 scroll-mt-6 rounded-2xl border border-line bg-surface px-4 py-3">
-          <div className="flex flex-wrap items-center gap-3">
-            <h2 id="synth-h" className="m-0 font-mono text-[13px] font-semibold tracking-[0.08em] text-fg-3 uppercase">
-              {chosen.length === 1 ? "Your synth" : "Your synths"}
-            </h2>
-            {chosen.map((d) => (
-              <span key={d.key} className={`${pill} border-accent bg-accent pr-2 font-semibold text-on-accent`}>
-                {d.label}
-                <span className="font-mono text-xs text-on-accent/70">{d.firmwareCount}</span>
-                <button
-                  type="button"
-                  onClick={() => toggleMyDevice(d.key)}
-                  aria-label={`Remove ${d.label}`}
-                  className="inline-flex size-7 cursor-pointer items-center justify-center rounded-full border-0 bg-transparent text-on-accent hover:bg-on-accent/15"
-                >
-                  <X size={15} weight="bold" aria-hidden="true" />
-                </button>
-              </span>
-            ))}
-            <button
-              type="button"
-              aria-expanded={choosing}
-              onClick={() => setChoosing(!choosing)}
-              className={`${pill} cursor-pointer border-line bg-transparent text-fg-2 hover:text-fg`}
-            >
-              <Plus size={15} aria-hidden="true" />
-              Add another synth
-            </button>
-            <span className="ml-auto text-sm text-fg-2">
-              Showing only firmware for {chosen.length === 1 ? "your synth" : "your synths"}
-            </span>
-          </div>
-          {choosing && chips}
-        </section>
-      )}
+      {/* ------------------------------------------------------------ pick your synth */}
+      <section aria-labelledby="synth-h" className="mt-8 scroll-mt-6">
+        <p className="m-0 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent-ink uppercase">Start here</p>
+        <h2 id="synth-h" className="m-0 mt-1.5 text-[30px] leading-[1.1] font-bold tracking-[-0.03em] md:text-[34px]">
+          Which synth do you have?
+        </h2>
+        <p className="m-0 mt-2 max-w-[62ch] text-[17px] text-fg-2">Pick it and see every firmware that runs on it, the best first.</p>
 
-      {/* ------------------------------------------------------------ best and newest */}
+        <ul className="m-0 mt-6 grid list-none grid-cols-2 gap-3 p-0 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          {choices.map((d) => {
+            const yours = saved.includes(d.key);
+            return (
+              <li key={d.key} className="min-w-0">
+                <Link
+                  href={`/${d.key}`}
+                  onClick={() => remember(d.key)}
+                  className={`group flex h-full flex-col gap-3 rounded-[16px] border bg-surface p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
+                    yours ? "border-accent" : "border-line"
+                  }`}
+                >
+                  <span className="flex items-start justify-between gap-2">
+                    <span className="flex h-14 items-center text-fg-2 group-hover:text-accent-ink [&_svg]:max-w-full">
+                      <DeviceArt form={d.form} device={d.key} height={52} />
+                    </span>
+                    {yours && (
+                      <span className="shrink-0 rounded-full bg-accent px-2 py-0.5 text-[11px] font-bold tracking-[0.04em] text-on-accent uppercase">
+                        Yours
+                      </span>
+                    )}
+                  </span>
+                  <span className="mt-auto">
+                    <span className="block text-[17px] leading-tight font-bold tracking-[-0.01em]">{d.short}</span>
+                    <span className="mt-1 flex items-center justify-between gap-2 text-[13px] text-fg-3">
+                      <span className="truncate">{d.brand}</span>
+                      <span className="inline-flex shrink-0 items-center gap-1 font-mono text-fg-2">
+                        {d.firmwareCount}
+                        <ArrowRight size={13} className="text-accent-ink transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                      </span>
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+        <p className="m-0 mt-3 text-sm text-fg-3">The number is how many firmwares we list for it. Your choice is remembered in this browser.</p>
+      </section>
+
+      {/* ------------------------------------------------------------ best and newest, all devices */}
       {list(
         "best-h",
-        `Best${forWhom}`,
-        `editor's picks and most stars${where}`,
+        "Best firmwares",
+        "editor's picks and most stars · all devices",
         best,
-        more("stars", "by stars"),
         (c) => (
           <span className="inline-flex items-center gap-1">
             <Star size={12} weight="fill" aria-hidden="true" />
@@ -303,7 +241,7 @@ export function StartPage({
           </span>
         ),
       )}
-      {list("new-h", `Newest${forWhom}`, `latest updates${where}`, newest, more("updated", "newest first"), (c) => relative(now, c.pushedAt))}
+      {list("new-h", "Newest firmwares", "latest updates · all devices", newest, (c) => relative(now, c.pushedAt))}
     </>
   );
 }

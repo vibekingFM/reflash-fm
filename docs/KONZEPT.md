@@ -108,6 +108,19 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Firmware-Bilder, Platzhalter-Cover und Emulator bleiben dunkel gerahmt, damit die Bildschirme leuchten; das
   Orange der Platzhalter ist jetzt helles Violett. Der alte Hinweis „Ratings open with user accounts“ auf der
   Firmware-Seite heißt jetzt „Does it work on your unit?“. Merge erst nach OK.
+- **[Vorschau]** 2026-12-06 Inhaber: „das Lavendel-Design aber im Schwarz-Modus“, Startseite „erst Synth wählen,
+  dann gleich auf die Übersichtsseite mit den Zeilen“, Zeilen größer (Bild, Knöpfe, mehr Beschreibung),
+  Detailseite: Fakten (Sterne, Release, letzte Änderung, Lizenz) klein, die Link-Knöpfe (Demo, Manual, Editor,
+  What's new) groß. Gebaut auf Branch `lavendel`:
+  Dunkel-Lavendel: Grund `#0f0d16`, Karten `#181522`, Text `#f2effb`, Violett `#7c5cff` mit weißer Schrift,
+  helles Violett `#c9b8ff` für Text-Hervorhebungen; Plus Jakarta Sans, runde Ecken bleiben. Die helle Fassung
+  liegt in der Git-Geschichte des Branches.
+  Startseite: Claim, dann „Start here · Which synth do you have?“ als Kachelraster aller Geräte (Strichzeichnung,
+  Name, Hersteller, Zahl der Firmwares); Klick führt direkt auf die Geräteseite mit der Rangliste und merkt das
+  Gerät („Yours“, eigene Geräte zuerst). Darunter Best und Newest über alle Geräte (höchstens 2 je Gerät).
+  Die Filterung der Startseite nach Gerät entfällt, dafür gibt es die Geräteseite.
+  Rangliste: Bild 240 × 180, Name 26 px, bis 4 Zeilen Beschreibung, Install-Knopf 48 px hoch, Link-Knöpfe 44 px.
+  Detailseite: Fakten als kleine Zeile unter den Knöpfen; Link-Knöpfe 48 px hoch, zwei pro Reihe.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
