@@ -147,6 +147,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   zusätzlich eine Grenze pro Internetanschluss (nur als unumkehrbarer Hash gespeichert). Ranking mit
   gewichtetem Durchschnitt, damit eine einzelne 5-Sterne-Wertung nicht ganz oben landet.
 - Verworfen: Anmeldung über GitHub/Google (vorerst).
+- **[Vorschau]** 2026-12-06 Sterne-Abstimmung gebaut (Inhaber: „Sternesystem zum Abstimmen ohne Anmeldung
+  aber mit Cookie“), Branch `qualitaet`. Auf jeder Firmware-Seite unter der Beschreibung 5 Sterne zum Anklicken,
+  dazu Durchschnitt und Anzahl. Cookie `sc_voter` (zufällige Kennung, 1 Jahr) = eine Wertung pro Firmware und
+  Browser, änderbar. Höchstens 3 Browser pro Internetanschluss und Firmware (Anschluss nur als gesalzener Hash).
+  Datenbank: Neon über Vercel (Variable `DATABASE_URL`), Tabelle legt die Seite selbst an. Ohne Datenbank
+  bleiben die Sterne unsichtbar. Code: `src/lib/ratings.ts`, `src/app/api/rating/route.ts`,
+  `src/components/RatingStars.tsx`. Gewichteter Durchschnitt für die Rangfolge ist vorbereitet (`weighted`),
+  fließt aber erst ein, wenn es genug Wertungen gibt.
 - **[entschieden]** 2026-12-04 Datenbank (für Sterne und Installationen): Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
   Cloudflare).
 
@@ -196,6 +204,23 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   ein Klick für Ausblenden, „Geprüft: gut“ oder „Experiment“; die Entscheidung des Inhabers gilt vor der
   Automatik. (3) Später Signale der Nutzer: Sterne, „Funktioniert nicht“-Meldung, Installationen über den
   Web-Installer. Dazu ein strengerer Filter für neue Funde im Import. Noch nicht freigegeben.
+- **[abgelehnt]** 2026-12-06 Alles vor 2026 ausblenden (Idee des Inhabers, „da konnte KI noch nicht gut coden“):
+  Trifft nur 19 Einträge, fast alle bewährte, von Hand geschriebene Klassiker (Launchpad Pro, Mutable
+  Instruments, Pocket Operator); die schludrigen Firmwares sind fast alle von 2026. Alter allein ist kein Grund.
+- **[Vorschau]** 2026-12-06 Stufe 1 und 2 gebaut (Inhaber: „ja 1 und 2 bauen“, mit dem Bild als wichtigem
+  Kriterium, „sonst wird die Seite unansehnlich“), Branch `qualitaet` (enthält auch Startseite W).
+  `scripts/quality.mjs` läuft im täglichen Import: lädt jedes Bild einmal an (Cache 14 Tage,
+  `data/quality-cache.json`), liest die Größe und bewertet es (gut: echter Bildschirm oder scharfer Screenshot;
+  schwach: Logo, kleiner als 320 × 180 oder Banner; kaputte Bilder werden entfernt). Stufen:
+  Veraltet = archiviert, oder 2 Jahre ohne Änderung bei unter 50 Sternen, oder 1 Jahr ohne Änderung ohne
+  Release bei unter 10 Sternen. Experiment = unter 20 Sternen und (wenig Punkte, kein Release bei unter 10
+  Sternen, oder unter 3 Sterne). Empfohlen = gutes Bild, Release oder Paket, mindestens 5 Sterne, viele
+  Punkte. Sonst Normal. Erster Lauf: 158 Empfohlen, 125 Normal, 206 Experiment, 8 Veraltet (FM-1: 128, 43, 85, 0).
+  Wirkung: Startseite nur Empfohlen und Normal mit gutem Bild (Empfohlen zuerst; Redaktions-Auswahl immer);
+  Rangliste zeigt Experimente und Veraltetes zugeklappt am Ende („Show N experiments and outdated entries“),
+  die Suche findet alles. Admin: neue „Prüfliste“ (je automatische Stufe, ungeprüfte zuerst, wenigste
+  Sterne zuerst, großes Bild, Gründe) mit Knöpfen Empfohlen, Normal, Experiment, Veraltet, Automatik,
+  Ausblenden. Die Wahl steht in `curation.json` unter `tiers` und gilt vor der Automatik.
 
 ### Katalog-Import
 - **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
