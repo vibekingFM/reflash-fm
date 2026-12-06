@@ -172,7 +172,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   F Magazin (riesige Überschriften, keine Kästen, Schibsted Grotesk), G Tiefsee-Glanz (Petrol-Leuchten im
   Hintergrund, halb durchsichtige Karten), H Schaltplan (Punktraster, gestrichelt, alles DM Mono).
   **[entschieden]** 2026-12-06 Inhaber: „Keine, so lassen“. Die Seite bleibt wie live (A).
-- **[Vorschau]** 2026-12-06 Inhaber: „baue auf der übersichtsliste zum bild noch einen like (herz) button der
+- **[entschieden, live]** 2026-12-06 Inhaber: „baue auf der übersichtsliste zum bild noch einen like (herz) button der
   mit cooky gespeichert wird und dann sortierung nach likes / außerdem eine sortierung nach neu hochgeladen wie
   auf thefirmwarehub“. Branch `likes` (von main aus, unabhängig von `umriss`):
   - Herz oben rechts auf dem Bild jeder Zeile, mit Zahl. Ein Klick liked, noch ein Klick nimmt es zurück. Der
@@ -189,6 +189,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
     und Sterne stehen sofort da, die Zahlen kommen dazu; der Browser merkt sich die zuletzt gesehenen Zahlen und
     eigenen Likes/Sterne (localStorage) und zeigt sie beim nächsten Besuch sofort; der Zwischenspeicher bei
     Vercel liefert die Zahlen jetzt immer sofort und frischt sie im Hintergrund auf (bis zu einem Tag alt).
+  - Inhaber: „Ja, live schalten“. Branch `likes` am 2026-12-06 in `main` gemergt (Commit b491e9a), live; die
+    Tabelle `likes` hat sich in der Neon-Datenbank selbst angelegt.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
