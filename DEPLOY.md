@@ -41,14 +41,23 @@ oder Affiliate-Links dazukommen, im Vercel-Dashboard auf **Pro** wechseln (ca. 2
 
 ## 4. Domain synthcoders verbinden
 
-1. In Vercel: Projekt → **Settings → Domains** → `synthcoders` eintragen → Add.
-   Am besten auch `www.synthcoders` hinzufügen und auf `synthcoders` umleiten lassen (Vercel schlägt das vor).
-2. Vercel zeigt die nötigen DNS-Einträge an (meist ein `A`-Eintrag für `synthcoders` und ein
-   `CNAME` für `www`). Diese beim Domain-Anbieter genau so eintragen.
-3. Nach einigen Minuten bis Stunden zeigt Vercel „Valid Configuration“. HTTPS kommt automatisch.
+Die Domain `synthcoders.com` liegt bei **All-Inkl** (2026-12-06 gekauft).
 
-Die Seite geht schon von `https://synthcoders.com` als Adresse aus (Sitemap, Links für Suchmaschinen).
-Solange die Domain noch nicht läuft, ist das kein Problem.
+1. In Vercel: Projekt → **Settings → Domains** → `synthcoders.com` eintragen → Add.
+   Dazu `www.synthcoders.com` hinzufügen und auf `synthcoders.com` umleiten lassen (Vercel schlägt das vor).
+2. Vercel zeigt die nötigen DNS-Einträge an: ein `A`-Eintrag für `synthcoders.com` (ohne Namen, „@“) und
+   ein `CNAME` für `www`. Immer die Werte nehmen, die Vercel dort anzeigt.
+3. Bei All-Inkl im **KAS** (kas.all-inkl.com) → **Tools → DNS-Einstellungen** → bei `synthcoders.com` auf
+   **bearbeiten**:
+   - Den `A`-Eintrag ohne Namen auf die IP von Vercel ändern.
+   - Den Eintrag für `www` löschen und neu als `CNAME` mit dem Wert von Vercel anlegen.
+   - Die `AAAA`-Einträge (lange IPv6-Adressen von All-Inkl) für die Domain und `www` löschen, sonst landen
+     manche Besucher auf dem leeren All-Inkl-Speicher statt bei Vercel.
+   - `MX`- und `TXT`-Einträge (E-Mail) nicht anfassen.
+4. Nach einigen Minuten bis Stunden zeigt Vercel „Valid Configuration“. HTTPS kommt automatisch.
+
+Die Seite nennt Suchmaschinen schon `https://synthcoders.com` als Adresse (Sitemap, Canonical-Links).
+Solange die Domain nicht läuft, kann Google die Seite darum nicht richtig aufnehmen: die Domain bald verbinden.
 
 ## 5. Tägliche Aktualisierung prüfen
 
