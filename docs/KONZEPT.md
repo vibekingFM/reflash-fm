@@ -160,7 +160,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   wären fremde Stimmen unter unserem Namen (täuscht Besucher, Daten gehören der Hub-Seite, fällt sofort auf).
   Ehrliche Wege: (a) den Betreiber fragen, ob wir „4.3 auf The Firmware Hub“ mit Link anzeigen dürfen,
   getrennt von unseren Sternen; (b) bis genug eigene Wertungen da sind, weiter GitHub-Sterne und Qualitätsstufe
-  zeigen. Entscheidung steht aus.
+  zeigen.
+- **[abgelehnt]** 2026-12-06 Eigene Sterne grob nach dem Hub als Nutzer-Wertungen eintragen: wären erfundene
+  Bewertungen.
+- **[Vorschau]** 2026-12-06 Redaktions-Wertung gebaut (Inhaber: „editors rating einfügen“, weil die Nutzer-Sterne
+  funktionieren), Branch `qualitaet`. In `/admin` in der Prüfliste bei jeder Firmware 1 bis 5 Sterne
+  „Redaktion“, gespeichert in `curation.json` unter `ratings`. Auf der Firmware-Seite als eigene Zeile
+  „Editor's rating 4/5 from the synthcoders team“ über den Besucher-Sternen, nie mit ihnen vermischt. Auf der
+  Startseite sortiert „Best“ danach: Redaktions-Auswahl, dann Empfohlen, dann Redaktions-Sterne, dann GitHub-Sterne.
 - **[entschieden]** 2026-12-04 Datenbank (für Sterne und Installationen): Postgres bei Neon (kostenloser Einstieg, läuft mit Vercel und
   Cloudflare).
 

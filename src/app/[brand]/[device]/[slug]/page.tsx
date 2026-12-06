@@ -17,6 +17,7 @@ import {
 } from "@phosphor-icons/react/dist/ssr";
 import { AdminBar } from "@/components/AdminBar";
 import { RatingStars } from "@/components/RatingStars";
+import { editorRatings } from "@/lib/curation";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
@@ -188,6 +189,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               </a>
             )}
             <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.description}</p>
+            {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
             <RatingStars id={f.id} name={f.name} />
           </div>
 
@@ -333,5 +335,22 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         </section>
       )}
     </>
+  );
+}
+
+/** The owner's own verdict, labelled as such so it is never mistaken for visitors' votes. */
+function EditorRating({ stars }: { stars: number }) {
+  return (
+    <p className="mt-5 mb-0 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-fg-2">
+      <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-fg uppercase">Editor&apos;s rating</span>
+      <span className="flex text-accent" role="img" aria-label={`${stars} of 5 stars`}>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <Star key={n} size={18} weight={n <= stars ? "fill" : "regular"} className={n <= stars ? "" : "text-fg-3"} aria-hidden="true" />
+        ))}
+      </span>
+      <span>
+        <span className="font-semibold text-fg">{stars}/5</span> from the synthcoders team
+      </span>
+    </p>
   );
 }

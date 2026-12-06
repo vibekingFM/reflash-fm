@@ -18,7 +18,7 @@ import {
 import Link from "next/link";
 import { startTransition, useEffect, useState } from "react";
 import { load, login, logout, save, type LoadResult } from "@/app/admin/actions";
-import type { Curation, Tier, TierEntry } from "@/lib/curation";
+import type { Curation, EditorRating, Tier, TierEntry } from "@/lib/curation";
 
 export type AdminEntry = {
   id: string;
@@ -65,7 +65,7 @@ type Hidden = Curation["hidden"][number];
 const today = () => new Date().toISOString().slice(0, 10);
 const inDays = (n: number) => new Date(Date.now() + n * 86_400_000).toISOString().slice(0, 10);
 const toDrafts = (c: Curation): Draft[] => c.features.map((f) => ({ id: f.id, kicker: f.kicker, until: f.until, text: f.article.join("\n\n") }));
-const toCuration = (drafts: Draft[], hidden: Hidden[], tiers: TierEntry[]): Curation => ({
+const toCuration = (drafts: Draft[], hidden: Hidden[], tiers: TierEntry[], ratings: EditorRating[]): Curation => ({
   features: drafts.map((d) => ({
     id: d.id,
     kicker: d.kicker.trim(),
@@ -77,6 +77,7 @@ const toCuration = (drafts: Draft[], hidden: Hidden[], tiers: TierEntry[]): Cura
   })),
   hidden,
   tiers,
+  ratings,
 });
 
 const input =
@@ -100,6 +101,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [hidden, setHidden] = useState<Hidden[]>([]);
   const [tiers, setTiers] = useState<TierEntry[]>([]);
+  const [ratings, setRatings] = useState<EditorRating[]>([]);
   const [reviewTier, setReviewTier] = useState<Tier>("experiment");
   const [onlyOpen, setOnlyOpen] = useState(true);
   const [reviewQuery, setReviewQuery] = useState("");
@@ -119,9 +121,10 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
     setDrafts(toDrafts(r.curation));
     setHidden(r.curation.hidden);
     setTiers(r.curation.tiers);
+    setRatings(r.curation.ratings);
     setSha(r.sha);
     // Compare in the editor's own shape, so field order or spacing in the file never counts as a change.
-    setSaved(JSON.stringify(toCuration(toDrafts(r.curation), r.curation.hidden, r.curation.tiers)));
+    setSaved(JSON.stringify(toCuration(toDrafts(r.curation), r.curation.hidden, r.curation.tiers, r.curation.ratings)));
     setLog([]);
   }
 
@@ -129,7 +132,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
     startTransition(async () => apply(await load()));
   }, []);
 
-  const current = toCuration(drafts, hidden, tiers);
+  const current = toCuration(drafts, hidden, tiers, ratings);
   const dirty = status?.state === "ok" && JSON.stringify(current) !== saved;
   const note = (s: string) => setLog((l) => (l.includes(s) ? l : [...l, s]));
   const featured = new Set(drafts.map((d) => d.id));
@@ -167,6 +170,12 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
   const setTier = (e: AdminEntry, tier: Tier | null) => {
     setTiers((t) => [...t.filter((x) => x.id !== e.id), ...(tier ? [{ id: e.id, tier, at: today() }] : [])]);
     note(tier ? `${TIER_LABEL[tier]}: ${e.name}` : `Stufe automatisch: ${e.name}`);
+    setMessage(null);
+  };
+  const myStars = new Map(ratings.map((r) => [r.id, r.stars]));
+  const setStars = (e: AdminEntry, stars: number | null) => {
+    setRatings((r) => [...r.filter((x) => x.id !== e.id), ...(stars ? [{ id: e.id, stars, at: today() }] : [])]);
+    note(stars ? `Redaktions-Wertung ${stars}/5: ${e.name}` : `Redaktions-Wertung entfernt: ${e.name}`);
     setMessage(null);
   };
   const unhide = (id: string) => {
@@ -416,12 +425,13 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
         return (
           <section aria-labelledby="r-h" className="mt-12">
             <h2 id="r-h" className="m-0 border-b border-fg pb-2 font-mono text-[13px] font-semibold tracking-[0.08em] uppercase">
-              Prüfliste · {tiers.length} von dir geprüft
+              Prüfliste · {tiers.length} von dir geprüft · {ratings.length} mit Redaktions-Wertung
             </h2>
             <p className="m-0 mt-2 max-w-[90ch] text-sm text-fg-3">
               Jede Firmware hat automatisch eine Stufe, aus Release, Bild, Sternen, Lizenz und Alter. Empfohlen steht auf der Startseite, Normal in
               den Listen, Experiment und Veraltet zugeklappt am Ende der Listen. Deine Wahl gilt vor der Automatik, auch nach jedem Import.
-              Sortiert nach GitHub-Sternen, die wenigsten zuerst.
+              Sortiert nach GitHub-Sternen, die wenigsten zuerst. Die Redaktions-Sterne stehen auf der Firmware-Seite als „Editor&apos;s rating“,
+              getrennt von den Sternen der Besucher, und schieben die Firmware auf der Startseite nach vorn.
             </p>
             <div className="mt-4 flex flex-wrap items-center gap-2">
               {(["experiment", "normal", "top", "outdated"] as Tier[]).map((t) => (
@@ -475,6 +485,26 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
                           </span>
                         )}
                         <span className="mt-1 line-clamp-1 block text-sm text-fg-2">{e.description}</span>
+                        <span className="mt-1 flex items-center gap-1 text-sm text-fg-3">
+                          Redaktion:
+                          {[1, 2, 3, 4, 5].map((n) => (
+                            <button
+                              key={n}
+                              type="button"
+                              aria-label={`${n} von 5 Sternen`}
+                              aria-pressed={myStars.get(e.id) === n}
+                              onClick={() => setStars(e, n)}
+                              className="inline-flex size-7 cursor-pointer items-center justify-center rounded border-0 bg-transparent p-0 text-accent hover:scale-110"
+                            >
+                              <Star size={18} weight={n <= (myStars.get(e.id) ?? 0) ? "fill" : "regular"} className={n <= (myStars.get(e.id) ?? 0) ? "" : "text-fg-3"} aria-hidden="true" />
+                            </button>
+                          ))}
+                          {myStars.has(e.id) && (
+                            <button type="button" onClick={() => setStars(e, null)} aria-label="Redaktions-Wertung entfernen" className="ml-1 inline-flex size-7 cursor-pointer items-center justify-center rounded border-0 bg-transparent p-0 text-fg-3 hover:text-fg">
+                              <X size={14} aria-hidden="true" />
+                            </button>
+                          )}
+                        </span>
                       </div>
                       <span className="flex flex-wrap items-center gap-1.5">
                         {(["top", "normal", "experiment", "outdated"] as Tier[]).map((x) => (

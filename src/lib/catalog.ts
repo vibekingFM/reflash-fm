@@ -1,5 +1,5 @@
 import data from "@/data/catalog.json";
-import { hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
+import { editorRatings, hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
 
@@ -268,6 +268,8 @@ export type FirmwareCard = Pick<
   /** Quality tier (the owner's choice first) and how good the picture is. */
   tier: Tier;
   picture: Quality["picture"];
+  /** The owner's own 1 to 5 stars, if given. */
+  editor: number | null;
 };
 
 /** Our web player's page for a firmware, when the emulator can run its package. */
@@ -330,5 +332,6 @@ export function toCard(f: Firmware): FirmwareCard {
     player: playerHref(f),
     tier: tierOf(f),
     picture: f.quality?.picture ?? (f.image ? "ok" : "none"),
+    editor: editorRatings.get(f.id) ?? null,
   };
 }

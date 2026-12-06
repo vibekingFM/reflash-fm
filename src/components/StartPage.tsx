@@ -117,7 +117,7 @@ export function StartPage({
   const presentable = scope.filter((c) => c.picture === "good" && (c.tier === "top" || c.tier === "normal"));
   const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
-    [...scope.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || byStars(a, b))],
+    [...scope.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b))],
     ROW,
     perDevice,
     seen,

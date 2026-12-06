@@ -30,12 +30,16 @@ export const TIERS: Tier[] = ["top", "normal", "experiment", "outdated"];
 /** The owner checked an entry on /admin and set its tier; this wins over the automatic one. */
 export type TierEntry = { id: string; tier: Tier; at: string };
 
-export type Curation = { features: CuratedFeature[]; hidden: HiddenEntry[]; tiers: TierEntry[] };
+/** The owner's own 1 to 5 stars, shown as "Editor's rating", apart from visitors' ratings. */
+export type EditorRating = { id: string; stars: number; at: string };
+
+export type Curation = { features: CuratedFeature[]; hidden: HiddenEntry[]; tiers: TierEntry[]; ratings: EditorRating[] };
 
 const raw = data as Partial<Curation>;
-export const curation: Curation = { features: raw.features ?? [], hidden: raw.hidden ?? [], tiers: raw.tiers ?? [] };
+export const curation: Curation = { features: raw.features ?? [], hidden: raw.hidden ?? [], tiers: raw.tiers ?? [], ratings: raw.ratings ?? [] };
 export const hiddenIds = new Set(curation.hidden.map((h) => h.id));
 export const tierOverrides = new Map(curation.tiers.map((t) => [t.id, t.tier]));
+export const editorRatings = new Map(curation.ratings.map((r) => [r.id, r.stars]));
 
 /** Features still running on the given day, in the owner's order. */
 export function activeFeatures(now: number) {

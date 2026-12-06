@@ -90,7 +90,7 @@ export async function readCuration(): Promise<{ curation: Curation; sha: string 
 }
 
 /** Files saved before a field existed get it empty. */
-const complete = (c: Partial<Curation>): Curation => ({ features: c.features ?? [], hidden: c.hidden ?? [], tiers: c.tiers ?? [] });
+const complete = (c: Partial<Curation>): Curation => ({ features: c.features ?? [], hidden: c.hidden ?? [], tiers: c.tiers ?? [], ratings: c.ratings ?? [] });
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -121,7 +121,12 @@ export function cleanCuration(input: unknown): Curation {
     .map((t) => t as Record<string, unknown>)
     .filter((t) => typeof t.id === "string" && TIERS.includes(t.tier as Tier) && once(t.id))
     .map((t) => ({ id: t.id as string, tier: t.tier as Tier, at: typeof t.at === "string" && DATE.test(t.at) ? t.at : "" }));
-  return { features, hidden, tiers };
+  seen.clear();
+  const ratings = (Array.isArray(raw.ratings) ? raw.ratings : [])
+    .map((r) => r as Record<string, unknown>)
+    .filter((r) => typeof r.id === "string" && Number.isInteger(r.stars) && (r.stars as number) >= 1 && (r.stars as number) <= 5 && once(r.id))
+    .map((r) => ({ id: r.id as string, stars: r.stars as number, at: typeof r.at === "string" && DATE.test(r.at) ? r.at : "" }));
+  return { features, hidden, tiers, ratings };
 }
 
 /** Commits the picks to GitHub. Fails when someone saved in between (sha changed). */
