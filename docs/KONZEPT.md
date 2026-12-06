@@ -230,6 +230,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   ein Klick für Ausblenden, „Geprüft: gut“ oder „Experiment“; die Entscheidung des Inhabers gilt vor der
   Automatik. (3) Später Signale der Nutzer: Sterne, „Funktioniert nicht“-Meldung, Installationen über den
   Web-Installer. Dazu ein strengerer Filter für neue Funde im Import. Noch nicht freigegeben.
+- **[Vorschau]** 2026-12-06 Weniger Geräte (Inhaber: „viel zu viele Gears, wirf alle raus, die nur experimentelle
+  oder alte oder nur max 2 Firmwares haben“), Branch `qualitaet` und `lavendel`. Regel in `src/lib/catalog.ts`:
+  Ein Gerät bleibt nur mit mindestens 3 Firmwares (Tools zählen nicht) und mindestens einer davon in Stufe
+  Empfohlen oder Normal. Wird bei jedem Import neu geprüft; ein Gerät kommt von selbst zurück, sobald es genug
+  hat, und eine Firmware auf Normal hochstufen in `/admin` kann ein Gerät zurückholen. Seiten wegfallender
+  Geräte und ihrer Firmwares verschwinden, `/admin` sieht weiter alles. Stand: 31 von 72 Geräten bleiben.
+  Strengere Variante (mindestens 3 Empfohlene oder Normale) ließe nur 19 übrig, dann fielen auch Digitone,
+  Syntakt, Push 3, OP-XY, Volca und Pocket Operators weg; nicht gewählt.
 - **[abgelehnt]** 2026-12-06 Alles vor 2026 ausblenden (Idee des Inhabers, „da konnte KI noch nicht gut coden“):
   Trifft nur 19 Einträge, fast alle bewährte, von Hand geschriebene Klassiker (Launchpad Pro, Mutable
   Instruments, Pocket Operator); die schludrigen Firmwares sind fast alle von 2026. Alter allein ist kein Grund.
