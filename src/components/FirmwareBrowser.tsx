@@ -3,7 +3,7 @@
 import { DownloadSimple, MagnifyingGlass, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
@@ -27,6 +27,13 @@ const STATUS_CLASS: Record<string, string> = {
 
 /** Rows shown before "Show all": the ranking stays readable, the rest is one click away. */
 const PAGE = 40;
+
+/** "?sort=updated" in the link (from the start page) opens the list already sorted. */
+const noSubscribe = () => () => {};
+const sortFromUrl = (): Sort | null => {
+  const s = new URLSearchParams(location.search).get("sort");
+  return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
+};
 
 const time = (iso: string | null) => (iso ? Date.parse(iso) : 0);
 
@@ -88,7 +95,9 @@ export function FirmwareBrowser({
   const [kind, setKind] = useState<"firmware" | "tool" | "all">(
     cards.some((c) => c.kind === initialKind) ? initialKind : "all",
   );
-  const [sort, setSort] = useState<Sort>("stars");
+  const [picked, setSort] = useState<Sort | null>(null);
+  const urlSort = useSyncExternalStore(noSubscribe, sortFromUrl, () => null);
+  const sort: Sort = picked ?? urlSort ?? "stars";
   const [all, setAll] = useState(false);
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));

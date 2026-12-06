@@ -59,6 +59,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
      zu viel, was er nicht braucht. Die Gerätewahl ist deshalb der erste, auffällige Schritt.
   Entwurf dazu: Variante W (lokal in `reflash-fm-screens/vorschlaege/design`). Die Zeitstrahl-Vorschau
   (Branch `zeitstrahl`) ist damit nicht mehr der Favorit.
+- **[Vorschau]** 2026-12-06 Startseite W gebaut auf Branch `beste-neueste` (Merge erst nach OK):
+  Claim, darunter die Gerätewahl. Ohne Gerät ein grün umrandeter Kasten „Start here: Which synth do you
+  have?“ mit den beliebtesten Geräten und „All N devices“; die Wahl landet in „Meine Geräte“ (Browser).
+  Mit Gerät eine schmale Leiste „Your synth“ (entfernen, weiteres hinzufügen). Dann zwei Reihen mit je 6
+  Karten: „Best“ (Redaktions-Auswahl mit Schild „Editor’s pick“ zuerst, dann meiste Sterne) und „Newest“
+  (zuletzt aktualisiert). Ohne Gerät höchstens zwei pro Gerät, und dasselbe Projekt nur einmal. „Mehr“
+  führt zur Rangliste des Geräts, schon sortiert (`?sort=stars` bzw. `?sort=updated`); ohne Gerät
+  führt es zurück zur Gerätewahl. Wegfallen: Feature-Artikel mit „Read more“, „This week“-Liste,
+  Geräte-Spalten und Maker des Monats. Suche und Player-Kasten unten bleiben.
 - **[entschieden]** 2026-12-04 Titelgeschichte kann von Hand gesetzt werden: `src/lib/feature.ts`
   (Firmware-ID, kleine Zeile über dem Titel, kurzer Artikel in Absätzen, Enddatum). Sie steht bei
   „All devices“ und beim eigenen Gerät; nach dem Enddatum wählt die Seite wieder automatisch. Erste
