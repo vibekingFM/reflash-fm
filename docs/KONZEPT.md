@@ -126,7 +126,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   P1 Suchfeld zuerst (Vorschläge mit Zeichnung beim Tippen, darunter 8 beliebte als Chips), P2 Top 6 als Kacheln
   plus Suchfeld und „Alle Geräte“, P3 Verzeichnis nach Hersteller (Textspalten mit Zahl), P4 erst Hersteller,
   dann dessen Geräte, P5 ein seitlich wischbarer Streifen, P6 für Wiederkehrer nur „Your synth: FM-1, Open its
-  256 firmwares“ (kombinierbar). Entscheidung steht aus.
+  256 firmwares“ (kombinierbar).
+- **[Vorschau]** 2026-12-06 P4 gebaut (Inhaber: „P4 bitte bauen“), Branch `lavendel`: Unter „Which synth do you
+  have?“ eine Reihe Hersteller-Knöpfe (mit Zahl der Geräte, meiste Firmwares zuerst). Ein Klick öffnet darunter
+  die Geräte dieses Herstellers als Kacheln (Zeichnung, Name, Zahl der Firmwares); Klick auf ein Gerät führt zur
+  Geräteseite und merkt es. Ohne Wahl nur die Knöpfe und ein Hinweis; wer schon ein Gerät hat, findet dessen
+  Hersteller offen und das Gerät als „Yours“ markiert.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
