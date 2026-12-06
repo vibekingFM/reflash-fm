@@ -109,17 +109,41 @@ export const source = catalog.source;
 export const sources = catalog.sources?.length ? catalog.sources : [catalog.source];
 /** Every entry, including the ones the owner hid on /admin. */
 export const allFirmwares = catalog.firmwares;
-/** What the site shows: the catalog without hidden entries. */
-export const firmwares = allFirmwares.filter((f) => !hiddenIds.has(f.id));
+const deviceKey = (f: Pick<Firmware, "brand" | "device">) => `${f.brand}/${f.device}`;
+const notHidden = allFirmwares.filter((f) => !hiddenIds.has(f.id));
+
+/**
+ * A device stays on the site only with at least MIN_FIRMWARES firmwares (tools don't count), at least one of
+ * them neither an experiment nor outdated (owner, 2026-12-06: "too many gears"). Checked again with every
+ * import, so a device comes back by itself once it has enough; the owner can also lift a firmware to Normal
+ * on /admin. Pages of dropped devices and their firmwares are gone, the admin still sees every entry.
+ */
+const MIN_FIRMWARES = 3;
+const keptDevices = (() => {
+  const byDevice = new Map<string, Firmware[]>();
+  for (const f of notHidden) if (f.kind === "firmware") byDevice.set(deviceKey(f), [...(byDevice.get(deviceKey(f)) ?? []), f]);
+  const ok = new Set<string>();
+  for (const [key, list] of byDevice) {
+    if (list.length >= MIN_FIRMWARES && list.some((f) => tierOf(f) === "top" || tierOf(f) === "normal")) ok.add(key);
+  }
+  return ok;
+})();
+
+/** What the site shows: the catalog without hidden entries and without dropped devices. */
+export const firmwares = notHidden.filter((f) => keptDevices.has(deviceKey(f)));
 const hidden = allFirmwares.filter((f) => hiddenIds.has(f.id));
-export const brands: Brand[] = catalog.brands.map((b) => ({
-  ...b,
-  devices: b.devices.map((d) => {
-    const gone = hidden.filter((f) => f.brand === b.slug && f.device === d.slug);
-    if (!gone.length) return d;
-    return { ...d, count: d.count - gone.length, firmwareCount: d.firmwareCount - gone.filter((f) => f.kind === "firmware").length };
-  }),
-}));
+export const brands: Brand[] = catalog.brands
+  .map((b) => ({
+    ...b,
+    devices: b.devices
+      .filter((d) => keptDevices.has(`${b.slug}/${d.slug}`))
+      .map((d) => {
+        const gone = hidden.filter((f) => f.brand === b.slug && f.device === d.slug);
+        if (!gone.length) return d;
+        return { ...d, count: d.count - gone.length, firmwareCount: d.firmwareCount - gone.filter((f) => f.kind === "firmware").length };
+      }),
+  }))
+  .filter((b) => b.devices.length > 0);
 
 /** Devices with the browser installer: the model name the device and its packages report. */
 export const INSTALL_DEVICES: Record<string, { model: string; label: string }> = {
