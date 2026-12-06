@@ -89,6 +89,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `#1a1a18`, eine Akzentfarbe Neon-Grün `#c8f03c` (Text darauf fast schwarz). Grund: Die bunten
   Firmware-Bildschirme leuchten darauf am stärksten. Verworfen: Kobalt/Gelb, Riso/Pink,
   FM-1-Grau/Orange und das bisherige Rot auf Weiß.
+- **[Vorschlag]** 2026-12-06 Inhaber will „noch andere Farbkonzepte und Styles ausprobieren“. Sechs neue
+  Konzepte auf der echten Seite (Startseite mit FM-1, SLOOP-Seite), nur Farben, Schrift und Ecken getauscht,
+  lokal in `reflash-fm-screens/vorschlaege/farben-2` (`0-uebersicht.html`): B Bernstein-Terminal
+  (warmes Schwarz, Bernstein `#ffb000`, alles JetBrains Mono, eckig), C Tiefsee (Nachtblau, Cyan `#5ce1e6`,
+  Space Grotesk, rund), D Labor hell (Weißgrau, Smaragd `#0a8f5a`, IBM Plex), E Schwarzweiß-Rohbau (keine
+  Akzentfarbe, Archivo breit in Großbuchstaben), F Aubergine (Violett, Flieder `#c3a6ff`, Bricolage Grotesque,
+  sehr rund), G Tag (Nacht in hell, Neon-Grün als Marker). Entscheidung steht aus; A Nacht gilt weiter.
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
