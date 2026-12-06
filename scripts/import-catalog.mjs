@@ -306,6 +306,12 @@ async function main() {
           }
     console.log(`Hidden: ${hidden.length} firmwares without an installable package`);
   }
+  // The day each entry first appeared here, kept from the last catalog; new ones get today ("Newly added").
+  const before = existsSync(OUT) ? JSON.parse(await readFile(OUT, "utf8")) : { firmwares: [] };
+  const addedBefore = new Map(before.firmwares.map((f) => [f.id, f.added]));
+  const today = new Date().toISOString().slice(0, 10);
+  for (const f of catalog.firmwares) f.added = addedBefore.get(f.id) ?? today;
+
   await mkdir(path.dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(catalog, null, 1));
   const devCount = catalog.brands.reduce((n, b) => n + b.devices.length, 0);

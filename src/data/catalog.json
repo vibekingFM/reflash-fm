@@ -727,7 +727,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-installer",
@@ -765,7 +766,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-catalog",
@@ -802,7 +804,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/move-anything",
@@ -843,7 +846,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/movy",
@@ -884,7 +888,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/davebox",
@@ -928,7 +933,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/taktile",
@@ -971,7 +977,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-rnbo",
@@ -1008,7 +1015,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-organelle",
@@ -1044,7 +1052,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-jv880",
@@ -1087,7 +1096,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-monomodule",
@@ -1123,7 +1133,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-303",
@@ -1160,7 +1171,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/9w9",
@@ -1200,7 +1212,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/m8-lpp-emulator",
@@ -1240,7 +1253,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-eloquence",
@@ -1276,7 +1290,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/extending-move",
@@ -1317,7 +1332,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/moveforge",
@@ -1355,7 +1371,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/move-set-manager",
@@ -1396,7 +1413,8 @@
      "archived by its maker",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/schwung-spi",
@@ -1432,7 +1450,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/ableton-move-lab",
@@ -1469,7 +1488,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/ableton-move-hacks",
@@ -1510,7 +1530,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-2-and-push-3-controller/push-tethered-app",
@@ -1553,7 +1574,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-bcaseq",
@@ -1592,7 +1614,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-gridseq",
@@ -1632,7 +1655,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-2-and-push-3-controller/pta-module-knobs",
@@ -1672,7 +1696,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack",
@@ -1714,7 +1739,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack-installer",
@@ -1753,7 +1779,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/puxenia",
@@ -1790,7 +1817,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack-braids",
@@ -1830,7 +1858,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack-audio-loopback",
@@ -1868,7 +1897,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack-keyboard-visualizer",
@@ -1907,7 +1937,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-hack-automation",
@@ -1950,7 +1981,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-mixxx-mode",
@@ -1989,7 +2021,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-random-preset",
@@ -2028,7 +2061,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/tiny-push-utility",
@@ -2066,7 +2100,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push3-standalone-app-example",
@@ -2103,7 +2138,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/push-3-standalone/push-dev-tools",
@@ -2144,7 +2180,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-livexplore",
@@ -2186,7 +2223,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-livexplore-bootstrap",
@@ -2223,7 +2261,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpclivexplore-libs",
@@ -2262,7 +2301,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-force-ssh-firmwares",
@@ -2299,7 +2339,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mockbamod",
@@ -2335,7 +2376,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/granola-openmpc",
@@ -2371,7 +2413,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/akai-standalone-remap",
@@ -2408,7 +2451,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-vst-plugins",
@@ -2451,7 +2495,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/plugin-manager",
@@ -2489,7 +2534,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-vst-machinedrum",
@@ -2529,7 +2575,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-vst-monomodule",
@@ -2567,7 +2614,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-vst-jv880",
@@ -2607,7 +2655,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/lxrxxl",
@@ -2650,7 +2699,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/tributary",
@@ -2694,7 +2744,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/force-link-audio",
@@ -2731,7 +2782,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpcprojectmanager",
@@ -2768,7 +2820,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/forcemodding",
@@ -2806,7 +2859,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-live-one-x-key-and-force/mpc-one-control-mode-midi-protocol",
@@ -2844,7 +2898,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/melodee-for-the-mpc-sample",
@@ -2885,7 +2940,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/mpc-plaits",
@@ -2923,7 +2979,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/minimod",
@@ -2964,7 +3021,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc500/open500",
@@ -3004,7 +3062,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc1000-and-mpc2500/mpc-maid",
@@ -3048,7 +3107,8 @@
      "weak picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc1000-and-mpc2500/mpc1k-seq",
@@ -3088,7 +3148,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/mpc2000-2000xl-mod-pack",
@@ -3124,7 +3185,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/akaifat",
@@ -3160,7 +3222,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/pympc2000xl",
@@ -3201,7 +3264,8 @@
      "weak picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/mpc-2000-floppy-extractor",
@@ -3238,7 +3302,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/vmpc-juce",
@@ -3276,7 +3341,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc2000-and-mpc2000xl/mpc2000xl-emulator",
@@ -3314,7 +3380,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc3000/mpc3k-vst",
@@ -3351,7 +3418,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/beatstep-and-beatstep-pro/beatstep-pro-custom-firmware",
@@ -3387,7 +3455,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/beatstep-and-beatstep-pro/beatstep-cli",
@@ -3427,7 +3496,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/beatstep-and-beatstep-pro/beatstep-pro-handler",
@@ -3462,7 +3532,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/beatstep-and-beatstep-pro/beatstep-analysis",
@@ -3503,7 +3574,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/keystep-and-keystep-pro/keystep37-research",
@@ -3538,7 +3610,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/keystep-and-keystep-pro/keystepproplus",
@@ -3574,7 +3647,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/keystep-and-keystep-pro/keystep37-mod-1-public",
@@ -3613,7 +3687,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microbrute-and-minibrute/microdude",
@@ -3651,7 +3726,8 @@
      "archived by its maker",
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microbrute-and-minibrute/midi2mbseq",
@@ -3687,7 +3763,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/freakswap",
@@ -3722,7 +3799,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/superfreaker",
@@ -3748,7 +3826,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/freakpatch",
@@ -3783,7 +3862,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/freakout",
@@ -3818,7 +3898,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/managefreak",
@@ -3858,7 +3939,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/minifreak-sample-conv",
@@ -3895,7 +3977,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "arturia/microfreak-and-minifreak/microfreak-reverse",
@@ -3937,7 +4020,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "behringer/various-behringer-devices/neutron-alternate-firmware",
@@ -3978,7 +4062,8 @@
     "score": 11,
     "picture": "ok",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "behringer/various-behringer-devices/rd-6-scatter",
@@ -4014,7 +4099,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "behringer/various-behringer-devices/configuratormodeld",
@@ -4053,7 +4139,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "casio/various-casio-devices/moskito",
@@ -4091,7 +4178,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "critter-and-guitari/various-critter-and-guitari-devices/stereopsis",
@@ -4127,7 +4215,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/m8c",
@@ -4165,7 +4254,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/rm8",
@@ -4203,7 +4293,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/m8c-rpi4",
@@ -4245,7 +4336,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/trackerkb",
@@ -4283,7 +4375,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/m8-js",
@@ -4319,7 +4412,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "dirtywave/various-dirtywave-devices/m8emu",
@@ -4359,7 +4453,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/elekloader",
@@ -4397,7 +4492,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/elekloader-mod-shop",
@@ -4423,7 +4519,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/modwerk",
@@ -4464,7 +4561,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/elektron-firmware-tool",
@@ -4499,7 +4597,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/elektroid",
@@ -4537,7 +4636,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/overwitch",
@@ -4578,7 +4678,8 @@
      "weak picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/various-elektron-devices/ghidra-dsp56300",
@@ -4615,7 +4716,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm1-mods",
@@ -4656,7 +4758,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/chopshop",
@@ -4696,7 +4799,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/sidecar",
@@ -4736,7 +4840,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm-mods-src",
@@ -4771,7 +4876,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm-builder",
@@ -4807,7 +4913,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/libanalogrytm",
@@ -4843,7 +4950,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm-fw-re",
@@ -4879,7 +4987,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/analog-rytm-mkii-research",
@@ -4916,7 +5025,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digi1-mods",
@@ -4954,7 +5064,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digisophie",
@@ -4994,7 +5105,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digistring",
@@ -5032,7 +5144,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/dt-fm",
@@ -5072,7 +5185,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digigrain",
@@ -5109,7 +5223,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digislicer",
@@ -5147,7 +5262,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digineighbor",
@@ -5184,7 +5300,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digifilter",
@@ -5222,7 +5339,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digirta",
@@ -5259,7 +5377,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digihealth",
@@ -5296,7 +5415,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digicandy",
@@ -5334,7 +5454,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digisplash",
@@ -5374,7 +5495,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/screendump",
@@ -5410,7 +5532,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digiemu",
@@ -5447,7 +5570,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digitakt-ii-all-in-one",
@@ -5485,7 +5609,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/dt2-machine-lab",
@@ -5524,7 +5649,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digitakt2-perform",
@@ -5561,7 +5687,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digisplash-ii",
@@ -5601,7 +5728,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digi-roll",
@@ -5637,7 +5765,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digikit",
@@ -5677,7 +5806,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt-ii/digitakt-ii-firmware-research",
@@ -5713,7 +5843,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digitables",
@@ -5751,7 +5882,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/tone-plusfx",
@@ -5788,7 +5920,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digicosm",
@@ -5826,7 +5959,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digichroma",
@@ -5863,7 +5997,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone-ii/overtone",
@@ -5901,7 +6036,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone-ii/dn2-firmware-explore",
@@ -5940,7 +6076,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone-ii/dn2-cfw",
@@ -5978,7 +6115,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/ems-machinedrum-firmware",
@@ -6014,7 +6152,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/mcl",
@@ -6055,7 +6194,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/kitbasher",
@@ -6093,7 +6233,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/mds",
@@ -6129,7 +6270,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/murdenihcam-usr-machines",
@@ -6167,7 +6309,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/gearmulator-md-mm",
@@ -6207,7 +6350,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/machinedrum-kit",
@@ -6245,7 +6389,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/modded-cycles",
@@ -6285,7 +6430,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/supermodel-edition",
@@ -6326,7 +6472,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/model-tg",
@@ -6364,7 +6511,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/model-tweaks",
@@ -6399,7 +6547,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/ms-multi-output",
@@ -6434,7 +6583,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/model-cycles/plaits-on-models",
@@ -6474,7 +6624,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/monomachine/ems-monomachine-firmware",
@@ -6512,7 +6663,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/monomachine/monomodule",
@@ -6549,7 +6701,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octabam",
@@ -6590,7 +6743,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octa-panel",
@@ -6626,7 +6780,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octatrick",
@@ -6666,7 +6821,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/ems-octakit",
@@ -6703,7 +6859,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octatrack-kyoti-fw",
@@ -6742,7 +6899,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/midisc",
@@ -6779,7 +6937,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/midisc-patcher",
@@ -6817,7 +6976,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octaplay",
@@ -6852,7 +7012,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/passos",
@@ -6890,7 +7051,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octatrack-manager",
@@ -6933,7 +7095,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octachainer",
@@ -6972,7 +7135,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octemu",
@@ -7011,7 +7175,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octamax",
@@ -7049,7 +7214,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/synthack-os",
@@ -7088,7 +7254,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/syntakt-max",
@@ -7129,7 +7296,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/synfact",
@@ -7155,7 +7323,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/syntakt-firmware-workbench",
@@ -7191,7 +7360,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/sympakt",
@@ -7229,7 +7399,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/lxr-desktop-app",
@@ -7265,7 +7436,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/openelixir-02",
@@ -7302,7 +7474,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "intellijel/various-intellijel-devices/seal-eggs",
@@ -7339,7 +7512,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/logue-sdk",
@@ -7377,7 +7551,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/eurorack-prologue",
@@ -7418,7 +7593,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/logue-osc",
@@ -7456,7 +7632,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/logue-hub",
@@ -7495,7 +7672,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/key4",
@@ -7531,7 +7709,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/logue-sdk-devices/nts3-rs",
@@ -7569,7 +7748,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/prophecy/profligacy",
@@ -7610,7 +7790,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/sq-64/korg-sq-64-emulator",
@@ -7649,7 +7830,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/hj-firmware",
@@ -7685,7 +7867,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/pajen-volca-fm-firmware",
@@ -7711,7 +7894,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/pajen-volca-sample-firmware",
@@ -7737,7 +7921,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/beatroots",
@@ -7773,7 +7958,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/volcasample",
@@ -7808,7 +7994,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/volcafmpatchdecoder",
@@ -7848,7 +8035,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/volca-keys-editor",
@@ -7884,7 +8072,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/various-m-vave-devices/m-flasher",
@@ -7927,7 +8116,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-firmware-catalog",
@@ -7953,7 +8143,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-manager",
@@ -7979,7 +8170,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-workbench",
@@ -8005,7 +8197,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca",
@@ -8061,7 +8254,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop",
@@ -8121,7 +8315,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/big-beat-studio-bb1",
@@ -8179,7 +8374,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/x0x",
@@ -8239,7 +8435,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fomni",
@@ -8299,7 +8496,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/amb-1",
@@ -8361,7 +8559,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/orbit",
@@ -8419,7 +8618,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jangada",
@@ -8479,7 +8679,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fart-machine-one",
@@ -8535,7 +8736,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/maku",
@@ -8591,7 +8793,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/rainbow-mode",
@@ -8651,7 +8854,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ghoulbox",
@@ -8708,7 +8912,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/choralroot",
@@ -8768,7 +8973,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/choppah",
@@ -8826,7 +9032,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/polly",
@@ -8887,7 +9094,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/winampfm",
@@ -8944,7 +9152,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mutable-dreams",
@@ -9004,7 +9213,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/elixir",
@@ -9066,7 +9276,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/melodee",
@@ -9127,7 +9338,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/saadet",
@@ -9178,7 +9390,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/h1",
@@ -9237,7 +9450,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-base",
@@ -9283,7 +9497,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/remotefm1",
@@ -9330,7 +9545,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/big-beat-studio-telegram-101",
@@ -9385,7 +9601,8 @@
      "0 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-firmware-patcher",
@@ -9422,7 +9639,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-custom-fw",
@@ -9465,7 +9683,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-browser-simulator",
@@ -9506,7 +9725,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1vst",
@@ -9553,7 +9773,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/onyx",
@@ -9592,7 +9813,8 @@
      "weak picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/pendel",
@@ -9630,7 +9852,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/smk-37-firmwares",
@@ -9656,7 +9879,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/makkuro37",
@@ -9719,7 +9943,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/snoop37",
@@ -9778,7 +10003,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/x0x-for-the-smk-37",
@@ -9840,7 +10066,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/fomni-for-the-smk-37",
@@ -9900,7 +10127,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/maku37",
@@ -9954,7 +10182,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/rainbow37",
@@ -10013,7 +10242,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/ghoulbox-for-the-smk-37",
@@ -10077,7 +10307,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/choralroot-for-the-smk-37",
@@ -10139,7 +10370,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/orbit-for-the-smk-37",
@@ -10199,7 +10431,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/amb-1-for-the-smk-37",
@@ -10261,7 +10494,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/polly-for-the-smk-37",
@@ -10324,7 +10558,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/winampfm-for-the-smk-37",
@@ -10383,7 +10618,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/big-beat-studio-bb-37-telegram-101",
@@ -10441,7 +10677,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/fm1-to-smk37",
@@ -10480,7 +10717,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "making-sound-machines/various-making-sound-machines-devices/stolperbeats-ultra",
@@ -10517,7 +10755,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "making-sound-machines/various-making-sound-machines-devices/stolperbeats-visualiser",
@@ -10554,7 +10793,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "modal-electronics/various-modal-electronics-devices/all8",
@@ -10591,7 +10831,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "moog/various-moog-devices/subharmonicon-extended-firmware",
@@ -10630,7 +10871,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/pichenettes-eurorack",
@@ -10666,7 +10908,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/parasites",
@@ -10704,7 +10947,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/mutated-mutables",
@@ -10746,7 +10990,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/lylepmills-alt-firmwares",
@@ -10782,7 +11027,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "mutable-instruments/various-mutable-instruments-devices/qiemem-eurorack",
@@ -10825,7 +11071,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/circuit-extended",
@@ -10862,7 +11109,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit-tracks/circuits-hacks-rc",
@@ -10899,7 +11147,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit-tracks/ctpatch",
@@ -10936,7 +11185,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit-tracks/circuittracksreverseengineering",
@@ -10972,7 +11222,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/launchpad/launchpad-pro",
@@ -11010,7 +11261,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/launchpad/lpp-performance-cfw",
@@ -11045,7 +11297,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/launchpad/issho-launchpad-firmware",
@@ -11081,7 +11334,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/launchpad/lp-firmware-utility",
@@ -11117,7 +11371,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/various-polyend-devices/tracker-ce",
@@ -11161,7 +11416,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/various-polyend-devices/tracker-ce-mods",
@@ -11200,7 +11456,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/various-polyend-devices/tracker-lib",
@@ -11241,7 +11498,8 @@
     "score": 12,
     "picture": "ok",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/various-polyend-devices/pti-tools",
@@ -11278,7 +11536,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/play/play-files",
@@ -11316,7 +11575,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/opentracker",
@@ -11354,7 +11614,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/track3r-os",
@@ -11396,7 +11657,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/retrack",
@@ -11436,7 +11698,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/tracker-ff",
@@ -11474,7 +11737,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/o3-303",
@@ -11514,7 +11778,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/doom-for-the-polyend-tracker",
@@ -11554,7 +11819,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/opentracker-synths",
@@ -11591,7 +11857,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/opentracker-fx",
@@ -11628,7 +11895,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/retracker",
@@ -11670,7 +11938,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker-plus/pnem-ce",
@@ -11709,7 +11978,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker-plus/modular-trackular",
@@ -11744,7 +12014,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker-plus/tracker-plus-conditional-trigs",
@@ -11770,7 +12041,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/various-roland-devices/roland-structured-storage",
@@ -11806,7 +12078,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/various-roland-devices/openmk",
@@ -11842,7 +12115,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/aira-compact/j6reader",
@@ -11881,7 +12155,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/aira-compact/s1utility",
@@ -11924,7 +12199,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/aira-compact/aira-pattern-editor",
@@ -11965,7 +12241,8 @@
      "weak picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/aira-modular/system-oscillator",
@@ -12004,7 +12281,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/aira-modular/aira-switcher",
@@ -12043,7 +12321,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/boutique/boutique-control",
@@ -12081,7 +12360,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/mc-101-and-mc-707/mc-programmer",
@@ -12116,7 +12396,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/mc-101-and-mc-707/mctools-sidechain",
@@ -12158,7 +12439,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/mc-101-and-mc-707/mc101-firmware-re",
@@ -12194,7 +12476,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404-sp-404sx-and-sp-404a/super-pads",
@@ -12237,7 +12520,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404-sp-404sx-and-sp-404a/spedit404",
@@ -12276,7 +12560,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404-sp-404sx-and-sp-404a/ptn2midi",
@@ -12313,7 +12598,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/doom-os",
@@ -12356,7 +12642,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/doom-os-etc",
@@ -12394,7 +12681,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/doom-os-midi-conductor",
@@ -12433,7 +12721,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/tallfree",
@@ -12470,7 +12759,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/open404",
@@ -12512,7 +12802,8 @@
      "weak picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/sp404mk2-tools",
@@ -12550,7 +12841,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/sparkymk2",
@@ -12590,7 +12882,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/sp-404mkii/dm-404",
@@ -12632,7 +12925,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/tr-8s/tr-8s-sysex",
@@ -12670,7 +12964,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/tr-8s/tr8s-studio",
@@ -12712,7 +13007,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "rossum-electro-music/sp-1200/mod-pr4x1s",
@@ -12738,7 +13034,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "sequential/various-sequential-devices/px-re",
@@ -12782,7 +13079,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "synthstrom/various-synthstrom-devices/delugefirmware",
@@ -12826,7 +13124,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "synthstrom/various-synthstrom-devices/deluge-community",
@@ -12853,7 +13152,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "synthstrom/various-synthstrom-devices/bribeluge",
@@ -12894,7 +13194,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "synthstrom/various-synthstrom-devices/downrush",
@@ -12936,7 +13237,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "synthstrom/various-synthstrom-devices/delugemu",
@@ -12976,7 +13278,8 @@
     "reasons": [
      "archived by its maker"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/various-teenage-engineering-devices/digichain",
@@ -13014,7 +13317,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ep-unity",
@@ -13055,7 +13359,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ep-133-sysex-thingy",
@@ -13092,7 +13397,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ep133-export-to-daw",
@@ -13129,7 +13435,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ko2-io",
@@ -13168,7 +13475,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/ep-133-k-o-ii/ep-series-sysex",
@@ -13203,7 +13511,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1r",
@@ -13240,7 +13549,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/opus",
@@ -13275,7 +13585,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/hundekraft",
@@ -13316,7 +13627,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/open-field",
@@ -13358,7 +13670,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1repacker",
@@ -13398,7 +13711,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1repackergui",
@@ -13439,7 +13753,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1-glitter",
@@ -13478,7 +13793,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1-mod-registry",
@@ -13513,7 +13829,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/teoperator",
@@ -13550,7 +13867,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1-fun",
@@ -13576,7 +13894,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1emu",
@@ -13613,7 +13932,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-1-and-op-1-field/op1hacks-docs",
@@ -13650,7 +13970,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/open-xy",
@@ -13687,7 +14008,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/op-xy-mnmd",
@@ -13727,7 +14049,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/op-xy-vibing",
@@ -13762,7 +14085,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/opxy-multisampler-preset-builder",
@@ -13803,7 +14127,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/xy-format",
@@ -13838,7 +14163,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/op-free",
@@ -13873,7 +14199,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/libopz",
@@ -13912,7 +14239,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/underbridge",
@@ -13950,7 +14278,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/op-manager",
@@ -13988,7 +14317,8 @@
      "no release",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/op-z-sysex",
@@ -14023,7 +14353,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-z/opz-firmware-notes",
@@ -14058,7 +14389,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/pocket-operators/libpo32",
@@ -14095,7 +14427,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/pocket-operators/po-33",
@@ -14136,7 +14469,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/pocket-operators/po-backup-decode",
@@ -14171,7 +14505,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/marisko",
@@ -14214,7 +14549,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/sp-1-tape-looper",
@@ -14255,7 +14591,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/wakes",
@@ -14299,7 +14636,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/sp-1-remote",
@@ -14337,7 +14675,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/rome",
@@ -14377,7 +14716,8 @@
     "reasons": [
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "torso/various-torso-devices/t1-backup-file-format",
@@ -14412,7 +14752,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "yamaha/various-yamaha-devices/tenori-on-firmware",
@@ -14438,7 +14779,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "yamaha/various-yamaha-devices/reface-dx-firmware",
@@ -14476,7 +14818,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "yamaha/various-yamaha-devices/knobkraft-orm",
@@ -14516,7 +14859,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "yamaha/various-yamaha-devices/rdx-reface-dx-emu",
@@ -14553,7 +14897,8 @@
      "no license",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/livetrak-l6/zoom-l6-firmware",
@@ -14591,7 +14936,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/livetrak-l6/zoom-l6-hacks",
@@ -14632,7 +14978,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/multistomp/stomphacks",
@@ -14667,7 +15014,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/multistomp/zoommultistompzdl",
@@ -14709,7 +15057,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/multistomp/midistomp",
@@ -14754,7 +15103,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "zoom/multistomp/zoom-ms-zdl-effects-pack",
@@ -14796,7 +15146,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/blackbox-mod",
@@ -14836,7 +15187,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/pocketrave-blackbox-mod",
@@ -14871,7 +15223,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/bluelex",
@@ -14907,7 +15260,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/bitbox-micro-fw-patch",
@@ -14946,7 +15300,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/bitbox-mkii-browser-patcher",
@@ -14991,7 +15346,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "1010music/various-1010music-devices/bitboxctl",
@@ -15030,7 +15386,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloopdx",
@@ -15092,7 +15449,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/hortator",
@@ -15143,7 +15501,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fimba-1",
@@ -15189,7 +15548,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/zp12",
@@ -15246,7 +15606,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ctl-1",
@@ -15297,7 +15658,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fumi-1",
@@ -15356,7 +15718,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-chord",
@@ -15412,7 +15775,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/waveloop-fm-1",
@@ -15464,7 +15828,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/purplemonkey-fm-1",
@@ -15513,7 +15878,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-quest",
@@ -15571,7 +15937,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-alg",
@@ -15619,7 +15986,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/lunar-modulator",
@@ -15668,7 +16036,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/optimist",
@@ -15726,7 +16095,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/notesorcery",
@@ -15784,7 +16154,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-move",
@@ -15839,7 +16210,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tribe",
@@ -15896,7 +16268,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-salt",
@@ -15944,7 +16317,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/monk-1",
@@ -16004,7 +16378,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mc-1",
@@ -16064,7 +16439,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-8-patterns",
@@ -16120,7 +16496,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bubba-machine",
@@ -16180,7 +16557,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/skiff",
@@ -16241,7 +16619,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tonitor",
@@ -16289,7 +16668,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/duell",
@@ -16342,7 +16722,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-106",
@@ -16398,7 +16779,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/beetle",
@@ -16457,7 +16839,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/etch",
@@ -16513,7 +16896,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/cs-1",
@@ -16572,7 +16956,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/araminta",
@@ -16624,7 +17009,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/unholyunion",
@@ -16672,7 +17058,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/therefmb1rth",
@@ -16717,7 +17104,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ind-1",
@@ -16780,7 +17168,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/lcd-4",
@@ -16840,7 +17229,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sidou",
@@ -16899,7 +17289,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/niagara-drift",
@@ -16959,7 +17350,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/duodrone",
@@ -17013,7 +17405,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/coralflower",
@@ -17072,7 +17465,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/gammawave-gw-1",
@@ -17133,7 +17527,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/obervave",
@@ -17184,7 +17579,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tessera",
@@ -17245,7 +17641,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mycelium",
@@ -17290,7 +17687,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fomajam",
@@ -17338,7 +17736,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/min-1",
@@ -17389,7 +17788,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/evander-s-music-box",
@@ -17449,7 +17849,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/crepuscular-homunculus",
@@ -17505,7 +17906,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/pigeon",
@@ -17555,7 +17957,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/zen-1",
@@ -17614,7 +18017,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/s1vave",
@@ -17665,7 +18069,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fmel-1",
@@ -17721,7 +18126,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/field",
@@ -17777,7 +18183,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/hera",
@@ -17841,7 +18248,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/caravel",
@@ -17902,7 +18310,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/modular-one",
@@ -17958,7 +18367,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/loom-8",
@@ -18018,7 +18428,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-keyboard-academy",
@@ -18063,7 +18474,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/loom-fm-1",
@@ -18123,7 +18535,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-betis-mode",
@@ -18164,7 +18577,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-cofrade",
@@ -18210,7 +18624,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/haunted-fm-1",
@@ -18258,7 +18673,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ravel",
@@ -18318,7 +18734,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/selva1",
@@ -18375,7 +18792,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/perf-1",
@@ -18437,7 +18855,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/flyfish",
@@ -18500,7 +18919,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/makohai",
@@ -18561,7 +18981,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tuna",
@@ -18616,7 +19037,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bop-1",
@@ -18676,7 +19098,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/rom-1",
@@ -18739,7 +19162,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-amy",
@@ -18802,7 +19226,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/golana-dz-edition",
@@ -18861,7 +19286,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mini-tone",
@@ -18909,7 +19335,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mini-vision",
@@ -18960,7 +19387,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fn-acid",
@@ -19013,7 +19441,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/break-174",
@@ -19058,7 +19487,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/drift-fabian-freitag",
@@ -19118,7 +19548,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fantasma",
@@ -19178,7 +19609,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/golana",
@@ -19238,7 +19670,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mnm-1-galfaroth",
@@ -19292,7 +19725,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/speak37",
@@ -19350,7 +19784,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/erik37",
@@ -19409,7 +19844,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/matryoshka",
@@ -19465,7 +19901,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/gr-mm",
@@ -19525,7 +19962,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/kawa",
@@ -19586,7 +20024,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/no-man-sky-fm",
@@ -19646,7 +20085,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/modelar",
@@ -19705,7 +20145,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/brutal-fm",
@@ -19756,7 +20197,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bongo-cat-s-tiny-studio",
@@ -19807,7 +20249,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/demake-synth",
@@ -19863,7 +20306,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mono2k",
@@ -19922,7 +20366,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/clipper",
@@ -19979,7 +20424,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/j6",
@@ -20040,7 +20486,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-studio-tess",
@@ -20096,7 +20543,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-gm",
@@ -20144,7 +20592,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/berlinan",
@@ -20206,7 +20655,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-dock",
@@ -20267,7 +20717,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-sid",
@@ -20321,7 +20772,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/scintilla",
@@ -20373,7 +20825,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-lab",
@@ -20429,7 +20882,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/delrio",
@@ -20488,7 +20942,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/finton",
@@ -20537,7 +20992,8 @@
      "weak picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/genamb",
@@ -20600,7 +21056,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/acultur8-x0x",
@@ -20660,7 +21117,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/amb-1-evolved",
@@ -20715,7 +21173,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bunker-evolved",
@@ -20780,7 +21239,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/cut-a-dor",
@@ -20839,7 +21299,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/gnomad",
@@ -20889,7 +21350,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/frodhes",
@@ -20949,7 +21411,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bytemania",
@@ -21008,7 +21471,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/oplbox",
@@ -21067,7 +21531,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tastywaves",
@@ -21123,7 +21588,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/monohull",
@@ -21177,7 +21643,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/launchparty",
@@ -21231,7 +21698,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ambwave",
@@ -21286,7 +21754,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/nu-metal-skratchmaster-pro",
@@ -21342,7 +21811,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/synthesthetic",
@@ -21400,7 +21870,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-mpe",
@@ -21437,7 +21908,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/x0x-rmx",
@@ -21498,7 +21970,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fmer",
@@ -21554,7 +22027,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/prysm",
@@ -21613,7 +22087,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/gator",
@@ -21664,7 +22139,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bigorna",
@@ -21717,7 +22193,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/norilsk",
@@ -21770,7 +22247,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/estampie",
@@ -21830,7 +22308,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-wheel",
@@ -21885,7 +22364,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/carnac-os",
@@ -21935,7 +22415,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/chipbox",
@@ -21996,7 +22477,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/core-fm1",
@@ -22042,7 +22524,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/vnl-1",
@@ -22101,7 +22584,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/arctic-scream",
@@ -22162,7 +22646,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/opn-1",
@@ -22221,7 +22706,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sid-1",
@@ -22280,7 +22766,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fizz",
@@ -22339,7 +22826,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tonic",
@@ -22399,7 +22887,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/openifw-fm1",
@@ -22447,7 +22936,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/luogu",
@@ -22509,7 +22999,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/more-chords",
@@ -22559,7 +23050,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fmini-1",
@@ -22619,7 +23111,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dub-1",
@@ -22680,7 +23173,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/386dx",
@@ -22733,7 +23227,8 @@
     "score": 9,
     "picture": "ok",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/b1-drawbar-organ",
@@ -22789,7 +23284,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mope-1",
@@ -22845,7 +23341,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/noiz-demons",
@@ -22893,7 +23390,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/frasil",
@@ -22953,7 +23451,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/nightfall",
@@ -23008,7 +23507,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/masif",
@@ -23060,7 +23560,8 @@
      "weak picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/bbl-jam-box",
@@ -23116,7 +23617,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/modular-1",
@@ -23175,7 +23677,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/kidboy",
@@ -23237,7 +23740,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/shine-on",
@@ -23288,7 +23792,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/k-wasub",
@@ -23349,7 +23854,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/zen-lite",
@@ -23391,7 +23897,8 @@
      "no release",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dreadnought",
@@ -23446,7 +23953,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/crt-4",
@@ -23509,7 +24017,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/seq-4",
@@ -23572,7 +24081,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/midimon",
@@ -23630,7 +24140,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/trio",
@@ -23690,7 +24201,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/beetle-blue",
@@ -23745,7 +24257,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/acid-fm1",
@@ -23793,7 +24306,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/red-mass-vampire-os",
@@ -23855,7 +24369,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/spellbox",
@@ -23909,7 +24424,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/moondaw",
@@ -23969,7 +24485,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/lax-32",
@@ -24023,7 +24540,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/miaou",
@@ -24077,7 +24595,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/compas-2",
@@ -24136,7 +24655,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dx747",
@@ -24198,7 +24718,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/guru-600",
@@ -24257,7 +24778,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/uta-box",
@@ -24306,7 +24828,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mocky",
@@ -24359,7 +24882,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-radio",
@@ -24416,7 +24940,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-doom-deadlock",
@@ -24464,7 +24989,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/doom-fm-1-smk",
@@ -24519,7 +25045,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/gamedude",
@@ -24564,7 +25091,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/nesynth",
@@ -24612,7 +25140,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/trireme-fm-1",
@@ -24671,7 +25200,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/rambeaver",
@@ -24726,7 +25256,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/hungry-travis",
@@ -24780,7 +25311,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/transitfm1",
@@ -24827,7 +25359,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-re",
@@ -24863,7 +25396,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-nes-getting-started",
@@ -24899,7 +25433,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-emulator",
@@ -24937,7 +25472,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-browser-emulator",
@@ -24976,7 +25512,8 @@
      "no release",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dinghy",
@@ -25018,7 +25555,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-bootloader",
@@ -25055,7 +25593,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mvavefm1-designer",
@@ -25091,7 +25630,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mvave-m-upgrade-decompiled",
@@ -25129,7 +25669,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jielie",
@@ -25170,7 +25711,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jieli-ac79-sdk-documentation",
@@ -25196,7 +25738,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jl-uboot-tool",
@@ -25232,7 +25775,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ghidra-jieli",
@@ -25269,7 +25813,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jl-misctools",
@@ -25306,7 +25851,8 @@
      "no picture",
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-emu",
@@ -25349,7 +25895,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-emulator-with-midi-knob-control",
@@ -25386,7 +25933,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/foma",
@@ -25422,7 +25970,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-bsp",
@@ -25458,7 +26007,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-engines",
@@ -25494,7 +26044,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-macropad-patch",
@@ -25532,7 +26083,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fluyt",
@@ -25568,7 +26120,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloopy-sloop-32",
@@ -25607,7 +26160,8 @@
      "no release",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-playwright",
@@ -25649,7 +26203,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/setup-fm1-emulator",
@@ -25691,7 +26246,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/setup-fm1-toolchain",
@@ -25730,7 +26286,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mvave-fm1",
@@ -25766,7 +26323,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-linux-update",
@@ -25803,7 +26361,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-flasher-py",
@@ -25845,7 +26404,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-ota-py",
@@ -25881,7 +26441,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-transporter",
@@ -25920,7 +26481,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/usb-key-dongle-notes",
@@ -25969,7 +26531,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mvavefm1unbricker",
@@ -26008,7 +26571,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/flipper-fm1-recovery",
@@ -26044,7 +26608,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-static",
@@ -26070,7 +26635,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/how-to-update-the-firmware",
@@ -26096,7 +26662,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fwradar-changelog",
@@ -26122,7 +26689,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-rescue-py",
@@ -26148,7 +26716,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/slipway",
@@ -26187,7 +26756,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1kit",
@@ -26226,7 +26796,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-transporter-multiboard",
@@ -26267,7 +26838,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/m-bootloader",
@@ -26305,7 +26877,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-swap",
@@ -26348,7 +26921,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-switch",
@@ -26387,7 +26961,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-editor-and-librarian",
@@ -26413,7 +26988,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dxcompanion",
@@ -26439,7 +27015,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/dexed",
@@ -26465,7 +27042,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-workbench",
@@ -26503,7 +27081,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/virtual-fm-1",
@@ -26542,7 +27121,8 @@
     "score": 14,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-mobile",
@@ -26568,7 +27148,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-fm1-go",
@@ -26607,7 +27188,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-8-track-web-workstation",
@@ -26644,7 +27226,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-pulses",
@@ -26681,7 +27264,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-utility",
@@ -26707,7 +27291,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-read-voice",
@@ -26745,7 +27330,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-bank-sender",
@@ -26783,7 +27369,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-soundbank-app",
@@ -26820,7 +27407,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/android-usb-midi-bridge",
@@ -26865,7 +27453,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-webapp",
@@ -26901,7 +27490,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-screen-reader",
@@ -26937,7 +27527,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-studio",
@@ -26980,7 +27571,8 @@
      "no release",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-deck",
@@ -27034,7 +27626,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-vst",
@@ -27073,7 +27666,8 @@
      "no release",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/falua",
@@ -27110,7 +27704,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloopstudio",
@@ -27147,7 +27742,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-pulses-felucca",
@@ -27184,7 +27780,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-editor",
@@ -27222,7 +27819,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-editor-skill",
@@ -27260,7 +27858,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/octo-vave",
@@ -27307,7 +27906,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-midi-converter",
@@ -27346,7 +27946,8 @@
      "no release",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ghoulbox-vst3",
@@ -27385,7 +27986,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-for-android",
@@ -27424,7 +28026,8 @@
      "no release",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/pocketfm",
@@ -27466,7 +28069,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/harbor",
@@ -27505,7 +28109,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-pocket",
@@ -27547,7 +28152,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/sloop-pro",
@@ -27605,7 +28211,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/felucca-smk",
@@ -27651,7 +28258,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/smk-37/smk-37-pro-docs",
@@ -27693,7 +28301,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-8-patterns-2",
@@ -27749,7 +28358,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-wavetable-odeath-mod",
@@ -27799,7 +28409,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-mpe-2",
@@ -27846,7 +28457,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sardab",
@@ -27905,7 +28517,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/felucca-opx",
@@ -27959,7 +28572,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/choralroot-j-6",
@@ -28019,7 +28633,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/tessera-melodee-tess",
@@ -28080,7 +28695,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/ncc-novation-circuit-companion",
@@ -28133,7 +28749,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/veffbox",
@@ -28187,7 +28804,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/spampy",
@@ -28241,7 +28859,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fiendbox",
@@ -28300,7 +28919,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm80s",
@@ -28354,7 +28974,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-dx7-banks",
@@ -28409,7 +29030,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sloop-floyd-fm",
@@ -28467,7 +29089,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-dub",
@@ -28524,7 +29147,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/shifl",
@@ -28585,7 +29209,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/merthsloop",
@@ -28643,7 +29268,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/videodrome",
@@ -28700,7 +29326,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/karma",
@@ -28763,7 +29390,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/mashine-4-mpe",
@@ -28823,7 +29451,8 @@
      "0 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-pocket-guitar",
@@ -28872,7 +29501,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-b-boy-edition",
@@ -28919,7 +29549,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/terkinstein",
@@ -28975,7 +29606,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/glider",
@@ -29027,7 +29659,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/glitch",
@@ -29079,7 +29712,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/arphony",
@@ -29131,7 +29765,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/cyma-1",
@@ -29189,7 +29824,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm1-trax",
@@ -29240,7 +29876,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/echofield",
@@ -29299,7 +29936,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/amenity",
@@ -29356,7 +29994,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/miku-fm",
@@ -29416,7 +30055,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/quadro",
@@ -29479,7 +30119,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/baile",
@@ -29538,7 +30179,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/lila",
@@ -29590,7 +30232,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/revo",
@@ -29649,7 +30292,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/aisling",
@@ -29712,7 +30356,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/m-pyre",
@@ -29775,7 +30420,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/jamesos",
@@ -29835,7 +30481,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/kist",
@@ -29890,7 +30537,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/satie-1",
@@ -29941,7 +30589,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/adrift",
@@ -30000,7 +30649,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/cord",
@@ -30061,7 +30711,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/obssynth",
@@ -30124,7 +30775,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/pocket-band",
@@ -30181,7 +30833,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/splitmilk",
@@ -30235,7 +30888,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-chimera-vocal",
@@ -30297,7 +30951,8 @@
     "reasons": [
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/evil-genius",
@@ -30359,7 +31014,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/b3-organ",
@@ -30418,7 +31074,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/morse",
@@ -30481,7 +31138,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sy1",
@@ -30542,7 +31200,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/penumbra",
@@ -30598,7 +31257,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/volna",
@@ -30649,7 +31309,8 @@
      "short description",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/rave-fm-2",
@@ -30708,7 +31369,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/sq-80-for-fm-1",
@@ -30769,7 +31431,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/melisma",
@@ -30831,7 +31494,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/rdpno",
@@ -30890,7 +31554,8 @@
      "new, grace period",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/offworld",
@@ -30952,7 +31617,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/cardbox",
@@ -31013,7 +31679,8 @@
     "reasons": [
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fmlarynx",
@@ -31071,7 +31738,8 @@
      "new, grace period",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/extratone-core",
@@ -31113,7 +31781,8 @@
      "no release",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/patchwerk",
@@ -31175,7 +31844,8 @@
     "reasons": [
      "short description"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/trumpagotchi",
@@ -31226,7 +31896,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/picovave",
@@ -31273,7 +31944,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/retrodash",
@@ -31329,7 +32001,8 @@
      "new, grace period",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/fm-1-midi-mania",
@@ -31388,7 +32061,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/agent-deck",
@@ -31449,7 +32123,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/fm-1/arcade-rat",
@@ -31511,7 +32186,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/chordbox",
@@ -31549,7 +32225,8 @@
      "no release",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/ultimate-midi-controller",
@@ -31585,7 +32262,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/kwahzolin-move",
@@ -31623,7 +32301,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "ableton/move/deforme-move",
@@ -31660,7 +32339,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/sampqol-os",
@@ -31701,7 +32381,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/sampleboot",
@@ -31742,7 +32423,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/virtual-mpc-sample",
@@ -31779,7 +32461,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/mpc-sample-rhythmer-os",
@@ -31820,7 +32503,8 @@
     "score": 12,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/mpc-sample-lab",
@@ -31856,7 +32540,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/samplemods",
@@ -31894,7 +32579,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/mpc-sample-sdk",
@@ -31931,7 +32617,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/mpselector",
@@ -31974,7 +32661,8 @@
     "reasons": [
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/henryskillz-mpc-sample-mod-kit",
@@ -32015,7 +32703,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/gridzilla",
@@ -32060,7 +32749,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/koala-mpc-os",
@@ -32097,7 +32787,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/touch-sample",
@@ -32141,7 +32832,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc-sample/gridzilla-1-4",
@@ -32186,7 +32878,8 @@
      "1 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "akai/mpc500/open500-la",
@@ -32224,7 +32917,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm-rs",
@@ -32263,7 +32957,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/analog-emu",
@@ -32298,7 +32993,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/trig-seedr",
@@ -32340,7 +33036,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/analog-rytm/rytm-mods-boot-report",
@@ -32376,7 +33073,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digiemu-2",
@@ -32413,7 +33111,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digikit",
@@ -32453,7 +33152,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/taktone",
@@ -32488,7 +33188,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digiscreen",
@@ -32527,7 +33228,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digimod",
@@ -32565,7 +33267,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitakt/digi-macro",
@@ -32603,7 +33306,8 @@
      "no release",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digitone-2-modding-skill",
@@ -32638,7 +33342,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/dn2-dt2-firmware-research",
@@ -32673,7 +33378,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digirust",
@@ -32715,7 +33421,8 @@
     "score": 9,
     "picture": "ok",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/digiglide",
@@ -32758,7 +33465,8 @@
      "weak picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/digitone/fracture-os",
@@ -32796,7 +33504,8 @@
      "0 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/mdx",
@@ -32832,7 +33541,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/mdmm",
@@ -32869,7 +33579,8 @@
     "reasons": [
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/machinedrum-usr-bydrelva",
@@ -32911,7 +33622,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/dbx-k2",
@@ -32949,7 +33661,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/dbx-dr",
@@ -32987,7 +33700,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/machinedrum-firmware",
@@ -33024,7 +33738,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/machinedrum/elektron-machinedrum-fw",
@@ -33061,7 +33776,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/octa-bt-pt",
@@ -33096,7 +33812,8 @@
      "no release",
      "no picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/syntakt-project",
@@ -33136,7 +33853,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/otype-docs",
@@ -33173,7 +33891,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/octatrack/ot-mods",
@@ -33213,7 +33932,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/syntaktperformancemods",
@@ -33250,7 +33970,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/syntakt-machine45-research",
@@ -33287,7 +34008,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "elektron/syntakt/sy-fm4",
@@ -33323,7 +34045,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/assimilxr",
@@ -33364,7 +34087,8 @@
     "score": 10,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/lxr02-recomp",
@@ -33401,7 +34125,8 @@
      "short description",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/rxl-20",
@@ -33439,7 +34164,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "erica-synths/lxr-02/lxr02-qeonda",
@@ -33481,7 +34207,8 @@
      "short description",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/sq-64/sq64",
@@ -33517,7 +34244,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/sq-64/jungle-sq64-bloom",
@@ -33553,7 +34281,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/lumon-os-xl",
@@ -33593,7 +34322,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "korg/volca/vbassreworkd",
@@ -33638,7 +34368,8 @@
      "0 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/pocket-onyx",
@@ -33682,7 +34413,8 @@
     "reasons": [
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/pocket-amp-tools",
@@ -33720,7 +34452,8 @@
     "score": 11,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/icarus",
@@ -33762,7 +34495,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "m-vave/pocket-amp/pendel-bsp",
@@ -33798,7 +34532,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/circuit-remix",
@@ -33840,7 +34575,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/arrhythmia",
@@ -33882,7 +34618,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/cr-stereo",
@@ -33918,7 +34655,8 @@
      "no picture",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/steamroller",
@@ -33959,7 +34697,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "novation/circuit/launchpad-pro-circuit",
@@ -33996,7 +34735,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/play/freeplay",
@@ -34034,7 +34774,8 @@
      "no release",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/play/play-envyu",
@@ -34076,7 +34817,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/play/moth",
@@ -34117,7 +34859,8 @@
      "no picture",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/play/moth-sdk",
@@ -34154,7 +34897,8 @@
      "1 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/sidtracker",
@@ -34195,7 +34939,8 @@
     "score": 13,
     "picture": "good",
     "reasons": []
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/tracker-firmware-mod",
@@ -34231,7 +34976,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/lark-os",
@@ -34269,7 +35015,8 @@
      "no release",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/tracker-enhanced",
@@ -34307,7 +35054,8 @@
      "no picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/alpaca",
@@ -34349,7 +35097,8 @@
      "no license",
      "2 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/ephemera-engine-tracker",
@@ -34392,7 +35141,8 @@
      "1 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/ptsdj",
@@ -34437,7 +35187,8 @@
      "no license",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/ptsdj-2",
@@ -34482,7 +35233,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/sculpt-og-manual",
@@ -34524,7 +35276,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "polyend/tracker/polytracker",
@@ -34563,7 +35316,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "roland/tr-8s/libre-tr8s",
@@ -34601,7 +35355,8 @@
      "2 stars",
      "brand new"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "rossum-electro-music/sp-1200/mod-pr4x1s-2",
@@ -34638,7 +35393,8 @@
      "no license",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/ferret",
@@ -34677,7 +35433,8 @@
      "no release",
      "weak picture"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/opxy-performance-recorder",
@@ -34713,7 +35470,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/opxy-cpu-warning",
@@ -34749,7 +35507,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/op-xy-extensions",
@@ -34785,7 +35544,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/op-xy/open-xy-bar-tools",
@@ -34821,7 +35581,8 @@
      "no picture",
      "0 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/pocket-operators/midi-adapter-software",
@@ -34867,7 +35628,8 @@
      "weak picture",
      "no license"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/pocket-operators/zo-33",
@@ -34905,7 +35667,8 @@
      "no picture",
      "1 stars"
     ]
-   }
+   },
+   "added": "2026-12-06"
   },
   {
    "id": "teenage-engineering/sp-1-stem-player/sp-1-dev",
@@ -34945,7 +35708,8 @@
     "reasons": [
      "no release"
     ]
-   }
+   },
+   "added": "2026-12-06"
   }
  ]
 }

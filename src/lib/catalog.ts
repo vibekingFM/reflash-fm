@@ -67,7 +67,15 @@ export type Firmware = {
   links?: FirmwareLinks;
   /** Set by the import (scripts/quality.mjs). */
   quality?: Quality;
+  /** Day the entry first appeared in our catalog (scripts/import-catalog.mjs). */
+  added?: string;
 };
+
+/**
+ * Everything in the catalog on this day was taken over in one go, so its "added" day says nothing.
+ * For those, "Newly added" goes by the day the maker published the project on GitHub instead.
+ */
+const TAKEN_OVER = "2026-12-06";
 
 /** How finished and presentable an entry looks. picture: good, ok, weak or none. */
 export type Quality = { tier: Tier; score: number; picture: "good" | "ok" | "weak" | "none"; reasons: string[] };
@@ -294,6 +302,10 @@ export type FirmwareCard = Pick<
   picture: Quality["picture"];
   /** The owner's own 1 to 5 stars, if given. */
   editor: number | null;
+  /** For "Newly added": when it came to this site, or else when its maker published it. */
+  newAt: string | null;
+  /** True when newAt is the day it came to this site. */
+  addedHere: boolean;
 };
 
 /** Our web player's page for a firmware, when the emulator can run its package. */
@@ -357,5 +369,11 @@ export function toCard(f: Firmware): FirmwareCard {
     tier: tierOf(f),
     picture: f.quality?.picture ?? (f.image ? "ok" : "none"),
     editor: editorRatings.get(f.id) ?? null,
+    ...newness(f),
   };
+}
+
+function newness(f: Firmware) {
+  if (f.added && f.added > TAKEN_OVER) return { newAt: f.added, addedHere: true };
+  return { newAt: f.github?.createdAt ?? null, addedHere: false };
 }

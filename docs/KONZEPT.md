@@ -172,6 +172,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   F Magazin (riesige Überschriften, keine Kästen, Schibsted Grotesk), G Tiefsee-Glanz (Petrol-Leuchten im
   Hintergrund, halb durchsichtige Karten), H Schaltplan (Punktraster, gestrichelt, alles DM Mono).
   **[entschieden]** 2026-12-06 Inhaber: „Keine, so lassen“. Die Seite bleibt wie live (A).
+- **[Vorschau]** 2026-12-06 Inhaber: „baue auf der übersichtsliste zum bild noch einen like (herz) button der
+  mit cooky gespeichert wird und dann sortierung nach likes / außerdem eine sortierung nach neu hochgeladen wie
+  auf thefirmwarehub“. Branch `likes` (von main aus, unabhängig von `umriss`):
+  - Herz oben rechts auf dem Bild jeder Zeile, mit Zahl. Ein Klick liked, noch ein Klick nimmt es zurück. Der
+    Browser wird über dasselbe Cookie `sc_voter` wie bei den Sternen erkannt; Likes liegen in der Neon-Datenbank
+    (Tabelle `likes`, legt sich selbst an), höchstens 3 Browser pro Internetanschluss und Firmware zählen.
+  - Neue Sortierungen „Most liked“ (mit Rangnummern) und „Newly added“.
+  - „Newly added“: Der Katalog merkt sich ab jetzt, an welchem Tag ein Eintrag zu uns kam (Feld `added`, im
+    täglichen Import). Alles, was heute schon da war, kam in einem Rutsch; dafür zählt der Tag, an dem der Maker
+    das Projekt auf GitHub veröffentlicht hat. Die Zeile zeigt dann „added …“ oder „published …“.
+  - Ab 5 Likes wird ein Experiment in der Liste nicht mehr eingeklappt (wie bei guten Sternen).
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
