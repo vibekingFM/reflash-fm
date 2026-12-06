@@ -138,7 +138,7 @@ export function StartPage({
 
   const card = (c: FirmwareCard, meta: ReactNode) => (
     <li key={c.id} className="min-w-0">
-      <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[16px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
+      <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[10px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
         <span className="relative block">
           <Picture c={c} />
           {pickIds.has(c.id) && (
@@ -224,7 +224,7 @@ export function StartPage({
 
         <div id="synth-devices" aria-live="polite">
           {current ? (
-            <div className="mt-3 rounded-[18px] border border-line bg-surface p-4">
+            <div className="mt-3 rounded-[10px] border border-line bg-surface p-4">
               <p className="m-0 mb-3 text-sm text-fg-3">{current.name} devices</p>
               <ul className="m-0 grid list-none grid-cols-2 gap-3 p-0 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
                 {current.devices.map((d) => {
@@ -234,7 +234,7 @@ export function StartPage({
                       <Link
                         href={`/${d.key}`}
                         onClick={() => remember(d.key)}
-                        className={`group flex h-full flex-col gap-3 rounded-[14px] border bg-bg p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
+                        className={`group flex h-full flex-col gap-3 rounded-[10px] border bg-bg p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
                           yours ? "border-accent" : "border-line"
                         }`}
                       >
