@@ -254,6 +254,8 @@ export type FirmwareCard = Pick<
   feedback: string | null;
   /** Our web player, when the firmware can run in it. */
   player: string | null;
+  /** The latest release's tag, e.g. "v1.2". */
+  release: string | null;
 };
 
 /** Our web player's page for a firmware, when the emulator can run its package. */
@@ -314,5 +316,6 @@ export function toCard(f: Firmware): FirmwareCard {
     notes: notesUrl(f),
     feedback: feedbackUrl(f),
     player: playerHref(f),
+    release: f.github?.release?.tag ?? null,
   };
 }

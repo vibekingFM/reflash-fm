@@ -105,6 +105,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Cheat Sheet übernommen und mit Quelle verlinkt. Maker können sie selbst pflegen (`synthcoders.json`).
   Cheat Sheets, die nur als Bild vorliegen, müssen einmal abgetippt werden.
 
+### Startseite als Zeitstrahl (Variante K)
+- **[Vorschau]** 2026-12-06 Aus 12 Design-Ideen (A bis L) gewählt: **K Zeitstrahl**. Links fest: Claim, Text,
+  „Follow devices“ mit Schaltern (gleiche Speicherung wie „Meine Geräte“, nur im Browser). Rechts eine Zeitleiste:
+  oben angepinnt die Features aus dem Admin (Karten, „Read more“), darunter jeder Tag der letzten 7 Tage mit
+  bis zu 6 Karten (Bild, Name, Version, Gerät, Sterne, Maker) und „N more“. Wer Geräten folgt, sieht standardmäßig
+  nur deren Releases (Umschalter „My devices / All devices“). Maker des Monats bleibt unten.
+  Branch `zeitstrahl`, Merge erst nach OK.
+
 ### Firmware-Übersicht je Gerät
 - **[entschieden]** 2026-12-04 Aus 4 Vorschlägen (Liste, Regale nach Art, Bildschirm-Wand, Rangliste) gewählt:
   **Rangliste**. Große Rangnummern (Top 3 in Akzentfarbe), Bild, Name mit Maker, Kurztext, Sterne/Art/Update,
