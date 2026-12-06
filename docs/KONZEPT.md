@@ -184,6 +184,19 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   bearbeiten“. Speichert sofort. Ein harmloses Hinweis-Cookie sorgt dafür, dass normale Besucher
   den Server gar nicht erst fragen.
 
+- **[Wunsch]** 2026-12-06 „Es gibt viel zu viele unfertige, veraltete und schludrige Firmwares im Verzeichnis.“
+  Sie sollen aussortiert werden. Stand der Daten: 497 Firmwares, davon 166 mit höchstens 2 GitHub-Sternen,
+  182 ohne Release, 151 ohne Bild, 25 seit über einem Jahr ohne Änderung; beim FM-1 85 von 256 mit höchstens
+  2 Sternen. Schludrigkeit selbst sieht man in den Daten nicht, nur Anzeichen.
+- **[vorgeschlagen]** 2026-12-06 Drei Stufen statt Löschen: (1) Automatische Qualitätsstufe je Eintrag im
+  täglichen Import (Empfohlen, Normal, Experiment, Veraltet) aus Release/Paket, Bild, Lizenz, Beschreibung,
+  Sternen, letzter Änderung, dazu neu von GitHub: Alter des Repos, Zahl der Commits, Länge der README.
+  Startseite und „Best“ nur Empfohlen; die Rangliste zeigt Experimente und Veraltetes zugeklappt am Ende.
+  Nichts wird gelöscht, Maker können aufsteigen. (2) Prüfliste im Admin: schwächste und neue Einträge,
+  ein Klick für Ausblenden, „Geprüft: gut“ oder „Experiment“; die Entscheidung des Inhabers gilt vor der
+  Automatik. (3) Später Signale der Nutzer: Sterne, „Funktioniert nicht“-Meldung, Installationen über den
+  Web-Installer. Dazu ein strengerer Filter für neue Funde im Import. Noch nicht freigegeben.
+
 ### Katalog-Import
 - **[entschieden]** 2026-12-04 (für alle Geräte) Zusätzlich zur Liste `awesome-music-gear-firmware` selbst auf GitHub suchen,
   täglich per API: Topic `synthcoders-firmware`, Forks bekannter Basis-Firmwares (z. B. Felucca),
