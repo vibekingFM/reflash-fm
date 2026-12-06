@@ -171,7 +171,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   D Synth-Panel (Karten gewölbt mit Schatten, Space Grotesk), E Umriss (nur Linien, Knöpfe als Rahmen, Sora),
   F Magazin (riesige Überschriften, keine Kästen, Schibsted Grotesk), G Tiefsee-Glanz (Petrol-Leuchten im
   Hintergrund, halb durchsichtige Karten), H Schaltplan (Punktraster, gestrichelt, alles DM Mono).
-  Wahl offen.
+  **[entschieden]** 2026-12-06 Inhaber: „Keine, so lassen“. Die Seite bleibt wie live (A).
 - **[entschieden]** Geräte bleiben Strichzeichnungen im bisherigen Stil (gefällt), müssen aber dem
   echten Gerät so genau wie möglich entsprechen. Heute gibt es nur sechs allgemeine Bauformen
   (`DeviceArt.tsx`), die mit dem echten Gerät wenig zu tun haben. Keine Herstellerfotos.
