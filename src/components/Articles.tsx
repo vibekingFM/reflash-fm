@@ -1,0 +1,110 @@
+/* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
+import { ArrowRight, PlayCircle } from "@phosphor-icons/react/dist/ssr";
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { KIND_LABEL, articleHref, cardOf, formatDate, type Article } from "@/lib/articles";
+import type { FirmwareCard } from "@/lib/catalog";
+import { imageClass } from "@/lib/imageClass";
+import { Thumb } from "./Thumb";
+
+/** Article text with links written as [label](/path); site links stay in the app, others open as usual. */
+export function RichText({ text }: { text: string }) {
+  const parts: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  for (const m of text.matchAll(re)) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    const [, label, href] = m;
+    parts.push(
+      href.startsWith("/") ? (
+        <Link key={m.index} href={href}>
+          {label}
+        </Link>
+      ) : (
+        <a key={m.index} href={href} rel="noopener">
+          {label}
+        </a>
+      ),
+    );
+    last = m.index + m[0].length;
+  }
+  parts.push(text.slice(last));
+  return <>{parts}</>;
+}
+
+/** A firmware's picture, or its drawn card when it has none. */
+export function CardPicture({ c, className = "" }: { c: FirmwareCard; className?: string }) {
+  if (!c.image) {
+    return (
+      <span className={`block overflow-hidden [&_.thumb]:mb-0 [&_.thumb]:rounded-none ${className}`}>
+        <Thumb name={c.name} category={c.category} owner={c.owner} form={c.form} height="100%" />
+      </span>
+    );
+  }
+  return (
+    <img
+      src={c.image}
+      alt={`${c.logo ? "Logo" : "Screenshot"} of ${c.name}`}
+      loading="lazy"
+      referrerPolicy="no-referrer"
+      className={`block bg-black ${imageClass(c)} ${className}`}
+    />
+  );
+}
+
+/** A firmware inside an article: picture, name, device and maker, the editors' note, and where to go next. */
+export function FirmwareFeature({ id, text, index }: { id: string; text: string; index?: number }) {
+  const c = cardOf(id);
+  if (!c) return null;
+  return (
+    <section className="not-prose my-8 grid gap-5 border-t border-line-strong pt-6 sm:grid-cols-[220px_minmax(0,1fr)]">
+      <Link href={`/${c.id}`} className="block overflow-hidden rounded-[10px] border border-line" aria-hidden="true" tabIndex={-1}>
+        <CardPicture c={c} className="aspect-square w-full" />
+      </Link>
+      <div className="min-w-0">
+        <h3 className="m-0 text-[22px] leading-tight font-bold tracking-[-0.02em]">
+          {index !== undefined && <span className="mr-2 font-mono text-base font-normal text-fg-3">{String(index).padStart(2, "0")}</span>}
+          <Link href={`/${c.id}`} className="text-fg no-underline hover:text-accent-ink">
+            {c.name}
+          </Link>
+        </h3>
+        <p className="m-0 mt-1 text-sm text-fg-3">
+          <span className="text-fg-2">{c.deviceLabel}</span>
+          {c.owner ? ` · by ${c.owner}` : ""} · {c.category}
+          {c.stars ? ` · ${c.stars} stars` : ""}
+        </p>
+        <p className="m-0 mt-3 leading-relaxed text-fg-2">
+          <RichText text={text} />
+        </p>
+        <p className="m-0 mt-4 flex flex-wrap gap-2">
+          <Link href={`/${c.id}`} className="button">
+            Details and install
+            <ArrowRight size={15} aria-hidden="true" />
+          </Link>
+          {c.player && (
+            <Link href={c.player} className="button">
+              <PlayCircle size={16} aria-hidden="true" />
+              Try it in the browser
+            </Link>
+          )}
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/** An article in a list: picture of its cover firmware, kind, title and summary. */
+export function ArticleTile({ a, large = false }: { a: Article; large?: boolean }) {
+  const c = cardOf(a.cover);
+  return (
+    <Link href={articleHref(a)} className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
+      {c && <CardPicture c={c} className={`w-full ${large ? "aspect-[16/10]" : "aspect-[16/9]"}`} />}
+      <span className="flex flex-1 flex-col px-4 py-3.5">
+        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className={`mt-1 block font-bold tracking-[-0.02em] group-hover:text-accent-ink ${large ? "text-[24px] leading-tight" : "text-lg leading-snug"}`}>{a.title}</span>
+        <span className="mt-1.5 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
+        <span className="mt-auto pt-3 font-mono text-xs text-fg-3">{formatDate(a.date)}</span>
+      </span>
+    </Link>
+  );
+}
