@@ -604,3 +604,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Erste Artikel: FM-1 für Einsteiger, Digitakt, Spiele, selbstspielende Firmware, Porträts Charles Vestal und
     GenkiGenki, Pick of the week OberVave.
   - Offen: wer die Pick of the week jede Woche schreibt (Vorschlag: die wöchentliche Cloud-Aufgabe mit erledigen).
+
+- [Vorschau] 2026-12-07 Startseite „Guides and stories“ neu gruppiert (Inhaber: „2 große stories und 4 kleine“):
+  oben zwei große Einträge nebeneinander (Auswahl der Woche und die neueste Story), darunter vier kleine
+  in einer Reihe. Bilder bleiben klein, damit sie scharf sind.

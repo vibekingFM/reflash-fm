@@ -17,7 +17,10 @@ export default function Home() {
     return f ? [{ feature, card: toCard(f) }] : [];
   });
   const pick = currentPick();
-  const latest = articles.filter((a) => a !== pick && a.kind !== "pick").slice(0, 4);
+  // Two large (this week's pick and the newest story), four small (docs/KONZEPT.md).
+  const rest = articles.filter((a) => a !== pick && a.kind !== "pick");
+  const big = pick ? [pick, rest[0]] : rest.slice(0, 2);
+  const small = rest.filter((a) => !big.includes(a)).slice(0, 4);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -30,7 +33,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} editorial={<EditorialSection pick={pick} latest={latest} />} />
+      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} editorial={<EditorialSection big={big.filter(Boolean)} small={small} />} />
 
       <section aria-labelledby="search-h" className="mt-16 grid gap-8 lg:grid-cols-2">
         <div>

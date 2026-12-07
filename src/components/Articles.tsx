@@ -101,15 +101,18 @@ export function ArticleRow({ a }: { a: Article }) {
       <span className="block overflow-hidden rounded-[8px] border border-line">{c && <CardPicture c={c} className="aspect-square w-full" />}</span>
       <span className="min-w-0">
         <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
-        <span className="mt-0.5 block text-[17px] leading-snug font-bold tracking-[-0.015em] group-hover:text-accent-ink">{a.title}</span>
+        <span className="mt-0.5 block text-[16px] leading-snug font-bold tracking-[-0.015em] group-hover:text-accent-ink">{a.title}</span>
       </span>
     </Link>
   );
 }
 
-/** The start page's editorial block: this week's pick large, the newest guides and portraits beside it. */
-export function EditorialSection({ pick, latest }: { pick: Article | null; latest: Article[] }) {
-  if (!pick && !latest.length) return null;
+/**
+ * The start page's editorial block: two large entries side by side, four small ones below (owner: "2 große
+ * stories und 4 kleine"). Pictures stay small and sharp, the screen captures are only 240 pixels.
+ */
+export function EditorialSection({ big, small }: { big: Article[]; small: Article[] }) {
+  if (!big.length && !small.length) return null;
   return (
     <section aria-labelledby="guides-h" className="mt-14">
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-2">
@@ -122,27 +125,35 @@ export function EditorialSection({ pick, latest }: { pick: Article | null; lates
           <ArrowRight size={15} className="text-accent" aria-hidden="true" />
         </Link>
       </div>
-      <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
-        {pick && <PickCard a={pick} />}
-        <ul className="m-0 list-none divide-y divide-line p-0">
-          {latest.map((a) => (
-            <li key={a.slug}>
+      {big.length > 0 && (
+        <ul className="m-0 mt-4 grid list-none gap-4 p-0 lg:grid-cols-2">
+          {big.map((a) => (
+            <li key={a.slug} className="flex">
+              <PickCard a={a} className="flex-1" />
+            </li>
+          ))}
+        </ul>
+      )}
+      {small.length > 0 && (
+        <ul className="m-0 mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 xl:grid-cols-4">
+          {small.map((a) => (
+            <li key={a.slug} className="rounded-[10px] border border-line bg-surface px-3 hover:border-fg-3">
               <ArticleRow a={a} />
             </li>
           ))}
         </ul>
-      </div>
+      )}
     </section>
   );
 }
 
 /** The pick of the week: a small picture beside the text, so a 240-pixel screen capture stays sharp. */
-export function PickCard({ a }: { a: Article }) {
+export function PickCard({ a, className = "self-start" }: { a: Article; className?: string }) {
   const c = cardOf(a.cover);
   return (
     <Link
       href={articleHref(a)}
-      className="group grid gap-4 self-start rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center"
+      className={`group grid gap-4 ${className} rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center`}
     >
       {c && (
         <span className="block w-full max-w-[180px] overflow-hidden rounded-[8px] border border-line">
