@@ -523,3 +523,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Flashen und klickbare Listenzeilen, kompakte Handy-Ansicht, Maker zuerst samt Kategorie-Korrekturen, Listen-Wünsche
   (Startseite nach gewähltem Synth, Devices nach Hersteller, /new als Liste, Sterne in der Liste, größerer Haken).
   Der Warnhinweis steht jetzt auch über dem Link zum Installer des Makers (`src/components/FlashWarning.tsx`).
+- [Vorschau] 2026-12-07 Inhaber: „auswahl unter devices wie auf der startseite“. /devices zeigt jetzt dieselbe
+  Synth-Auswahl wie die Startseite (erst Hersteller, dann Gerät; eigener Baustein `src/components/SynthPicker.tsx`,
+  Geräteliste aus `src/lib/deviceOptions.ts`). Die Hersteller-Abschnitte A bis Z vom Vormittag entfallen dafür.
+  Branch `devices-auswahl`.

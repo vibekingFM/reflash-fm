@@ -1,26 +1,14 @@
 import { PlayCircle } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import { GlobalSearch } from "@/components/GlobalSearch";
-import { StartPage, type DeviceOption, type Pick } from "@/components/StartPage";
+import { StartPage, type Pick } from "@/components/StartPage";
+import { deviceOptions } from "@/lib/deviceOptions";
 import { activeFeatures } from "@/lib/curation";
-import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, firmwares, generatedAt, playable, popularDevices, toCard } from "@/lib/catalog";
+import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, firmwares, generatedAt, playable, toCard } from "@/lib/catalog";
 
 export default function Home() {
   const cards = firmwareOnly.map(toCard);
-  const devices: DeviceOption[] = popularDevices()
-    .filter(({ device }) => device.firmwareCount > 0)
-    .map(({ brand, device }) => {
-      const various = device.name.startsWith("Various");
-      return {
-        key: `${brand.slug}/${device.slug}`,
-        label: various ? device.name : `${brand.name} ${device.name}`,
-        short: various ? brand.name : device.name,
-        brand: brand.name,
-        form: device.form,
-        firmwareCount: device.firmwareCount,
-        choice: !various,
-      };
-    });
+  const devices = deviceOptions();
   const byId = new Map(firmwares.map((f) => [f.id, f]));
   const picks: Pick[] = activeFeatures(Date.parse(generatedAt)).flatMap((feature) => {
     const f = byId.get(feature.id);
