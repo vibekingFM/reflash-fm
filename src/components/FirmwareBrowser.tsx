@@ -215,7 +215,13 @@ export function FirmwareBrowser({
 
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
-  const categories = ["All", ...[...new Set(ofKind.map((c) => c.category))].filter((c) => !NO_FILTER.has(c)).sort()];
+  // The fullest category first, left to right (owner's wish, docs/KONZEPT.md).
+  const perCategory = new Map<string, number>();
+  for (const c of ofKind) perCategory.set(c.category, (perCategory.get(c.category) ?? 0) + 1);
+  const categories = [
+    "All",
+    ...[...perCategory.keys()].filter((c) => !NO_FILTER.has(c)).sort((a, b) => perCategory.get(b)! - perCategory.get(a)! || a.localeCompare(b)),
+  ];
 
   const shown = ofKind
     .filter((c) => category === "All" || c.category === category)

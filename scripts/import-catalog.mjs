@@ -50,11 +50,17 @@ export function slugify(s) {
 
 const TOOL = /\b(installer|install,|flasher|patcher|patch the|librar|manager|manage|editor|docs|notes|sysex|framework|template|simulator|emulator|catalog|back up|backup|desktop app|app\b|utility|research|reverse|dump|sdk|server|intercepts?|controller|loader|converter|convert|build\b|builds|toolkit|cli\b|gui\b|run (any|max|the|organelle)|run your own|panel for|vst|plugin|read and write|read |parse|export|extract|how to|analysis|analy[sz]er|wiki|scripts?|example|client|inspect|stream|web tool|registry|ghidra|teardown|early work|downloads|unpack|cross-flash|make \w+ patches|switch|create and edit|tools\b|file format|settings|overbridge|loopback)/i;
 const FIRMWARE_CLAUSE = /\b(official|community|replacement|alternative|alt|custom|extended|open[- ]sourced?|modified)\b[^,.:;]*\b(firmwares?|os|edition)\b/i;
+// A change to the device's own firmware, whatever it adds.
+const MOD_OF_OWN = /\b(bug fixes|new features|community edition|applied as a patch|patch(es)? (for|to)|firmware (mods?|modification|extensions?|patches)|mods? for)\b/i;
 const OS_MOD = /\b(mods?|firmwares?|os\b|modes?|machines?|trig|lfo|kits?|scenes?|scale|per-track|workflow|boot animations?|themes?|palettes?|overlay|readout|screen|fork|perform|midi|filter|transpose|tune range|remap|port|reimplementation)\b/i;
 
+// Checked in this order, first on the first clause, then on the whole description. The owner's category
+// rules (docs/KONZEPT.md): self-playing music is Generative even as a groovebox; several tracks with their own
+// sequencer make a Groovebox even when they are drums, and so do a band, a trio or an arranger.
 const RULES = [
-  ["Game & toy", /\b(doom|game|toy|fart|tetris|snake|kids)\b/i],
-  ["Groovebox", /\b(groovebox|grooves?|multi-track|\w+-track (live|sequencer|groove)|tracker)\b/i],
+  ["Game & toy", /\b(doom|game|games|toy|fart|tetris|snake|kids|kid-friendly|virtual pet|arcade|rpg|adventure|larp|pico-8|lessons|exercises)\b/i],
+  ["Generative", /\b(generative|self-playing|plays (by )?itself|evolving|always-on)\b/i],
+  ["Groovebox", /\b(groovebox|grooves?|multi-track|\w+-track (live|sequencer|groove)|(four|five|six|seven|eight|\d+) tracks|(five|six|seven)-track|tracker|arranger|band|trio|song mode)\b/i],
   ["Drums", /\b(drum|909|808|rhythm|breaks?|percussion|beat ?box)\b/i],
   ["Sampler", /\b(sampl|slic|chop)/i],
   ["Sequencer", /\b(sequencer|arpeggiat|arranger|step|conditional trig)/i],
@@ -70,7 +76,7 @@ function classify(desc) {
   if (TOOL.test(lead)) return "Tool";
   for (const [cat, re] of RULES) if (re.test(clause)) return cat;
   if (!isFirmware && TOOL.test(clause)) return "Tool";
-  if (isFirmware || OS_MOD.test(clause)) return "OS mod";
+  if (isFirmware || OS_MOD.test(clause) || MOD_OF_OWN.test(desc)) return "OS mod";
   for (const [cat, re] of RULES) if (re.test(desc)) return cat;
   if (TOOL.test(desc)) return "Tool";
   if (OS_MOD.test(desc)) return "OS mod";

@@ -527,3 +527,25 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Synth-Auswahl wie die Startseite (erst Hersteller, dann Gerät; eigener Baustein `src/components/SynthPicker.tsx`,
   Geräteliste aus `src/lib/deviceOptions.ts`). Die Hersteller-Abschnitte A bis Z vom Vormittag entfallen dafür.
   Branch `devices-auswahl`, live nach OK („Ja, live schalten“).
+
+- [Vorschau] 2026-12-07 Inhaber: „Kategorien in der zeile nach am meisten inhalt von links nach recht sortieren /
+  Einteilung nochmal genau überprüfen … Die einteilung muss sitzen.“ Branch `kategorien`:
+  1. Die Kategorie-Knöpfe stehen nach Menge, die vollste links, gezählt in der gerade gezeigten Liste.
+  2. Alle 497 Einträge von Hand geprüft, unklare über das README. 215 Korrekturen in `src/data/corrections.json`.
+     Eine Korrektur auf „Tool“ macht den Eintrag zum Werkzeug (23 Stück: SDKs, Emulatoren, Editoren, Doku, Konverter),
+     jede andere zur Firmware. Die Zahlen pro Gerät werden danach neu gezählt.
+  3. Die Regeln der Einteilung (gelten für Korrekturen und für `classify()` im Import):
+     - Synth: spielbares Instrument, auch Piano, Orgel, Emulationen, Sprach- und Gesangssynths, Akkord-Instrumente,
+       von Hand gespielte Drone-Synths.
+     - Groovebox: mehrere Spuren mit eigenem Sequencer für ganze Tracks, auch Tracker, Begleitautomatik, Band,
+       Arranger, Forks von SLOOP oder X0X.
+     - Drums: Drum-Machine oder Perkussion. Sampler: Samples aufnehmen, zerschneiden, abspielen.
+     - Sequencer: Sequenzieren oder Arpeggio als Hauptsache. Generative: Musik entsteht weitgehend von selbst.
+     - Effects: Audio-Bearbeitung und Looper.
+     - OS mod: die eigene Firmware des Geräts wird verändert oder geöffnet (Community Editions, Mod-Pakete, Patches,
+       Workflow, Themes). Eine einzelne neue Engine wird danach eingeordnet, was sie ist.
+     - Game & toy: Spiele, Spielzeug, Lernsoftware.
+     - Other: Firmware ohne Musik als Hauptsache (MIDI-Monitor, Controller, Radio, Bootauswahl, Plattformen).
+     - Tool: läuft nicht als Firmware auf dem Gerät (SDK, Emulator, Editor, Doku, Konverter).
+  4. `classify()` kennt jetzt mehr Wörter (selbstspielend, Spuren, Band, Arranger, Spiele, Patches für die eigene
+     Firmware). Geprüft: keine bisher richtige Einordnung ändert sich dadurch.

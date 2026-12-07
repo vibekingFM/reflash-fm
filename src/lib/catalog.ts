@@ -141,9 +141,12 @@ const noOnSite = new Set(fixes.noOnSiteInstall);
 export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
   // Owner's decision ("Maker zuerst"): where the maker has an installer, Install goes there, not to ours.
   const installPage = f.id in fixes.installPages ? fixes.installPages[f.id] : (f.installPage ?? null);
+  // A corrected category also settles the kind: "Tool" moves an entry to the tools, anything else to the firmwares.
+  const fixed = fixes.categories[f.id];
   return {
     ...f,
-    category: fixes.categories[f.id] ?? f.category,
+    category: fixed ?? f.category,
+    kind: fixed ? (fixed === "Tool" ? "tool" : "firmware") : f.kind,
     installPage,
     installHere: Boolean(f.install) && !noOnSite.has(f.id) && (!installPage || onSite.has(f.id)),
     image: f.image ? { ...f.image, src: viaUs(f.image.src) } : f.image,
@@ -172,16 +175,15 @@ const keptDevices = (() => {
 
 /** What the site shows: the catalog without hidden entries and without dropped devices. */
 export const firmwares = notHidden.filter((f) => keptDevices.has(deviceKey(f)));
-const hidden = allFirmwares.filter((f) => hiddenIds.has(f.id));
 export const brands: Brand[] = catalog.brands
   .map((b) => ({
     ...b,
     devices: b.devices
       .filter((d) => keptDevices.has(`${b.slug}/${d.slug}`))
       .map((d) => {
-        const gone = hidden.filter((f) => f.brand === b.slug && f.device === d.slug);
-        if (!gone.length) return d;
-        return { ...d, count: d.count - gone.length, firmwareCount: d.firmwareCount - gone.filter((f) => f.kind === "firmware").length };
+        // Counted again here, because hidden entries and corrected kinds change the import's numbers.
+        const list = notHidden.filter((f) => f.brand === b.slug && f.device === d.slug);
+        return { ...d, count: list.length, firmwareCount: list.filter((f) => f.kind === "firmware").length };
       }),
   }))
   .filter((b) => b.devices.length > 0);
