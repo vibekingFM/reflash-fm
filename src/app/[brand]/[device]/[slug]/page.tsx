@@ -156,9 +156,22 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             </div>
           )}
           <p className="mt-3 text-sm text-fg-3">
-            {images.length ? (
+            {images.length && images.every((src) => src.startsWith("/screens/")) ? (
+              // Taken by scripts/capture-screens.mjs: this firmware running in the browser emulator.
               <>
-                {pixel ? "Screen captures" : !screens.length && f.image?.logo ? "Logo" : "Image"} from{" "}
+                Screen capture of this firmware running in the{" "}
+                {player ? (
+                  <Link href={player} className="text-fg-2">
+                    browser emulator
+                  </Link>
+                ) : (
+                  "browser emulator"
+                )}
+                .
+              </>
+            ) : images.length ? (
+              <>
+                {pixel ? "Screen captures" :!screens.length && f.image?.logo ? "Logo" : "Image"} from{" "}
                 <a href={f.url} rel="noopener" className="text-fg-2">
                   the project&apos;s repository
                 </a>
