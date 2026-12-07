@@ -457,3 +457,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   helles warmes Grau als Grund, dunkles Petrol als Akzent, Stil „Umriss“ bleibt. Bilder, Spielfelder und Emulatoren
   behalten ihren dunklen Grund; das Herz auf dem Bild hat feste helle Farben. Vorschau:
   https://reflash-fm-git-papier-reflashfm.vercel.app. Live erst nach OK des Inhabers (sonst bleibt Petrol dunkel).
+- **[Vorschau]** 2026-12-07 Inhaber: Am Handy ist der Install-Knopf zu groß, und vor dem ersten Eintrag steht zu viel.
+  Umgesetzt auf Branch `handy`: Einleitungstext auf der Geräteseite („256 firmwares and 91 tools … Back up your
+  device …“) entfernt, Suchfeld über der Liste entfernt (braucht man nicht), Sortierung am Handy als Auswahlliste
+  statt fünf Knöpfen (am Computer bleiben die Knöpfe), Install-Knopf am Handy kleiner, Kategorien am Handy in einer
+  Zeile zum Wischen. Vorschau: https://reflash-fm-git-handy-reflashfm.vercel.app. Live erst nach OK.
