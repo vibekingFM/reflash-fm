@@ -566,3 +566,21 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   API-Schlüssel im Import). Cloud-Aufgabe „synthcoders: Texte für neue Firmwares“, jeden Montag 7 Uhr (6 Uhr UTC),
   Claude Sonnet 5.5, folgt `docs/BESCHREIBUNGEN.md`, pusht auf main (sonst Pull Request). Verwalten:
   https://claude.ai/code/routines/trig_01SrLaVWQy3pdX3MCbQXM2vN . Bis dahin zeigen neue Einträge ihre Kurzzeile aus dem Import.
+- [Vorschau] 2026-12-07 Inhaber: „es gibt noch ein paar doppelte einträge die zumindest auch dasselbe bild haben“,
+  dann „Ja, alle drei“ und „fehlende screenshots selber anfertigen durch start der firmware“. Branch `doppelte`:
+  1. 10 Doppelte ausgeblendet (`src/data/curation.json`, mit Grund, im Admin zurückholbar): umbenannte oder
+     umgezogene Repos (digiemu, digikit, Felucca 8 Patterns, Tessera, TERKINSTEIN), gleiche Projekte unter zwei
+     Adressen (Machinedrum firmware, ptsdj, mod_pr4x1s) und Teile eines Projekts als eigener Eintrag
+     (fm1-flasher-py, USB key dongle notes).
+  2. Der Import folgt Umbenennungen: GitHub nennt den aktuellen Namen (`fullName` im Cache). Führen zwei Einträge
+     zum selben Repo, bleibt der mit der aktuellen Adresse (sonst der erste), die ids der anderen bleiben gleich.
+     Links zeigen auf die aktuelle Adresse.
+  3. Gleiches Bild bei verschiedenen Projekten (Forks und Vorlagen übernehmen Screenshots, z. B. 18 Mal das
+     SLOOP-Bild): pro Gerät behält nur das Original das Bild (kein GitHub-Fork, dann die meisten Sterne, dann das
+     älteste Repo), die anderen verlieren es (`scripts/shared-images.mjs`, läuft im Import). Ports auf ein anderes
+     Gerät behalten ihr Bild.
+  4. Wer so kein eigenes Bild hat, bekommt einen echten Screenshot aus dem Emulator (`scripts/capture-screens.mjs`,
+     läuft schon täglich in der Action für FM-1 und SMK-37); sonst die gezeichnete Illustration.
+  5. Die Screenshots waren seit einem Update des Emulators (fm1-emu) still kaputt: Er lädt ein verlinktes Paket
+     erst nach Start, das Skript wartete vorher darauf. Reihenfolge umgedreht; 77 neue echte Screenshots. Ohne Bild
+     bleiben 6 Firmwares, deren Bildschirm genau wie das Original aussieht (SLOOP-/Felucca-Ableger) oder leer blieb.

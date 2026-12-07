@@ -5445,17 +5445,15 @@
     },
     "createdAt": "2026-09-30T14:16:24Z"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/DigiAlchemydsp/DigiSplash/main/releases/screenshots/aba-bootanim.gif",
-    "alt": "aba"
-   },
+   "image": null,
    "quality": {
     "tier": "top",
     "score": 11,
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "elektron/digitakt/digisplash"
   },
   {
    "id": "elektron/digitakt/digisplash",
@@ -6463,17 +6461,15 @@
    "links": {
     "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/AveyCole/Modded-Cycles/HEAD/docs/images/readme/device.png",
-    "alt": "Drawing of a Model:Cycles with the six track pads lit and the screen showing USB AUDIO, 6 CHANNELS"
-   },
+   "image": null,
    "quality": {
     "tier": "top",
     "score": 13,
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "elektron/model-cycles/modded-cycles"
   },
   {
    "id": "elektron/model-cycles/model-tg",
@@ -9816,10 +9812,7 @@
     "release": null,
     "createdAt": "2026-11-05T07:53:00Z"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/keremimo/melodee-fx/HEAD/docs/images/03_moving_block.png",
-    "alt": "8-Block Signal Grid"
-   },
+   "image": null,
    "quality": {
     "tier": "experiment",
     "score": 4,
@@ -9830,7 +9823,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/pocket-amp/pocket-onyx"
   },
   {
    "id": "m-vave/pocket-amp/pendel",
@@ -9994,16 +9988,10 @@
     "manual": "https://github.com/genkigenki/sloop-fm1/blob/snoop37/GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/live-grid.png",
-    "alt": "Snoop37 on the display",
+    "src": "/screens/m-vave/smk-37/snoop37.png",
+    "alt": "Snoop37 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/genkigenki/sloop-fm1/snoop37/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37-mke.fwsc",
     "file": "snoop37-mke.fwsc",
@@ -10022,7 +10010,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://genkigenki.github.io/smk37/"
+   "installPage": "https://genkigenki.github.io/smk37/",
+   "sharedImageOf": "m-vave/smk-37/sloop-pro",
+   "screens": [
+    "/screens/m-vave/smk-37/snoop37.png"
+   ]
   },
   {
    "id": "m-vave/smk-37/x0x-for-the-smk-37",
@@ -11080,11 +11072,7 @@
     },
     "createdAt": "2020-07-12T15:52:47Z"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/qiemem/eurorack/master/yarns/scale_editor/static/logo.jpg",
-    "alt": "",
-    "logo": "dark"
-   },
+   "image": null,
    "quality": {
     "tier": "normal",
     "score": 8,
@@ -11095,7 +11083,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "mutable-instruments/various-mutable-instruments-devices/mutated-mutables"
   },
   {
    "id": "novation/circuit/circuit-extended",
@@ -15836,10 +15825,10 @@
     "play": "https://eli7vh.github.io/Felucca/webapp/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ELI7VH/Felucca/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
+    "src": "/screens/m-vave/fm-1/waveloop-fm-1.png",
+    "alt": "WaveLoop FM-1 running in the emulator",
+    "display": true
    },
-   "screens": [],
    "install": {
     "url": "https://github.com/ELI7VH/Felucca/releases/download/1.0.5.2-midi23/felucca-1.0.5.2-midi23.fwsc",
     "file": "felucca-1.0.5.2-midi23.fwsc",
@@ -15856,7 +15845,11 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://eli7vh.github.io/Felucca/webapp/installer/"
+   "installPage": "https://eli7vh.github.io/Felucca/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/mini-tone",
+   "screens": [
+    "/screens/m-vave/fm-1/waveloop-fm-1.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/purplemonkey-fm-1",
@@ -15885,19 +15878,7 @@
    "links": {
     "play": "https://quixotic7.github.io/PurpleMonkeyFM1/emu/"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/site/img/screen-idle.png",
-    "alt": "PurpleMonkey FM-1 on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/site/img/screen-idle.png",
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-cat.png",
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-dog.png",
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-llama.png",
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-monkey.png",
-    "https://raw.githubusercontent.com/Quixotic7/PurpleMonkeyFM1/HEAD/web/pm_site/img/screen-talk.png"
-   ],
+   "image": null,
    "quality": {
     "tier": "normal",
     "score": 9,
@@ -15906,7 +15887,8 @@
      "no release"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/choralroot"
   },
   {
    "id": "m-vave/fm-1/fm1-quest",
@@ -15995,8 +15977,14 @@
    "links": {
     "editor": "https://shaw-core.github.io/Sloop_ALG02/webapp/editor/#sound"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/sloop-alg.png",
+    "alt": "SLOOP ALG running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/sloop-alg.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/shaw-core/Sloop_ALG02/main/firmware/sloop-ALG05-TEST.fwsc",
     "file": "sloop-ALG05-TEST.fwsc",
@@ -16157,16 +16145,10 @@
     "editor": "https://catacombius.github.io/NoteSorcery/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/catacombius/NoteSorcery/main/assets/screens/live-grid.png",
-    "alt": "NoteSorcery on the display",
+    "src": "/screens/m-vave/fm-1/notesorcery.png",
+    "alt": "NoteSorcery running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/catacombius/NoteSorcery/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/catacombius/NoteSorcery/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/catacombius/NoteSorcery/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/catacombius/NoteSorcery/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/catacombius/NoteSorcery/releases/download/botanica-v0.3/botanica-0.3.fwsc",
     "file": "botanica-0.3.fwsc",
@@ -16186,7 +16168,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://catacombius.github.io/NoteSorcery/webapp/installer/"
+   "installPage": "https://catacombius.github.io/NoteSorcery/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/notesorcery.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fm1-move",
@@ -16217,16 +16203,10 @@
     "play": "https://nicodesy06.github.io/FM1-MOVE/sim/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-grid.png",
-    "alt": "FM1 Move on the display",
+    "src": "/screens/m-vave/fm-1/fm1-move.png",
+    "alt": "FM1 Move running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/docs/firmware/sloop-2.5.fwsc",
     "file": "sloop-2.5.fwsc",
@@ -16242,7 +16222,11 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-move.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/tribe",
@@ -16331,10 +16315,13 @@
     "editor": "https://chancethemaker.github.io/Felucca/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ChanceTheMaker/Felucca/HEAD/web/screenshots/stage.jpg",
-    "alt": "Felucca Salt Studio in Stage Red, with browser audio and oscilloscope"
+    "src": "/screens/m-vave/fm-1/felucca-salt.png",
+    "alt": "Felucca Salt running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/felucca-salt.png"
+   ],
    "install": {
     "url": "https://github.com/ChanceTheMaker/Felucca/releases/download/v0.9-salt14/felucca-0.9-salt14.fwsc",
     "file": "felucca-0.9-salt14.fwsc",
@@ -16687,10 +16674,13 @@
     "manual": "https://nzimas.github.io/tonitor/manual.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/nzimas/tonitor/main/docs/assets/demo-poster.jpg",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/tonitor.png",
+    "alt": "Tonitor running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/tonitor.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/nzimas/tonitor/main/docs/firmware/tonitor.fwsc",
     "file": "tonitor.fwsc",
@@ -16741,10 +16731,13 @@
     "editor": "https://oscillr.github.io/DUELL/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/oscillr/DUELL/HEAD/docs/duell-deck.png",
-    "alt": "DUELL"
+    "src": "/screens/m-vave/fm-1/duell.png",
+    "alt": "DUELL running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/duell.png"
+   ],
    "install": {
     "url": "https://github.com/oscillr/DUELL/releases/download/v1.5.4/duell-1.5.4.fwsc",
     "file": "duell-1.5.4.fwsc",
@@ -16914,11 +16907,13 @@
     "play": "https://sikkenworks.github.io/ETCH/sim/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/SikkenWorks/ETCH/main/banner.png",
-    "alt": "",
-    "logo": "light"
+    "src": "/screens/m-vave/fm-1/etch.png",
+    "alt": "ETCH running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/etch.png"
+   ],
    "install": {
     "url": "https://github.com/SikkenWorks/ETCH/releases/download/V1.88/ETCH-V1.88.fwsc",
     "file": "ETCH-V1.88.fwsc",
@@ -17030,10 +17025,13 @@
     "editor": "https://wulgaren.github.io/Araminta/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Wulgaren/Araminta/HEAD/docs/araminta.png?v=2",
-    "alt": "Araminta"
+    "src": "/screens/m-vave/fm-1/araminta.png",
+    "alt": "Araminta running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/araminta.png"
+   ],
    "install": {
     "url": "https://github.com/Wulgaren/Araminta/releases/download/v4.9/felucca-4.9.fwsc",
     "file": "felucca-4.9.fwsc",
@@ -17125,8 +17123,14 @@
     "release": null,
     "createdAt": "2026-10-07T07:51:48Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/therefmb1rth.png",
+    "alt": "TheReFmB1rth running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/therefmb1rth.png"
+   ],
    "install": {
     "url": "https://github.com/AlexanderSeel/TheReFmB1rth/releases/download/v0.1.0-beta.18/TheReFmB1rth-experimental.fwsc",
     "file": "TheReFmB1rth-experimental.fwsc",
@@ -17717,10 +17721,13 @@
     "createdAt": "2026-10-14T05:54:23Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/megagott/mycelium-fm1/HEAD/mycelium-fm1-display-original.jpg",
-    "alt": "MYCELIUM running on a real FM-1"
+    "src": "/screens/m-vave/fm-1/mycelium.png",
+    "alt": "MYCELIUM running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/mycelium.png"
+   ],
    "install": {
     "url": "https://github.com/megagott/mycelium-fm1/releases/download/v1.0-test/Mycelium-FM1-1.0.fwsc",
     "file": "Mycelium-FM1-1.0.fwsc",
@@ -17766,10 +17773,13 @@
     "createdAt": "2026-10-15T05:50:12Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/konsumer/fomajam/HEAD/docs/fomajam.gif",
-    "alt": "FOMAJAM playing a 909 pattern"
+    "src": "/screens/m-vave/fm-1/fomajam.png",
+    "alt": "FOMAJAM running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/fomajam.png"
+   ],
    "install": {
     "url": "https://github.com/konsumer/fomajam/releases/download/v0.1.12/fomajam-0.1.12.fwsc",
     "file": "fomajam-0.1.12.fwsc",
@@ -17819,10 +17829,13 @@
     "play": "https://reytian.github.io/fm1-min1/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Reytian/fm1-min1/HEAD/docs/images/min1.png",
-    "alt": "MIN-1 in the browser emulator: the FM-1, and its screen at twice the size"
+    "src": "/screens/m-vave/fm-1/min-1.png",
+    "alt": "MIN-1 running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/min-1.png"
+   ],
    "install": {
     "url": "https://github.com/Reytian/fm1-min1/releases/download/v0.2.2/min-0.2.2.fwsc",
     "file": "min-0.2.2.fwsc",
@@ -17991,8 +18004,14 @@
    "links": {
     "play": "https://theshrimpblimp.com/pigeon/webapp/emu/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/pigeon.png",
+    "alt": "PIGEON running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/pigeon.png"
+   ],
    "install": {
     "url": "https://github.com/TheShrimpBlimp/pigeon/releases/download/v0.5.0-beta.1/pigeon-0.5.0-beta.1.fwsc",
     "file": "pigeon-0.5.0-beta.1.fwsc",
@@ -18156,15 +18175,10 @@
     "play": "https://antonioaltea.github.io/fmel-1/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/docs/screen.png",
-    "alt": "FMEL-1 on the display",
+    "src": "/screens/m-vave/fm-1/fmel-1.png",
+    "alt": "FMEL-1 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/docs/screen.png",
-    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/choir.png",
-    "https://raw.githubusercontent.com/AntonioAltea/fmel-1/main/web/emu/img/tape.png"
-   ],
    "install": {
     "url": "https://github.com/AntonioAltea/fmel-1/releases/download/v1.3/mel-1.3.fwsc",
     "file": "mel-1.3.fwsc",
@@ -18181,7 +18195,11 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://antonioaltea.github.io/fmel-1/install/"
+   "installPage": "https://antonioaltea.github.io/fmel-1/install/",
+   "sharedImageOf": "m-vave/fm-1/agent-deck",
+   "screens": [
+    "/screens/m-vave/fm-1/fmel-1.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/field",
@@ -18208,18 +18226,10 @@
     "createdAt": "2026-10-25T00:39:40Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-playing.png",
-    "alt": "FIELD on the display",
+    "src": "/screens/m-vave/fm-1/field.png",
+    "alt": "FIELD running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/home.png",
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/site/img/home.png",
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-ready.png",
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/base/template/docs/img/screen-settings.png",
-    "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/app/docs/img/browse.png"
-   ],
    "install": {
     "url": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/docs/firmware/field-0.1.19-alpha.fwsc",
     "file": "field-0.1.19-alpha.fwsc",
@@ -18239,7 +18249,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://aveycole.github.io/FM1-Field/install/"
+   "installPage": "https://aveycole.github.io/FM1-Field/install/",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/field.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/hera",
@@ -18514,8 +18528,14 @@
     "release": null,
     "createdAt": "2026-10-24T23:07:35Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/fm1-keyboard-academy.png",
+    "alt": "FM1 Keyboard Academy running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-keyboard-academy.png"
+   ],
    "install": {
     "url": "https://github.com/chmess/fm1-keyboard-academy/releases/download/v0.1.2/FM1_KEYBOARD_ACADEMY_V04.fwsc",
     "file": "FM1_KEYBOARD_ACADEMY_V04.fwsc",
@@ -18664,8 +18684,14 @@
     "release": null,
     "createdAt": "2026-10-24T09:12:51Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/fm1-cofrade.png",
+    "alt": "FM1 Cofrade running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-cofrade.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/cotrino/fm1-cofrade/main/dist/FM1_COFRADE.fwsc",
     "file": "FM1_COFRADE.fwsc",
@@ -18715,8 +18741,14 @@
     },
     "createdAt": "2026-10-21T05:11:28Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/haunted-fm-1.png",
+    "alt": "Haunted FM-1 running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/haunted-fm-1.png"
+   ],
    "install": {
     "url": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/halflight-0.1.fwsc",
     "file": "halflight-0.1.fwsc",
@@ -18828,16 +18860,10 @@
     "createdAt": "2026-10-18T17:55:29Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/deabrewcontato-code/Selva1/main/firmware/assets/screens/live-grid.png",
-    "alt": "Selva1 on the display",
+    "src": "/screens/m-vave/fm-1/selva1.png",
+    "alt": "Selva1 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/deabrewcontato-code/Selva1/main/firmware/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/deabrewcontato-code/Selva1/main/firmware/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/deabrewcontato-code/Selva1/main/firmware/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/deabrewcontato-code/Selva1/main/firmware/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/deabrewcontato-code/Selva1/releases/download/v0.2.0/selva1-fm1-0.1.fwsc",
     "file": "selva1-fm1-0.1.fwsc",
@@ -18856,7 +18882,11 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/selva1.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/perf-1",
@@ -19082,11 +19112,13 @@
     "play": "https://delirioux.github.io/tuna/try/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/delirioux/tuna/HEAD/docs/tuna-logo.png",
-    "alt": "Tuna",
-    "logo": "dark"
+    "src": "/screens/m-vave/fm-1/tuna.png",
+    "alt": "Tuna running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/tuna.png"
+   ],
    "install": {
     "url": "https://github.com/delirioux/tuna/releases/download/v1.2/tuna-1.2-3f1567b.fwsc",
     "file": "tuna-1.2-3f1567b.fwsc",
@@ -19266,18 +19298,10 @@
     "manual": "https://github.com/dpwe/fm1-amy/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-home.png",
-    "alt": "fm1-amy on the display",
+    "src": "/screens/m-vave/fm-1/fm1-amy.png",
+    "alt": "fm1-amy running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-home.png",
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/new/1.0-home.png",
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-303.png",
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-909.png",
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-ask.png",
-    "https://raw.githubusercontent.com/dpwe/fm1-amy/main/docs/img/screen-break.png"
-   ],
    "install": {
     "url": "https://github.com/dpwe/fm1-amy/releases/download/v0.1.0/fm1-amy-0.1.0.fwsc",
     "file": "fm1-amy-0.1.0.fwsc",
@@ -19296,7 +19320,11 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/x0x",
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-amy.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/golana-dz-edition",
@@ -19326,18 +19354,10 @@
     "manual": "https://github.com/dzwerg/Golana-DZ/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/home_notes.png",
-    "alt": "Golana DZ Edition on the display",
+    "src": "/screens/m-vave/fm-1/golana-dz-edition.png",
+    "alt": "Golana DZ Edition running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/home_notes.png",
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/edit.png",
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/env.png",
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/fx.png",
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/glo2.png",
-    "https://raw.githubusercontent.com/dzwerg/Golana-DZ/main/web/site/img/glo4.png"
-   ],
    "install": {
     "url": "https://github.com/dzwerg/Golana-DZ/releases/download/v0.2.2-beta1/felucca-0.2.2-beta1.fwsc",
     "file": "felucca-0.2.2-beta1.fwsc",
@@ -19356,7 +19376,11 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/golana",
+   "screens": [
+    "/screens/m-vave/fm-1/golana-dz-edition.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/mini-tone",
@@ -19386,10 +19410,13 @@
     "createdAt": "2026-10-17T10:10:07Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/eldontyrellcorp/Mini-Tone/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
+    "src": "/screens/m-vave/fm-1/mini-tone.png",
+    "alt": "Mini-Tone running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/mini-tone.png"
+   ],
    "install": {
     "url": "https://github.com/eldontyrellcorp/Mini-Tone/releases/download/minitone-1.0.5/minitone-1.0.5.fwsc",
     "file": "minitone-1.0.5.fwsc",
@@ -19435,10 +19462,10 @@
     "createdAt": "2026-10-25T19:14:29Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/eldontyrellcorp/Mini-Vision/HEAD/docs/controls.jpg",
-    "alt": "FM-1 controls with Felucca"
+    "src": "/screens/m-vave/fm-1/mini-vision.png",
+    "alt": "Mini-Vision running in the emulator",
+    "display": true
    },
-   "screens": [],
    "install": {
     "url": "https://github.com/eldontyrellcorp/Mini-Vision/releases/download/minivision-1.0.1/minivision-1.0.1.fwsc",
     "file": "minivision-1.0.1.fwsc",
@@ -19457,7 +19484,11 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/mini-tone",
+   "screens": [
+    "/screens/m-vave/fm-1/mini-vision.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fn-acid",
@@ -19538,8 +19569,14 @@
     "release": null,
     "createdAt": "2026-10-16T18:27:29Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/break-174.png",
+    "alt": "BREAK//174 running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/break-174.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/EremanSim/Fm1dnbchatgpt/main/releases/break174-0.2.0-alpha.fwsc",
     "file": "break174-0.2.0-alpha.fwsc",
@@ -19892,18 +19929,10 @@
     "video": "https://youtu.be/5yUCB1-OJNE"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/genkigenki/erik37/main/base/template/docs/img/screen-playing.png",
-    "alt": "Erik37 on the display",
+    "src": "/screens/m-vave/fm-1/erik37.png",
+    "alt": "Erik37 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/design/screens/play-halfpedal.png",
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/design/screens/play-halfpedal%404x.png",
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/design/screens/play-idle.png",
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/design/screens/play-idle%404x.png",
-    "https://raw.githubusercontent.com/genkigenki/erik37/main/design/screens/play-sostenuto.png"
-   ],
    "install": {
     "url": "https://github.com/genkigenki/erik37/releases/download/v1.3/erik37-fm1.fwsc",
     "file": "erik37-fm1.fwsc",
@@ -19919,7 +19948,11 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/erik37.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/matryoshka",
@@ -20192,18 +20225,10 @@
     "createdAt": "2026-10-22T11:03:17Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-playing.png",
-    "alt": "MODELAR on the display",
+    "src": "/screens/m-vave/fm-1/modelar.png",
+    "alt": "MODELAR running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-ready.png",
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/app/docs/img/screen-settings.png",
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/bars.png",
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/fx.png",
-    "https://raw.githubusercontent.com/hirakos999/MODELAR/main/docs/img/kaos-pad.png"
-   ],
    "install": {
     "url": "https://github.com/hirakos999/MODELAR/releases/download/v0.3/modelar-0.3.fwsc",
     "file": "modelar-0.3.fwsc",
@@ -20222,7 +20247,11 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/modelar.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/brutal-fm",
@@ -20254,8 +20283,14 @@
    "links": {
     "manual": "https://github.com/hiroikezawa/brutal-fm/blob/HEAD/USER_MANUAL.md"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/brutal-fm.png",
+    "alt": "BRUTAL FM running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/brutal-fm.png"
+   ],
    "install": {
     "url": "https://github.com/hiroikezawa/brutal-fm/releases/download/v0.1.5/brutal-fm-v0.1.5.fwsc",
     "file": "brutal-fm-v0.1.5.fwsc",
@@ -20478,16 +20513,10 @@
     "editor": "https://isod89.github.io/clipper-fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-grid.png",
-    "alt": "Clipper on the display",
+    "src": "/screens/m-vave/fm-1/clipper.png",
+    "alt": "Clipper running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/isod89/clipper-fm1/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/isod89/clipper-fm1/releases/download/v1.3.1/clipper-1.3.1.fwsc",
     "file": "clipper-1.3.1.fwsc",
@@ -20504,7 +20533,11 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://isod89.github.io/clipper-fm1/webapp/installer/"
+   "installPage": "https://isod89.github.io/clipper-fm1/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/clipper.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/j6",
@@ -20538,16 +20571,10 @@
     "editor": "https://github.com/JackieAlacrity2373/fm1-j6/blob/HEAD/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/JackieAlacrity2373/fm1-j6/main/fm1-base/template/docs/img/screen-playing.png",
-    "alt": "J6 on the display",
+    "src": "/screens/m-vave/fm-1/j6.png",
+    "alt": "J6 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/JackieAlacrity2373/fm1-j6/main/fm1-base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/JackieAlacrity2373/fm1-j6/main/docs/screen.png",
-    "https://raw.githubusercontent.com/JackieAlacrity2373/fm1-j6/main/fm1-base/template/docs/img/screen-ready.png",
-    "https://raw.githubusercontent.com/JackieAlacrity2373/fm1-j6/main/fm1-base/template/docs/img/screen-settings.png"
-   ],
    "install": {
     "url": "https://github.com/JackieAlacrity2373/fm1-j6/releases/download/v1.4.0/j6-1.4.0.fwsc",
     "file": "j6-1.4.0.fwsc",
@@ -20566,7 +20593,11 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/j6.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fm-1-studio-tess",
@@ -20593,18 +20624,10 @@
     "createdAt": "2026-10-16T20:53:08Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_cutoff.png",
-    "alt": "FM-1 Studio Tess on the display",
+    "src": "/screens/m-vave/fm-1/fm-1-studio-tess.png",
+    "alt": "FM-1 Studio Tess running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_cutoff.png",
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_cz_knobs.png",
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_dropping.png",
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_drum_knobs.png",
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_drum.png",
-    "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/source/docs/design/ref/stage_fm6_knobs.png"
-   ],
    "install": {
     "url": "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/firmware-candidates/studio-melodee-tess-1.4.1-dual-performance6.fwsc",
     "file": "studio-melodee-tess-1.4.1-dual-performance6.fwsc",
@@ -20623,7 +20646,11 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/melodee",
+   "screens": [
+    "/screens/m-vave/fm-1/fm-1-studio-tess.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fm1-gm",
@@ -20653,10 +20680,13 @@
     "createdAt": "2026-10-18T09:49:20Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jartificer/fm1-gm/HEAD/docs/fm1gm-promo.png",
-    "alt": "FM1-GM: the logo above a white FM-1 panel, with thumbnails for 128 sampled GM sounds, the 16-track sequencer, 64 song slots, the web song editor, the browser emulator and the 5 colour themes"
+    "src": "/screens/m-vave/fm-1/fm1-gm.png",
+    "alt": "FM1-GM running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-gm.png"
+   ],
    "install": {
     "url": "https://github.com/jartificer/fm1-gm/releases/download/v1.2.0/fm1gm.fwsc",
     "file": "fm1gm.fwsc",
@@ -20833,10 +20863,13 @@
     "video": "https://www.youtube.com/watch?v=gNi-Ny2an1c"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/gNi-Ny2an1c/hqdefault.jpg",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/fm-1-sid.png",
+    "alt": "FM-1 SID running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/fm-1-sid.png"
+   ],
    "install": {
     "url": "https://github.com/joakimeriksson/fm1-sid/releases/download/v0.4/fm1-sid-0.4.fwsc",
     "file": "fm1-sid-0.4.fwsc",
@@ -21054,11 +21087,13 @@
     "createdAt": "2026-10-18T09:46:31Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/justynroberts/fm1-finton/main/assets/logo.png",
-    "alt": "",
-    "logo": "light"
+    "src": "/screens/m-vave/fm-1/finton.png",
+    "alt": "Finton running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/finton.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/justynroberts/fm1-finton/main/web/firmware/finton.fwsc",
     "file": "finton.fwsc",
@@ -21111,18 +21146,10 @@
     "editor": "https://github.com/Kayman18/FM1-genAMB/blob/HEAD/source/web-editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/source/base/template/docs/img/screen-playing.png",
-    "alt": "genAMB on the display",
+    "src": "/screens/m-vave/fm-1/genamb.png",
+    "alt": "genAMB running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/source/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/source/docs/release-v17.99.7/00-home-row1.png",
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/source/docs/release-v17.99.7/00-home-row2.png",
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/docs/screens-1.0/garden.png",
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/docs/screens-1.0/hallucigenia-pattern.png",
-    "https://raw.githubusercontent.com/Kayman18/FM1-genAMB/HEAD/docs/screens-1.0/lfo.png"
-   ],
    "install": {
     "url": "https://github.com/Kayman18/FM1-genAMB/releases/download/v1.1/genAMB-Nature-1.1-256.fwsc",
     "file": "genAMB-Nature-1.1-256.fwsc",
@@ -21142,7 +21169,11 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/genamb.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/acultur8-x0x",
@@ -21173,18 +21204,10 @@
     "play": "https://keyboy250.github.io/fm1-x0x-acultur8/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-home.png",
-    "alt": "Acultur8 X0X on the display",
+    "src": "/screens/m-vave/fm-1/acultur8-x0x.png",
+    "alt": "Acultur8 X0X running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-home.png",
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/new/1.0-home.png",
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-303.png",
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-909.png",
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-ask.png",
-    "https://raw.githubusercontent.com/keyboy250/fm1-x0x-acultur8/main/docs/img/screen-break.png"
-   ],
    "install": {
     "url": "https://github.com/keyboy250/fm1-x0x-acultur8/releases/download/v0.1.60-stoppedtrace/x0x-0.1.59-monosteady.fwsc",
     "file": "x0x-0.1.59-monosteady.fwsc",
@@ -21204,7 +21227,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://keyboy250.github.io/fm1-x0x-acultur8/install/"
+   "installPage": "https://keyboy250.github.io/fm1-x0x-acultur8/install/",
+   "sharedImageOf": "m-vave/fm-1/x0x",
+   "screens": [
+    "/screens/m-vave/fm-1/acultur8-x0x.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/amb-1-evolved",
@@ -21418,10 +21445,13 @@
     "createdAt": "2026-10-20T22:27:58Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/kpalaniuk/gnomad-firmware/HEAD/tests/gn_screens/easy-3c-pick.png",
-    "alt": "The picture picker: the Gnome in the middle, organ, bells and drums around it"
+    "src": "/screens/m-vave/fm-1/gnomad.png",
+    "alt": "Gnomad running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/gnomad.png"
+   ],
    "install": {
     "url": "https://github.com/kpalaniuk/gnomad-firmware/releases/download/v1.0.0-r12/gnomad-v1-115e11e.fwsc",
     "file": "gnomad-v1-115e11e.fwsc",
@@ -21822,10 +21852,10 @@
     "editor": "https://mentalcells.github.io/ambwave/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/mentalcells/ambwave/master/docs/controls.jpg",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/ambwave.png",
+    "alt": "AmbWave running in the emulator",
+    "display": true
    },
-   "screens": [],
    "install": {
     "url": "https://github.com/mentalcells/ambwave/releases/download/v0.1.0/ambwave-0.1.0.fwsc",
     "file": "ambwave-0.1.0.fwsc",
@@ -21845,7 +21875,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://mentalcells.github.io/ambwave/install/"
+   "installPage": "https://mentalcells.github.io/ambwave/install/",
+   "sharedImageOf": "m-vave/fm-1/mini-tone",
+   "screens": [
+    "/screens/m-vave/fm-1/ambwave.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/nu-metal-skratchmaster-pro",
@@ -21935,18 +21969,10 @@
     "editor": "https://michaeljsmalley.github.io/synthesthetic/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-grid.png",
-    "alt": "Synthesthetic on the display",
+    "src": "/screens/m-vave/fm-1/synthesthetic.png",
+    "alt": "Synthesthetic running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/images/m4-first-live-frame.png",
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/assets/screens/layer-steps.png",
-    "https://raw.githubusercontent.com/michaeljsmalley/synthesthetic/main/docs/upstream-dinghy/screen.png"
-   ],
    "install": {
     "url": "https://github.com/michaeljsmalley/synthesthetic/releases/download/v0.3-beta/synthesthetic-0.3.fwsc",
     "file": "synthesthetic-0.3.fwsc",
@@ -21963,7 +21989,11 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://michaeljsmalley.github.io/synthesthetic/webapp/installer/"
+   "installPage": "https://michaeljsmalley.github.io/synthesthetic/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/synthesthetic.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/felucca-mpe",
@@ -22036,18 +22066,10 @@
     "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-home.png",
-    "alt": "X0X-RMX on the display",
+    "src": "/screens/m-vave/fm-1/x0x-rmx.png",
+    "alt": "X0X-RMX running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-home.png",
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/new/1.0-home.png",
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-303.png",
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-909.png",
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-ask.png",
-    "https://raw.githubusercontent.com/Mr-Roboto/fm1-x0x-rmx/main/docs/img/screen-break.png"
-   ],
    "install": {
     "url": "https://github.com/Mr-Roboto/fm1-x0x-rmx/releases/download/v1.1.0/x0x-1.1.0.fwsc",
     "file": "x0x-1.1.0.fwsc",
@@ -22064,7 +22086,11 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://mr-roboto.github.io/fm1-x0x-rmx/install/"
+   "installPage": "https://mr-roboto.github.io/fm1-x0x-rmx/install/",
+   "sharedImageOf": "m-vave/fm-1/x0x",
+   "screens": [
+    "/screens/m-vave/fm-1/x0x-rmx.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fmer",
@@ -22215,10 +22241,13 @@
     "manual": "https://github.com/npi3pak/fm1-gator/blob/HEAD/docs/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/npi3pak/fm1-gator/HEAD/docs/img/gator-pages.png",
-    "alt": "The pages"
+    "src": "/screens/m-vave/fm-1/gator.png",
+    "alt": "GATOR running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/gator.png"
+   ],
    "install": {
     "url": "https://github.com/npi3pak/fm1-gator/releases/download/v0.6/gator-0.6.fwsc",
     "file": "gator-0.6.fwsc",
@@ -22438,10 +22467,13 @@
     "play": "https://ograndebe.github.io/fm1wheel/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ograndebe/fm1wheel/main/docs/img/emulator.png",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/fm1-wheel.png",
+    "alt": "fm1-wheel running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-wheel.png"
+   ],
    "install": {
     "url": "https://github.com/ograndebe/fm1wheel/releases/download/v0.2.2/fm1-wheel-0.2.2.fwsc",
     "file": "fm1-wheel-0.2.2.fwsc",
@@ -22493,8 +22525,14 @@
    "links": {
     "play": "https://owenkirby.github.io/carnac-os/play/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/carnac-os.png",
+    "alt": "Carnac OS running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/carnac-os.png"
+   ],
    "install": {
     "url": "https://github.com/OwenKirby/carnac-os/releases/download/v0.9.6/carnac-0.9.6.fwsc",
     "file": "carnac-0.9.6.fwsc",
@@ -23016,10 +23054,13 @@
     "createdAt": "2026-10-18T22:03:17Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/rcell233/OpenIFW-fm1/HEAD/docs/evidence/breath-live-rc14.png",
-    "alt": "实际 C 固件 LCD：同一气息在主页与曲线页的读数，以及增强气息后光点的位置"
+    "src": "/screens/m-vave/fm-1/openifw-fm1.png",
+    "alt": "OpenIFW-fm1 running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/openifw-fm1.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/rcell233/OpenIFW-fm1/main/firmware-bin/OpenIFW-FM1-0.4.7-rc1.fwsc",
     "file": "OpenIFW-FM1-0.4.7-rc1.fwsc",
@@ -23312,10 +23353,13 @@
     "play": "https://seajaysec.github.io/386-DX-FM1-KaraokeBot/emu/"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/6pK_k7b8pGM/maxresdefault.jpg",
-    "alt": "The 386DX trailer"
+    "src": "/screens/m-vave/fm-1/386dx.png",
+    "alt": "386DX running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/386dx.png"
+   ],
    "install": {
     "url": "https://github.com/seajaysec/386-DX-FM1-KaraokeBot/releases/download/v2.0/386dx-2.0.fwsc",
     "file": "386dx-2.0.fwsc",
@@ -23476,10 +23520,13 @@
     "createdAt": "2026-10-12T03:24:16Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/spike-the-percussionist/noiz_demons/HEAD/docs/img/splash.gif",
-    "alt": "The NOIZ DEMONS boot splash"
+    "src": "/screens/m-vave/fm-1/noiz-demons.png",
+    "alt": "NOIZ DEMONS running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/noiz-demons.png"
+   ],
    "install": {
     "url": "https://github.com/SPIKE-the-Percussionist/noiz_demons/releases/download/v666/noiz_demons.fwsc",
     "file": "noiz_demons.fwsc",
@@ -23643,11 +23690,13 @@
     "createdAt": "2026-10-25T04:13:03Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/thecemeterygates/masif-fm1/main/assets/logo/sloop-logo.png",
-    "alt": "",
-    "logo": "dark"
+    "src": "/screens/m-vave/fm-1/masif.png",
+    "alt": "MASIF running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/masif.png"
+   ],
    "install": {
     "url": "https://github.com/thecemeterygates/masif-fm1/releases/download/v0.1/masif-0.1.fwsc",
     "file": "masif-0.1.fwsc",
@@ -24040,10 +24089,13 @@
     "editor": "https://twistedgenetics.github.io/DREADNOUGHT/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/TwistedGenetics/DREADNOUGHT/main/docs/ui-mock.png",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/dreadnought.png",
+    "alt": "DREADNOUGHT running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/dreadnought.png"
+   ],
    "install": {
     "url": "https://github.com/TwistedGenetics/DREADNOUGHT/releases/download/v0.44/DREADNOUGHT-0.44.fwsc",
     "file": "DREADNOUGHT-0.44.fwsc",
@@ -24400,8 +24452,14 @@
    "links": {
     "manual": "https://kclack.github.io/acid-fm1/guide.html"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/acid-fm1.png",
+    "alt": "ACID FM1 running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/acid-fm1.png"
+   ],
    "install": {
     "url": "https://github.com/kclack/acid-fm1/releases/download/v0.1.0/acid-fm1-0.1.0.fwsc",
     "file": "acid-fm1-0.1.0.fwsc",
@@ -24928,8 +24986,14 @@
     "play": "https://kashiwayo-593.github.io/uta-box/play/",
     "editor": "https://kashiwayo-593.github.io/uta-box/editor/"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/uta-box.png",
+    "alt": "UTA BOX running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/uta-box.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/Kashiwayo-593/uta-box/main/firmware/utabox-rose.fwsc",
     "file": "utabox-rose.fwsc",
@@ -25196,10 +25260,13 @@
     "createdAt": "2026-10-13T15:56:27Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ChanceTheMaker/gamedude-fm1-smk/main/web/artwork/game-court.png",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/gamedude.png",
+    "alt": "GameDude running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/gamedude.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/ChanceTheMaker/gamedude-fm1-smk/main/web/firmware/fm1-original.fwsc",
     "file": "fm1-original.fwsc",
@@ -25244,8 +25311,14 @@
    "links": {
     "manual": "https://www.nesdev.org/wiki/AxROM"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/nesynth.png",
+    "alt": "NESynth running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/nesynth.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/ChanceTheMaker/NESynth-FM1-SMK/main/web/firmware/fm1-original.fwsc",
     "file": "fm1-original.fwsc",
@@ -25464,8 +25537,14 @@
     },
     "createdAt": "2026-10-17T08:37:51Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/transitfm1.png",
+    "alt": "TransitFM1 running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/transitfm1.png"
+   ],
    "install": {
     "url": "https://github.com/Quixotic7/TransitFM1/releases/download/v0.1.4/transit-0.1.4.fwsc",
     "file": "transit-0.1.4.fwsc",
@@ -28512,11 +28591,13 @@
     "createdAt": "2026-10-19T23:34:41Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/gybe808-dotcom/FeluccaWavetableOdeathMod/main/felucca-odeath-logo.svg",
-    "alt": "",
-    "logo": "dark"
+    "src": "/screens/m-vave/fm-1/felucca-wavetable-odeath-mod.png",
+    "alt": "Felucca Wavetable Odeath Mod running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/felucca-wavetable-odeath-mod.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/gybe808-dotcom/FeluccaWavetableOdeathMod/main/firmware/felucca.fwsc",
     "file": "felucca.fwsc",
@@ -28563,11 +28644,7 @@
     "release": null,
     "createdAt": "2026-10-18T17:30:31Z"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/stanleygurvich/FeluccaMPE/main/docs/controls.jpg",
-    "alt": ""
-   },
-   "screens": [],
+   "image": null,
    "install": {
     "url": "https://raw.githubusercontent.com/stanleygurvich/FeluccaMPE/main/prebuilt/felucca-mpe-1.6.1.fwsc",
     "file": "felucca-mpe-1.6.1.fwsc",
@@ -28585,7 +28662,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/mini-tone"
   },
   {
    "id": "m-vave/fm-1/sardab",
@@ -28680,10 +28758,13 @@
     "editor": "https://thomasgregorymarsden-code.github.io/Felucca-opx/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/thomasgregorymarsden-code/Felucca-opx/HEAD/docs/opx-screens.png",
-    "alt": "OPX on the FM-1: ALGO with a chart, the USER matrix, and OPERATORS with an FM and a FILTER operator"
+    "src": "/screens/m-vave/fm-1/felucca-opx.png",
+    "alt": "Felucca-opx running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/felucca-opx.png"
+   ],
    "install": {
     "url": "https://github.com/thomasgregorymarsden-code/Felucca-opx/releases/download/v0.2.0/opx-0.2.0.fwsc",
     "file": "opx-0.2.0.fwsc",
@@ -28733,18 +28814,10 @@
     "play": "https://eremansim.github.io/ChoralRootj-6/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-idle.png",
-    "alt": "ChoralRoot J-6 on the display",
+    "src": "/screens/m-vave/fm-1/choralroot-j-6.png",
+    "alt": "ChoralRoot J-6 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-idle.png",
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/docs/manual/play-menu.png",
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-chord.png",
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-editor.png",
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/web/site/img/screen-filter.png",
-    "https://raw.githubusercontent.com/EremanSim/ChoralRootj-6/main/docs/manual/chord.png"
-   ],
    "install": {
     "url": "https://github.com/EremanSim/ChoralRootj-6/releases/download/v0.23-j6/choralroot-0.23-j6.fwsc",
     "file": "choralroot-0.23-j6.fwsc",
@@ -28764,7 +28837,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://eremansim.github.io/ChoralRootj-6/webapp/installer/"
+   "installPage": "https://eremansim.github.io/ChoralRootj-6/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/choralroot",
+   "screens": [
+    "/screens/m-vave/fm-1/choralroot-j-6.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/tessera-melodee-tess",
@@ -28862,10 +28939,13 @@
     "editor": "https://fenderberg.github.io/fm1-nc-companion/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/fenderberg/fm1-nc-companion/HEAD/docs/ncc-emulator.jpg",
-    "alt": "NCC running in the browser emulator, on a purple FM-1"
+    "src": "/screens/m-vave/fm-1/ncc-novation-circuit-companion.png",
+    "alt": "NCC (Novation Circuit Companion) running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/ncc-novation-circuit-companion.png"
+   ],
    "install": {
     "url": "https://github.com/fenderberg/fm1-nc-companion/releases/download/v0.7/ncc-0.7.fwsc",
     "file": "ncc-0.7.fwsc",
@@ -28968,16 +29048,10 @@
     "createdAt": "2026-10-28T10:16:51Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-grid.png",
-    "alt": "SPAMPY on the display",
+    "src": "/screens/m-vave/fm-1/spampy.png",
+    "alt": "SPAMPY running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/Spampy-Droid/SPAMPY-0.0-r949/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949/releases/download/v1.2-r080/spampy-1.2-r080.fwsc",
     "file": "spampy-1.2-r080.fwsc",
@@ -28993,7 +29067,11 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/spampy.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/fiendbox",
@@ -29084,16 +29162,10 @@
     "manual": "https://github.com/y6zkcqnf5r-hue/fm1-fm80s/blob/HEAD/GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-grid.png",
-    "alt": "FM80S on the display",
+    "src": "/screens/m-vave/fm-1/fm80s.png",
+    "alt": "FM80S running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/docs/firmware/sloop-2.5.fwsc",
     "file": "sloop-2.5.fwsc",
@@ -29109,7 +29181,11 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/fm80s.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/sloop-dx7-banks",
@@ -29139,17 +29215,7 @@
     "manual": "https://github.com/majnikool/sloop-fm1/blob/HEAD/SLOOP.md",
     "editor": "https://majnikool.github.io/sloop-fm1/webapp/editor/"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/majnikool/sloop-fm1/main/assets/screens/live-grid.png",
-    "alt": "SLOOP DX7 Banks on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/majnikool/sloop-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/majnikool/sloop-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/majnikool/sloop-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/majnikool/sloop-fm1/main/assets/screens/layer-steps.png"
-   ],
+   "image": null,
    "install": {
     "url": "https://github.com/majnikool/sloop-fm1/releases/download/v2.5-b28-test/sloop-2.5-b28.fwsc",
     "file": "sloop-2.5-b28.fwsc",
@@ -29166,7 +29232,8 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://majnikool.github.io/sloop-fm1/webapp/installer/"
+   "installPage": "https://majnikool.github.io/sloop-fm1/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop"
   },
   {
    "id": "m-vave/fm-1/sloop-floyd-fm",
@@ -29199,17 +29266,7 @@
     "manual": "https://github.com/renebohne/sloop-fm1/blob/HEAD/GUIDE.md",
     "editor": "https://renebohne.github.io/sloop-fm1/webapp/editor/"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-grid.png",
-    "alt": "SLOOP Floyd FM on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/renebohne/sloop-fm1/main/assets/screens/layer-steps.png"
-   ],
+   "image": null,
    "install": {
     "url": "https://github.com/renebohne/sloop-fm1/releases/download/v2.4/felucca-2.4.fwsc",
     "file": "felucca-2.4.fwsc",
@@ -29226,7 +29283,8 @@
     "reasons": []
    },
    "added": "2026-12-06",
-   "installPage": "https://renebohne.github.io/sloop-fm1/webapp/installer/"
+   "installPage": "https://renebohne.github.io/sloop-fm1/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop"
   },
   {
    "id": "m-vave/fm-1/fm-dub",
@@ -29256,16 +29314,10 @@
     "manual": "https://github.com/imijes/fm-dub/blob/HEAD/GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/imijes/fm-dub/main/assets/screens/live-grid.png",
-    "alt": "fm-dub on the display",
+    "src": "/screens/m-vave/fm-1/fm-dub.png",
+    "alt": "fm-dub running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/imijes/fm-dub/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/imijes/fm-dub/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/imijes/fm-dub/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/imijes/fm-dub/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://raw.githubusercontent.com/imijes/fm-dub/main/docs/firmware/sloop-2.5.fwsc",
     "file": "sloop-2.5.fwsc",
@@ -29284,7 +29336,11 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/fm-dub.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/shifl",
@@ -29318,16 +29374,10 @@
     "manual": "https://github.com/schwartzworld/shifl/blob/HEAD/SHIFL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/schwartzworld/shifl/main/assets/screens/live-grid.png",
-    "alt": "shifl on the display",
+    "src": "/screens/m-vave/fm-1/shifl.png",
+    "alt": "shifl running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/schwartzworld/shifl/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/schwartzworld/shifl/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/schwartzworld/shifl/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/schwartzworld/shifl/main/assets/screens/layer-steps.png"
-   ],
    "install": {
     "url": "https://github.com/schwartzworld/shifl/releases/download/v1.0.0/felucca.fwsc",
     "file": "felucca.fwsc",
@@ -29347,7 +29397,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://shifl.netlify.app/webapp/installer/"
+   "installPage": "https://shifl.netlify.app/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/shifl.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/merthsloop",
@@ -29377,17 +29431,7 @@
     "manual": "https://github.com/merthsoft/sloop-fm1/blob/HEAD/GUIDE.md#sound-explorer",
     "editor": "https://merthsoft.github.io/sloop-fm1/webapp/editor/"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/assets/screens/live-grid.png",
-    "alt": "MerthSloop on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/assets/screens/layer-steps.png"
-   ],
+   "image": null,
    "install": {
     "url": "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/docs/firmware/sloop-2.8.3.fwsc",
     "file": "sloop-2.8.3.fwsc",
@@ -29407,7 +29451,8 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://merthsoft.github.io/sloop-fm1/webapp/installer/"
+   "installPage": "https://merthsoft.github.io/sloop-fm1/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop"
   },
   {
    "id": "m-vave/fm-1/videodrome",
@@ -29436,17 +29481,7 @@
    "links": {
     "manual": "https://github.com/Leeman1982/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-grid.png",
-    "alt": "Videodrome on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/assets/screens/layer-steps.png"
-   ],
+   "image": null,
    "install": {
     "url": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/docs/firmware/sloop-2.8.fwsc",
     "file": "sloop-2.8.fwsc",
@@ -29465,7 +29500,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/sloop"
   },
   {
    "id": "m-vave/fm-1/karma",
@@ -29500,18 +29536,10 @@
     "editor": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/editor/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-grid.png",
-    "alt": "KARMA on the display",
+    "src": "/screens/m-vave/fm-1/karma.png",
+    "alt": "KARMA running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/docs/img/home.png",
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/assets/screens/layer-steps.png",
-    "https://raw.githubusercontent.com/eatyourgreensstudio-dotcom/karma-fm1/main/web/landing/img/home.png"
-   ],
    "install": {
     "url": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/download/v3.1.6/karma-3.1.6.fwsc",
     "file": "karma-3.1.6.fwsc",
@@ -29530,7 +29558,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/installer/"
+   "installPage": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/karma.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/mashine-4-mpe",
@@ -29620,8 +29652,14 @@
     },
     "createdAt": "2026-10-17T08:14:27Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/fm-1-pocket-guitar.png",
+    "alt": "FM-1 Pocket Guitar running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/fm-1-pocket-guitar.png"
+   ],
    "install": {
     "url": "https://github.com/xMagElonx/fm1-guitar/releases/download/b1.6.2/fm1-guitar-b1.6.2.fwsc",
     "file": "fm1-guitar-b1.6.2.fwsc",
@@ -29667,8 +29705,14 @@
     "release": null,
     "createdAt": "2026-10-02T09:41:00Z"
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "/screens/m-vave/fm-1/fm-1-b-boy-edition.png",
+    "alt": "FM-1 B-Boy Edition running in the emulator",
+    "display": true
+   },
+   "screens": [
+    "/screens/m-vave/fm-1/fm-1-b-boy-edition.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/friendsmakenoise-prog/fm1-pocket-sampler/HEAD/hardware/ac791n/reference/FM803_authenticated_playable.fwsc",
     "file": "FM803_authenticated_playable.fwsc",
@@ -29777,10 +29821,13 @@
     "play": "https://subcity.at/demo/fm1-glider/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ttreu/fm1-glider/HEAD/docs/img/panel.webp",
-    "alt": "GLIDER on the FM-1 (browser simulator): four tones latched, glides on the black keys"
+    "src": "/screens/m-vave/fm-1/glider.png",
+    "alt": "GLIDER running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/glider.png"
+   ],
    "install": {
     "url": "https://github.com/ttreu/fm1-glider/releases/download/v0.5.0-beta/FM1-GLIDER.fwsc",
     "file": "FM1-GLIDER.fwsc",
@@ -29831,10 +29878,13 @@
     "play": "https://subcity.at/demo/fm1-glitch-drums/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ttreu/fm1-glitch/HEAD/docs/img/panel-2.webp",
-    "alt": "GLITCH on the FM-1 (browser simulator): a microsound beat running"
+    "src": "/screens/m-vave/fm-1/glitch.png",
+    "alt": "GLITCH running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/glitch.png"
+   ],
    "install": {
     "url": "https://github.com/ttreu/fm1-glitch/releases/download/v0.3.0-beta/FM1-GLITCH.fwsc",
     "file": "FM1-GLITCH.fwsc",
@@ -29885,10 +29935,13 @@
     "play": "https://subcity.at/demo/fm1-arphony/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/ttreu/fm1-arphony/HEAD/docs/img/panel.webp",
-    "alt": "ARPHONY on the FM-1 (browser simulator): the display coloured by the chord, the knob boxes and the riff"
+    "src": "/screens/m-vave/fm-1/arphony.png",
+    "alt": "ARPHONY running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/arphony.png"
+   ],
    "install": {
     "url": "https://github.com/ttreu/fm1-arphony/releases/download/v0.4.0-beta/FM1-ARPHONY.fwsc",
     "file": "FM1-ARPHONY.fwsc",
@@ -30001,10 +30054,13 @@
     "play": "https://jartificer.github.io/fm1-trax/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jartificer/fm1-trax/HEAD/docs/fm1trax-collage.png",
-    "alt": "Various views of the FM1TRAX firmware, with the intro screen at the center"
+    "src": "/screens/m-vave/fm-1/fm1-trax.png",
+    "alt": "FM1-TRAX running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/fm1-trax.png"
+   ],
    "install": {
     "url": "https://github.com/jartificer/fm1-trax/releases/download/v0.9.6/fm1trax.fwsc",
     "file": "fm1trax.fwsc",
@@ -30358,10 +30414,13 @@
     "play": "https://apiel.github.io/fm1-lila/emulator/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/apiel/fm1-lila/HEAD/docs/img/worlds.png",
-    "alt": "The worlds"
+    "src": "/screens/m-vave/fm-1/lila.png",
+    "alt": "LILA running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/lila.png"
+   ],
    "install": {
     "url": "https://raw.githubusercontent.com/apiel/fm1-lila/main/dist/lila-1.3-beta.fwsc",
     "file": "lila-1.3-beta.fwsc",
@@ -30542,18 +30601,10 @@
     "play": "https://historyofsky.github.io/m-pyre/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/live-grid.png",
-    "alt": "M-PYRE on the display",
+    "src": "/screens/m-vave/fm-1/m-pyre.png",
+    "alt": "M-PYRE running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/live-grid.png",
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/live-tracks.png",
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/mpyre/live.png",
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/layer-punch-on.png",
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/layer-steps.png",
-    "https://raw.githubusercontent.com/HistoryOfSky/m-pyre/main/assets/screens/mpyre/amp.png"
-   ],
    "install": {
     "url": "https://github.com/HistoryOfSky/m-pyre/releases/download/v1.0.3/m-pyre-1.0.3.fwsc",
     "file": "m-pyre-1.0.3.fwsc",
@@ -30572,7 +30623,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://historyofsky.github.io/m-pyre/webapp/installer/"
+   "installPage": "https://historyofsky.github.io/m-pyre/webapp/installer/",
+   "sharedImageOf": "m-vave/fm-1/sloop",
+   "screens": [
+    "/screens/m-vave/fm-1/m-pyre.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/jamesos",
@@ -30834,18 +30889,10 @@
     "play": "https://chasedeanda.github.io/cord-fm1/play/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/home.png",
-    "alt": "CORD on the display",
+    "src": "/screens/m-vave/fm-1/cord.png",
+    "alt": "CORD running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/home.png",
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home-groove.png",
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-home.png",
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/cat-play-settings.png",
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home-groove.png",
-    "https://raw.githubusercontent.com/chasedeanda/cord-fm1/main/docs/images/house-style/devil-home.png"
-   ],
    "install": {
     "url": "https://github.com/chasedeanda/cord-fm1/releases/download/v1.0.3/cord-1.0.3.fwsc",
     "file": "cord-1.0.3.fwsc",
@@ -30864,7 +30911,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://chasedeanda.github.io/cord-fm1/install/"
+   "installPage": "https://chasedeanda.github.io/cord-fm1/install/",
+   "sharedImageOf": "m-vave/fm-1/coralflower",
+   "screens": [
+    "/screens/m-vave/fm-1/cord.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/obssynth",
@@ -31019,10 +31070,13 @@
     "manual": "https://github.com/MammothCheese/SPLITMILK/blob/HEAD/docs/USER_GUIDE.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MammothCheese/SPLITMILK/HEAD/docs/card.png",
-    "alt": "SPLITMILK"
+    "src": "/screens/m-vave/fm-1/splitmilk.png",
+    "alt": "SPLITMILK running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/splitmilk.png"
+   ],
    "install": {
     "url": "https://github.com/MammothCheese/SPLITMILK/releases/download/v1.0/splitmilk-1.0.fwsc",
     "file": "splitmilk-1.0.fwsc",
@@ -31392,10 +31446,13 @@
     "manual": "https://github.com/MadMooneyham/penumbra/blob/HEAD/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MadMooneyham/penumbra/HEAD/assets/card.png",
-    "alt": "Penumbra: the Lunar Eclipse Forge mark in an eclipse's corona"
+    "src": "/screens/m-vave/fm-1/penumbra.png",
+    "alt": "Penumbra running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/penumbra.png"
+   ],
    "install": {
     "url": "https://github.com/MadMooneyham/Penumbra/releases/download/v1.14/penumbra-1.14.fwsc",
     "file": "penumbra-1.14.fwsc",
@@ -31445,10 +31502,13 @@
     "createdAt": "2026-11-20T15:56:37Z"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MaxMaximoff/volna/main/docs/card.png",
-    "alt": ""
+    "src": "/screens/m-vave/fm-1/volna.png",
+    "alt": "Volna running in the emulator",
+    "display": true
    },
-   "screens": [],
+   "screens": [
+    "/screens/m-vave/fm-1/volna.png"
+   ],
    "install": {
     "url": "https://github.com/MaxMaximoff/volna/releases/download/v1.1/volna-1.1.fwsc",
     "file": "volna-1.1.fwsc",
@@ -31561,18 +31621,10 @@
     "play": "https://leonardolopezchavira.github.io/sq80-fm1/emu/"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-playing.png",
-    "alt": "SQ-80 for FM-1 on the display",
+    "src": "/screens/m-vave/fm-1/sq-80-for-fm-1.png",
+    "alt": "SQ-80 for FM-1 running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/app/docs/img/play.png",
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-ready.png",
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/examples/ble_own/docs/img/screen-settings.png",
-    "https://raw.githubusercontent.com/leonardolopezchavira/sq80-fm1/main/fm1/base/template/docs/img/screen-ready.png"
-   ],
    "install": {
     "url": "https://github.com/leonardolopezchavira/sq80-fm1/releases/download/v0.14.0/sq80-0.14.0.fwsc",
     "file": "sq80-0.14.0.fwsc",
@@ -31591,7 +31643,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://leonardolopezchavira.github.io/sq80-fm1/install/"
+   "installPage": "https://leonardolopezchavira.github.io/sq80-fm1/install/",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/sq-80-for-fm-1.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/melisma",
@@ -31926,14 +31982,7 @@
     "release": null,
     "createdAt": "2026-10-18T16:26:53Z"
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/fabiomassimopasquazzi/dinghy/main/docs/screen.png",
-    "alt": "EXTRATONE CORE on the display",
-    "display": true
-   },
-   "screens": [
-    "https://raw.githubusercontent.com/fabiomassimopasquazzi/dinghy/main/docs/screen.png"
-   ],
+   "image": null,
    "quality": {
     "tier": "experiment",
     "score": 7,
@@ -31943,7 +31992,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "sharedImageOf": "m-vave/fm-1/oplbox"
   },
   {
    "id": "m-vave/fm-1/patchwerk",
@@ -31977,18 +32027,10 @@
     "cheatsheet": "https://mattkuebrich.com/patchwerk/cheatsheet.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/base/template/docs/img/screen-playing.png",
-    "alt": "Patchwerk on the display",
+    "src": "/screens/m-vave/fm-1/patchwerk.png",
+    "alt": "Patchwerk running in the emulator",
     "display": true
    },
-   "screens": [
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/base/template/docs/img/screen-playing.png",
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/base/template/docs/img/screen-ready.png",
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/base/template/docs/img/screen-settings.png",
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/submission/screenshots/01_patch.png",
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/submission/screenshots/02_matrix.png",
-    "https://raw.githubusercontent.com/MattKuebrich/patchwerk/main/submission/screenshots/03_song.png"
-   ],
    "install": {
     "url": "https://github.com/MattKuebrich/patchwerk/releases/download/v1.0.3/patchwerk-v1.0.3.fwsc",
     "file": "patchwerk-v1.0.3.fwsc",
@@ -32007,7 +32049,11 @@
     ]
    },
    "added": "2026-12-06",
-   "installPage": "https://mattkuebrich.com/patchwerk/"
+   "installPage": "https://mattkuebrich.com/patchwerk/",
+   "sharedImageOf": "m-vave/fm-1/fm1-base",
+   "screens": [
+    "/screens/m-vave/fm-1/patchwerk.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/trumpagotchi",

@@ -28,5 +28,56 @@
       "until": "2026-12-18"
     }
   ],
-  "hidden": []
+  "hidden": [
+    {
+      "id": "elektron/digitakt/digiemu",
+      "reason": "Doppelt: Projekt zu elekloader/digiemu umgezogen, steht als digiemu (2)",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "elektron/digitakt-ii/digikit",
+      "reason": "Doppelt: Projekt zu ElekLabs/digikit umgezogen, steht beim Digitakt",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/felucca-8-patterns-2",
+      "reason": "Doppelt: beide Adressen führen zu echoe/argo_fm1",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/tessera-melodee-tess",
+      "reason": "Doppelt: melodee-tess wurde in Tessera umbenannt",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/terkinstein",
+      "reason": "Doppelt: TERKINSTEIN wurde in Crepuscular Homunculus umbenannt",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "elektron/machinedrum/elektron-machinedrum-fw",
+      "reason": "Doppelt: gleicher Maker und gleiches README wie Machinedrum firmware",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "polyend/tracker/ptsdj-2",
+      "reason": "Doppelt: Kopie von ptsdj (hostingghosts) mit gleichem README",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/fm1-flasher-py",
+      "reason": "Doppelt: nur eine Datei aus fm1-custom-fw",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/usb-key-dongle-notes",
+      "reason": "Doppelt: nur ein Dokument aus Lunar Modulator",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "rossum-electro-music/sp-1200/mod-pr4x1s-2",
+      "reason": "Doppelt: dasselbe Projekt wie mod_pr4x1s (Website)",
+      "at": "2026-12-07"
+    }
+  ]
 }

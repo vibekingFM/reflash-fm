@@ -15,6 +15,7 @@ import { INSTALL_MODELS, findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
 import { findInstallPages } from "./install-pages.mjs";
 import { applyCaptures } from "./captures.mjs";
+import { dropSharedImages } from "./shared-images.mjs";
 import { rateQuality } from "./quality.mjs";
 import { discover } from "./discover.mjs";
 import { FM1_HINTS, FM1_LIST, GAME, mergeFm1, parseAroum, parseAwesomeFm1 } from "./sources-fm1.mjs";
@@ -175,6 +176,9 @@ async function enrich(entries) {
     else {
       const d = repo.data;
       Object.assign(entry, {
+        // The repository's current name: GitHub forwards a renamed or moved repository from its old address.
+        fullName: d.full_name,
+        fork: d.fork,
         stars: d.stargazers_count,
         license: d.license?.spdx_id && d.license.spdx_id !== "NOASSERTION" ? d.license.spdx_id : null,
         pushedAt: d.pushed_at,
@@ -231,6 +235,27 @@ async function main() {
   console.log(`GitHub search: ${mergeFm1(entries, await discover(devices, TOKEN, DISCOVER_CACHE))} new projects`);
   const cache = await enrich(entries);
 
+  // Renamed or moved repositories (owner, 2026-12-07: duplicates on the site): two list entries whose addresses
+  // lead to the same repository are one project. The entry that already uses the current address stays, else the
+  // first one; the other is dropped. Entries with the very same address on several devices are left alone.
+  const current = (url) => {
+    const r = githubRepo(url);
+    const name = r && cache[`${r.owner}/${r.repo}`.toLowerCase()]?.fullName;
+    return r && name ? { r, name, url: url.replace(/^(https?:\/\/(?:www\.)?github\.com\/)[^/#?]+\/[^/#?]+/i, `$1${name}`) } : null;
+  };
+  const byRepo = new Map();
+  for (const e of entries) {
+    const c = current(e.url);
+    if (c) byRepo.set(c.url.toLowerCase().replace(/\/$/, ""), [...(byRepo.get(c.url.toLowerCase().replace(/\/$/, "")) ?? []), e]);
+  }
+  const renamedAway = new Set();
+  for (const group of byRepo.values()) {
+    if (new Set(group.map((e) => e.url.toLowerCase())).size < 2) continue;
+    const keep = group.find((e) => current(e.url).url.toLowerCase() === e.url.toLowerCase()) ?? group[0];
+    for (const e of group) if (e !== keep && e.url.toLowerCase() !== keep.url.toLowerCase()) renamedAway.add(e);
+  }
+  if (renamedAway.size) console.log(`Renamed repositories: dropped ${renamedAway.size} duplicate entries`);
+
   const brands = new Map();
   const firmwares = [];
   const usedIds = new Set();
@@ -247,9 +272,15 @@ async function main() {
     for (let i = 2; usedIds.has(id); i++) id = `${brandSlug}/${deviceSlug}/${slug}-${i}`;
     usedIds.add(id);
     slug = id.split("/")[2];
+    // Dropped after its id is taken, so the ids of the other entries stay as they were.
+    if (renamedAway.has(e)) continue;
 
+    const g0 = githubRepo(e.url);
+    const g = g0 ? cache[`${g0.owner}/${g0.repo}`.toLowerCase()] : null;
+    // Links and the maker's name follow a renamed repository to its current address.
+    const moved = current(e.url);
+    if (moved) e.url = moved.url;
     const repo = githubRepo(e.url);
-    const g = repo ? cache[`${repo.owner}/${repo.repo}`.toLowerCase()] : null;
     // Entries from the hint list have no text of their own; a gone repository is dropped.
     if (e.via && (g?.notFound || (!e.description && !g))) {
       usedIds.delete(id);
@@ -297,6 +328,8 @@ async function main() {
   await findImages(catalog.firmwares, IMG_CACHE);
   await findPackages(catalog.firmwares, PKG_CACHE);
   await findInstallPages(catalog.firmwares, INSTALL_CACHE);
+  const curation = JSON.parse(await readFile(path.join(ROOT, "src", "data", "curation.json"), "utf8"));
+  await dropSharedImages(catalog.firmwares, path.join(ROOT, "data", "image-hash-cache.json"), new Set((curation.hidden ?? []).map((h) => h.id)));
   await applyCaptures(catalog.firmwares);
   await rateQuality(catalog.firmwares, QUALITY_CACHE);
 

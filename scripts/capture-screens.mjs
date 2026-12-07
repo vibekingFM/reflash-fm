@@ -39,12 +39,13 @@ async function capture(page, f) {
     if (r.url() === pkgUrl && r.ok()) loaded = true;
   });
   await page.goto(`${EMULATOR[`${f.brand}/${f.device}`]}?${params}`, { waitUntil: "load", timeout: 60000 });
-  // The page fetches the package after load; Start before that boots nothing.
+  // The emulator fetches a linked package only once Start is pressed (since its December 2026 update; before, it
+  // fetched on load). Give the page a moment to set up, press Start, then wait for our package.
   await page.waitForTimeout(3500);
-  for (let i = 0; !loaded && i < 10; i++) await page.waitForTimeout(1000);
-  if (!loaded) throw new Error(`package did not load from ${ORIGIN}`);
   await page.click("#start");
   const started = Date.now();
+  for (let i = 0; !loaded && i < 15; i++) await page.waitForTimeout(1000);
+  if (!loaded) throw new Error(`package did not load from ${ORIGIN}`);
   await page.waitForTimeout(2500);
   await page.click("#bigscreen");
   await page.waitForTimeout(BOOT_MS - 2500);
