@@ -25,8 +25,7 @@ export default function DevicesPage() {
           Which synth do you have?
         </h1>
         <p className="mt-3 max-w-[65ch] text-lg text-fg-2">
-          {choices.length} devices from {makers} makers. Pick the maker, then your device. Your choice is remembered in this
-          browser.
+          {choices.length} devices from {makers} makers. Pick the maker, then your device.
         </p>
         <SynthPicker devices={devices} />
       </section>
