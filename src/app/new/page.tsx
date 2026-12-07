@@ -1,38 +1,28 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { deviceTitle, firmwareHref, getDevice, recentlyUpdated, relativeDays } from "@/lib/catalog";
+import { FirmwareBrowser } from "@/components/FirmwareBrowser";
+import { firmwareOnly, generatedAt, toCard } from "@/lib/catalog";
 
 export const metadata: Metadata = {
-  title: "Recently updated custom firmware",
-  description: "Custom synth and music gear firmwares with the newest code changes on GitHub.",
+  title: "New and recently updated custom firmware",
+  description: "Custom synth and music gear firmwares with the newest code changes on GitHub, across all devices.",
   alternates: { canonical: "/new" },
 };
 
+/** The full list, as on a device page, across all devices and newest changes first (owner's wish, docs/KONZEPT.md). */
 export default function NewPage() {
-  const list = recentlyUpdated(60);
   return (
     <>
       <p className="crumbs">
         <Link href="/">synthcoders.com</Link> / New
       </p>
-      <section className="hero" style={{ paddingTop: 16 }}>
-        <h1>Recently updated</h1>
-        <p className="lead">Firmwares with the newest code changes, across all devices.</p>
+      <section className="pt-4 pb-2">
+        <h1 className="m-0 text-4xl font-semibold tracking-tight">New and updated</h1>
+        <p className="mt-3 max-w-[65ch] text-lg text-fg-2">
+          Firmwares with the newest code changes, across all devices. Sort by newly added, stars or likes to see them another way.
+        </p>
       </section>
-      <ul className="row-list">
-        {list.map((f) => {
-          const d = getDevice(f.brand, f.device);
-          return (
-            <li key={f.id}>
-              <Link href={firmwareHref(f)}>
-                <span className="fw-name">{f.name}</span>
-                <span className="small muted">{d ? deviceTitle(d.brand, d.device) : ""}</span>
-                <span className="fw-meta">{relativeDays(f.github?.pushedAt)}</span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
+      <FirmwareBrowser cards={firmwareOnly.map(toCard)} showDevice initialSort="updated" updatedAt={generatedAt} />
     </>
   );
 }

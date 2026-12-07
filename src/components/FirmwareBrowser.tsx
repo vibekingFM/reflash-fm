@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, Star } from "@phosphor-icons/react";
+import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
 import { keep, recall } from "@/lib/remembered";
@@ -9,6 +9,7 @@ import type { FirmwareCard } from "@/lib/catalog";
 import { FirmwareLinks } from "./FirmwareLinks";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
 import { PlayDialog } from "./PlayDialog";
+import { RateInline, type Rating } from "./RateInline";
 import { Thumb } from "./Thumb";
 
 type Sort = "stars" | "likes" | "new" | "updated" | "az";
@@ -52,21 +53,6 @@ function LikeButton({ name, count, on, onToggle }: { name: string; count: number
 }
 
 /** Visitors' average as five small stars, then the number and how many rated. */
-function VisitorStars({ average, count }: { average: number; count: number }) {
-  const full = Math.round(average);
-  return (
-    <span className="inline-flex items-center gap-1.5 font-sans text-sm text-fg" title={`Rated ${average.toFixed(1)} of 5 by ${count} visitor${count === 1 ? "" : "s"}`}>
-      <span className="inline-flex text-accent-ink" aria-hidden="true">
-        {[1, 2, 3, 4, 5].map((n) => (
-          <Star key={n} size={14} weight={n <= full ? "fill" : "regular"} className={n <= full ? "" : "text-fg-3"} />
-        ))}
-      </span>
-      <span className="font-semibold">{average.toFixed(1)}</span>
-      <span className="text-fg-3">({count})</span>
-    </span>
-  );
-}
-
 /** Categories without their own filter button (owner: "Effects" says too little); they stay under All. */
 const NO_FILTER = new Set(["Effects"]);
 
@@ -130,8 +116,11 @@ export function FirmwareBrowser({
   initialKind = "firmware",
   installDevice,
   updatedAt,
+  initialSort = "stars",
 }: {
   cards: FirmwareCard[];
+  /** The order before the visitor picks one, e.g. "updated" on /new. */
+  initialSort?: Sort;
   showDevice?: boolean;
   initialKind?: "firmware" | "tool" | "all";
   /** Set on device pages with the browser installer: rows get an Install button. */
@@ -147,10 +136,20 @@ export function FirmwareBrowser({
   );
   const [picked, setSort] = useState<Sort | null>(null);
   const urlSort = useSyncExternalStore(noSubscribe, sortFromUrl, () => null);
-  const sort: Sort = picked ?? urlSort ?? "stars";
+  const sort: Sort = picked ?? urlSort ?? initialSort;
   const [all, setAll] = useState(false);
   const [showRest, setShowRest] = useState(false);
   const [ratings, setRatings] = useState<Ratings>({});
+  const [myRatings, setMyRatings] = useState<Record<string, number>>({});
+  const [ratingsOn, setRatingsOn] = useState(true);
+  const rated = (id: string, r: Rating, mine: number) => {
+    const all = { ...ratings, [id]: r };
+    const own = { ...myRatings, [id]: mine };
+    setRatings(all);
+    setMyRatings(own);
+    keep("ratings", all);
+    keep("my-ratings", own);
+  };
   // The heart is there from the first moment; the numbers fill in. It goes away only if likes are off.
   const [likes, setLikes] = useState<Likes>({ counts: {}, mine: new Set() });
 
@@ -159,9 +158,11 @@ export function FirmwareBrowser({
   useEffect(() => {
     let live = true;
     Promise.resolve(recall<Ratings>("ratings")).then((old) => live && old && setRatings(old));
+    Promise.resolve(recall<Record<string, number>>("my-ratings")).then((own) => live && own && setMyRatings(own));
     fetch("/api/rating?all=1")
       .then((r) => (r.ok ? r.json() : null))
       .then((r: Ratings | null) => {
+        if (live && !r) setRatingsOn(false);
         if (!live || !r) return;
         setRatings(r);
         keep("ratings", r);
@@ -270,7 +271,7 @@ export function FirmwareBrowser({
         </p>
         <p className="m-0 mt-1 line-clamp-2 max-w-[70ch] text-[15px] leading-snug text-fg-2 sm:mt-2 sm:line-clamp-4 sm:text-base sm:leading-relaxed">{c.description}</p>
         <p className="m-0 mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-fg-3">
-          {ratings[c.id] && <VisitorStars {...ratings[c.id]} />}
+          {ratingsOn && <RateInline id={c.id} name={c.name} rating={ratings[c.id]} mine={myRatings[c.id]} onRated={rated} />}
           {c.editor && (
             <span className="font-sans text-sm text-fg-2" title="The synthcoders team's own rating">
               Editor <span className="font-semibold text-fg">{c.editor}/5</span>
