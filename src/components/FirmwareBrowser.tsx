@@ -41,7 +41,7 @@ function LikeButton({ name, count, on, onToggle }: { name: string; count: number
       onClick={onToggle}
       aria-pressed={on}
       aria-label={`${on ? "Unlike" : "Like"} ${name}, ${count} like${count === 1 ? "" : "s"}`}
-      className={`absolute top-1.5 right-1.5 inline-flex h-8 items-center gap-1 rounded-full border px-2 text-[13px] font-semibold tabular-nums backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm ${
+      className={`absolute top-1.5 right-1.5 z-10 inline-flex h-8 items-center gap-1 rounded-full border px-2 text-[13px] font-semibold tabular-nums backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm ${
         on ? "border-[#7fb3b0] bg-[rgba(12,21,20,0.85)] text-[#c3e3e0]" : "border-white/15 bg-[rgba(10,13,14,0.72)] text-white hover:border-[#7fb3b0] hover:text-[#c3e3e0]"
       }`}
     >
@@ -241,7 +241,8 @@ export function FirmwareBrowser({
   const row = (c: FirmwareCard, i: number, rank: boolean) => (
     <li
       key={c.id}
-      className={`grid grid-cols-[120px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 border-b border-line py-5 ${
+      // The whole row opens the entry (the name's link stretches over it); heart and buttons sit above that.
+      className={`group relative grid grid-cols-[120px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 border-b border-line py-5 ${
         rank ? "sm:grid-cols-[64px_240px_minmax(0,1fr)_auto]" : "sm:grid-cols-[240px_minmax(0,1fr)_auto]"
       } sm:gap-x-6`}
     >
@@ -262,7 +263,7 @@ export function FirmwareBrowser({
       <div className="min-w-0">
         <p className="m-0 leading-tight">
           {rank && <span className={`mr-1.5 font-mono text-sm font-semibold sm:hidden ${i < 3 ? "text-accent" : "text-fg-3"}`}>{i + 1}</span>}
-          <Link href={`/${c.id}`} className="text-xl font-bold tracking-[-0.02em] text-fg no-underline hover:text-accent-ink sm:text-[26px]">
+          <Link href={`/${c.id}`} className="text-xl font-bold tracking-[-0.02em] text-fg no-underline group-hover:text-accent-ink after:absolute after:inset-0 after:content-[''] sm:text-[26px]">
             {c.name}
           </Link>
           {c.owner && <span className="ml-2 text-[15px] text-fg-3">by {c.owner}</span>}
@@ -296,7 +297,7 @@ export function FirmwareBrowser({
           {c.external && <span className="badge badge-muted font-sans">External</span>}
         </p>
       </div>
-      <div className="col-span-full flex flex-wrap items-center gap-2 sm:col-span-1 sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
+      <div className="relative z-10 col-span-full flex flex-wrap items-center gap-2 sm:col-span-1 sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
         {installDevice && c.install && (
           <button
             type="button"

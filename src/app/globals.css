@@ -218,9 +218,9 @@ button { cursor: pointer; }
 .steps li.now { color: var(--text); font-weight: 600; }
 .progress { height: 8px; border-radius: 4px; background: var(--border); overflow: hidden; }
 .progress span { display: block; height: 100%; background: var(--accent); transition: width 0.3s; }
-.note-ok { border-style: solid; background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
-.note-warn { border-style: solid; background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
-.note-danger { border-style: solid; background: var(--danger-bg); color: var(--danger-ink); border-color: transparent; }
+.note.note-ok { border-style: solid; background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
+.note.note-warn { border-style: solid; background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
+.note.note-danger { border-style: solid; background: var(--danger-bg); color: var(--danger-ink); border-color: transparent; }
 .note a { color: inherit; }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 
