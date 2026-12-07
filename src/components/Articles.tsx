@@ -108,8 +108,9 @@ export function ArticleRow({ a }: { a: Article }) {
 }
 
 /**
- * The start page's editorial block: two large entries side by side, four small ones below (owner: "2 große
- * stories und 4 kleine"). Pictures stay small and sharp, the screen captures are only 240 pixels.
+ * The start page's editorial block: two large entries stacked on the left, four small ones beside them
+ * (owner: "2 größere untereinander und 4 rechts daneben"). Pictures stay small and sharp, the screen captures
+ * are only 240 pixels.
  */
 export function EditorialSection({ big, small }: { big: Article[]; small: Article[] }) {
   if (!big.length && !small.length) return null;
@@ -125,24 +126,22 @@ export function EditorialSection({ big, small }: { big: Article[]; small: Articl
           <ArrowRight size={15} className="text-accent" aria-hidden="true" />
         </Link>
       </div>
-      {big.length > 0 && (
-        <ul className="m-0 mt-4 grid list-none gap-4 p-0 lg:grid-cols-2">
+      <div className="mt-4 grid gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <ul className="m-0 flex list-none flex-col gap-4 p-0">
           {big.map((a) => (
-            <li key={a.slug} className="flex">
+            <li key={a.slug} className="flex flex-1">
               <PickCard a={a} className="flex-1" />
             </li>
           ))}
         </ul>
-      )}
-      {small.length > 0 && (
-        <ul className="m-0 mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 xl:grid-cols-4">
+        <ul className="m-0 flex list-none flex-col gap-4 p-0 max-lg:grid max-lg:sm:grid-cols-2">
           {small.map((a) => (
-            <li key={a.slug} className="rounded-[10px] border border-line bg-surface px-3 hover:border-fg-3">
+            <li key={a.slug} className="flex flex-1 items-center rounded-[10px] border border-line bg-surface px-3 hover:border-fg-3">
               <ArticleRow a={a} />
             </li>
           ))}
         </ul>
-      )}
+      </div>
     </section>
   );
 }
