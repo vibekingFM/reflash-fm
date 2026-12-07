@@ -138,7 +138,7 @@ export function StartPage({
   const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen);
 
   const card = (c: FirmwareCard, meta: ReactNode) => (
-    <li key={c.id} className="min-w-0">
+    <li key={c.id} className="min-w-0 max-sm:w-[44%] max-sm:shrink-0 max-sm:snap-start">
       <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[10px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
         <span className="relative block">
           <Picture c={c} />
@@ -179,7 +179,7 @@ export function StartPage({
           </h2>
           {toPicker}
         </div>
-        <ul className="m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
+        <ul className="m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 max-sm:flex max-sm:snap-x max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none] sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
       </section>
     );
 

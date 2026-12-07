@@ -242,7 +242,7 @@ export function FirmwareBrowser({
     <li
       key={c.id}
       // The whole row opens the entry (the name's link stretches over it); heart and buttons sit above that.
-      className={`group relative grid grid-cols-[120px_minmax(0,1fr)] items-center gap-x-4 gap-y-3 border-b border-line py-5 ${
+      className={`group relative grid grid-cols-[96px_minmax(0,1fr)] items-center gap-x-3.5 gap-y-2 border-b border-line py-3.5 sm:gap-y-3 sm:py-5 ${
         rank ? "sm:grid-cols-[64px_240px_minmax(0,1fr)_auto]" : "sm:grid-cols-[240px_minmax(0,1fr)_auto]"
       } sm:gap-x-6`}
     >
@@ -256,19 +256,19 @@ export function FirmwareBrowser({
       )}
       <div className="relative">
         <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
-          <Picture c={c} className="h-[90px] w-[120px] sm:h-[180px] sm:w-[240px]" />
+          <Picture c={c} className="h-[72px] w-[96px] sm:h-[180px] sm:w-[240px]" />
         </Link>
         {likes && <LikeButton name={c.name} count={likeCounts[c.id] ?? 0} on={likes.mine.has(c.id)} onToggle={() => toggleLike(c.id)} />}
       </div>
       <div className="min-w-0">
         <p className="m-0 leading-tight">
           {rank && <span className={`mr-1.5 font-mono text-sm font-semibold sm:hidden ${i < 3 ? "text-accent" : "text-fg-3"}`}>{i + 1}</span>}
-          <Link href={`/${c.id}`} className="text-xl font-bold tracking-[-0.02em] text-fg no-underline group-hover:text-accent-ink after:absolute after:inset-0 after:content-[''] sm:text-[26px]">
+          <Link href={`/${c.id}`} className="text-lg font-bold tracking-[-0.02em] text-fg no-underline group-hover:text-accent-ink after:absolute after:inset-0 after:content-[''] sm:text-[26px]">
             {c.name}
           </Link>
           {c.owner && <span className="ml-2 text-[15px] text-fg-3">by {c.owner}</span>}
         </p>
-        <p className="m-0 mt-2 line-clamp-3 max-w-[70ch] text-base leading-relaxed text-fg-2 sm:line-clamp-4">{c.description}</p>
+        <p className="m-0 mt-1 line-clamp-2 max-w-[70ch] text-[15px] leading-snug text-fg-2 sm:mt-2 sm:line-clamp-4 sm:text-base sm:leading-relaxed">{c.description}</p>
         <p className="m-0 mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[13px] text-fg-3">
           {ratings[c.id] && <VisitorStars {...ratings[c.id]} />}
           {c.editor && (
@@ -287,7 +287,7 @@ export function FirmwareBrowser({
           {sort === "new" && c.newAt ? (
             <span>{c.addedHere ? "added" : "published"} {ago(c.newAt, now)}</span>
           ) : (
-            c.pushedAt && <span>updated {ago(c.pushedAt, now)}</span>
+            c.pushedAt && <span className={sort === "updated" ? "" : "max-sm:hidden"}>updated {ago(c.pushedAt, now)}</span>
           )}
           {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
           {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
@@ -297,11 +297,11 @@ export function FirmwareBrowser({
           {c.external && <span className="badge badge-muted font-sans">External</span>}
         </p>
       </div>
-      <div className="relative z-10 col-span-full flex flex-wrap items-center gap-2 sm:col-span-1 sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
+      <div className="relative z-10 col-start-2 flex flex-wrap items-center gap-2 max-sm:[&_.fw-links]:hidden sm:col-start-auto sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
         {installDevice && c.install && (
           <button
             type="button"
-            className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-4 text-[15px] font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"
+            className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-3.5 text-sm font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"
             onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
             aria-label={`Install ${c.name} on your ${installDevice.label}`}
           >

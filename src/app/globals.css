@@ -175,6 +175,10 @@ button { cursor: pointer; }
 /* Detail page: the firmware's own resources as big buttons, two per row. */
 .fw-links-labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .fw-links-labels .link-icon { justify-content: center; gap: 8px; height: 48px; padding: 0 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--surface); color: var(--text); font-size: 16px; font-weight: 500; }
+@media (max-width: 639px) {
+  .fw-links-labels { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fw-links-labels .link-icon { height: 40px; padding: 0 14px; font-size: 14px; white-space: nowrap; }
+}
 .fw-links-labels .link-icon:hover { border-color: var(--accent); background: var(--accent-bg); color: var(--text); }
 
 /* play dialog */

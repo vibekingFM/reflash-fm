@@ -203,7 +203,8 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             {player && (
               <Link href={player} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-5 text-base font-medium no-underline transition-transform hover:border-fg-3 active:scale-[0.98]">
                 <PlayCircle size={20} weight="fill" className="text-accent" aria-hidden="true" />
-                Try it in the browser
+                <span className="sm:hidden">Try it</span>
+                <span className="hidden sm:inline">Try it in the browser</span>
               </Link>
             )}
             <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
