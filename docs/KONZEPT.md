@@ -475,7 +475,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   nichts von fremden Servern automatisch laden, sonst Datenschutzerklärung anpassen. Keine Rechtsberatung; die
   Mailadresse info@synthcoders.com muss bei All-Inkl als Postfach oder Weiterleitung existieren. Inhaber nach
   Ansicht der Vorschau: „live schalten“ (2026-12-07).
-- [Vorschau] 2026-12-07 Inhaber: „Ja, so umbauen“. Die Build-Seite wird ein Wegweiser statt eines eigenen
+- [Live] 2026-12-07 Inhaber: „Ja, so umbauen“. Die Build-Seite wird ein Wegweiser statt eines eigenen
   Lehrbuchs. Grund: Es gibt keinen gemeinsamen FM-1-Skill; der Standard sind die offenen Basen, die ihre eigene Doku
   für Coding-Agenten mitbringen (zvenson/dinghy, charlesvestal/fm1-base). Aufbau: 1. Basis wählen (zwei Karten aus
   dem Katalog), 2. Prompt kopieren (Basis zuerst lesen, Steuerung absprechen, beide Speicherchips, nichts ohne
@@ -488,19 +488,19 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
   Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
   „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.
-- **[Vorschau]** 2026-12-07 Inhaber: „bau vor dem flashen noch die warnmeldung ein“ (Text aus dem Leitfaden auf
+- **[Live]** 2026-12-07 Inhaber: „bau vor dem flashen noch die warnmeldung ein“ (Text aus dem Leitfaden auf
   r/MVaveFM1, mit Link dorthin). Steht im Installer für das FM-1 über der Checkliste, gelb hinterlegt, ohne Emoji und
   Gedankenstrich. Dabei repariert: gelbe/grüne/rote Hinweiskästen wurden von der Grundregel `.note` überschrieben und
   sahen grau gestrichelt aus. Inhaber danach: den Satz „If unsure, stop: … full error message.“ löschen (erledigt). Außerdem Inhaber: „ein klick auf die ganze zeile [soll] auch den eintrag öffnen“: In der
   Firmware-Liste öffnet jetzt die ganze Zeile den Eintrag; Herz, Install und die Symbol-Knöpfe tun weiter ihr eigenes.
   Branch `warnung`, live erst nach OK.
-- **[Vorschau]** 2026-12-07 Inhaber: „mobil die ansicht anschauen und vorschlag machen wie die ansicht noch kompakter
+- **[Live]** 2026-12-07 Inhaber: „mobil die ansicht anschauen und vorschlag machen wie die ansicht noch kompakter
   werden könnte“. Branch `kompakt` (baut auf `warnung` auf), nur am Handy: Listenzeilen kleiner (Bild 96×72,
   Beschreibung 2 Zeilen, „updated“ nur bei dieser Sortierung, Install-Knopf kleiner und neben dem Bild, die
   Symbol-Knöpfe fallen in der Liste weg, weil die ganze Zeile die Detailseite öffnet), Zeile 265 → 177 px, FM-1-Liste
   12 984 → 9 241 px. Detailseite: Vorschaubilder in einer Wischzeile, „Try it“ statt „Try it in the browser“, Link-Knöpfe
   als kleinere Chips. Startseite: „Best“ und „Newest“ als Wischzeile, Seite 3 344 → 2 452 px. Live erst nach OK.
-- [Vorschau] 2026-12-07 Inhaber: „Ja, Maker zuerst“ (nach einem Reddit-Kommentar: halb installierte Firmwares,
+- [Live] 2026-12-07 Inhaber: „Ja, Maker zuerst“ (nach einem Reddit-Kommentar: halb installierte Firmwares,
   Supportfragen landen beim Maker). Wo ein Maker einen eigenen Browser-Installer hat, führt jeder Install-Knopf
   (Liste, Detailseite, Player) dorthin; unser Installer ist für diese Firmware aus. Er bleibt für Firmwares ohne
   eigenen Installer, mit dem Hinweis „Probleme beim Installieren an uns, nicht an den Maker“, und für den Weg zurück
@@ -510,7 +510,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Install-Seite, Maker will unseren Installer zusätzlich oder gar nicht, falsche Kategorien). Zum Vergleich:
   The Firmware Hub installiert 402 von 411 selbst. Kategorien korrigiert (Reddit: H1 stand unter Drums): H1 und
   DX747 Synth, X0X, BB1, Telegram 101, Dreadnought, Araminta Groovebox, Morse Other. Branch `maker-zuerst`.
-- [Vorschau] 2026-12-07 Inhaber, vier Wünsche zu Listen (Branch `listen`):
+- [Live] 2026-12-07 Inhaber, vier Wünsche zu Listen (Branch `listen`):
   1. Startseite: Hat der Besucher einen Synth gewählt („My gear“), zeigen „Best“ und „Newest“ nur Firmwares für
      diesen Synth (Untertitel nennt ihn); sonst wie bisher alle Geräte.
   2. /devices: nach Hersteller sortiert, A bis Z, mit Sprungleiste oben; innerhalb eines Herstellers das aktivste Gerät
@@ -519,3 +519,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
      „Recently updated“ sortiert.
   4. Bewertungssterne direkt in jeder Listenzeile, mit einem Klick abstimmen (dieselbe Stimme wie auf der Detailseite).
   Dazu: Haken und Plus bei „I own this“ auf /devices größer (44 px statt 32 px, Inhaber: „viel zu klein“).
+- [Live] 2026-12-07 Inhaber: „Ja, alles live“. Zusammen live gegangen: Build-Seite als Wegweiser, Warnhinweis vor dem
+  Flashen und klickbare Listenzeilen, kompakte Handy-Ansicht, Maker zuerst samt Kategorie-Korrekturen, Listen-Wünsche
+  (Startseite nach gewähltem Synth, Devices nach Hersteller, /new als Liste, Sterne in der Liste, größerer Haken).
+  Der Warnhinweis steht jetzt auch über dem Link zum Installer des Makers (`src/components/FlashWarning.tsx`).

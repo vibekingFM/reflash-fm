@@ -25,6 +25,7 @@ import { imageClass } from "@/lib/imageClass";
 import { layoutFor } from "@/lib/layouts";
 import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
+import { FlashWarning } from "@/components/FlashWarning";
 import { OWNER } from "@/lib/legal";
 import { Thumb } from "@/components/Thumb";
 import {
@@ -251,7 +252,8 @@ export default async function FirmwarePage({ params }: { params: Params }) {
           <section id="install" aria-label={`Install ${f.name}`} className="scroll-mt-6 lg:col-span-7">
             {makerInstall && (
               <div className="mb-6 rounded-2xl border border-line bg-surface p-6">
-                <h2 className="m-0 text-xl">Install {f.name}</h2>
+                <h2 className="m-0 mb-4 text-xl">Install {f.name}</h2>
+                {installDevice.model === "FM-1" && <FlashWarning />}
                 <p className="mt-2 mb-4 text-fg-2">
                   {f.name} has its own installer, made by {g?.owner ?? "its maker"}. It can set up more than the firmware file,
                   such as sounds and settings, and its maker knows it best. So the install happens there.
