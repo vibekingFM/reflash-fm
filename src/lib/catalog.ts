@@ -1,5 +1,6 @@
 import data from "@/data/catalog.json";
 import corrections from "@/data/corrections.json";
+import descriptions from "@/data/descriptions.json";
 import { editorRatings, hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
@@ -67,6 +68,8 @@ export type Firmware = {
   install?: Package | null;
   /** The maker's own browser installer (scripts/install-pages.mjs). When there is one, Install goes there. */
   installPage?: string | null;
+  /** The longer hand-written text for the firmware page (src/data/descriptions.json). */
+  about?: string;
   /** Our installer is offered: there is a package and the maker has no installer of their own (or asked for ours). */
   installHere?: boolean;
   links?: FirmwareLinks;
@@ -135,6 +138,8 @@ const fixes = corrections as {
   onSiteInstall: string[];
   noOnSiteInstall: string[];
 };
+/** Hand-written texts: a better list line and a longer text for the firmware page. */
+const texts = descriptions as unknown as Record<string, { short?: string; long?: string } | undefined>;
 const onSite = new Set(fixes.onSiteInstall);
 const noOnSite = new Set(fixes.noOnSiteInstall);
 /** Every entry, including the ones the owner hid on /admin. */
@@ -143,8 +148,11 @@ export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
   const installPage = f.id in fixes.installPages ? fixes.installPages[f.id] : (f.installPage ?? null);
   // A corrected category also settles the kind: "Tool" moves an entry to the tools, anything else to the firmwares.
   const fixed = fixes.categories[f.id];
+  const text = texts[f.id];
   return {
     ...f,
+    description: text?.short ?? f.description,
+    ...(text?.long ? { about: text.long } : {}),
     category: fixed ?? f.category,
     kind: fixed ? (fixed === "Tool" ? "tool" : "firmware") : f.kind,
     installPage,

@@ -193,7 +193,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 </span>
               </a>
             )}
-            <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.description}</p>
+            <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.about ?? f.description}</p>
             {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
             <RatingStars id={f.id} name={f.name} />
           </div>

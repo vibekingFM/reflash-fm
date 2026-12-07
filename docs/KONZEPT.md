@@ -554,3 +554,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Gratis-Limit an Zweigen war voll, und jeder Deploy brach sofort ab („Branch limit reached“). Folge: Vorschauen nutzen
   dieselbe Datenbank wie die echte Seite, eine Bewertung in einer Vorschau zählt also mit.
 - [Live] 2026-12-07 Inhaber: „Ja, live schalten“. Kategorien (Sortierung nach Menge, geprüfte Einteilung, neue Import-Regeln) sind live.
+- [Vorschau] 2026-12-07 Inhaber: „die beschreibungen der firmwares sind noch zu knapp. bitte alle durchgehen und die
+  beschreibungen erweitern“, nach Beispielen (SLOOP, KIST, DigiFilter): „ja so machen“. Branch `beschreibungen`:
+  Für alle 474 Firmwares eine neue Kurzzeile (Liste, höchstens 140 Zeichen) und ein ausführlicher Text (Detailseite,
+  3 bis 5 Sätze), in eigenen Worten aus dem README, auf Englisch. Inhalt: was sie aus dem Gerät macht, wie man sie
+  spielt, worauf sie aufbaut (Maker fair genannt), Hinweise für Einsteiger (Beta, OS selbst bauen). Keine Versionen,
+  keine Links, keine Werbewörter, keine Gedankenstriche, kein Hinweis auf andere Verzeichnisse.
+  Ablage: `src/data/descriptions.json` (id -> short, long), der tägliche Import überschreibt sie nicht.
+  Schreibregeln für spätere Texte: siehe dort `_about` und diesen Eintrag. Offen: wie neue Importe Texte bekommen.
