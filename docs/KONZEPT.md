@@ -449,3 +449,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden, live]** 2026-12-07 Domain synthcoders.com (bei All-Inkl) ist mit Vercel verbunden: Hauptadresse
   https://synthcoders.com, `www` leitet dauerhaft dorthin um. Damit stimmen Sitemap und Canonical-Links für Google.
   Nächster Schritt für Google: Seite in der Google Search Console anmelden (Inhaber, mit eigenem Konto).
+- **[Vorschlag]** 2026-12-07 Inhaber: „noch 10 farbschemas zu ausprobieren“. Auf dem Stil „Umriss“, nur die Farben
+  getauscht, Bilder in `reflash-fm-screens/vorschlaege/farben-4/0-uebersicht.html` (außerhalb des Repos): A Petrol
+  (heute), B Tiefsee-Blau, C Moos, D Kupfer, E Pflaume, F Graphit und Senf, G Koralle, H Eis, I Phosphor,
+  J Nachtblau und Bernstein, K Papier hell. Wahl offen.
