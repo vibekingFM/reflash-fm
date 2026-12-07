@@ -28,7 +28,8 @@ export function MyGear({ names }: { names: Record<string, string> }) {
       ) : (
         <>
           <PlusCircle size={18} aria-hidden="true" />
-          Add your synth
+          <span className="sm:hidden">Add synth</span>
+          <span className="hidden sm:inline">Add your synth</span>
           <span className={`${pill} hidden sm:inline`}>no device yet</span>
         </>
       )}

@@ -35,15 +35,15 @@
   --surface: transparent;
   /* solid ground for things that lie on top of the page (dialogs) */
   --raised: #171b1c;
-  --text: #e9eeee;
-  --text-2: #a6b1b1;
-  --text-3: #7f8b8b;
+  --text: #f5f8f8;
+  --text-2: #c8d1d1;
+  --text-3: #a0abab;
   --border: #2c3637;
   --border-strong: #354041;
-  --accent: #6fa3a0;
+  --accent: #7fb3b0;
   --on-accent: #0c1514;
   --accent-bg: #18292a;
-  --accent-ink: #a9d1ce;
+  --accent-ink: #c3e3e0;
   --ok-bg: #0f2e1d;
   --ok-ink: #8fe0b0;
   --warn-bg: #33240a;
@@ -54,6 +54,28 @@
   --font-sans: var(--font-sora), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-dm-mono), ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
   color-scheme: dark;
+}
+/* Colour concept "Papier hell" (K), switched on by the visitor (ThemeToggle): warm light grey, near black text,
+   dark petrol accent with white text on it. Pictures and emulators keep their dark ground. */
+:root[data-theme="light"] {
+  --bg: #f2f1ee;
+  --raised: #ffffff;
+  --text: #161a1a;
+  --text-2: #47504f;
+  --text-3: #6a7372;
+  --border: #d9dbd6;
+  --border-strong: #b9bdb7;
+  --accent: #2f6f6b;
+  --on-accent: #ffffff;
+  --accent-bg: #dfece9;
+  --accent-ink: #1f5450;
+  --ok-bg: #dcefe3;
+  --ok-ink: #1d6b3d;
+  --warn-bg: #f6ead0;
+  --warn-ink: #7a5200;
+  --danger-bg: #f7e0dc;
+  --danger-ink: #a3332a;
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -224,7 +246,8 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 
 @media (max-width: 720px) {
   .site-header nav { display: none; }
-  .header-row { justify-content: space-between; }
+  .header-row { justify-content: space-between; gap: 10px; }
+  .logo { font-size: 19px; }
   .header-row > .button { display: none; }
   .device-head { grid-template-columns: 110px 1fr; }
   .detail { grid-template-columns: 1fr; }

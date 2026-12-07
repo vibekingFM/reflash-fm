@@ -25,7 +25,7 @@ export type DeviceOption = {
 export type Pick = { feature: CuratedFeature; card: FirmwareCard };
 
 /** The start page's claim: what this site is about, in one breath. */
-const CLAIM = ["The biggest firmware inventory", "for your music gear."];
+const CLAIM = ["The biggest custom firmware inventory", "for your music gear."];
 
 /** Cards per list: one row on wide screens. */
 const ROW = 6;
@@ -110,7 +110,8 @@ export function StartPage({
   const short = (c: FirmwareCard) => byKey.get(deviceOf(c))?.short ?? c.deviceLabel;
   const remember = (key: string) => setMyDevices([key, ...mine.filter((k) => k !== key)]);
 
-  // Makers, the one with the most firmwares first. A returning visitor finds their own maker open.
+  // Makers, the one with the most firmwares first. A returning visitor finds their own maker open; everyone
+  // else finds M-VAVE open, the most searched maker (owner's wish, docs/KONZEPT.md).
   const makers: { name: string; devices: DeviceOption[]; total: number }[] = [];
   for (const d of choices) {
     let m = makers.find((x) => x.name === d.brand);
@@ -120,7 +121,7 @@ export function StartPage({
   }
   makers.sort((x, y) => y.total - x.total);
   const [picked, setPicked] = useState<string | null>(null);
-  const maker = picked ?? (saved.length ? (byKey.get(saved[0])?.brand ?? "") : "");
+  const maker = picked ?? (saved.length ? (byKey.get(saved[0])?.brand ?? "") : (makers.find((m) => m.name === "M-VAVE") ?? makers[0])?.name ?? "");
   const current = makers.find((m) => m.name === maker);
 
   const pickIds = new Set(picks.map((p) => p.card.id));
@@ -199,7 +200,6 @@ export function StartPage({
         <h2 id="synth-h" className="m-0 mt-1.5 text-[30px] leading-[1.1] font-bold tracking-[-0.03em] md:text-[34px]">
           Which synth do you have?
         </h2>
-        <p className="m-0 mt-2 max-w-[62ch] text-[17px] text-fg-2">First the maker, then your device. You land on every firmware for it, the best first.</p>
 
         <div role="group" aria-label="Maker" className="mt-5 flex flex-wrap gap-2">
           {makers.map((m) => {

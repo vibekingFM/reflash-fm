@@ -4,6 +4,7 @@ import Link from "next/link";
 import "./globals.css";
 import { MyGear } from "@/components/MyGear";
 import { SourceCredit } from "@/components/SourceCredit";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly } from "@/lib/catalog";
 
 export const metadata: Metadata = {
@@ -27,7 +28,15 @@ const gearNames = Object.fromEntries(
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${sora.variable} ${dmMono.variable}`}>
+    <html lang="en" className={`${sora.variable} ${dmMono.variable}`} suppressHydrationWarning>
+      <head>
+        {/* the visitor's colour choice (ThemeToggle), applied before the first paint */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("synthcoders:theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}`,
+          }}
+        />
+      </head>
       <body>
         <header className="site-header">
           <div className="wrap header-row">
@@ -42,6 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/about">About</Link>
             </nav>
             <MyGear names={gearNames} />
+            <ThemeToggle />
             <Link href="/submit" className="button">
               Submit firmware
             </Link>
