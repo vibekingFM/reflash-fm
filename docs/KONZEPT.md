@@ -584,3 +584,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   5. Die Screenshots waren seit einem Update des Emulators (fm1-emu) still kaputt: Er lädt ein verlinktes Paket
      erst nach Start, das Skript wartete vorher darauf. Reihenfolge umgedreht; 77 neue echte Screenshots. Ohne Bild
      bleiben 6 Firmwares, deren Bildschirm genau wie das Original aussieht (SLOOP-/Felucca-Ableger) oder leer blieb.
+
+- [Vorschau] 2026-12-07 Inhaber: „Redaktion statt nur Verzeichnis. Kurze Ratgeber …, Porträts von Makern und eine
+  Auswahl der Woche … sowas erstell und auf der startseite anzeigen“. Branch `ratgeber`:
+  - Neue Seiten `/guides` (Übersicht) und `/guides/<slug>` (Artikel), Menüpunkt „Guides“, Sitemap, llms.txt.
+  - Startseite: Abschnitt „Guides and stories“ unter den Firmware-Listen, groß die aktuelle „Pick of the week“,
+    daneben die vier neuesten Ratgeber und Porträts.
+  - Texte auf Englisch in `src/content/articles/` (eine Datei je Artikel, Liste in `index.ts`). Firmwares werden
+    per id genannt und erscheinen als Karte mit Bild und Links; eine ausgeblendete id fällt still weg.
+  - Regeln wie bei den Beschreibungen: nur Fakten aus README und Katalog, keine Werbewörter, kein „The Firmware
+    Hub“, Maker fair nennen. Porträts nur mit öffentlichen Angaben (GitHub-Name, ihre Projekte), kein Wohnort,
+    kein Arbeitgeber.
+  - Erste Artikel: FM-1 für Einsteiger, Digitakt, Spiele, selbstspielende Firmware, Porträts Charles Vestal und
+    GenkiGenki, Pick of the week OberVave.
+  - Offen: wer die Pick of the week jede Woche schreibt (Vorschlag: die wöchentliche Cloud-Aufgabe mit erledigen).

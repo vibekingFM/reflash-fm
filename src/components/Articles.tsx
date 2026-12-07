@@ -93,6 +93,49 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
   );
 }
 
+/** An article as a compact row: small picture, kind and title. For the start page. */
+export function ArticleRow({ a }: { a: Article }) {
+  const c = cardOf(a.cover);
+  return (
+    <Link href={articleHref(a)} className="group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4 py-3 text-fg no-underline">
+      <span className="block overflow-hidden rounded-[8px] border border-line">{c && <CardPicture c={c} className="aspect-square w-full" />}</span>
+      <span className="min-w-0">
+        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className="mt-0.5 block text-[17px] leading-snug font-bold tracking-[-0.015em] group-hover:text-accent-ink">{a.title}</span>
+      </span>
+    </Link>
+  );
+}
+
+/** The start page's editorial block: this week's pick large, the newest guides and portraits beside it. */
+export function EditorialSection({ pick, latest }: { pick: Article | null; latest: Article[] }) {
+  if (!pick && !latest.length) return null;
+  return (
+    <section aria-labelledby="guides-h" className="mt-14">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-2">
+        <h2 id="guides-h" className="m-0 text-[26px] leading-tight font-bold tracking-[-0.03em]">
+          Guides and stories
+          <span className="ml-3 font-mono text-[13px] font-normal tracking-normal text-fg-3">from the editors</span>
+        </h2>
+        <Link href="/guides" className="inline-flex items-center gap-1.5 text-[15px] text-fg-2 no-underline hover:text-fg">
+          All guides
+          <ArrowRight size={15} className="text-accent" aria-hidden="true" />
+        </Link>
+      </div>
+      <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
+        {pick && <ArticleTile a={pick} large />}
+        <ul className="m-0 list-none divide-y divide-line p-0">
+          {latest.map((a) => (
+            <li key={a.slug}>
+              <ArticleRow a={a} />
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 /** An article in a list: picture of its cover firmware, kind, title and summary. */
 export function ArticleTile({ a, large = false }: { a: Article; large?: boolean }) {
   const c = cardOf(a.cover);
