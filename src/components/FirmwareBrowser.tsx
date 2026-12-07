@@ -15,7 +15,9 @@ import { Thumb } from "./Thumb";
 type Sort = "stars" | "likes" | "new" | "updated" | "az";
 
 const SORTS: [Sort, string][] = [
-  ["stars", "Most stars"],
+  // GitHub stars of the last 14 days, then all of them (owner, 2026-12-07: the first projects have the most
+  // stars only because they came first, and the new good ones went under).
+  ["stars", "Most new stars"],
   ["likes", "Most liked"],
   ["new", "Newly added"],
   ["updated", "Recently updated"],
@@ -230,7 +232,7 @@ export function FirmwareBrowser({
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
       if (sort === "new") return time(b.newAt) - time(a.newAt);
       if (sort === "likes") return (likeCounts[b.id] ?? 0) - (likeCounts[a.id] ?? 0) || (b.stars ?? -1) - (a.stars ?? -1);
-      return (b.stars ?? -1) - (a.stars ?? -1);
+      return (b.recentStars ?? -1) - (a.recentStars ?? -1) || (b.stars ?? -1) - (a.stars ?? -1);
     });
   // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
   const main = shown.filter((c) => !folded(c, ratings, likeCounts));
@@ -287,6 +289,11 @@ export function FirmwareBrowser({
             <span className="inline-flex items-center gap-1" title="GitHub stars">
               <GithubLogo size={13} aria-hidden="true" />
               {c.stars}
+            </span>
+          )}
+          {sort === "stars" && (c.recentStars ?? 0) > 0 && (
+            <span className="text-accent-ink" title="New GitHub stars in the last 14 days">
+              +{c.recentStars} in 14 days
             </span>
           )}
           <span>{c.category}</span>

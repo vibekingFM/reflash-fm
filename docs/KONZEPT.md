@@ -637,3 +637,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   heraus; deshalb merkt sich der tägliche Lauf die Sternzahlen (`data/stars-history.json`) und rechnet die
   Differenz (`src/data/recent-stars.json`). Nachgetragen aus der Git-Historie ab 2026-12-03; volle 14 Tage
   ab etwa 2026-12-17. Offen als nächster Schritt: höchstens 2 der 6 Plätze für die alten Bekannten.
+- **[Vorschau]** Inhaber 2026-12-07: „bitte so auch die sortierung most stars machen“. Die Sortierung in den
+  Gerätelisten heißt jetzt **„Most new stars“**: GitHub-Sterne der letzten 14 Tage, bei Gleichstand alle Sterne.
+  In dieser Sortierung steht bei jedem Eintrag „+N in 14 days“.
