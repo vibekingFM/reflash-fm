@@ -624,3 +624,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Live]** Inhaber: „das kleine website icon oben im browser fehlt auch noch“. Bisher war es das
   Next.js-Standard-Icon. Neu: Phosphor „WaveSine“ (fett) dunkel auf Petrol, als `icon.svg`,
   `favicon.ico` und `apple-icon.png` in `src/app`.
+
+### Startseite: Best und Newest nur FM-1 (Branch `best-fm1`)
+- **[Vorschau]** Inhaber 2026-12-07: „zeige auf der startseite bei best und newest nur fm-1 firmwares an und
+  nenne es auch best fm-1“. Überschriften jetzt „Best FM-1 firmwares“ und „Newest FM-1 firmwares“.
+  Hat ein Besucher eigene Synths unter „My synths“ gemerkt, zeigen beide Listen weiter deren Firmware
+  (sonst stimmt das Versprechen der Synth-Auswahl nicht mehr); Überschrift dann z. B. „Best Digitakt firmwares“.
