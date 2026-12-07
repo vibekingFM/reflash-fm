@@ -1,7 +1,8 @@
 /**
  * Measured front panels, for drawings that look like the real device.
  *
- * Positions come from the maker's product photos (m-vave.com), scaled so the housing fills the viewBox.
+ * Positions come from the makers' product photos and manual drawings (source on each layout), scaled so the
+ * housing is 1000 units wide.
  * Every control has an id; cheat sheets in src/data/controls.ts refer to these ids.
  */
 
@@ -103,7 +104,192 @@ const smk37: Layout = {
   ],
 };
 
-export const LAYOUTS: Record<string, Layout> = { "m-vave/fm-1": fm1, "m-vave/smk-37": smk37 };
+/**
+ * Moves parts measured on a picture into the layout's own units: (x0, y0) is the housing's top-left corner in
+ * the picture, s the factor that makes the housing 1000 units wide. Keeps the raw measurements readable.
+ */
+function fit(parts: Part[], x0: number, y0: number, s: number): Part[] {
+  const r = (v: number) => Math.round(v * 10) / 10;
+  return parts.map((p) => {
+    const q: Record<string, unknown> = { ...p };
+    for (const [k, v] of Object.entries(p)) {
+      if (typeof v !== "number") continue;
+      if (k === "x") q[k] = r((v - x0) * s);
+      else if (k === "y" || k === "y1" || k === "y2" || k === "cap" || k === "ly") q[k] = r((v - y0) * s);
+      else q[k] = r(v * s);
+    }
+    return q as Part;
+  });
+}
+
+const btn = (id: string, x: number, y: number, w: number, h: number, label?: string, rx = 6, dark?: boolean): Part => ({ kind: "button", id, x, y, w, h, rx, label, dark });
+const round = (id: string, cx: number, cy: number, r: number, label?: string): Part => ({ kind: "button", id, x: cx - r, y: cy - r, w: r * 2, h: r * 2, rx: r, label });
+
+/* Elektron Digitakt: panel drawing on page 11 of the Digitakt Quick Guide, measured at 250 % (housing 842 x 689). */
+const DT_DATA_X = [831, 929, 1028, 1125];
+const DT_PAGE_X = [829, 903, 978, 1052, 1126];
+const DT_TRIG_X = [508, 589, 671, 753, 835, 917, 999, 1081];
+const digitakt: Layout = {
+  width: 1000,
+  height: 818,
+  rx: 10,
+  source: "https://www.elektron.se/support-downloads/digitakt",
+  parts: fit(
+    [
+      { kind: "knob", id: "master", x: 421, y: 191, r: 26, label: "MASTER", ly: 229 },
+      { kind: "knob", id: "level", x: 421, y: 288, r: 26, label: "LEVEL", ly: 327 },
+      { kind: "frame", x: 482, y: 149, w: 288, h: 199, rx: 3 },
+      { kind: "screen", x: 507, y: 175, w: 240, h: 130, rx: 2 },
+      { kind: "frame", x: 806, y: 165, w: 346, h: 150, rx: 3 },
+      ...DT_DATA_X.flatMap((x, i): Part[] => [
+        { kind: "knob", id: `data_${"abcd"[i]}`, x, y: 191, r: 25, label: "ABCD"[i], ly: 229 },
+        { kind: "knob", id: `data_${"efgh"[i]}`, x, y: 288, r: 25, label: "EFGH"[i], ly: 327 },
+      ]),
+      { kind: "frame", x: 806, y: 352, w: 344, h: 45, rx: 3 },
+      ...["TRIG", "SRC", "FLTR", "AMP", "LFO"].map((l, i) => btn(l.toLowerCase(), DT_PAGE_X[i] - 22, 354, 44, 40, l)),
+      btn("func", 397, 395, 67, 42, "FUNC"),
+      btn("trk", 397, 457, 67, 42, "TRK"),
+      btn("ptn", 397, 572, 67, 43, "PTN"),
+      btn("bank", 397, 660, 67, 43, "BANK"),
+      ...["song", "settings", "sampling", "tempo"].map((id, i) => btn(id, [507, 570, 632, 694][i], 394, 43, 43)),
+      ...["copy", "clear", "paste"].map((id, i) => btn(id, [507, 589, 671][i], 457, 67, 42)),
+      btn("yes", 808, 426, 44, 42, "YES"),
+      btn("no", 808, 489, 44, 42, "NO"),
+      { kind: "frame", x: 870, y: 424, w: 170, h: 107, rx: 3 },
+      btn("up", 934, 426, 43, 42),
+      btn("left", 871, 489, 43, 42),
+      btn("down", 934, 489, 43, 42),
+      btn("right", 997, 489, 43, 42),
+      btn("page", 1082, 489, 68, 42, "PAGE"),
+      { kind: "frame", x: 506, y: 559, w: 644, h: 157, rx: 3 },
+      ...range(16).map((i) => btn(`trig${i + 1}`, DT_TRIG_X[i % 8], i < 8 ? 561 : 648, 67, 66, String(i + 1))),
+    ],
+    352,
+    63,
+    1000 / 842,
+  ),
+};
+
+/* Ableton Move: controls drawing in the Move manual, section 1.2.1, zoomed (housing 1038 x 468). */
+const MOVE_PAD_X = [223, 309, 394, 480, 565, 650, 736, 821];
+const MOVE_ROW_Y = [137, 202, 268, 333];
+const move: Layout = {
+  width: 1000,
+  height: 451,
+  rx: 12,
+  source: "https://www.ableton.com/en/move/manual/",
+  parts: fit(
+    [
+      { kind: "screen", x: 56, y: 52, w: 109, h: 54, rx: 2 },
+      ...[261, 345, 431, 516, 601, 686, 771, 856].map((x, i): Part => ({ kind: "knob", id: `encoder${i + 1}`, x, y: 70, r: 18 })),
+      { kind: "knob", id: "volume", x: 994, y: 75, r: 23 },
+      { kind: "knob", id: "wheel", x: 108, y: 196, r: 42 },
+      round("back", 79, 293, 21),
+      round("menu", 137, 293, 21),
+      ...MOVE_ROW_Y.map((y, i) => btn(`track${4 - i}`, 179, y, 26, 53, undefined, 13)),
+      ...MOVE_ROW_Y.flatMap((y, r) => MOVE_PAD_X.map((x, c): Part => ({ kind: "pad", id: `pad${(3 - r) * 8 + c + 1}`, x, y, w: 72, h: 53, rx: 3 }))),
+      ...(
+        [
+          ["capture", "sample"],
+          ["loop", "mute"],
+          ["delete", "copy"],
+          ["undo", "shift"],
+        ] as const
+      ).flatMap(([a, b], i) => [round(a, 937, [161, 228, 294, 360][i], 21), round(b, 994, [161, 228, 294, 360][i], 21)]),
+      round("play", 79, 436, 22),
+      round("record", 137, 436, 22),
+      ...range(16).map((i) => round(`step${i + 1}`, 243 + i * 42.33, 436, 15)),
+      round("loop_left", 929, 436, 14),
+      round("loop_right", 1002, 436, 14),
+      round("octave_up", 965, 414, 14, "+"),
+      round("octave_down", 965, 455, 14, "-"),
+    ],
+    33,
+    25,
+    1000 / 1038,
+  ),
+};
+
+/* Akai MPC Sample: top view on akaipro.com/mpc-sample, measured from the product photo (housing 936 x 1154). */
+const MPC_PAD_X = [270, 388, 506, 624];
+const MPC_PAD_Y = [1031, 909, 789, 668];
+const mpcSample: Layout = {
+  width: 1000,
+  height: 1233,
+  rx: 22,
+  source: "https://www.akaipro.com/mpc-sample",
+  parts: fit(
+    [
+      { kind: "frame", x: 42, y: 212, w: 920, h: 282, rx: 10, fill: true },
+      { kind: "knob", id: "volume", x: 150, y: 368, r: 42, label: "MAIN VOLUME", ly: 440 },
+      ...[390, 475, 557].map((x, i) => btn(`screen${i + 1}`, x, 236, 56, 35, undefined, 4)),
+      { kind: "screen", x: 378, y: 292, w: 244, h: 186, rx: 3 },
+      { kind: "frame", x: 745, y: 288, w: 177, h: 177, rx: 10 },
+      btn("sample", 69, 537, 72, 41, "SAMPLE", 6, true),
+      btn("seq", 163, 537, 73, 41, "SEQ", 6, true),
+      btn("pad_fx", 69, 598, 72, 42, "PAD FX", 6, true),
+      btn("knob_fx", 163, 598, 73, 42, "KNOB FX", 6, true),
+      btn("shift", 66, 680, 75, 42, "SHIFT", 6, true),
+      btn("pad_bank", 162, 683, 74, 41, "PAD BANK", 6, true),
+      ...[322, 497, 670].map((x, i): Part => ({ kind: "knob", id: `k${i + 1}`, x, y: 590, r: 42, label: `K${i + 1}`, ly: 645 })),
+      { kind: "frame", x: 257, y: 658, w: 479, h: 502, rx: 6, fill: true },
+      ...range(16).map((i): Part => ({ kind: "pad", id: `pad${i + 1}`, x: MPC_PAD_X[i % 4], y: MPC_PAD_Y[Math.floor(i / 4)], w: 102, h: 104, rx: 6 })),
+      btn("chop", 761, 541, 72, 42, "CHOP", 6, true),
+      btn("mute", 855, 541, 71, 42, "MUTE", 6, true),
+      btn("loop", 761, 602, 72, 42, "LOOP", 6, true),
+      btn("levels", 855, 602, 71, 42, "16 LEVELS", 6, true),
+      btn("sample_select", 761, 686, 72, 42, "SAMPLE SELECT", 6, true),
+      btn("tap_tempo", 855, 686, 71, 42, "TAP TEMPO", 6, true),
+      { kind: "knob", id: "encoder", x: 841, y: 843, r: 50 },
+      btn("minus", 761, 925, 72, 41, "-", 6, true),
+      btn("plus", 855, 925, 71, 41, "+", 6, true),
+      btn("sample_record", 761, 1008, 72, 52, "SAMPLE RECORD", 6, true),
+      btn("seq_record", 855, 1008, 71, 52, "SEQ RECORD", 6, true),
+      btn("stop", 761, 1083, 72, 52, "STOP", 6, true),
+      btn("play", 855, 1083, 71, 52, "PLAY", 6, true),
+      { kind: "fader", id: "fader", x: 151, y1: 815, y2: 1000, cap: 905 },
+      btn("erase", 64, 1091, 73, 42, "ERASE", 6, true),
+      btn("note_repeat", 158, 1091, 73, 42, "NOTE REPEAT", 6, true),
+      { kind: "frame", x: 38, y: 1173, w: 920, h: 157, rx: 22, fill: true },
+    ],
+    30,
+    190,
+    1000 / 936,
+  ),
+};
+
+/* Polyend Tracker: top view on page 7 of the Tracker manual 1.7.0, zoomed (housing 748 x 548, 282 x 207 mm). */
+const TR_BTN_X = [488, 539, 590, 641, 692];
+const TR_PAD_X = [50, 85, 120, 154, 189, 224, 259, 294, 329, 363, 398, 433];
+const TR_NAV: [string, string?][] = [["n1"], ["n2"], ["n3"], ["up", "UP"], ["n5"], ["n6"], ["n7"], ["left", "LEFT"], ["down", "DOWN"], ["right", "RIGHT"]];
+const tracker: Layout = {
+  width: 1000,
+  height: 733,
+  rx: 16,
+  source: "https://polyend.com/manuals/tracker/",
+  parts: fit(
+    [
+      { kind: "screen", x: 51, y: 70, w: 404, h: 228, rx: 4 },
+      ...range(8).map((i) => btn(`screen${i + 1}`, 53 + i * 51.15, 321, 43, 43, undefined, 4)),
+      ...range(15).map((i) => btn(`f${i + 1}`, TR_BTN_X[i % 5], [67, 118, 168][Math.floor(i / 5)], 43, 43, undefined, 4)),
+      ...TR_NAV.map(([id, label], i) => btn(id, TR_BTN_X[i % 5], i < 5 ? 274 : 324, 43, 43, label, 4, true)),
+      ...range(48).map((i): Part => ({ kind: "pad", id: `pad${i + 1}`, x: TR_PAD_X[i % 12], y: [402, 436, 471, 506][Math.floor(i / 12)], w: 27, h: 26, rx: 2 })),
+      { kind: "knob", id: "jog", x: 612, y: 467, r: 62 },
+    ],
+    18,
+    18,
+    1000 / 748,
+  ),
+};
+
+export const LAYOUTS: Record<string, Layout> = {
+  "m-vave/fm-1": fm1,
+  "m-vave/smk-37": smk37,
+  "elektron/digitakt": digitakt,
+  "ableton/move": move,
+  "akai/mpc-sample": mpcSample,
+  "polyend/tracker": tracker,
+};
 
 export function layoutFor(key: string): Layout | undefined {
   return LAYOUTS[key];

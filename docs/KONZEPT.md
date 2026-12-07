@@ -206,6 +206,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Display, Tasten, Reglern, Pads (nach Fotos und Handbuch-Grafiken vermessen). Daraus wird die
   Zeichnung erzeugt. Dieselben Daten dienen später dem Cheat-Sheet-Overlay im Emulator. Zuerst die
   meistgenutzten Geräte (FM-1, SMK-37, Digitakt, Move …), der Rest danach.
+- **[Vorschau]** 2026-12-07 Vier weitere Geräte nachgemessen (Inhaber: „Ja, vier Geräte“): Elektron Digitakt
+  (Panel-Zeichnung im Quick Guide), Ableton Move (Zeichnung im Online-Handbuch), Akai MPC Sample
+  (Produktfoto auf akaipro.com), Polyend Tracker (Zeichnung im Handbuch 1.7.0). Quelle steht in
+  `src/lib/layouts.ts` bei jedem Gerät. Branch `geraete-zeichnungen`.
 - **[entschieden]** „All devices“ sortiert nach Beliebtheit (Anzahl Firmwares und Nutzer), die
   wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
