@@ -1,6 +1,7 @@
 import data from "@/data/catalog.json";
 import corrections from "@/data/corrections.json";
 import descriptions from "@/data/descriptions.json";
+import recent from "@/data/recent-stars.json";
 import { editorRatings, hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
@@ -324,6 +325,8 @@ export type FirmwareCard = Pick<
   "id" | "name" | "description" | "category" | "kind" | "status" | "paid" | "external" | "url"
 > & {
   stars: number | null;
+  /** GitHub stars of the last 14 days (scripts/import-catalog.mjs), for "Best" on the start page. */
+  recentStars: number | null;
   pushedAt: string | null;
   deviceLabel: string;
   owner: string | null;
@@ -397,6 +400,7 @@ export function toCard(f: Firmware): FirmwareCard {
     paid: f.paid,
     external: f.external,
     stars: f.github?.stars ?? null,
+    recentStars: f.github ? ((recent as Record<string, number>)[`${f.github.owner}/${f.github.repo}`.toLowerCase()] ?? 0) : null,
     pushedAt: f.github?.pushedAt ?? null,
     deviceLabel: d ? deviceTitle(d.brand, d.device) : "",
     owner: f.github?.owner ?? null,

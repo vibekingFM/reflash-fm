@@ -3,6 +3,7 @@
 import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
+import { toggleHeart, useHearts } from "@/lib/hearts";
 import { keep, recall } from "@/lib/remembered";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
@@ -12,11 +13,12 @@ import { PlayDialog } from "./PlayDialog";
 import { RateInline, type Rating } from "./RateInline";
 import { Thumb } from "./Thumb";
 
-type Sort = "stars" | "likes" | "new" | "updated" | "az";
+type Sort = "stars" | "new" | "updated" | "az";
 
 const SORTS: [Sort, string][] = [
-  ["stars", "Most stars"],
-  ["likes", "Most liked"],
+  // GitHub stars of the last 14 days, then all of them (owner, 2026-12-07: the first projects have the most
+  // stars only because they came first, and the new good ones went under).
+  ["stars", "Most new stars"],
   ["new", "Newly added"],
   ["updated", "Recently updated"],
   ["az", "A–Z"],
@@ -31,23 +33,20 @@ const STATUS_CLASS: Record<string, string> = {
 
 type Ratings = Record<string, { average: number; count: number }>;
 
-/** Likes per firmware and the ones this browser likes (src/app/api/like). null: likes are off. */
-type Likes = { counts: Record<string, number>; mine: Set<string> } | null;
-
-/** The heart on a row's picture: shows the likes and toggles this browser's like. */
-function LikeButton({ name, count, on, onToggle }: { name: string; count: number; on: boolean; onToggle: () => void }) {
+/** The heart on a row's picture: marks the firmware for this visitor alone, to find it again (src/lib/hearts.ts). */
+function HeartButton({ name, on, onToggle }: { name: string; on: boolean; onToggle: () => void }) {
   return (
     <button
       type="button"
       onClick={onToggle}
       aria-pressed={on}
-      aria-label={`${on ? "Unlike" : "Like"} ${name}, ${count} like${count === 1 ? "" : "s"}`}
-      className={`absolute top-1.5 right-1.5 z-10 inline-flex h-8 items-center gap-1 rounded-full border px-2 text-[13px] font-semibold tabular-nums backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm ${
+      aria-label={`Keep ${name} in My hearts`}
+      title={on ? "In My hearts. Click to remove" : "Keep in My hearts, to find it again"}
+      className={`absolute top-1.5 right-1.5 z-10 inline-flex size-8 items-center justify-center rounded-full border backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:size-9 ${
         on ? "border-[#7fb3b0] bg-[rgba(12,21,20,0.85)] text-[#c3e3e0]" : "border-white/15 bg-[rgba(10,13,14,0.72)] text-white hover:border-[#7fb3b0] hover:text-[#c3e3e0]"
       }`}
     >
       <Heart size={18} weight={on ? "fill" : "bold"} aria-hidden="true" />
-      {count > 0 && <span>{count}</span>}
     </button>
   );
 }
@@ -66,11 +65,9 @@ const sortFromUrl = (): Sort | null => {
   return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
 };
 
-// Visitors lift an experiment: good ratings or enough likes on this site count more than missing GitHub stars.
-const LIFT_LIKES = 5;
-const liked = (r: Ratings[string] | undefined, likes = 0) => Boolean((r && r.count >= 3 && r.average >= 4) || likes >= LIFT_LIKES);
-const folded = (c: FirmwareCard, ratings: Ratings, likes: Record<string, number>) =>
-  c.tier === "outdated" || (c.tier === "experiment" && !liked(ratings[c.id], likes[c.id]));
+// Visitors lift an experiment: good ratings on this site count more than missing GitHub stars.
+const liked = (r: Ratings[string] | undefined) => Boolean(r && r.count >= 3 && r.average >= 4);
+const folded = (c: FirmwareCard, ratings: Ratings) => c.tier === "outdated" || (c.tier === "experiment" && !liked(ratings[c.id]));
 
 const time = (iso: string | null) => (iso ? Date.parse(iso) : 0);
 
@@ -150,8 +147,8 @@ export function FirmwareBrowser({
     keep("ratings", all);
     keep("my-ratings", own);
   };
-  // The heart is there from the first moment; the numbers fill in. It goes away only if likes are off.
-  const [likes, setLikes] = useState<Likes>({ counts: {}, mine: new Set() });
+  const { hearts, ready: heartsRead } = useHearts();
+  const [heartsOnly, setHeartsOnly] = useState(false);
 
   // Visitors' star ratings (src/app/api/rating). The last ones seen show at once, the fresh ones
   // replace them. Without the database the list simply shows none.
@@ -173,46 +170,6 @@ export function FirmwareBrowser({
     };
   }, []);
 
-  // Likes: the counts (cached for everyone) and this browser's own (by its cookie), the last ones
-  // seen first.
-  useEffect(() => {
-    let live = true;
-    type Kept = { counts: Record<string, number>; mine: string[] };
-    Promise.resolve(recall<Kept>("likes")).then((old) => live && old && setLikes({ counts: old.counts, mine: new Set(old.mine) }));
-    const get = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : null));
-    Promise.all([get("/api/like?all=1"), get("/api/like")])
-      .then(([counts, me]: [Record<string, number> | null, { mine: string[] } | null]) => {
-        if (!live) return;
-        if (!counts) return setLikes(null);
-        setLikes({ counts, mine: new Set(me?.mine ?? []) });
-      })
-      .catch(() => live && setLikes(null));
-    return () => {
-      live = false;
-    };
-  }, []);
-  useEffect(() => {
-    if (likes && (Object.keys(likes.counts).length || likes.mine.size)) keep("likes", { counts: likes.counts, mine: [...likes.mine] });
-  }, [likes]);
-  const likeCounts = likes?.counts ?? {};
-
-  function toggleLike(id: string) {
-    if (!likes) return;
-    const on = !likes.mine.has(id);
-    const apply = (state: NonNullable<Likes>, yes: boolean, count?: number) => {
-      const mine = new Set(state.mine);
-      if (yes) mine.add(id);
-      else mine.delete(id);
-      const n = count ?? Math.max(0, (state.counts[id] ?? 0) + (yes ? 1 : -1));
-      return { counts: { ...state.counts, [id]: n }, mine };
-    };
-    setLikes((s) => (s ? apply(s, on) : s));
-    fetch("/api/like", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, liked: on }) })
-      .then((r) => (r.ok ? r.json() : Promise.reject(r)))
-      .then((r: { count: number; liked: boolean }) => setLikes((s) => (s ? apply(s, r.liked, r.count) : s)))
-      .catch(() => setLikes((s) => (s ? apply(s, !on) : s)));
-  }
-
   const now = updatedAt ? Date.parse(updatedAt) : Math.max(0, ...cards.map((c) => time(c.pushedAt)));
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
   // The fullest category first, left to right (owner's wish, docs/KONZEPT.md).
@@ -223,21 +180,22 @@ export function FirmwareBrowser({
     ...[...perCategory.keys()].filter((c) => !NO_FILTER.has(c)).sort((a, b) => perCategory.get(b)! - perCategory.get(a)! || a.localeCompare(b)),
   ];
 
-  const shown = ofKind
-    .filter((c) => category === "All" || c.category === category)
+  const mine = heartsRead ? ofKind.filter((c) => hearts.includes(c.id)) : [];
+  const shown = (heartsOnly ? mine : ofKind)
+    .filter((c) => heartsOnly || category === "All" || c.category === category)
     .sort((a, b) => {
       if (sort === "az") return a.name.localeCompare(b.name);
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
       if (sort === "new") return time(b.newAt) - time(a.newAt);
-      if (sort === "likes") return (likeCounts[b.id] ?? 0) - (likeCounts[a.id] ?? 0) || (b.stars ?? -1) - (a.stars ?? -1);
-      return (b.stars ?? -1) - (a.stars ?? -1);
+      return (b.recentStars ?? -1) - (a.recentStars ?? -1) || (b.stars ?? -1) - (a.stars ?? -1);
     });
   // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
-  const main = shown.filter((c) => !folded(c, ratings, likeCounts));
-  const rest = shown.filter((c) => folded(c, ratings, likeCounts));
+  // The visitor's own hearts show all together, also experiments.
+  const main = heartsOnly ? shown : shown.filter((c) => !folded(c, ratings));
+  const rest = heartsOnly ? [] : shown.filter((c) => folded(c, ratings));
   const rows = all ? main : main.slice(0, PAGE);
-  const ranked = sort === "stars" || sort === "likes";
-  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings, likeCounts)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
+  const ranked = sort === "stars" && !heartsOnly;
+  const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
 
   const counts = {
     firmware: cards.filter((c) => c.kind === "firmware").length,
@@ -265,7 +223,7 @@ export function FirmwareBrowser({
         <Link href={`/${c.id}`} tabIndex={-1} aria-hidden="true">
           <Picture c={c} className="h-[72px] w-[96px] sm:h-[180px] sm:w-[240px]" />
         </Link>
-        {likes && <LikeButton name={c.name} count={likeCounts[c.id] ?? 0} on={likes.mine.has(c.id)} onToggle={() => toggleLike(c.id)} />}
+        <HeartButton name={c.name} on={heartsRead && hearts.includes(c.id)} onToggle={() => toggleHeart(c.id)} />
       </div>
       <div className="min-w-0">
         <p className="m-0 leading-tight">
@@ -289,6 +247,11 @@ export function FirmwareBrowser({
               {c.stars}
             </span>
           )}
+          {sort === "stars" && (c.recentStars ?? 0) > 0 && (
+            <span className="text-accent-ink" title="New GitHub stars in the last 14 days">
+              +{c.recentStars} in 14 days
+            </span>
+          )}
           <span>{c.category}</span>
           {showDevice && c.deviceLabel && <span>{c.deviceLabel}</span>}
           {sort === "new" && c.newAt ? (
@@ -298,7 +261,7 @@ export function FirmwareBrowser({
           )}
           {c.installable && !installDevice && <span className="badge badge-accent font-sans">Installs in browser</span>}
           {STATUS_CLASS[c.status] && c.status !== "Released" && <span className={`badge ${STATUS_CLASS[c.status]} font-sans`}>{c.status}</span>}
-          {c.tier === "experiment" && !liked(ratings[c.id], likeCounts[c.id]) && <span className="badge badge-muted font-sans">Experiment</span>}
+          {c.tier === "experiment" && !liked(ratings[c.id]) && <span className="badge badge-muted font-sans">Experiment</span>}
         {c.tier === "outdated" && <span className="badge badge-muted font-sans">Outdated</span>}
         {c.paid && <span className="badge badge-muted font-sans">Paid</span>}
           {c.external && <span className="badge badge-muted font-sans">External</span>}
@@ -388,8 +351,19 @@ export function FirmwareBrowser({
       </div>
 
       <div className="chips mt-3 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none]" role="group" aria-label="Category">
+        {mine.length > 0 && (
+          <button
+            type="button"
+            className={`chip inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap ${heartsOnly ? "on" : ""}`}
+            aria-pressed={heartsOnly}
+            onClick={() => { setHeartsOnly(!heartsOnly); setAll(false); }}
+          >
+            <Heart size={14} weight="fill" aria-hidden="true" />
+            My hearts ({mine.length})
+          </button>
+        )}
         {categories.map((c) => (
-          <button key={c} type="button" className={`chip shrink-0 whitespace-nowrap ${category === c ? "on" : ""}`} aria-pressed={category === c} onClick={() => { setCategory(c); setAll(false); }}>
+          <button key={c} type="button" className={`chip shrink-0 whitespace-nowrap ${category === c && !heartsOnly ? "on" : ""}`} aria-pressed={category === c && !heartsOnly} onClick={() => { setCategory(c); setHeartsOnly(false); setAll(false); }}>
             {c}
           </button>
         ))}

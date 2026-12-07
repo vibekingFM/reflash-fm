@@ -22,6 +22,8 @@ const CLAIM = ["The biggest custom firmware inventory", "for your music gear."];
 const ROW = 6;
 /** At most this many cards from one device per list, so the FM-1 doesn't fill everything. */
 const PER_DEVICE = 2;
+/** The device Best and Newest show until the visitor picks synths of their own. */
+const DEFAULT_DEVICE = "m-vave/fm-1";
 
 const DAY = 86_400_000;
 const deviceOf = (c: FirmwareCard) => c.id.split("/").slice(0, 2).join("/");
@@ -79,7 +81,7 @@ function Picture({ c }: { c: FirmwareCard }) {
 /**
  * The start page: first the visitor picks a synth, which leads straight to that device's full list
  * (and can be added to "My synths"). Below, the best and newest firmwares: for the visitor's synths once
- * they picked one, otherwise across all devices.
+ * they picked one, otherwise for the FM-1.
  */
 export function StartPage({
   cards,
@@ -104,13 +106,18 @@ export function StartPage({
 
   const pickIds = new Set(picks.map((p) => p.card.id));
   const seen = new Set<string>();
-  // Once the visitor has picked a synth, Best and Newest show only firmwares for it (owner's wish, docs/KONZEPT.md).
+  // Best and Newest show the FM-1 by default (owner's wish 2026-12-07, docs/KONZEPT.md); once the visitor
+  // has picked synths, only firmwares for those.
   const scoped = saved.length > 0;
-  const scope = scoped ? cards.filter((c) => saved.includes(deviceOf(c))) : cards;
-  const scopeLabel = scoped ? saved.map((k) => byKey.get(k)?.short ?? k).join(", ") : "all devices";
-  const perDevice = scoped ? ROW : PER_DEVICE;
+  const keys = scoped ? saved : [DEFAULT_DEVICE];
+  const scope = cards.filter((c) => keys.includes(deviceOf(c)));
+  const names = keys.map((k) => byKey.get(k)?.short ?? k);
+  const what = keys.length === 1 ? `${names[0]} firmwares` : "firmwares for My synths";
+  const scopeNote = keys.length === 1 ? "" : ` · ${names.join(", ")}`;
+  const perDevice = ROW;
   // Only finished work makes the start page (tiers from scripts/quality.mjs), good pictures first;
-  // the owner's picks always do. "Recommended" first, then the editor's stars, then GitHub stars.
+  // the owner's picks always do. "Recommended" first, then the editor's stars, then the GitHub stars of the last
+  // 14 days (owner, 2026-12-07: the oldest projects have the most stars only because they came first).
   const finished = scope.filter((c) => c.tier === "top" || c.tier === "normal");
   const presentable = scoped ? finished : finished.filter((c) => c.picture === "good");
   const byPicture = (a: FirmwareCard, b: FirmwareCard) => Number(b.picture === "good") - Number(a.picture === "good");
@@ -118,7 +125,7 @@ export function StartPage({
   const best = take(
     [
       ...scope.filter((c) => pickIds.has(c.id)),
-      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b) || byPicture(a, b)),
+      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || (b.recentStars ?? 0) - (a.recentStars ?? 0) || byStars(a, b) || byPicture(a, b)),
     ],
     ROW,
     seen,
@@ -195,20 +202,20 @@ export function StartPage({
 
       {editorial}
 
-      {/* ------------------------------------------------------------ best and newest, all devices */}
+      {/* ------------------------------------------------------------ best and newest: FM-1, or the visitor's synths */}
       {list(
         "best-h",
-        "Best firmwares",
-        `editor's picks and most stars · ${scopeLabel}`,
+        `Best ${what}`,
+        `editor's picks, then most new GitHub stars in 14 days${scopeNote}`,
         best,
         (c) => (
-          <span className="inline-flex items-center gap-1">
-            <Star size={12} weight="fill" aria-hidden="true" />
-            {c.stars ?? 0}
+          <span className="inline-flex items-center gap-1" title="New GitHub stars in the last 14 days">
+            <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars ?? 0}
+            <span className="sr-only"> GitHub stars in the last 14 days</span>
           </span>
         ),
       )}
-      {list("new-h", "Newest firmwares", `latest updates · ${scopeLabel}`, newest, (c) => relative(now, c.pushedAt))}
+      {list("new-h", `Newest ${what}`, `latest updates${scopeNote}`, newest, (c) => relative(now, c.pushedAt))}
     </>
   );
 }

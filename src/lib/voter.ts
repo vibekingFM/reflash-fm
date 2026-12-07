@@ -1,4 +1,4 @@
-// Server only: the browser's anonymous id for ratings and likes. "sc_voter" is a random id in a
+// Server only: the browser's anonymous id for ratings. "sc_voter" is a random id in a
 // cookie that only says "this browser voted before"; no account, nothing else about the visitor.
 import { randomUUID } from "node:crypto";
 import { cookies } from "next/headers";

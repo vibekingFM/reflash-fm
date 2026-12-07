@@ -9,11 +9,12 @@ export const metadata: Metadata = {
 };
 
 const STORAGE: [string, string, string][] = [
-  ["sc_voter (cookie)", "Set only when you rate or like a firmware: a random ID so that each browser votes once. No name, no tracking.", "1 year"],
+  ["sc_voter (cookie)", "Set only when you rate a firmware: a random ID so that each browser votes once. No name, no tracking.", "1 year"],
   ["admin cookies", "Only for the site owner when signed in to the admin area.", "30 days"],
   ["synthcoders:theme", "Light or dark colours, if you switched.", "until you delete it"],
   ["synthcoders:my-devices", "The devices you picked, so the site opens on your gear.", "until you delete it"],
-  ["synthcoders:ratings, :likes, :my-ratings", "The last star and like counts this browser saw, and your own ratings, so lists show them at once.", "until you delete it"],
+  ["synthcoders:hearts", "The firmwares you marked with the heart, so you find them again. Never sent to us and never counted.", "until you delete it"],
+  ["synthcoders:ratings, :my-ratings", "The last star ratings this browser saw, and your own ratings, so lists show them at once.", "until you delete it"],
 ];
 
 export default function PrivacyPage() {
@@ -59,15 +60,15 @@ export default function PrivacyPage() {
         the site is used, so we can improve it). The data processing agreement with Vercel covers this too.
       </p>
 
-      <h2>Star ratings and likes</h2>
+      <h2>Star ratings</h2>
       <p>
-        When you rate or like a firmware, we store which firmware, your rating or like, the random ID from the cookie{" "}
+        When you rate a firmware, we store which firmware, your rating, the random ID from the cookie{" "}
         <code>sc_voter</code> and a salted one-way hash of your IP address. The hash cannot be turned back into the address;
         it only limits how many votes one network can cast, so ratings stay fair. We do not store your IP address itself or
         anything that names you. Legal basis: Art. 6 (1) (f) GDPR (fair, honest ratings) and, for the cookie, § 25 (2) no. 2
         TDDDG. The database is Neon (Databricks, Inc., USA), which processes the data for us under a data processing agreement
-        with the EU Standard Contractual Clauses. A like is removed when you click the heart again; to remove a rating, write
-        to us.
+        with the EU Standard Contractual Clauses. To remove a rating, write to us. The heart in the lists is different: it
+        stays in your browser only (see below) and we never learn about it.
       </p>
 
       <h2>Cookies and storage in your browser</h2>

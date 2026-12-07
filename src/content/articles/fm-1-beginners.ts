@@ -65,7 +65,7 @@ export const fm1Beginners: Article = {
     },
     {
       type: "p",
-      text: "When you have found your feet, the [full FM-1 list](/m-vave/fm-1) sorts every firmware by stars, likes or date and filters by kind, from grooveboxes to games.",
+      text: "When you have found your feet, the [full FM-1 list](/m-vave/fm-1) sorts every firmware by new stars or date and filters by kind, from grooveboxes to games.",
     },
   ],
 };
