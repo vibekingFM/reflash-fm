@@ -612,3 +612,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - [live] 2026-12-07 Startseite „Guides and stories“ neu gruppiert (Inhaber: „2 große stories und 4 kleine“):
   links zwei große Einträge untereinander (Auswahl der Woche und die neueste Story), rechts daneben vier
   kleine untereinander (Inhaber: „besser 2 größere untereinander und 4 rechts daneben“). Bilder bleiben klein, damit sie scharf sind.
+### Prüfung 2026-12-07: Fehler behoben (Branch `fehler-fix`)
+- **[Vorschau]** Inhaber: „fehler beheben“ plus einheitlicher Begriff, „den rest erstmal nicht bearbeiten“
+  (Liste in `docs/PRUEFUNG-2026-12-07.md`). Behoben: Menü-Knopf auf dem Handy; Vorschaubild zum Teilen für
+  alle Seiten ohne eigenes Bild (`src/app/opengraph-image.tsx`); Platzhalter „Reports … are coming“ und
+  „(coming next)“ weg, /submit verspricht keine `synthcoders.json` mehr (wird vom Import nicht gelesen);
+  404-Seite mit Suche und gewählter Farbe; Hinweiszeile der Synth-Auswahl bricht auf dem Handy nicht mehr
+  um; Player-Knöpfe in einer Spalte; Guide-Beschreibungen für Google auf etwa 155 Zeichen gekürzt.
+- **[Vorschau]** Ein Begriff für gemerkte Geräte: **„My synths“** (vorher „Add your synth“, „My gear“,
+  „Your synths“, „I own this“, „marks as yours“).
+- **[Vorschau]** Inhaber: „das kleine website icon oben im browser fehlt auch noch“. Bisher war es das
+  Next.js-Standard-Icon. Neu: Phosphor „WaveSine“ (fett) dunkel auf Petrol, als `icon.svg`,
+  `favicon.ico` und `apple-icon.png` in `src/app`.

@@ -20,8 +20,8 @@ export type DeviceOption = {
 
 /**
  * "Which synth do you have?": makers first, then that maker's devices. Used on the start page and on
- * /devices (owner's wish, docs/KONZEPT.md). The plus on a device marks it as yours
- * (saved in this browser); the device itself links to its list.
+ * /devices (owner's wish, docs/KONZEPT.md). The plus on a device adds it to "My synths"
+ * (saved in this browser, one term site-wide, owner 2026-12-07); the device itself links to its list.
  */
 export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
   const { devices: mine, ready } = useMyDevices();
@@ -51,7 +51,7 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
     <>
       {saved.length > 0 && (
         <div className="mt-5 flex flex-wrap items-center gap-2">
-          <span className="mr-1 text-sm font-semibold text-fg-2">Your synths:</span>
+          <span className="mr-1 text-sm font-semibold text-fg-2">My synths:</span>
           {saved.map((k) => {
             const d = byKey.get(k)!;
             return (
@@ -62,11 +62,11 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
                 <button
                   type="button"
                   onClick={() => toggle(k)}
-                  title={`Remove ${d.label} from your synths`}
+                  title={`Remove ${d.label} from My synths`}
                   className="inline-flex size-10 cursor-pointer items-center justify-center rounded-full hover:bg-accent hover:text-on-accent"
                 >
                   <X size={16} weight="bold" aria-hidden="true" />
-                  <span className="sr-only">Remove {d.label} from your synths</span>
+                  <span className="sr-only">Remove {d.label} from My synths</span>
                 </button>
               </span>
             );
@@ -98,11 +98,11 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
       <div id="synth-devices" aria-live="polite">
         {current ? (
           <div className="mt-3 rounded-[10px] border border-line bg-surface p-4">
-            <p className="m-0 mb-3 flex flex-wrap items-center gap-x-1.5 text-sm text-fg-2">
-              <span className="inline-flex size-6 items-center justify-center rounded-full border border-line-strong bg-bg">
-                <Plus size={13} weight="bold" aria-hidden="true" />
+            <p className="m-0 mb-3 text-sm leading-relaxed text-fg-2">
+              <span className="mr-1.5 inline-flex size-6 items-center justify-center rounded-full border border-line-strong bg-bg align-middle">
+                <Plus size={13} weight="bold" aria-label="Plus" />
               </span>
-              marks a synth as yours, so the start page shows its firmware first. Click the synth itself to open its full list.
+              adds a synth to My synths, so the start page shows its firmware first. Click the synth itself to open its full list.
             </p>
             <ul className="m-0 grid list-none grid-cols-2 gap-3 p-0 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
               {current.devices.map((d) => {
@@ -131,13 +131,13 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
                       aria-pressed={yours}
                       disabled={!ready}
                       onClick={() => toggle(d.key)}
-                      title={yours ? `Remove ${d.label} from your synths` : `Add ${d.label} to your synths`}
+                      title={yours ? `Remove ${d.label} from My synths` : `Add ${d.label} to My synths`}
                       className={`absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full border transition-colors active:scale-[0.95] disabled:opacity-0 ${
                         yours ? "border-accent bg-accent text-on-accent" : "border-line-strong bg-surface text-fg-2 hover:border-accent hover:text-accent-ink"
                       }`}
                     >
                       {yours ? <Check size={22} weight="bold" aria-hidden="true" /> : <Plus size={22} weight="bold" aria-hidden="true" />}
-                      <span className="sr-only">{yours ? `${d.label} is yours, remove it` : `I own the ${d.label}`}</span>
+                      <span className="sr-only">{yours ? `${d.label} is in My synths, remove it` : `Add ${d.label} to My synths`}</span>
                     </button>
                   </li>
                 );

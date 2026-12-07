@@ -79,8 +79,8 @@ export default function AboutPage() {
       <p>
         Firmware screenshots come from each project&apos;s own repository on GitHub and link back to it. For devices with a
         known display, such as the M-VAVE FM-1, we show the developer&apos;s own captures of the screen. Developers who prefer
-        a different image, or none, can set it in their synthcoders.json or email us. Device drawings are our own and show the
-        general form factor, not a specific product.
+        a different image, or none, can email us. Device drawings are our own line drawings, measured from the makers&apos;
+        manuals and product photos where we have them, otherwise a general form.
       </p>
 
       <h2 id="report">Report a listing</h2>

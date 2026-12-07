@@ -3,10 +3,12 @@ import type { Metadata } from "next";
 import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { MobileMenu } from "@/components/MobileMenu";
 import { MyGear } from "@/components/MyGear";
 import { SourceCredit } from "@/components/SourceCredit";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly } from "@/lib/catalog";
+import { NAV } from "@/lib/nav";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -16,13 +18,14 @@ export const metadata: Metadata = {
   },
   description: `Directory of ${firmwareOnly.length}+ custom, open source and vibe-coded firmwares for ${deviceTotal} synths, samplers and grooveboxes. Pick your device, compare, install.`,
   openGraph: { siteName: SITE_NAME, type: "website" },
+  twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
 };
 
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
 const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
 
-/** Device names for the header's "My gear": the short name, the brand for catch-all entries. */
+/** Device names for the header's "My synths": the short name, the brand for catch-all entries. */
 const gearNames = Object.fromEntries(
   brands.flatMap((b) => b.devices.map((d) => [`${b.slug}/${d.slug}`, d.name.startsWith("Various") ? b.name : d.name])),
 );
@@ -44,16 +47,16 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
               synth<span className="text-accent">coders</span><span className="text-fg-3">.com</span>
             </Link>
-            <nav aria-label="Main">
-              <Link href="/devices">Devices</Link>
-              <Link href="/new">New</Link>
-              <Link href="/guides">Guides</Link>
-              <Link href="/play">Play</Link>
-              <Link href="/build">Build</Link>
-              <Link href="/about">About</Link>
+            <nav aria-label="Main" className="desktop-nav">
+              {NAV.map(([href, label]) => (
+                <Link key={href} href={href}>
+                  {label}
+                </Link>
+              ))}
             </nav>
             <MyGear names={gearNames} />
             <ThemeToggle />
+            <MobileMenu />
             <Link href="/submit" className="button">
               Submit firmware
             </Link>

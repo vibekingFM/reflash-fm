@@ -4,26 +4,9 @@ import { SourceCredit } from "@/components/SourceCredit";
 
 export const metadata: Metadata = {
   title: "Submit your firmware",
-  description: "Get your custom synth firmware listed on synthcoders.com automatically: tag your GitHub repo and add a synthcoders.json file.",
+  description: "Get your custom synth firmware listed on synthcoders.com automatically: tag your GitHub repo, publish a release, show a screenshot.",
   alternates: { canonical: "/submit" },
 };
-
-const manifest = `{
-  "$schema": "https://synthcoders.com/schema/synthcoders.v1.json",
-  "name": "Driftwood",
-  "device": "m-vave/fm-1",
-  "category": "Synth",
-  "summary": "Six-voice FM synth with a step sequencer.",
-  "screenshots": ["docs/screen-main.png"],
-  "demo": "https://www.youtube.com/watch?v=...",
-  "compatibility": {
-    "hardware": ["rev-a", "rev-b"],
-    "requires_stock_firmware": ">=15"
-  },
-  "install": { "method": "webmidi-sysex", "asset": "driftwood.syx" },
-  "restore": "https://github.com/you/driftwood#restore",
-  "ai_assisted": true
-}`;
 
 export default function SubmitPage() {
   return (
@@ -50,15 +33,12 @@ export default function SubmitPage() {
         button and runs in the web player, and we take a screenshot of it in the emulator.
       </p>
 
-      <h2>3. Screenshots and controls (coming next)</h2>
+      <h2>3. Show what it looks like</h2>
       <p>
-        A <code>synthcoders.json</code> file in the root of your repository will let you choose the screenshots and
-        describe what each button does, shown right on the emulator. Name, device and category are the only required
-        fields.
+        Put one or two screenshots of the screen near the top of your README. The catalog picks the best one for your
+        listing, links it back to your repository and refreshes it every day. A short video link in the README is shown
+        too.
       </p>
-      <pre>
-        <code>{manifest}</code>
-      </pre>
 
       <h2>Found without tagging</h2>
       <p>
