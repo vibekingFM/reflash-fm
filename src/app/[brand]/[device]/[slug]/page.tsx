@@ -25,6 +25,7 @@ import { imageClass } from "@/lib/imageClass";
 import { layoutFor } from "@/lib/layouts";
 import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
+import { OWNER } from "@/lib/legal";
 import { Thumb } from "@/components/Thumb";
 import {
   INSTALL_DEVICES,
@@ -79,6 +80,9 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const website = websiteOf(f);
   const screens = f.screens ?? [];
   const installDevice = f.install ? INSTALL_DEVICES[`${b}/${d}`] : undefined;
+  // Owner's decision ("Maker zuerst"): the maker's own installer first; ours only where there is none.
+  const makerInstall = installDevice && f.installPage ? f.installPage : null;
+  const installHere = Boolean(installDevice && f.installHere);
   const related = firmwaresFor(b, d)
     .filter((x) => x.id !== f.id && x.kind === f.kind)
     .sort((x, y) => Number(y.category === f.category) - Number(x.category === f.category) || (y.github?.stars ?? 0) - (x.github?.stars ?? 0))
@@ -194,10 +198,15 @@ export default async function FirmwarePage({ params }: { params: Params }) {
           </div>
 
           <div className="grid grid-cols-2 gap-3">
-            {installDevice && (
-              <a href="#install" className="col-span-2 inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-base font-semibold text-on-accent no-underline transition-transform hover:brightness-110 active:scale-[0.98]">
+            {installDevice && (makerInstall || installHere) && (
+              <a
+                href={makerInstall ?? "#install"}
+                {...(makerInstall ? { target: "_blank", rel: "noopener" } : {})}
+                className="col-span-2 inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-base font-semibold text-on-accent no-underline transition-transform hover:brightness-110 active:scale-[0.98]"
+              >
                 <DownloadSimple size={20} weight="bold" aria-hidden="true" />
                 Install on your {installDevice.label}
+                {makerInstall && <ArrowSquareOut size={18} aria-hidden="true" />}
               </a>
             )}
             {player && (
@@ -237,9 +246,38 @@ export default async function FirmwarePage({ params }: { params: Params }) {
       </div>
 
       <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
-        {f.install && installDevice ? (
+        {f.install && installDevice && (makerInstall || installHere) ? (
           <section id="install" aria-label={`Install ${f.name}`} className="scroll-mt-6 lg:col-span-7">
-            <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice} sourceHref={f.url} />
+            {makerInstall && (
+              <div className="mb-6 rounded-2xl border border-line bg-surface p-6">
+                <h2 className="m-0 text-xl">Install {f.name}</h2>
+                <p className="mt-2 mb-4 text-fg-2">
+                  {f.name} has its own installer, made by {g?.owner ?? "its maker"}. It can set up more than the firmware file,
+                  such as sounds and settings, and its maker knows it best. So the install happens there.
+                </p>
+                <a
+                  href={makerInstall}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-semibold text-on-accent no-underline hover:brightness-110 active:scale-[0.98]"
+                >
+                  <DownloadSimple size={20} weight="bold" aria-hidden="true" />
+                  Open the installer
+                  <ArrowSquareOut size={18} aria-hidden="true" />
+                </a>
+                <p className="mt-3 mb-0 text-sm text-fg-3">{new URL(makerInstall).host}</p>
+              </div>
+            )}
+            {installHere && makerInstall && <h3 className="mt-0 mb-3 text-lg">Or install it from here</h3>}
+            {installHere && !makerInstall && (
+              <p className="mt-0 mb-3 text-sm text-fg-2">
+                {f.name} has no installer of its own, so it installs from here. If installing goes wrong, tell us, not its
+                maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
+              </p>
+            )}
+            {installHere && (
+              <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice} sourceHref={f.url} />
+            )}
             {b === "m-vave" && d === "smk-37" && (
               <p className="mt-2 text-sm text-fg-3">Going back to the official firmware works on the FM-1 only for now. For the SMK-37 use M-VAVE&apos;s update tool.</p>
             )}

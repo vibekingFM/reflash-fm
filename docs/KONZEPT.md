@@ -479,3 +479,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
   Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
   „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.
+- [Vorschau] 2026-12-07 Inhaber: „Ja, Maker zuerst“ (nach einem Reddit-Kommentar: halb installierte Firmwares,
+  Supportfragen landen beim Maker). Wo ein Maker einen eigenen Browser-Installer hat, führt jeder Install-Knopf
+  (Liste, Detailseite, Player) dorthin; unser Installer ist für diese Firmware aus. Er bleibt für Firmwares ohne
+  eigenen Installer, mit dem Hinweis „Probleme beim Installieren an uns, nicht an den Maker“, und für den Weg zurück
+  zur M-VAVE-Firmware. Erkennung im täglichen Import (`scripts/install-pages.mjs`): Seite muss Web MIDI/WebUSB nutzen,
+  ein .fwsc-Paket laden und vom Installieren sprechen; Demo-, Emulator- und Editor-Seiten zählen nicht; FM-1-Firmwares
+  nie über SMK-37-Seiten. Stand: 163 von 270. Korrekturen von Hand in `src/data/corrections.json` (falsche
+  Install-Seite, Maker will unseren Installer zusätzlich oder gar nicht, falsche Kategorien). Zum Vergleich:
+  The Firmware Hub installiert 402 von 411 selbst. Kategorien korrigiert (Reddit: H1 stand unter Drums): H1 und
+  DX747 Synth, X0X, BB1, Telegram 101, Dreadnought, Araminta Groovebox, Morse Other. Branch `maker-zuerst`.

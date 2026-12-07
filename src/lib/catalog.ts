@@ -1,4 +1,5 @@
 import data from "@/data/catalog.json";
+import corrections from "@/data/corrections.json";
 import { editorRatings, hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
 export type Form = "keys" | "pads" | "steps" | "grid" | "pocket" | "box";
@@ -62,8 +63,12 @@ export type Firmware = {
   image?: { src: string; alt: string; display?: boolean; logo?: "light" | "dark" } | null;
   /** Raw captures of the device screen found in the repo (only for devices with a known display). */
   screens?: string[];
-  /** Installable straight from the browser over USB MIDI. */
+  /** The package: runs in our web player, and installs from our site when installHere is true. */
   install?: Package | null;
+  /** The maker's own browser installer (scripts/install-pages.mjs). When there is one, Install goes there. */
+  installPage?: string | null;
+  /** Our installer is offered: there is a package and the maker has no installer of their own (or asked for ours). */
+  installHere?: boolean;
   links?: FirmwareLinks;
   /** Set by the import (scripts/quality.mjs). */
   quality?: Quality;
@@ -123,12 +128,28 @@ function viaUs(src: string) {
   remotePictures.add(src);
   return `/api/img?u=${encodeURIComponent(src)}`;
 }
+/** Manual corrections to the import: categories, and makers' wishes about installing (src/data/corrections.json). */
+const fixes = corrections as {
+  categories: Record<string, string>;
+  installPages: Record<string, string | null>;
+  onSiteInstall: string[];
+  noOnSiteInstall: string[];
+};
+const onSite = new Set(fixes.onSiteInstall);
+const noOnSite = new Set(fixes.noOnSiteInstall);
 /** Every entry, including the ones the owner hid on /admin. */
-export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => ({
-  ...f,
-  image: f.image ? { ...f.image, src: viaUs(f.image.src) } : f.image,
-  ...(f.screens ? { screens: f.screens.map(viaUs) } : {}),
-}));
+export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
+  // Owner's decision ("Maker zuerst"): where the maker has an installer, Install goes there, not to ours.
+  const installPage = f.id in fixes.installPages ? fixes.installPages[f.id] : (f.installPage ?? null);
+  return {
+    ...f,
+    category: fixes.categories[f.id] ?? f.category,
+    installPage,
+    installHere: Boolean(f.install) && !noOnSite.has(f.id) && (!installPage || onSite.has(f.id)),
+    image: f.image ? { ...f.image, src: viaUs(f.image.src) } : f.image,
+    ...(f.screens ? { screens: f.screens.map(viaUs) } : {}),
+  };
+});
 const deviceKey = (f: Pick<Firmware, "brand" | "device">) => `${f.brand}/${f.device}`;
 const notHidden = allFirmwares.filter((f) => !hiddenIds.has(f.id));
 
@@ -302,6 +323,8 @@ export type FirmwareCard = Pick<
   logo: "light" | "dark" | null;
   installable: boolean;
   install: Package | null;
+  installPage: string | null;
+  installHere: boolean;
   links?: FirmwareLinks;
   /** Release notes of the latest release. */
   notes: string | null;
@@ -373,6 +396,8 @@ export function toCard(f: Firmware): FirmwareCard {
     logo: f.image?.logo ?? null,
     installable: Boolean(f.install),
     install: f.install ?? null,
+    installPage: f.installPage ?? null,
+    installHere: Boolean(f.installHere),
     url: f.url,
     links: f.links,
     notes: notesUrl(f),

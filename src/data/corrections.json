@@ -1,0 +1,17 @@
+{
+ "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all.",
+ "categories": {
+  "m-vave/fm-1/h1": "Synth",
+  "m-vave/fm-1/dx747": "Synth",
+  "m-vave/fm-1/morse": "Other",
+  "m-vave/fm-1/x0x": "Groovebox",
+  "m-vave/fm-1/big-beat-studio-bb1": "Groovebox",
+  "m-vave/fm-1/big-beat-studio-telegram-101": "Groovebox",
+  "m-vave/smk-37/big-beat-studio-bb-37-telegram-101": "Groovebox",
+  "m-vave/fm-1/dreadnought": "Groovebox",
+  "m-vave/fm-1/araminta": "Groovebox"
+ },
+ "installPages": {},
+ "onSiteInstall": [],
+ "noOnSiteInstall": []
+}
