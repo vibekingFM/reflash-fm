@@ -49,13 +49,13 @@ function relative(now: number, iso: string | null) {
 }
 
 /** Up to n cards in the given order, skipping a project already shown and more than PER_DEVICE per device. */
-function take(list: FirmwareCard[], n: number, skip: Set<string>) {
+function take(list: FirmwareCard[], n: number, skip: Set<string>, perDevice = PER_DEVICE) {
   const out: FirmwareCard[] = [];
   const count = new Map<string, number>();
   for (const c of list) {
     if (out.length >= n) break;
     const d = deviceOf(c);
-    if (skip.has(stem(c)) || (count.get(d) ?? 0) >= PER_DEVICE) continue;
+    if (skip.has(stem(c)) || (count.get(d) ?? 0) >= perDevice) continue;
     out.push(c);
     skip.add(stem(c));
     count.set(d, (count.get(d) ?? 0) + 1);
@@ -87,7 +87,8 @@ function Picture({ c }: { c: FirmwareCard }) {
 
 /**
  * The start page: first the visitor picks a synth, which leads straight to that device's full list
- * (and is remembered for "My gear"). Below, the best and newest firmwares across all devices.
+ * (and is remembered for "My gear"). Below, the best and newest firmwares: for the visitor's synths once
+ * they picked one, otherwise across all devices.
  */
 export function StartPage({
   cards,
@@ -126,16 +127,27 @@ export function StartPage({
 
   const pickIds = new Set(picks.map((p) => p.card.id));
   const seen = new Set<string>();
-  // Only finished work with a good picture makes the start page (tiers from scripts/quality.mjs);
+  // Once the visitor has picked a synth, Best and Newest show only firmwares for it (owner's wish, docs/KONZEPT.md).
+  const scoped = saved.length > 0;
+  const scope = scoped ? cards.filter((c) => saved.includes(deviceOf(c))) : cards;
+  const scopeLabel = scoped ? saved.map((k) => byKey.get(k)?.short ?? k).join(", ") : "all devices";
+  const perDevice = scoped ? ROW : PER_DEVICE;
+  // Only finished work makes the start page (tiers from scripts/quality.mjs), good pictures first;
   // the owner's picks always do. "Recommended" first, then the editor's stars, then GitHub stars.
-  const presentable = cards.filter((c) => c.picture === "good" && (c.tier === "top" || c.tier === "normal"));
+  const finished = scope.filter((c) => c.tier === "top" || c.tier === "normal");
+  const presentable = scoped ? finished : finished.filter((c) => c.picture === "good");
+  const byPicture = (a: FirmwareCard, b: FirmwareCard) => Number(b.picture === "good") - Number(a.picture === "good");
   const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
-    [...cards.filter((c) => pickIds.has(c.id)), ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b))],
+    [
+      ...scope.filter((c) => pickIds.has(c.id)),
+      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b) || byPicture(a, b)),
+    ],
     ROW,
     seen,
+    perDevice,
   );
-  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen);
+  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen, perDevice);
 
   const card = (c: FirmwareCard, meta: ReactNode) => (
     <li key={c.id} className="min-w-0">
@@ -271,7 +283,7 @@ export function StartPage({
       {list(
         "best-h",
         "Best firmwares",
-        "editor's picks and most stars · all devices",
+        `editor's picks and most stars · ${scopeLabel}`,
         best,
         (c) => (
           <span className="inline-flex items-center gap-1">
@@ -280,7 +292,7 @@ export function StartPage({
           </span>
         ),
       )}
-      {list("new-h", "Newest firmwares", "latest updates · all devices", newest, (c) => relative(now, c.pushedAt))}
+      {list("new-h", "Newest firmwares", `latest updates · ${scopeLabel}`, newest, (c) => relative(now, c.pushedAt))}
     </>
   );
 }

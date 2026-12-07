@@ -479,3 +479,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
   Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
   „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.
+- [Vorschau] 2026-12-07 Inhaber, vier Wünsche zu Listen (Branch `listen`):
+  1. Startseite: Hat der Besucher einen Synth gewählt („My gear“), zeigen „Best“ und „Newest“ nur Firmwares für
+     diesen Synth (Untertitel nennt ihn); sonst wie bisher alle Geräte.
+  2. /devices: nach Hersteller sortiert, A bis Z, mit Sprungleiste oben; innerhalb eines Herstellers das aktivste Gerät
+     zuerst. Die alte „By brand“-Liste entfällt.
+  3. /new: die richtige Liste wie auf Geräteseiten (Bilder, Sortierung, Kategorien), über alle Geräte, zuerst nach
+     „Recently updated“ sortiert.
+  4. Bewertungssterne direkt in jeder Listenzeile, mit einem Klick abstimmen (dieselbe Stimme wie auf der Detailseite).
+  Dazu: Haken und Plus bei „I own this“ auf /devices größer (44 px statt 32 px, Inhaber: „viel zu klein“).
