@@ -528,7 +528,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Geräteliste aus `src/lib/deviceOptions.ts`). Die Hersteller-Abschnitte A bis Z vom Vormittag entfallen dafür.
   Branch `devices-auswahl`, live nach OK („Ja, live schalten“).
 
-- [Vorschau] 2026-12-07 Inhaber: „Kategorien in der zeile nach am meisten inhalt von links nach recht sortieren /
+- [Live] 2026-12-07 Inhaber: „Kategorien in der zeile nach am meisten inhalt von links nach recht sortieren /
   Einteilung nochmal genau überprüfen … Die einteilung muss sitzen.“ Branch `kategorien`:
   1. Die Kategorie-Knöpfe stehen nach Menge, die vollste links, gezählt in der gerade gezeigten Liste.
   2. Alle 497 Einträge von Hand geprüft, unklare über das README. 215 Korrekturen in `src/data/corrections.json`.
@@ -553,3 +553,4 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   legt die Datenbank keinen eigenen Zweig mehr pro Deploy an, weder für Vorschau noch für Production. Grund: Das
   Gratis-Limit an Zweigen war voll, und jeder Deploy brach sofort ab („Branch limit reached“). Folge: Vorschauen nutzen
   dieselbe Datenbank wie die echte Seite, eine Bewertung in einer Vorschau zählt also mit.
+- [Live] 2026-12-07 Inhaber: „Ja, live schalten“. Kategorien (Sortierung nach Menge, geprüfte Einteilung, neue Import-Regeln) sind live.
