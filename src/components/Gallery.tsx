@@ -55,7 +55,7 @@ export function Gallery({ name, images, pixel, logo = null }: { name: string; im
       </Dialog>
 
       {count > 1 && (
-        <div className="grid grid-cols-4 gap-3 sm:grid-cols-6">
+        <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] sm:grid sm:grid-cols-6 sm:gap-3">
           {images.map((src, i) => (
             <button
               key={src}
@@ -63,7 +63,7 @@ export function Gallery({ name, images, pixel, logo = null }: { name: string; im
               onClick={() => setIndex(i)}
               aria-label={`Show screen ${i + 1}`}
               aria-current={i === index ? "true" : undefined}
-              className={`aspect-square overflow-hidden rounded-xl border-2 bg-[#0b0b0a] p-0 transition-colors ${i === index ? "border-accent" : "border-transparent hover:border-line-strong"}`}
+              className={`aspect-square size-16 shrink-0 overflow-hidden rounded-xl border-2 sm:size-auto bg-[#0b0b0a] p-0 transition-colors ${i === index ? "border-accent" : "border-transparent hover:border-line-strong"}`}
             >
               <img src={src} alt="" loading="lazy" referrerPolicy="no-referrer" className={imgClass} />
             </button>

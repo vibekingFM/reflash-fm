@@ -479,3 +479,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
   Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
   „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.
+- **[Vorschau]** 2026-12-07 Inhaber: „bau vor dem flashen noch die warnmeldung ein“ (Text aus dem Leitfaden auf
+  r/MVaveFM1, mit Link dorthin). Steht im Installer für das FM-1 über der Checkliste, gelb hinterlegt, ohne Emoji und
+  Gedankenstrich. Dabei repariert: gelbe/grüne/rote Hinweiskästen wurden von der Grundregel `.note` überschrieben und
+  sahen grau gestrichelt aus. Inhaber danach: den Satz „If unsure, stop: … full error message.“ löschen (erledigt). Außerdem Inhaber: „ein klick auf die ganze zeile [soll] auch den eintrag öffnen“: In der
+  Firmware-Liste öffnet jetzt die ganze Zeile den Eintrag; Herz, Install und die Symbol-Knöpfe tun weiter ihr eigenes.
+  Branch `warnung`, live erst nach OK.
+- **[Vorschau]** 2026-12-07 Inhaber: „mobil die ansicht anschauen und vorschlag machen wie die ansicht noch kompakter
+  werden könnte“. Branch `kompakt` (baut auf `warnung` auf), nur am Handy: Listenzeilen kleiner (Bild 96×72,
+  Beschreibung 2 Zeilen, „updated“ nur bei dieser Sortierung, Install-Knopf kleiner und neben dem Bild, die
+  Symbol-Knöpfe fallen in der Liste weg, weil die ganze Zeile die Detailseite öffnet), Zeile 265 → 177 px, FM-1-Liste
+  12 984 → 9 241 px. Detailseite: Vorschaubilder in einer Wischzeile, „Try it“ statt „Try it in the browser“, Link-Knöpfe
+  als kleinere Chips. Startseite: „Best“ und „Newest“ als Wischzeile, Seite 3 344 → 2 452 px. Live erst nach OK.

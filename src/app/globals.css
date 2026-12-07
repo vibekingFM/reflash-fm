@@ -175,6 +175,10 @@ button { cursor: pointer; }
 /* Detail page: the firmware's own resources as big buttons, two per row. */
 .fw-links-labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .fw-links-labels .link-icon { justify-content: center; gap: 8px; height: 48px; padding: 0 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--surface); color: var(--text); font-size: 16px; font-weight: 500; }
+@media (max-width: 639px) {
+  .fw-links-labels { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fw-links-labels .link-icon { height: 40px; padding: 0 14px; font-size: 14px; white-space: nowrap; }
+}
 .fw-links-labels .link-icon:hover { border-color: var(--accent); background: var(--accent-bg); color: var(--text); }
 
 /* play dialog */
@@ -218,9 +222,9 @@ button { cursor: pointer; }
 .steps li.now { color: var(--text); font-weight: 600; }
 .progress { height: 8px; border-radius: 4px; background: var(--border); overflow: hidden; }
 .progress span { display: block; height: 100%; background: var(--accent); transition: width 0.3s; }
-.note-ok { border-style: solid; background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
-.note-warn { border-style: solid; background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
-.note-danger { border-style: solid; background: var(--danger-bg); color: var(--danger-ink); border-color: transparent; }
+.note.note-ok { border-style: solid; background: var(--ok-bg); color: var(--ok-ink); border-color: transparent; }
+.note.note-warn { border-style: solid; background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
+.note.note-danger { border-style: solid; background: var(--danger-bg); color: var(--danger-ink); border-color: transparent; }
 .note a { color: inherit; }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 
