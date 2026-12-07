@@ -475,3 +475,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   nichts von fremden Servern automatisch laden, sonst Datenschutzerklärung anpassen. Keine Rechtsberatung; die
   Mailadresse info@synthcoders.com muss bei All-Inkl als Postfach oder Weiterleitung existieren. Inhaber nach
   Ansicht der Vorschau: „live schalten“ (2026-12-07).
+- [Live] 2026-12-07 Inhaber: „ja, bau das besucherzählen ein“. Besucherzahlen über Vercel Web Analytics
+  (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
+  Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
+  „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.
