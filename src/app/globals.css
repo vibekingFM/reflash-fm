@@ -29,31 +29,32 @@
 /* The original site styles. Layered below Tailwind utilities so new components can override them. */
 @layer legacy {
 :root {
-  /* Colour concept "Petrol", style "Umriss" (docs/KONZEPT.md): near black with a blue-green tint, one muted
-     petrol accent. Boxes are not filled, only outlined; outline buttons; Sora; 10px corners. */
-  --bg: #0f1213;
+  /* Colour concept "Papier hell" (K), style "Umriss" (docs/KONZEPT.md): warm light grey, near black text,
+     one dark petrol accent with white text on it. Boxes are not filled, only outlined; outline buttons; Sora;
+     10px corners. Pictures and emulators keep their dark ground. */
+  --bg: #f2f1ee;
   --surface: transparent;
   /* solid ground for things that lie on top of the page (dialogs) */
-  --raised: #171b1c;
-  --text: #e9eeee;
-  --text-2: #a6b1b1;
-  --text-3: #7f8b8b;
-  --border: #2c3637;
-  --border-strong: #354041;
-  --accent: #6fa3a0;
-  --on-accent: #0c1514;
-  --accent-bg: #18292a;
-  --accent-ink: #a9d1ce;
-  --ok-bg: #0f2e1d;
-  --ok-ink: #8fe0b0;
-  --warn-bg: #33240a;
-  --warn-ink: #f5c56b;
-  --danger-bg: #3a1414;
-  --danger-ink: #ff9b91;
+  --raised: #ffffff;
+  --text: #161a1a;
+  --text-2: #47504f;
+  --text-3: #6a7372;
+  --border: #d9dbd6;
+  --border-strong: #b9bdb7;
+  --accent: #2f6f6b;
+  --on-accent: #ffffff;
+  --accent-bg: #dfece9;
+  --accent-ink: #1f5450;
+  --ok-bg: #dcefe3;
+  --ok-ink: #1d6b3d;
+  --warn-bg: #f6ead0;
+  --warn-ink: #7a5200;
+  --danger-bg: #f7e0dc;
+  --danger-ink: #a3332a;
   --radius: 10px;
   --font-sans: var(--font-sora), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-dm-mono), ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -158,13 +159,13 @@ button { cursor: pointer; }
 /* play dialog */
 .play-dialog { border: 0; padding: 0; border-radius: 10px; width: min(1100px, calc(100% - 24px)); height: min(820px, calc(100vh - 32px)); background: var(--raised); color: var(--text); overflow: hidden; }
 .play-dialog[open] { display: flex; flex-direction: column; }
-.play-dialog::backdrop { background: rgba(8, 6, 14, 0.75); }
+.play-dialog::backdrop { background: rgba(20, 24, 24, 0.6); }
 .play-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
 .play-dialog iframe { flex: 1; width: 100%; border: 0; background: #000; }
 
 /* install dialog */
 .install-dialog { border: 0; padding: 0; border-radius: 10px; width: min(640px, calc(100% - 24px)); max-height: calc(100vh - 32px); background: var(--bg); color: var(--text); }
-.install-dialog::backdrop { background: rgba(8, 6, 14, 0.6); }
+.install-dialog::backdrop { background: rgba(20, 24, 24, 0.45); }
 .install-dialog .installer { max-width: none; border: 0; border-radius: 0; padding: 22px 22px 12px; }
 .install-dialog .installer-title { padding-right: 32px; }
 .dialog-close { position: absolute; top: 10px; right: 10px; border: 0; background: transparent; font-size: 24px; line-height: 1; padding: 4px 10px; color: var(--text-2); }

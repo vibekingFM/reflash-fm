@@ -453,3 +453,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   getauscht, Bilder in `reflash-fm-screens/vorschlaege/farben-4/0-uebersicht.html` (außerhalb des Repos): A Petrol
   (heute), B Tiefsee-Blau, C Moos, D Kupfer, E Pflaume, F Graphit und Senf, G Koralle, H Eis, I Phosphor,
   J Nachtblau und Bernstein, K Papier hell. Wahl offen.
+- **[Vorschau]** 2026-12-07 Inhaber: „lets try k“. Schema K (Papier hell) ist auf dem Branch `papier` eingebaut:
+  helles warmes Grau als Grund, dunkles Petrol als Akzent, Stil „Umriss“ bleibt. Bilder, Spielfelder und Emulatoren
+  behalten ihren dunklen Grund; das Herz auf dem Bild hat feste helle Farben. Vorschau:
+  https://reflash-fm-git-papier-reflashfm.vercel.app. Live erst nach OK des Inhabers (sonst bleibt Petrol dunkel).

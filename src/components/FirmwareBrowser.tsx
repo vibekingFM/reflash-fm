@@ -42,7 +42,7 @@ function LikeButton({ name, count, on, onToggle }: { name: string; count: number
       aria-pressed={on}
       aria-label={`${on ? "Unlike" : "Like"} ${name}, ${count} like${count === 1 ? "" : "s"}`}
       className={`absolute top-1.5 right-1.5 inline-flex h-8 items-center gap-1 rounded-full border px-2 text-[13px] font-semibold tabular-nums backdrop-blur-sm active:scale-95 sm:top-2.5 sm:right-2.5 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-sm ${
-        on ? "border-accent bg-[rgba(12,21,20,0.85)] text-accent-ink" : "border-white/15 bg-[rgba(10,13,14,0.72)] text-fg hover:border-accent hover:text-accent-ink"
+        on ? "border-[#6fa3a0] bg-[rgba(12,21,20,0.85)] text-[#a9d1ce]" : "border-white/15 bg-[rgba(10,13,14,0.72)] text-white hover:border-[#6fa3a0] hover:text-[#a9d1ce]"
       }`}
     >
       <Heart size={18} weight={on ? "fill" : "bold"} aria-hidden="true" />
