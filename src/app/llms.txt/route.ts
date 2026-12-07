@@ -1,3 +1,4 @@
+import { articleHref, articles } from "@/lib/articles";
 import { SITE_NAME, SITE_URL, brands, deviceHref, deviceTitle, deviceTotal, firmwareOnly, generatedAt, playable, source } from "@/lib/catalog";
 
 export function GET() {
@@ -15,6 +16,10 @@ export function GET() {
     `- [Full catalog as JSON](${SITE_URL}/api/catalog): every device and firmware with structured fields`,
     `- [Sitemap](${SITE_URL}/sitemap.xml)`,
     `- [Catalog source: ${source.name}](${source.url}) (${source.license})`,
+    "",
+    "## Guides",
+    "",
+    ...articles.map((a) => `- [${a.title}](${SITE_URL}${articleHref(a)}): ${a.summary}`),
     "",
     "## Devices",
     "",

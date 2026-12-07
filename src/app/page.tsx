@@ -1,8 +1,10 @@
 import { PlayCircle } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
+import { EditorialSection } from "@/components/Articles";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import { StartPage, type Pick } from "@/components/StartPage";
 import { deviceOptions } from "@/lib/deviceOptions";
+import { articles, currentPick } from "@/lib/articles";
 import { activeFeatures } from "@/lib/curation";
 import { SITE_NAME, SITE_URL, deviceTotal, firmwareOnly, firmwares, generatedAt, playable, toCard } from "@/lib/catalog";
 
@@ -14,6 +16,8 @@ export default function Home() {
     const f = byId.get(feature.id);
     return f ? [{ feature, card: toCard(f) }] : [];
   });
+  const pick = currentPick();
+  const latest = articles.filter((a) => a !== pick && a.kind !== "pick").slice(0, 4);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -26,7 +30,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} />
+      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} editorial={<EditorialSection pick={pick} latest={latest} />} />
 
       <section aria-labelledby="search-h" className="mt-16 grid gap-8 lg:grid-cols-2">
         <div>
