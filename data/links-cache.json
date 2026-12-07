@@ -4250,5 +4250,109 @@
  "sp-1200/mod_pr4x1s/head/": {
   "fetchedAt": "2026-12-04T16:46:29.473Z",
   "links": {}
+ },
+ "irpina/digiswarm/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.046Z",
+  "links": {}
+ },
+ "irpina/digiprism/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.048Z",
+  "links": {}
+ },
+ "iced-cream/rytm-mods-src/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.053Z",
+  "links": {}
+ },
+ "open-mpc/mpc-vst-plugins/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.054Z",
+  "links": {
+   "manual": "https://github.com/open-mpc/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
+  }
+ },
+ "w0ts/multitone/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.055Z",
+  "links": {}
+ },
+ "aveycole/supermodel/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.057Z",
+  "links": {
+   "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
+  }
+ },
+ "inmusic-software/az0x-open-source/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.058Z",
+  "links": {}
+ },
+ "elekloader/digihealth/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.064Z",
+  "links": {}
+ },
+ "andrdobr666/tr8-samples/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.152Z",
+  "links": {}
+ },
+ "devko/strata/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.157Z",
+  "links": {
+   "manual": "https://github.com/Devko/STRATA/blob/HEAD/docs/MANUAL.md",
+   "cheatsheet": "https://github.com/Devko/STRATA/blob/HEAD/docs/CHEATSHEET.md"
+  }
+ },
+ "aleph-void/av-emu-korg-sq-64/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.160Z",
+  "links": {}
+ },
+ "seawaffle/enaga/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.161Z",
+  "links": {}
+ },
+ "vwal/morphagene-patcher/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.162Z",
+  "links": {
+   "manual": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-manual-letter.pdf#page=14",
+   "editor": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-options-editor.html"
+  }
+ },
+ "briskcat/morphagene-mods/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.165Z",
+  "links": {}
+ },
+ "yo1frenchtoast/tr8-re/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.177Z",
+  "links": {}
+ },
+ "tracelistener/sp-etc/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.232Z",
+  "links": {
+   "manual": "https://tracelistener.github.io/SP-ETC/manual/"
+  }
+ },
+ "victorvillena/cydrums-multitrack/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.252Z",
+  "links": {}
+ },
+ "seawaffle/smpltrek-re/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.264Z",
+  "links": {
+   "manual": "https://www.ti.com/lit/pdf/spruh79"
+  }
+ },
+ "ericlewis/libpo/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.270Z",
+  "links": {}
+ },
+ "dimmkirr/modd/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.771Z",
+  "links": {}
+ },
+ "rgrvmusic/fluyt/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.826Z",
+  "links": {}
+ },
+ "echoe/argo_fm1/head/": {
+  "fetchedAt": "2026-12-07T15:35:40.914Z",
+  "links": {
+   "editor": "https://echoe.github.io/argo_fm1/webapp/editor/"
+  }
  }
 }

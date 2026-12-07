@@ -4459,6 +4459,118 @@
     "src": "https://raw.githubusercontent.com/timknapen/SP-1-dev/HEAD/img/sp-01_512.png",
     "alt": "TE SP-1 illustration"
    }
+  },
+  "w0ts/multitone/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.923Z",
+   "image": null
+  },
+  "inmusic-software/az0x-open-source/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.925Z",
+   "image": null
+  },
+  "iced-cream/rytm-mods-src/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.927Z",
+   "image": null
+  },
+  "irpina/digiswarm/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.927Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/irpina/digiswarm/HEAD/docs/mod-menu.png",
+    "alt": "DIGISWARM in core-dn1's Mod Menu"
+   }
+  },
+  "elekloader/digihealth/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.928Z",
+   "image": null
+  },
+  "open-mpc/mpc-vst-plugins/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.928Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/open-mpc/mpc-vst-plugins/HEAD/docs/img/catalog-home.png",
+    "alt": "The Open MPC - Plugin Catalog home page"
+   }
+  },
+  "aveycole/supermodel/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.929Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/AveyCole/Supermodel/HEAD/docs/images/readme/device.png",
+    "alt": "Drawing of a Model:Cycles with the six track pads lit and the screen showing USB AUDIO, 6 CHANNELS"
+   }
+  },
+  "irpina/digiprism/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.929Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/irpina/digiprism/HEAD/docs/mod-menu.png",
+    "alt": "DIGIPRISM in core-dn1's Mod Menu"
+   }
+  },
+  "aleph-void/av-emu-korg-sq-64/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.932Z",
+   "image": null
+  },
+  "vwal/morphagene-patcher/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.932Z",
+   "image": null
+  },
+  "tracelistener/sp-etc/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.933Z",
+   "image": null
+  },
+  "briskcat/morphagene-mods/head/": {
+   "fetchedAt": "2026-12-07T15:35:40.933Z",
+   "image": null
+  },
+  "yo1frenchtoast/tr8-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.947Z",
+   "image": null
+  },
+  "andrdobr666/tr8-samples/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.960Z",
+   "image": null
+  },
+  "seawaffle/enaga/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.310Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/seawaffle/enaga/HEAD/docs/img/icon.png",
+    "alt": ""
+   }
+  },
+  "devko/strata/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.435Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/Devko/STRATA/HEAD/docs/screens/overview.png",
+    "alt": "STRATA's screens: GRID, the step page, EDIT, MIXER, PERFORM, KEYS, MACHINE, KIT and PROJECT"
+   }
+  },
+  "victorvillena/cydrums-multitrack/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.439Z",
+   "image": null
+  },
+  "seawaffle/smpltrek-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.521Z",
+   "image": null
+  },
+  "ericlewis/libpo/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.894Z",
+   "image": null
+  },
+  "echoe/argo_fm1/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.459Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/echoe/argo_fm1/HEAD/docs/pics/patterns.png",
+    "alt": ""
+   }
+  },
+  "dimmkirr/modd/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.468Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/DimmKirr/modd/HEAD/docs/ui/shells/modd/screenshots/home.png",
+    "alt": "modd home"
+   }
+  },
+  "rgrvmusic/fluyt/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.535Z",
+   "image": null
   }
  },
  "display": {
@@ -7701,6 +7813,25 @@
     "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_drum.png",
     "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_fm6_knobs.png"
    ]
+  },
+  "echoe/argo_fm1/head/": {
+   "fetchedAt": "2026-12-07T15:35:44.318Z",
+   "screens": [
+    "https://raw.githubusercontent.com/echoe/argo_fm1/main/docs/pics/generative_arp.png",
+    "https://raw.githubusercontent.com/echoe/argo_fm1/main/docs/pics/patterns.png",
+    "https://raw.githubusercontent.com/echoe/argo_fm1/main/docs/pics/preset_swap.png"
+   ]
+  },
+  "dimmkirr/modd/head/": {
+   "fetchedAt": "2026-12-07T15:35:45.317Z",
+   "screens": [
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/modd/screenshots/00_home.png",
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/modd/screenshots/home.png",
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/01_env.png",
+    "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/02_lfo.png"
+   ]
   }
  },
  "extra": {
@@ -9648,6 +9779,65 @@
   "codebrulee/opxy-cpu-warning/head/": {
    "fetchedAt": "2026-12-04T16:49:35.840Z",
    "image": null
+  },
+  "elekloader/digihealth/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.941Z",
+   "image": null
+  },
+  "inmusic-software/az0x-open-source/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.953Z",
+   "image": null
+  },
+  "w0ts/multitone/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.302Z",
+   "image": null
+  },
+  "iced-cream/rytm-mods-src/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.428Z",
+   "image": null
+  },
+  "tracelistener/sp-etc/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.890Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/tracelistener/SP-ETC/main/manual/img/doomos-ctrl-cheatsheet.png",
+    "alt": ""
+   }
+  },
+  "victorvillena/cydrums-multitrack/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.449Z",
+   "image": null
+  },
+  "andrdobr666/tr8-samples/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.459Z",
+   "image": null
+  },
+  "yo1frenchtoast/tr8-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.527Z",
+   "image": null
+  },
+  "seawaffle/smpltrek-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:44.435Z",
+   "image": null
+  },
+  "aleph-void/av-emu-korg-sq-64/head/": {
+   "fetchedAt": "2026-12-07T15:36:00.933Z",
+   "image": null
+  },
+  "vwal/morphagene-patcher/head/": {
+   "fetchedAt": "2026-12-07T15:36:00.934Z",
+   "image": null
+  },
+  "briskcat/morphagene-mods/head/": {
+   "fetchedAt": "2026-12-07T15:36:00.935Z",
+   "image": null
+  },
+  "ericlewis/libpo/head/": {
+   "fetchedAt": "2026-12-07T15:36:02.894Z",
+   "image": null
+  },
+  "rgrvmusic/fluyt/head/": {
+   "fetchedAt": "2026-12-07T15:36:03.535Z",
+   "image": null
   }
  },
  "logo": {
@@ -11517,6 +11707,66 @@
   },
   "frankvonwelt/mpcprojectmanager/head/": {
    "fetchedAt": "2026-12-04T17:45:56.296Z",
+   "image": null
+  },
+  "elekloader/digihealth/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.944Z",
+   "image": null
+  },
+  "inmusic-software/az0x-open-source/head/": {
+   "fetchedAt": "2026-12-07T15:35:41.956Z",
+   "image": null
+  },
+  "w0ts/multitone/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.306Z",
+   "image": null
+  },
+  "iced-cream/rytm-mods-src/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.431Z",
+   "image": null
+  },
+  "seawaffle/enaga/head/": {
+   "fetchedAt": "2026-12-07T15:35:42.518Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/seawaffle/enaga/HEAD/docs/img/icon.png",
+    "alt": "",
+    "logo": "dark"
+   }
+  },
+  "victorvillena/cydrums-multitrack/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.452Z",
+   "image": null
+  },
+  "andrdobr666/tr8-samples/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.465Z",
+   "image": null
+  },
+  "yo1frenchtoast/tr8-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:43.532Z",
+   "image": null
+  },
+  "seawaffle/smpltrek-re/head/": {
+   "fetchedAt": "2026-12-07T15:35:44.440Z",
+   "image": null
+  },
+  "briskcat/morphagene-mods/head/": {
+   "fetchedAt": "2026-12-07T15:36:12.718Z",
+   "image": null
+  },
+  "ericlewis/libpo/head/": {
+   "fetchedAt": "2026-12-07T15:36:15.083Z",
+   "image": null
+  },
+  "aleph-void/av-emu-korg-sq-64/head/": {
+   "fetchedAt": "2026-12-07T15:36:20.933Z",
+   "image": null
+  },
+  "vwal/morphagene-patcher/head/": {
+   "fetchedAt": "2026-12-07T15:36:20.933Z",
+   "image": null
+  },
+  "rgrvmusic/fluyt/head/": {
+   "fetchedAt": "2026-12-07T15:36:23.537Z",
    "image": null
   }
  }

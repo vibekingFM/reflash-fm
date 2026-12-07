@@ -2742,5 +2742,719 @@
   "state": "ok",
   "w": 3840,
   "h": 2160
+ },
+ "/screens/m-vave/smk-37/snoop37.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/waveloop-fm-1.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/sloop-alg.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/notesorcery.png": {
+  "checkedAt": "2026-12-07T15:37:54.424Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-move.png": {
+  "checkedAt": "2026-12-07T15:37:54.424Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/felucca-salt.png": {
+  "checkedAt": "2026-12-07T15:37:54.424Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/tracelistener/SP-ETC/main/manual/img/doomos-ctrl-cheatsheet.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 2560,
+  "h": 1440
+ },
+ "/screens/m-vave/fm-1/tonitor.png": {
+  "checkedAt": "2026-12-07T15:37:54.426Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/duell.png": {
+  "checkedAt": "2026-12-07T15:37:54.426Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/echoe/argo_fm1/main/docs/pics/generative_arp.png": {
+  "checkedAt": "2026-12-07T15:37:54.424Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/irpina/digiprism/HEAD/docs/mod-menu.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 384,
+  "h": 192
+ },
+ "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/irpina/digiswarm/HEAD/docs/mod-menu.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 384,
+  "h": 192
+ },
+ "/screens/m-vave/fm-1/etch.png": {
+  "checkedAt": "2026-12-07T15:37:54.462Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/araminta.png": {
+  "checkedAt": "2026-12-07T15:37:54.462Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png": {
+  "checkedAt": "2026-12-07T15:37:54.426Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/therefmb1rth.png": {
+  "checkedAt": "2026-12-07T15:37:54.463Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/mycelium.png": {
+  "checkedAt": "2026-12-07T15:37:54.464Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/open-mpc/mpc-vst-plugins/HEAD/docs/img/catalog-home.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 1650,
+  "h": 783
+ },
+ "/screens/m-vave/fm-1/fomajam.png": {
+  "checkedAt": "2026-12-07T15:37:54.485Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/min-1.png": {
+  "checkedAt": "2026-12-07T15:37:54.485Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/pigeon.png": {
+  "checkedAt": "2026-12-07T15:37:54.486Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fmel-1.png": {
+  "checkedAt": "2026-12-07T15:37:54.486Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/field.png": {
+  "checkedAt": "2026-12-07T15:37:54.486Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/seawaffle/enaga/HEAD/docs/img/icon.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 34,
+  "h": 32
+ },
+ "/screens/m-vave/fm-1/fm1-keyboard-academy.png": {
+  "checkedAt": "2026-12-07T15:37:54.492Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png": {
+  "checkedAt": "2026-12-07T15:37:54.456Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-cofrade.png": {
+  "checkedAt": "2026-12-07T15:37:54.492Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/haunted-fm-1.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/selva1.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/tuna.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-amy.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/golana-dz-edition.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/mini-tone.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/mini-vision.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/break-174.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/erik37.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/modelar.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/brutal-fm.png": {
+  "checkedAt": "2026-12-07T15:37:54.493Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png": {
+  "checkedAt": "2026-12-07T15:37:54.462Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/clipper.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/j6.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm-1-studio-tess.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-gm.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm-1-sid.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/finton.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/genamb.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/auto-voicing.png": {
+  "checkedAt": "2026-12-07T15:37:54.464Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/acultur8-x0x.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/gnomad.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/ambwave.png": {
+  "checkedAt": "2026-12-07T15:37:54.502Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/synthesthetic.png": {
+  "checkedAt": "2026-12-07T15:37:54.502Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/x0x-rmx.png": {
+  "checkedAt": "2026-12-07T15:37:54.502Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png": {
+  "checkedAt": "2026-12-07T15:37:54.460Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png": {
+  "checkedAt": "2026-12-07T15:37:54.492Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/gator.png": {
+  "checkedAt": "2026-12-07T15:37:54.530Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-wheel.png": {
+  "checkedAt": "2026-12-07T15:37:54.531Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/MarcoCasanova00/amaru-os/HEAD/firmware/web/emu/logos/logo-splash.png": {
+  "checkedAt": "2026-12-07T15:37:54.501Z",
+  "state": "ok",
+  "w": 126,
+  "h": 131
+ },
+ "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png": {
+  "checkedAt": "2026-12-07T15:37:54.502Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/carnac-os.png": {
+  "checkedAt": "2026-12-07T15:37:54.539Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/00_home.png": {
+  "checkedAt": "2026-12-07T15:37:54.539Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/openifw-fm1.png": {
+  "checkedAt": "2026-12-07T15:37:54.542Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png": {
+  "checkedAt": "2026-12-07T15:37:54.509Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/386dx.png": {
+  "checkedAt": "2026-12-07T15:37:54.553Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/Devko/STRATA/HEAD/docs/screens/overview.png": {
+  "checkedAt": "2026-12-07T15:37:54.423Z",
+  "state": "ok",
+  "w": 1824,
+  "h": 1824
+ },
+ "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png": {
+  "checkedAt": "2026-12-07T15:37:54.534Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/noiz-demons.png": {
+  "checkedAt": "2026-12-07T15:37:54.574Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/masif.png": {
+  "checkedAt": "2026-12-07T15:37:54.574Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_home.png": {
+  "checkedAt": "2026-12-07T15:37:54.542Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/dreadnought.png": {
+  "checkedAt": "2026-12-07T15:37:54.575Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/acid-fm1.png": {
+  "checkedAt": "2026-12-07T15:37:54.575Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png": {
+  "checkedAt": "2026-12-07T15:37:54.427Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png": {
+  "checkedAt": "2026-12-07T15:37:54.486Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/drift-play.png": {
+  "checkedAt": "2026-12-07T15:37:54.494Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/uta-box.png": {
+  "checkedAt": "2026-12-07T15:37:54.589Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png": {
+  "checkedAt": "2026-12-07T15:37:54.553Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png": {
+  "checkedAt": "2026-12-07T15:37:54.574Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "/screens/m-vave/fm-1/gamedude.png": {
+  "checkedAt": "2026-12-07T15:37:54.605Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/nesynth.png": {
+  "checkedAt": "2026-12-07T15:37:54.605Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/transitfm1.png": {
+  "checkedAt": "2026-12-07T15:37:54.605Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-play.png": {
+  "checkedAt": "2026-12-07T15:37:54.575Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/beashoko/april-os/HEAD/assets/readme/hero.webp": {
+  "checkedAt": "2026-12-07T15:37:54.585Z",
+  "state": "ok",
+  "w": 640,
+  "h": 360
+ },
+ "/screens/m-vave/fm-1/felucca-wavetable-odeath-mod.png": {
+  "checkedAt": "2026-12-07T15:37:54.618Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/bass-play.png": {
+  "checkedAt": "2026-12-07T15:37:54.580Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://img.youtube.com/vi/dCOmvZW9SWU/hqdefault.jpg": {
+  "checkedAt": "2026-12-07T15:37:54.589Z",
+  "state": "ok",
+  "w": 480,
+  "h": 360
+ },
+ "/screens/m-vave/fm-1/felucca-opx.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/choralroot-j-6.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/ncc-novation-circuit-companion.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/spampy.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm80s.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm-dub.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/shifl.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/karma.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/twaroshinto/AEther/HEAD/docs/img/manual/panel_numbered.png": {
+  "checkedAt": "2026-12-07T15:37:54.574Z",
+  "state": "ok",
+  "w": 2080,
+  "h": 1332
+ },
+ "/screens/m-vave/fm-1/fm-1-pocket-guitar.png": {
+  "checkedAt": "2026-12-07T15:37:54.637Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm-1-b-boy-edition.png": {
+  "checkedAt": "2026-12-07T15:37:54.642Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/OllieNicklinUK/switchblade/main/assets/switchblade_logo.jpg": {
+  "checkedAt": "2026-12-07T15:37:54.531Z",
+  "state": "ok",
+  "w": 2000,
+  "h": 1116
+ },
+ "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-orbit-idle.png": {
+  "checkedAt": "2026-12-07T15:37:54.614Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/glider.png": {
+  "checkedAt": "2026-12-07T15:37:54.652Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/glitch.png": {
+  "checkedAt": "2026-12-07T15:37:54.652Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/arphony.png": {
+  "checkedAt": "2026-12-07T15:37:54.652Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/fm1-trax.png": {
+  "checkedAt": "2026-12-07T15:37:54.652Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/lila.png": {
+  "checkedAt": "2026-12-07T15:37:54.659Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/m-pyre.png": {
+  "checkedAt": "2026-12-07T15:37:54.659Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/cord.png": {
+  "checkedAt": "2026-12-07T15:37:54.659Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/splitmilk.png": {
+  "checkedAt": "2026-12-07T15:37:54.659Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/penumbra.png": {
+  "checkedAt": "2026-12-07T15:37:54.660Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/volna.png": {
+  "checkedAt": "2026-12-07T15:37:54.660Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/sq-80-for-fm-1.png": {
+  "checkedAt": "2026-12-07T15:37:54.660Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/patchwerk.png": {
+  "checkedAt": "2026-12-07T15:37:54.660Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/tutorial/start-screen.png": {
+  "checkedAt": "2026-12-07T15:37:54.619Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/NotAKerbal/threadboard-fm1/HEAD/docs/assets/select-thread.png": {
+  "checkedAt": "2026-12-07T15:37:54.605Z",
+  "state": "ok",
+  "w": 1536,
+  "h": 1024
+ },
+ "https://raw.githubusercontent.com/Keitark/fm1-doom/main/docs/screenshots/e1m1-gameplay.png": {
+  "checkedAt": "2026-12-07T15:37:54.592Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png": {
+  "checkedAt": "2026-12-07T15:37:54.643Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-10-26-full-moon.png": {
+  "checkedAt": "2026-12-07T15:37:54.647Z",
+  "state": "ok",
+  "w": 720,
+  "h": 720
+ },
+ "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png": {
+  "checkedAt": "2026-12-07T15:37:54.652Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://snpwball.github.io/fm1/neverhood/site-assets/cover.png": {
+  "checkedAt": "2026-12-07T15:37:54.660Z",
+  "state": "ok",
+  "w": 496,
+  "h": 347
+ },
+ "https://raw.githubusercontent.com/runestone74/Simorgh/HEAD/docs/felucca-1.0.png": {
+  "checkedAt": "2026-12-07T15:37:54.618Z",
+  "state": "ok",
+  "w": 1200,
+  "h": 600
  }
 }

@@ -102,10 +102,10 @@
   "capturedAt": "2026-12-07T13:07:23.972Z"
  },
  "m-vave/fm-1/duell": {
-  "sha256": "3f1529f3eb2bdd3a9ec8a7b8d179f29ce8177bacea2ecb1906678b2a939e9df6",
-  "version": "v1.5.4",
+  "sha256": "64747db49c0e62940c37e7662238fa1afedf990d3ea1691a4e1f21cc0e45a435",
+  "version": "v1.5.6",
   "file": "screens/m-vave/fm-1/duell.png",
-  "capturedAt": "2026-12-07T13:07:41.901Z"
+  "capturedAt": "2026-12-07T15:39:09.515Z"
  },
  "m-vave/fm-1/etch": {
   "sha256": "65bcb51012d81c9c8206c4843ce04b5c03177b8f09ed74313799ebec0798330f",
@@ -114,10 +114,10 @@
   "capturedAt": "2026-12-07T13:08:00.170Z"
  },
  "m-vave/fm-1/araminta": {
-  "sha256": "6dd187ab76d0f8032a65410c06e281c302d055985593ee34d3286bad70ffeb5f",
-  "version": "v4.9",
+  "sha256": "0d9e3888a848bd20f8c870a81276a533e24d93b3b1b0c7918ec48b5639633632",
+  "version": "v5.0",
   "file": "screens/m-vave/fm-1/araminta.png",
-  "capturedAt": "2026-12-07T13:08:18.137Z"
+  "capturedAt": "2026-12-07T15:39:27.285Z"
  },
  "m-vave/fm-1/therefmb1rth": {
   "sha256": "5f9182ee31762088ab01dc6bc00913e6705b896c97182c09221cd3bd29fcb031",
@@ -520,5 +520,35 @@
   "version": "v1.0.3",
   "file": "screens/m-vave/fm-1/patchwerk.png",
   "capturedAt": "2026-12-07T13:30:50.611Z"
+ },
+ "m-vave/fm-1/oplbox": {
+  "sha256": "2b1576873d3eb2e5d0929169e1a3c6618e98e28afb1aa9a9ddba4c5e4db49500",
+  "version": "v0.4.2",
+  "file": "screens/m-vave/fm-1/oplbox.png",
+  "capturedAt": "2026-12-07T15:39:45.025Z"
+ },
+ "m-vave/fm-1/felucca-mpe-2": {
+  "sha256": "cb9ca992036fa6f190f78b09f83e5ab138e6e82091d2d347f2789a306fa18bfe",
+  "version": "1.6.1",
+  "file": "screens/m-vave/fm-1/felucca-mpe-2.png",
+  "capturedAt": "2026-12-07T15:40:42.546Z"
+ },
+ "m-vave/fm-1/sloop-dx7-banks": {
+  "sha256": "a54e9d815db8502565023b11977f83da2fa9bcbdf824ee64ec67d81d601e4cd3",
+  "version": "v2.5-b28-test",
+  "file": "screens/m-vave/fm-1/sloop-dx7-banks.png",
+  "capturedAt": "2026-12-07T15:41:00.298Z"
+ },
+ "m-vave/fm-1/sloop-floyd-fm": {
+  "sha256": "7eb5f44a150fcf5ff08f278c8658a47d88e829f50b7a1df82cf8f8c604fff9b3",
+  "version": "v2.4",
+  "file": "screens/m-vave/fm-1/sloop-floyd-fm.png",
+  "capturedAt": "2026-12-07T15:41:18.029Z"
+ },
+ "m-vave/fm-1/merthsloop": {
+  "sha256": "5444afd3c69c409352e1aed35a56205f13f11e60790de146593c4618a43f3528",
+  "version": "2.8.3",
+  "file": "screens/m-vave/fm-1/merthsloop.png",
+  "capturedAt": "2026-12-07T15:41:35.809Z"
  }
 }

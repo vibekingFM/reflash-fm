@@ -1802,5 +1802,289 @@
  "https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/title.jpg": {
   "hash": "8334eda304d3b83c85116721c4fe376e9908aaa6",
   "at": "2026-12-07T12:41:06.998Z"
+ },
+ "https://raw.githubusercontent.com/irpina/digiswarm/HEAD/docs/mod-menu.png": {
+  "hash": "4fa32b15248e7cc8994f54b928ba8995772f014a",
+  "at": "2026-12-07T15:37:53.391Z"
+ },
+ "https://raw.githubusercontent.com/irpina/digiprism/HEAD/docs/mod-menu.png": {
+  "hash": "cbc42a24498d029bb6cbf8b675a86749161aebd3",
+  "at": "2026-12-07T15:37:53.396Z"
+ },
+ "https://raw.githubusercontent.com/hugelton/Felucca/main/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:53.399Z"
+ },
+ "https://raw.githubusercontent.com/open-mpc/mpc-vst-plugins/HEAD/docs/img/catalog-home.png": {
+  "hash": "ae8072cc2e14584b3a1d683a66258f47581a4b56",
+  "at": "2026-12-07T15:37:53.415Z"
+ },
+ "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/env_stage.png": {
+  "hash": "85796c57cd1a2796e8025490ba134e1e052b2a69",
+  "at": "2026-12-07T15:37:53.429Z"
+ },
+ "https://raw.githubusercontent.com/okumurari2/maku/HEAD/docs/screenshot-pulse.png": {
+  "hash": "a9603d1b5a55288da0b5cad7d5c721ea2c8a8e00",
+  "at": "2026-12-07T15:37:53.429Z"
+ },
+ "https://raw.githubusercontent.com/AveyCole/Supermodel/HEAD/docs/images/readme/device.png": {
+  "hash": "2a1f320f3a3b3d77bb2fa3f9be4659fc0ffa5569",
+  "at": "2026-12-07T15:37:53.481Z"
+ },
+ "https://raw.githubusercontent.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/HEAD/docs/ghoulbox-1.0.png": {
+  "hash": "2f93baacccf453fe1eddf456973fbed30b6fbc58",
+  "at": "2026-12-07T15:37:53.497Z"
+ },
+ "https://raw.githubusercontent.com/seawaffle/enaga/HEAD/docs/img/icon.png": {
+  "hash": "c72cfb06db7ce123a106cda8a9dab56cf328db5e",
+  "at": "2026-12-07T15:37:53.499Z"
+ },
+ "https://raw.githubusercontent.com/TexasRADIO/telegram-101-fm1-firmware/HEAD/media/telegram-101-card.png": {
+  "hash": "06c72c981aefbbe22a46b0fbf28a924bcc3bf947",
+  "at": "2026-12-07T15:37:53.502Z"
+ },
+ "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/harmoniser/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:53.513Z"
+ },
+ "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/mewcoder/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:53.515Z"
+ },
+ "https://raw.githubusercontent.com/genkigenki/MAKU37/HEAD/docs/screenshot-pulse.png": {
+  "hash": "a9603d1b5a55288da0b5cad7d5c721ea2c8a8e00",
+  "at": "2026-12-07T15:37:53.520Z"
+ },
+ "https://raw.githubusercontent.com/keremimo/saadet/HEAD/assets/readme/quick-start.png": {
+  "hash": "ba624cb73477c898b8b6ec46ca029f174821378e",
+  "at": "2026-12-07T15:37:53.529Z"
+ },
+ "https://raw.githubusercontent.com/MiloMeowzers/mewcoder-smk37/main/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:53.536Z"
+ },
+ "https://raw.githubusercontent.com/tracelistener/SP-ETC/main/manual/img/doomos-ctrl-cheatsheet.png": {
+  "hash": "a879662ab0aa829c7ab3ff702613e1a896b515d7",
+  "at": "2026-12-07T15:37:53.551Z"
+ },
+ "https://raw.githubusercontent.com/Devko/STRATA/HEAD/docs/screens/overview.png": {
+  "hash": "1fa14e41f8601f05e02021d83f41eb9bfdd8ab64",
+  "at": "2026-12-07T15:37:53.597Z"
+ },
+ "https://raw.githubusercontent.com/echoe/argo_fm1/main/docs/pics/generative_arp.png": {
+  "hash": "e7160ceb74c700310b39465a461b2cc5f1804030",
+  "at": "2026-12-07T15:37:53.609Z"
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/HEAD/bit1/docs/img/bit-screen-playing.png": {
+  "hash": "d32402b75d5864e6918cd42a276e1a6b5bb15931",
+  "at": "2026-12-07T15:37:53.614Z"
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/lof1/docs/img/lof-screen-playing.png": {
+  "hash": "8768a60e09bb57cf079317bf85c9d9d4e5cf5aca",
+  "at": "2026-12-07T15:37:53.625Z"
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/eco1/docs/img/eco-screen-drought.png": {
+  "hash": "c27f3a7ed21c30072d49f0b06ebe599c5abb5a01",
+  "at": "2026-12-07T15:37:53.660Z"
+ },
+ "https://raw.githubusercontent.com/RustyPawz/fm1-HYP1/main/grav1/docs/img/grav-screen-display.png": {
+  "hash": "611840242742854c2eae8d4b82b7694b470a5095",
+  "at": "2026-12-07T15:37:53.669Z"
+ },
+ "https://raw.githubusercontent.com/anonymousacademe/FM-1-TripDeck/main/docs/parameters.png": {
+  "hash": "91bac63e79cce25412bcd7738c75d3fd9077633e",
+  "at": "2026-12-07T15:37:53.678Z"
+ },
+ "https://raw.githubusercontent.com/tradiuz/fm1-barge/main/docs/screen.png": {
+  "hash": "e67d2955fab169081202957d7a24459c92b880c7",
+  "at": "2026-12-07T15:37:53.712Z"
+ },
+ "https://raw.githubusercontent.com/cmlarsen/fm1-rocket-os/main/docs/img/screen-home.png": {
+  "hash": "24aeb529cb49f850c1d7368ce9efc6fa96518bc5",
+  "at": "2026-12-07T15:37:53.713Z"
+ },
+ "https://raw.githubusercontent.com/KemstheSage/reggae-os/main/docs/guide/auto-voicing.png": {
+  "hash": "dbdcf0563dd0445fb76b90dd82f57a0d770a5e5a",
+  "at": "2026-12-07T15:37:53.729Z"
+ },
+ "https://raw.githubusercontent.com/benbadio/morpheus-fm1/main/docs/screen.png": {
+  "hash": "e67d2955fab169081202957d7a24459c92b880c7",
+  "at": "2026-12-07T15:37:53.747Z"
+ },
+ "https://raw.githubusercontent.com/d0pe1/md-one/main/docs/media/emu-dinghy-local-screen.png": {
+  "hash": "247a66638ececa93e47fc0bcfca93ece4829f56e",
+  "at": "2026-12-07T15:37:53.766Z"
+ },
+ "https://raw.githubusercontent.com/MarcoCasanova00/amaru-os/HEAD/firmware/web/emu/logos/logo-splash.png": {
+  "hash": "76b608b59f9e769871a28f5ccda7eb26f299f384",
+  "at": "2026-12-07T15:37:53.774Z"
+ },
+ "https://raw.githubusercontent.com/erikdevos/glitchbox/main/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:53.812Z"
+ },
+ "https://raw.githubusercontent.com/Narti-Live/fm1-fm-plaits/main/site/img/delay.png": {
+  "hash": "3af408e990547f071e01a22d49bee8e259a1f067",
+  "at": "2026-12-07T15:37:53.826Z"
+ },
+ "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/00_home.png": {
+  "hash": "8d7e18915646569014ff08b17c8b026ae0ff447e",
+  "at": "2026-12-07T15:37:53.841Z"
+ },
+ "https://raw.githubusercontent.com/I-am-MaxPower/drift-fm1/main/docs/img/drift-play.png": {
+  "hash": "427c3cf97b5b3058a6c9f8453caa200898a2f506",
+  "at": "2026-12-07T15:37:53.847Z"
+ },
+ "https://raw.githubusercontent.com/ruppert/organvave-1/main/docs/mockups/screen_home.png": {
+  "hash": "1d813e5794c25fcfeb5496a5a5ef23bd45ce3b04",
+  "at": "2026-12-07T15:37:53.869Z"
+ },
+ "https://raw.githubusercontent.com/OllieNicklinUK/switchblade/main/assets/switchblade_logo.jpg": {
+  "hash": "f06a8eea2b62b61876e400895cdf7e966ee23084",
+  "at": "2026-12-07T15:37:53.887Z"
+ },
+ "https://raw.githubusercontent.com/NorfolkHacker/braindancer/main/web/manual/shots/glo_live_latch.png": {
+  "hash": "1afe7fb29ecc6b58a439a3d0b174836815f92c1c",
+  "at": "2026-12-07T15:37:53.913Z"
+ },
+ "https://raw.githubusercontent.com/joshbartlettband-web/album-fm1/main/album/docs/img/screen-playing.png": {
+  "hash": "bd484647977a66a981eb01260d1e262333547377",
+  "at": "2026-12-07T15:37:53.923Z"
+ },
+ "https://raw.githubusercontent.com/sinscum/DIRGE/main/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:53.932Z"
+ },
+ "https://raw.githubusercontent.com/thefriendlyhedgehog/FM-Cat1/main/docs/images/screen-playing.png": {
+  "hash": "b4616363adda02b3beea238daa43595f80ae94c6",
+  "at": "2026-12-07T15:37:53.934Z"
+ },
+ "https://raw.githubusercontent.com/sirpearson/fm-1-monomachine/master/docs/img/home.png": {
+  "hash": "c8ca5441e51a797197a85b17f096e155ff923ec6",
+  "at": "2026-12-07T15:37:53.974Z"
+ },
+ "https://raw.githubusercontent.com/twaroshinto/AEther/HEAD/docs/img/manual/panel_numbered.png": {
+  "hash": "4de623eb330f8db0ba67eba7179ce6335de8f2f0",
+  "at": "2026-12-07T15:37:53.984Z"
+ },
+ "https://raw.githubusercontent.com/Vaayaa/rift-fw/master/docs/screen.png": {
+  "hash": "e67d2955fab169081202957d7a24459c92b880c7",
+  "at": "2026-12-07T15:37:54.005Z"
+ },
+ "https://raw.githubusercontent.com/Spiralfractalplugins/spiralfm1/main/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:54.024Z"
+ },
+ "https://raw.githubusercontent.com/beashoko/april-os/HEAD/assets/readme/hero.webp": {
+  "hash": "d1abf0fa0bc374ded4ba3909d1d74abed61eb88e",
+  "at": "2026-12-07T15:37:54.026Z"
+ },
+ "https://raw.githubusercontent.com/thebrodi/fm1-haave/main/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:54.037Z"
+ },
+ "https://raw.githubusercontent.com/joakimskurk/fm1mello/main/docs/screens/bass-play.png": {
+  "hash": "ef80dc454902974f36745b730265963ae2f41d54",
+  "at": "2026-12-07T15:37:54.037Z"
+ },
+ "https://raw.githubusercontent.com/Mighty-stack444/Chords-fm1/main/docs/img/screen-play.png": {
+  "hash": "37f50507a93f964f01d471f309df02815c5ab9fa",
+  "at": "2026-12-07T15:37:54.044Z"
+ },
+ "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/mewcoder/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:54.102Z"
+ },
+ "https://raw.githubusercontent.com/Keitark/fm1-doom/main/docs/screenshots/e1m1-gameplay.png": {
+  "hash": "7f95ed6bbcc939350f015d80c9c7d5d6cdb568d6",
+  "at": "2026-12-07T15:37:54.105Z"
+ },
+ "https://raw.githubusercontent.com/Joolo09/noct-fm/main/upstream/base/template/docs/img/screen-playing.png": {
+  "hash": "d0fb5bab39620cf4b02631675bd3fae9cc885780",
+  "at": "2026-12-07T15:37:54.105Z"
+ },
+ "https://raw.githubusercontent.com/MiloMeowzers/sloop-smk37/main/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-07T15:37:54.108Z"
+ },
+ "https://raw.githubusercontent.com/Quixotic7/MvaveFM1-Designer/HEAD/docs/choralroot-fm1-screens.png": {
+  "hash": "8a555f0429e56a56cb473d7ffd6f8355f69e366d",
+  "at": "2026-12-07T15:37:54.134Z"
+ },
+ "https://raw.githubusercontent.com/genkigenki/Vector37/main/docs/img/screen-orbit-idle.png": {
+  "hash": "470b728a417c44fe62be494bdd14a2d2169423d1",
+  "at": "2026-12-07T15:37:54.136Z"
+ },
+ "https://img.youtube.com/vi/dCOmvZW9SWU/hqdefault.jpg": {
+  "hash": "7705561c5dbfb33c3e70a5a8736932463decaa47",
+  "at": "2026-12-07T15:37:54.148Z"
+ },
+ "https://raw.githubusercontent.com/tamabotmusic/TamaMPE/main/docs/design/ref/stage_cutoff.png": {
+  "hash": "40031a70b2d4f1a4197100ce77db64de162316e4",
+  "at": "2026-12-07T15:37:54.216Z"
+ },
+ "https://raw.githubusercontent.com/izumoe/yanfei/main/docs/images/engines/analog-home.png": {
+  "hash": "8609c49fb4f359fbbb0dcf707280b5b05760065c",
+  "at": "2026-12-07T15:37:54.227Z"
+ },
+ "https://raw.githubusercontent.com/TristanoSuriani/fel-tracker/HEAD/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:54.242Z"
+ },
+ "https://raw.githubusercontent.com/Gadlele/Pelucco/HEAD/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:54.247Z"
+ },
+ "https://raw.githubusercontent.com/runestone74/Simorgh/HEAD/docs/felucca-1.0.png": {
+  "hash": "2f46f4a532d4fe50b50fa11b0711783c5f3db8d9",
+  "at": "2026-12-07T15:37:54.271Z"
+ },
+ "https://raw.githubusercontent.com/NotAKerbal/threadboard-fm1/HEAD/docs/assets/select-thread.png": {
+  "hash": "c4fe389a58b9019516bc403940128f42c719d0f4",
+  "at": "2026-12-07T15:37:54.276Z"
+ },
+ "https://raw.githubusercontent.com/briwil/Felucca/HEAD/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:54.277Z"
+ },
+ "https://raw.githubusercontent.com/synthi/fm1-1971/master/docs/design/ref/stage_cutoff.png": {
+  "hash": "40031a70b2d4f1a4197100ce77db64de162316e4",
+  "at": "2026-12-07T15:37:54.296Z"
+ },
+ "https://raw.githubusercontent.com/JB-Interactive/Felucca-Meow/HEAD/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-07T15:37:54.327Z"
+ },
+ "https://raw.githubusercontent.com/davydegravy/teachie-beachie-fm1/main/tutorial/start-screen.png": {
+  "hash": "36d061a6af98bd04fd61a90f61b4120b07e85ce1",
+  "at": "2026-12-07T15:37:54.337Z"
+ },
+ "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-trawler/main/docs/mockups/phrase_6x10.png": {
+  "hash": "a2bdadca8f0e3fc29f160c4f92979d424b10e676",
+  "at": "2026-12-07T15:37:54.360Z"
+ },
+ "https://raw.githubusercontent.com/RayDNoper/fm1-fomnium/main/docs/img/screen-chord.png": {
+  "hash": "c50eed41cd2b5681ec4ab17628ec6193d3d26e37",
+  "at": "2026-12-07T15:37:54.366Z"
+ },
+ "https://raw.githubusercontent.com/28spawn/m-vave-pocket-amp-onyx/main/docs/assets/02_list_view.png": {
+  "hash": "79418885ae42912b46faea92df1dd0306511904f",
+  "at": "2026-12-07T15:37:54.375Z"
+ },
+ "https://raw.githubusercontent.com/jukejutsu/FM2000/main/docs/screen.png": {
+  "hash": "e67d2955fab169081202957d7a24459c92b880c7",
+  "at": "2026-12-07T15:37:54.393Z"
+ },
+ "https://raw.githubusercontent.com/Gadlele/COSMOS/main/docs/img/rome-2026-10-26-full-moon.png": {
+  "hash": "8c09b31049453f21d795a69af6dd05c2bf4462bc",
+  "at": "2026-12-07T15:37:54.397Z"
+ },
+ "https://raw.githubusercontent.com/odshech/microton/main/device/docs/screen.png": {
+  "hash": "aad41b4f820af9472594bf811de7bc99dfed1e1f",
+  "at": "2026-12-07T15:37:54.405Z"
+ },
+ "https://snpwball.github.io/fm1/neverhood/site-assets/cover.png": {
+  "hash": "664f13bd3a6f35508c899ca5d6c647df9e6ade28",
+  "at": "2026-12-07T15:37:54.420Z"
  }
 }
