@@ -116,7 +116,8 @@ export function StartPage({
   const scopeNote = keys.length === 1 ? "" : ` · ${names.join(", ")}`;
   const perDevice = ROW;
   // Only finished work makes the start page (tiers from scripts/quality.mjs), good pictures first;
-  // the owner's picks always do. "Recommended" first, then the editor's stars, then GitHub stars.
+  // the owner's picks always do. "Recommended" first, then the editor's stars, then the GitHub stars of the last
+  // 14 days (owner, 2026-12-07: the oldest projects have the most stars only because they came first).
   const finished = scope.filter((c) => c.tier === "top" || c.tier === "normal");
   const presentable = scoped ? finished : finished.filter((c) => c.picture === "good");
   const byPicture = (a: FirmwareCard, b: FirmwareCard) => Number(b.picture === "good") - Number(a.picture === "good");
@@ -124,7 +125,7 @@ export function StartPage({
   const best = take(
     [
       ...scope.filter((c) => pickIds.has(c.id)),
-      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || byStars(a, b) || byPicture(a, b)),
+      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || (b.recentStars ?? 0) - (a.recentStars ?? 0) || byStars(a, b) || byPicture(a, b)),
     ],
     ROW,
     seen,
@@ -205,12 +206,12 @@ export function StartPage({
       {list(
         "best-h",
         `Best ${what}`,
-        `editor's picks and most stars${scopeNote}`,
+        `editor's picks, then most new GitHub stars in 14 days${scopeNote}`,
         best,
         (c) => (
-          <span className="inline-flex items-center gap-1">
-            <Star size={12} weight="fill" aria-hidden="true" />
-            {c.stars ?? 0}
+          <span className="inline-flex items-center gap-1" title="New GitHub stars in the last 14 days">
+            <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars ?? 0}
+            <span className="sr-only"> GitHub stars in the last 14 days</span>
           </span>
         ),
       )}

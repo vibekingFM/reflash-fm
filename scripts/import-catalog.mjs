@@ -32,6 +32,8 @@ const LINK_CACHE = path.join(ROOT, "data", "links-cache.json");
 const INSTALL_CACHE = path.join(ROOT, "data", "install-cache.json");
 const DISCOVER_CACHE = path.join(ROOT, "data", "discover-cache.json");
 const QUALITY_CACHE = path.join(ROOT, "data", "quality-cache.json");
+const STARS_HISTORY = path.join(ROOT, "data", "stars-history.json");
+const RECENT_OUT = path.join(ROOT, "src", "data", "recent-stars.json");
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const SKIP_SECTIONS = new Set(["Latest additions", "Contents", "Communities", "Related lists", "Contributing"]);
@@ -205,6 +207,39 @@ async function enrich(entries) {
   return cache;
 }
 
+// ---------- recent stars ----------
+
+// Owner, 2026-12-07: the projects that came first collected the most GitHub stars and stay on top, so the new good
+// ones go under. "Best" on the start page ranks by the stars of the last 14 days instead. Every run notes each
+// repository's star count; the gain over 14 days is the difference. No extra GitHub requests.
+const RECENT_DAYS = 14;
+const DAY = 24 * 60 * 60 * 1000;
+
+export async function recentStars(cache) {
+  const history = existsSync(STARS_HISTORY) ? JSON.parse(await readFile(STARS_HISTORY, "utf8")) : {};
+  const now = Date.now();
+  const since = now - RECENT_DAYS * DAY;
+  const recent = {};
+  for (const [key, g] of Object.entries(cache)) {
+    if (g.notFound || typeof g.stars !== "number" || !g.fetchedAt) continue;
+    const h = (history[key] ??= []);
+    if (!h.some(([t]) => t === g.fetchedAt)) h.push([g.fetchedAt, g.stars]);
+    h.sort((a, b) => Date.parse(a[0]) - Date.parse(b[0]));
+    // Keep a month, plus the last count before it as the starting point.
+    const old = h.filter(([t]) => Date.parse(t) < now - 31 * DAY);
+    history[key] = [...old.slice(-1), ...h.filter(([t]) => Date.parse(t) >= now - 31 * DAY)];
+    const latest = history[key].at(-1);
+    const before = history[key].filter(([t]) => Date.parse(t) <= since).at(-1);
+    // Younger than 14 days: all its stars are new. Otherwise the first count we have, until 14 days are noted.
+    const base = before ?? (g.createdAt && Date.parse(g.createdAt) >= since ? [g.createdAt, 0] : history[key][0]);
+    const gain = latest[1] - base[1];
+    if (gain > 0) recent[key] = gain;
+  }
+  await writeFile(STARS_HISTORY, JSON.stringify(history));
+  await writeFile(RECENT_OUT, `${JSON.stringify(recent, null, 1)}\n`);
+  console.log(`Recent stars: ${Object.keys(recent).length} repos gained stars in the last ${RECENT_DAYS} days`);
+}
+
 // ---------- build ----------
 
 function status(description, g) {
@@ -234,6 +269,7 @@ async function main() {
   const devices = [...new Map(entries.map((e) => [`${slugify(e.brand)}/${slugify(e.device)}`, { brand: { name: e.brand }, device: { slug: slugify(e.device), name: e.device } }])).values()];
   console.log(`GitHub search: ${mergeFm1(entries, await discover(devices, TOKEN, DISCOVER_CACHE))} new projects`);
   const cache = await enrich(entries);
+  await recentStars(cache);
 
   // Renamed or moved repositories (owner, 2026-12-07: duplicates on the site): two list entries whose addresses
   // lead to the same repository are one project. The entry that already uses the current address stays, else the

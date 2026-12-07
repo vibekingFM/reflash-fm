@@ -630,3 +630,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   nenne es auch best fm-1“. Überschriften jetzt „Best FM-1 firmwares“ und „Newest FM-1 firmwares“.
   Hat ein Besucher eigene Synths unter „My synths“ gemerkt, zeigen beide Listen weiter deren Firmware
   (sonst stimmt das Versprechen der Synth-Auswahl nicht mehr); Überschrift dann z. B. „Best Digitakt firmwares“.
+- **[Vorschau]** Inhaber 2026-12-07: „die fm-1 synths mit den meisten github stars sind nicht unbedingt die
+  besten, sie waren nur einfach die ersten … die neuen echt guten firmwares gehen unter“. Entscheidung:
+  **„Best“ sortiert nach den GitHub-Sternen der letzten 14 Tage** (nach Qualitätsstufe und den eigenen Sternen
+  aus /admin). Die Karten zeigen „+N“ neue Sterne. GitHub gibt die Zeitpunkte einzelner Sterne nicht mehr
+  heraus; deshalb merkt sich der tägliche Lauf die Sternzahlen (`data/stars-history.json`) und rechnet die
+  Differenz (`src/data/recent-stars.json`). Nachgetragen aus der Git-Historie ab 2026-12-03; volle 14 Tage
+  ab etwa 2026-12-17. Offen als nächster Schritt: höchstens 2 der 6 Plätze für die alten Bekannten.
