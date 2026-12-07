@@ -549,3 +549,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
      - Tool: läuft nicht als Firmware auf dem Gerät (SDK, Emulator, Editor, Doku, Konverter).
   4. `classify()` kennt jetzt mehr Wörter (selbstspielend, Spuren, Band, Arranger, Spiele, Patches für die eigene
      Firmware). Geprüft: keine bisher richtige Einordnung ändert sich dadurch.
+- [Einstellung] 2026-12-07 Inhaber: „Ja, beides abschalten“. In Vercel (Storage, Neon „synthcoders“, Projekt-Verbindung)
+  legt die Datenbank keinen eigenen Zweig mehr pro Deploy an, weder für Vorschau noch für Production. Grund: Das
+  Gratis-Limit an Zweigen war voll, und jeder Deploy brach sofort ab („Branch limit reached“). Folge: Vorschauen nutzen
+  dieselbe Datenbank wie die echte Seite, eine Bewertung in einer Vorschau zählt also mit.
