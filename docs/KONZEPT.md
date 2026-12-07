@@ -206,7 +206,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Display, Tasten, Reglern, Pads (nach Fotos und Handbuch-Grafiken vermessen). Daraus wird die
   Zeichnung erzeugt. Dieselben Daten dienen später dem Cheat-Sheet-Overlay im Emulator. Zuerst die
   meistgenutzten Geräte (FM-1, SMK-37, Digitakt, Move …), der Rest danach.
-- **[Vorschau]** 2026-12-07 Vier weitere Geräte nachgemessen (Inhaber: „Ja, vier Geräte“): Elektron Digitakt
+- **[live]** 2026-12-07 Vier weitere Geräte nachgemessen (Inhaber: „Ja, vier Geräte“): Elektron Digitakt
   (Panel-Zeichnung im Quick Guide), Ableton Move (Zeichnung im Online-Handbuch), Akai MPC Sample
   (Produktfoto auf akaipro.com), Polyend Tracker (Zeichnung im Handbuch 1.7.0). Quelle steht in
   `src/lib/layouts.ts` bei jedem Gerät. Branch `geraete-zeichnungen`.
@@ -609,6 +609,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
     GenkiGenki, Pick of the week OberVave.
   - Offen: wer die Pick of the week jede Woche schreibt (Vorschlag: die wöchentliche Cloud-Aufgabe mit erledigen).
 
-- [Vorschau] 2026-12-07 Startseite „Guides and stories“ neu gruppiert (Inhaber: „2 große stories und 4 kleine“):
+- [live] 2026-12-07 Startseite „Guides and stories“ neu gruppiert (Inhaber: „2 große stories und 4 kleine“):
   links zwei große Einträge untereinander (Auswahl der Woche und die neueste Story), rechts daneben vier
   kleine untereinander (Inhaber: „besser 2 größere untereinander und 4 rechts daneben“). Bilder bleiben klein, damit sie scharf sind.
