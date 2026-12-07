@@ -453,15 +453,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   getauscht, Bilder in `reflash-fm-screens/vorschlaege/farben-4/0-uebersicht.html` (außerhalb des Repos): A Petrol
   (heute), B Tiefsee-Blau, C Moos, D Kupfer, E Pflaume, F Graphit und Senf, G Koralle, H Eis, I Phosphor,
   J Nachtblau und Bernstein, K Papier hell. Wahl offen.
-- **[Vorschau]** 2026-12-07 Inhaber: Am Handy ist der Install-Knopf zu groß, und vor dem ersten Eintrag steht zu viel.
+- **[entschieden, live]** 2026-12-07 Inhaber: Am Handy ist der Install-Knopf zu groß, und vor dem ersten Eintrag steht zu viel.
   Umgesetzt auf Branch `handy`: Einleitungstext auf der Geräteseite („256 firmwares and 91 tools … Back up your
   device …“) entfernt, Suchfeld über der Liste entfernt (braucht man nicht), Sortierung am Handy als Auswahlliste
   statt fünf Knöpfen (am Computer bleiben die Knöpfe), Install-Knopf am Handy kleiner, Kategorien am Handy in einer
-  Zeile zum Wischen. Vorschau: https://reflash-fm-git-handy-reflashfm.vercel.app. Live erst nach OK.
-- **[Vorschau]** 2026-12-07 Inhaber: „bitte petrol beibehalten aber weißes schema zum umschalten einbauen“. Dunkles
+  Zeile zum Wischen. Seit 2026-12-07 live.
+- **[entschieden, live]** 2026-12-07 Inhaber: „bitte petrol beibehalten aber weißes schema zum umschalten einbauen“. Dunkles
   Petrol bleibt Standard; ein Knopf (Sonne/Mond) in der Kopfzeile schaltet auf das helle Schema K (Papier hell), die
   Wahl merkt sich der Browser. Im dunklen Petrol sind Schrift und Symbole heller und weißer. Startseite: Überschrift
   jetzt „The biggest custom firmware inventory for your music gear.“, der Satz „First the maker, then your device …“
   ist gelöscht, und M-VAVE ist beim ersten Besuch schon aufgeklappt (am häufigsten gesucht; wer schon ein Gerät
   gewählt hat, sieht weiter seinen Hersteller). Alles auf Branch `handy` zusammen mit den Handy-Änderungen.
-  Der Branch `papier` ist damit überholt. Live erst nach OK.
+  Der Branch `papier` ist damit überholt. Inhaber: „Ja, live schalten“ (2026-12-07).
