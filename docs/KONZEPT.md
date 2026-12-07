@@ -223,7 +223,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Die zuletzt gewählten Synths merken, damit man direkt dort landet.
 - **[entschieden]** 2026-12-04 „Meine Geräte“ zum Ankreuzen (mehrere möglich), im Browser gespeichert;
   Startseite zeigt dann zuerst Firmwares für diese Geräte. Dazu eine neue Startseite.
-- **[Vorschau]** 2026-12-07 Synth-Auswahl (Startseite und /devices): Hinzufügen und Öffnen getrennt
+- **[live]** 2026-12-07 Synth-Auswahl (Startseite und /devices): Hinzufügen und Öffnen getrennt
   (Inhaber: „kein Plus, Minus mehr, man weiß nicht, wie man eine Auswahl hinzufügt und wann man auf
   die Übersichtsseite kommt“). Jede Geräte-Kachel hat oben rechts ein Plus (44 px), gewählt wird es
   ein Haken; ein Klick auf die Kachel selbst („Show N firmwares“) öffnet die Liste und merkt nichts
@@ -591,7 +591,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
      erst nach Start, das Skript wartete vorher darauf. Reihenfolge umgedreht; 77 neue echte Screenshots. Ohne Bild
      bleiben 6 Firmwares, deren Bildschirm genau wie das Original aussieht (SLOOP-/Felucca-Ableger) oder leer blieb.
 
-- [Vorschau] 2026-12-07 Inhaber: „Redaktion statt nur Verzeichnis. Kurze Ratgeber …, Porträts von Makern und eine
+- [live] 2026-12-07 Inhaber: „Redaktion statt nur Verzeichnis. Kurze Ratgeber …, Porträts von Makern und eine
   Auswahl der Woche … sowas erstell und auf der startseite anzeigen“. Branch `ratgeber`:
   - Neue Seiten `/guides` (Übersicht) und `/guides/<slug>` (Artikel), Menüpunkt „Guides“, Sitemap, llms.txt.
   - Startseite: Abschnitt „Guides and stories“ unter den Firmware-Listen, groß die aktuelle „Pick of the week“,
