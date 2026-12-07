@@ -1,4 +1,4 @@
-// Client only: the last stars and likes this browser saw, kept in localStorage. Lists show them at
+// Client only: the last star ratings this browser saw, kept in localStorage. Lists show them at
 // once on the next visit while the fresh numbers load (the database may need a moment to wake up).
 const PREFIX = "synthcoders:";
 

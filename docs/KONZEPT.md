@@ -640,3 +640,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Vorschau]** Inhaber 2026-12-07: „bitte so auch die sortierung most stars machen“. Die Sortierung in den
   Gerätelisten heißt jetzt **„Most new stars“**: GitHub-Sterne der letzten 14 Tage, bei Gleichstand alle Sterne.
   In dieser Sortierung steht bei jedem Eintrag „+N in 14 days“.
+
+### Herzen: nur noch eigener Merkzettel (Branch `best-fm1`)
+- **[Vorschau]** Inhaber 2026-12-07: „die "most liked" liste kann weg. ich wollte eigentlich nur dass man sich
+  selber firmwares mit dem herz klicken kann, damit man sie wieder findet, also die herzen werden gar nicht
+  gezählt. es werden nur die eigenen herzen angezeigt“. Umgesetzt: Herz ohne Zahl, gespeichert nur im Browser
+  (`synthcoders:hearts` im localStorage, wie „My synths“; nichts geht an den Server). Sortierung „Most liked“
+  entfernt, Server-Zählung (`/api/like`, `src/lib/likes.ts`) entfernt. In jeder Liste erscheint ein Filter
+  „My hearts (N)“, sobald man dort etwas markiert hat; /new zeigt sie über alle Geräte. Bisher gegebene Herzen
+  dieses Browsers werden übernommen. Die alte Tabelle `likes` in Neon wird nicht mehr benutzt und kann gelöscht
+  werden. Datenschutzseite angepasst.
+
