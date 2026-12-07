@@ -78,7 +78,7 @@ function Picture({ c }: { c: FirmwareCard }) {
 
 /**
  * The start page: first the visitor picks a synth, which leads straight to that device's full list
- * (and is remembered for "My gear"). Below, the best and newest firmwares: for the visitor's synths once
+ * (and can be added to "My synths"). Below, the best and newest firmwares: for the visitor's synths once
  * they picked one, otherwise across all devices.
  */
 export function StartPage({

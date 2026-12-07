@@ -11,6 +11,14 @@ const subscribe = (fn: () => void) => {
   listeners.add(fn);
   return () => listeners.delete(fn);
 };
+// Error pages such as the 404 come without the inline script in <head>; apply the choice here as well.
+if (typeof window !== "undefined") {
+  try {
+    if (localStorage.getItem(KEY) === "light") document.documentElement.dataset.theme = "light";
+  } catch {
+    // storage blocked: dark stays
+  }
+}
 const current = () => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
 
 export function ThemeToggle() {

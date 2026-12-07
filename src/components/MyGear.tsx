@@ -4,7 +4,7 @@ import { CaretRight, PlusCircle } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useMyDevices } from "@/lib/myDevices";
 
-/** Header entry to the visitor's devices ("brand/device" keys, shown by device name). */
+/** Header entry to "My synths", the visitor's saved devices ("brand/device" keys, shown by device name). */
 export function MyGear({ names }: { names: Record<string, string> }) {
   const { devices, ready } = useMyDevices();
   const mine = devices.filter((k) => names[k]);
@@ -16,7 +16,7 @@ export function MyGear({ names }: { names: Record<string, string> }) {
     >
       {mine.length ? (
         <>
-          <span className="hidden sm:inline">My gear</span>
+          <span className="hidden sm:inline">My synths</span>
           {mine.slice(0, 2).map((k) => (
             <span key={k} className={pill}>
               {names[k]}
@@ -28,9 +28,8 @@ export function MyGear({ names }: { names: Record<string, string> }) {
       ) : (
         <>
           <PlusCircle size={18} aria-hidden="true" />
-          <span className="sm:hidden">Add synth</span>
-          <span className="hidden sm:inline">Add your synth</span>
-          <span className={`${pill} hidden sm:inline`}>no device yet</span>
+          <span>My synths</span>
+          <span className={`${pill} hidden sm:inline`}>none yet</span>
         </>
       )}
     </Link>

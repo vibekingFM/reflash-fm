@@ -17,7 +17,7 @@ export type DeviceChoice = {
   toolCount: number;
 };
 
-/** "I own this" switch for one device; used on tiles and on the device page. */
+/** Add to / remove from "My synths" for one device; used on tiles and on the device page. */
 export function OwnToggle({ deviceKey, label, compact = false }: { deviceKey: string; label: string; compact?: boolean }) {
   const { devices, ready } = useMyDevices();
   const own = devices.includes(deviceKey);
@@ -27,14 +27,14 @@ export function OwnToggle({ deviceKey, label, compact = false }: { deviceKey: st
       aria-pressed={own}
       disabled={!ready}
       onClick={() => toggleMyDevice(deviceKey)}
-      title={own ? `Remove ${label} from your devices` : `Add ${label} to your devices`}
+      title={own ? `Remove ${label} from My synths` : `Add ${label} to My synths`}
       className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border text-sm font-medium transition-colors active:scale-[0.97] disabled:opacity-0 ${
         compact ? "size-11 justify-center" : "h-10 px-4"
       } ${own ? "border-accent bg-accent text-on-accent" : "border-line-strong bg-surface text-fg-2 hover:border-accent hover:text-accent-ink"}`}
     >
       {/* big enough to hit with a thumb (owner: "viel zu klein") */}
       {own ? <Check size={compact ? 24 : 18} weight="bold" aria-hidden="true" /> : <Plus size={compact ? 24 : 18} weight="bold" aria-hidden="true" />}
-      {compact ? <span className="sr-only">{own ? `${label}: yours` : `I own the ${label}`}</span> : own ? "My device" : "I own this"}
+      {compact ? <span className="sr-only">{own ? `${label} is in My synths, remove it` : `Add ${label} to My synths`}</span> : own ? "In My synths" : "Add to My synths"}
     </button>
   );
 }
@@ -111,7 +111,7 @@ export function MyDevices({ choices, cards, deviceTotal }: { choices: DeviceChoi
 
       <section aria-labelledby="devices-h" className="mt-12 scroll-mt-6">
         <h2 id="devices-h" className="m-0 text-2xl font-semibold tracking-tight">
-          {ready && mine.length > 0 ? "Your devices" : "Which devices do you own?"}
+          {ready && mine.length > 0 ? "My synths" : "Which synths do you have?"}
         </h2>
         <p className="mt-2 max-w-[65ch] text-fg-2">
           Tick them with <Plus size={14} weight="bold" className="inline align-[-2px]" aria-label="plus" /> and this page shows
@@ -134,7 +134,7 @@ export function MyDevices({ choices, cards, deviceTotal }: { choices: DeviceChoi
               onClick={() => setMyDevices([])}
               className="inline-flex h-10 items-center rounded-lg px-2 text-sm text-fg-3 hover:text-fg"
             >
-              Clear my devices
+              Clear My synths
             </button>
           )}
         </div>

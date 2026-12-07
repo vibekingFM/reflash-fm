@@ -8,6 +8,13 @@ import { SITE_NAME, SITE_URL } from "@/lib/catalog";
 
 type Params = Promise<{ slug: string }>;
 
+/** Search results show about 155 characters; cut a longer summary at a word. */
+function snippet(text: string, max = 155) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "")}…`;
+}
+
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
 }
@@ -18,9 +25,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const cover = cardOf(a.cover)?.image;
   return {
     title: a.title,
-    description: a.summary,
+    description: snippet(a.summary),
     alternates: { canonical: articleHref(a) },
-    openGraph: { type: "article", title: a.title, description: a.summary, publishedTime: a.date, ...(cover ? { images: [cover] } : {}) },
+    openGraph: { type: "article", title: a.title, description: snippet(a.summary, 200), publishedTime: a.date, ...(cover ? { images: [cover] } : {}) },
   };
 }
 

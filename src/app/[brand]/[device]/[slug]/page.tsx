@@ -178,7 +178,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 .
               </>
             ) : (
-              "Illustration. The developer can add real screenshots with a synthcoders.json file."
+              "Illustration. A screenshot in the project's README replaces it with the next daily update."
             )}
           </p>
         </div>
@@ -325,20 +325,20 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             </section>
           )}
 
-          <section aria-labelledby="reports-h" className="rounded-2xl border border-dashed border-line-strong p-6">
+          <section aria-labelledby="reports-h" className="rounded-2xl border border-line p-6">
             <h2 id="reports-h" className="m-0 text-lg">
               Does it work on your unit?
             </h2>
             <p className="mt-2 mb-0 text-fg-2">
-              Reports from other owners are coming. Until then, check the{" "}
+              Owners report problems and fixes in the{" "}
               {isGitHub ? (
                 <a href={`${f.url}/issues`} rel="noopener">
-                  open issues on GitHub
+                  project&apos;s issues on GitHub
                 </a>
               ) : (
                 "project page"
-              )}{" "}
-              before you flash.
+              )}
+              . Read the newest ones before you flash.
             </p>
           </section>
         </aside>
