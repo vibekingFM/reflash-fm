@@ -142,7 +142,7 @@ export function PickCard({ a }: { a: Article }) {
   return (
     <Link
       href={articleHref(a)}
-      className="group grid h-full gap-4 rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center"
+      className="group grid gap-4 self-start rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center"
     >
       {c && (
         <span className="block w-full max-w-[180px] overflow-hidden rounded-[8px] border border-line">
