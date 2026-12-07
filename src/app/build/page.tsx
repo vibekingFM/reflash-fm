@@ -7,17 +7,17 @@ import { deviceTitle, firmwareHref, firmwares, getDevice } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Build your own firmware",
   description:
-    "Ready-made AI prompts and a skill to build custom firmware for the M-VAVE FM-1 and SMK-37, and a guide to porting firmware to other synths.",
+    "Build custom firmware for the M-VAVE FM-1 with a coding agent: the open bases to start from, prompts to copy, a short safety skill, and a guide to porting firmware to other synths.",
   alternates: { canonical: "/build" },
 };
 
-const PROMPT_NEW = `I own an M-VAVE FM-1. Use the fm1-firmware skill.
+const PROMPT_NEW = `I own an M-VAVE FM-1. Build me a firmware that: [describe it in a few sentences, e.g. "a drum machine with 8 sounds on the white keys and a 16-step pattern"].
 
-Build me a firmware that: [describe it in a few sentences, e.g. "a drum machine with 8 sounds on the white keys and a 16-step pattern"].
+Start from zvenson/dinghy (or from charlesvestal/fm1-base if it needs Bluetooth, WiFi or a licence of my own). Read the base's README and docs first and follow them. If you have the fm1-firmware skill from synthcoders.com, use it too.
 
-Before you write any code, propose how every key, knob and button should work and wait for my OK. Start from zvenson/dinghy. Build it, run the host test, show me a screenshot of the screen, and give me the .fwsc file and a short manual. Do not flash anything without asking me.`;
+Before you write any code, propose how every key, knob and button should work and wait for my OK. It must work on both FM-1 flash chips. Build it, test it on the computer, show me a screenshot of the screen, and give me the .fwsc file and a short manual. Do not flash anything without asking me.`;
 
-const PROMPT_CHANGE = `Use the fm1-firmware skill. Clone [GitHub address of a firmware you like] into a new folder.
+const PROMPT_CHANGE = `Clone [GitHub address of a firmware you like] into a new folder. Read its README, build notes and any CLAUDE.md or AGENTS.md first. If you have the fm1-firmware skill from synthcoders.com, use it too.
 
 I want to change this: [describe the change].
 
@@ -27,9 +27,9 @@ const PROMPT_RESEARCH = `I own a [brand and model]. Find out whether it can run 
 
 Tell me: which chip it uses, whether there is an official SDK or open source firmware, how firmware updates get onto it, and how to get back to the original firmware if something breaks. Link a source for every claim and say clearly when you are not sure. Check GitHub, not just the web. Do not download or flash anything.`;
 
-const PROMPT_SMK = `Use the fm1-firmware skill. Port [GitHub address of an FM-1 firmware] to the M-VAVE SMK-37 Pro.
+const PROMPT_SMK = `Port [GitHub address of an FM-1 firmware] to the M-VAVE SMK-37 Pro.
 
-Read genkigenki/fm1-to-smk37 first and follow its approach. Build with --board smk37 and keep the FM-1 build working too. Do not flash anything without asking me.`;
+Read genkigenki/fm1-to-smk37 and zvenson/dinghy's docs/SMK37.md first and follow their approach. Build with --board smk37 and keep the FM-1 build working too. Do not flash anything without asking me.`;
 
 const STEPS = [
   {
@@ -58,14 +58,50 @@ const STEPS = [
   },
 ];
 
+/** The open bases the community builds on: catalog entries, so stars and links stay current. */
+const BASES = [
+  {
+    id: "m-vave/fm-1/dinghy",
+    who: "zvenson",
+    pick: "Something new, kept simple. Your app is about one file on a finished platform: update path, USB rescue, MIDI, USB audio, storage. Also builds for the SMK-37. The easiest start.",
+    licence: "GPL-3.0",
+  },
+  {
+    id: "m-vave/fm-1/fm1-base",
+    who: "Charles Vestal, on Leo Kuroshita's felucca-bsp",
+    pick: "Bigger projects, Bluetooth MIDI, WiFi, USB audio channels, or your own licence for the app. A simulator and a browser emulator run the same app. Beta: the interface may still change.",
+    licence: "MPL-2.0",
+  },
+];
+
+/** Skills other people wrote, credited and linked. */
+const OTHER_SKILLS = [
+  {
+    name: "felucca-to-fm1-base",
+    by: "Charles Vestal",
+    href: "https://github.com/charlesvestal/fm1-base/tree/main/skill/felucca-to-fm1-base",
+    text: "Claude skill that moves a Felucca-based firmware onto fm1-base and keeps its licence straight.",
+  },
+  {
+    name: "mvave-fm1 skills",
+    by: "maxfridbe",
+    href: "https://github.com/maxfridbe/mvave-fm1",
+    text: "Two Claude Code skills: hardware details and a comparison of the bases, and backup, flashing and recovery. MIT.",
+  },
+];
+
 export default function BuildPage() {
   const starts = firmwares
     .filter((f) => f.kind === "tool" && /\b(sdk|framework|template|toolchain|bsp|starter|boilerplate)\b/i.test(f.description))
     .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0));
   const aiKits = firmwares
-    .filter((f) => /\b(skill|coding agent|claude code|codex|ai agent)\b/i.test(`${f.name} ${f.description}`))
+    .filter((f) => f.id !== "m-vave/fm-1/mvave-fm1" && /\b(skill|coding agent|claude code|codex|ai agent)\b/i.test(`${f.name} ${f.description}`))
     .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
     .slice(0, 8);
+  const bases = BASES.flatMap((b) => {
+    const f = firmwares.find((x) => x.id === b.id);
+    return f ? [{ ...b, f }] : [];
+  });
   const label = (f: (typeof firmwares)[number]) => {
     const d = getDevice(f.brand, f.device);
     return d ? deviceTitle(d.brand, d.device) : "";
@@ -78,39 +114,69 @@ export default function BuildPage() {
       </p>
       <section className="pt-4">
         <h1 className="m-0 max-w-[22ch] text-4xl leading-[1.1] font-semibold tracking-tight md:text-5xl">Build your own firmware</h1>
-        <p className="mt-4 max-w-[60ch] text-lg text-fg-2">
-          With a coding agent such as Claude Code you can build a firmware without writing code yourself. Below: a skill
-          that teaches the agent the FM-1, prompts to copy, and how porting to other devices works.
+        <p className="mt-4 max-w-[62ch] text-lg text-fg-2">
+          With a coding agent such as Claude Code you can build a firmware for the M-VAVE FM-1 without writing code
+          yourself. You do not start from scratch: the community keeps open bases that explain themselves to your agent.
+          Pick one, copy a prompt, keep the safety rules.
         </p>
       </section>
 
-      <section aria-labelledby="skill-h" className="mt-12 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
+      <section aria-labelledby="base-h" className="mt-12">
+        <h2 id="base-h" className="m-0 text-2xl font-semibold tracking-tight">
+          1. Pick a base
+        </h2>
+        <p className="mt-3 max-w-[65ch] text-fg-2">
+          Each base carries the chip&apos;s rules, a build that stops on the usual mistakes, and the update and rescue
+          path. Your agent reads its documentation and follows it. Or fork a firmware you like and change it.
+        </p>
+        <ul className="mt-5 grid list-none gap-4 p-0 md:grid-cols-2">
+          {bases.map(({ f, who, pick, licence }) => (
+            <li key={f.id} className="flex flex-col rounded-2xl border border-line bg-surface p-5">
+              <span className="flex items-baseline justify-between gap-3">
+                <Link href={firmwareHref(f)} className="text-xl font-semibold text-fg no-underline hover:text-accent-ink">
+                  {f.name}
+                </Link>
+                {f.github?.stars != null && (
+                  <span className="flex items-center gap-1 text-sm text-fg-3">
+                    <Star size={14} aria-hidden="true" />
+                    {f.github.stars}
+                  </span>
+                )}
+              </span>
+              <span className="text-sm text-fg-3">
+                by {who} · {licence}
+              </span>
+              <p className="m-0 mt-3 text-fg-2">{pick}</p>
+              <a href={f.url} rel="noopener" className="mt-4 inline-flex items-center gap-2 self-start text-sm font-medium">
+                <GithubLogo size={16} aria-hidden="true" />
+                {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="prompt-h" className="mt-14">
+        <h2 id="prompt-h" className="m-0 text-2xl font-semibold tracking-tight">
+          2. Copy a prompt
+        </h2>
+        <p className="mt-3 max-w-[65ch] text-fg-2">Paste it into your coding agent and fill in the brackets.</p>
+        <div className="mt-5 grid gap-4 lg:grid-cols-2">
+          <CopyBlock label="New firmware from an idea" text={PROMPT_NEW} />
+          <CopyBlock label="Change a firmware you like" text={PROMPT_CHANGE} />
+        </div>
+      </section>
+
+      <section aria-labelledby="skill-h" className="mt-14 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <div>
           <h2 id="skill-h" className="m-0 text-2xl font-semibold tracking-tight">
-            The FM-1 skill
+            3. Add the safety skill (optional)
           </h2>
           <p className="mt-3 max-w-[60ch] text-fg-2">
-            Everything an agent needs for the M-VAVE FM-1 and SMK-37: the chip rules that brick a build if broken, the
-            platform API, building, testing in the emulator, safe flashing and the rescue mode. Written from firmwares that
-            run on real devices. Free to use (CC0).
+            A short skill with the rules that hold for every FM-1 firmware: both flash chips, a backup and a way back,
+            no flashing without your OK, test on the computer first, its own identity, licence and credits. It points
+            the agent to the base&apos;s own docs for everything else, so it does not go stale. Free to use (CC0).
           </p>
-          <ol className="mt-5 grid list-none gap-3 p-0">
-            <li className="rounded-2xl border border-line bg-surface p-4">
-              <span className="font-semibold">Claude Code:</span>{" "}
-              <span className="text-fg-2">
-                unzip into <code>~/.claude/skills/</code>, so the file ends up at{" "}
-                <code>~/.claude/skills/fm1-firmware/SKILL.md</code>.
-              </span>
-            </li>
-            <li className="rounded-2xl border border-line bg-surface p-4">
-              <span className="font-semibold">Claude.ai:</span>{" "}
-              <span className="text-fg-2">upload the zip in the settings under Skills.</span>
-            </li>
-            <li className="rounded-2xl border border-line bg-surface p-4">
-              <span className="font-semibold">Other agents:</span>{" "}
-              <span className="text-fg-2">add SKILL.md and the reference files to the project or the chat.</span>
-            </li>
-          </ol>
           <div className="mt-5 flex flex-wrap gap-3">
             <a
               href="/skills/fm1-firmware.zip"
@@ -128,10 +194,33 @@ export default function BuildPage() {
               Read SKILL.md
             </a>
           </div>
+          <ul className="mt-5 grid list-none gap-2 p-0 text-sm text-fg-2">
+            <li>
+              <span className="font-semibold text-fg">Claude Code:</span> unzip into <code>~/.claude/skills/</code>.
+            </li>
+            <li>
+              <span className="font-semibold text-fg">Claude.ai:</span> upload the zip in the settings under Skills.
+            </li>
+            <li>
+              <span className="font-semibold text-fg">Other agents:</span> add SKILL.md to the project or the chat.
+            </li>
+          </ul>
         </div>
-        <div className="grid gap-4">
-          <CopyBlock label="New firmware from an idea" text={PROMPT_NEW} />
-          <CopyBlock label="Change a firmware you like" text={PROMPT_CHANGE} />
+        <div>
+          <h3 className="m-0 text-lg font-semibold">Skills by others</h3>
+          <ul className="mt-3 grid list-none gap-3 p-0">
+            {OTHER_SKILLS.map((k) => (
+              <li key={k.name}>
+                <a href={k.href} rel="noopener" className="flex items-start gap-3 rounded-2xl border border-line bg-surface p-4 text-fg no-underline hover:border-accent">
+                  <GithubLogo size={20} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
+                  <span>
+                    <span className="font-semibold">{k.name}</span> <span className="text-sm text-fg-3">by {k.by}</span>
+                    <span className="mt-1 block text-sm text-fg-2">{k.text}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

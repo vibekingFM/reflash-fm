@@ -1,113 +1,69 @@
 ---
 name: fm1-firmware
-description: Build custom firmware for the M-VAVE FM-1 pocket synth (and the SMK-37 keyboards) on the open Dinghy / Felucca platform - synths, games, soundboards, groove tools, anything that runs on the 240x240 screen, 27 keys, 4 knobs and the audio out. Covers the toolchain, the JieLi AC791N chip rules (no FPU, no 64-bit division, the ROM address trap), the platform API, firmware identity, build, emulator, safe flashing over USB MIDI and the rescue mode. Use it whenever someone wants to make something for the FM-1, M-VAVE, Felucca, Dinghy, SLOOP, JieLi AC791N / WL82 or a .fwsc file, even if they only ask "can I program my little synth to do X?".
+description: Build or change custom firmware for the M-VAVE FM-1 pocket synth (and the SMK-37 keyboards) safely - synths, grooveboxes, games, soundboards, controllers. Picks the right open base (Dinghy or fm1-base), makes the agent read that base's own docs first, and adds the rules that hold for every FM-1 firmware - both flash chips, backups, no flashing without the owner's OK, test on the computer first, identity, licence and credits. Use it whenever someone wants to make something for the FM-1, M-VAVE, Felucca, Dinghy, fm1-base, SLOOP, JieLi AC791N / WL82 or a .fwsc file, even if they only ask "can I program my little synth to do X?".
 license: CC0-1.0
 ---
 
 # Building FM-1 firmware
 
-Published by synthcoders.com (CC0). Written from firmwares that run on real devices.
+Published by synthcoders.com (CC0). This skill is deliberately short. The real knowledge lives in the open base
+projects, which their makers keep up to date: read the base's own documentation first and follow it over anything
+here. This skill adds only what holds for every FM-1 firmware.
 
-## Starting point
+## 1. Pick a base (never start from an empty folder)
 
-Do not start from an empty folder. Copy an open firmware and change only the app:
+| Base | Pick it when | Licence |
+| --- | --- | --- |
+| [zvenson/dinghy](https://github.com/zvenson/dinghy) | Something new, kept simple. Your app is about one file on a finished platform (update path, USB rescue, MIDI, USB audio, storage). Also builds for the SMK-37. Most beginner-friendly. | GPL-3.0 |
+| [charlesvestal/fm1-base](https://github.com/charlesvestal/fm1-base) | A bigger project, Bluetooth MIDI, WiFi, USB audio channels, or your own licence for the app. Host simulator and browser emulator run the same app. Beta: its interface may still change. | MPL-2.0 |
+| An existing firmware you like | You want to change it rather than build something new. Fork it, keep its licence, credit its maker. | as the original |
 
-- **[zvenson/dinghy](https://github.com/zvenson/dinghy)** (GPL-3.0): a minimal app platform built on Felucca's
-  hardware layer. The platform (`firmware/src/platform.c`, `hal/`, updater, USB, rescue) stays untouched; an app is
-  essentially **one file**, `firmware/src/dinghy.c`, plus your own headers and tables. Best start for anything new.
-- **[hugelton/Felucca](https://github.com/hugelton/Felucca)** (GPL-3.0): the full multi-engine synth most community
-  firmwares fork. Start here only if you want to change an existing synth rather than build a new app.
-- Ideas and reusable code: [awesome-fm-1](https://github.com/cicloid/awesome-fm-1) and
-  [synthcoders.com/m-vave/fm-1](https://synthcoders.com/m-vave/fm-1). Search GitHub too; a web search finds little.
+Look for an existing firmware first: [synthcoders.com/m-vave/fm-1](https://synthcoders.com/m-vave/fm-1) and
+[awesome-fm-1](https://github.com/cicloid/awesome-fm-1). Search GitHub too; a web search finds little.
 
-Your firmware inherits the licence of what you copied (GPL-3.0 for both above). Keep the licence file and say so.
+## 2. Read the base before writing code
 
-## Workflow
+- Dinghy: `README.md`, `docs/RULES.md` (the chip's rules), `docs/API.md`, `docs/MAKE-IT-YOURS.md`,
+  `docs/NEWER-FM1-SCREEN.md`, `docs/SMK37.md` for the keyboard.
+- fm1-base: `README.md`, `DESIGN.md`, `LICENSING.md`, the `template/` app and its docs.
+- A forked firmware: its README, build notes and any `CLAUDE.md` or `AGENTS.md` in the repository.
 
-1. **Agree on the idea and the controls first.** What it does, which keys, knobs and buttons do what, whether it
-   needs a sound engine, samples or saved settings. Read `references/hardware-and-api.md` before proposing controls,
-   so they fit the real panel.
-2. **Copy the base project** into a new folder (leave the original untouched).
-3. **Give it its own identity** (see below), so it never reads another firmware's settings.
-4. **Write the app** following the hard rules below.
-5. **Build**, then run the host test and look at one or two rendered screen PNGs.
-6. **Try it in the browser emulator** before touching hardware.
-7. **Flash only when the owner says so**, and tell them how to get back (stock firmware, rescue mode).
-8. **Write a short manual**: what it is, a table of every control, how to install, how to go back, licences.
+Build the unchanged base once before changing anything, so you know the setup works. The bases' builds check the
+chip's rules (no `float` or `double`, no 64-bit division, no constants in the ROM range, register access only in
+the hardware layer) and stop with the reason. Never switch those checks off; change the code instead.
 
-## Hard rules (break one and the device locks up or fails silently)
+## 3. Rules for every FM-1 firmware
 
-**Chip:** JieLi AC791N (WL82), pi32v2 CPU at 240 MHz, **no FPU, no libgcc**.
-- No `float` or `double` anywhere, not even in constant expressions the compiler might not fold.
-- No 64-bit division or modulo. 32x32 to 64-bit multiplication is fine (`(int64_t)a * b >> 30`); 32-bit hardware
-  division exists.
-- No immediates in `0xFFC00000..0xFFCFFFFF` (int32 -4194304 to -3145729): that is ROM address space and gets loaded
-  wrongly. Split such constants differently (negate, shift, load from a table).
-- Register access only inside `hal/`.
-- Dinghy's build checks all of this and stops. Never switch the checks off.
-
-**Audio interrupt** `app_audio(int32_t *out, uint32_t n)`: n = 256 stereo frames, 44.1 kHz, Q15, `out` arrives
-zeroed, budget 5.8 ms. No game logic, no flash access, no drawing in it. Input reaches it through a single-producer,
-single-consumer ring filled by the main loop. Add to `out`, then clamp to +-32767.
-
-**Main loop** `app_main` never returns and calls `platform_poll()` every few milliseconds: USB MIDI, the updater and
-the watchdog live on it. Never block. Redraw the screen in strips (at most one strip per pass), no busy waits. A
-firmware that blocks here disappears from USB and needs the rescue mode to be replaced.
-
-**Memory:** `.data + .bss` is about 96 KB, so put big buffers in the pool with
-`__attribute__((section(".pool")))` (about 336 KB). The flash image can be about 580 KB. Write settings only from
-the main loop, only when something changed, debounced (for example 2 s after the last change, while nothing plays).
-
-**Tables** (sine, exp2, curves, note frequencies): generate them as a header with a Python script using only the
-standard library, instead of computing them at runtime.
-
-## Identity
-
-In `tools/build.py`: `BOARD_PREFIX["fm1"]`, `PRODUCT`, `SCREEN_NAME` (only letters the loader font has),
-`SCREEN_COLOUR` (RGB565), `DATA_FAMILY`. In `firmware/src/dinghy.c`: `APP_NAME`. In `firmware/src/store.h`: your own
-`STORE_MAGIC` (4 ASCII characters).
-
-Dinghy's installer accepts identities of the form `FM-1_9NN`; Dinghy itself uses 99. Pick another number and check
-the community lists that nobody else uses it. A dev build is `..._9N0`, `--release 0.X` gives `..._9NX`.
-
-## Build (Windows, PowerShell, in the project folder)
-
-```powershell
-$env:JIELI_TOOLCHAIN = "$HOME\.jieli\pi32"; $env:AC79_SDK = "$HOME\.jieli\ac79_sdk"; python tools/build.py --release 0.1
-```
-
-Result: `build/dinghy-0.1.fwsc`. The output lists image size, RAM, pool and the checks. Extra defines:
-`$env:DINGHY_DEFS = '-DFOO'`. For the SMK-37: `--board smk37`. Setting up a new PC: `references/setup-windows.md`.
-
-## Test
-
-Host run (PC simulation, writes WAV and screen PNGs to `build/host/`):
-
-```bash
-CC="python -m ziglang cc" sh tests/run_host.sh
-```
-
-Scripts in `tests/scripts/*.txt` press keys at given times. Then the browser emulator:
-`https://joakimeriksson.github.io/fm1-emu/?fw=local&mhz=240`, load the file with "Open .fwsc...". If the sound
-stutters, the PC is too slow: use the larger audio buffer, never "Use 60 MHz" (it falsifies the DSP load).
-
-## Flash (only with the owner's explicit OK)
-
-```bash
-python -u tools/fm1_install.py --info
-python -u tools/fm1_install.py build/<name>-v0.1.fwsc --port "<port from --info>" --yes
-```
-
-Run `--info` again afterwards; it should show your identity as running. An interrupted install can simply be
-started again. Browser installers (Chrome or Edge, Web MIDI) do the same without Python.
-
-**Device not found:** rescue mode. Unplug USB, switch the FM-1 fully off, **hold OCT-**, switch on, release at the
-updater screen, plug USB back in. It then reports as `FM-1_73010000` on port `Penumbra FM-1 0`, and the installer
-writes over it normally. Back to stock: M-VAVE's updater or any browser installer's "official firmware" option.
+1. **Agree on the idea and the controls first.** Propose what every key, knob and button does and wait for the
+   owner's OK before writing code.
+2. **Both flash chips.** FM-1s sold since autumn 2026 have a UC25HQ80 flash chip (JEDEC `0xB36014`) instead of the
+   Puya (`0x856014`). A firmware that only knows the Puya keeps its saves in RAM only and refuses later updates. Use
+   a base version that supports both (Dinghy 0.5 or later, fm1-base) and never hard-code the chip ID. Newer units
+   also have a different screen panel: follow the base's notes on it.
+3. **Its own identity.** Own name, product ID and storage magic, as the base describes, so it never reads another
+   firmware's settings and the installers can tell it apart.
+4. **Test on the computer first.** Host test or simulator, then a browser emulator
+   ([fm1-emu](https://joakimeriksson.github.io/fm1-emu/) for `.fwsc` files, or the base's own). Hardware last.
+5. **Never flash without the owner's explicit OK**, and only through the firmware's own update path or a browser
+   installer. Never erase or write raw flash addresses and never touch the bootloader.
+6. **Before the owner flashes:** a full backup, the way back (M-VAVE's updater or a browser installer's official
+   firmware), and the rescue path. The base's README says how its rescue mode starts. The community guide
+   [Read this before flashing](https://www.reddit.com/r/MVaveFM1/comments/1xzt2xq/read_this_before_flashing_custom_firmware_or_if/)
+   covers m-bootloader and recovery. Keep the installer tab in front and the computer awake while it writes.
+7. **Licence and credits.** Keep the base's licence file and name every project the code comes from in the README.
+8. **Hand over:** the `.fwsc` file, a short manual (what it is, a table of every control, how to install, how to go
+   back, licences) and one or two screenshots.
+9. **Publish:** a public repository with a licence, a GitHub release with the `.fwsc`, and the topic
+   `synthcoders-firmware`, so directories pick it up.
 
 ## More
 
-- `references/hardware-and-api.md`: key, button and encoder IDs, display, storage, MIDI, app skeleton
+- `references/pitfalls.md`: what went wrong in real projects, and the fix (rescue, USB, settings, MIDI CCs)
 - `references/audio-dsp.md`: fixed-point audio, CPU budget, loudness
-- `references/pitfalls.md`: what went wrong in real projects, and the fix
-- `references/setup-windows.md`: toolchain on a new Windows PC
+- `references/setup-windows.md`: a tested native Windows build setup without Docker or WSL (Dinghy)
+- Deeper references by others, with thanks:
+  [felucca-to-fm1-base](https://github.com/charlesvestal/fm1-base/tree/main/skill/felucca-to-fm1-base)
+  (moves a Felucca-based firmware onto fm1-base),
+  [maxfridbe/mvave-fm1](https://github.com/maxfridbe/mvave-fm1) (hardware details, base comparison, backup and
+  recovery), [hugelton/felucca-bsp](https://github.com/hugelton/felucca-bsp) (the board support package under
+  fm1-base).

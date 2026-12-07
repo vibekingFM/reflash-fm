@@ -475,3 +475,11 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   nichts von fremden Servern automatisch laden, sonst Datenschutzerklärung anpassen. Keine Rechtsberatung; die
   Mailadresse info@synthcoders.com muss bei All-Inkl als Postfach oder Weiterleitung existieren. Inhaber nach
   Ansicht der Vorschau: „live schalten“ (2026-12-07).
+- [Vorschau] 2026-12-07 Inhaber: „Ja, so umbauen“. Die Build-Seite wird ein Wegweiser statt eines eigenen
+  Lehrbuchs. Grund: Es gibt keinen gemeinsamen FM-1-Skill; der Standard sind die offenen Basen, die ihre eigene Doku
+  für Coding-Agenten mitbringen (zvenson/dinghy, charlesvestal/fm1-base). Aufbau: 1. Basis wählen (zwei Karten aus
+  dem Katalog), 2. Prompt kopieren (Basis zuerst lesen, Steuerung absprechen, beide Speicherchips, nichts ohne
+  Nachfrage flashen), 3. unser Skill optional als kurzer Sicherheits-Skill (CC0), daneben Skills anderer mit Namen
+  und Dank (felucca-to-fm1-base von Charles Vestal, mvave-fm1 von maxfridbe). Unser Skill verweist für alles
+  Technische auf die Doku der Basis, damit er nicht veraltet; `references/hardware-and-api.md` ist entfernt.
+  Branch `build-seite`, Merge erst nach OK.
