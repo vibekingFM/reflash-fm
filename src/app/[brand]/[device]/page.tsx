@@ -49,8 +49,6 @@ export default async function DevicePage({ params }: { params: Params }) {
   const { brand, device } = hit;
   const title = deviceTitle(brand, device);
   const list = firmwaresFor(b, d);
-  const fwCount = list.filter((f) => f.kind === "firmware").length;
-  const installCount = list.filter((f) => f.install).length;
   const installDevice = INSTALL_DEVICES[`${b}/${d}`];
   const official = OFFICIAL_PACKAGES[`${b}/${d}`];
 
@@ -88,17 +86,6 @@ export default async function DevicePage({ params }: { params: Params }) {
             <h1 className="m-0">{title} custom firmware</h1>
             <OwnToggle deviceKey={`${b}/${d}`} label={title} />
           </div>
-          <p className="lead" style={{ color: "var(--text-2)", margin: 0 }}>
-            {fwCount} firmware{fwCount === 1 ? "" : "s"} and {list.length - fwCount} tools for the {title}. Back up your device
-            before you flash anything.
-            {installCount > 0 && (
-              <>
-                {" "}
-                <strong>{installCount} install straight from this page</strong>: connect your {installDevice?.label ?? "device"} by
-                USB and press Install (Chrome or Edge).
-              </>
-            )}
-          </p>
         </div>
       </section>
       <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} updatedAt={generatedAt} />

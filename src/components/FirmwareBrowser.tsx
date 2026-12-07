@@ -1,6 +1,6 @@
 "use client";
 
-import { CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, MagnifyingGlass, Star } from "@phosphor-icons/react";
+import { CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
 import { keep, recall } from "@/lib/remembered";
@@ -141,7 +141,6 @@ export function FirmwareBrowser({
 }) {
   const [installing, setInstalling] = useState<InstallTarget | null>(null);
   const [playing, setPlaying] = useState<{ url: string; name: string } | null>(null);
-  const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
   const [kind, setKind] = useState<"firmware" | "tool" | "all">(
     cards.some((c) => c.kind === initialKind) ? initialKind : "all",
@@ -217,13 +216,8 @@ export function FirmwareBrowser({
   const ofKind = cards.filter((c) => kind === "all" || c.kind === kind);
   const categories = ["All", ...[...new Set(ofKind.map((c) => c.category))].filter((c) => !NO_FILTER.has(c)).sort()];
 
-  const q = query.trim().toLowerCase();
   const shown = ofKind
-    .filter(
-      (c) =>
-        (category === "All" || c.category === category) &&
-        (!q || c.name.toLowerCase().includes(q) || c.description.toLowerCase().includes(q) || c.deviceLabel.toLowerCase().includes(q)),
-    )
+    .filter((c) => category === "All" || c.category === category)
     .sort((a, b) => {
       if (sort === "az") return a.name.localeCompare(b.name);
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
@@ -232,8 +226,8 @@ export function FirmwareBrowser({
       return (b.stars ?? -1) - (a.stars ?? -1);
     });
   // Experiments and abandoned projects wait folded at the end (scripts/quality.mjs); a search finds everything.
-  const main = q ? shown : shown.filter((c) => !folded(c, ratings, likeCounts));
-  const rest = q ? [] : shown.filter((c) => folded(c, ratings, likeCounts));
+  const main = shown.filter((c) => !folded(c, ratings, likeCounts));
+  const rest = shown.filter((c) => folded(c, ratings, likeCounts));
   const rows = all ? main : main.slice(0, PAGE);
   const ranked = sort === "stars" || sort === "likes";
   const fresh = sort === "updated" ? [] : ofKind.filter((c) => !folded(c, ratings, likeCounts)).sort((a, b) => time(b.pushedAt) - time(a.pushedAt)).slice(0, 8);
@@ -306,11 +300,11 @@ export function FirmwareBrowser({
         {installDevice && c.install && (
           <button
             type="button"
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border-accent bg-accent px-6 text-base font-semibold whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"
+            className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-4 text-[15px] font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"
             onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
             aria-label={`Install ${c.name} on your ${installDevice.label}`}
           >
-            <DownloadSimple size={20} weight="bold" aria-hidden="true" />
+            <DownloadSimple size={18} weight="bold" aria-hidden="true" />
             Install
           </button>
         )}
@@ -326,7 +320,22 @@ export function FirmwareBrowser({
   return (
     <section aria-label="Firmware list" className="mt-8">
       <div className="flex flex-wrap items-center gap-2 border-t-[3px] border-b border-t-fg border-b-line py-3">
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Order">
+        <label className="relative sm:hidden">
+          <span className="sr-only">Order</span>
+          <select
+            value={sort}
+            onChange={(e) => { setSort(e.target.value as Sort); setAll(false); }}
+            className="h-9 appearance-none rounded-full! border-fg! pr-9! pl-3.5! text-sm! font-semibold"
+          >
+            {SORTS.map(([s, label]) => (
+              <option key={s} value={s}>
+                {label}
+              </option>
+            ))}
+          </select>
+          <CaretDown size={14} weight="bold" aria-hidden="true" className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2" />
+        </label>
+        <div className="hidden flex-wrap gap-2 sm:flex" role="group" aria-label="Order">
           {SORTS.map(([s, label]) => (
             <button
               key={s}
@@ -354,22 +363,11 @@ export function FirmwareBrowser({
             ))}
           </div>
         )}
-        <label className="relative w-full sm:ml-auto sm:w-[300px]">
-          <MagnifyingGlass size={18} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-fg-3" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => { setQuery(e.target.value); setAll(false); }}
-            placeholder={`Search ${ofKind.length} ${kind === "tool" ? "tools" : "firmwares"}`}
-            aria-label="Search the list"
-            className="h-10 w-full pl-9!"
-          />
-        </label>
       </div>
 
-      <div className="chips mt-3" role="group" aria-label="Category">
+      <div className="chips mt-3 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none]" role="group" aria-label="Category">
         {categories.map((c) => (
-          <button key={c} type="button" className={`chip ${category === c ? "on" : ""}`} aria-pressed={category === c} onClick={() => { setCategory(c); setAll(false); }}>
+          <button key={c} type="button" className={`chip shrink-0 whitespace-nowrap ${category === c ? "on" : ""}`} aria-pressed={category === c} onClick={() => { setCategory(c); setAll(false); }}>
             {c}
           </button>
         ))}
