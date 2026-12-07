@@ -223,6 +223,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Die zuletzt gewählten Synths merken, damit man direkt dort landet.
 - **[entschieden]** 2026-12-04 „Meine Geräte“ zum Ankreuzen (mehrere möglich), im Browser gespeichert;
   Startseite zeigt dann zuerst Firmwares für diese Geräte. Dazu eine neue Startseite.
+- **[Vorschau]** 2026-12-07 Synth-Auswahl (Startseite und /devices): Hinzufügen und Öffnen getrennt
+  (Inhaber: „kein Plus, Minus mehr, man weiß nicht, wie man eine Auswahl hinzufügt und wann man auf
+  die Übersichtsseite kommt“). Jede Geräte-Kachel hat oben rechts ein Plus (44 px), gewählt wird es
+  ein Haken; ein Klick auf die Kachel selbst („Show N firmwares“) öffnet die Liste und merkt nichts
+  mehr still. Darüber „Your synths“ mit allen gewählten Geräten, jedes mit X zum Entfernen.
+  Branch `auswahl-fix`.
 
 ### Cheat Sheet im Emulator
 - **[entschieden]** Keine KI-generierten Anleitungen. Stattdessen das vorhandene Cheat Sheet des
