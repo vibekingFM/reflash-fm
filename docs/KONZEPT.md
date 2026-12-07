@@ -561,4 +561,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   spielt, worauf sie aufbaut (Maker fair genannt), Hinweise für Einsteiger (Beta, OS selbst bauen). Keine Versionen,
   keine Links, keine Werbewörter, keine Gedankenstriche, kein Hinweis auf andere Verzeichnisse.
   Ablage: `src/data/descriptions.json` (id -> short, long), der tägliche Import überschreibt sie nicht.
-  Schreibregeln für spätere Texte: siehe dort `_about` und diesen Eintrag. Offen: wie neue Importe Texte bekommen.
+  Schreibregeln und Ablauf: `docs/BESCHREIBUNGEN.md`, fehlende Texte findet `scripts/missing-descriptions.mjs`.
+- [Einstellung] 2026-12-07 Inhaber: neue Firmwares bekommen ihre Texte über eine „wöchentliche aufgabe“ (statt per
+  API-Schlüssel im Import). Cloud-Aufgabe „synthcoders: Texte für neue Firmwares“, jeden Montag 7 Uhr (6 Uhr UTC),
+  Claude Sonnet 5.5, folgt `docs/BESCHREIBUNGEN.md`, pusht auf main (sonst Pull Request). Verwalten:
+  https://claude.ai/code/routines/trig_01SrLaVWQy3pdX3MCbQXM2vN . Bis dahin zeigen neue Einträge ihre Kurzzeile aus dem Import.
