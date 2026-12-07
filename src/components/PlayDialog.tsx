@@ -27,7 +27,7 @@ export function PlayDialog({ url, name, onClose }: { url: string | null; name: s
         <>
           <div className="play-head">
             <strong>Play {name}</strong>
-            <span className="small muted">the developer&apos;s own browser demo</span>
+            <span className="small muted">the developer&apos;s own browser demo, from {new URL(url).host}</span>
             <a className="button" href={url} target="_blank" rel="noopener" style={{ marginLeft: "auto" }}>
               Open in new tab ↗
             </a>

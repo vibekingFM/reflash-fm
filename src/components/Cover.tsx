@@ -25,7 +25,7 @@ export function Cover({ name, category, owner, form }: { name: string; category:
       <span className="relative flex items-center gap-[2.5cqw] text-[4.5cqw] text-[#B4B2A9]">
         {owner ? (
           <>
-            <img src={`https://github.com/${owner}.png?size=64`} alt="" loading="lazy" referrerPolicy="no-referrer" className="size-[7cqw] rounded-full" />
+            <img src={`/api/avatar/${owner}`} alt="" loading="lazy" referrerPolicy="no-referrer" className="size-[7cqw] rounded-full" />
             <span className="truncate">by {owner}</span>
           </>
         ) : (

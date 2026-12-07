@@ -115,8 +115,20 @@ export const CATEGORIES = [
 export const generatedAt = catalog.generatedAt;
 export const source = catalog.source;
 export const sources = catalog.sources?.length ? catalog.sources : [catalog.source];
+/** External picture URLs in the catalog. /api/img passes only these through. */
+export const remotePictures = new Set<string>();
+/** Pictures from other sites go through our server, so a page view sends no visitor IP to GitHub or YouTube (/privacy). */
+function viaUs(src: string) {
+  if (!src.startsWith("https://") && !src.startsWith("http://")) return src;
+  remotePictures.add(src);
+  return `/api/img?u=${encodeURIComponent(src)}`;
+}
 /** Every entry, including the ones the owner hid on /admin. */
-export const allFirmwares = catalog.firmwares;
+export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => ({
+  ...f,
+  image: f.image ? { ...f.image, src: viaUs(f.image.src) } : f.image,
+  ...(f.screens ? { screens: f.screens.map(viaUs) } : {}),
+}));
 const deviceKey = (f: Pick<Firmware, "brand" | "device">) => `${f.brand}/${f.device}`;
 const notHidden = allFirmwares.filter((f) => !hiddenIds.has(f.id));
 

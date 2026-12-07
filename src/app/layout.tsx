@@ -67,7 +67,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <p>
               <Link href="/submit">Submit</Link> · <Link href="/about">About and takedown</Link> ·{" "}
               <Link href="/api/catalog" prefetch={false}>Open data (JSON)</Link> ·{" "}
-              <Link href="/llms.txt" prefetch={false}>llms.txt</Link>
+              <Link href="/llms.txt" prefetch={false}>llms.txt</Link> · <Link href="/imprint">Imprint</Link> ·{" "}
+              <Link href="/privacy">Privacy</Link>
             </p>
           </div>
         </footer>

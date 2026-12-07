@@ -465,3 +465,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   ist gelöscht, und M-VAVE ist beim ersten Besuch schon aufgeklappt (am häufigsten gesucht; wer schon ein Gerät
   gewählt hat, sieht weiter seinen Hersteller). Alles auf Branch `handy` zusammen mit den Handy-Änderungen.
   Der Branch `papier` ist damit überholt. Inhaber: „Ja, live schalten“ (2026-12-07).
+- **[Vorschau]** 2026-12-07 Inhaber: „wir brauchen dringend noch impressum und datenschutzerklärung auf englisch und
+  cooky banner“. Umgesetzt auf Branch `rechtliches`: Seiten `/imprint` und `/privacy` (Englisch, Angaben in
+  `src/lib/legal.ts`), verlinkt im Seitenfuß und in der Sitemap. Kein Cookie-Banner: Die Seite hat kein Tracking, keine
+  Werbung, keine Statistik; der einzige Besucher-Cookie `sc_voter` entsteht erst beim Bewerten oder Liken (unbedingt
+  nötig, § 25 Abs. 2 Nr. 2 TDDDG), der Rest liegt nur im Browser. Damit beim bloßen Ansehen nichts an fremde Server
+  geht, laufen Screenshots (`/api/img`, nur Adressen aus dem Katalog) und Maker-Bilder (`/api/avatar`) über unseren
+  Server; der Emulator auf den Play-Seiten lädt erst nach Klick auf „Load the emulator“ mit Hinweis. Regel ab jetzt:
+  nichts von fremden Servern automatisch laden, sonst Datenschutzerklärung anpassen. Keine Rechtsberatung; die
+  Mailadresse info@synthcoders.com muss bei All-Inkl als Postfach oder Weiterleitung existieren.

@@ -1,6 +1,8 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { Play } from "@phosphor-icons/react";
+import Link from "next/link";
+import { useState, useSyncExternalStore } from "react";
 
 const noSubscribe = () => () => {};
 
@@ -30,8 +32,25 @@ export function EmulatorFrame({ base, packagePath, name, mhz }: { base: string; 
     () => null,
   );
 
+  // Nothing loads from the emulator's site until the visitor asks for it (see /privacy).
+  const [started, setStarted] = useState(false);
+
   if (!origin) return <div className="emulator-frame emulator-loading" aria-hidden="true" />;
   const src = emulatorUrl(base, packagePath, name, origin, mhz);
+  if (!started) {
+    return (
+      <div className="emulator-frame emulator-loading flex flex-col items-center justify-center gap-3 p-6 text-center">
+        <button type="button" onClick={() => setStarted(true)} className="button-primary inline-flex h-12 items-center gap-2 px-6 text-base font-semibold">
+          <Play size={20} weight="fill" aria-hidden="true" />
+          Load the emulator
+        </button>
+        <p className="small m-0 max-w-[46ch] text-fg-3">
+          It loads from {new URL(base).host} (GitHub Pages), which then sees your IP address.{" "}
+          <Link href="/privacy">Privacy</Link>
+        </p>
+      </div>
+    );
+  }
   return (
     <div className="emulator-wrap">
       <iframe

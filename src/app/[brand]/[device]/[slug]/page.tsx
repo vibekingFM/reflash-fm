@@ -182,7 +182,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             {g && (
               <a href={`https://github.com/${g.owner}`} rel="noopener" className="mt-3 inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg">
                 {/* eslint-disable-next-line @next/next/no-img-element -- the maker's GitHub avatar */}
-                <img src={`https://github.com/${g.owner}.png?size=64`} alt="" width={24} height={24} className="rounded-full" referrerPolicy="no-referrer" />
+                <img src={`/api/avatar/${g.owner}`} alt="" width={24} height={24} className="rounded-full" referrerPolicy="no-referrer" />
                 <span>
                   by <span className="font-medium text-fg">{g.owner}</span>
                 </span>

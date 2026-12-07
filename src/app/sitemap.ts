@@ -11,6 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/submit`, priority: 0.4 },
     { url: `${SITE_URL}/build`, priority: 0.6 },
     { url: `${SITE_URL}/about`, priority: 0.3 },
+    { url: `${SITE_URL}/imprint`, priority: 0.1 },
+    { url: `${SITE_URL}/privacy`, priority: 0.1 },
     ...brands.map((b) => ({ url: `${SITE_URL}/${b.slug}`, lastModified: at, priority: 0.7 })),
     ...allDevices().map(({ brand, device }) => ({
       url: `${SITE_URL}${deviceHref(brand.slug, device.slug)}`,
