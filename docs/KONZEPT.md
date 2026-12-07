@@ -446,3 +446,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   im Browser installieren lassen (fertige Datei vorhanden). Reine Quellcode-Projekte sind
   ausgeblendet (83). Werkzeuge bleiben sichtbar. Andere Geräte sind davon nicht betroffen, weil es
   dort keine Browser-Installation gibt.
+- **[entschieden, live]** 2026-12-07 Domain synthcoders.com (bei All-Inkl) ist mit Vercel verbunden: Hauptadresse
+  https://synthcoders.com, `www` leitet dauerhaft dorthin um. Damit stimmen Sitemap und Canonical-Links für Google.
+  Nächster Schritt für Google: Seite in der Google Search Console anmelden (Inhaber, mit eigenem Konto).

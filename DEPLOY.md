@@ -41,7 +41,10 @@ oder Affiliate-Links dazukommen, im Vercel-Dashboard auf **Pro** wechseln (ca. 2
 
 ## 4. Domain synthcoders verbinden
 
-Die Domain `synthcoders.com` liegt bei **All-Inkl** (2026-12-06 gekauft).
+Die Domain `synthcoders.com` liegt bei **All-Inkl** (2026-12-06 gekauft) und ist seit 2026-12-07 mit Vercel
+verbunden und live (https://synthcoders.com, `www` leitet mit 308 dorthin um). Im KAS stehen dafür: `A` (Name
+leer) `216.198.79.1` und `CNAME` `www` auf den Vercel-Wert unten; der Platzhalter `*` (CNAME auf den
+All-Inkl-Server) und die E-Mail-Einträge (MX, SPF, DMARC, DKIM) sind unverändert.
 
 1. In Vercel: Projekt → **Settings → Domains** → `synthcoders.com` eintragen → Add.
    Dazu `www.synthcoders.com` hinzufügen und auf `synthcoders.com` umleiten lassen (Vercel schlägt das vor).
@@ -60,7 +63,7 @@ Die Domain `synthcoders.com` liegt bei **All-Inkl** (2026-12-06 gekauft).
 4. Nach einigen Minuten bis Stunden zeigt Vercel „Valid Configuration“. HTTPS kommt automatisch.
 
 Die Seite nennt Suchmaschinen schon `https://synthcoders.com` als Adresse (Sitemap, Canonical-Links).
-Solange die Domain nicht läuft, kann Google die Seite darum nicht richtig aufnehmen: die Domain bald verbinden.
+Seit die Domain läuft, passt das zusammen.
 
 ## 5. Tägliche Aktualisierung prüfen
 
