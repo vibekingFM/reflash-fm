@@ -478,6 +478,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Vorschau]** 2026-12-07 Inhaber: „bau vor dem flashen noch die warnmeldung ein“ (Text aus dem Leitfaden auf
   r/MVaveFM1, mit Link dorthin). Steht im Installer für das FM-1 über der Checkliste, gelb hinterlegt, ohne Emoji und
   Gedankenstrich. Dabei repariert: gelbe/grüne/rote Hinweiskästen wurden von der Grundregel `.note` überschrieben und
-  sahen grau gestrichelt aus. Außerdem Inhaber: „ein klick auf die ganze zeile [soll] auch den eintrag öffnen“: In der
+  sahen grau gestrichelt aus. Inhaber danach: den Satz „If unsure, stop: … full error message.“ löschen (erledigt). Außerdem Inhaber: „ein klick auf die ganze zeile [soll] auch den eintrag öffnen“: In der
   Firmware-Liste öffnet jetzt die ganze Zeile den Eintrag; Herz, Install und die Symbol-Knöpfe tun weiter ihr eigenes.
   Branch `warnung`, live erst nach OK.

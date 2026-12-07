@@ -243,8 +243,7 @@ export function Installer({
                 </p>
                 <p>
                   <strong>If it will not boot:</strong> try holding PLAY while powering on for the m-bootloader recovery menu,
-                  or REC for Download Mode. If unsure, stop: do not erase or write flash addresses, and post your firmware
-                  version, installer or tool, OS, cable and the full error message.
+                  or REC for Download Mode.
                 </p>
                 <p>
                   Full guide and recovery options:{" "}
