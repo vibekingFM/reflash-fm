@@ -566,7 +566,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   API-Schlüssel im Import). Cloud-Aufgabe „synthcoders: Texte für neue Firmwares“, jeden Montag 7 Uhr (6 Uhr UTC),
   Claude Sonnet 5.5, folgt `docs/BESCHREIBUNGEN.md`, pusht auf main (sonst Pull Request). Verwalten:
   https://claude.ai/code/routines/trig_01SrLaVWQy3pdX3MCbQXM2vN . Bis dahin zeigen neue Einträge ihre Kurzzeile aus dem Import.
-- [Vorschau] 2026-12-07 Inhaber: „es gibt noch ein paar doppelte einträge die zumindest auch dasselbe bild haben“,
+- [Live] 2026-12-07 Inhaber: „es gibt noch ein paar doppelte einträge die zumindest auch dasselbe bild haben“,
   dann „Ja, alle drei“ und „fehlende screenshots selber anfertigen durch start der firmware“. Branch `doppelte`:
   1. 10 Doppelte ausgeblendet (`src/data/curation.json`, mit Grund, im Admin zurückholbar): umbenannte oder
      umgezogene Repos (digiemu, digikit, Felucca 8 Patterns, Tessera, TERKINSTEIN), gleiche Projekte unter zwei
