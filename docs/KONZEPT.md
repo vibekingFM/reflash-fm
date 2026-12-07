@@ -482,4 +482,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Nachfrage flashen), 3. unser Skill optional als kurzer Sicherheits-Skill (CC0), daneben Skills anderer mit Namen
   und Dank (felucca-to-fm1-base von Charles Vestal, mvave-fm1 von maxfridbe). Unser Skill verweist für alles
   Technische auf die Doku der Basis, damit er nicht veraltet; `references/hardware-and-api.md` ist entfernt.
-  Branch `build-seite`, Merge erst nach OK.
+  Basis-Karten verlinken direkt auf GitHub (Inhaber: „links direkt auf github verlinken“). Branch
+  `build-seite`, Merge erst nach OK.
+- [Live] 2026-12-07 Inhaber: „ja, bau das besucherzählen ein“. Besucherzahlen über Vercel Web Analytics
+  (`@vercel/analytics`, `<Analytics />` im Layout). Ohne Cookies, Script von der eigenen Domain, kein Banner nötig;
+  Abschnitt „Visitor statistics“ in der Datenschutzerklärung. Zählt erst, wenn im Vercel-Projekt der Reiter
+  „Analytics“ eingeschaltet ist (macht der Inhaber selbst). Zahlen: Vercel → reflash-fm → Analytics.

@@ -27,9 +27,10 @@ export default function PrivacyPage() {
 
       <h2>In short</h2>
       <p>
-        No ads, no analytics, no tracking, no third-party cookies. You can use the whole site without an account. That is
-        also why there is no cookie banner: the site only stores what it needs to work, and only in your browser or when you
-        rate or like something.
+        No ads, no tracking, no third-party cookies. We count visits with Vercel Web Analytics, which uses no cookies and
+        cannot recognise you on another day. You can use the whole site without an account. That is also why there is no
+        cookie banner: the site only stores what it needs to work, and only in your browser or when you rate or like
+        something.
       </p>
 
       <h2>Who is responsible</h2>
@@ -45,6 +46,17 @@ export default function PrivacyPage() {
         referring page and the browser. We use this only to deliver the site and keep it secure (Art. 6 (1) (f) GDPR). Vercel
         processes the data for us under a data processing agreement. Data can reach the USA; Vercel is certified under the
         EU-US Data Privacy Framework, and the agreement includes the EU Standard Contractual Clauses.
+      </p>
+
+      <h2>Visitor statistics</h2>
+      <p>
+        To see how many people use the site and which pages help them, we use Vercel Web Analytics, run by our host Vercel
+        (see above). A small script, served from our own domain, reports each page view: the page, the referring website,
+        your country (worked out from the IP address, which is not stored), the browser, the operating system and the
+        device type. It sets no cookies and stores nothing in your browser. To tell visitors apart within one day, Vercel
+        uses a hash of the request that is discarded after 24 hours, so you cannot be recognised across days or across
+        websites. We only see totals, never single people. Legal basis: Art. 6 (1) (f) GDPR (our interest in knowing how
+        the site is used, so we can improve it). The data processing agreement with Vercel covers this too.
       </p>
 
       <h2>Star ratings and likes</h2>

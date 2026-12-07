@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
@@ -72,6 +73,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </p>
           </div>
         </footer>
+        {/* visitor counts without cookies, script served from our own domain; see /privacy */}
+        <Analytics />
       </body>
     </html>
   );

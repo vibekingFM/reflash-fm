@@ -131,11 +131,11 @@ export default function BuildPage() {
         </p>
         <ul className="mt-5 grid list-none gap-4 p-0 md:grid-cols-2">
           {bases.map(({ f, who, pick, licence }) => (
-            <li key={f.id} className="flex flex-col rounded-2xl border border-line bg-surface p-5">
+            <li key={f.id} className="relative flex flex-col rounded-2xl border border-line bg-surface p-5 hover:border-accent">
               <span className="flex items-baseline justify-between gap-3">
-                <Link href={firmwareHref(f)} className="text-xl font-semibold text-fg no-underline hover:text-accent-ink">
+                <a href={f.url} rel="noopener" className="text-xl font-semibold text-fg no-underline after:absolute after:inset-0 hover:text-accent-ink">
                   {f.name}
-                </Link>
+                </a>
                 {f.github?.stars != null && (
                   <span className="flex items-center gap-1 text-sm text-fg-3">
                     <Star size={14} aria-hidden="true" />
@@ -147,10 +147,10 @@ export default function BuildPage() {
                 by {who} · {licence}
               </span>
               <p className="m-0 mt-3 text-fg-2">{pick}</p>
-              <a href={f.url} rel="noopener" className="mt-4 inline-flex items-center gap-2 self-start text-sm font-medium">
+              <span className="mt-4 inline-flex items-center gap-2 self-start text-sm font-medium text-accent-ink">
                 <GithubLogo size={16} aria-hidden="true" />
-                {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"}
-              </a>
+                {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"} on GitHub
+              </span>
             </li>
           ))}
         </ul>
