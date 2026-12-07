@@ -33,7 +33,7 @@ export function RichText({ text }: { text: string }) {
 }
 
 /** A firmware's picture, or its drawn card when it has none. */
-export function CardPicture({ c, className = "" }: { c: FirmwareCard; className?: string }) {
+export function CardPicture({ c, className = "", whole = false }: { c: FirmwareCard; className?: string; whole?: boolean }) {
   if (!c.image) {
     return (
       <span className={`block overflow-hidden [&_.thumb]:mb-0 [&_.thumb]:rounded-none ${className}`}>
@@ -47,7 +47,7 @@ export function CardPicture({ c, className = "" }: { c: FirmwareCard; className?
       alt={`${c.logo ? "Logo" : "Screenshot"} of ${c.name}`}
       loading="lazy"
       referrerPolicy="no-referrer"
-      className={`block bg-black ${imageClass(c)} ${className}`}
+      className={`block bg-black ${imageClass(c, !whole)} ${className}`}
     />
   );
 }
@@ -59,7 +59,7 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
   return (
     <section className="not-prose my-8 grid gap-5 border-t border-line-strong pt-6 sm:grid-cols-[220px_minmax(0,1fr)]">
       <Link href={`/${c.id}`} className="block overflow-hidden rounded-[10px] border border-line" aria-hidden="true" tabIndex={-1}>
-        <CardPicture c={c} className="aspect-square w-full" />
+        <CardPicture c={c} className="aspect-[4/3] w-full" whole />
       </Link>
       <div className="min-w-0">
         <h3 className="m-0 text-[22px] leading-tight font-bold tracking-[-0.02em]">
