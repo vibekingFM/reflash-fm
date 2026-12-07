@@ -8,7 +8,7 @@ export function GET() {
     "",
     "Each device page lists its firmwares with category, status, license, GitHub stars and last update. Each firmware page links to its source. synthcoders.com links to firmware and does not host it.",
     "",
-    `${playable().length} M-VAVE FM-1 and SMK-37 firmwares can be played in the browser before flashing: ${SITE_URL}/play (the real package running in an emulator), and installed from the browser over USB-MIDI.`,
+    `${playable().length} M-VAVE FM-1 and SMK-37 firmwares can be played in the browser before flashing: ${SITE_URL}/play (the real package running in an emulator), and installed from the browser over USB-MIDI, with the maker's own installer where there is one.`,
     "",
     "## Data",
     "",

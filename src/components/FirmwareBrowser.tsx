@@ -1,6 +1,6 @@
 "use client";
 
-import { CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, Star } from "@phosphor-icons/react";
+import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, Star } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
 import { keep, recall } from "@/lib/remembered";
@@ -298,7 +298,21 @@ export function FirmwareBrowser({
         </p>
       </div>
       <div className="relative z-10 col-start-2 flex flex-wrap items-center gap-2 max-sm:[&_.fw-links]:hidden sm:col-start-auto sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
-        {installDevice && c.install && (
+        {installDevice && c.installPage && (
+          <a
+            href={c.installPage}
+            target="_blank"
+            rel="noopener"
+            className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-3.5 text-sm font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full no-underline"
+            aria-label={`Install ${c.name} with its maker's own installer (opens a new tab)`}
+            title="Opens the maker's own installer"
+          >
+            <DownloadSimple size={18} weight="bold" aria-hidden="true" />
+            Install
+            <ArrowSquareOut size={16} aria-hidden="true" />
+          </a>
+        )}
+        {installDevice && c.install && c.installHere && !c.installPage && (
           <button
             type="button"
             className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-3.5 text-sm font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"

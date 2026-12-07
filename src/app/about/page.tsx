@@ -36,8 +36,14 @@ export default function AboutPage() {
 
       <h2 id="installer">The browser installer (M-VAVE FM-1 and SMK-37)</h2>
       <p>
-        For the FM-1 and the SMK-37 Pro / Elite, synthcoders.com installs firmware straight from Chrome or Edge, using the
-        devices&apos; own update over USB MIDI (Web MIDI with SysEx). What it checks:
+        Many FM-1 and SMK-37 firmwares come with their maker&apos;s own browser installer. Then the Install button takes
+        you there: it can set up more than the firmware file, and its maker supports it. Makers can ask us to change
+        that for their firmware, either way.
+      </p>
+      <p>
+        For firmwares without an installer of their own, synthcoders.com installs them straight from Chrome or Edge,
+        using the devices&apos; own update over USB MIDI (Web MIDI with SysEx). If such an install goes wrong, tell us,
+        not the maker. What it checks:
       </p>
       <ul>
         <li>

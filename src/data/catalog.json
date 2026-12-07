@@ -8255,7 +8255,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://hugelton.github.io/Felucca/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/sloop",
@@ -8316,7 +8317,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://isod89.github.io/sloop-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/big-beat-studio-bb1",
@@ -8375,7 +8377,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://thebigbeat.app/fm1/install/"
   },
   {
    "id": "m-vave/fm-1/x0x",
@@ -8436,7 +8439,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-x0x/install/"
   },
   {
    "id": "m-vave/fm-1/fomni",
@@ -8497,7 +8501,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-fomni/install/"
   },
   {
    "id": "m-vave/fm-1/amb-1",
@@ -8560,7 +8565,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-amb/install/"
   },
   {
    "id": "m-vave/fm-1/orbit",
@@ -8680,7 +8686,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://zednaked.github.io/jangada/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/fart-machine-one",
@@ -8855,7 +8862,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/ghoulbox",
@@ -8913,7 +8921,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ghoulbox.messy.quest/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/choralroot",
@@ -8974,7 +8983,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://quixotic7.github.io/ChoralRootFM1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/choppah",
@@ -9033,7 +9043,8 @@
      "no picture"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://profikid.github.io/fm1-break-choppah/install/"
   },
   {
    "id": "m-vave/fm-1/polly",
@@ -9095,7 +9106,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-polly/install/"
   },
   {
    "id": "m-vave/fm-1/winampfm",
@@ -9153,7 +9165,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://hericdk.github.io/winampFM/"
   },
   {
    "id": "m-vave/fm-1/mutable-dreams",
@@ -9277,7 +9290,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://dmajka.github.io/elixir/install/"
   },
   {
    "id": "m-vave/fm-1/melodee",
@@ -9339,7 +9353,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://keremimo.github.io/melodee/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/saadet",
@@ -9391,7 +9406,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://keremimo.github.io/saadet/install/"
   },
   {
    "id": "m-vave/fm-1/h1",
@@ -9944,7 +9960,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/snoop37",
@@ -10004,7 +10021,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/x0x-for-the-smk-37",
@@ -10243,7 +10261,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/ghoulbox-for-the-smk-37",
@@ -10308,7 +10327,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ghoulbox.messy.quest/webapp/installer/"
   },
   {
    "id": "m-vave/smk-37/choralroot-for-the-smk-37",
@@ -10371,7 +10391,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/orbit-for-the-smk-37",
@@ -10432,7 +10453,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/amb-1-for-the-smk-37",
@@ -10495,7 +10517,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://genkigenki.github.io/smk37/"
   },
   {
    "id": "m-vave/smk-37/polly-for-the-smk-37",
@@ -15502,7 +15525,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://deadactive.github.io/hortator/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/fimba-1",
@@ -15607,7 +15631,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://zp12.designburgapps.com/install/"
   },
   {
    "id": "m-vave/fm-1/ctl-1",
@@ -15719,7 +15744,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://cartesive.github.io/fumi-1/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-chord",
@@ -15829,7 +15855,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://eli7vh.github.io/Felucca/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/purplemonkey-fm-1",
@@ -15938,7 +15965,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://hericdk.github.io/fm1-quest/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/sloop-alg",
@@ -15987,7 +16015,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://shaw-core.github.io/Sloop_ALG02/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/lunar-modulator",
@@ -16096,7 +16125,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://w0ts.github.io/optimist/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/notesorcery",
@@ -16155,7 +16185,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://catacombius.github.io/NoteSorcery/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/fm1-move",
@@ -16269,7 +16300,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://apiel.github.io/fm1-tribe/install/"
   },
   {
    "id": "m-vave/fm-1/felucca-salt",
@@ -16318,7 +16350,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://chancethemaker.github.io/Felucca/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/monk-1",
@@ -16379,7 +16412,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-monk/install/"
   },
   {
    "id": "m-vave/fm-1/mc-1",
@@ -16440,7 +16474,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://dspaudio.github.io/mc-1/install.html"
   },
   {
    "id": "m-vave/fm-1/felucca-8-patterns",
@@ -16497,7 +16532,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://echoe.github.io/argo_fm1/webapp/installer"
   },
   {
    "id": "m-vave/fm-1/bubba-machine",
@@ -16620,7 +16656,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://illuminus5.github.io/skiff/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/tonitor",
@@ -16723,7 +16760,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://oscillr.github.io/DUELL/install/"
   },
   {
    "id": "m-vave/fm-1/fm-106",
@@ -16780,7 +16818,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://patttf.github.io/fm-106/"
   },
   {
    "id": "m-vave/fm-1/beetle",
@@ -17010,7 +17049,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://wulgaren.github.io/Araminta/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/unholyunion",
@@ -17169,7 +17209,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/IND-1/install/"
   },
   {
    "id": "m-vave/fm-1/lcd-4",
@@ -17230,7 +17271,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/LCD-4/install/"
   },
   {
    "id": "m-vave/fm-1/sidou",
@@ -17290,7 +17332,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://dsablic.github.io/sidou/"
   },
   {
    "id": "m-vave/fm-1/niagara-drift",
@@ -17351,7 +17394,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://evanyerburgh.github.io/niagara-drift/install/"
   },
   {
    "id": "m-vave/fm-1/duodrone",
@@ -17406,7 +17450,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://pjac1810.github.io/duodrone/"
   },
   {
    "id": "m-vave/fm-1/coralflower",
@@ -17466,7 +17511,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ficusficusov.github.io/CoralFlower/"
   },
   {
    "id": "m-vave/fm-1/gammawave-gw-1",
@@ -17528,7 +17574,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fvalente.github.io/GammaWave-FM1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/obervave",
@@ -17642,7 +17689,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://rastapopolix.github.io/tessera/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/mycelium",
@@ -17737,7 +17785,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "http://konsumer.js.org/fomajam/"
   },
   {
    "id": "m-vave/fm-1/min-1",
@@ -17789,7 +17838,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://reytian.github.io/fm1-min1/install/"
   },
   {
    "id": "m-vave/fm-1/evander-s-music-box",
@@ -17850,7 +17900,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fm1.miketsak.gr/installer.html"
   },
   {
    "id": "m-vave/fm-1/crepuscular-homunculus",
@@ -17907,7 +17958,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://terkinstein.com/"
   },
   {
    "id": "m-vave/fm-1/pigeon",
@@ -18018,7 +18070,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://aceyprime.github.io/zen-1/install/"
   },
   {
    "id": "m-vave/fm-1/s1vave",
@@ -18127,7 +18180,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://antonioaltea.github.io/fmel-1/install/"
   },
   {
    "id": "m-vave/fm-1/field",
@@ -18184,7 +18238,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://aveycole.github.io/FM1-Field/install/"
   },
   {
    "id": "m-vave/fm-1/hera",
@@ -18249,7 +18304,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://benbadio.github.io/hera-fm1/install.html"
   },
   {
    "id": "m-vave/fm-1/caravel",
@@ -18311,7 +18367,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://bonszaimusic.github.io/caravel/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/modular-one",
@@ -18368,7 +18425,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://bunglesociety.github.io/modular-one/install/"
   },
   {
    "id": "m-vave/fm-1/loom-8",
@@ -18429,7 +18487,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-loom/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-keyboard-academy",
@@ -18536,7 +18595,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://co-oscillator.github.io/Loom-FM-1/"
   },
   {
    "id": "m-vave/fm-1/fm1-betis-mode",
@@ -18625,7 +18685,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://cotrino.github.io/fm1-cofrade/"
   },
   {
    "id": "m-vave/fm-1/haunted-fm-1",
@@ -18674,7 +18735,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://davidpryan.github.io/haunted-fm1/"
   },
   {
    "id": "m-vave/fm-1/ravel",
@@ -18735,7 +18797,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://de-pattern.github.io/Ravel_FM1/install/#stock"
   },
   {
    "id": "m-vave/fm-1/selva1",
@@ -18856,7 +18919,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://deamonslinky.github.io/PERF-1/install/"
   },
   {
    "id": "m-vave/fm-1/flyfish",
@@ -18920,7 +18984,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://delirioux.github.io/flyfish/install/"
   },
   {
    "id": "m-vave/fm-1/makohai",
@@ -18982,7 +19047,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://delirioux.github.io/makohai/install/"
   },
   {
    "id": "m-vave/fm-1/tuna",
@@ -19038,7 +19104,8 @@
      "weak picture"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://delirioux.github.io/tuna/install/"
   },
   {
    "id": "m-vave/fm-1/bop-1",
@@ -19099,7 +19166,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/BOP-1/install/"
   },
   {
    "id": "m-vave/fm-1/rom-1",
@@ -19163,7 +19231,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/ROM-1/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-amy",
@@ -19442,7 +19511,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fn-acid.netlify.app"
   },
   {
    "id": "m-vave/fm-1/break-174",
@@ -19549,7 +19619,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://www.fbnfrtg.de/tools/fm1/drift/webplayer/install/"
   },
   {
    "id": "m-vave/fm-1/fantasma",
@@ -19610,7 +19681,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://gadlele.github.io/Fantasma/install/"
   },
   {
    "id": "m-vave/fm-1/golana",
@@ -19671,7 +19743,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://gadlele.github.io/Golana/install/"
   },
   {
    "id": "m-vave/fm-1/mnm-1-galfaroth",
@@ -19726,7 +19799,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://galfaroth.github.io/mnm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/speak37",
@@ -20025,7 +20099,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://guizmoh.github.io/Kawa-Tracker-Fm1/#install"
   },
   {
    "id": "m-vave/fm-1/no-man-sky-fm",
@@ -20086,7 +20161,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://hericdk.github.io/nomanskyFM/"
   },
   {
    "id": "m-vave/fm-1/modelar",
@@ -20307,7 +20383,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://inigohernandez.github.io/demake-synth/install.html"
   },
   {
    "id": "m-vave/fm-1/mono2k",
@@ -20367,7 +20444,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://inigohernandez.github.io/mono2k/installer.html"
   },
   {
    "id": "m-vave/fm-1/clipper",
@@ -20425,7 +20503,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://isod89.github.io/clipper-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/j6",
@@ -20593,7 +20672,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://jartificer.github.io/fm1-gm/"
   },
   {
    "id": "m-vave/fm-1/berlinan",
@@ -20656,7 +20736,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://jiripisa.github.io/fm1-berlinan/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-dock",
@@ -20718,7 +20799,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://joakimeriksson.github.io/fm1-dock/#install"
   },
   {
    "id": "m-vave/fm-1/fm-1-sid",
@@ -20773,7 +20855,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://joakimeriksson.github.io/fm1-dock/#install"
   },
   {
    "id": "m-vave/fm-1/scintilla",
@@ -20943,7 +21026,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://jsopdebeeck.github.io/fm1-delrio/install/"
   },
   {
    "id": "m-vave/fm-1/finton",
@@ -20993,7 +21077,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://justynroberts.github.io/fm1-finton/"
   },
   {
    "id": "m-vave/fm-1/genamb",
@@ -21118,7 +21203,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://keyboy250.github.io/fm1-x0x-acultur8/install/"
   },
   {
    "id": "m-vave/fm-1/amb-1-evolved",
@@ -21174,7 +21260,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://amb1-evolved.sugarypixie10.chatgpt.site/install/"
   },
   {
    "id": "m-vave/fm-1/bunker-evolved",
@@ -21300,7 +21387,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://cut-a-dor.sugarypixie10.chatgpt.site/install/"
   },
   {
    "id": "m-vave/fm-1/gnomad",
@@ -21412,7 +21500,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://leonardomirabal.github.io/frodhes/#install"
   },
   {
    "id": "m-vave/fm-1/bytemania",
@@ -21755,7 +21844,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://mentalcells.github.io/ambwave/install/"
   },
   {
    "id": "m-vave/fm-1/nu-metal-skratchmaster-pro",
@@ -21812,7 +21902,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://mhellar.github.io/numetal-skratchmaster-pro-fm1/"
   },
   {
    "id": "m-vave/fm-1/synthesthetic",
@@ -21871,7 +21962,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://michaeljsmalley.github.io/synthesthetic/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/felucca-mpe",
@@ -21971,7 +22063,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://mr-roboto.github.io/fm1-x0x-rmx/install/"
   },
   {
    "id": "m-vave/fm-1/fmer",
@@ -22088,7 +22181,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://nicholaspratt.github.io/Prysm/"
   },
   {
    "id": "m-vave/fm-1/gator",
@@ -22140,7 +22234,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://npi3pak.github.io/fm1-gator/"
   },
   {
    "id": "m-vave/fm-1/bigorna",
@@ -22365,7 +22460,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ograndebe.github.io/fm1wheel/install/"
   },
   {
    "id": "m-vave/fm-1/carnac-os",
@@ -22416,7 +22512,8 @@
      "no picture"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://owenkirby.github.io/carnac-os/install/"
   },
   {
    "id": "m-vave/fm-1/chipbox",
@@ -22585,7 +22682,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://pianomansam.github.io/fm1-vnl/install/"
   },
   {
    "id": "m-vave/fm-1/arctic-scream",
@@ -22647,7 +22745,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://polarpatch.github.io/Arctic-scream-FM-1/"
   },
   {
    "id": "m-vave/fm-1/opn-1",
@@ -22827,7 +22926,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://quixotic7.github.io/FIZZ/install/"
   },
   {
    "id": "m-vave/fm-1/tonic",
@@ -22888,7 +22988,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://rahelpuest.github.io/tonic-fm1/install/"
   },
   {
    "id": "m-vave/fm-1/openifw-fm1",
@@ -22937,7 +23038,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://rcell233.github.io/OpenIFW-fm1/install/?candidate=0.4.7-rc18"
   },
   {
    "id": "m-vave/fm-1/luogu",
@@ -23174,7 +23276,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://sbegueria.github.io/fm1-dub/install/"
   },
   {
    "id": "m-vave/fm-1/386dx",
@@ -23228,7 +23331,8 @@
     "picture": "ok",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://386dx.linecross.ing"
   },
   {
    "id": "m-vave/fm-1/b1-drawbar-organ",
@@ -23508,7 +23612,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://sylarpu-x.github.io/nightfall-fm1/update.html"
   },
   {
    "id": "m-vave/fm-1/masif",
@@ -23618,7 +23723,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://unkleblairy.github.io/BBL-JAM-BOX/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/modular-1",
@@ -23678,7 +23784,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://wiggismodular.github.io/Modular-1/"
   },
   {
    "id": "m-vave/fm-1/kidboy",
@@ -23855,7 +23962,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/"
   },
   {
    "id": "m-vave/fm-1/zen-lite",
@@ -23954,7 +24062,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://twistedgenetics.github.io/DREADNOUGHT/flasher/"
   },
   {
    "id": "m-vave/fm-1/crt-4",
@@ -24018,7 +24127,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/CRT-4/install/"
   },
   {
    "id": "m-vave/fm-1/seq-4",
@@ -24082,7 +24192,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://devrvega.github.io/SEQ-4/install/"
   },
   {
    "id": "m-vave/fm-1/midimon",
@@ -24141,7 +24252,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ignis32.github.io/midimonitor_fm1/install/"
   },
   {
    "id": "m-vave/fm-1/trio",
@@ -24202,7 +24314,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://reytian.github.io/fm1-trio/install/"
   },
   {
    "id": "m-vave/fm-1/beetle-blue",
@@ -24425,7 +24538,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://pjac1810.github.io/spellbox/"
   },
   {
    "id": "m-vave/fm-1/moondaw",
@@ -24541,7 +24655,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://pjac1810.github.io/lax32/"
   },
   {
    "id": "m-vave/fm-1/miaou",
@@ -24596,7 +24711,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://pjac1810.github.io/miaou/"
   },
   {
    "id": "m-vave/fm-1/compas-2",
@@ -24656,7 +24772,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://thebigbeat.app/compas/install/"
   },
   {
    "id": "m-vave/fm-1/dx747",
@@ -24719,7 +24836,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://esbenvb.github.io/fm1-dx747/"
   },
   {
    "id": "m-vave/fm-1/guru-600",
@@ -24779,7 +24897,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://marcgoudy.github.io/guru-600/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/uta-box",
@@ -24829,7 +24948,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://kashiwayo-593.github.io/uta-box/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/mocky",
@@ -24883,7 +25003,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-mocky/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-radio",
@@ -24941,7 +25062,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://charlesvestal.github.io/fm1-radio/install/"
   },
   {
    "id": "m-vave/fm-1/fm1-doom-deadlock",
@@ -25046,7 +25168,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://chancethemaker.github.io/doom-fm1-smk/"
   },
   {
    "id": "m-vave/fm-1/gamedude",
@@ -25360,7 +25483,8 @@
      "no picture"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://quixotic7.github.io/TransitFM1/"
   },
   {
    "id": "m-vave/fm-1/fm-1-re",
@@ -28212,7 +28336,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://isod89.github.io/sloop-pro/webapp/installer/"
   },
   {
    "id": "m-vave/smk-37/felucca-smk",
@@ -28359,7 +28484,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://echoe.github.io/argo_fm1/webapp/installer"
   },
   {
    "id": "m-vave/fm-1/felucca-wavetable-odeath-mod",
@@ -28410,7 +28536,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://gybe808-dotcom.github.io/FeluccaWavetableOdeathMod/"
   },
   {
    "id": "m-vave/fm-1/felucca-mpe-2",
@@ -28518,7 +28645,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://jrdntnnr.github.io/sardab/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/felucca-opx",
@@ -28573,7 +28701,8 @@
      "weak picture"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://thomasgregorymarsden-code.github.io/Felucca-opx/opx-solo/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/choralroot-j-6",
@@ -28634,7 +28763,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://eremansim.github.io/ChoralRootj-6/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/tessera-melodee-tess",
@@ -28696,7 +28826,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://rastapopolix.github.io/tessera/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/ncc-novation-circuit-companion",
@@ -28750,7 +28881,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fenderberg.github.io/fm1-nc-companion/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/veffbox",
@@ -28805,7 +28937,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://galfaroth.github.io/veffbox/install/"
   },
   {
    "id": "m-vave/fm-1/spampy",
@@ -28920,7 +29053,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://emilystgeist.github.io/fiendbox/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/fm80s",
@@ -29031,7 +29165,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://majnikool.github.io/sloop-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/sloop-floyd-fm",
@@ -29090,7 +29225,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://renebohne.github.io/sloop-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/fm-dub",
@@ -29210,7 +29346,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://shifl.netlify.app/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/merthsloop",
@@ -29269,7 +29406,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://merthsoft.github.io/sloop-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/videodrome",
@@ -29391,7 +29529,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/mashine-4-mpe",
@@ -29607,7 +29746,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://terkinstein.com/"
   },
   {
    "id": "m-vave/fm-1/glider",
@@ -29660,7 +29800,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://subcity.at/flash/fm1-glider/"
   },
   {
    "id": "m-vave/fm-1/glitch",
@@ -29713,7 +29854,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://subcity.at/flash/fm1-glitch-drums/"
   },
   {
    "id": "m-vave/fm-1/arphony",
@@ -29766,7 +29908,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://subcity.at/flash/fm1-arphony/"
   },
   {
    "id": "m-vave/fm-1/cyma-1",
@@ -29877,7 +30020,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://jartificer.github.io/fm1-trax/"
   },
   {
    "id": "m-vave/fm-1/echofield",
@@ -29937,7 +30081,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://philip-bos.github.io/echofield-fm1/flasher/"
   },
   {
    "id": "m-vave/fm-1/amenity",
@@ -29995,7 +30140,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://ejtb76.github.io/amenity/install/"
   },
   {
    "id": "m-vave/fm-1/miku-fm",
@@ -30120,7 +30266,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://matttallison.github.io/quadro-fm1/install/"
   },
   {
    "id": "m-vave/fm-1/baile",
@@ -30233,7 +30380,8 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://apiel.github.io/fm1-lila/install/"
   },
   {
    "id": "m-vave/fm-1/revo",
@@ -30293,7 +30441,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://gggguto.github.io/ReVo/install/"
   },
   {
    "id": "m-vave/fm-1/aisling",
@@ -30357,7 +30506,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://aisling.stephen8n.com/install/"
   },
   {
    "id": "m-vave/fm-1/m-pyre",
@@ -30421,7 +30571,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://historyofsky.github.io/m-pyre/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/jamesos",
@@ -30712,7 +30863,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://chasedeanda.github.io/cord-fm1/install/"
   },
   {
    "id": "m-vave/fm-1/obssynth",
@@ -30952,7 +31104,8 @@
      "no license"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://shan-sherif.github.io/fm-1-chimera-vocal/install/"
   },
   {
    "id": "m-vave/fm-1/evil-genius",
@@ -31015,7 +31168,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://quixotic7.github.io/evilgenius/install/"
   },
   {
    "id": "m-vave/fm-1/b3-organ",
@@ -31075,7 +31229,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://r-jeb.github.io/setBfree-fm1/"
   },
   {
    "id": "m-vave/fm-1/morse",
@@ -31201,7 +31356,8 @@
     "picture": "good",
     "reasons": []
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fenderberg.github.io/fm1-sy1/install/"
   },
   {
    "id": "m-vave/fm-1/penumbra",
@@ -31258,7 +31414,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://madmooneyham.github.io/Penumbra/install/"
   },
   {
    "id": "m-vave/fm-1/volna",
@@ -31310,7 +31467,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://soundplayground.twc1.net/fm1-firmwares/volna/"
   },
   {
    "id": "m-vave/fm-1/rave-fm-2",
@@ -31432,7 +31590,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://leonardolopezchavira.github.io/sq80-fm1/install/"
   },
   {
    "id": "m-vave/fm-1/melisma",
@@ -31555,7 +31714,8 @@
      "1 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://r-jeb.github.io/rdpno-fm1/install/"
   },
   {
    "id": "m-vave/fm-1/offworld",
@@ -31739,7 +31899,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://fm1.designburgapps.com"
   },
   {
    "id": "m-vave/fm-1/extratone-core",
@@ -31845,7 +32006,8 @@
      "short description"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://mattkuebrich.com/patchwerk/"
   },
   {
    "id": "m-vave/fm-1/trumpagotchi",
@@ -32062,7 +32224,8 @@
      "2 stars"
     ]
    },
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "installPage": "https://shan-sherif.github.io/fm-1-midi-mania/webapp/installer/"
   },
   {
    "id": "m-vave/fm-1/agent-deck",

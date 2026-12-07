@@ -82,7 +82,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
           </p>
           <p style={{ margin: 0 }}>{f.description}</p>
           <div className="player-actions">
-            <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} />
+            <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
             <Link className="button" href={firmwareHref(f)}>
               Details and screens
             </Link>

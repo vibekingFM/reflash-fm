@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { findImages } from "./images.mjs";
 import { INSTALL_MODELS, findPackages } from "./packages.mjs";
 import { findLinks } from "./links.mjs";
+import { findInstallPages } from "./install-pages.mjs";
 import { applyCaptures } from "./captures.mjs";
 import { rateQuality } from "./quality.mjs";
 import { discover } from "./discover.mjs";
@@ -27,6 +28,7 @@ const CACHE = path.join(ROOT, "data", "github-cache.json");
 const IMG_CACHE = path.join(ROOT, "data", "images-cache.json");
 const PKG_CACHE = path.join(ROOT, "data", "packages-cache.json");
 const LINK_CACHE = path.join(ROOT, "data", "links-cache.json");
+const INSTALL_CACHE = path.join(ROOT, "data", "install-cache.json");
 const DISCOVER_CACHE = path.join(ROOT, "data", "discover-cache.json");
 const QUALITY_CACHE = path.join(ROOT, "data", "quality-cache.json");
 const TOKEN = process.env.GITHUB_TOKEN || "";
@@ -288,6 +290,7 @@ async function main() {
   await findLinks(catalog.firmwares, LINK_CACHE);
   await findImages(catalog.firmwares, IMG_CACHE);
   await findPackages(catalog.firmwares, PKG_CACHE);
+  await findInstallPages(catalog.firmwares, INSTALL_CACHE);
   await applyCaptures(catalog.firmwares);
   await rateQuality(catalog.firmwares, QUALITY_CACHE);
 
