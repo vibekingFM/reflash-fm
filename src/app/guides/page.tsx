@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArticleTile } from "@/components/Articles";
+import { ArticleTile, PickCard } from "@/components/Articles";
 import { articles, currentPick } from "@/lib/articles";
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 export default function GuidesPage() {
   const pick = currentPick();
   const guides = articles.filter((a) => a.kind === "guide");
+  const reports = articles.filter((a) => a.kind === "report");
   const makers = articles.filter((a) => a.kind === "maker");
   const earlierPicks = articles.filter((a) => a.kind === "pick" && a !== pick);
 
@@ -45,10 +46,11 @@ export default function GuidesPage() {
 
       {pick && (
         <section aria-label="Pick of the week" className="mt-10 max-w-[720px]">
-          <ArticleTile a={pick} large />
+          <PickCard a={pick} />
         </section>
       )}
 
+      {grid("reports-h", "Reports", reports)}
       {grid("guides-h", "Guides", guides)}
       {grid("makers-h", "Maker portraits", makers)}
       {grid("picks-h", "Earlier picks of the week", earlierPicks)}

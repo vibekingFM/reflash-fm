@@ -13,7 +13,7 @@ export type Block =
   /** A firmware card with the editors' note on it. */
   | { type: "firmware"; id: string; text: string };
 
-export type ArticleKind = "guide" | "maker" | "pick";
+export type ArticleKind = "guide" | "report" | "maker" | "pick";
 
 export type Article = {
   slug: string;
@@ -28,10 +28,13 @@ export type Article = {
   /** For a maker portrait: the GitHub account. */
   maker?: { github: string; name: string };
   body: Block[];
+  /** Where the facts come from, listed under the article (reports). */
+  sources?: { label: string; url: string }[];
 };
 
 export const KIND_LABEL: Record<ArticleKind, string> = {
   guide: "Guide",
+  report: "Report",
   maker: "Maker portrait",
   pick: "Pick of the week",
 };
@@ -44,8 +47,8 @@ export function cardOf(id: string): FirmwareCard | null {
   return f ? toCard(f) : null;
 }
 
-/** Newest first. */
-export const articles: Article[] = [...all].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+/** Newest first; on the same day, in the order of src/content/articles/index.ts. */
+export const articles: Article[] = [...all].sort((a, b) => b.date.localeCompare(a.date));
 
 export function getArticle(slug: string) {
   return articles.find((a) => a.slug === slug) ?? null;

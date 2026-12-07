@@ -86,11 +86,14 @@ export function StartPage({
   devices,
   picks,
   generatedAt,
+  editorial,
 }: {
   cards: FirmwareCard[];
   devices: DeviceOption[];
   picks: Pick[];
   generatedAt: string;
+  /** The guides block (rendered on the server), shown between the synth picker and the firmware lists. */
+  editorial?: ReactNode;
 }) {
   const { devices: mine, ready } = useMyDevices();
 
@@ -189,6 +192,8 @@ export function StartPage({
         <SynthPicker devices={devices} />
 
       </section>
+
+      {editorial}
 
       {/* ------------------------------------------------------------ best and newest, all devices */}
       {list(

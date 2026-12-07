@@ -123,7 +123,7 @@ export function EditorialSection({ pick, latest }: { pick: Article | null; lates
         </Link>
       </div>
       <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
-        {pick && <ArticleTile a={pick} large />}
+        {pick && <PickCard a={pick} />}
         <ul className="m-0 list-none divide-y divide-line p-0">
           {latest.map((a) => (
             <li key={a.slug}>
@@ -133,6 +133,29 @@ export function EditorialSection({ pick, latest }: { pick: Article | null; lates
         </ul>
       </div>
     </section>
+  );
+}
+
+/** The pick of the week: a small picture beside the text, so a 240-pixel screen capture stays sharp. */
+export function PickCard({ a }: { a: Article }) {
+  const c = cardOf(a.cover);
+  return (
+    <Link
+      href={articleHref(a)}
+      className="group grid h-full gap-4 rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center"
+    >
+      {c && (
+        <span className="block w-full max-w-[180px] overflow-hidden rounded-[8px] border border-line">
+          <CardPicture c={c} className="aspect-square w-full" whole />
+        </span>
+      )}
+      <span className="flex min-w-0 flex-col">
+        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className="mt-1 block text-[22px] leading-tight font-bold tracking-[-0.02em] group-hover:text-accent-ink">{a.title}</span>
+        <span className="mt-2 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
+        <span className="mt-3 font-mono text-xs text-fg-3">{formatDate(a.date)}</span>
+      </span>
+    </Link>
   );
 }
 

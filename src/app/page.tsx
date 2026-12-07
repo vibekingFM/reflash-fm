@@ -30,9 +30,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} />
-
-      <EditorialSection pick={pick} latest={latest} />
+      <StartPage cards={cards} devices={devices} picks={picks} generatedAt={generatedAt} editorial={<EditorialSection pick={pick} latest={latest} />} />
 
       <section aria-labelledby="search-h" className="mt-16 grid gap-8 lg:grid-cols-2">
         <div>

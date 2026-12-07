@@ -94,6 +94,23 @@ export default async function ArticlePage({ params }: { params: Params }) {
           )}
         </div>
 
+        {a.sources && a.sources.length > 0 && (
+          <section aria-labelledby="sources-h" className="mt-12 border-t border-line-strong pt-5">
+            <h2 id="sources-h" className="m-0 text-lg font-bold tracking-[-0.015em]">
+              Sources
+            </h2>
+            <ul className="mt-3 text-sm text-fg-2">
+              {a.sources.map((s) => (
+                <li key={s.url}>
+                  <a href={s.url} rel="noopener">
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <p className="note mt-10">
           Every firmware here is the work of its maker, not of {SITE_NAME}. Before you install anything, read the
           project&apos;s own notes, back up your device and know the way back to the stock firmware.{" "}
