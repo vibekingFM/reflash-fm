@@ -625,24 +625,24 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Next.js-Standard-Icon. Neu: Phosphor „WaveSine“ (fett) dunkel auf Petrol, als `icon.svg`,
   `favicon.ico` und `apple-icon.png` in `src/app`.
 
-### Startseite: Best und Newest nur FM-1 (Branch `best-fm1`)
-- **[Vorschau]** Inhaber 2026-12-07: „zeige auf der startseite bei best und newest nur fm-1 firmwares an und
+### Startseite: Best und Newest nur FM-1 (live seit 2026-12-07)
+- **[Live]** Inhaber 2026-12-07: „zeige auf der startseite bei best und newest nur fm-1 firmwares an und
   nenne es auch best fm-1“. Überschriften jetzt „Best FM-1 firmwares“ und „Newest FM-1 firmwares“.
   Hat ein Besucher eigene Synths unter „My synths“ gemerkt, zeigen beide Listen weiter deren Firmware
   (sonst stimmt das Versprechen der Synth-Auswahl nicht mehr); Überschrift dann z. B. „Best Digitakt firmwares“.
-- **[Vorschau]** Inhaber 2026-12-07: „die fm-1 synths mit den meisten github stars sind nicht unbedingt die
+- **[Live]** Inhaber 2026-12-07: „die fm-1 synths mit den meisten github stars sind nicht unbedingt die
   besten, sie waren nur einfach die ersten … die neuen echt guten firmwares gehen unter“. Entscheidung:
   **„Best“ sortiert nach den GitHub-Sternen der letzten 14 Tage** (nach Qualitätsstufe und den eigenen Sternen
   aus /admin). Die Karten zeigen „+N“ neue Sterne. GitHub gibt die Zeitpunkte einzelner Sterne nicht mehr
   heraus; deshalb merkt sich der tägliche Lauf die Sternzahlen (`data/stars-history.json`) und rechnet die
   Differenz (`src/data/recent-stars.json`). Nachgetragen aus der Git-Historie ab 2026-12-03; volle 14 Tage
   ab etwa 2026-12-17. Offen als nächster Schritt: höchstens 2 der 6 Plätze für die alten Bekannten.
-- **[Vorschau]** Inhaber 2026-12-07: „bitte so auch die sortierung most stars machen“. Die Sortierung in den
+- **[Live]** Inhaber 2026-12-07: „bitte so auch die sortierung most stars machen“. Die Sortierung in den
   Gerätelisten heißt jetzt **„Most new stars“**: GitHub-Sterne der letzten 14 Tage, bei Gleichstand alle Sterne.
   In dieser Sortierung steht bei jedem Eintrag „+N in 14 days“.
 
-### Herzen: nur noch eigener Merkzettel (Branch `best-fm1`)
-- **[Vorschau]** Inhaber 2026-12-07: „die "most liked" liste kann weg. ich wollte eigentlich nur dass man sich
+### Herzen: nur noch eigener Merkzettel (live seit 2026-12-07)
+- **[Live]** Inhaber 2026-12-07: „die "most liked" liste kann weg. ich wollte eigentlich nur dass man sich
   selber firmwares mit dem herz klicken kann, damit man sie wieder findet, also die herzen werden gar nicht
   gezählt. es werden nur die eigenen herzen angezeigt“. Umgesetzt: Herz ohne Zahl, gespeichert nur im Browser
   (`synthcoders:hearts` im localStorage, wie „My synths“; nichts geht an den Server). Sortierung „Most liked“
