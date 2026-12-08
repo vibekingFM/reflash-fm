@@ -550,5 +550,11 @@
   "version": "2.8.3",
   "file": "screens/m-vave/fm-1/merthsloop.png",
   "capturedAt": "2026-12-07T15:41:35.809Z"
+ },
+ "m-vave/fm-1/videodrome": {
+  "sha256": "fb69b4311790eb7ec09498be16ae2b71bd681840e221c0d8cfdb26fb5f9a2928",
+  "version": "2.8",
+  "file": "screens/m-vave/fm-1/videodrome.png",
+  "capturedAt": "2026-12-08T15:42:41.141Z"
  }
 }

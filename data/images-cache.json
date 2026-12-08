@@ -4571,6 +4571,20 @@
   "rgrvmusic/fluyt/head/": {
    "fetchedAt": "2026-12-07T15:35:43.535Z",
    "image": null
+  },
+  "perilcrosser/perilcrosser-fm1/head/": {
+   "fetchedAt": "2026-12-08T15:38:37.949Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/PerilCrosser/perilcrosser-fm1/HEAD/docs/img/splash.png",
+    "alt": "PERILCROSSER"
+   }
+  },
+  "ruppert/organvave/head/": {
+   "fetchedAt": "2026-12-08T15:38:37.951Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/ruppert/organvave/HEAD/docs/organvave-splash.png",
+    "alt": "OrganVave"
+   }
   }
  },
  "display": {
@@ -7832,6 +7846,10 @@
     "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/01_env.png",
     "https://raw.githubusercontent.com/DimmKirr/modd/main/docs/ui/shells/felucca/screenshots/02_lfo.png"
    ]
+  },
+  "rgrvmusic/fluyt/head/": {
+   "fetchedAt": "2026-12-08T15:38:38.167Z",
+   "screens": []
   }
  },
  "extra": {

@@ -3456,5 +3456,47 @@
   "state": "ok",
   "w": 1200,
   "h": 600
+ },
+ "/screens/m-vave/fm-1/oplbox.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/felucca-mpe-2.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/sloop-dx7-banks.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/sloop-floyd-fm.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "/screens/m-vave/fm-1/merthsloop.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/PerilCrosser/perilcrosser-fm1/HEAD/docs/img/splash.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 242,
+  "h": 242
+ },
+ "https://raw.githubusercontent.com/ruppert/organvave/HEAD/docs/organvave-splash.png": {
+  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "state": "ok",
+  "w": 1254,
+  "h": 1254
  }
 }

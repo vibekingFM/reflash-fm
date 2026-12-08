@@ -4354,5 +4354,19 @@
   "links": {
    "editor": "https://echoe.github.io/argo_fm1/webapp/editor/"
   }
+ },
+ "perilcrosser/perilcrosser-fm1/head/": {
+  "fetchedAt": "2026-12-08T15:38:37.821Z",
+  "links": {
+   "play": "https://emu.perilcrosser.com/",
+   "manual": "https://perilcrosser.github.io/perilcrosser-fm1/manual/"
+  }
+ },
+ "ruppert/organvave/head/": {
+  "fetchedAt": "2026-12-08T15:38:37.932Z",
+  "links": {
+   "play": "https://ruppert.github.io/organvave/emu/",
+   "editor": "https://ruppert.github.io/organvave/editor/"
+  }
  }
 }

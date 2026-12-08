@@ -2086,5 +2086,13 @@
  "https://snpwball.github.io/fm1/neverhood/site-assets/cover.png": {
   "hash": "664f13bd3a6f35508c899ca5d6c647df9e6ade28",
   "at": "2026-12-07T15:37:54.420Z"
+ },
+ "https://raw.githubusercontent.com/PerilCrosser/perilcrosser-fm1/HEAD/docs/img/splash.png": {
+  "hash": "fb0c3db3f78fe19aa706820443651d0cde39caee",
+  "at": "2026-12-08T15:40:23.833Z"
+ },
+ "https://raw.githubusercontent.com/ruppert/organvave/HEAD/docs/organvave-splash.png": {
+  "hash": "69c4a40f0200a9afa29cf1f52519cf9cfc32d6d7",
+  "at": "2026-12-08T15:40:23.874Z"
  }
 }
