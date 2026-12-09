@@ -3498,5 +3498,17 @@
   "state": "ok",
   "w": 1254,
   "h": 1254
+ },
+ "/screens/m-vave/fm-1/videodrome.png": {
+  "checkedAt": "2026-12-09T18:05:40.184Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/ruppert/organvave/main/docs/mockups/screen_home.png": {
+  "checkedAt": "2026-12-09T18:05:40.184Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
  }
 }
