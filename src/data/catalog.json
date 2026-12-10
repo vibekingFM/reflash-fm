@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:37:11.060Z",
+ "generatedAt": "2026-12-10T19:50:41.933Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -738,7 +738,7 @@
     "repo": "schwung",
     "stars": 536,
     "license": null,
-    "pushedAt": "2026-12-07T07:01:07Z",
+    "pushedAt": "2026-12-10T19:34:59Z",
     "createdAt": "2025-09-20T13:39:11Z",
     "archived": false,
     "release": {
@@ -821,7 +821,7 @@
     "repo": "schwung-catalog-site",
     "stars": 3,
     "license": null,
-    "pushedAt": "2026-12-09T16:17:38Z",
+    "pushedAt": "2026-12-10T17:00:59Z",
     "createdAt": "2026-03-28T14:28:47Z",
     "archived": false,
     "release": null
@@ -943,7 +943,7 @@
     "repo": "dbxhost",
     "stars": 6,
     "license": null,
-    "pushedAt": "2026-12-07T16:23:51Z",
+    "pushedAt": "2026-12-10T19:21:13Z",
     "createdAt": "2026-08-03T13:51:55Z",
     "archived": false,
     "release": {
@@ -1751,7 +1751,7 @@
     "repo": "ableton-push-hack",
     "stars": 57,
     "license": "MIT",
-    "pushedAt": "2026-11-25T13:35:24Z",
+    "pushedAt": "2026-12-10T14:20:24Z",
     "createdAt": "2026-07-29T09:35:26Z",
     "archived": false,
     "release": null
@@ -2399,14 +2399,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/MockbaTheBorg/MockbaMod/main/SD/MockbaMod/Images/back.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "normal",
-    "score": 4,
-    "picture": "none",
+    "score": 9,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license"
     ]
    },
@@ -2506,7 +2508,7 @@
     "repo": "mpc-vst-plugins",
     "stars": 239,
     "license": null,
-    "pushedAt": "2026-12-09T12:42:34Z",
+    "pushedAt": "2026-12-10T01:13:08Z",
     "createdAt": "2026-09-23T12:38:55Z",
     "archived": false,
     "release": {
@@ -2807,14 +2809,15 @@
      "date": "2026-10-14T14:46:12Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/macdigi/force-link-audio/main/docs/images/force-link-audio-card.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 6,
-    "picture": "none",
-    "reasons": [
-     "no picture"
-    ]
+    "tier": "top",
+    "score": 11,
+    "picture": "good",
+    "reasons": []
    },
    "added": "2026-12-06"
   },
@@ -2988,14 +2991,14 @@
    "github": {
     "owner": "keremimo",
     "repo": "melodee-sample",
-    "stars": 103,
+    "stars": 107,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-08T19:53:24Z",
+    "pushedAt": "2026-12-10T12:40:46Z",
     "createdAt": "2026-11-10T20:47:14Z",
     "archived": false,
     "release": {
-     "tag": "v0.13.2",
-     "date": "2026-12-08T19:54:10Z"
+     "tag": "v0.14.0",
+     "date": "2026-12-10T12:41:36Z"
     }
    },
    "links": {
@@ -4074,19 +4077,15 @@
     "archived": true,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/francoisgeorgy/microfreak-reverse/master/public/logo512.png",
-    "alt": "",
-    "logo": "dark"
-   },
+   "image": null,
    "quality": {
     "tier": "outdated",
-    "score": 2,
-    "picture": "weak",
+    "score": 0,
+    "picture": "none",
     "reasons": [
      "archived by its maker",
      "no release",
-     "weak picture",
+     "no picture",
      "no license",
      "short description"
     ]
@@ -4542,7 +4541,7 @@
    "github": {
     "owner": "elekloader",
     "repo": "elekloader",
-    "stars": 147,
+    "stars": 148,
     "license": "GPL-2.0",
     "pushedAt": "2026-12-08T22:36:49Z",
     "createdAt": "2026-09-26T02:50:26Z",
@@ -4610,7 +4609,7 @@
     "repo": "modwerk",
     "stars": 76,
     "license": null,
-    "pushedAt": "2026-12-09T17:14:59Z",
+    "pushedAt": "2026-12-10T19:27:27Z",
     "createdAt": "2026-10-01T06:53:42Z",
     "archived": false,
     "release": null
@@ -4619,7 +4618,7 @@
     "manual": "https://github.com/repeat98/modwerk/blob/HEAD/docs/README.md"
    },
    "image": {
-    "src": "https://modwerk.app/modwerk-social-preview-v3.jpg",
+    "src": "https://raw.githubusercontent.com/repeat98/modwerk/HEAD/docs/media/startup/docking-preview.gif",
     "alt": ""
    },
    "quality": {
@@ -4688,7 +4687,7 @@
     "repo": "elektroid",
     "stars": 448,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T17:34:42Z",
+    "pushedAt": "2026-12-09T18:42:03Z",
     "createdAt": "2019-09-25T20:24:56Z",
     "archived": false,
     "release": {
@@ -4725,7 +4724,7 @@
    "github": {
     "owner": "dagargo",
     "repo": "overwitch",
-    "stars": 247,
+    "stars": 246,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-08T14:23:44Z",
     "createdAt": "2021-04-11T11:13:36Z",
@@ -4899,13 +4898,13 @@
     "video": "https://www.youtube.com/watch?v=b10zwIORtgU"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/b10zwIORtgU/hqdefault.jpg",
+    "src": "https://raw.githubusercontent.com/trigcondition/sidecar-expander/main/src/assets/touch/wide-classic-home.png",
     "alt": ""
    },
    "quality": {
     "tier": "normal",
-    "score": 7,
-    "picture": "ok",
+    "score": 9,
+    "picture": "good",
     "reasons": [
      "no release"
     ]
@@ -5204,13 +5203,15 @@
      "date": "2026-10-05T22:15:32Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/Alez22/digistring/main/site/media/screen.jpg",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 6,
-    "picture": "none",
+    "tier": "top",
+    "score": 11,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "short description"
     ]
    },
@@ -5399,13 +5400,15 @@
      "date": "2026-10-24T11:44:47Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/DigiAlchemydsp/DigiFilter/master/docs/img/ob1-spice.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 7,
-    "picture": "none",
+    "tier": "top",
+    "score": 12,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "no license"
     ]
    },
@@ -5786,14 +5789,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/zooloo303/digi-roll/main/studio/screenshot.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "experiment",
-    "score": 3,
-    "picture": "none",
+    "tier": "normal",
+    "score": 8,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license"
     ]
    },
@@ -6007,7 +6012,7 @@
    "github": {
     "owner": "w0ts",
     "repo": "multitone",
-    "stars": 6,
+    "stars": 7,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-07T11:09:29Z",
     "createdAt": "2026-11-22T20:17:10Z",
@@ -6092,17 +6097,15 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/main/docs/img/mod-logo-concept.png",
-    "alt": "",
-    "logo": "dark"
+    "src": "https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/main/docs/img/wr-demo-player/hero-phone.png",
+    "alt": ""
    },
    "quality": {
     "tier": "normal",
-    "score": 7,
-    "picture": "weak",
+    "score": 10,
+    "picture": "good",
     "reasons": [
-     "no release",
-     "weak picture"
+     "no release"
     ]
    },
    "added": "2026-12-06"
@@ -6126,12 +6129,12 @@
     "repo": "dn2-cfw",
     "stars": 24,
     "license": "GPL-2.0",
-    "pushedAt": "2026-12-03T19:28:59Z",
+    "pushedAt": "2026-12-10T12:56:48Z",
     "createdAt": "2026-10-12T09:55:53Z",
     "archived": false,
     "release": {
-     "tag": "v0.3.0",
-     "date": "2026-11-04T19:07:05Z"
+     "tag": "v0.5.0",
+     "date": "2026-12-10T12:56:59Z"
     }
    },
    "image": {
@@ -6213,13 +6216,17 @@
    "links": {
     "manual": "https://jmamma.github.io/MCL/"
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/jmamma/MCL/master/docs/manual/assets/images/mcl_logo.png",
+    "alt": "",
+    "logo": "dark"
+   },
    "quality": {
     "tier": "normal",
-    "score": 8,
-    "picture": "none",
+    "score": 10,
+    "picture": "weak",
     "reasons": [
-     "no picture",
+     "weak picture",
      "no license"
     ]
    },
@@ -6480,7 +6487,7 @@
     "repo": "Supermodel",
     "stars": 25,
     "license": "MIT",
-    "pushedAt": "2026-12-02T05:10:56Z",
+    "pushedAt": "2026-12-09T23:51:16Z",
     "createdAt": "2026-10-10T07:46:52Z",
     "archived": false,
     "release": {
@@ -6520,7 +6527,7 @@
    "github": {
     "owner": "TinyGregAudio",
     "repo": "Model-TG",
-    "stars": 153,
+    "stars": 154,
     "license": null,
     "pushedAt": "2026-10-02T11:27:49Z",
     "createdAt": "2026-09-30T15:23:50Z",
@@ -6566,14 +6573,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/drumkilla/elektron-model-tweaks/main/docs/mods/media/browser-scroll-scroll.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "normal",
-    "score": 5,
-    "picture": "none",
+    "score": 10,
+    "picture": "good",
     "reasons": [
-     "no release",
-     "no picture"
+     "no release"
     ]
    },
    "added": "2026-12-06"
@@ -6751,7 +6760,7 @@
     "repo": "octabam",
     "stars": 321,
     "license": null,
-    "pushedAt": "2026-12-09T07:09:32Z",
+    "pushedAt": "2026-12-10T18:03:07Z",
     "createdAt": "2026-08-07T22:17:45Z",
     "archived": false,
     "release": {
@@ -7150,18 +7159,14 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/KaiDrange/OctaChainer/master/resources/octachainer-logo.png",
-    "alt": "",
-    "logo": "dark"
-   },
+   "image": null,
    "quality": {
     "tier": "normal",
-    "score": 8,
-    "picture": "weak",
+    "score": 6,
+    "picture": "none",
     "reasons": [
      "no release",
-     "weak picture"
+     "no picture"
     ]
    },
    "added": "2026-12-06"
@@ -7447,7 +7452,7 @@
    "github": {
     "owner": "erica-synths",
     "repo": "lxr-desktop-app",
-    "stars": 144,
+    "stars": 145,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-08T16:57:56Z",
     "createdAt": "2026-10-20T12:16:26Z",
@@ -7486,7 +7491,7 @@
     "repo": "openelixir-02",
     "stars": 21,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-15T14:04:49Z",
+    "pushedAt": "2026-12-09T21:53:29Z",
     "createdAt": "2026-10-24T18:14:19Z",
     "archived": false,
     "release": {
@@ -7795,7 +7800,7 @@
    "github": {
     "owner": "joelanders",
     "repo": "profligacy",
-    "stars": 149,
+    "stars": 150,
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-09T16:46:49Z",
     "createdAt": "2026-08-07T18:49:23Z",
@@ -7844,14 +7849,17 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://sq64.alephvoid.com/assets/aleph-void.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "experiment",
-    "score": 3,
-    "picture": "none",
+    "score": 5,
+    "picture": "weak",
     "reasons": [
      "no release",
-     "no picture"
+     "weak picture"
     ]
    },
    "added": "2026-12-06"
@@ -7873,7 +7881,7 @@
    "github": {
     "owner": "hj-oja",
     "repo": "vdcf",
-    "stars": 120,
+    "stars": 121,
     "license": null,
     "pushedAt": "2026-11-03T07:43:20Z",
     "createdAt": "2026-08-10T04:34:48Z",
@@ -8115,7 +8123,7 @@
    "github": {
     "owner": "jvitkauskas",
     "repo": "m-flasher",
-    "stars": 336,
+    "stars": 341,
     "license": null,
     "pushedAt": "2026-12-09T00:16:04Z",
     "createdAt": "2026-10-17T13:03:38Z",
@@ -8240,7 +8248,7 @@
    "github": {
     "owner": "hugelton",
     "repo": "Felucca",
-    "stars": 832,
+    "stars": 834,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T13:36:52Z",
     "createdAt": "2026-10-02T12:09:30Z",
@@ -8300,7 +8308,7 @@
     "repo": "JIANT",
     "stars": 305,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T17:48:21Z",
+    "pushedAt": "2026-12-10T16:05:41Z",
     "createdAt": "2026-10-08T14:00:08Z",
     "archived": false,
     "release": null
@@ -8325,12 +8333,12 @@
     "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/manual/shots/live_mano_keys.png"
    ],
    "install": {
-    "url": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/studio/ear/firmware/felucca-EAR-beta57.fwsc",
-    "file": "felucca-EAR-beta57.fwsc",
+    "url": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/studio/ear/firmware/felucca-EAR-beta64.fwsc",
+    "file": "felucca-EAR-beta64.fwsc",
     "version": "",
     "source": "repo",
-    "size": 680568,
-    "sha256": "3d3fff08245348cd8bcaf80994ad12699b97e13ead55f0a9fa0b34be5989e983",
+    "size": 683840,
+    "sha256": "cca9b0c502139e990fb90138374edc122c482bff4cd159caa3d1fdaa979f5b9e",
     "product": "FM-1_909"
    },
    "installPage": "https://juanjiant-bit.github.io/JIANT/webapp/installer/",
@@ -8359,7 +8367,7 @@
    "github": {
     "owner": "isod89",
     "repo": "sloop-fm1",
-    "stars": 983,
+    "stars": 990,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-04T02:36:41Z",
     "createdAt": "2026-10-04T15:07:43Z",
@@ -8423,12 +8431,12 @@
     "repo": "bb1-firmware",
     "stars": 0,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-19T14:05:22Z",
+    "pushedAt": "2026-12-10T13:28:56Z",
     "createdAt": "2026-11-10T11:08:40Z",
     "archived": false,
     "release": {
-     "tag": "v2.3-hub.1",
-     "date": "2026-11-19T14:05:57Z"
+     "tag": "v2.4",
+     "date": "2026-12-10T13:29:13Z"
     }
    },
    "links": {
@@ -8444,13 +8452,13 @@
     "https://raw.githubusercontent.com/TexasRADIO/bb1-firmware/main/docs/media/bb1-studio-240.png"
    ],
    "install": {
-    "url": "https://github.com/TexasRADIO/bb1-firmware/releases/download/v2.3-hub.1/bb1-2.3.fwsc",
-    "file": "bb1-2.3.fwsc",
-    "version": "v2.3-hub.1",
+    "url": "https://github.com/TexasRADIO/bb1-firmware/releases/download/v2.4/bb1-2.4.fwsc",
+    "file": "bb1-2.4.fwsc",
+    "version": "v2.4",
     "source": "release",
-    "size": 1056701,
-    "sha256": "a272334fd67c16a825f30bb68684ed4dce95dcf571b9607d0530736b1561d23e",
-    "product": "FM-1_92200203"
+    "size": 610157,
+    "sha256": "98f32ea9ab7cb19f5f241dd97cf61660637d2163abf3050d9b91671270948c9a",
+    "product": "FM-1_922002400"
    },
    "installPage": "https://thebigbeat.app/fm1/install/",
    "quality": {
@@ -8605,7 +8613,7 @@
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-amb",
-    "stars": 168,
+    "stars": 170,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-29T16:43:26Z",
     "createdAt": "2026-10-07T10:26:22Z",
@@ -8906,12 +8914,12 @@
     "repo": "felucca-rainbow",
     "stars": 33,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T00:09:19Z",
+    "pushedAt": "2026-12-09T20:09:02Z",
     "createdAt": "2026-10-08T02:53:55Z",
     "archived": false,
     "release": {
-     "tag": "rainbow-8",
-     "date": "2026-12-07T00:09:19Z"
+     "tag": "rainbow-9",
+     "date": "2026-12-09T20:09:03Z"
     }
    },
    "links": {
@@ -8932,12 +8940,12 @@
     "https://raw.githubusercontent.com/joshbartlettband-web/felucca-rainbow/main/landing/screen-6.png"
    ],
    "install": {
-    "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-8/rainbow-mode-8-da.fwsc",
-    "file": "rainbow-mode-8-da.fwsc",
-    "version": "rainbow-8",
+    "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-9/rainbow-mode-9-da.fwsc",
+    "file": "rainbow-mode-9-da.fwsc",
+    "version": "rainbow-9",
     "source": "release",
     "size": 610086,
-    "sha256": "947464bedb5e1e18bcbaa6e1e6b15614696a16c313c0cc9738cca3bb1d068774",
+    "sha256": "7b28cf70e5ae2d8f04986efb7b1be445a9a959a5e75a61d2da6005174be1b383",
     "product": "FM-1_911"
    },
    "installPage": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/installer/",
@@ -8966,7 +8974,7 @@
    "github": {
     "owner": "jasonpersinger",
     "repo": "ghoulbox-fm1-dungeon-synth",
-    "stars": 99,
+    "stars": 100,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-27T19:58:35Z",
     "createdAt": "2026-10-07T00:04:18Z",
@@ -9089,7 +9097,7 @@
     "repo": "fm1-break-choppah",
     "stars": 28,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-09T15:16:22Z",
+    "pushedAt": "2026-12-10T15:19:49Z",
     "createdAt": "2026-10-30T06:19:30Z",
     "archived": false,
     "release": {
@@ -9101,12 +9109,16 @@
     "manual": "https://github.com/profikid/fm1-break-choppah/blob/HEAD/app/docs/MANUAL.md",
     "play": "https://fm1-emulator.atst.tools/"
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-split-home.png",
+    "alt": "CHOPPAH on the display",
+    "display": true
+   },
    "screens": [
-    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-fills-home.png",
-    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-mc-live.png",
     "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-split-home.png",
     "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-start.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/edit-roll-overview.png",
+    "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/edit-zoom-overview.png",
     "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-arp-keys.png",
     "https://raw.githubusercontent.com/profikid/fm1-break-choppah/HEAD/app/docs/img/screen-arp.png"
    ],
@@ -9121,12 +9133,10 @@
    },
    "installPage": "https://profikid.github.io/fm1-break-choppah/install/",
    "quality": {
-    "tier": "normal",
-    "score": 8,
-    "picture": "none",
-    "reasons": [
-     "no picture"
-    ]
+    "tier": "top",
+    "score": 13,
+    "picture": "good",
+    "reasons": []
    },
    "added": "2026-12-06"
   },
@@ -9269,14 +9279,14 @@
    "github": {
     "owner": "kidbee85-beep",
     "repo": "mutable-dreams",
-    "stars": 48,
+    "stars": 49,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-25T09:25:52Z",
+    "pushedAt": "2026-12-10T10:28:04Z",
     "createdAt": "2026-10-18T19:40:30Z",
     "archived": false,
     "release": {
-     "tag": "v2.4",
-     "date": "2026-11-23T19:03:47Z"
+     "tag": "v2.5",
+     "date": "2026-12-10T08:51:54Z"
     }
    },
    "links": {
@@ -9297,13 +9307,13 @@
     "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/docs/development/ui/live.png"
    ],
    "install": {
-    "url": "https://github.com/kidbee85-beep/mutable-dreams/releases/download/v2.4/Mutable-Dreams-2.4.fwsc",
-    "file": "Mutable-Dreams-2.4.fwsc",
-    "version": "v2.4",
+    "url": "https://github.com/kidbee85-beep/mutable-dreams/releases/download/v2.5/Mutable-Dreams-2.5.fwsc",
+    "file": "Mutable-Dreams-2.5.fwsc",
+    "version": "v2.5",
     "source": "release",
     "size": 614944,
-    "sha256": "0923a0e1bb05f8b0fc6111e4274be38436e37a2a66790a58d12bf60bb7a2e004",
-    "product": "FM-1_710020400"
+    "sha256": "732081bd3a85aa4b631b1706f66cb60832e943bfd8c305108fc7dee1d077dab2",
+    "product": "FM-1_710020500"
    },
    "quality": {
     "tier": "top",
@@ -9330,7 +9340,7 @@
    "github": {
     "owner": "dmajka",
     "repo": "elixir",
-    "stars": 24,
+    "stars": 25,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-04T20:21:17Z",
     "createdAt": "2026-10-24T15:45:11Z",
@@ -9510,7 +9520,7 @@
    "github": {
     "owner": "jakehandy",
     "repo": "h1",
-    "stars": 53,
+    "stars": 55,
     "license": "MIT",
     "pushedAt": "2026-11-27T14:03:10Z",
     "createdAt": "2026-11-18T01:22:48Z",
@@ -9570,9 +9580,9 @@
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-base",
-    "stars": 56,
+    "stars": 57,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-08T16:12:49Z",
+    "pushedAt": "2026-12-10T18:57:53Z",
     "createdAt": "2026-10-17T09:17:39Z",
     "archived": false,
     "release": null
@@ -9758,7 +9768,7 @@
    "github": {
     "owner": "aroum",
     "repo": "fm1-custom-fw",
-    "stars": 454,
+    "stars": 456,
     "license": null,
     "pushedAt": "2026-12-09T16:41:47Z",
     "createdAt": "2026-07-25T16:57:18Z",
@@ -11119,13 +11129,15 @@
      "date": "2017-08-09T19:40:14Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/mqtthiqs/parasites/master/yarns/scale_editor/static/bg_main.jpg",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 7,
-    "picture": "none",
+    "tier": "top",
+    "score": 12,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "no license"
     ]
    },
@@ -11193,7 +11205,7 @@
     "repo": "eurorack",
     "stars": 135,
     "license": null,
-    "pushedAt": "2026-12-09T05:48:43Z",
+    "pushedAt": "2026-12-10T06:52:30Z",
     "createdAt": "2020-07-15T00:28:43Z",
     "archived": false,
     "release": null
@@ -11239,7 +11251,7 @@
     }
    },
    "image": null,
-   "sharedImageOf": "mutable-instruments/various-mutable-instruments-devices/mutated-mutables",
+   "sharedImageOf": "mutable-instruments/various-mutable-instruments-devices/parasites",
    "quality": {
     "tier": "normal",
     "score": 6,
@@ -11390,14 +11402,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/userx14/CircuitTracksReverseEngineering/HEAD/Documentation/Mainboard-Photos/j3_debug_port.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "experiment",
-    "score": 2,
-    "picture": "none",
+    "tier": "normal",
+    "score": 7,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license"
     ]
    },
@@ -11569,7 +11583,7 @@
    "github": {
     "owner": "polyend",
     "repo": "tracker-ce",
-    "stars": 382,
+    "stars": 383,
     "license": null,
     "pushedAt": "2026-12-02T00:17:34Z",
     "createdAt": "2026-10-26T08:09:30Z",
@@ -11584,13 +11598,13 @@
     "video": "https://youtu.be/1F6wx2ftFVA"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/1F6wx2ftFVA/hqdefault.jpg",
+    "src": "https://polyend.com/wp-content/themes/polyend/assets/images/og.jpg",
     "alt": ""
    },
    "quality": {
-    "tier": "normal",
-    "score": 11,
-    "picture": "ok",
+    "tier": "top",
+    "score": 13,
+    "picture": "good",
     "reasons": [
      "no license"
     ]
@@ -11654,7 +11668,7 @@
    "github": {
     "owner": "polyend",
     "repo": "tracker-lib",
-    "stars": 100,
+    "stars": 101,
     "license": "MIT",
     "pushedAt": "2026-06-25T09:54:33Z",
     "createdAt": "2026-06-04T12:30:50Z",
@@ -11906,13 +11920,15 @@
      "date": "2026-11-18T18:44:14Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/sbialy/tracker-ff/HEAD/synth-open/tools/ui_shot/goldens/stereopairs/parts-build-linked.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 7,
-    "picture": "none",
+    "tier": "top",
+    "score": 12,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "no license"
     ]
    },
@@ -12353,7 +12369,7 @@
    "github": {
     "owner": "denzlobin",
     "repo": "S1Utility",
-    "stars": 28,
+    "stars": 29,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-31T18:17:25Z",
     "createdAt": "2026-04-19T16:45:31Z",
@@ -12883,7 +12899,7 @@
     "repo": "doom-os-midi-conductor",
     "stars": 12,
     "license": null,
-    "pushedAt": "2026-12-09T16:41:55Z",
+    "pushedAt": "2026-12-10T12:44:13Z",
     "createdAt": "2026-10-09T05:43:46Z",
     "archived": false,
     "release": null
@@ -12891,14 +12907,16 @@
    "links": {
     "manual": "https://klangfeldlabs.com/doom-os/manual/"
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/danielmcc123/doom-os-midi-conductor/main/images/cc-picker.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "experiment",
-    "score": 3,
-    "picture": "none",
+    "tier": "normal",
+    "score": 8,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license"
     ]
    },
@@ -13093,16 +13111,14 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/nickpetty/dm-404/main/frontend/Resources/icon.png",
-    "alt": "",
-    "logo": "light"
+    "src": "https://raw.githubusercontent.com/nickpetty/dm-404/main/frontend/Resources/background.png",
+    "alt": ""
    },
    "quality": {
-    "tier": "normal",
-    "score": 8,
-    "picture": "weak",
+    "tier": "top",
+    "score": 11,
+    "picture": "good",
     "reasons": [
-     "weak picture",
      "no license"
     ]
    },
@@ -13357,7 +13373,7 @@
     "repo": "enaga",
     "stars": 13,
     "license": "MIT",
-    "pushedAt": "2026-12-08T16:26:39Z",
+    "pushedAt": "2026-12-10T18:00:32Z",
     "createdAt": "2026-11-20T18:24:50Z",
     "archived": false,
     "release": {
@@ -13399,12 +13415,12 @@
     "repo": "STRATA",
     "stars": 5,
     "license": "MIT",
-    "pushedAt": "2026-12-09T16:16:34Z",
+    "pushedAt": "2026-12-10T11:54:56Z",
     "createdAt": "2026-11-21T09:50:59Z",
     "archived": false,
     "release": {
-     "tag": "v0.9.0",
-     "date": "2026-12-09T16:11:52Z"
+     "tag": "v0.9.1",
+     "date": "2026-12-10T08:31:18Z"
     }
    },
    "links": {
@@ -13481,7 +13497,7 @@
     "repo": "smpltrek-re",
     "stars": 9,
     "license": null,
-    "pushedAt": "2026-12-08T02:49:33Z",
+    "pushedAt": "2026-12-10T12:19:37Z",
     "createdAt": "2026-11-20T16:09:07Z",
     "archived": false,
     "release": null
@@ -13518,7 +13534,7 @@
     "repo": "DelugeFirmware",
     "stars": 698,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T17:41:18Z",
+    "pushedAt": "2026-12-10T18:33:49Z",
     "createdAt": "2023-05-03T23:36:29Z",
     "archived": false,
     "release": {
@@ -13530,17 +13546,14 @@
     "manual": "https://github.com/SynthstromAudible/DelugeFirmware/wiki/Update-guide"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/SynthstromAudible/DelugeFirmware/HEAD/website/src/assets/deluge_community_firmware_logo_inverted.png",
-    "alt": "",
-    "logo": "light"
+    "src": "https://raw.githubusercontent.com/SynthstromAudible/DelugeFirmware/HEAD/assets/LituiPicoDebugSetup.png",
+    "alt": ""
    },
    "quality": {
-    "tier": "normal",
-    "score": 11,
-    "picture": "weak",
-    "reasons": [
-     "weak picture"
-    ]
+    "tier": "top",
+    "score": 14,
+    "picture": "good",
+    "reasons": []
    },
    "added": "2026-12-06"
   },
@@ -13589,7 +13602,7 @@
    "github": {
     "owner": "thisisbribery",
     "repo": "deluge-bribes-v1",
-    "stars": 15,
+    "stars": 16,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-06T13:52:23Z",
     "createdAt": "2026-10-24T01:28:40Z",
@@ -13950,7 +13963,7 @@
     "repo": "op1r",
     "stars": 131,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-08T08:39:20Z",
+    "pushedAt": "2026-12-10T06:59:54Z",
     "createdAt": "2026-10-09T09:55:03Z",
     "archived": false,
     "release": null
@@ -14067,9 +14080,9 @@
    "github": {
     "owner": "LaP0573",
     "repo": "open-field",
-    "stars": 61,
+    "stars": 60,
     "license": "MIT",
-    "pushedAt": "2026-12-09T16:03:26Z",
+    "pushedAt": "2026-12-10T09:04:17Z",
     "createdAt": "2026-11-18T19:24:36Z",
     "archived": false,
     "release": null
@@ -14332,7 +14345,7 @@
    "github": {
     "owner": "op1emu",
     "repo": "op1emu",
-    "stars": 60,
+    "stars": 61,
     "license": "MIT",
     "pushedAt": "2026-11-03T10:03:45Z",
     "createdAt": "2026-01-09T07:42:05Z",
@@ -14408,9 +14421,9 @@
    "github": {
     "owner": "etcetc000",
     "repo": "open-xy",
-    "stars": 107,
+    "stars": 108,
     "license": "MIT",
-    "pushedAt": "2026-12-09T09:34:02Z",
+    "pushedAt": "2026-12-10T00:04:52Z",
     "createdAt": "2026-10-22T23:29:25Z",
     "archived": false,
     "release": {
@@ -14608,14 +14621,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/mutlisensor/op-free/main/site/public/img/op-free-header.webp",
+    "alt": ""
+   },
    "quality": {
     "tier": "normal",
-    "score": 6,
-    "picture": "none",
+    "score": 11,
+    "picture": "good",
     "reasons": [
-     "no release",
-     "no picture"
+     "no release"
     ]
    },
    "added": "2026-12-06"
@@ -14687,13 +14702,15 @@
      "date": "2025-07-24T19:24:29Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/BKLronin/underbridge/HEAD/underbridge_mac.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 7,
-    "picture": "none",
+    "tier": "top",
+    "score": 12,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "short description"
     ]
    },
@@ -14716,7 +14733,7 @@
    "github": {
     "owner": "adwuard",
     "repo": "OP_Manager",
-    "stars": 57,
+    "stars": 58,
     "license": "MIT",
     "pushedAt": "2022-11-22T03:31:35Z",
     "createdAt": "2019-03-29T23:29:08Z",
@@ -14827,7 +14844,7 @@
    "github": {
     "owner": "ericlewis",
     "repo": "libpo",
-    "stars": 219,
+    "stars": 220,
     "license": "MIT",
     "pushedAt": "2026-11-21T23:25:10Z",
     "createdAt": "2026-03-28T00:56:42Z",
@@ -15029,7 +15046,7 @@
    "github": {
     "owner": "Worldwave",
     "repo": "Wakes",
-    "stars": 25,
+    "stars": 26,
     "license": "MIT",
     "pushedAt": "2026-10-30T20:47:23Z",
     "createdAt": "2026-09-25T20:59:22Z",
@@ -15303,14 +15320,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/copych/RDX-Reface-DX-emu/main/rdx.jpg",
+    "alt": ""
+   },
    "quality": {
-    "tier": "experiment",
-    "score": 2,
-    "picture": "none",
+    "tier": "normal",
+    "score": 7,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license",
      "short description"
     ]
@@ -15375,7 +15394,7 @@
     "repo": "zoom-l6-hacks",
     "stars": 11,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T17:46:56Z",
+    "pushedAt": "2026-12-10T16:43:24Z",
     "createdAt": "2026-10-02T00:42:17Z",
     "archived": false,
     "release": {
@@ -15496,7 +15515,7 @@
     "repo": "zoom-ms-midistomp",
     "stars": 59,
     "license": "MIT",
-    "pushedAt": "2026-12-03T23:08:48Z",
+    "pushedAt": "2026-12-10T15:05:05Z",
     "createdAt": "2026-10-07T20:50:08Z",
     "archived": false,
     "release": {
@@ -15591,17 +15610,15 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/j3threejay/blackbox-mod/main/host/splash/logo.svg",
-    "alt": "",
-    "logo": "light"
+    "src": "https://raw.githubusercontent.com/j3threejay/blackbox-mod/main/host/splash/splash-B-screen.png",
+    "alt": ""
    },
    "quality": {
     "tier": "normal",
-    "score": 6,
-    "picture": "weak",
+    "score": 9,
+    "picture": "good",
     "reasons": [
      "no release",
-     "weak picture",
      "no license"
     ]
    },
@@ -15661,8 +15678,8 @@
     "owner": "lexnels",
     "repo": "bluelex-bluebox-euro",
     "stars": 7,
-    "license": null,
-    "pushedAt": "2026-11-03T19:28:58Z",
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-10T13:24:28Z",
     "createdAt": "2026-10-04T21:58:36Z",
     "archived": false,
     "release": null
@@ -15670,12 +15687,11 @@
    "image": null,
    "quality": {
     "tier": "experiment",
-    "score": 2,
+    "score": 3,
     "picture": "none",
     "reasons": [
      "no release",
-     "no picture",
-     "no license"
+     "no picture"
     ]
    },
    "added": "2026-12-06"
@@ -15707,14 +15723,16 @@
    "links": {
     "cheatsheet": "https://github.com/modularpatcher/bitbox-micro-fw-patch/blob/HEAD/reference-card.html"
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/modularpatcher/bitbox-micro-fw-patch/main/external-fx.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "experiment",
-    "score": 3,
-    "picture": "none",
+    "tier": "normal",
+    "score": 8,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license"
     ]
    },
@@ -15886,7 +15904,7 @@
    "github": {
     "owner": "DeadActive",
     "repo": "hortator",
-    "stars": 78,
+    "stars": 80,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-11T13:02:01Z",
     "createdAt": "2026-10-07T10:56:30Z",
@@ -16273,7 +16291,7 @@
    "github": {
     "owner": "Quixotic7",
     "repo": "PurpleMonkeyFM1",
-    "stars": 11,
+    "stars": 12,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-08T10:32:56Z",
     "createdAt": "2026-10-08T05:02:01Z",
@@ -16480,7 +16498,7 @@
     "repo": "optimist",
     "stars": 42,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T16:43:50Z",
+    "pushedAt": "2026-12-10T18:11:01Z",
     "createdAt": "2026-10-08T13:39:09Z",
     "archived": false,
     "release": {
@@ -17005,7 +17023,7 @@
    "github": {
     "owner": "illuminus5",
     "repo": "skiff",
-    "stars": 239,
+    "stars": 240,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-25T20:19:28Z",
     "createdAt": "2026-10-12T22:55:18Z",
@@ -17120,7 +17138,7 @@
    "github": {
     "owner": "oscillr",
     "repo": "DUELL",
-    "stars": 25,
+    "stars": 26,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-07T13:01:41Z",
     "createdAt": "2026-10-11T19:06:43Z",
@@ -17760,12 +17778,12 @@
     "repo": "niagara-drift",
     "stars": 30,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-01T06:58:27Z",
+    "pushedAt": "2026-12-10T14:08:46Z",
     "createdAt": "2026-10-14T15:39:59Z",
     "archived": false,
     "release": {
-     "tag": "v0.4",
-     "date": "2026-12-01T06:56:50Z"
+     "tag": "v0.4.1",
+     "date": "2026-12-10T14:06:37Z"
     }
    },
    "links": {
@@ -17786,13 +17804,13 @@
     "https://raw.githubusercontent.com/evanyerburgh/niagara-drift/main/docs/img/screen-lfo2.png"
    ],
    "install": {
-    "url": "https://github.com/evanyerburgh/niagara-drift/releases/download/v0.4/niagara-drift-0.4.fwsc",
-    "file": "niagara-drift-0.4.fwsc",
-    "version": "v0.4",
+    "url": "https://github.com/evanyerburgh/niagara-drift/releases/download/v0.4.1/niagara-drift-0.4.1.fwsc",
+    "file": "niagara-drift-0.4.1.fwsc",
+    "version": "v0.4.1",
     "source": "release",
     "size": 609781,
-    "sha256": "f57524c683e9e0f18e64ac838713bbb796485c0abe83be8f52e1617ec5ce0c2a",
-    "product": "FM-1_8000400"
+    "sha256": "b82cca477dff25be6d992e21e5af8eb4364b59f09a044e1a2ac4847e8755da84",
+    "product": "FM-1_8000401"
    },
    "installPage": "https://evanyerburgh.github.io/niagara-drift/install/",
    "quality": {
@@ -17876,14 +17894,14 @@
    "github": {
     "owner": "FicusFicusov",
     "repo": "CoralFlower",
-    "stars": 42,
+    "stars": 44,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-05T10:50:06Z",
+    "pushedAt": "2026-12-10T19:41:08Z",
     "createdAt": "2026-10-14T23:03:51Z",
     "archived": false,
     "release": {
-     "tag": "v8.0.1",
-     "date": "2026-12-05T08:35:00Z"
+     "tag": "v8.0.2",
+     "date": "2026-12-10T19:42:43Z"
     }
    },
    "links": {
@@ -17903,12 +17921,12 @@
     "https://raw.githubusercontent.com/FicusFicusov/CoralFlower/main/docs/images/scale.png"
    ],
    "install": {
-    "url": "https://github.com/FicusFicusov/CoralFlower/releases/download/v8.0.1/coralflower-8.0.1.fwsc",
-    "file": "coralflower-8.0.1.fwsc",
-    "version": "v8.0.1",
+    "url": "https://github.com/FicusFicusov/CoralFlower/releases/download/v8.0.2/coralflower-8.0.2.fwsc",
+    "file": "coralflower-8.0.2.fwsc",
+    "version": "v8.0.2",
     "source": "release",
     "size": 610313,
-    "sha256": "ba1fdd6af8a47e32cef72477a1bfbdced3396002b59b4b9347bda98bca6597ab",
+    "sha256": "73aa165f10e0340b53fe6d8b5b656b6e68ade46610bf0ef86aaabf9e91e594e1",
     "product": "FM-1_930"
    },
    "installPage": "https://ficusficusov.github.io/CoralFlower/",
@@ -18000,7 +18018,7 @@
    "github": {
     "owner": "zvenson",
     "repo": "obervave",
-    "stars": 81,
+    "stars": 82,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-05T00:09:33Z",
     "createdAt": "2026-10-13T08:25:23Z",
@@ -18052,9 +18070,9 @@
    "github": {
     "owner": "Rastapopolix",
     "repo": "tessera",
-    "stars": 41,
+    "stars": 42,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T17:57:03Z",
+    "pushedAt": "2026-12-10T19:47:25Z",
     "createdAt": "2026-10-11T21:24:13Z",
     "archived": false,
     "release": {
@@ -18273,7 +18291,7 @@
    "github": {
     "owner": "MikeTsak",
     "repo": "Evanders-Music-Box--FM-1-LARP-firmware",
-    "stars": 3,
+    "stars": 4,
     "license": null,
     "pushedAt": "2026-10-16T23:24:57Z",
     "createdAt": "2026-10-15T19:34:52Z",
@@ -18509,7 +18527,7 @@
    "github": {
     "owner": "AndrewGG88",
     "repo": "S1Vave",
-    "stars": 20,
+    "stars": 21,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-13T18:43:14Z",
     "createdAt": "2026-10-25T06:39:52Z",
@@ -18561,7 +18579,7 @@
    "github": {
     "owner": "AntonioAltea",
     "repo": "fmel-1",
-    "stars": 12,
+    "stars": 13,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-01T12:01:45Z",
     "createdAt": "2026-10-10T00:26:52Z",
@@ -18740,7 +18758,7 @@
     "repo": "caravel",
     "stars": 31,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-09T14:51:29Z",
+    "pushedAt": "2026-12-10T11:54:41Z",
     "createdAt": "2026-10-19T07:14:31Z",
     "archived": false,
     "release": {
@@ -18859,14 +18877,14 @@
    "github": {
     "owner": "charlesvestal",
     "repo": "fm1-loom",
-    "stars": 133,
+    "stars": 137,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-08T16:12:54Z",
+    "pushedAt": "2026-12-10T17:28:27Z",
     "createdAt": "2026-10-16T06:35:42Z",
     "archived": false,
     "release": {
-     "tag": "v0.25",
-     "date": "2026-12-05T08:59:12Z"
+     "tag": "v0.30",
+     "date": "2026-12-10T17:22:12Z"
     }
    },
    "links": {
@@ -18887,13 +18905,13 @@
     "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-chords.png"
    ],
    "install": {
-    "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.25/loom-0.25.fwsc",
-    "file": "loom-0.25.fwsc",
-    "version": "v0.25",
+    "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.30/loom-0.30.fwsc",
+    "file": "loom-0.30.fwsc",
+    "version": "v0.30",
     "source": "release",
     "size": 723220,
-    "sha256": "f3afe1ba732997dd9d913c01c626a4bcbc33898ad52ce0801f107413961ab7a2",
-    "product": "FM-1_10002500"
+    "sha256": "1058618c07ecf1565adfcb1a5fa45026b8659b22e999817e2f494ff82feba596",
+    "product": "FM-1_10003000"
    },
    "installPage": "https://charlesvestal.github.io/fm1-loom/install/",
    "quality": {
@@ -19186,7 +19204,7 @@
    "github": {
     "owner": "De-Pattern",
     "repo": "Ravel_FM1",
-    "stars": 38,
+    "stars": 39,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-28T10:46:54Z",
     "createdAt": "2026-10-19T14:05:52Z",
@@ -20076,7 +20094,7 @@
     "repo": "Fantasma",
     "stars": 6,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-01T17:44:11Z",
+    "pushedAt": "2026-12-10T14:52:52Z",
     "createdAt": "2026-10-16T07:02:04Z",
     "archived": false,
     "release": {
@@ -20138,7 +20156,7 @@
     "repo": "Golana",
     "stars": 14,
     "license": "GPL-3.0",
-    "pushedAt": "2026-10-26T11:17:52Z",
+    "pushedAt": "2026-12-10T14:52:54Z",
     "createdAt": "2026-10-12T21:42:24Z",
     "archived": false,
     "release": {
@@ -20393,13 +20411,13 @@
     "https://raw.githubusercontent.com/glvno/matryoshka/HEAD/docs/saw_mod2.png"
    ],
    "install": {
-    "url": "https://github.com/glvno/matryoshka/releases/download/v1.39.1/matryoshka-1.39.1.fwsc",
-    "file": "matryoshka-1.39.1.fwsc",
-    "version": "v1.39.1",
+    "url": "https://github.com/glvno/matryoshka/releases/download/v1.40.0/matryoshka-1.40.0.fwsc",
+    "file": "matryoshka-1.40.0.fwsc",
+    "version": "v1.40.0",
     "source": "release",
     "size": 610612,
-    "sha256": "039ccee2d5a331a5109461ee59a81642621b36288ec4d65ecffcd3e982203bdb",
-    "product": "FM-1_7013901"
+    "sha256": "1ccc16beab00232eae7320b07b4478df908d8f484bb0c7be0d9694d2fb076172",
+    "product": "FM-1_7014000"
    },
    "quality": {
     "tier": "top",
@@ -21213,12 +21231,12 @@
     "https://raw.githubusercontent.com/joakimeriksson/fm1-dock/main/docs/media/screen_cs1.png"
    ],
    "install": {
-    "url": "https://github.com/joakimeriksson/fm1-dock/releases/download/v1.1.1/fm1-dock-1.1.1-analog.fwsc",
-    "file": "fm1-dock-1.1.1-analog.fwsc",
-    "version": "v1.1.1",
+    "url": "https://github.com/joakimeriksson/fm1-dock/releases/download/v1.1.2/fm1-dock-1.1.2-analog.fwsc",
+    "file": "fm1-dock-1.1.2-analog.fwsc",
+    "version": "v1.1.2",
     "source": "release",
     "size": 611118,
-    "sha256": "a6e3dc56d0ebd12e4140ff531fb873b499c1b72793091d70c60a199ba41b4d2f",
+    "sha256": "95b3a2c48446fc8241eb694e57334349ddb2d972e535098bb493e690fc9bebdc",
     "product": "FM-1_921"
    },
    "installPage": "https://joakimeriksson.github.io/fm1-dock/#install",
@@ -22245,6 +22263,9 @@
     "alt": "AmbWave running in the emulator",
     "display": true
    },
+   "screens": [
+    "/screens/m-vave/fm-1/ambwave.png"
+   ],
    "install": {
     "url": "https://github.com/mentalcells/ambwave/releases/download/v0.1.0/ambwave-0.1.0.fwsc",
     "file": "ambwave-0.1.0.fwsc",
@@ -22255,10 +22276,6 @@
     "product": "FM-1_900"
    },
    "installPage": "https://mentalcells.github.io/ambwave/install/",
-   "sharedImageOf": "m-vave/fm-1/felucca",
-   "screens": [
-    "/screens/m-vave/fm-1/ambwave.png"
-   ],
    "quality": {
     "tier": "normal",
     "score": 10,
@@ -22409,7 +22426,7 @@
     "release": null
    },
    "image": null,
-   "screens": [],
+   "sharedImageOf": "m-vave/fm-1/felucca",
    "quality": {
     "tier": "experiment",
     "score": 2,
@@ -22909,11 +22926,10 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/OllieNicklinUK/switchblade/main/assets/switchblade_logo.jpg",
-    "alt": "",
-    "logo": "dark"
+    "src": "/screens/m-vave/fm-1/switch-blade.png",
+    "alt": "Switch Blade running in the emulator",
+    "display": true
    },
-   "screens": [],
    "install": {
     "url": "https://github.com/OllieNicklinUK/switchblade/releases/download/v2.0/switchblade-2.0.fwsc",
     "file": "switchblade-2.0.fwsc",
@@ -22923,15 +22939,19 @@
     "sha256": "ac019cb5b67ba4ef3f5bf9e25854be1c18c8b82fc765256901e01805460edd91",
     "product": "FM-1_9420"
    },
+   "sharedImageOf": "m-vave/fm-1/felucca",
    "quality": {
     "tier": "normal",
-    "score": 8,
-    "picture": "weak",
+    "score": 6,
+    "picture": "none",
     "reasons": [
-     "weak picture"
+     "no picture"
     ]
    },
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "screens": [
+    "/screens/m-vave/fm-1/switch-blade.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/carnac-os",
@@ -23738,12 +23758,12 @@
     "https://raw.githubusercontent.com/ruppert/organvave/main/docs/mockups/screen_drive.png"
    ],
    "install": {
-    "url": "https://github.com/ruppert/organvave/releases/download/v1.0.1/organvave-fm1-v1.0.1.fwsc",
-    "file": "organvave-fm1-v1.0.1.fwsc",
-    "version": "v1.0.1",
+    "url": "https://github.com/ruppert/organvave/releases/download/v.1.1.0/organvave-fm1-v1.1.0.fwsc",
+    "file": "organvave-fm1-v1.1.0.fwsc",
+    "version": "v.1.1.0",
     "source": "release",
     "size": 610223,
-    "sha256": "a551e39769fe25b59a92b6c04bd764a20a919ef22850278e98c789c5cb059e2e",
+    "sha256": "9f5596b511a5c1dcd202348cf10668f8957a5e300183558aee220ec8c84b221d",
     "product": "FM-1_800"
    },
    "quality": {
@@ -25431,19 +25451,19 @@
    },
    "screens": [
     "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/media/screen-home.webp",
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/github/media/screen-home.webp",
     "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/img/page_home.png",
     "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_home.png",
     "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/_t_play.png",
-    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/home.png",
-    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/pg_home.png"
+    "https://raw.githubusercontent.com/MarcGoudy/guru-600/HEAD/tools/notice/shots/home.png"
    ],
    "install": {
-    "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.7.0/guru-600-1.7.0.fwsc",
-    "file": "guru-600-1.7.0.fwsc",
-    "version": "v1.7.0",
+    "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.8.0/guru-600-1.8.0.fwsc",
+    "file": "guru-600-1.8.0.fwsc",
+    "version": "v1.8.0",
     "source": "release",
     "size": 695828,
-    "sha256": "a7df7a196eec208130c4dcdcb51a8596e6d5ee9674effee287e08e765a0d54f7",
+    "sha256": "c74f26a6afa0b3a43c8364ac64f595abc8f69fbd5ddc7c0577cac2c6bec4497d",
     "product": "FM-1_600600"
    },
    "installPage": "https://marcgoudy.github.io/guru-600/webapp/installer/",
@@ -26355,15 +26375,17 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/entitymar/MVAVE-M-UPGRADE-decompiled/main/Resources/Pic/Smk25.png",
+    "alt": ""
+   },
    "screens": [],
    "quality": {
     "tier": "experiment",
-    "score": 1,
-    "picture": "none",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license",
      "0 stars"
     ]
@@ -27079,7 +27101,7 @@
    "github": {
     "owner": "aroum",
     "repo": "fm1-custom-fw",
-    "stars": 454,
+    "stars": 456,
     "license": null,
     "pushedAt": "2026-12-09T16:41:47Z",
     "createdAt": "2026-07-25T16:57:18Z",
@@ -27606,17 +27628,15 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/HyruleanHero1988/FM-1-Swap/main/docs/images/logo.png",
-    "alt": "",
-    "logo": "dark"
+    "src": "https://raw.githubusercontent.com/HyruleanHero1988/FM-1-Swap/main/docs/images/device-midi.jpg",
+    "alt": ""
    },
    "screens": [],
    "quality": {
-    "tier": "normal",
-    "score": 8,
-    "picture": "weak",
+    "tier": "top",
+    "score": 11,
+    "picture": "good",
     "reasons": [
-     "weak picture",
      "no license"
     ]
    },
@@ -31015,11 +31035,11 @@
    },
    "screens": [
     "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/smk37-home.png",
-    "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/home.png",
     "https://raw.githubusercontent.com/aarongrando/JamesOS/main/assets/jamesos-start.png",
     "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-block.png",
     "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-chord-step.png",
-    "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-lfo-sync.png"
+    "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-lfo-sync.png",
+    "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-punch.png"
    ],
    "install": {
     "url": "https://github.com/aarongrando/JamesOS/releases/download/v1.0.1/JamesOS-1.0.1-build-3597.fwsc",
@@ -32286,13 +32306,13 @@
     "/screens/m-vave/fm-1/perilcrosser.png"
    ],
    "install": {
-    "url": "https://github.com/PerilCrosser/perilcrosser-fm1/releases/download/v1.0.0/perilcrosser-1.0.0.fwsc",
-    "file": "perilcrosser-1.0.0.fwsc",
-    "version": "v1.0.0",
+    "url": "https://github.com/PerilCrosser/perilcrosser-fm1/releases/download/v1.1.0/perilcrosser-1.1.0.fwsc",
+    "file": "perilcrosser-1.1.0.fwsc",
+    "version": "v1.1.0",
     "source": "release",
     "size": 611496,
-    "sha256": "4cb5e4d80921d8e17056153f5c10cd2a0d7841db596ad196a08e2665265429d0",
-    "product": "FM-1_70010000"
+    "sha256": "5c5796b27c833b221cf20573719462eae725c22c4036dbbfc0cf265483e0bfef",
+    "product": "FM-1_70010100"
    },
    "installPage": "https://perilcrosser.github.io/perilcrosser-fm1/install/",
    "quality": {
@@ -33284,8 +33304,8 @@
     "manual": "https://jazzyrhythmer.github.io/mpc-sample/manual/quickstart.html"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/update-030.jpg",
-    "alt": "RHYTHMER OS 0.3.0 release film"
+    "src": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/your-first-groove-v4.jpg",
+    "alt": "Watch Your first groove with RHYTHMER OS — click to play the film"
    },
    "quality": {
     "tier": "top",
@@ -34240,17 +34260,15 @@
     "manual": "https://github.com/michaeltietjen/digiglide/blob/HEAD/MANUAL.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/michaeltietjen/digiglide/main/assets/logo/digiglide-wordmark-on-dark.svg",
-    "alt": "",
-    "logo": "dark"
+    "src": "https://raw.githubusercontent.com/michaeltietjen/digiglide/main/assets/boot/preview.gif",
+    "alt": ""
    },
    "quality": {
     "tier": "experiment",
-    "score": 3,
-    "picture": "weak",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "weak picture",
      "1 stars"
     ]
    },
@@ -34319,14 +34337,18 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/jmamma/MDX/main/assets/mdx-logo.svg",
+    "alt": "",
+    "logo": "dark"
+   },
    "quality": {
     "tier": "normal",
-    "score": 5,
-    "picture": "none",
+    "score": 7,
+    "picture": "weak",
     "reasons": [
      "no release",
-     "no picture",
+     "weak picture",
      "no license"
     ]
    },
@@ -34359,14 +34381,15 @@
      "date": "2026-11-14T06:25:18Z"
     }
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/radekdymacz/mdmm/HEAD/doc/modern-ux/p7-shots/syx-preview.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 7,
-    "picture": "none",
-    "reasons": [
-     "no picture"
-    ]
+    "tier": "top",
+    "score": 12,
+    "picture": "good",
+    "reasons": []
    },
    "added": "2026-12-06"
   },
@@ -34668,14 +34691,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/nordseele/otype-docs/main/og.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "experiment",
-    "score": 1,
-    "picture": "none",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "no license",
      "0 stars"
     ]
@@ -34902,14 +34927,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/gregsadetsky/lxr02-recomp/main/4.web/site/og.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "experiment",
-    "score": 1,
-    "picture": "none",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "short description",
      "2 stars"
     ]
@@ -35471,17 +35498,15 @@
     "release": null
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/nzimas/steamroller/main/website/assets/apps/vascular/icon.png",
-    "alt": "",
-    "logo": "dark"
+    "src": "https://raw.githubusercontent.com/nzimas/steamroller/main/website/assets/apps/vascular/palette.jpg",
+    "alt": ""
    },
    "quality": {
     "tier": "experiment",
-    "score": 3,
-    "picture": "weak",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "weak picture",
      "no license",
      "2 stars"
     ]
@@ -35550,16 +35575,14 @@
     "archived": false,
     "release": null
    },
-   "image": {
-    "src": "https://raw.githubusercontent.com/sloppyjoo/freeplay/HEAD/screens/slicer_main.png",
-    "alt": "The new slicer"
-   },
+   "image": null,
    "quality": {
-    "tier": "normal",
-    "score": 8,
-    "picture": "good",
+    "tier": "experiment",
+    "score": 3,
+    "picture": "none",
     "reasons": [
      "no release",
+     "no picture",
      "no license"
     ]
    },
@@ -35638,13 +35661,15 @@
    "links": {
     "manual": "https://github.com/cliffordmanasseh/moth/blob/HEAD/docs/MANUAL.md"
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/cliffordmanasseh/moth/main/docs/manual/img/gen_09_liquid.png",
+    "alt": ""
+   },
    "quality": {
-    "tier": "normal",
-    "score": 5,
-    "picture": "none",
+    "tier": "top",
+    "score": 10,
+    "picture": "good",
     "reasons": [
-     "no picture",
      "brand new"
     ]
    },
@@ -35674,14 +35699,16 @@
     "archived": false,
     "release": null
    },
-   "image": null,
+   "image": {
+    "src": "https://raw.githubusercontent.com/cliffordmanasseh/moth-sdk/main/sim/golden/hello/hello.png",
+    "alt": ""
+   },
    "quality": {
     "tier": "experiment",
-    "score": 1,
-    "picture": "none",
+    "score": 6,
+    "picture": "good",
     "reasons": [
      "no release",
-     "no picture",
      "1 stars",
      "brand new"
     ]
