@@ -34,6 +34,7 @@ const DISCOVER_CACHE = path.join(ROOT, "data", "discover-cache.json");
 const QUALITY_CACHE = path.join(ROOT, "data", "quality-cache.json");
 const STARS_HISTORY = path.join(ROOT, "data", "stars-history.json");
 const RECENT_OUT = path.join(ROOT, "src", "data", "recent-stars.json");
+const OWN_ENTRIES = path.join(ROOT, "src", "data", "own-entries.json");
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const SKIP_SECTIONS = new Set(["Latest additions", "Contents", "Communities", "Related lists", "Contributing"]);
@@ -266,6 +267,10 @@ async function main() {
     }
   }
   console.log(`FM-1 lists: ${mergeFm1(entries, ...extra)} projects the main list doesn't have`);
+  // The owner's own entries, for firmware that is not on GitHub (owner, 2026-12-10: SHRUB by Steve Duda).
+  const own = existsSync(OWN_ENTRIES) ? JSON.parse(await readFile(OWN_ENTRIES, "utf8")).entries ?? [] : [];
+  for (const e of own) entries.push({ external: false, ...e });
+  console.log(`Own entries: ${own.length}`);
   const devices = [...new Map(entries.map((e) => [`${slugify(e.brand)}/${slugify(e.device)}`, { brand: { name: e.brand }, device: { slug: slugify(e.device), name: e.device } }])).values()];
   console.log(`GitHub search: ${mergeFm1(entries, await discover(devices, TOKEN, DISCOVER_CACHE))} new projects`);
   const cache = await enrich(entries);
@@ -342,6 +347,8 @@ async function main() {
         ? { owner: repo.owner, repo: repo.repo, stars: g.stars ?? null, license: g.license ?? null, pushedAt: g.pushedAt ?? null, createdAt: g.createdAt ?? null, archived: !!g.archived, release: g.release ?? null }
         : repo ? { owner: repo.owner, repo: repo.repo, stars: null, license: null, pushedAt: null, archived: false, release: null } : null,
     };
+    // Picture, links, installer, maker, version and license of an own entry come from src/data/own-entries.json.
+    if (e.own) Object.assign(fw, e.own);
     firmwares.push(fw);
     const d = b.devices.get(deviceSlug);
     d.count++;
@@ -371,7 +378,8 @@ async function main() {
 
   // On devices that install from the browser, only firmwares with a ready package are listed
   // (owner's decision): a project that is only source code can't be tried or installed here.
-  const hidden = catalog.firmwares.filter((f) => f.kind === "firmware" && INSTALL_MODELS[`${f.brand}/${f.device}`] && !f.install);
+  // A maker's own browser installer counts too (own entries such as SHRUB).
+  const hidden = catalog.firmwares.filter((f) => f.kind === "firmware" && INSTALL_MODELS[`${f.brand}/${f.device}`] && !f.install && !f.installPage);
   if (hidden.length) {
     const drop = new Set(hidden.map((f) => f.id));
     catalog.firmwares = catalog.firmwares.filter((f) => !drop.has(f.id));

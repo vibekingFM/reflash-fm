@@ -7466,7 +7466,7 @@
     }
   },
   "genkigenki/speak37": {
-    "fetchedAt": "2026-12-07T15:35:39.921Z",
+    "fetchedAt": "2026-12-10T16:36:56.506Z",
     "fullName": "genkigenki/Speak37",
     "fork": false,
     "stars": 8,
@@ -7490,7 +7490,7 @@
     }
   },
   "genkigenki/erik37": {
-    "fetchedAt": "2026-12-08T15:37:48.502Z",
+    "fetchedAt": "2026-12-10T16:36:56.794Z",
     "fullName": "genkigenki/erik37",
     "fork": false,
     "stars": 32,
@@ -7507,12 +7507,12 @@
     }
   },
   "glvno/matryoshka": {
-    "fetchedAt": "2026-12-08T15:37:48.955Z",
+    "fetchedAt": "2026-12-10T16:36:57.039Z",
     "fullName": "glvno/matryoshka",
     "fork": false,
     "stars": 15,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-08T07:37:35Z",
+    "pushedAt": "2026-12-10T12:59:45Z",
     "createdAt": "2026-10-13T02:54:29Z",
     "archived": false,
     "topics": [],
@@ -7524,10 +7524,10 @@
     }
   },
   "grimmbient/grimm": {
-    "fetchedAt": "2026-12-08T15:37:49.512Z",
+    "fetchedAt": "2026-12-10T16:36:57.341Z",
     "fullName": "GRiMMBIENT/grimm",
     "fork": false,
-    "stars": 71,
+    "stars": 72,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-30T01:26:06Z",
     "createdAt": "2026-10-17T20:03:52Z",
@@ -7552,7 +7552,7 @@
     }
   },
   "guizmoh/kawa-tracker-fm1": {
-    "fetchedAt": "2026-12-08T15:37:49.934Z",
+    "fetchedAt": "2026-12-10T16:36:57.596Z",
     "fullName": "Guizmoh/Kawa-Tracker-Fm1",
     "fork": false,
     "stars": 19,
@@ -7569,7 +7569,7 @@
     }
   },
   "hericdk/nomanskyfm": {
-    "fetchedAt": "2026-12-08T15:37:50.450Z",
+    "fetchedAt": "2026-12-10T16:36:57.845Z",
     "fullName": "hericdk/nomanskyFM",
     "fork": false,
     "stars": 9,
@@ -7586,7 +7586,7 @@
     }
   },
   "hirakos999/modelar": {
-    "fetchedAt": "2026-12-08T15:37:50.964Z",
+    "fetchedAt": "2026-12-10T16:36:58.097Z",
     "fullName": "hirakos999/MODELAR",
     "fork": false,
     "stars": 1,
@@ -7603,7 +7603,7 @@
     }
   },
   "hiroikezawa/brutal-fm": {
-    "fetchedAt": "2026-12-08T15:37:51.426Z",
+    "fetchedAt": "2026-12-10T16:36:58.379Z",
     "fullName": "hiroikezawa/brutal-fm",
     "fork": false,
     "stars": 2,
@@ -7620,7 +7620,7 @@
     }
   },
   "i-am-maxpower/drift-fm1": {
-    "fetchedAt": "2026-12-08T15:37:51.849Z",
+    "fetchedAt": "2026-12-10T16:36:58.699Z",
     "fullName": "I-am-MaxPower/drift-fm1",
     "fork": false,
     "stars": 1,
@@ -7634,7 +7634,7 @@
     "release": null
   },
   "impossibleknot/bongo-cat-studio": {
-    "fetchedAt": "2026-12-08T15:37:52.366Z",
+    "fetchedAt": "2026-12-10T16:36:58.976Z",
     "fullName": "ImpossibleKnot/bongo-cat-studio",
     "fork": false,
     "stars": 1,
@@ -7656,7 +7656,7 @@
     "release": null
   },
   "inigohernandez/demake-synth": {
-    "fetchedAt": "2026-12-08T15:37:52.819Z",
+    "fetchedAt": "2026-12-10T16:36:59.213Z",
     "fullName": "InigoHernandez/demake-synth",
     "fork": false,
     "stars": 4,
@@ -7673,10 +7673,10 @@
     }
   },
   "inigohernandez/mono2k": {
-    "fetchedAt": "2026-12-08T15:37:53.280Z",
+    "fetchedAt": "2026-12-10T16:36:59.455Z",
     "fullName": "InigoHernandez/mono2k",
     "fork": false,
-    "stars": 39,
+    "stars": 41,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-20T14:47:42Z",
     "createdAt": "2026-10-16T19:31:42Z",
@@ -7690,7 +7690,7 @@
     }
   },
   "isod89/clipper-fm1": {
-    "fetchedAt": "2026-12-08T15:37:53.700Z",
+    "fetchedAt": "2026-12-10T16:36:59.813Z",
     "fullName": "isod89/clipper-fm1",
     "fork": false,
     "stars": 97,
@@ -7707,7 +7707,7 @@
     }
   },
   "jackiealacrity2373/fm1-j6": {
-    "fetchedAt": "2026-12-08T15:37:54.183Z",
+    "fetchedAt": "2026-12-10T16:37:00.043Z",
     "fullName": "JackieAlacrity2373/fm1-j6",
     "fork": false,
     "stars": 2,
@@ -7724,7 +7724,7 @@
     }
   },
   "jamesusmusic/fm1-studio-tess": {
-    "fetchedAt": "2026-12-08T15:37:54.687Z",
+    "fetchedAt": "2026-12-10T16:37:00.299Z",
     "fullName": "jamesusmusic/fm1-studio-tess",
     "fork": false,
     "stars": 0,
@@ -7738,10 +7738,10 @@
     "release": null
   },
   "jartificer/fm1-gm": {
-    "fetchedAt": "2026-12-08T15:37:55.181Z",
+    "fetchedAt": "2026-12-10T16:37:00.554Z",
     "fullName": "jartificer/fm1-gm",
     "fork": false,
-    "stars": 15,
+    "stars": 16,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-08T11:33:56Z",
     "createdAt": "2026-10-18T09:49:20Z",
@@ -7755,7 +7755,7 @@
     }
   },
   "jiripisa/fm1-berlinan": {
-    "fetchedAt": "2026-12-08T15:37:55.606Z",
+    "fetchedAt": "2026-12-10T16:37:00.818Z",
     "fullName": "jiripisa/fm1-berlinan",
     "fork": false,
     "stars": 6,
@@ -7772,12 +7772,12 @@
     }
   },
   "joakimeriksson/fm1-dock": {
-    "fetchedAt": "2026-12-08T15:37:56.079Z",
+    "fetchedAt": "2026-12-10T16:37:01.136Z",
     "fullName": "joakimeriksson/fm1-dock",
     "fork": false,
-    "stars": 79,
+    "stars": 80,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T23:40:24Z",
+    "pushedAt": "2026-12-09T22:15:48Z",
     "createdAt": "2026-10-21T18:49:37Z",
     "archived": false,
     "topics": [
@@ -7797,7 +7797,7 @@
     }
   },
   "joakimeriksson/fm1-sid": {
-    "fetchedAt": "2026-12-08T15:37:56.564Z",
+    "fetchedAt": "2026-12-10T16:37:01.401Z",
     "fullName": "joakimeriksson/fm1-sid",
     "fork": false,
     "stars": 3,
@@ -7814,7 +7814,7 @@
     }
   },
   "joakimeriksson/scintilla-fm1": {
-    "fetchedAt": "2026-12-08T15:37:57.017Z",
+    "fetchedAt": "2026-12-10T16:37:01.642Z",
     "fullName": "joakimeriksson/scintilla-fm1",
     "fork": false,
     "stars": 3,
@@ -7831,7 +7831,7 @@
     }
   },
   "jsmith13/fm_lab": {
-    "fetchedAt": "2026-12-08T15:37:57.538Z",
+    "fetchedAt": "2026-12-10T16:37:01.902Z",
     "fullName": "jsmith13/fm_lab",
     "fork": false,
     "stars": 33,
@@ -7848,7 +7848,7 @@
     }
   },
   "jsopdebeeck/fm1-delrio": {
-    "fetchedAt": "2026-12-08T15:37:58.041Z",
+    "fetchedAt": "2026-12-10T16:37:02.252Z",
     "fullName": "jsopdebeeck/fm1-delrio",
     "fork": false,
     "stars": 4,
@@ -7865,7 +7865,7 @@
     }
   },
   "justynroberts/fm1-finton": {
-    "fetchedAt": "2026-12-08T15:37:58.530Z",
+    "fetchedAt": "2026-12-10T16:37:02.548Z",
     "fullName": "justynroberts/fm1-finton",
     "fork": false,
     "stars": 0,
@@ -7879,7 +7879,7 @@
     "release": null
   },
   "kayman18/fm1-genamb": {
-    "fetchedAt": "2026-12-08T15:37:58.975Z",
+    "fetchedAt": "2026-12-10T16:37:02.821Z",
     "fullName": "Kayman18/FM1-genAMB",
     "fork": false,
     "stars": 0,
@@ -7896,7 +7896,7 @@
     }
   },
   "keyboy250/fm1-x0x-acultur8": {
-    "fetchedAt": "2026-12-08T15:37:59.600Z",
+    "fetchedAt": "2026-12-10T16:37:03.189Z",
     "fullName": "keyboy250/fm1-x0x-acultur8",
     "fork": true,
     "stars": 1,
@@ -7910,7 +7910,7 @@
     "release": null
   },
   "kidbee85-beep/amb-1-evolved": {
-    "fetchedAt": "2026-12-08T15:38:00.067Z",
+    "fetchedAt": "2026-12-10T16:37:03.472Z",
     "fullName": "kidbee85-beep/AMB-1-Evolved",
     "fork": false,
     "stars": 3,
@@ -7927,7 +7927,7 @@
     }
   },
   "kidbee85-beep/bunker-evolved": {
-    "fetchedAt": "2026-12-08T15:38:00.589Z",
+    "fetchedAt": "2026-12-10T16:37:03.736Z",
     "fullName": "kidbee85-beep/bunker-evolved",
     "fork": false,
     "stars": 2,
@@ -7944,7 +7944,7 @@
     }
   },
   "kidbee85-beep/cut-a-dor-release": {
-    "fetchedAt": "2026-12-08T15:38:01.087Z",
+    "fetchedAt": "2026-12-10T16:37:03.990Z",
     "fullName": "kidbee85-beep/cut-a-dor-release",
     "fork": false,
     "stars": 4,
@@ -7961,7 +7961,7 @@
     }
   },
   "kpalaniuk/gnomad-firmware": {
-    "fetchedAt": "2026-12-08T15:38:01.565Z",
+    "fetchedAt": "2026-12-10T16:37:04.326Z",
     "fullName": "kpalaniuk/gnomad-firmware",
     "fork": false,
     "stars": 6,
@@ -7991,7 +7991,7 @@
     }
   },
   "leonardomirabal/frodhes": {
-    "fetchedAt": "2026-12-08T15:38:02.011Z",
+    "fetchedAt": "2026-12-10T16:37:04.586Z",
     "fullName": "leonardoMirabal/frodhes",
     "fork": false,
     "stars": 20,
@@ -8021,7 +8021,7 @@
     }
   },
   "llozd/bytemania": {
-    "fetchedAt": "2026-12-08T15:38:02.526Z",
+    "fetchedAt": "2026-12-10T16:37:04.888Z",
     "fullName": "llozd/bytemania",
     "fork": false,
     "stars": 6,
@@ -8038,7 +8038,7 @@
     }
   },
   "lxxero/oplbox": {
-    "fetchedAt": "2026-12-08T15:38:02.928Z",
+    "fetchedAt": "2026-12-10T16:37:05.152Z",
     "fullName": "LXXero/oplbox",
     "fork": false,
     "stars": 1,
@@ -8055,7 +8055,7 @@
     }
   },
   "marcocasanova00/amaru-os": {
-    "fetchedAt": "2026-12-08T15:38:03.576Z",
+    "fetchedAt": "2026-12-10T16:37:05.410Z",
     "fullName": "MarcoCasanova00/amaru-os",
     "fork": false,
     "stars": 0,
@@ -8069,7 +8069,7 @@
     "release": null
   },
   "marksweiss/tastywaves": {
-    "fetchedAt": "2026-12-08T15:38:04.035Z",
+    "fetchedAt": "2026-12-10T16:37:05.661Z",
     "fullName": "marksweiss/tastywaves",
     "fork": false,
     "stars": 7,
@@ -8095,7 +8095,7 @@
     }
   },
   "markterm/monohull": {
-    "fetchedAt": "2026-12-08T15:38:04.509Z",
+    "fetchedAt": "2026-12-10T16:37:05.919Z",
     "fullName": "markterm/monohull",
     "fork": false,
     "stars": 1,
@@ -8112,7 +8112,7 @@
     }
   },
   "megagott/launchparty-fm1": {
-    "fetchedAt": "2026-12-08T15:38:05.020Z",
+    "fetchedAt": "2026-12-10T16:37:06.179Z",
     "fullName": "megagott/launchparty-fm1",
     "fork": false,
     "stars": 0,
@@ -8126,7 +8126,7 @@
     "release": null
   },
   "mentalcells/ambwave": {
-    "fetchedAt": "2026-12-08T15:38:05.503Z",
+    "fetchedAt": "2026-12-10T16:37:06.476Z",
     "fullName": "mentalcells/ambwave",
     "fork": false,
     "stars": 1,
@@ -8143,7 +8143,7 @@
     }
   },
   "mhellar/numetal-skratchmaster-pro-fm1": {
-    "fetchedAt": "2026-12-08T15:38:05.940Z",
+    "fetchedAt": "2026-12-10T16:37:06.753Z",
     "fullName": "mhellar/numetal-skratchmaster-pro-fm1",
     "fork": false,
     "stars": 6,
@@ -8171,7 +8171,7 @@
     }
   },
   "michaeljsmalley/synthesthetic": {
-    "fetchedAt": "2026-12-08T15:38:06.503Z",
+    "fetchedAt": "2026-12-10T16:37:07.023Z",
     "fullName": "michaeljsmalley/synthesthetic",
     "fork": false,
     "stars": 6,
@@ -8199,7 +8199,7 @@
     "release": null
   },
   "monch1962/mvave-fm1-mpe": {
-    "fetchedAt": "2026-12-08T15:38:06.952Z",
+    "fetchedAt": "2026-12-10T16:37:07.266Z",
     "fullName": "monch1962/mvave-fm1-mpe",
     "fork": false,
     "stars": 0,
@@ -8213,7 +8213,7 @@
     "release": null
   },
   "mr-roboto/fm1-x0x-rmx": {
-    "fetchedAt": "2026-12-08T15:38:07.598Z",
+    "fetchedAt": "2026-12-10T16:37:07.622Z",
     "fullName": "Mr-Roboto/fm1-x0x-rmx",
     "fork": true,
     "stars": 7,
@@ -8230,12 +8230,12 @@
     }
   },
   "nacsez/fmer": {
-    "fetchedAt": "2026-12-08T15:38:08.031Z",
+    "fetchedAt": "2026-12-10T16:37:07.871Z",
     "fullName": "Nacsez/FMER",
     "fork": false,
     "stars": 9,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-04T13:03:50Z",
+    "pushedAt": "2026-12-09T13:24:18Z",
     "createdAt": "2026-10-16T05:37:42Z",
     "archived": false,
     "topics": [
@@ -8254,7 +8254,7 @@
     }
   },
   "narti-live/fm1-fm-plaits": {
-    "fetchedAt": "2026-12-08T15:38:08.443Z",
+    "fetchedAt": "2026-12-10T16:37:08.121Z",
     "fullName": "Narti-Live/fm1-fm-plaits",
     "fork": false,
     "stars": 1,
@@ -8268,7 +8268,7 @@
     "release": null
   },
   "nicholaspratt/prysm": {
-    "fetchedAt": "2026-12-08T15:38:08.937Z",
+    "fetchedAt": "2026-12-10T16:37:08.404Z",
     "fullName": "NicholasPratt/Prysm",
     "fork": false,
     "stars": 0,
@@ -8285,7 +8285,7 @@
     }
   },
   "norfolkhacker/braindancer": {
-    "fetchedAt": "2026-12-08T15:38:09.382Z",
+    "fetchedAt": "2026-12-10T16:37:08.655Z",
     "fullName": "NorfolkHacker/braindancer",
     "fork": false,
     "stars": 2,
@@ -8299,7 +8299,7 @@
     "release": null
   },
   "npi3pak/fm1-gator": {
-    "fetchedAt": "2026-12-08T15:38:10.900Z",
+    "fetchedAt": "2026-12-10T16:37:08.896Z",
     "fullName": "npi3pak/fm1-gator",
     "fork": false,
     "stars": 8,
@@ -8316,7 +8316,7 @@
     }
   },
   "nzimas/bigorna": {
-    "fetchedAt": "2026-12-08T15:38:11.377Z",
+    "fetchedAt": "2026-12-10T16:37:09.135Z",
     "fullName": "nzimas/bigorna",
     "fork": false,
     "stars": 16,
@@ -8339,7 +8339,7 @@
     "release": null
   },
   "nzimas/norilsk": {
-    "fetchedAt": "2026-12-08T15:38:11.862Z",
+    "fetchedAt": "2026-12-10T16:37:09.416Z",
     "fullName": "nzimas/norilsk",
     "fork": false,
     "stars": 3,
@@ -8364,12 +8364,12 @@
     "release": null
   },
   "ocean/estampie": {
-    "fetchedAt": "2026-12-08T15:38:12.389Z",
+    "fetchedAt": "2026-12-10T16:37:09.666Z",
     "fullName": "ocean/estampie",
     "fork": false,
-    "stars": 5,
+    "stars": 6,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-08T11:57:42Z",
+    "pushedAt": "2026-12-10T04:23:51Z",
     "createdAt": "2026-10-15T07:04:51Z",
     "archived": false,
     "topics": [],
@@ -8381,7 +8381,7 @@
     }
   },
   "ograndebe/fm1wheel": {
-    "fetchedAt": "2026-12-08T15:38:12.837Z",
+    "fetchedAt": "2026-12-10T16:37:09.932Z",
     "fullName": "ograndebe/fm1wheel",
     "fork": false,
     "stars": 2,
@@ -8404,26 +8404,26 @@
     }
   },
   "ollienicklinuk/switchblade": {
-    "fetchedAt": "2026-12-08T15:38:13.399Z",
+    "fetchedAt": "2026-12-10T16:37:10.187Z",
     "fullName": "OllieNicklinUK/switchblade",
     "fork": false,
-    "stars": 3,
+    "stars": 8,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-21T09:01:43Z",
+    "pushedAt": "2026-12-10T15:47:24Z",
     "createdAt": "2026-10-22T21:04:06Z",
     "archived": false,
     "topics": [],
     "homepage": "https://ollienicklin.com/switchblade/",
-    "description": "Switch Blade: free 4-synth firmware for the M-VAVE FM-1 (OB-Z, WAVE, NANO, JUNO). Built on Felucca. GPL-3.0.",
+    "description": "Switch Blade: free custom firmware for the M-VAVE FM-1 with 8 synth machines (OB-Z, WAVE, NANO, JUNO, MICRO, JP-Z, PRO-5, CZ-1). Run any four at once, one per MIDI channel, with 50 presets each, a rack-style UI, 16 scenes and performance FX. Built on Felucca. GPL-3.0.",
     "release": null
   },
   "joshbartlettband-web/album-fm1": {
-    "fetchedAt": "2026-12-08T15:38:13.848Z",
+    "fetchedAt": "2026-12-10T16:37:10.429Z",
     "fullName": "joshbartlettband-web/album-fm1",
     "fork": false,
     "stars": 1,
     "license": "MIT",
-    "pushedAt": "2026-11-17T06:41:21Z",
+    "pushedAt": "2026-12-09T19:53:32Z",
     "createdAt": "2026-10-24T01:48:04Z",
     "archived": false,
     "topics": [],
@@ -8432,7 +8432,7 @@
     "release": null
   },
   "owenkirby/carnac-os": {
-    "fetchedAt": "2026-12-08T15:38:14.387Z",
+    "fetchedAt": "2026-12-10T16:37:10.669Z",
     "fullName": "OwenKirby/carnac-os",
     "fork": false,
     "stars": 15,
@@ -8449,7 +8449,7 @@
     }
   },
   "pbarilla/chipbox": {
-    "fetchedAt": "2026-12-08T15:38:14.837Z",
+    "fetchedAt": "2026-12-10T16:37:10.916Z",
     "fullName": "pbarilla/chipbox",
     "fork": false,
     "stars": 12,

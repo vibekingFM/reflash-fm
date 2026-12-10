@@ -651,3 +651,20 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   dieses Browsers werden übernommen. Die alte Tabelle `likes` in Neon wird nicht mehr benutzt und kann gelöscht
   werden. Datenschutzseite angepasst.
 
+### Eigene Einträge ohne GitHub: SHRUB (Branch `shrub`)
+- **[Vorschau]** Inhaber 2026-12-10: „bitte in die Datenbank die Firmware von dem Serum 2 Programmierer auf, weil
+  diese wahnsinnig gut ist. Die ist nicht auf GitHub, sondern es gibt eine eigene Webseite … und schreibe dann
+  auch gleich noch einen Artikel“. SHRUB von Steve Duda (Xfer Records), https://shrub.audio, kostenlos, nicht
+  quelloffen, Beta. Rückfragen beantwortet: Screenshots von shrub.audio verwenden (laufen über unseren
+  Bild-Proxy), Einträge beim FM-1 **und** beim SMK-37, als **Editor's Pick** hervorheben.
+- Neu: `src/data/own-entries.json` für Firmware, die nicht auf GitHub und in keiner Liste steht. Der tägliche
+  Import nimmt sie wie jeden anderen Eintrag auf; Bild, Screens, Links (Demo, Editor, Anleitung), Installer des
+  Makers, Maker, Version, Lizenzhinweis, Release Notes und Feedback-Adresse stehen in der Datei. Version dort
+  von Hand nachziehen, wenn der Maker ein Update bringt (Stand: V2.02 vom 2026-12-09).
+- FM-1/SMK-37-Einträge ohne eigenes Paket bleiben sichtbar, wenn der Maker einen eigenen Browser-Installer hat.
+  Firmware-Seite zeigt bei eigenen Einträgen „by Steve Duda, Xfer Records“, „Made by …“ mit Link zur Website,
+  „Latest version“ und „License: Free, closed source“ statt GitHub-Angaben.
+- Stufe „Recommended“ für beide Einträge (die Automatik hätte mangels GitHub-Sternen „Experiment“ gewählt),
+  Editor's Pick bis 2026-12-24 (steht in „Best FM-1 firmwares“ vorn; Picks jetzt in der Reihenfolge aus /admin).
+  Artikel als Pick of the week: `/guides/shrub-serum-on-the-fm-1`, mit Quellen.
+

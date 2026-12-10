@@ -2098,5 +2098,33 @@
  "https://raw.githubusercontent.com/ruppert/organvave/main/docs/mockups/screen_home.png": {
   "hash": "1d813e5794c25fcfeb5496a5a5ef23bd45ce3b04",
   "at": "2026-12-09T18:05:40.064Z"
+ },
+ "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png": {
+  "hash": "b0fc7ad880949c0008acc6a6709bf5b7a4c077cf",
+  "at": "2026-12-10T16:37:52.962Z"
+ },
+ "https://raw.githubusercontent.com/karigardarsson/digitakt-ii-research/HEAD/qol/media/builder-selection.png": {
+  "hash": "c9f00cbfbc99a201afe1d754a4520e5fb99137f5",
+  "at": "2026-12-10T16:37:53.050Z"
+ },
+ "https://shrub.audio/art/screens/wavetables-in-3d.png": {
+  "hash": "802377a011752a971a5b1af209b6c365463ebcd0",
+  "at": "2026-12-10T16:37:53.077Z"
+ },
+ "https://github.com/9m6ck5g5sd-spec.png?size=96": {
+  "hash": "afd67a2198c0d763cfbf014daa2ae0c5361d38c0",
+  "at": "2026-12-10T16:37:53.094Z"
+ },
+ "https://shrub.audio/art/screens/serum-2-filters.png": {
+  "hash": "2164184b8d4c20f8c3799975d69079a9668aeac1",
+  "at": "2026-12-10T16:37:53.135Z"
+ },
+ "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/docs/images/patcher-0.1.0-done.png": {
+  "hash": "560d203d241ac09691a2cef9107cace1d2581d4d",
+  "at": "2026-12-10T16:37:53.146Z"
+ },
+ "https://raw.githubusercontent.com/stampman3000-jpg/mpc-tributary/HEAD/screenshots/tributary.png": {
+  "hash": "8f28839342959e4d3f6f772f77b8db6dc46daca9",
+  "at": "2026-12-10T16:37:53.170Z"
  }
 }

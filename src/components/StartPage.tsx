@@ -124,7 +124,8 @@ export function StartPage({
   const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
     [
-      ...scope.filter((c) => pickIds.has(c.id)),
+      // The owner's picks first, in the order set on /admin.
+      ...picks.map((p) => p.card).filter((c) => keys.includes(deviceOf(c))),
       ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || (b.recentStars ?? 0) - (a.recentStars ?? 0) || byStars(a, b) || byPicture(a, b)),
     ],
     ROW,

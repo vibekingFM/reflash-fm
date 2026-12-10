@@ -1,0 +1,57 @@
+{
+ "_about": "Entries the owner adds by hand, for firmware that is not on GitHub and not in the lists the import reads. The daily import (scripts/import-catalog.mjs) adds them like any other entry; picture, links, installer, maker, version and license come from here. Update version when the maker releases a new one.",
+ "entries": [
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "SHRUB",
+   "url": "https://shrub.audio/",
+   "category": "Synth",
+   "description": "Serum's maker Steve Duda (Xfer Records) shrank Serum for the FM-1: two wavetable oscillators, Serum filters and effects, a drum machine and a browser editor. Free, in beta.",
+   "own": {
+    "homepage": "https://shrub.audio/",
+    "maker": { "name": "Steve Duda", "org": "Xfer Records", "url": "https://xferrecords.com/" },
+    "version": { "tag": "V2.02", "date": "2026-12-09" },
+    "licenseNote": "Free, closed source",
+    "installPage": "https://shrub.audio/editor/install",
+    "image": { "src": "https://shrub.audio/art/screens/wavetables-in-3d.png", "alt": "SHRUB on the FM-1: oscillator A with its wavetable in 3D", "display": true },
+    "screens": [
+     "https://shrub.audio/art/screens/wavetables-in-3d.png",
+     "https://shrub.audio/art/screens/serum-2-filters.png",
+     "https://shrub.audio/art/screens/fx-rack.png",
+     "https://shrub.audio/art/screens/motion-sequencer.png",
+     "https://shrub.audio/art/screens/presets.png"
+    ],
+    "links": { "play": "https://shrub.audio/play", "editor": "https://shrub.audio/editor/", "manual": "https://shrub.audio/guide/" },
+    "notesPage": "https://shrub.audio/editor/notes.html",
+    "feedbackPage": "https://discord.gg/8fDZKYvARA"
+   }
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "SMK-37",
+   "name": "SHRUB",
+   "url": "https://shrub.audio/",
+   "category": "Synth",
+   "description": "Steve Duda's (Xfer Records) small Serum for the SMK-37 Elite and Pro: two wavetable oscillators, Serum filters and effects, a drum machine and a browser editor. Free, in beta.",
+   "own": {
+    "homepage": "https://shrub.audio/",
+    "maker": { "name": "Steve Duda", "org": "Xfer Records", "url": "https://xferrecords.com/" },
+    "version": { "tag": "V2.02", "date": "2026-12-09" },
+    "licenseNote": "Free, closed source",
+    "installPage": "https://shrub.audio/editor/installSMK.html",
+    "image": { "src": "https://shrub.audio/art/screens/serum-2-filters.png", "alt": "SHRUB: the filter page with an MG Ladder filter", "display": true },
+    "screens": [
+     "https://shrub.audio/art/screens/serum-2-filters.png",
+     "https://shrub.audio/art/screens/wavetables-in-3d.png",
+     "https://shrub.audio/art/screens/fx-rack.png",
+     "https://shrub.audio/art/screens/motion-sequencer.png",
+     "https://shrub.audio/art/screens/presets.png"
+    ],
+    "links": { "play": "https://shrub.audio/play", "editor": "https://shrub.audio/editor/", "manual": "https://shrub.audio/guide/" },
+    "notesPage": "https://shrub.audio/editor/notes.html",
+    "feedbackPage": "https://discord.gg/8fDZKYvARA"
+   }
+  }
+ ]
+}

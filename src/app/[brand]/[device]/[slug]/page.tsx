@@ -80,7 +80,8 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const isGitHub = !!g;
   const website = websiteOf(f);
   const screens = f.screens ?? [];
-  const installDevice = f.install ? INSTALL_DEVICES[`${b}/${d}`] : undefined;
+  // A package of ours, or the maker's own browser installer (own entries such as SHRUB have only that).
+  const installDevice = f.install || f.installPage ? INSTALL_DEVICES[`${b}/${d}`] : undefined;
   // Owner's decision ("Maker zuerst"): the maker's own installer first; ours only where there is none.
   const makerInstall = installDevice && f.installPage ? f.installPage : null;
   const installHere = Boolean(installDevice && f.installHere);
@@ -121,9 +122,13 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const images = screens.length ? screens : f.image ? [f.image.src] : [];
   const pixel = screens.length > 0 || !!f.image?.display;
   const player = playerHref(f);
-  const version = g?.release?.tag ?? f.install?.version;
+  const version = g?.release?.tag ?? f.install?.version ?? f.version?.tag;
 
-  const stats: { icon: React.ReactNode; label: string; value: string }[] = [
+  // Own entries (not on GitHub, src/data/own-entries.json) show the maker's version and license instead.
+  const stats: { icon: React.ReactNode; label: string; value: string }[] = !g && f.maker ? [
+    { icon: <Tag size={15} />, label: "Latest version", value: f.version ? `${f.version.tag}, ${relativeDays(f.version.date)}` : "See project page" },
+    { icon: <Scales size={15} />, label: "License", value: f.licenseNote ?? "See project page" },
+  ] : [
     { icon: <Star size={15} />, label: "GitHub stars", value: g?.stars != null ? g.stars.toLocaleString("en-US") : "Not fetched" },
     { icon: <Tag size={15} />, label: "Latest release", value: g?.release ? `${g.release.tag}, ${relativeDays(g.release.date)}` : "None yet" },
     { icon: <ClockCounterClockwise size={15} />, label: "Last code change", value: relativeDays(g?.pushedAt) ?? "Not fetched" },
@@ -197,6 +202,12 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               {f.name}
               {version && <span className="font-mono text-lg font-normal text-fg-3">{version}</span>}
             </h1>
+            {!g && f.maker && (
+              <p className="mt-3 mb-0 text-fg-2">
+                by <span className="font-medium text-fg">{f.maker.name}</span>
+                {f.maker.org && <span>, {f.maker.org}</span>}
+              </p>
+            )}
             {g && (
               <a href={`https://github.com/${g.owner}`} rel="noopener" className="mt-3 inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg">
                 {/* eslint-disable-next-line @next/next/no-img-element -- the maker's GitHub avatar */}
@@ -261,14 +272,14 @@ export default async function FirmwarePage({ params }: { params: Params }) {
       </div>
 
       <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
-        {f.install && installDevice && (makerInstall || installHere) ? (
+        {installDevice && (makerInstall || installHere) ? (
           <section id="install" aria-label={`Install ${f.name}`} className="scroll-mt-6 lg:col-span-7">
             {makerInstall && (
               <div className="mb-6 rounded-2xl border border-line bg-surface p-6">
                 <h2 className="m-0 mb-4 text-xl">Install {f.name}</h2>
                 {installDevice.model === "FM-1" && <FlashWarning />}
                 <p className="mt-2 mb-4 text-fg-2">
-                  {f.name} has its own installer, made by {g?.owner ?? "its maker"}. It can set up more than the firmware file,
+                  {f.name} has its own installer, made by {g?.owner ?? f.maker?.name ?? "its maker"}. It can set up more than the firmware file,
                   such as sounds and settings, and its maker knows it best. So the install happens there.
                 </p>
                 <a
@@ -291,7 +302,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
               </p>
             )}
-            {installHere && (
+            {installHere && f.install && (
               <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice} sourceHref={f.url} />
             )}
             {b === "m-vave" && d === "smk-37" && (
@@ -303,6 +314,29 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         )}
 
         <aside className="flex flex-col gap-6 lg:col-span-5">
+          {!g && f.maker && (
+            <section aria-labelledby="maker-h" className="rounded-2xl border border-line bg-surface p-6">
+              <h2 id="maker-h" className="m-0 text-lg">
+                Made by {f.maker.name}
+              </h2>
+              <p className="mt-2 mb-4 text-fg-2">
+                {f.name} is {f.maker.name}&apos;s work{f.maker.org ? ` at ${f.maker.org}` : ""}. It is not on GitHub; synthcoders.com only
+                links to its own website, where you get it, its updates and its support.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <a href={firmwareLink(f)} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
+                  <Globe size={16} aria-hidden="true" />
+                  {new URL(firmwareLink(f)).host}
+                </a>
+                {f.maker.url && (
+                  <a href={f.maker.url} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
+                    <ArrowSquareOut size={16} aria-hidden="true" />
+                    {f.maker.org ?? new URL(f.maker.url).host}
+                  </a>
+                )}
+              </div>
+            </section>
+          )}
           {g && (
             <section aria-labelledby="maker-h" className="rounded-2xl border border-line bg-surface p-6">
               <h2 id="maker-h" className="m-0 text-lg">
