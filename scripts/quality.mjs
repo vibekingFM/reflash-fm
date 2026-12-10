@@ -19,7 +19,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
-const MAX_AGE_MS = 14 * 24 * 60 * 60 * 1000;
+// Three days, so a picture that disappeared from its project is noticed soon (owner, 2026-12-10).
+const MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
 const DAY = 86_400_000;
 // How long a new project is not judged by its GitHub stars.
 const GRACE_DAYS = 90;

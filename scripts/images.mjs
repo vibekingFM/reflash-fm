@@ -6,7 +6,8 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 
 const UA = { "User-Agent": "synthcoders-catalog-importer/0.1 (prototype)" };
-const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
+// Two days: a picture a maker moved or deleted (owner, 2026-12-10: a broken one on "Newly added") goes soon.
+const MAX_AGE_MS = 2 * 24 * 60 * 60 * 1000;
 const RASTER = /\.(png|jpe?g|gif|webp)(\?|#|$)/i;
 
 async function pool(items, n, fn) {

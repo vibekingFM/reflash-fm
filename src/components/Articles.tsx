@@ -1,10 +1,10 @@
-/* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
 import { ArrowRight, PlayCircle } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { KIND_LABEL, articleHref, cardOf, formatDate, type Article } from "@/lib/articles";
 import type { FirmwareCard } from "@/lib/catalog";
 import { imageClass } from "@/lib/imageClass";
+import { SafeImage } from "./SafeImage";
 import { Thumb } from "./Thumb";
 
 /** Article text with links written as [label](/path); site links stay in the app, others open as usual. */
@@ -34,15 +34,15 @@ export function RichText({ text }: { text: string }) {
 
 /** A firmware's picture, or its drawn card when it has none. */
 export function CardPicture({ c, className = "", whole = false }: { c: FirmwareCard; className?: string; whole?: boolean }) {
-  if (!c.image) {
-    return (
-      <span className={`block overflow-hidden [&_.thumb]:mb-0 [&_.thumb]:rounded-none ${className}`}>
-        <Thumb name={c.name} category={c.category} owner={c.owner} form={c.form} height="100%" />
-      </span>
-    );
-  }
+  const drawn = (
+    <span className={`block overflow-hidden [&_.thumb]:mb-0 [&_.thumb]:rounded-none ${className}`}>
+      <Thumb name={c.name} category={c.category} owner={c.owner} form={c.form} height="100%" />
+    </span>
+  );
+  if (!c.image) return drawn;
   return (
-    <img
+    <SafeImage
+      fallback={drawn}
       src={c.image}
       alt={`${c.logo ? "Logo" : "Screenshot"} of ${c.name}`}
       loading="lazy"

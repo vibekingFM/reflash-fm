@@ -667,4 +667,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - Stufe „Recommended“ für beide Einträge (die Automatik hätte mangels GitHub-Sternen „Experiment“ gewählt),
   Editor's Pick bis 2026-12-24 (steht in „Best FM-1 firmwares“ vorn; Picks jetzt in der Reihenfolge aus /admin).
   Artikel als Pick of the week: `/guides/shrub-serum-on-the-fm-1`, mit Quellen.
+- **[Vorschau]** Inhaber 2026-12-10: „bei newly added hat der erste eintrag kein bild“. Ursache: Switch Blade
+  (OllieNicklinUK) hat sein Logo aus dem Repo gelöscht, wir zeigten die alte Adresse. Jetzt: ein Bild, das nicht
+  lädt, wird in Listen und Artikeln sofort durch die Zeichnung ersetzt (`src/components/SafeImage.tsx`, auf der
+  Startseite gab es das schon). README-Bilder werden alle 2 statt 7 Tage neu gesucht, kaputte Bilder alle 3 statt
+  14 Tage geprüft.
 
