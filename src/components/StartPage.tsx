@@ -209,7 +209,8 @@ export function StartPage({
         `Best ${what}`,
         `editor's picks, then most new GitHub stars in 14 days${scopeNote}`,
         best,
-        (c) => (
+        // Entries without GitHub (own entries such as SHRUB) have no stars to show.
+        (c) => c.recentStars != null && (
           <span className="inline-flex items-center gap-1" title="New GitHub stars in the last 14 days">
             <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars ?? 0}
             <span className="sr-only"> GitHub stars in the last 14 days</span>
