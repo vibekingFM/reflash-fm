@@ -178,7 +178,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               <>
                 {pixel ? "Screen captures" :!screens.length && f.image?.logo ? "Logo" : "Image"} from{" "}
                 <a href={f.url} rel="noopener" className="text-fg-2">
-                  the project&apos;s repository
+                  {isGitHub ? "the project's repository" : "the project's website"}
                 </a>
                 .
               </>
