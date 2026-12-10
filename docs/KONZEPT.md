@@ -651,8 +651,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   dieses Browsers werden übernommen. Die alte Tabelle `likes` in Neon wird nicht mehr benutzt und kann gelöscht
   werden. Datenschutzseite angepasst.
 
-### Eigene Einträge ohne GitHub: SHRUB (Branch `shrub`)
-- **[Vorschau]** Inhaber 2026-12-10: „bitte in die Datenbank die Firmware von dem Serum 2 Programmierer auf, weil
+### Eigene Einträge ohne GitHub: SHRUB (live seit 2026-12-10)
+- **[Live]** Inhaber 2026-12-10: „bitte in die Datenbank die Firmware von dem Serum 2 Programmierer auf, weil
   diese wahnsinnig gut ist. Die ist nicht auf GitHub, sondern es gibt eine eigene Webseite … und schreibe dann
   auch gleich noch einen Artikel“. SHRUB von Steve Duda (Xfer Records), https://shrub.audio, kostenlos, nicht
   quelloffen, Beta. Rückfragen beantwortet: Screenshots von shrub.audio verwenden (laufen über unseren
@@ -667,7 +667,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - Stufe „Recommended“ für beide Einträge (die Automatik hätte mangels GitHub-Sternen „Experiment“ gewählt),
   Editor's Pick bis 2026-12-24 (steht in „Best FM-1 firmwares“ vorn; Picks jetzt in der Reihenfolge aus /admin).
   Artikel als Pick of the week: `/guides/shrub-serum-on-the-fm-1`, mit Quellen.
-- **[Vorschau]** Inhaber 2026-12-10: „bei newly added hat der erste eintrag kein bild“. Ursache: Switch Blade
+- **[Live]** Inhaber 2026-12-10: „bei newly added hat der erste eintrag kein bild“. Ursache: Switch Blade
   (OllieNicklinUK) hat sein Logo aus dem Repo gelöscht, wir zeigten die alte Adresse. Jetzt: ein Bild, das nicht
   lädt, wird in Listen und Artikeln sofort durch die Zeichnung ersetzt (`src/components/SafeImage.tsx`, auf der
   Startseite gab es das schon). README-Bilder werden alle 2 statt 7 Tage neu gesucht, kaputte Bilder alle 3 statt
