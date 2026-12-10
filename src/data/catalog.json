@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:02:52.551Z",
+ "generatedAt": "2026-12-10T16:37:11.060Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -343,15 +343,15 @@
      "slug": "fm-1",
      "name": "FM-1",
      "form": "keys",
-     "count": 349,
-     "firmwareCount": 258
+     "count": 350,
+     "firmwareCount": 259
     },
     {
      "slug": "smk-37",
      "name": "SMK-37",
      "form": "keys",
-     "count": 18,
-     "firmwareCount": 14
+     "count": 19,
+     "firmwareCount": 15
     },
     {
      "slug": "pocket-amp",
@@ -2766,13 +2766,13 @@
     "video": "https://youtu.be/QJIlWZKR8m0"
    },
    "image": {
-    "src": "https://img.youtube.com/vi/QJIlWZKR8m0/hqdefault.jpg",
-    "alt": "Tributary demo"
+    "src": "https://raw.githubusercontent.com/stampman3000-jpg/mpc-tributary/HEAD/screenshots/tributary.png",
+    "alt": "Tributary output switches on the MPC"
    },
    "quality": {
     "tier": "normal",
-    "score": 8,
-    "picture": "ok",
+    "score": 10,
+    "picture": "good",
     "reasons": [
      "new, grace period",
      "2 stars"
@@ -4398,7 +4398,7 @@
    },
    "quality": {
     "tier": "normal",
-    "score": 9,
+    "score": 8,
     "picture": "good",
     "reasons": [
      "no release",
@@ -5632,8 +5632,8 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/karigardarsson/digitakt-ii-research/HEAD/sample-editing/media/reddit/01-smartslice.gif",
-    "alt": "SmartSlice"
+    "src": "https://raw.githubusercontent.com/karigardarsson/digitakt-ii-research/HEAD/qol/media/builder-selection.png",
+    "alt": "Blue Digitakt II Windows builder with independent QoL and Sample Editing choices"
    },
    "quality": {
     "tier": "top",
@@ -6135,8 +6135,8 @@
     }
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png",
-    "alt": "Digiwerk Patcher 0.3.0 after the drop: the 3-band compressor, the flanger and the tape echo picked, with Elektron"
+    "src": "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/docs/images/patcher-0.1.0-done.png",
+    "alt": ""
    },
    "quality": {
     "tier": "top",
@@ -8455,7 +8455,7 @@
    "installPage": "https://thebigbeat.app/fm1/install/",
    "quality": {
     "tier": "normal",
-    "score": 9,
+    "score": 10,
     "picture": "good",
     "reasons": [
      "new, grace period",
@@ -9280,8 +9280,8 @@
     }
    },
    "links": {
-    "manual": "https://kidbee85-beep.github.io/mutable-dreams/Mutable-Dreams-2.4-Manual.pdf",
-    "video": "https://youtu.be/8P0lTBVRz0g"
+    "manual": "https://kidbee85-beep.github.io/mutable-dreams/Mutable-Dreams-2.5-Update-Guide-EN.pdf",
+    "video": "https://youtu.be/_3TBdvZZluI"
    },
    "image": {
     "src": "https://raw.githubusercontent.com/kidbee85-beep/mutable-dreams/HEAD/Screen-1.1-Live.png",
@@ -10750,9 +10750,6 @@
      "date": "2026-12-03T13:11:57Z"
     }
    },
-   "links": {
-    "manual": "https://github.com/TexasRADIO/smk37-elite-firmware/blob/HEAD/GUIDE.md"
-   },
    "image": {
     "src": "https://raw.githubusercontent.com/TexasRADIO/smk37-elite-firmware/main/media/screen-band.png",
     "alt": "Big Beat Studio BB-37 Telegram 101 on the display",
@@ -10773,7 +10770,7 @@
    },
    "quality": {
     "tier": "normal",
-    "score": 9,
+    "score": 10,
     "picture": "good",
     "reasons": [
      "new, grace period",
@@ -13958,6 +13955,9 @@
     "archived": false,
     "release": null
    },
+   "links": {
+    "manual": "https://pcppcp.github.io/op1r/docs/"
+   },
    "image": {
     "src": "https://raw.githubusercontent.com/pcppcp/op1r/HEAD/docs/images/perc_drum_t1.png",
     "alt": "perc T1"
@@ -14078,17 +14078,15 @@
     "manual": "https://github.com/LaP0573/open-field/blob/HEAD/docs/guide.md"
    },
    "image": {
-    "src": "https://raw.githubusercontent.com/LaP0573/open-field/main/docs/readme/banner-dark.svg",
-    "alt": "",
-    "logo": "light"
+    "src": "https://github.com/9m6ck5g5sd-spec.png?size=96",
+    "alt": "9m6ck5g5sd-spec"
    },
    "quality": {
     "tier": "normal",
-    "score": 7,
-    "picture": "weak",
+    "score": 10,
+    "picture": "good",
     "reasons": [
-     "no release",
-     "weak picture"
+     "no release"
     ]
    },
    "added": "2026-12-06"
@@ -20373,7 +20371,7 @@
     "repo": "matryoshka",
     "stars": 15,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-08T07:37:35Z",
+    "pushedAt": "2026-12-10T12:59:45Z",
     "createdAt": "2026-10-13T02:54:29Z",
     "archived": false,
     "release": {
@@ -20428,7 +20426,7 @@
    "github": {
     "owner": "GRiMMBIENT",
     "repo": "grimm",
-    "stars": 71,
+    "stars": 72,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-30T01:26:06Z",
     "createdAt": "2026-10-17T20:03:52Z",
@@ -20838,7 +20836,7 @@
    "github": {
     "owner": "InigoHernandez",
     "repo": "mono2k",
-    "stars": 39,
+    "stars": 41,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-20T14:47:42Z",
     "createdAt": "2026-10-16T19:31:42Z",
@@ -21069,7 +21067,7 @@
    "github": {
     "owner": "jartificer",
     "repo": "fm1-gm",
-    "stars": 15,
+    "stars": 16,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-08T11:33:56Z",
     "createdAt": "2026-10-18T09:49:20Z",
@@ -21186,9 +21184,9 @@
    "github": {
     "owner": "joakimeriksson",
     "repo": "fm1-dock",
-    "stars": 79,
+    "stars": 80,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-07T23:40:24Z",
+    "pushedAt": "2026-12-09T22:15:48Z",
     "createdAt": "2026-10-21T18:49:37Z",
     "archived": false,
     "release": {
@@ -22502,7 +22500,7 @@
     "repo": "FMER",
     "stars": 9,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-04T13:03:50Z",
+    "pushedAt": "2026-12-09T13:24:18Z",
     "createdAt": "2026-10-16T05:37:42Z",
     "archived": false,
     "release": {
@@ -22782,9 +22780,9 @@
    "github": {
     "owner": "ocean",
     "repo": "estampie",
-    "stars": 5,
+    "stars": 6,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-08T11:57:42Z",
+    "pushedAt": "2026-12-10T04:23:51Z",
     "createdAt": "2026-10-15T07:04:51Z",
     "archived": false,
     "release": {
@@ -22903,9 +22901,9 @@
    "github": {
     "owner": "OllieNicklinUK",
     "repo": "switchblade",
-    "stars": 3,
+    "stars": 8,
     "license": "GPL-3.0",
-    "pushedAt": "2026-11-21T09:01:43Z",
+    "pushedAt": "2026-12-10T15:47:24Z",
     "createdAt": "2026-10-22T21:04:06Z",
     "archived": false,
     "release": null
@@ -25323,7 +25321,7 @@
    "installPage": "https://thebigbeat.app/compas/install/",
    "quality": {
     "tier": "normal",
-    "score": 9,
+    "score": 10,
     "picture": "good",
     "reasons": [
      "new, grace period",
@@ -32298,11 +32296,11 @@
    },
    "installPage": "https://perilcrosser.github.io/perilcrosser-fm1/install/",
    "quality": {
-    "tier": "experiment",
-    "score": 6,
-    "picture": "weak",
+    "tier": "normal",
+    "score": 9,
+    "picture": "good",
     "reasons": [
-     "weak picture",
+     "new, grace period",
      "0 stars",
      "brand new"
     ]
@@ -32336,8 +32334,16 @@
      "date": "2026-12-08T18:29:25Z"
     }
    },
-   "image": null,
-   "screens": [],
+   "image": {
+    "src": "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png",
+    "alt": "FM1-xchord on the display",
+    "display": true
+   },
+   "screens": [
+    "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png",
+    "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/seq_vel.png",
+    "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/seq.png"
+   ],
    "install": {
     "url": "https://github.com/xrcstrecords/fm1-xchord/releases/download/v0.4.4/xchord-0.4.4.fwsc",
     "file": "xchord-0.4.4.fwsc",
@@ -32348,11 +32354,11 @@
     "product": "FM-1_45100404"
    },
    "quality": {
-    "tier": "experiment",
-    "score": 4,
-    "picture": "none",
+    "tier": "normal",
+    "score": 9,
+    "picture": "good",
     "reasons": [
-     "no picture",
+     "new, grace period",
      "0 stars",
      "brand new"
     ]
@@ -32861,6 +32867,118 @@
    "added": "2026-12-06"
   },
   {
+   "id": "m-vave/fm-1/shrub",
+   "slug": "shrub",
+   "name": "SHRUB",
+   "url": "https://shrub.audio/",
+   "external": false,
+   "description": "Serum's maker Steve Duda (Xfer Records) shrank Serum for the FM-1: two wavetable oscillators, Serum filters and effects, a drum machine and a browser editor. Free, in beta.",
+   "brand": "m-vave",
+   "device": "fm-1",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Beta",
+   "paid": false,
+   "homepage": "https://shrub.audio/",
+   "github": null,
+   "maker": {
+    "name": "Steve Duda",
+    "org": "Xfer Records",
+    "url": "https://xferrecords.com/"
+   },
+   "version": {
+    "tag": "V2.02",
+    "date": "2026-12-09"
+   },
+   "licenseNote": "Free, closed source",
+   "installPage": "https://shrub.audio/editor/install",
+   "image": {
+    "src": "https://shrub.audio/art/screens/wavetables-in-3d.png",
+    "alt": "SHRUB on the FM-1: oscillator A with its wavetable in 3D",
+    "display": true
+   },
+   "screens": [
+    "https://shrub.audio/art/screens/wavetables-in-3d.png",
+    "https://shrub.audio/art/screens/serum-2-filters.png",
+    "https://shrub.audio/art/screens/fx-rack.png",
+    "https://shrub.audio/art/screens/motion-sequencer.png",
+    "https://shrub.audio/art/screens/presets.png"
+   ],
+   "links": {
+    "play": "https://shrub.audio/play",
+    "editor": "https://shrub.audio/editor/",
+    "manual": "https://shrub.audio/guide/"
+   },
+   "notesPage": "https://shrub.audio/editor/notes.html",
+   "feedbackPage": "https://discord.gg/8fDZKYvARA",
+   "quality": {
+    "tier": "experiment",
+    "score": 4,
+    "picture": "good",
+    "reasons": [
+     "no release",
+     "0 stars"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "id": "m-vave/smk-37/shrub",
+   "slug": "shrub",
+   "name": "SHRUB",
+   "url": "https://shrub.audio/",
+   "external": false,
+   "description": "Steve Duda's (Xfer Records) small Serum for the SMK-37 Elite and Pro: two wavetable oscillators, Serum filters and effects, a drum machine and a browser editor. Free, in beta.",
+   "brand": "m-vave",
+   "device": "smk-37",
+   "category": "Synth",
+   "kind": "firmware",
+   "status": "Beta",
+   "paid": false,
+   "homepage": "https://shrub.audio/",
+   "github": null,
+   "maker": {
+    "name": "Steve Duda",
+    "org": "Xfer Records",
+    "url": "https://xferrecords.com/"
+   },
+   "version": {
+    "tag": "V2.02",
+    "date": "2026-12-09"
+   },
+   "licenseNote": "Free, closed source",
+   "installPage": "https://shrub.audio/editor/installSMK.html",
+   "image": {
+    "src": "https://shrub.audio/art/screens/serum-2-filters.png",
+    "alt": "SHRUB: the filter page with an MG Ladder filter",
+    "display": true
+   },
+   "screens": [
+    "https://shrub.audio/art/screens/serum-2-filters.png",
+    "https://shrub.audio/art/screens/wavetables-in-3d.png",
+    "https://shrub.audio/art/screens/fx-rack.png",
+    "https://shrub.audio/art/screens/motion-sequencer.png",
+    "https://shrub.audio/art/screens/presets.png"
+   ],
+   "links": {
+    "play": "https://shrub.audio/play",
+    "editor": "https://shrub.audio/editor/",
+    "manual": "https://shrub.audio/guide/"
+   },
+   "notesPage": "https://shrub.audio/editor/notes.html",
+   "feedbackPage": "https://discord.gg/8fDZKYvARA",
+   "quality": {
+    "tier": "experiment",
+    "score": 4,
+    "picture": "good",
+    "reasons": [
+     "no release",
+     "0 stars"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
    "id": "ableton/move/chordbox",
    "slug": "chordbox",
    "name": "ChordBox",
@@ -33283,7 +33401,7 @@
    "image": null,
    "quality": {
     "tier": "normal",
-    "score": 6,
+    "score": 7,
     "picture": "none",
     "reasons": [
      "no picture"
@@ -33369,7 +33487,7 @@
    },
    "quality": {
     "tier": "top",
-    "score": 10,
+    "score": 11,
     "picture": "good",
     "reasons": []
    },
@@ -36206,7 +36324,7 @@
    "image": null,
    "quality": {
     "tier": "experiment",
-    "score": 1,
+    "score": 2,
     "picture": "none",
     "reasons": [
      "no release",

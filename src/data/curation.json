@@ -1,6 +1,15 @@
 {
   "features": [
     {
+      "id": "m-vave/fm-1/shrub",
+      "kicker": "From the maker of Serum · M-VAVE FM-1",
+      "article": [
+        "Steve Duda created the Serum wavetable synth at Xfer Records. SHRUB is his free, stripped-down Serum for the FM-1: two wavetable oscillators with Serum's tables and warps, 76 Serum-style filters, Serum's effects, a mod matrix, an arpeggiator and a drum machine, with a browser editor that plays it before you flash.",
+        "It is not on GitHub; it installs from its own website in Chrome or Edge, and M-VAVE's updater takes you back. A beta, at your own risk, and in our view the most complete single synth on the FM-1 so far."
+      ],
+      "until": "2026-12-24"
+    },
+    {
       "id": "akai/mpc-sample/melodee-for-the-mpc-sample",
       "kicker": "Brand new · Akai MPC Sample",
       "article": [
@@ -78,6 +87,18 @@
       "id": "rossum-electro-music/sp-1200/mod-pr4x1s-2",
       "reason": "Doppelt: dasselbe Projekt wie mod_pr4x1s (Website)",
       "at": "2026-12-07"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "m-vave/fm-1/shrub",
+      "tier": "top",
+      "at": "2026-12-10"
+    },
+    {
+      "id": "m-vave/smk-37/shrub",
+      "tier": "top",
+      "at": "2026-12-10"
     }
   ]
 }

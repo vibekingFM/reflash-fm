@@ -46,7 +46,16 @@ export type Package = {
 /** The developer's own resources, found in the README or on the project's GitHub Pages. */
 export type FirmwareLinks = Partial<Record<"play" | "manual" | "cheatsheet" | "editor" | "video", string>>;
 
-export type Firmware = {
+/** Set only on the owner's own entries, for firmware not on GitHub (src/data/own-entries.json). */
+export type OwnFacts = {
+  maker?: { name: string; org?: string; url?: string };
+  version?: { tag: string; date: string };
+  licenseNote?: string;
+  notesPage?: string;
+  feedbackPage?: string;
+};
+
+export type Firmware = OwnFacts & {
   id: string;
   slug: string;
   name: string;
@@ -381,11 +390,11 @@ export function playable() {
 
 export function notesUrl(f: Firmware) {
   const g = f.github;
-  return g?.release ? `https://github.com/${g.owner}/${g.repo}/releases/tag/${encodeURIComponent(g.release.tag)}` : null;
+  return g?.release ? `https://github.com/${g.owner}/${g.repo}/releases/tag/${encodeURIComponent(g.release.tag)}` : (f.notesPage ?? null);
 }
 
 export function feedbackUrl(f: Firmware) {
-  return f.github ? `https://github.com/${f.github.owner}/${f.github.repo}/issues` : null;
+  return f.github ? `https://github.com/${f.github.owner}/${f.github.repo}/issues` : (f.feedbackPage ?? null);
 }
 
 export function toCard(f: Firmware): FirmwareCard {
@@ -401,9 +410,9 @@ export function toCard(f: Firmware): FirmwareCard {
     external: f.external,
     stars: f.github?.stars ?? null,
     recentStars: f.github ? ((recent as Record<string, number>)[`${f.github.owner}/${f.github.repo}`.toLowerCase()] ?? 0) : null,
-    pushedAt: f.github?.pushedAt ?? null,
+    pushedAt: f.github?.pushedAt ?? f.version?.date ?? null,
     deviceLabel: d ? deviceTitle(d.brand, d.device) : "",
-    owner: f.github?.owner ?? null,
+    owner: f.github?.owner ?? f.maker?.name ?? null,
     form: d?.device.form,
     image: f.image?.src ?? null,
     display: Boolean(f.image?.display),

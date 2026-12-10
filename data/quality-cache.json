@@ -3510,5 +3510,53 @@
   "state": "ok",
   "w": 480,
   "h": 480
+ },
+ "/screens/m-vave/fm-1/perilcrosser.png": {
+  "checkedAt": "2026-12-10T16:37:53.288Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png": {
+  "checkedAt": "2026-12-10T16:37:53.289Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://github.com/9m6ck5g5sd-spec.png?size=96": {
+  "checkedAt": "2026-12-10T16:37:53.288Z",
+  "state": "ok",
+  "w": 420,
+  "h": 420
+ },
+ "https://shrub.audio/art/screens/serum-2-filters.png": {
+  "checkedAt": "2026-12-10T16:37:53.290Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://shrub.audio/art/screens/wavetables-in-3d.png": {
+  "checkedAt": "2026-12-10T16:37:53.289Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/docs/images/patcher-0.1.0-done.png": {
+  "checkedAt": "2026-12-10T16:37:53.287Z",
+  "state": "ok",
+  "w": 2080,
+  "h": 1280
+ },
+ "https://raw.githubusercontent.com/karigardarsson/digitakt-ii-research/HEAD/qol/media/builder-selection.png": {
+  "checkedAt": "2026-12-10T16:37:53.287Z",
+  "state": "ok",
+  "w": 716,
+  "h": 591
+ },
+ "https://raw.githubusercontent.com/stampman3000-jpg/mpc-tributary/HEAD/screenshots/tributary.png": {
+  "checkedAt": "2026-12-10T16:37:53.286Z",
+  "state": "ok",
+  "w": 1280,
+  "h": 628
  }
 }

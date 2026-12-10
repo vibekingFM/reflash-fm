@@ -124,7 +124,8 @@ export function StartPage({
   const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
   const best = take(
     [
-      ...scope.filter((c) => pickIds.has(c.id)),
+      // The owner's picks first, in the order set on /admin.
+      ...picks.map((p) => p.card).filter((c) => keys.includes(deviceOf(c))),
       ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || (b.recentStars ?? 0) - (a.recentStars ?? 0) || byStars(a, b) || byPicture(a, b)),
     ],
     ROW,
@@ -208,7 +209,8 @@ export function StartPage({
         `Best ${what}`,
         `editor's picks, then most new GitHub stars in 14 days${scopeNote}`,
         best,
-        (c) => (
+        // Entries without GitHub (own entries such as SHRUB) have no stars to show.
+        (c) => c.recentStars != null && (
           <span className="inline-flex items-center gap-1" title="New GitHub stars in the last 14 days">
             <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars ?? 0}
             <span className="sr-only"> GitHub stars in the last 14 days</span>
