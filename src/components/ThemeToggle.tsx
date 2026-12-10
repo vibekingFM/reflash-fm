@@ -3,8 +3,9 @@
 import { Moon, Sun } from "@phosphor-icons/react";
 import { useSyncExternalStore } from "react";
 
-// Dark petrol is the default; "light" (scheme K, "Papier hell") is the visitor's choice, kept in localStorage.
-// The inline script in layout.tsx sets data-theme before the first paint, so there is no flash.
+// Light (scheme K, "Papier hell") is the default since 2026-12-10 (owner: "mache das helle design als standard");
+// dark petrol is the visitor's choice, kept in localStorage. layout.tsx renders data-theme="light" and its inline
+// script removes it before the first paint when the visitor chose dark, so there is no flash.
 const KEY = "synthcoders:theme";
 const listeners = new Set<() => void>();
 const subscribe = (fn: () => void) => {
@@ -14,15 +15,16 @@ const subscribe = (fn: () => void) => {
 // Error pages such as the 404 come without the inline script in <head>; apply the choice here as well.
 if (typeof window !== "undefined") {
   try {
-    if (localStorage.getItem(KEY) === "light") document.documentElement.dataset.theme = "light";
+    if (localStorage.getItem(KEY) === "dark") delete document.documentElement.dataset.theme;
+    else document.documentElement.dataset.theme = "light";
   } catch {
-    // storage blocked: dark stays
+    document.documentElement.dataset.theme = "light";
   }
 }
 const current = () => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
 
 export function ThemeToggle() {
-  const theme = useSyncExternalStore(subscribe, current, () => "dark");
+  const theme = useSyncExternalStore(subscribe, current, () => "light");
   const next = theme === "light" ? "dark" : "light";
   return (
     <button

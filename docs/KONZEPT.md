@@ -673,3 +673,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Startseite gab es das schon). README-Bilder werden alle 2 statt 7 Tage neu gesucht, kaputte Bilder alle 3 statt
   14 Tage geprüft.
 
+### Helles Design als Standard (Branch `hell-standard`)
+- **[Vorschau]** Inhaber 2026-12-10: „mache das helle design als standard“. Die Seite startet jetzt im hellen
+  Schema („Papier hell“); dunkles Petrol nur, wenn der Besucher es per Knopf wählt (gespeichert als
+  `synthcoders:theme = dark`). Wer früher schon hell gewählt hatte, bleibt hell.
+

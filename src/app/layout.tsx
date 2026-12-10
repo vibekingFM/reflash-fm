@@ -32,12 +32,12 @@ const gearNames = Object.fromEntries(
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${sora.variable} ${dmMono.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${sora.variable} ${dmMono.variable}`} suppressHydrationWarning>
       <head>
-        {/* the visitor's colour choice (ThemeToggle), applied before the first paint */}
+        {/* Light is the default (owner, 2026-12-10); dark only when the visitor chose it (ThemeToggle), before the first paint */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(localStorage.getItem("synthcoders:theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}`,
+            __html: `try{if(localStorage.getItem("synthcoders:theme")==="dark")delete document.documentElement.dataset.theme}catch(e){}`,
           }}
         />
       </head>
