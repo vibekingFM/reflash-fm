@@ -2314,5 +2314,21 @@
  "https://raw.githubusercontent.com/cliffordmanasseh/moth-sdk/main/sim/golden/hello/hello.png": {
   "hash": "7a0f69a82d4d7d4a0ab17fdb0707f6bf33c46c64",
   "at": "2026-12-10T19:55:33.026Z"
+ },
+ "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/001.png": {
+  "hash": "676716acf2299931d193f71b1cc36b6aa5674a61",
+  "at": "2026-12-11T21:08:14.198Z"
+ },
+ "https://raw.githubusercontent.com/codebrulee/xyphemera/HEAD/earthshine/screens/page1.png": {
+  "hash": "b277b8b101cc9071e730304c1ac22ec0d029b050",
+  "at": "2026-12-11T21:08:14.230Z"
+ },
+ "https://raw.githubusercontent.com/timandtheocean/volca-modular/HEAD/docs/KorgVolcaModular.jpg": {
+  "hash": "787ff6130ecb4a26132ba572cadbd5766761062a",
+  "at": "2026-12-11T21:08:14.235Z"
+ },
+ "https://raw.githubusercontent.com/mhellar/wobblelooperpocketamp/HEAD/docs/screens.png": {
+  "hash": "1fbd9d664e39952651be30e39edd0c0282d4493f",
+  "at": "2026-12-11T21:08:14.251Z"
  }
 }

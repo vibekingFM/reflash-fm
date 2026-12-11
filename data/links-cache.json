@@ -1683,27 +1683,27 @@
   }
  },
  "cartesive/fumi-1/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.089Z",
+  "fetchedAt": "2026-12-11T21:06:12.737Z",
   "links": {
    "play": "https://cartesive.github.io/fumi-1/emu/"
   }
  },
  "charlesvestal/fm1-ctl/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.137Z",
+  "fetchedAt": "2026-12-11T21:06:12.624Z",
   "links": {
    "manual": "https://github.com/charlesvestal/fm1-ctl/blob/HEAD/docs/MANUAL.md#smk-37",
    "play": "https://charlesvestal.github.io/fm1-ctl/emu/"
   }
  },
  "eli7vh/felucca/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.542Z",
+  "fetchedAt": "2026-12-11T21:06:13.091Z",
   "links": {
    "editor": "https://eli7vh.github.io/Felucca/webapp/editor/",
    "play": "https://eli7vh.github.io/Felucca/webapp/try/"
   }
  },
  "zvenson/dxsloop/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.584Z",
+  "fetchedAt": "2026-12-11T21:06:12.678Z",
   "links": {
    "editor": "https://dx7.designburgapps.com/webapp/editor/",
    "manual": "https://github.com/zvenson/dxsloop/blob/HEAD/SLOOP.md",
@@ -1712,86 +1712,86 @@
   }
  },
  "deadactive/hortator/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.718Z",
+  "fetchedAt": "2026-12-11T21:06:12.740Z",
   "links": {
    "editor": "https://deadactive.github.io/hortator/webapp/editor/"
   }
  },
  "math0ne/fm1-chord/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.841Z",
+  "fetchedAt": "2026-12-11T21:06:12.702Z",
   "links": {}
  },
  "quixotic7/purplemonkeyfm1/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.895Z",
+  "fetchedAt": "2026-12-11T21:06:12.930Z",
   "links": {
    "play": "https://quixotic7.github.io/PurpleMonkeyFM1/emu/"
   }
  },
  "zvenson/zp12/head/": {
-  "fetchedAt": "2026-12-04T16:25:56.978Z",
+  "fetchedAt": "2026-12-11T21:06:12.655Z",
   "links": {
    "editor": "https://zp12.designburgapps.com/editor/",
    "cheatsheet": "https://zp12.designburgapps.com/#cheatsheet"
   }
  },
  "jadamsowers/fm1-fimba/head/": {
-  "fetchedAt": "2026-12-04T16:25:57.211Z",
+  "fetchedAt": "2026-12-11T21:06:13.270Z",
   "links": {}
  },
  "ip2k/lunar-modulator/head/": {
-  "fetchedAt": "2026-12-04T16:25:57.528Z",
+  "fetchedAt": "2026-12-11T21:06:12.956Z",
   "links": {
    "play": "https://fm1-emulator.atst.tools/",
    "manual": "https://ip2k.github.io/lunar-modulator/manual/11-updating-and-recovery.html"
   }
  },
  "nicodesy06/fm1-move/head/": {
-  "fetchedAt": "2026-12-04T16:25:57.615Z",
+  "fetchedAt": "2026-12-11T21:06:13.186Z",
   "links": {
    "manual": "https://nicodesy06.github.io/FM1-MOVE/manual/",
    "play": "https://nicodesy06.github.io/FM1-MOVE/sim/"
   }
  },
  "apiel/fm1-tribe/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.261Z",
+  "fetchedAt": "2026-12-11T21:06:13.326Z",
   "links": {
    "play": "https://apiel.github.io/fm1-tribe/#emulator",
    "manual": "https://apiel.github.io/fm1-tribe/#manual"
   }
  },
  "charlesvestal/fm1-monk/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.316Z",
+  "fetchedAt": "2026-12-11T21:06:13.422Z",
   "links": {
    "manual": "https://github.com/charlesvestal/fm1-monk/blob/HEAD/docs/MANUAL.md",
    "play": "https://charlesvestal.github.io/fm1-monk/emu/"
   }
  },
  "shaw-core/sloop_alg02/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.326Z",
+  "fetchedAt": "2026-12-11T21:06:13.150Z",
   "links": {
    "editor": "https://shaw-core.github.io/Sloop_ALG02/webapp/editor/#sound"
   }
  },
  "novalenti/fm1-polyseq/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.407Z",
+  "fetchedAt": "2026-12-11T21:06:13.194Z",
   "links": {}
  },
  "w0ts/optimist/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.620Z",
+  "fetchedAt": "2026-12-11T21:06:13.308Z",
   "links": {
    "manual": "https://w0ts.github.io/optimist/webapp/manual/",
    "editor": "https://w0ts.github.io/optimist/webapp/editor/"
   }
  },
  "catacombius/notesorcery/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.683Z",
+  "fetchedAt": "2026-12-11T21:06:13.460Z",
   "links": {
    "manual": "https://github.com/catacombius/NoteSorcery/blob/HEAD/GUIDE.md#1-install-and-update",
    "editor": "https://catacombius.github.io/NoteSorcery/webapp/editor/"
   }
  },
  "illuminus5/skiff/head/": {
-  "fetchedAt": "2026-12-04T16:25:58.989Z",
+  "fetchedAt": "2026-12-11T21:06:13.506Z",
   "links": {
    "editor": "https://illuminus5.github.io/skiff/webapp/editor/",
    "video": "https://youtu.be/c0HFI7AvN1M",
@@ -1799,27 +1799,27 @@
   }
  },
  "erbubar23/bubba-machine/head/": {
-  "fetchedAt": "2026-12-04T16:25:59.295Z",
+  "fetchedAt": "2026-12-11T21:06:13.612Z",
   "links": {
    "manual": "https://github.com/Erbubar23/bubba-machine/blob/HEAD/docs/MANUAL.md#idioma-de-la-pantalla",
    "play": "https://erbubar23.github.io/bubba-machine/emulador.html"
   }
  },
  "chancethemaker/felucca/head/": {
-  "fetchedAt": "2026-12-04T16:25:59.374Z",
+  "fetchedAt": "2026-12-11T21:06:13.731Z",
   "links": {
    "editor": "https://chancethemaker.github.io/Felucca/webapp/editor/"
   }
  },
  "dspaudio/mc-1/head/": {
-  "fetchedAt": "2026-12-04T16:25:59.432Z",
+  "fetchedAt": "2026-12-11T21:06:13.576Z",
   "links": {
    "play": "https://dspaudio.github.io/mc-1-web/",
    "video": "https://www.youtube.com/watch?v=d9VYCMy6IOc"
   }
  },
  "hericdk/fm1-quest/head/": {
-  "fetchedAt": "2026-12-04T16:25:59.874Z",
+  "fetchedAt": "2026-12-11T21:06:13.505Z",
   "links": {
    "play": "https://hericdk.github.io/fm1-quest/sim/",
    "editor": "https://hericdk.github.io/fm1-quest/webapp/editor/"
@@ -1832,11 +1832,11 @@
   }
  },
  "charlesvestal/fm1-velocity/head/": {
-  "fetchedAt": "2026-12-04T16:25:59.971Z",
+  "fetchedAt": "2026-12-11T21:06:13.631Z",
   "links": {}
  },
  "oscillr/duell/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.000Z",
+  "fetchedAt": "2026-12-11T21:06:13.741Z",
   "links": {
    "play": "https://oscillr.github.io/DUELL/emu/",
    "cheatsheet": "https://oscillr.github.io/DUELL/cheatsheet/",
@@ -1844,19 +1844,19 @@
   }
  },
  "cmlarsen/fm1-rocket-os/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.063Z",
+  "fetchedAt": "2026-12-11T21:06:13.830Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=cZLYrZaLDUk"
   }
  },
  "rustypawz/fm1-hyp1/main/lof1": {
-  "fetchedAt": "2026-12-04T16:26:00.086Z",
+  "fetchedAt": "2026-12-11T21:06:13.678Z",
   "links": {
    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/lof1/docs/MANUAL.md"
   }
  },
  "rustypawz/fm1-hyp1/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.191Z",
+  "fetchedAt": "2026-12-11T21:06:13.772Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=0UvGnZE2_VI",
    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/HEAD/docs/HYP-1_Manual.pdf",
@@ -1864,71 +1864,71 @@
   }
  },
  "rustypawz/fm1-hyp1/main/grav1": {
-  "fetchedAt": "2026-12-04T16:26:00.196Z",
+  "fetchedAt": "2026-12-11T21:06:13.749Z",
   "links": {
    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/grav1/docs/MANUAL.md"
   }
  },
  "rustypawz/fm1-hyp1/main/eco1": {
-  "fetchedAt": "2026-12-04T16:26:00.201Z",
+  "fetchedAt": "2026-12-11T21:06:13.707Z",
   "links": {
    "manual": "https://github.com/RustyPawz/fm1-HYP1/blob/main/eco1/docs/MANUAL.md"
   }
  },
  "patttf/fm-106/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.209Z",
+  "fetchedAt": "2026-12-11T21:06:13.747Z",
   "links": {
    "manual": "https://patttf.github.io/fm-106/manual.html",
    "play": "https://patttf.github.io/fm-106/simulator.html"
   }
  },
  "wulgaren/araminta/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.445Z",
+  "fetchedAt": "2026-12-11T21:06:13.824Z",
   "links": {
    "play": "https://wulgaren.github.io/Araminta/webapp/try/",
    "editor": "https://wulgaren.github.io/Araminta/webapp/editor/"
   }
  },
  "nzimas/tonitor/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.767Z",
+  "fetchedAt": "2026-12-11T21:06:13.845Z",
   "links": {
    "manual": "https://nzimas.github.io/tonitor/manual.html"
   }
  },
  "sikkenworks/beetle/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.855Z",
+  "fetchedAt": "2026-12-11T21:06:13.971Z",
   "links": {
    "play": "https://sikkenworks.github.io/BEETLE/simulator.html"
   }
  },
  "twochannels/cs-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:00.925Z",
+  "fetchedAt": "2026-12-11T21:06:14.047Z",
   "links": {
    "play": "https://twochannels.github.io/CS-1/emu/"
   }
  },
  "devrvega/ind-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.119Z",
+  "fetchedAt": "2026-12-11T21:06:14.127Z",
   "links": {
    "play": "https://devrvega.github.io/IND-1/emu/",
    "manual": "https://github.com/devrvega/IND-1/blob/HEAD/docs/MANUAL.md"
   }
  },
  "devrvega/lcd-4/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.398Z",
+  "fetchedAt": "2026-12-11T21:06:14.119Z",
   "links": {
    "play": "https://devrvega.github.io/LCD-4/emu/",
    "manual": "https://github.com/devrvega/LCD-4/blob/HEAD/docs/MANUAL.md"
   }
  },
  "erikdevos/glitchbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.781Z",
+  "fetchedAt": "2026-12-11T21:06:14.302Z",
   "links": {
    "play": "https://erikdevos.github.io/glitchbox/"
   }
  },
  "sikkenworks/etch/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.828Z",
+  "fetchedAt": "2026-12-11T21:06:14.201Z",
   "links": {
    "manual": "https://github.com/SikkenWorks/ETCH/blob/HEAD/USER_MANUAL.md",
    "cheatsheet": "https://github.com/SikkenWorks/ETCH/blob/HEAD/CHEAT-SHEET.html",
@@ -1936,49 +1936,49 @@
   }
  },
  "anonymousacademe/fm-1-tripdeck/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.871Z",
+  "fetchedAt": "2026-12-11T21:06:14.241Z",
   "links": {
    "manual": "https://github.com/anonymousacademe/FM-1-TripDeck/blob/HEAD/docs/MANUAL.md"
   }
  },
  "alexanderseel/therefmb1rth/head/": {
-  "fetchedAt": "2026-12-04T16:26:01.997Z",
+  "fetchedAt": "2026-12-11T21:06:14.266Z",
   "links": {}
  },
  "actuallysparky/fm-1-unholy-union-generative-drone-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:02.160Z",
+  "fetchedAt": "2026-12-11T21:06:14.393Z",
   "links": {}
  },
  "rastapopolix/tessera/head/": {
-  "fetchedAt": "2026-12-04T16:26:02.382Z",
+  "fetchedAt": "2026-12-11T21:06:14.404Z",
   "links": {
-   "manual": "https://rastapopolix.github.io/tessera/manual/",
+   "manual": "https://github.com/Rastapopolix/tessera/blob/HEAD/MIDI.md",
    "editor": "https://rastapopolix.github.io/tessera/webapp/editor/",
    "play": "https://rastapopolix.github.io/tessera/webapp/sim/"
   }
  },
  "ficusficusov/coralflower/head/": {
-  "fetchedAt": "2026-12-04T16:26:02.637Z",
+  "fetchedAt": "2026-12-11T21:06:14.359Z",
   "links": {
    "play": "https://ficusficusov.github.io/CoralFlower/play/"
   }
  },
  "dsablic/sidou/head/": {
-  "fetchedAt": "2026-12-04T16:26:02.773Z",
+  "fetchedAt": "2026-12-11T21:06:14.507Z",
   "links": {
    "cheatsheet": "https://dsablic.github.io/sidou/cheatsheet.html",
    "manual": "https://github.com/dsablic/sidou/blob/HEAD/docs/manual/lab.md"
   }
  },
  "evanyerburgh/niagara-drift/head/": {
-  "fetchedAt": "2026-12-04T16:26:03.285Z",
+  "fetchedAt": "2026-12-11T21:06:14.345Z",
   "links": {
    "play": "https://evanyerburgh.github.io/niagara-drift/",
    "manual": "https://github.com/evanyerburgh/niagara-drift/blob/HEAD/docs/manual/index.md"
   }
  },
  "fvalente/gammawave-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:03.331Z",
+  "fetchedAt": "2026-12-11T21:06:14.936Z",
   "links": {
    "editor": "https://fvalente.github.io/GammaWave-FM1/webapp/editor/",
    "cheatsheet": "https://github.com/fvalente/GammaWave-FM1/blob/HEAD/docs/cheatsheet-controls.png",
@@ -1986,86 +1986,87 @@
   }
  },
  "gaumondp/patricktronics/head/": {
-  "fetchedAt": "2026-12-04T16:26:03.531Z",
+  "fetchedAt": "2026-12-11T21:06:14.712Z",
   "links": {}
  },
  "zvenson/obervave/head/": {
-  "fetchedAt": "2026-12-04T16:26:03.612Z",
+  "fetchedAt": "2026-12-11T21:06:14.618Z",
   "links": {}
  },
  "pjac1810/duodrone/head/": {
-  "fetchedAt": "2026-12-04T16:26:03.794Z",
+  "fetchedAt": "2026-12-11T21:06:14.668Z",
   "links": {}
  },
  "miketsak/evanders-music-box--fm-1-larp-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.008Z",
+  "fetchedAt": "2026-12-11T21:06:14.826Z",
   "links": {
    "manual": "https://github.com/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware/blob/HEAD/MANUAL.md#modern-mode-a-secret",
    "play": "https://fm1.miketsak.gr/emu/"
   }
  },
  "megagott/mycelium-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.022Z",
+  "fetchedAt": "2026-12-11T21:06:14.726Z",
   "links": {}
  },
  "reytian/fm1-min1/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.089Z",
+  "fetchedAt": "2026-12-11T21:06:14.793Z",
   "links": {
    "play": "https://reytian.github.io/fm1-min1/emu/"
   }
  },
  "kemsthesage/reggae-os/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.682Z",
+  "fetchedAt": "2026-12-11T21:06:15.006Z",
   "links": {
    "manual": "https://kemsthesage.github.io/reggae-os/guide/"
   }
  },
  "theshrimpblimp/pigeon/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.703Z",
+  "fetchedAt": "2026-12-11T21:06:14.969Z",
   "links": {
    "play": "https://theshrimpblimp.com/pigeon/webapp/emu/"
   }
  },
  "aceyprime/zen-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:04.945Z",
+  "fetchedAt": "2026-12-11T21:06:15.182Z",
   "links": {
    "play": "https://aceyprime.github.io/zen-1/emu/"
   }
  },
  "antonioaltea/fmel-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.349Z",
+  "fetchedAt": "2026-12-11T21:06:15.221Z",
   "links": {
    "play": "https://antonioaltea.github.io/fmel-1/"
   }
  },
  "tradiuz/fm1-barge/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.499Z",
+  "fetchedAt": "2026-12-11T21:06:15.193Z",
   "links": {
    "editor": "https://github.com/tradiuz/fm1-barge/blob/HEAD/web/editor.html"
   }
  },
  "terkwerx/crepuscular_homunculus/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.540Z",
+  "fetchedAt": "2026-12-11T21:06:15.288Z",
   "links": {}
  },
  "johnskiller/driftseq/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.605Z",
+  "fetchedAt": "2026-12-11T21:06:15.430Z",
   "links": {}
  },
  "tensor-programming/fm1-t1/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.645Z",
+  "fetchedAt": "2026-12-11T21:06:15.098Z",
   "links": {}
  },
  "bonszaimusic/caravel/head/": {
-  "fetchedAt": "2026-12-04T16:26:05.802Z",
+  "fetchedAt": "2026-12-11T21:06:15.279Z",
   "links": {
+   "manual": "https://bonszaimusic.github.io/caravel/manual/",
    "play": "https://bonszaimusic.github.io/caravel/v1/emulator/#stage-1",
    "video": "https://youtube.com/shorts/4a8ya1iPiTQ",
-   "editor": "https://bonszaimusic.github.io/caravel/v1/webapp/editor/"
+   "editor": "https://bonszaimusic.github.io/caravel/webapp/editor/"
   }
  },
  "benbadio/hera-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.022Z",
+  "fetchedAt": "2026-12-11T21:06:15.400Z",
   "links": {
    "manual": "https://benbadio.github.io/hera-fm1/manual.html",
    "cheatsheet": "https://benbadio.github.io/hera-fm1/cheatsheet.html",
@@ -2073,80 +2074,80 @@
   }
  },
  "benbadio/morpheus-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.261Z",
+  "fetchedAt": "2026-12-11T21:06:15.438Z",
   "links": {
    "play": "https://benbadio.github.io/morpheus-fm1/",
    "manual": "https://benbadio.github.io/morpheus-fm1/manual.html"
   }
  },
  "andrewgg88/s1vave/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.383Z",
+  "fetchedAt": "2026-12-11T21:06:15.327Z",
   "links": {}
  },
  "charlesvestal/fm1-loom/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.420Z",
+  "fetchedAt": "2026-12-11T21:06:15.433Z",
   "links": {
    "manual": "https://github.com/charlesvestal/fm1-loom/blob/HEAD/docs/MANUAL.md",
    "play": "https://charlesvestal.github.io/fm1-loom/emu/"
   }
  },
  "aveycole/fm1-field/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.777Z",
+  "fetchedAt": "2026-12-11T21:06:15.757Z",
   "links": {}
  },
  "konsumer/fomajam/head/": {
-  "fetchedAt": "2026-12-04T16:26:06.934Z",
+  "fetchedAt": "2026-12-11T21:06:15.198Z",
   "links": {}
  },
  "cotrino/fm1-betis-mode/head/": {
-  "fetchedAt": "2026-12-04T16:26:07.078Z",
+  "fetchedAt": "2026-12-11T21:06:15.720Z",
   "links": {
    "play": "https://cotrino.github.io/fm1-betis-mode/"
   }
  },
  "co-oscillator/loom-fm-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:07.465Z",
+  "fetchedAt": "2026-12-11T21:06:15.731Z",
   "links": {
    "play": "https://co-oscillator.github.io/Loom-FM-1/webapp/try/",
    "editor": "https://co-oscillator.github.io/Loom-FM-1/webapp/editor/"
   }
  },
  "bunglesociety/modular-one/head/": {
-  "fetchedAt": "2026-12-04T16:26:07.643Z",
+  "fetchedAt": "2026-12-11T21:06:15.759Z",
   "links": {}
  },
  "chinotto1/unibox/head/": {
-  "fetchedAt": "2026-12-04T16:26:07.747Z",
+  "fetchedAt": "2026-12-11T21:06:15.822Z",
   "links": {}
  },
  "chmess/fm1-keyboard-academy/head/": {
-  "fetchedAt": "2026-12-04T16:26:07.752Z",
+  "fetchedAt": "2026-12-11T21:06:16.267Z",
   "links": {}
  },
  "de-pattern/ravel_fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.308Z",
+  "fetchedAt": "2026-12-11T21:06:16.358Z",
   "links": {
    "manual": "https://de-pattern.github.io/Ravel_FM1/manual.html",
    "play": "https://de-pattern.github.io/Ravel_FM1/"
   }
  },
  "cotrino/fm1-cofrade/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.343Z",
+  "fetchedAt": "2026-12-11T21:06:16.416Z",
   "links": {}
  },
  "d0pe1/md-one/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.449Z",
+  "fetchedAt": "2026-12-11T21:06:15.873Z",
   "links": {}
  },
  "delirioux/flyfish/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.475Z",
+  "fetchedAt": "2026-12-11T21:06:16.083Z",
   "links": {
    "cheatsheet": "https://github.com/delirioux/flyfish/blob/HEAD/docs/CHEATSHEET.md",
    "play": "https://delirioux.github.io/flyfish/try/"
   }
  },
  "deamonslinky/perf-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.661Z",
+  "fetchedAt": "2026-12-11T21:06:16.359Z",
   "links": {
    "manual": "https://github.com/deamonSLINKY/PERF-1/blob/HEAD/docs/MANUAL.md",
    "video": "https://youtu.be/NSJR3SOgDXo",
@@ -2155,13 +2156,13 @@
   }
  },
  "davidpryan/witchbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.699Z",
+  "fetchedAt": "2026-12-11T21:06:16.094Z",
   "links": {
    "manual": "https://github.com/davidpryan/witchbox/blob/HEAD/docs/MANUAL.md"
   }
  },
  "delirioux/makohai/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.845Z",
+  "fetchedAt": "2026-12-11T21:06:16.237Z",
   "links": {
    "cheatsheet": "https://github.com/delirioux/makohai/blob/HEAD/docs/CHEATSHEET.md",
    "manual": "https://github.com/delirioux/makohai/blob/HEAD/docs/MANUAL.md",
@@ -2169,78 +2170,78 @@
   }
  },
  "davidpryan/haunted-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:08.971Z",
+  "fetchedAt": "2026-12-11T21:06:16.218Z",
   "links": {}
  },
  "devrvega/rom-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:09.131Z",
+  "fetchedAt": "2026-12-11T21:06:16.454Z",
   "links": {
    "play": "https://devrvega.github.io/ROM-1/emu/",
    "manual": "https://github.com/devrvega/ROM-1/blob/HEAD/docs/MANUAL.md"
   }
  },
  "deabrewcontato-code/selva1/head/": {
-  "fetchedAt": "2026-12-04T16:26:09.373Z",
+  "fetchedAt": "2026-12-11T21:06:16.196Z",
   "links": {}
  },
  "devrvega/bop-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:09.415Z",
+  "fetchedAt": "2026-12-11T21:06:16.406Z",
   "links": {
    "play": "https://devrvega.github.io/BOP-1/emu/",
    "manual": "https://github.com/devrvega/BOP-1/blob/HEAD/docs/MANUAL.md"
   }
  },
  "delirioux/tuna/head/": {
-  "fetchedAt": "2026-12-04T16:26:09.431Z",
+  "fetchedAt": "2026-12-11T21:06:16.365Z",
   "links": {
    "cheatsheet": "https://github.com/delirioux/tuna/blob/HEAD/docs/CHEATSHEET.md",
    "play": "https://delirioux.github.io/tuna/try/"
   }
  },
  "fbnfrtg/drift-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.037Z",
+  "fetchedAt": "2026-12-11T21:06:16.582Z",
   "links": {
    "play": "https://www.fbnfrtg.de/tools/fm1/drift/webplayer/",
    "manual": "https://www.fbnfrtg.de/tools/fm1/drift/manual.html"
   }
  },
  "dpwe/fm1-amy/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.161Z",
+  "fetchedAt": "2026-12-11T21:06:16.556Z",
   "links": {
    "editor": "https://amyboard.com/editor",
    "manual": "https://github.com/dpwe/fm1-amy/blob/HEAD/docs/MANUAL.md"
   }
  },
  "gadlele/fantasma/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.174Z",
+  "fetchedAt": "2026-12-11T21:06:16.790Z",
   "links": {
    "manual": "https://github.com/Gadlele/Fantasma/blob/HEAD/docs/MANUAL.md",
    "play": "https://gadlele.github.io/Fantasma/try/"
   }
  },
  "dzwerg/golana-dz/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.474Z",
+  "fetchedAt": "2026-12-11T21:06:17.220Z",
   "links": {
    "manual": "https://github.com/dzwerg/Golana-DZ/blob/HEAD/docs/MANUAL.md"
   }
  },
  "eldontyrellcorp/mini-tone/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.487Z",
+  "fetchedAt": "2026-12-11T21:06:17.232Z",
   "links": {}
  },
  "eldontyrellcorp/mini-vision/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.582Z",
+  "fetchedAt": "2026-12-11T21:06:16.752Z",
   "links": {}
  },
  "gadlele/golana/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.586Z",
+  "fetchedAt": "2026-12-11T21:06:16.776Z",
   "links": {
    "manual": "https://github.com/Gadlele/Golana/blob/HEAD/docs/MANUAL.md",
    "play": "https://gadlele.github.io/Golana/try/"
   }
  },
  "genkigenki/speak37/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.806Z",
+  "fetchedAt": "2026-12-11T21:06:16.907Z",
   "links": {
    "video": "https://youtu.be/JkLWlMOAvNA",
    "cheatsheet": "https://github.com/genkigenki/Speak37/blob/HEAD/CHEATSHEET.md",
@@ -2248,18 +2249,18 @@
   }
  },
  "electro-dig/function-acid-fw/head/": {
-  "fetchedAt": "2026-12-04T16:26:10.861Z",
+  "fetchedAt": "2026-12-11T21:06:16.732Z",
   "links": {}
  },
  "grimmbient/grimm/head/": {
-  "fetchedAt": "2026-12-04T16:26:11.244Z",
+  "fetchedAt": "2026-12-11T21:06:17.010Z",
   "links": {
    "manual": "https://github.com/GRiMMBIENT/grimm/blob/HEAD/MANUAL.md#whats-new-in-30",
    "play": "https://grimmbient.github.io/grimm/"
   }
  },
  "guizmoh/kawa-tracker-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:11.255Z",
+  "fetchedAt": "2026-12-11T21:06:17.100Z",
   "links": {
    "play": "https://guizmoh.github.io/Kawa-Tracker-Fm1/emulator/index.html",
    "manual": "https://guizmoh.github.io/Kawa-Tracker-Fm1/manual/index.html",
@@ -2267,86 +2268,86 @@
   }
  },
  "eremansim/fm1dnbchatgpt/head/": {
-  "fetchedAt": "2026-12-04T16:26:11.605Z",
+  "fetchedAt": "2026-12-11T21:06:16.980Z",
   "links": {}
  },
  "galfaroth/mnm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.001Z",
+  "fetchedAt": "2026-12-11T21:06:17.056Z",
   "links": {
    "editor": "https://galfaroth.github.io/mnm1/webapp/editor/"
   }
  },
  "i-am-maxpower/drift-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.079Z",
+  "fetchedAt": "2026-12-11T21:06:17.936Z",
   "links": {
    "play": "https://i-am-maxpower.github.io/drift-fm1/emu/"
   }
  },
  "genkigenki/erik37/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.211Z",
+  "fetchedAt": "2026-12-11T21:06:18.012Z",
   "links": {
    "video": "https://youtu.be/5yUCB1-OJNE"
   }
  },
  "hericdk/nomanskyfm/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.284Z",
+  "fetchedAt": "2026-12-11T21:06:17.329Z",
   "links": {
    "editor": "https://hericdk.github.io/nomanskyFM/editor/",
    "play": "https://hericdk.github.io/nomanskyFM/sim/"
   }
  },
  "glvno/matryoshka/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.400Z",
+  "fetchedAt": "2026-12-11T21:06:17.320Z",
   "links": {}
  },
  "hirakos999/modelar/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.534Z",
+  "fetchedAt": "2026-12-11T21:06:18.165Z",
   "links": {}
  },
  "hiroikezawa/brutal-fm/head/": {
-  "fetchedAt": "2026-12-04T16:26:12.944Z",
+  "fetchedAt": "2026-12-11T21:06:17.486Z",
   "links": {
    "manual": "https://github.com/hiroikezawa/brutal-fm/blob/HEAD/USER_MANUAL.md"
   }
  },
  "impossibleknot/bongo-cat-studio/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.281Z",
+  "fetchedAt": "2026-12-11T21:06:17.604Z",
   "links": {}
  },
  "inigohernandez/mono2k/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.515Z",
+  "fetchedAt": "2026-12-11T21:06:17.683Z",
   "links": {
    "editor": "https://inigohernandez.github.io/mono2k/editor.html"
   }
  },
  "jiripisa/fm1-berlinan/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.651Z",
+  "fetchedAt": "2026-12-11T21:06:18.042Z",
   "links": {
    "play": "https://jiripisa.github.io/fm1-berlinan/emu/",
    "manual": "https://github.com/jiripisa/fm1-berlinan/blob/HEAD/docs/MANUAL.md"
   }
  },
  "inigohernandez/demake-synth/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.784Z",
+  "fetchedAt": "2026-12-11T21:06:17.769Z",
   "links": {
    "manual": "https://inigohernandez.github.io/demake-synth/manual.html"
   }
  },
  "isod89/clipper-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.795Z",
+  "fetchedAt": "2026-12-11T21:06:17.833Z",
   "links": {
    "editor": "https://isod89.github.io/clipper-fm1/webapp/editor/"
   }
  },
  "jackiealacrity2373/fm1-j6/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.814Z",
+  "fetchedAt": "2026-12-11T21:06:17.926Z",
   "links": {
    "manual": "https://github.com/JackieAlacrity2373/fm1-j6/blob/HEAD/docs/GUIDE.md",
    "editor": "https://github.com/JackieAlacrity2373/fm1-j6/blob/HEAD/editor/"
   }
  },
  "joakimeriksson/fm1-dock/head/": {
-  "fetchedAt": "2026-12-04T16:26:13.882Z",
+  "fetchedAt": "2026-12-11T21:06:18.056Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=pHscJCtCjJo",
    "manual": "https://joakimeriksson.github.io/fm1-dock/guide.html",
@@ -2354,28 +2355,28 @@
   }
  },
  "jamesusmusic/fm1-studio-tess/head/": {
-  "fetchedAt": "2026-12-04T16:26:14.135Z",
+  "fetchedAt": "2026-12-11T21:06:17.922Z",
   "links": {}
  },
  "jartificer/fm1-gm/head/": {
-  "fetchedAt": "2026-12-04T16:26:14.535Z",
+  "fetchedAt": "2026-12-11T21:06:18.335Z",
   "links": {}
  },
  "jsopdebeeck/fm1-delrio/head/": {
-  "fetchedAt": "2026-12-04T16:26:14.752Z",
+  "fetchedAt": "2026-12-11T21:06:18.322Z",
   "links": {
    "play": "https://jsopdebeeck.github.io/fm1-delrio/emu/"
   }
  },
  "keyboy250/fm1-x0x-acultur8/head/": {
-  "fetchedAt": "2026-12-04T16:26:14.956Z",
+  "fetchedAt": "2026-12-11T21:06:18.651Z",
   "links": {
    "manual": "https://keyboy250.github.io/fm1-x0x-acultur8/manual/",
    "play": "https://keyboy250.github.io/fm1-x0x-acultur8/emu/"
   }
  },
  "kidbee85-beep/bunker-evolved/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.001Z",
+  "fetchedAt": "2026-12-11T21:06:18.395Z",
   "links": {
    "manual": "https://bunker-evolved.sugarypixie10.chatgpt.site/manual.html",
    "play": "https://bunker-evolved.sugarypixie10.chatgpt.site/simulator/",
@@ -2384,80 +2385,80 @@
   }
  },
  "jsmith13/fm_lab/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.461Z",
+  "fetchedAt": "2026-12-11T21:06:18.246Z",
   "links": {}
  },
  "kayman18/fm1-genamb/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.479Z",
+  "fetchedAt": "2026-12-11T21:06:18.459Z",
   "links": {
    "editor": "https://github.com/Kayman18/FM1-genAMB/blob/HEAD/source/web-editor/"
   }
  },
  "joakimeriksson/scintilla-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.520Z",
+  "fetchedAt": "2026-12-11T21:06:18.735Z",
   "links": {}
  },
  "joakimeriksson/fm1-sid/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.560Z",
+  "fetchedAt": "2026-12-11T21:06:18.426Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=gNi-Ny2an1c"
   }
  },
  "justynroberts/fm1-finton/head/": {
-  "fetchedAt": "2026-12-04T16:26:15.776Z",
+  "fetchedAt": "2026-12-11T21:06:18.647Z",
   "links": {}
  },
  "marcocasanova00/amaru-os/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.019Z",
+  "fetchedAt": "2026-12-11T21:06:18.737Z",
   "links": {
    "play": "https://marcocasanova00.github.io/amaru-os/",
    "editor": "https://marcocasanova00.github.io/amaru-os/editor/"
   }
  },
  "leonardomirabal/frodhes/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.156Z",
+  "fetchedAt": "2026-12-11T21:06:18.704Z",
   "links": {
    "play": "https://leonardomirabal.github.io/frodhes/",
    "manual": "https://github.com/leonardoMirabal/frodhes/blob/HEAD/docs/MANUAL.md#6-presets"
   }
  },
  "llozd/bytemania/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.221Z",
+  "fetchedAt": "2026-12-11T21:06:18.747Z",
   "links": {
    "play": "https://fm1-emulator.atst.tools/"
   }
  },
  "kidbee85-beep/cut-a-dor-release/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.275Z",
+  "fetchedAt": "2026-12-11T21:06:18.768Z",
   "links": {
    "editor": "https://cut-a-dor.sugarypixie10.chatgpt.site/dojo.html"
   }
  },
  "kidbee85-beep/amb-1-evolved/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.480Z",
+  "fetchedAt": "2026-12-11T21:06:19.017Z",
   "links": {}
  },
  "kpalaniuk/gnomad-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:16.675Z",
+  "fetchedAt": "2026-12-11T21:06:18.871Z",
   "links": {}
  },
  "mentalcells/ambwave/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.086Z",
+  "fetchedAt": "2026-12-11T21:06:19.031Z",
   "links": {
    "play": "https://mentalcells.github.io/ambwave/try/",
    "editor": "https://mentalcells.github.io/ambwave/editor/"
   }
  },
  "lxxero/oplbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.280Z",
+  "fetchedAt": "2026-12-11T21:06:19.035Z",
   "links": {}
  },
  "markterm/monohull/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.721Z",
+  "fetchedAt": "2026-12-11T21:06:19.183Z",
   "links": {}
  },
  "mr-roboto/fm1-x0x-rmx/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.776Z",
+  "fetchedAt": "2026-12-11T21:06:19.268Z",
   "links": {
    "manual": "https://mr-roboto.github.io/fm1-x0x-rmx/manual/",
    "play": "https://mr-roboto.github.io/fm1-x0x-rmx/emu/",
@@ -2465,13 +2466,13 @@
   }
  },
  "megagott/launchparty-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.849Z",
+  "fetchedAt": "2026-12-11T21:06:19.132Z",
   "links": {
    "manual": "https://mandalars.org/mandalars/launchparty/guide.html"
   }
  },
  "michaeljsmalley/synthesthetic/head/": {
-  "fetchedAt": "2026-12-04T16:26:17.953Z",
+  "fetchedAt": "2026-12-11T21:06:19.515Z",
   "links": {
    "manual": "https://github.com/michaeljsmalley/synthesthetic/blob/HEAD/HANDBOOK.md",
    "play": "https://michaeljsmalley.github.io/synthesthetic/play/",
@@ -2479,11 +2480,11 @@
   }
  },
  "mhellar/numetal-skratchmaster-pro-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:18.231Z",
+  "fetchedAt": "2026-12-11T21:06:19.270Z",
   "links": {}
  },
  "norfolkhacker/braindancer/head/": {
-  "fetchedAt": "2026-12-04T16:26:18.336Z",
+  "fetchedAt": "2026-12-11T21:06:19.477Z",
   "links": {
    "play": "https://norfolkhacker.github.io/braindancer/emu/",
    "manual": "https://norfolkhacker.github.io/braindancer/manual/",
@@ -2491,26 +2492,26 @@
   }
  },
  "monch1962/mvave-fm1-mpe/head/": {
-  "fetchedAt": "2026-12-04T16:26:18.425Z",
+  "fetchedAt": "2026-12-11T21:06:19.473Z",
   "links": {}
  },
  "nacsez/fmer/head/": {
-  "fetchedAt": "2026-12-04T16:26:18.914Z",
+  "fetchedAt": "2026-12-11T21:06:19.624Z",
   "links": {}
  },
  "marksweiss/tastywaves/head/": {
-  "fetchedAt": "2026-12-04T16:26:19.439Z",
+  "fetchedAt": "2026-12-11T21:06:19.801Z",
   "links": {}
  },
  "narti-live/fm1-fm-plaits/head/": {
-  "fetchedAt": "2026-12-04T16:26:19.533Z",
+  "fetchedAt": "2026-12-11T21:06:19.660Z",
   "links": {
    "manual": "https://github.com/Narti-Live/fm1-fm-plaits/blob/HEAD/MANUAL.md",
    "play": "https://narti-live.github.io/fm1-fm-plaits/play/"
   }
  },
  "nicholaspratt/prysm/head/": {
-  "fetchedAt": "2026-12-04T16:26:19.600Z",
+  "fetchedAt": "2026-12-11T21:06:19.789Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=mpHz8HwsCX0",
    "editor": "https://nicholaspratt.github.io/Prysm/editor/",
@@ -2518,45 +2519,45 @@
   }
  },
  "npi3pak/fm1-gator/head/": {
-  "fetchedAt": "2026-12-04T16:26:19.777Z",
+  "fetchedAt": "2026-12-11T21:06:19.801Z",
   "links": {
    "manual": "https://github.com/npi3pak/fm1-gator/blob/HEAD/docs/MANUAL.md"
   }
  },
  "ograndebe/fm1wheel/head/": {
-  "fetchedAt": "2026-12-04T16:26:19.826Z",
+  "fetchedAt": "2026-12-11T21:06:19.937Z",
   "links": {
    "manual": "https://github.com/ograndebe/fm1wheel/blob/HEAD/MANUAL.md",
    "play": "https://ograndebe.github.io/fm1wheel/emu/"
   }
  },
  "nzimas/bigorna/head/": {
-  "fetchedAt": "2026-12-04T16:26:20.012Z",
+  "fetchedAt": "2026-12-11T21:06:20.041Z",
   "links": {}
  },
  "nzimas/norilsk/head/": {
-  "fetchedAt": "2026-12-04T16:26:20.271Z",
+  "fetchedAt": "2026-12-11T21:06:19.946Z",
   "links": {}
  },
  "joshbartlettband-web/album-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:20.455Z",
+  "fetchedAt": "2026-12-11T21:06:20.249Z",
   "links": {
    "manual": "https://github.com/joshbartlettband-web/album-fm1/blob/HEAD/album/docs/MANUAL.md",
    "play": "https://joshbartlettband-web.github.io/album-fm1/emu/"
   }
  },
  "owenkirby/carnac-os/head/": {
-  "fetchedAt": "2026-12-04T16:26:21.161Z",
+  "fetchedAt": "2026-12-11T21:06:20.218Z",
   "links": {
    "play": "https://owenkirby.github.io/carnac-os/play/"
   }
  },
  "ollienicklinuk/switchblade/head/": {
-  "fetchedAt": "2026-12-04T16:26:21.203Z",
+  "fetchedAt": "2026-12-11T21:06:20.143Z",
   "links": {}
  },
  "ocean/estampie/head/": {
-  "fetchedAt": "2026-12-04T16:26:21.258Z",
+  "fetchedAt": "2026-12-11T21:06:20.353Z",
   "links": {
    "manual": "https://en.wikipedia.org/wiki/Estampie",
    "editor": "https://fm-1.drewr.dev/estampie/webapp/editor/"
@@ -2567,45 +2568,45 @@
   "links": {}
  },
  "pianomansam/fm1-vnl/head/": {
-  "fetchedAt": "2026-12-04T16:26:21.597Z",
+  "fetchedAt": "2026-12-11T21:06:20.494Z",
   "links": {
    "play": "https://pianomansam.github.io/fm1-vnl/emu/"
   }
  },
  "polarpatch/arctic-scream-fm-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:21.991Z",
+  "fetchedAt": "2026-12-11T21:06:20.529Z",
   "links": {
    "video": "https://youtu.be/MJ53VOVRIG8",
    "cheatsheet": "https://polarpatch.github.io/Arctic-scream-FM-1/cheatsheet.html",
-   "manual": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/HEAD/MANUAL.md#the-screen-reader-new-in-15"
+   "manual": "https://github.com/PolarPatch/Arctic-scream-FM-1/blob/HEAD/MANUAL.md"
   }
  },
  "rahelpuest/tonic-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.031Z",
+  "fetchedAt": "2026-12-11T21:06:20.489Z",
   "links": {
    "play": "https://rahelpuest.github.io/tonic-fm1/emu/",
    "manual": "https://github.com/RahelPuest/tonic-fm1/blob/HEAD/tonic/docs/MANUAL.md"
   }
  },
  "putchdev/opn-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.169Z",
+  "fetchedAt": "2026-12-11T21:06:20.395Z",
   "links": {}
  },
  "ruppert/fmini-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.259Z",
+  "fetchedAt": "2026-12-11T21:06:20.543Z",
   "links": {
    "play": "https://ruppert.github.io/fmini-1/emu/",
    "editor": "https://ruppert.github.io/fmini-1/editor/"
   }
  },
  "quixotic7/fizz/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.273Z",
+  "fetchedAt": "2026-12-11T21:06:20.525Z",
   "links": {
    "play": "https://quixotic7.github.io/FIZZ/"
   }
  },
  "pbarilla/chipbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.460Z",
+  "fetchedAt": "2026-12-11T21:06:20.547Z",
   "links": {
    "manual": "https://ihavenocluewhatimdoing.com/chipbox/manual/",
    "cheatsheet": "https://ihavenocluewhatimdoing.com/chipbox/cheatsheet/",
@@ -2613,11 +2614,11 @@
   }
  },
  "putchdev/sid-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.713Z",
+  "fetchedAt": "2026-12-11T21:06:20.453Z",
   "links": {}
  },
  "sinscum/dirge/head/": {
-  "fetchedAt": "2026-12-04T16:26:22.924Z",
+  "fetchedAt": "2026-12-11T21:06:20.641Z",
   "links": {
    "play": "https://sinscum.github.io/DIRGE/",
    "editor": "https://sinscum.github.io/DIRGE/webapp/editor/",
@@ -2625,7 +2626,7 @@
   }
  },
  "sbegueria/fm1-dub/head/": {
-  "fetchedAt": "2026-12-04T16:26:23.049Z",
+  "fetchedAt": "2026-12-11T21:06:20.817Z",
   "links": {
    "manual": "https://github.com/sbegueria/fm1-dub/blob/HEAD/docs/MANUAL.md",
    "cheatsheet": "https://sbegueria.github.io/fm1-dub/cheatsheets/",
@@ -2633,17 +2634,17 @@
   }
  },
  "reytian/fm1-luogu/head/": {
-  "fetchedAt": "2026-12-04T16:26:23.206Z",
+  "fetchedAt": "2026-12-11T21:06:20.773Z",
   "links": {
    "manual": "https://github.com/Reytian/fm1-luogu/blob/HEAD/app/docs/MANUAL.md"
   }
  },
  "rcell233/openifw-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:23.415Z",
+  "fetchedAt": "2026-12-11T21:06:20.846Z",
   "links": {}
  },
  "seajaysec/386-dx-fm1-karaokebot/head/": {
-  "fetchedAt": "2026-12-04T16:26:23.770Z",
+  "fetchedAt": "2026-12-11T21:06:20.976Z",
   "links": {
    "video": "https://youtu.be/iZNdhuB3Lqo",
    "manual": "https://github.com/seajaysec/386-DX-FM1-KaraokeBot/blob/HEAD/docs/MANUAL.md",
@@ -2651,7 +2652,7 @@
   }
  },
  "rosen-wav/more-chords-m-vave-fm-1-custom-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:23.829Z",
+  "fetchedAt": "2026-12-11T21:06:21.052Z",
   "links": {}
  },
  "ruppert/organvave-1/head/": {
@@ -2659,45 +2660,45 @@
   "links": {}
  },
  "sikkenworks/b1-drawbar-organ/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.428Z",
+  "fetchedAt": "2026-12-11T21:06:21.056Z",
   "links": {}
  },
  "sirpearson/fm-1-monomachine/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.570Z",
+  "fetchedAt": "2026-12-11T21:06:20.963Z",
   "links": {}
  },
  "slothpallas/mope-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.633Z",
+  "fetchedAt": "2026-12-11T21:06:21.140Z",
   "links": {
    "play": "https://slothpallas.github.io/mope-1/play/"
   }
  },
  "spike-the-percussionist/noiz_demons/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.758Z",
+  "fetchedAt": "2026-12-11T21:06:21.168Z",
   "links": {}
  },
  "thebrodi/fm1-haave/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.862Z",
+  "fetchedAt": "2026-12-11T21:06:21.228Z",
   "links": {
    "play": "https://thebrodi.github.io/fm1-haave/try/"
   }
  },
  "spiralfractalplugins/spiralfm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:24.899Z",
+  "fetchedAt": "2026-12-11T21:06:21.335Z",
   "links": {
    "editor": "https://spiralfractalplugins.github.io/spiralfm1/webapp/editor/",
    "manual": "https://github.com/Spiralfractalplugins/spiralfm1/blob/HEAD/docs/MANUAL.md"
   }
  },
  "sylarpu-x/nightfall-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:25.415Z",
+  "fetchedAt": "2026-12-11T21:06:21.549Z",
   "links": {
    "play": "https://sylarpu-x.github.io/nightfall-fm1/sim/",
    "editor": "https://sylarpu-x.github.io/nightfall-fm1/editor/"
   }
  },
  "twaroshinto/aether/head/": {
-  "fetchedAt": "2026-12-04T16:26:25.419Z",
+  "fetchedAt": "2026-12-11T21:06:21.441Z",
   "links": {
    "manual": "https://github.com/twaroshinto/AEther/blob/HEAD/docs/MANUAL.md",
    "play": "https://twaroshinto.github.io/AEther/emu/",
@@ -2705,34 +2706,34 @@
   }
  },
  "styvesgoupil/frasil/head/": {
-  "fetchedAt": "2026-12-04T16:26:25.516Z",
+  "fetchedAt": "2026-12-11T21:06:21.251Z",
   "links": {
    "manual": "https://github.com/styvesgoupil/frasil/blob/HEAD/app/docs/MANUAL.md",
    "cheatsheet": "https://github.com/styvesgoupil/frasil/blob/HEAD/docs/cheatsheet.html"
   }
  },
  "thefriendlyhedgehog/fm-cat1/head/": {
-  "fetchedAt": "2026-12-04T16:26:26.224Z",
+  "fetchedAt": "2026-12-11T21:06:21.509Z",
   "links": {}
  },
  "thecemeterygates/masif-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:26.465Z",
+  "fetchedAt": "2026-12-11T21:06:21.802Z",
   "links": {}
  },
  "tulpasoftworks/quod/head/": {
-  "fetchedAt": "2026-12-04T16:26:26.485Z",
+  "fetchedAt": "2026-12-11T21:06:21.522Z",
   "links": {}
  },
  "vaayaa/rift-fw/head/": {
-  "fetchedAt": "2026-12-04T16:26:26.594Z",
+  "fetchedAt": "2026-12-11T21:06:21.676Z",
   "links": {}
  },
  "unkleblairy/bbl-jam-box/head/": {
-  "fetchedAt": "2026-12-04T16:26:26.759Z",
+  "fetchedAt": "2026-12-11T21:06:21.751Z",
   "links": {}
  },
  "guizmoh/k-wasub_firmware_for_fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.024Z",
+  "fetchedAt": "2026-12-11T21:06:21.822Z",
   "links": {
    "play": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/blob/HEAD/emulator/index.html",
    "manual": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/blob/HEAD/manual.html",
@@ -2740,304 +2741,302 @@
   }
  },
  "willcmcc/kidboy-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.112Z",
+  "fetchedAt": "2026-12-11T21:06:21.831Z",
   "links": {
    "manual": "https://github.com/WillCMcC/kidboy-firmware/blob/HEAD/docs/MANUAL.md"
   }
  },
  "zisonzishen/crate-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.403Z",
+  "fetchedAt": "2026-12-11T21:06:21.916Z",
   "links": {}
  },
  "devrvega/crt-4/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.610Z",
+  "fetchedAt": "2026-12-11T21:06:22.021Z",
   "links": {
    "play": "https://devrvega.github.io/CRT-4/emu/",
    "manual": "https://github.com/devrvega/CRT-4/blob/HEAD/docs/MANUAL.md"
   }
  },
  "wiggismodular/modular-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.631Z",
+  "fetchedAt": "2026-12-11T21:06:22.055Z",
   "links": {
    "play": "https://wiggismodular.github.io/Modular-1/sim/"
   }
  },
  "devrvega/seq-4/head/": {
-  "fetchedAt": "2026-12-04T16:26:27.928Z",
+  "fetchedAt": "2026-12-11T21:06:22.047Z",
   "links": {
    "play": "https://devrvega.github.io/SEQ-4/emu/",
    "manual": "https://github.com/devrvega/SEQ-4/blob/HEAD/docs/MANUAL.md"
   }
  },
  "zvenson/shineon/head/": {
-  "fetchedAt": "2026-12-04T16:26:28.006Z",
+  "fetchedAt": "2026-12-11T21:06:21.850Z",
   "links": {}
  },
  "reytian/fm1-trio/head/": {
-  "fetchedAt": "2026-12-04T16:26:28.034Z",
+  "fetchedAt": "2026-12-11T21:06:22.053Z",
   "links": {
    "play": "https://reytian.github.io/fm1-trio/emu/",
    "manual": "https://github.com/Reytian/fm1-trio/blob/HEAD/app/docs/MANUAL.md"
   }
  },
  "ignis32/midimonitor_fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:28.094Z",
+  "fetchedAt": "2026-12-11T21:06:22.074Z",
   "links": {
    "play": "https://ignis32.github.io/midimonitor_fm1/emu/"
   }
  },
  "hi-fi-hopes/zen-lite/head/": {
-  "fetchedAt": "2026-12-04T16:26:28.365Z",
+  "fetchedAt": "2026-12-11T21:06:22.057Z",
   "links": {}
  },
  "twistedgenetics/dreadnought/head/": {
-  "fetchedAt": "2026-12-04T16:26:28.763Z",
+  "fetchedAt": "2026-12-11T21:06:22.266Z",
   "links": {
    "manual": "https://github.com/TwistedGenetics/DREADNOUGHT/blob/HEAD/docs/manual/DREADNOUGHT-manual.pdf",
    "editor": "https://twistedgenetics.github.io/DREADNOUGHT/editor/"
   }
  },
  "mighty-stack444/chords-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.020Z",
+  "fetchedAt": "2026-12-11T21:06:22.340Z",
   "links": {
    "play": "https://mighty-stack444.github.io/Chords-fm1/emu/"
   }
  },
  "sikkenworks/beetle-blue/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.315Z",
+  "fetchedAt": "2026-12-11T21:06:22.452Z",
   "links": {}
  },
  "kclack/acid-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.431Z",
+  "fetchedAt": "2026-12-11T21:06:22.512Z",
   "links": {
    "manual": "https://kclack.github.io/acid-fm1/guide.html"
   }
  },
  "karlalex732-dotcom/red-mass-vampire-os-for-m-vave-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.592Z",
+  "fetchedAt": "2026-12-11T21:06:22.497Z",
   "links": {
    "manual": "https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/blob/HEAD/docs/RED-MASS-English-Guide.md"
   }
  },
  "jaeggerr/moondaw-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.799Z",
+  "fetchedAt": "2026-12-11T21:06:22.515Z",
   "links": {
    "play": "https://moondaw.com/app/",
    "manual": "https://moondaw.com/manual.html"
   }
  },
  "orbitator/oneclick-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.845Z",
+  "fetchedAt": "2026-12-11T21:06:22.579Z",
   "links": {}
  },
  "texasradio/compas-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:26:29.888Z",
+  "fetchedAt": "2026-12-11T21:06:22.883Z",
   "links": {
-   "manual": "https://thebigbeat.app/compas/manual/",
-   "editor": "https://thebigbeat.app/editor/",
-   "play": "https://thebigbeat.app/compas/play/"
+   "manual": "https://github.com/TexasRADIO/compas-firmware/blob/HEAD/docs/GUIDE-1.4-EN.md"
   }
  },
  "pjac1810/spellbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:30.164Z",
+  "fetchedAt": "2026-12-11T21:06:22.652Z",
   "links": {}
  },
  "joakimskurk/fm1mello/head/": {
-  "fetchedAt": "2026-12-04T16:26:30.240Z",
+  "fetchedAt": "2026-12-11T21:06:22.653Z",
   "links": {}
  },
  "pjac1810/lax32/head/": {
-  "fetchedAt": "2026-12-04T16:26:30.661Z",
+  "fetchedAt": "2026-12-11T21:06:22.784Z",
   "links": {}
  },
  "esbenvb/fm1-dx747/head/": {
-  "fetchedAt": "2026-12-04T16:26:30.759Z",
+  "fetchedAt": "2026-12-11T21:06:22.771Z",
   "links": {
    "manual": "https://github.com/esbenvb/fm1-dx747/blob/HEAD/docs/DX747-Manual.pdf",
    "play": "https://esbenvb.github.io/fm1-dx747/"
   }
  },
  "mykeln/fm1-rift/head/": {
-  "fetchedAt": "2026-12-04T16:26:31.044Z",
+  "fetchedAt": "2026-12-11T21:06:22.902Z",
   "links": {}
  },
  "marcgoudy/guru-600/head/": {
-  "fetchedAt": "2026-12-04T16:26:31.389Z",
+  "fetchedAt": "2026-12-11T21:06:23.105Z",
   "links": {
    "editor": "https://guru-600.com/editor/"
   }
  },
  "pjac1810/miaou/head/": {
-  "fetchedAt": "2026-12-04T16:26:31.560Z",
+  "fetchedAt": "2026-12-11T21:06:23.028Z",
   "links": {}
  },
  "beashoko/april-os/head/": {
-  "fetchedAt": "2026-12-04T16:26:31.689Z",
+  "fetchedAt": "2026-12-11T21:06:23.066Z",
   "links": {}
  },
  "zvenson/fm1doom/head/": {
-  "fetchedAt": "2026-12-04T16:26:31.730Z",
+  "fetchedAt": "2026-12-11T21:06:23.050Z",
   "links": {
    "video": "https://youtube.com/shorts/dCOmvZW9SWU"
   }
  },
  "charlesvestal/fm1-radio/head/": {
-  "fetchedAt": "2026-12-04T16:26:32.275Z",
+  "fetchedAt": "2026-12-11T21:06:23.265Z",
   "links": {
    "manual": "https://charlesvestal.github.io/fm1-radio/manual/",
    "play": "https://charlesvestal.github.io/fm1-radio/emu/"
   }
  },
  "keitark/fm1-mdx/head/": {
-  "fetchedAt": "2026-12-04T16:26:32.407Z",
+  "fetchedAt": "2026-12-11T21:06:23.222Z",
   "links": {}
  },
  "charlesvestal/fm1-mocky/head/": {
-  "fetchedAt": "2026-12-04T16:26:32.498Z",
+  "fetchedAt": "2026-12-11T21:06:23.215Z",
   "links": {}
  },
  "keitark/fm1-nes/head/": {
-  "fetchedAt": "2026-12-04T16:26:32.656Z",
+  "fetchedAt": "2026-12-11T21:06:23.275Z",
   "links": {}
  },
  "kashiwayo-593/uta-box/head/": {
-  "fetchedAt": "2026-12-04T16:26:32.701Z",
+  "fetchedAt": "2026-12-11T21:06:23.450Z",
   "links": {
    "play": "https://kashiwayo-593.github.io/uta-box/play/",
    "editor": "https://kashiwayo-593.github.io/uta-box/editor/"
   }
  },
  "keitark/fm1-doom/head/": {
-  "fetchedAt": "2026-12-04T16:26:33.064Z",
+  "fetchedAt": "2026-12-11T21:06:23.372Z",
   "links": {}
  },
  "chancethemaker/doom-fm1-smk/head/": {
-  "fetchedAt": "2026-12-04T16:26:33.281Z",
+  "fetchedAt": "2026-12-11T21:06:23.379Z",
   "links": {
    "play": "https://chancethemaker.github.io/doom-fm1-smk/simulator.html"
   }
  },
  "seanohollaren/fm1-doom/head/": {
-  "fetchedAt": "2026-12-04T16:26:33.390Z",
+  "fetchedAt": "2026-12-11T21:06:23.466Z",
   "links": {}
  },
  "deadactive/fmdj/head/": {
-  "fetchedAt": "2026-12-04T16:26:33.708Z",
+  "fetchedAt": "2026-12-11T21:06:23.615Z",
   "links": {
    "play": "https://deadactive.github.io/FMDj/webapp/lsdj-sim/",
    "editor": "https://deadactive.github.io/FMDj/webapp/editor/"
   }
  },
  "chancethemaker/gamedude-fm1-smk/head/": {
-  "fetchedAt": "2026-12-04T16:26:33.934Z",
+  "fetchedAt": "2026-12-11T21:06:23.679Z",
   "links": {}
  },
  "ignis32/trireme_fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:34.074Z",
+  "fetchedAt": "2026-12-11T21:06:23.600Z",
   "links": {
    "manual": "https://get.vial.today/manual/linux-udev.html"
   }
  },
  "chancethemaker/nesynth-fm1-smk/head/": {
-  "fetchedAt": "2026-12-04T16:26:34.159Z",
+  "fetchedAt": "2026-12-11T21:06:23.774Z",
   "links": {
    "manual": "https://www.nesdev.org/wiki/AxROM"
   }
  },
  "johnskiller/fm1-ctrl/head/": {
-  "fetchedAt": "2026-12-04T16:26:34.394Z",
+  "fetchedAt": "2026-12-11T21:06:23.763Z",
   "links": {}
  },
  "adamcharleswilsonmusic-code/hungry-travis/head/": {
-  "fetchedAt": "2026-12-04T16:26:34.512Z",
+  "fetchedAt": "2026-12-11T21:06:23.780Z",
   "links": {}
  },
  "adamcharleswilsonmusic-code/rambeaver/head/": {
-  "fetchedAt": "2026-12-04T16:26:34.529Z",
+  "fetchedAt": "2026-12-11T21:06:23.773Z",
   "links": {}
  },
  "rfb/fm1-time-signal-source/head/": {
-  "fetchedAt": "2026-12-04T16:26:35.234Z",
+  "fetchedAt": "2026-12-11T21:06:24.082Z",
   "links": {
    "play": "https://rfb.github.io/fm1-time-signal-source/"
   }
  },
  "joolo09/noct-fm/head/": {
-  "fetchedAt": "2026-12-04T16:26:35.249Z",
+  "fetchedAt": "2026-12-11T21:06:24.089Z",
   "links": {}
  },
  "kiwi3p/fm1-deal-or-no-deal/head/": {
-  "fetchedAt": "2026-12-04T16:26:35.496Z",
+  "fetchedAt": "2026-12-11T21:06:24.042Z",
   "links": {}
  },
  "notakerbal/threadboard-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:35.729Z",
+  "fetchedAt": "2026-12-11T21:06:24.068Z",
   "links": {
    "manual": "https://code.claude.com/docs/en/sessions#where-transcripts-are-stored"
   }
  },
  "quixotic7/transitfm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:35.755Z",
+  "fetchedAt": "2026-12-11T21:06:24.088Z",
   "links": {}
  },
  "al-255/fm-1-re/head/": {
-  "fetchedAt": "2026-12-04T16:26:36.107Z",
+  "fetchedAt": "2026-12-11T21:06:24.212Z",
   "links": {}
  },
  "simonjohansson/fm1-emulator/head/": {
-  "fetchedAt": "2026-12-04T16:26:36.345Z",
+  "fetchedAt": "2026-12-11T21:06:24.388Z",
   "links": {}
  },
  "shcherbakov7/m-wave-fm1-browser-emulator/head/": {
-  "fetchedAt": "2026-12-04T16:26:36.664Z",
+  "fetchedAt": "2026-12-11T21:06:24.545Z",
   "links": {}
  },
  "zvenson/dinghy/head/": {
-  "fetchedAt": "2026-12-04T16:26:36.790Z",
+  "fetchedAt": "2026-12-11T21:06:24.399Z",
   "links": {}
  },
  "kmplngj/fm1-bootloader/head/": {
-  "fetchedAt": "2026-12-04T16:26:36.950Z",
+  "fetchedAt": "2026-12-11T21:06:24.529Z",
   "links": {}
  },
  "quixotic7/mvavefm1-designer/head/": {
-  "fetchedAt": "2026-12-04T16:26:37.070Z",
+  "fetchedAt": "2026-12-11T21:06:24.652Z",
   "links": {}
  },
  "entitymar/mvave-m-upgrade-decompiled/head/": {
-  "fetchedAt": "2026-12-04T16:26:37.421Z",
+  "fetchedAt": "2026-12-11T21:06:24.579Z",
   "links": {}
  },
  "kagaimiq/jielie/head/": {
-  "fetchedAt": "2026-12-04T16:26:37.642Z",
+  "fetchedAt": "2026-12-11T21:06:24.602Z",
   "links": {}
  },
  "kagaimiq/jl-uboot-tool/head/": {
-  "fetchedAt": "2026-12-04T16:26:37.696Z",
+  "fetchedAt": "2026-12-11T21:06:24.567Z",
   "links": {}
  },
  "kagaimiq/ghidra-jieli/head/": {
-  "fetchedAt": "2026-12-04T16:26:37.808Z",
+  "fetchedAt": "2026-12-11T21:06:24.763Z",
   "links": {}
  },
  "kagaimiq/jl-misctools/head/": {
-  "fetchedAt": "2026-12-04T16:26:38.245Z",
+  "fetchedAt": "2026-12-11T21:06:24.770Z",
   "links": {}
  },
  "joakimeriksson/fm1-emu/head/": {
-  "fetchedAt": "2026-12-04T16:26:38.355Z",
+  "fetchedAt": "2026-12-11T21:06:24.946Z",
   "links": {}
  },
  "spinkham/felucca-try/head/": {
-  "fetchedAt": "2026-12-04T16:26:38.635Z",
+  "fetchedAt": "2026-12-11T21:06:24.931Z",
   "links": {}
  },
  "hugelton/felucca-bsp/head/": {
-  "fetchedAt": "2026-12-04T16:26:39.201Z",
+  "fetchedAt": "2026-12-11T21:06:24.978Z",
   "links": {}
  },
  "hugelton/felucca-engines/head/": {
-  "fetchedAt": "2026-12-04T16:26:39.258Z",
+  "fetchedAt": "2026-12-11T21:06:24.986Z",
   "links": {}
  },
  "rgrvmusic/fluyt-logue/head/": {
@@ -3045,233 +3044,233 @@
   "links": {}
  },
  "smememe/fm1-macropad-patch/head/": {
-  "fetchedAt": "2026-12-04T16:26:39.587Z",
+  "fetchedAt": "2026-12-11T21:06:25.261Z",
   "links": {}
  },
  "smhgzll/sloopy-sloop-32/head/": {
-  "fetchedAt": "2026-12-04T16:26:40.056Z",
+  "fetchedAt": "2026-12-11T21:06:25.193Z",
   "links": {}
  },
  "dimmkirr/fm1-playwright/head/": {
-  "fetchedAt": "2026-12-04T16:26:40.203Z",
+  "fetchedAt": "2026-12-11T21:06:25.399Z",
   "links": {}
  },
  "dimmkirr/setup-fm1-emulator/head/": {
-  "fetchedAt": "2026-12-04T16:26:40.289Z",
+  "fetchedAt": "2026-12-11T21:06:25.414Z",
   "links": {}
  },
  "dimmkirr/setup-fm1-toolchain/head/": {
-  "fetchedAt": "2026-12-04T16:26:40.688Z",
+  "fetchedAt": "2026-12-11T21:06:25.385Z",
   "links": {}
  },
  "konsumer/foma/head/": {
-  "fetchedAt": "2026-12-04T16:26:40.809Z",
+  "fetchedAt": "2026-12-11T21:06:25.368Z",
   "links": {}
  },
  "maxfridbe/mvave-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:41.018Z",
+  "fetchedAt": "2026-12-11T21:06:25.487Z",
   "links": {}
  },
  "fuleo/fm1-linux-update/head/": {
-  "fetchedAt": "2026-12-04T16:26:41.078Z",
+  "fetchedAt": "2026-12-11T21:06:25.400Z",
   "links": {}
  },
  "kurogedelic/fm-1-transporter/head/": {
-  "fetchedAt": "2026-12-04T16:26:41.588Z",
+  "fetchedAt": "2026-12-11T21:06:25.874Z",
   "links": {}
  },
  "quixotic7/mvavefm1unbricker/head/": {
-  "fetchedAt": "2026-12-04T16:26:41.732Z",
+  "fetchedAt": "2026-12-11T21:06:25.650Z",
   "links": {
    "manual": "https://github.com/Quixotic7/MvaveFM1Unbricker/blob/HEAD/TRANSPORTER-GUIDE.md"
   }
  },
  "merthsoft/flipper-fm1-recovery/head/": {
-  "fetchedAt": "2026-12-04T16:26:41.839Z",
+  "fetchedAt": "2026-12-11T21:06:25.788Z",
   "links": {}
  },
  "discodave-glitch/slipway/head/": {
-  "fetchedAt": "2026-12-04T16:26:42.092Z",
+  "fetchedAt": "2026-12-11T21:06:25.916Z",
   "links": {}
  },
  "nicodesy06/fm1trasmitter-for-pico/head/": {
-  "fetchedAt": "2026-12-04T16:26:42.405Z",
+  "fetchedAt": "2026-12-11T21:06:25.842Z",
   "links": {
    "manual": "https://github.com/Nicodesy06/FM1Trasmitter-for-pico/blob/HEAD/DOLLATEK-RP2040-GUIDE.md"
   }
  },
  "jvitkauskas/m-bootloader/head/": {
-  "fetchedAt": "2026-12-04T16:26:42.833Z",
+  "fetchedAt": "2026-12-11T21:06:26.004Z",
   "links": {}
  },
  "hyruleanhero1988/fm-1-swap/head/": {
-  "fetchedAt": "2026-12-04T16:26:42.985Z",
+  "fetchedAt": "2026-12-11T21:06:26.087Z",
   "links": {}
  },
  "thegiantsnail/fm1-workbench-public/head/": {
-  "fetchedAt": "2026-12-04T16:26:43.490Z",
+  "fetchedAt": "2026-12-11T21:06:26.206Z",
   "links": {}
  },
  "jbschooley/virtual-fm-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:43.549Z",
+  "fetchedAt": "2026-12-11T21:06:26.204Z",
   "links": {}
  },
  "pfkellogg/fm1-bonus-box/main/fm1_soundbank_app": {
-  "fetchedAt": "2026-12-04T16:26:43.794Z",
+  "fetchedAt": "2026-12-11T21:06:26.283Z",
   "links": {}
  },
  "ocean/fm1kit/head/": {
-  "fetchedAt": "2026-12-04T16:26:43.842Z",
+  "fetchedAt": "2026-12-11T21:06:26.063Z",
   "links": {}
  },
  "jahlib/sloop-fm1-go/head/": {
-  "fetchedAt": "2026-12-04T16:26:43.957Z",
+  "fetchedAt": "2026-12-11T21:06:26.255Z",
   "links": {}
  },
  "ocean/fm-switch/head/": {
-  "fetchedAt": "2026-12-04T16:26:44.523Z",
+  "fetchedAt": "2026-12-11T21:06:26.613Z",
   "links": {}
  },
  "mene311/fm1-pulses/head/": {
-  "fetchedAt": "2026-12-04T16:26:44.752Z",
+  "fetchedAt": "2026-12-11T21:06:26.623Z",
   "links": {}
  },
  "leomaimoni/fm1-bank-sender/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.131Z",
+  "fetchedAt": "2026-12-11T21:06:26.523Z",
   "links": {}
  },
  "czietz/fm1-read-voice/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.371Z",
+  "fetchedAt": "2026-12-11T21:06:26.790Z",
   "links": {}
  },
  "hugelton/felucca-webapp/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.470Z",
+  "fetchedAt": "2026-12-11T21:06:26.583Z",
   "links": {}
  },
  "pfkellogg/android-usb-midi-bridge/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.492Z",
+  "fetchedAt": "2026-12-11T21:06:26.628Z",
   "links": {
    "video": "https://youtu.be/Psc5Abezvuk"
   }
  },
  "charlesvestal/fm1-reader/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.698Z",
+  "fetchedAt": "2026-12-11T21:06:26.771Z",
   "links": {}
  },
  "smhulme/sloop-web-8trk/head/": {
-  "fetchedAt": "2026-12-04T16:26:45.713Z",
+  "fetchedAt": "2026-12-11T21:06:27.045Z",
   "links": {}
  },
  "thingsapart/fm1-studio/head/": {
-  "fetchedAt": "2026-12-04T16:26:46.172Z",
+  "fetchedAt": "2026-12-11T21:06:26.959Z",
   "links": {
    "manual": "https://github.com/thingsapart/fm1-studio/blob/HEAD/esp32p4/README.md",
    "editor": "https://github.com/thingsapart/fm1-studio/blob/HEAD/docs/screenshots/02-sound-editor.png"
   }
  },
  "tonalpak/fm1-deck/head/": {
-  "fetchedAt": "2026-12-04T16:26:46.400Z",
+  "fetchedAt": "2026-12-11T21:06:27.024Z",
   "links": {
    "video": "https://youtu.be/nUwRVQZXRtA",
    "manual": "https://github.com/TonalPAK/FM1-DECK/blob/HEAD/docs/MANUAL.md"
   }
  },
  "cdodd/felucca-vst/head/": {
-  "fetchedAt": "2026-12-04T16:26:46.820Z",
+  "fetchedAt": "2026-12-11T21:06:26.989Z",
   "links": {}
  },
  "smhulme/sloop-ios-8trk/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.014Z",
+  "fetchedAt": "2026-12-11T21:06:27.025Z",
   "links": {}
  },
  "ehn96/falua/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.075Z",
+  "fetchedAt": "2026-12-11T21:06:27.010Z",
   "links": {}
  },
  "mene311/fm1-pulses-felucca/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.240Z",
+  "fetchedAt": "2026-12-11T21:06:27.225Z",
   "links": {}
  },
  "hunterxiong2026/fm1-felucca-editor-2026/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.370Z",
+  "fetchedAt": "2026-12-11T21:06:27.126Z",
   "links": {}
  },
  "hunterxiong2026/fm1-sloop-editor-2026/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.520Z",
+  "fetchedAt": "2026-12-11T21:06:27.236Z",
   "links": {}
  },
  "amacias/octo-vave/head/": {
-  "fetchedAt": "2026-12-04T16:26:47.947Z",
+  "fetchedAt": "2026-12-11T21:06:27.582Z",
   "links": {}
  },
  "balancechiang/fm1-midi-converter/head/": {
-  "fetchedAt": "2026-12-04T16:26:48.250Z",
+  "fetchedAt": "2026-12-11T21:06:27.519Z",
   "links": {}
  },
  "lexlongcoding/ghoulbox-vst3/head/": {
-  "fetchedAt": "2026-12-04T16:26:48.531Z",
+  "fetchedAt": "2026-12-11T21:06:27.594Z",
   "links": {}
  },
  "holidayman/fm1-android/head/": {
-  "fetchedAt": "2026-12-04T16:26:48.654Z",
+  "fetchedAt": "2026-12-11T21:06:27.523Z",
   "links": {}
  },
  "holidayman/fm1-ios/head/": {
-  "fetchedAt": "2026-12-04T16:26:48.679Z",
+  "fetchedAt": "2026-12-11T21:06:27.472Z",
   "links": {}
  },
  "markterm/harbor/head/": {
-  "fetchedAt": "2026-12-04T16:26:48.929Z",
+  "fetchedAt": "2026-12-11T21:06:27.468Z",
   "links": {}
  },
  "isod89/sloop-pro/head/": {
-  "fetchedAt": "2026-12-04T16:26:49.154Z",
+  "fetchedAt": "2026-12-11T21:06:27.755Z",
   "links": {
    "manual": "https://github.com/isod89/sloop-pro/blob/HEAD/GUIDE.md",
    "editor": "https://isod89.github.io/sloop-pro/webapp/editor/"
   }
  },
  "chancethemaker/felucca-smk/head/": {
-  "fetchedAt": "2026-12-04T16:26:49.190Z",
+  "fetchedAt": "2026-12-11T21:06:27.715Z",
   "links": {
    "play": "https://chancethemaker.github.io/felucca-smk/simulator.html"
   }
  },
  "prado-design/fm1-pocket/head/": {
-  "fetchedAt": "2026-12-04T16:26:49.445Z",
+  "fetchedAt": "2026-12-11T21:06:27.659Z",
   "links": {}
  },
  "milomeowzers/sloop-smk37/mewcoder/": {
-  "fetchedAt": "2026-12-04T16:26:49.925Z",
+  "fetchedAt": "2026-12-11T21:06:27.904Z",
   "links": {
    "manual": "https://github.com/MiloMeowzers/sloop-smk37/blob/mewcoder/GUIDE.md#midi-learn-26"
   }
  },
  "milomeowzers/sloop-smk37/head/": {
-  "fetchedAt": "2026-12-04T16:26:49.928Z",
+  "fetchedAt": "2026-12-11T21:06:27.904Z",
   "links": {
    "manual": "https://github.com/MiloMeowzers/sloop-smk37/blob/HEAD/GUIDE.md#midi-learn-26"
   }
  },
  "gadlele/pelucco/head/": {
-  "fetchedAt": "2026-12-04T16:26:50.100Z",
+  "fetchedAt": "2026-12-11T21:06:28.205Z",
   "links": {
    "play": "https://gadlele.github.io/Pelucco/try/"
   }
  },
  "genkigenki/vector37/head/": {
-  "fetchedAt": "2026-12-04T16:26:50.273Z",
+  "fetchedAt": "2026-12-11T21:06:27.909Z",
   "links": {
    "video": "https://youtu.be/gr2IwKLuwZo",
    "cheatsheet": "https://github.com/genkigenki/Vector37/blob/HEAD/docs/CONTROLS.md"
   }
  },
  "edco/jellybean-37/head/": {
-  "fetchedAt": "2026-12-04T16:26:50.444Z",
+  "fetchedAt": "2026-12-11T21:06:27.991Z",
   "links": {}
  },
  "amalahama/smk37-firmware-custom-mod/head/": {
-  "fetchedAt": "2026-12-04T16:26:50.580Z",
+  "fetchedAt": "2026-12-11T21:06:27.984Z",
   "links": {}
  },
  "echoe/felucca_8_patterns/head/": {
@@ -3281,25 +3280,25 @@
   }
  },
  "jonathaslacerda/smk-37-pro-docs/head/": {
-  "fetchedAt": "2026-12-04T16:26:50.910Z",
+  "fetchedAt": "2026-12-11T21:06:28.196Z",
   "links": {
    "manual": "https://github.com/jonathaslacerda/smk-37-pro-docs/blob/HEAD/manual/smk-37-pro-user-manual.pdf",
    "video": "https://www.youtube.com/watch?v=I4OdTniRRtU"
   }
  },
  "thomasgregorymarsden-code/felucca-opx/head/": {
-  "fetchedAt": "2026-12-04T16:26:51.171Z",
+  "fetchedAt": "2026-12-11T21:06:28.310Z",
   "links": {
    "play": "https://thomasgregorymarsden-code.github.io/Felucca-opx/webapp/try/",
    "editor": "https://thomasgregorymarsden-code.github.io/Felucca-opx/webapp/editor/"
   }
  },
  "stanleygurvich/feluccampe/head/": {
-  "fetchedAt": "2026-12-04T16:26:51.564Z",
+  "fetchedAt": "2026-12-11T21:06:28.331Z",
   "links": {}
  },
  "runestone74/simorgh/head/": {
-  "fetchedAt": "2026-12-04T16:26:51.611Z",
+  "fetchedAt": "2026-12-11T21:06:28.333Z",
   "links": {
    "play": "https://runestone74.github.io/Simorgh/webapp/try/",
    "editor": "https://runestone74.github.io/Simorgh/webapp/editor/"
@@ -3314,26 +3313,26 @@
   }
  },
  "gybe808-dotcom/feluccawavetableodeathmod/head/": {
-  "fetchedAt": "2026-12-04T16:26:51.929Z",
+  "fetchedAt": "2026-12-11T21:06:28.350Z",
   "links": {}
  },
  "tristanosuriani/fel-tracker/head/": {
-  "fetchedAt": "2026-12-04T16:26:51.936Z",
+  "fetchedAt": "2026-12-11T21:06:28.259Z",
   "links": {}
  },
  "jrdntnnr/sardab/head/": {
-  "fetchedAt": "2026-12-04T16:26:52.161Z",
+  "fetchedAt": "2026-12-11T21:06:28.546Z",
   "links": {
    "manual": "https://github.com/jrdntnnr/sardab/blob/HEAD/docs/guide/GHOULBOX-User-Guide-1.4.pdf",
    "editor": "https://jrdntnnr.github.io/sardab/webapp/editor/"
   }
  },
  "tamabotmusic/tamampe/head/": {
-  "fetchedAt": "2026-12-04T16:26:52.170Z",
+  "fetchedAt": "2026-12-11T21:06:28.438Z",
   "links": {}
  },
  "izumoe/yanfei/head/": {
-  "fetchedAt": "2026-12-04T16:26:52.203Z",
+  "fetchedAt": "2026-12-11T21:06:28.600Z",
   "links": {
    "manual": "https://github.com/izumoe/yanfei/blob/HEAD/docs/USER_GUIDE.md",
    "cheatsheet": "https://github.com/izumoe/yanfei/blob/HEAD/docs/TRACKER_QUICK_REFERENCE.md",
@@ -3342,14 +3341,14 @@
   }
  },
  "eremansim/choralrootj-6/head/": {
-  "fetchedAt": "2026-12-04T16:26:52.310Z",
+  "fetchedAt": "2026-12-11T21:06:28.563Z",
   "links": {
    "manual": "https://github.com/EremanSim/ChoralRootj-6/blob/HEAD/docs/MANUAL.md",
    "play": "https://eremansim.github.io/ChoralRootj-6/emu/"
   }
  },
  "fenderberg/fm1-nc-companion/head/": {
-  "fetchedAt": "2026-12-04T16:26:52.420Z",
+  "fetchedAt": "2026-12-11T21:06:28.586Z",
   "links": {
    "manual": "https://github.com/fenderberg/fm1-nc-companion/blob/HEAD/docs/MANUAL.md",
    "play": "https://fenderberg.github.io/fm1-nc-companion/webapp/try/",
@@ -3357,44 +3356,44 @@
   }
  },
  "galfaroth/veffbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:53.061Z",
+  "fetchedAt": "2026-12-11T21:06:28.708Z",
   "links": {
    "play": "https://galfaroth.github.io/veffbox/emu/"
   }
  },
  "briwil/felucca/head/": {
-  "fetchedAt": "2026-12-04T16:26:53.072Z",
+  "fetchedAt": "2026-12-11T21:06:28.772Z",
   "links": {
    "editor": "https://briwil.github.io/Felucca/webapp/editor/"
   }
  },
  "synthi/fm1-1971/head/": {
-  "fetchedAt": "2026-12-04T16:26:53.427Z",
+  "fetchedAt": "2026-12-11T21:06:28.714Z",
   "links": {}
  },
  "jb-interactive/felucca-meow/head/": {
-  "fetchedAt": "2026-12-04T16:26:53.580Z",
+  "fetchedAt": "2026-12-11T21:06:28.691Z",
   "links": {}
  },
  "spampy-droid/spampy-0.0-r949/head/": {
-  "fetchedAt": "2026-12-04T16:26:53.936Z",
+  "fetchedAt": "2026-12-11T21:06:28.890Z",
   "links": {}
  },
  "emilystgeist/fiendbox/head/": {
-  "fetchedAt": "2026-12-04T16:26:54.034Z",
+  "fetchedAt": "2026-12-11T21:06:29.002Z",
   "links": {
    "manual": "https://github.com/emilystgeist/fiendbox/blob/HEAD/docs/GUIDE.md",
    "editor": "https://emilystgeist.github.io/fiendbox/webapp/editor/"
   }
  },
  "y6zkcqnf5r-hue/fm1-fm80s/head/": {
-  "fetchedAt": "2026-12-04T16:26:54.185Z",
+  "fetchedAt": "2026-12-11T21:06:29.364Z",
   "links": {
    "manual": "https://github.com/y6zkcqnf5r-hue/fm1-fm80s/blob/HEAD/GUIDE.md"
   }
  },
  "eatyourgreensstudio-dotcom/karma-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:54.261Z",
+  "fetchedAt": "2026-12-11T21:06:29.092Z",
   "links": {
    "manual": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/blob/HEAD/GUIDE.md#screen-reader-31",
    "play": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/emu/",
@@ -3402,62 +3401,62 @@
   }
  },
  "majnikool/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:54.408Z",
+  "fetchedAt": "2026-12-11T21:06:29.139Z",
   "links": {
    "manual": "https://github.com/majnikool/sloop-fm1/blob/HEAD/SLOOP.md",
    "editor": "https://majnikool.github.io/sloop-fm1/webapp/editor/"
   }
  },
  "schwartzworld/shifl/head/": {
-  "fetchedAt": "2026-12-04T16:26:54.846Z",
+  "fetchedAt": "2026-12-11T21:06:29.183Z",
   "links": {
    "editor": "https://shifl.netlify.app/webapp/editor/",
    "manual": "https://github.com/schwartzworld/shifl/blob/HEAD/SHIFL.md"
   }
  },
  "imijes/fm-dub/head/": {
-  "fetchedAt": "2026-12-04T16:26:55.274Z",
+  "fetchedAt": "2026-12-11T21:06:29.232Z",
   "links": {
    "manual": "https://github.com/imijes/fm-dub/blob/HEAD/GUIDE.md"
   }
  },
  "merthsoft/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:55.329Z",
+  "fetchedAt": "2026-12-11T21:06:29.301Z",
   "links": {
    "manual": "https://github.com/merthsoft/sloop-fm1/blob/HEAD/GUIDE.md#sound-explorer",
    "editor": "https://merthsoft.github.io/sloop-fm1/webapp/editor/"
   }
  },
  "leeman1982/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:55.713Z",
+  "fetchedAt": "2026-12-11T21:06:29.252Z",
   "links": {
    "manual": "https://github.com/Leeman1982/sloop-fm1/blob/HEAD/GUIDE.md#midi-learn-26"
   }
  },
  "kuwamashine/mashine-4-mpe/head/": {
-  "fetchedAt": "2026-12-04T16:26:55.838Z",
+  "fetchedAt": "2026-12-11T21:06:29.593Z",
   "links": {
    "manual": "https://kuwamashine.com/mashine-4-mpe/guide/"
   }
  },
  "davydegravy/teachie-beachie-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.063Z",
+  "fetchedAt": "2026-12-11T21:06:29.605Z",
   "links": {
    "manual": "https://github.com/davydegravy/teachie-beachie-fm1/blob/HEAD/docs/GUIDE.md"
   }
  },
  "xmagelonx/fm1-guitar/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.164Z",
+  "fetchedAt": "2026-12-11T21:06:29.761Z",
   "links": {}
  },
  "raydnoper/fm1-fomnium/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.487Z",
+  "fetchedAt": "2026-12-11T21:06:29.758Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=pahaM6nzucE"
   }
  },
  "gadlele/cosmos/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.744Z",
+  "fetchedAt": "2026-12-11T21:06:29.810Z",
   "links": {
    "play": "https://gadlele.github.io/COSMOS/try/"
   }
@@ -3467,75 +3466,75 @@
   "links": {}
  },
  "renebohne/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.882Z",
+  "fetchedAt": "2026-12-11T21:06:29.760Z",
   "links": {
    "manual": "https://github.com/renebohne/sloop-fm1/blob/HEAD/GUIDE.md",
    "editor": "https://renebohne.github.io/sloop-fm1/webapp/editor/"
   }
  },
  "friendsmakenoise-prog/fm1-pocket-sampler/head/": {
-  "fetchedAt": "2026-12-04T16:26:56.913Z",
+  "fetchedAt": "2026-12-11T21:06:29.652Z",
   "links": {}
  },
  "ttreu/fm1-glider/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.153Z",
+  "fetchedAt": "2026-12-11T21:06:29.901Z",
   "links": {
    "play": "https://subcity.at/demo/fm1-glider/"
   }
  },
  "ttreu/fm1-glitch/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.295Z",
+  "fetchedAt": "2026-12-11T21:06:29.910Z",
   "links": {
    "play": "https://subcity.at/demo/fm1-glitch-drums/"
   }
  },
  "ttreu/fm1-arphony/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.341Z",
+  "fetchedAt": "2026-12-11T21:06:29.903Z",
   "links": {
    "play": "https://subcity.at/demo/fm1-arphony/"
   }
  },
  "jonbenderr/fm1-p6/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.364Z",
+  "fetchedAt": "2026-12-11T21:06:29.968Z",
   "links": {
    "play": "https://jonbenderr.github.io/fm1-p6/emu/"
   }
  },
  "jartificer/fm1-trax/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.495Z",
+  "fetchedAt": "2026-12-11T21:06:30.017Z",
   "links": {
    "play": "https://jartificer.github.io/fm1-trax/"
   }
  },
  "y6zkcqnf5r-hue/fm1-trawler/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.544Z",
+  "fetchedAt": "2026-12-11T21:06:29.862Z",
   "links": {}
  },
  "28spawn/m-vave-pocket-amp-onyx/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.733Z",
+  "fetchedAt": "2026-12-11T21:06:30.071Z",
   "links": {
    "editor": "https://github.com/28spawn/m-vave-pocket-amp-onyx/blob/HEAD/custom-fw/web/Onyx_Web_Editor.html",
    "play": "https://github.com/28spawn/m-vave-pocket-amp-onyx/blob/HEAD/custom-fw/emu/ui.html"
   }
  },
  "jukejutsu/fm2000/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.818Z",
+  "fetchedAt": "2026-12-11T21:06:29.965Z",
   "links": {}
  },
  "philip-bos/echofield-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:57.923Z",
+  "fetchedAt": "2026-12-11T21:06:30.091Z",
   "links": {
    "play": "https://philip-bos.github.io/echofield-fm1/emulator/"
   }
  },
  "ejtb76/amenity/head/": {
-  "fetchedAt": "2026-12-04T16:26:58.056Z",
+  "fetchedAt": "2026-12-11T21:06:30.147Z",
   "links": {
    "play": "https://ejtb76.github.io/amenity/emu/"
   }
  },
  "stephencummins/fm1-aisling/head/": {
-  "fetchedAt": "2026-12-04T16:26:58.335Z",
+  "fetchedAt": "2026-12-11T21:06:30.239Z",
   "links": {
    "play": "https://aisling.stephen8n.com/emu/",
    "manual": "https://aisling.stephen8n.com/manual/",
@@ -3545,25 +3544,25 @@
   }
  },
  "matttallison/quadro-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:58.577Z",
+  "fetchedAt": "2026-12-11T21:06:30.351Z",
   "links": {
    "manual": "https://github.com/matttallison/quadro-fm1/blob/HEAD/app/docs/MANUAL.md",
    "play": "https://matttallison.github.io/quadro-fm1/emu/"
   }
  },
  "teg-lizard-man/cyma-1/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.032Z",
+  "fetchedAt": "2026-12-11T21:06:30.247Z",
   "links": {}
  },
  "apiel/fm1-lila/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.058Z",
+  "fetchedAt": "2026-12-11T21:06:30.754Z",
   "links": {
    "manual": "https://github.com/apiel/fm1-lila/blob/HEAD/docs/MANUAL.md",
    "play": "https://apiel.github.io/fm1-lila/emulator/"
   }
  },
  "historyofsky/m-pyre/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.233Z",
+  "fetchedAt": "2026-12-11T21:06:30.456Z",
   "links": {
    "manual": "https://github.com/HistoryOfSky/m-pyre/blob/HEAD/MANUAL.md",
    "editor": "https://historyofsky.github.io/m-pyre/webapp/editor/",
@@ -3571,64 +3570,64 @@
   }
  },
  "michaelaperry/miku-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.398Z",
+  "fetchedAt": "2026-12-11T21:06:30.326Z",
   "links": {
    "manual": "https://michaelaperry.github.io/MIKU-FM1/guide.html",
    "editor": "https://michaelaperry.github.io/MIKU-FM1/editor.html"
   }
  },
  "gggguto/revo/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.754Z",
+  "fetchedAt": "2026-12-11T21:06:30.622Z",
   "links": {
    "manual": "https://gggguto.github.io/ReVo/manual/"
   }
  },
  "callieschmallie/beetroot-tempura/head/": {
-  "fetchedAt": "2026-12-04T16:26:59.866Z",
+  "fetchedAt": "2026-12-11T21:06:30.528Z",
   "links": {}
  },
  "romainguy/adrift/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.063Z",
+  "fetchedAt": "2026-12-11T21:06:30.740Z",
   "links": {
    "play": "https://romainguy.github.io/adrift/#presets"
   }
  },
  "ockm-studio/satie-1/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.199Z",
+  "fetchedAt": "2026-12-11T21:06:30.796Z",
   "links": {
    "play": "https://ockm-studio.github.io/SATIE-1/"
   }
  },
  "arrastao/baile-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.224Z",
+  "fetchedAt": "2026-12-11T21:06:30.661Z",
   "links": {}
  },
  "odshech/microton/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.295Z",
+  "fetchedAt": "2026-12-11T21:06:30.952Z",
   "links": {}
  },
  "chasedeanda/cord-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.451Z",
+  "fetchedAt": "2026-12-11T21:06:31.207Z",
   "links": {
    "play": "https://chasedeanda.github.io/cord-fm1/play/"
   }
  },
  "aarongrando/jamesos/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.461Z",
+  "fetchedAt": "2026-12-11T21:06:30.676Z",
   "links": {
    "manual": "https://gjelly.com/JamesOS/manual",
    "editor": "https://gjelly.com/editor"
   }
  },
  "orianbsilva/obssynth-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.475Z",
+  "fetchedAt": "2026-12-11T21:06:30.981Z",
   "links": {
    "play": "https://orianbsilva.github.io/obssynth-fm1/",
    "manual": "https://orianbsilva.github.io/obssynth-fm1/#manual"
   }
  },
  "fenderberg/fm1-sy1/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.724Z",
+  "fetchedAt": "2026-12-11T21:06:31.095Z",
   "links": {
    "manual": "https://fenderberg.github.io/fm1-sy1/manual/",
    "play": "https://fenderberg.github.io/fm1-sy1/emu/",
@@ -3636,126 +3635,126 @@
   }
  },
  "78hz/kist/head/": {
-  "fetchedAt": "2026-12-04T16:27:00.766Z",
+  "fetchedAt": "2026-12-11T21:06:30.850Z",
   "links": {
    "manual": "https://github.com/78Hz/kist/blob/HEAD/docs/manual/KIST-manual.pdf"
   }
  },
  "daviddwlee84/fm1-morse/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.146Z",
+  "fetchedAt": "2026-12-11T21:06:31.221Z",
   "links": {
    "play": "https://daviddwlee84.github.io/fm1-morse/web/try/",
    "cheatsheet": "https://daviddwlee84.github.io/fm1-morse/web/cheatsheet.html"
   }
  },
  "quixotic7/evilgenius/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.208Z",
+  "fetchedAt": "2026-12-11T21:06:31.004Z",
   "links": {
    "play": "https://quixotic7.github.io/evilgenius/try/"
   }
  },
  "shan-sherif/fm-1-chimera-vocal/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.341Z",
+  "fetchedAt": "2026-12-11T21:06:31.008Z",
   "links": {
    "manual": "https://shan-sherif.github.io/fm-1-chimera-vocal/manual/",
    "play": "https://shan-sherif.github.io/fm-1-chimera-vocal/emu/"
   }
  },
  "madmooneyham/penumbra/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.383Z",
+  "fetchedAt": "2026-12-11T21:06:31.213Z",
   "links": {
    "play": "https://madmooneyham.github.io/Penumbra/emu/",
    "cheatsheet": "https://madmooneyham.github.io/Penumbra/cheatsheet/",
-   "manual": "https://github.com/MadMooneyham/penumbra/blob/HEAD/MANUAL.md"
+   "manual": "https://github.com/MadMooneyham/Penumbra/blob/HEAD/MANUAL.md"
   }
  },
  "elpabl0/pocketband/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.597Z",
+  "fetchedAt": "2026-12-11T21:06:31.078Z",
   "links": {
    "manual": "https://github.com/elpabl0/pocketband/blob/HEAD/GUIDE.md"
   }
  },
  "r-jeb/setbfree-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.745Z",
+  "fetchedAt": "2026-12-11T21:06:32.254Z",
   "links": {
    "editor": "https://r-jeb.github.io/setBfree-fm1/editor/",
    "play": "https://r-jeb.github.io/setBfree-fm1/play/"
   }
  },
  "mammothcheese/splitmilk/head/": {
-  "fetchedAt": "2026-12-04T16:27:01.902Z",
+  "fetchedAt": "2026-12-11T21:06:31.119Z",
   "links": {
    "manual": "https://github.com/MammothCheese/SPLITMILK/blob/HEAD/docs/USER_GUIDE.md"
   }
  },
  "leonardolopezchavira/sq80-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:02.059Z",
+  "fetchedAt": "2026-12-11T21:06:31.417Z",
   "links": {
    "play": "https://leonardolopezchavira.github.io/sq80-fm1/emu/"
   }
  },
  "swtdr34mz-afk/offworld/v0.5.0/": {
-  "fetchedAt": "2026-12-04T16:27:02.443Z",
+  "fetchedAt": "2026-12-11T21:06:31.438Z",
   "links": {
    "manual": "https://github.com/swtdr34mz-afk/OFFWORLD/blob/v0.5.0/docs/MANUAL.md",
    "play": "https://swtdr34mz-afk.github.io/OFFWORLD/emu/"
   }
  },
  "maxmaximoff/volna/head/": {
-  "fetchedAt": "2026-12-04T16:27:02.445Z",
+  "fetchedAt": "2026-12-11T21:06:31.408Z",
   "links": {}
  },
  "ejtb76/fmlarynx/head/": {
-  "fetchedAt": "2026-12-04T16:27:02.680Z",
+  "fetchedAt": "2026-12-11T21:06:31.593Z",
   "links": {
    "play": "https://ejtb76.github.io/FMLarynx/emu/"
   }
  },
  "morriskraken/ravefm2/head/": {
-  "fetchedAt": "2026-12-04T16:27:02.807Z",
+  "fetchedAt": "2026-12-11T21:06:31.547Z",
   "links": {
    "manual": "https://github.com/MorrisKraken/ravefm2/blob/HEAD/docs/MANUAL.md"
   }
  },
  "r-jeb/rdpno-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:03.100Z",
+  "fetchedAt": "2026-12-11T21:06:31.722Z",
   "links": {}
  },
  "mattkuebrich/patchwerk/head/": {
-  "fetchedAt": "2026-12-04T16:27:03.299Z",
+  "fetchedAt": "2026-12-11T21:06:31.644Z",
   "links": {
    "play": "https://mattkuebrich.com/patchwerk/",
    "cheatsheet": "https://mattkuebrich.com/patchwerk/cheatsheet.html"
   }
  },
  "alex32125/cardbox/head/": {
-  "fetchedAt": "2026-12-04T16:27:03.364Z",
+  "fetchedAt": "2026-12-11T21:06:31.602Z",
   "links": {
    "manual": "https://github.com/alex32125/cardbox/blob/HEAD/docs/GUIDE.md"
   }
  },
  "snpwball/fm1-neverhood/head/": {
-  "fetchedAt": "2026-12-04T16:27:03.389Z",
+  "fetchedAt": "2026-12-11T21:06:31.805Z",
   "links": {
    "play": "https://snpwball.github.io/fm1/neverhood/"
   }
  },
  "joelio/melisma-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:03.505Z",
+  "fetchedAt": "2026-12-11T21:06:31.566Z",
   "links": {
    "cheatsheet": "https://github.com/joelio/melisma-fm1/blob/HEAD/docs/QUICK-REFERENCE.md"
   }
  },
  "adamcharleswilsonmusic-code/trumpagotchi/head/": {
-  "fetchedAt": "2026-12-04T16:27:04.028Z",
+  "fetchedAt": "2026-12-11T21:06:31.927Z",
   "links": {}
  },
  "fabiomassimopasquazzi/dinghy/head/": {
-  "fetchedAt": "2026-12-04T16:27:04.631Z",
+  "fetchedAt": "2026-12-11T21:06:31.747Z",
   "links": {}
  },
  "kevinelliott/fm-1-agent-deck/head/": {
-  "fetchedAt": "2026-12-04T16:27:04.633Z",
+  "fetchedAt": "2026-12-11T21:06:32.079Z",
   "links": {
    "cheatsheet": "https://kevinelliott.github.io/fm-1-agent-deck/cheatsheet.html",
    "editor": "https://kevinelliott.github.io/fm-1-agent-deck/editor/",
@@ -3763,71 +3762,71 @@
   }
  },
  "acidsound/picovave/head/": {
-  "fetchedAt": "2026-12-04T16:27:04.688Z",
+  "fetchedAt": "2026-12-11T21:06:32.122Z",
   "links": {}
  },
  "nasonliu/retrodash/head/": {
-  "fetchedAt": "2026-12-04T16:27:04.736Z",
+  "fetchedAt": "2026-12-11T21:06:31.962Z",
   "links": {}
  },
  "shan-sherif/fm-1-midi-mania/head/": {
-  "fetchedAt": "2026-12-04T16:27:05.044Z",
+  "fetchedAt": "2026-12-11T21:06:32.209Z",
   "links": {}
  },
  "jonludwig1234/stack-trace-arcade-rat-fm1/head/": {
-  "fetchedAt": "2026-12-04T16:27:05.157Z",
+  "fetchedAt": "2026-12-11T21:06:32.238Z",
   "links": {
    "video": "https://youtu.be/3WmxpW_otCM"
   }
  },
  "kwahzee/kwahzolin-move/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.799Z",
+  "fetchedAt": "2026-12-11T21:06:32.048Z",
   "links": {}
  },
  "snarebes/sampqol-os/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.804Z",
+  "fetchedAt": "2026-12-11T21:06:32.120Z",
   "links": {
    "manual": "https://snarebes.github.io/SampQOL-OS/"
   }
  },
  "jwex1000/ultimate-midi-controller/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.806Z",
+  "fetchedAt": "2026-12-11T21:06:32.044Z",
   "links": {}
  },
  "pxcm/sampleboot/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.829Z",
+  "fetchedAt": "2026-12-11T21:06:32.145Z",
   "links": {}
  },
  "filliformes/deforme-move/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.831Z",
+  "fetchedAt": "2026-12-11T21:06:32.090Z",
   "links": {}
  },
  "orrpunk-art/virtual-mpc-sample/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.833Z",
+  "fetchedAt": "2026-12-11T21:06:32.153Z",
   "links": {}
  },
  "jazzyrhythmer/mpc-sample-rhythmer-os/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.836Z",
+  "fetchedAt": "2026-12-11T21:06:32.158Z",
   "links": {
    "manual": "https://jazzyrhythmer.github.io/mpc-sample/manual/quickstart.html"
   }
  },
  "simonmueller-git/chordbox/head/": {
-  "fetchedAt": "2026-12-04T16:46:25.943Z",
+  "fetchedAt": "2026-12-11T21:06:32.001Z",
   "links": {}
  },
  "gospodindilly-ops/mpc-sample-lab/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.034Z",
+  "fetchedAt": "2026-12-11T21:06:32.208Z",
   "links": {}
  },
  "fomophil/mpselector/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.062Z",
+  "fetchedAt": "2026-12-11T21:06:32.230Z",
   "links": {
    "manual": "https://github.com/fomoPhil/mpselector/blob/HEAD/docs/guide.png"
   }
  },
  "2wenty2wo/samplemods/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.065Z",
+  "fetchedAt": "2026-12-11T21:06:32.207Z",
   "links": {}
  },
  "holla-back-entertainment/henryskillz-mpc-sample-mod-kit/head/": {
@@ -3837,27 +3836,27 @@
   }
  },
  "ioma8/mpc-sample-sdk/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.070Z",
+  "fetchedAt": "2026-12-11T21:06:32.229Z",
   "links": {}
  },
  "zootedandrebooted/gridzilla/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.235Z",
+  "fetchedAt": "2026-12-11T21:06:32.248Z",
   "links": {
    "manual": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/MIXER-GUIDE.md"
   }
  },
  "zootedandrebooted/gridzilla-1.4/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.267Z",
+  "fetchedAt": "2026-12-11T21:06:32.307Z",
   "links": {
    "manual": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/HEAD/MIXER-GUIDE.md"
   }
  },
  "alisomay/rytm-rs/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.280Z",
+  "fetchedAt": "2026-12-11T21:06:32.312Z",
   "links": {}
  },
  "savilionmusic/touch-sample/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.282Z",
+  "fetchedAt": "2026-12-11T21:06:32.303Z",
   "links": {
    "manual": "https://github.com/savilionmusic/touch-sample/blob/HEAD/docs/MANUAL.md",
    "cheatsheet": "https://github.com/savilionmusic/touch-sample/blob/HEAD/CONTROL_MAP.md"
@@ -3872,36 +3871,36 @@
   "links": {}
  },
  "la-2500/open500-la/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.309Z",
+  "fetchedAt": "2026-12-11T21:06:32.310Z",
   "links": {}
  },
  "rmw5287/koala-mpc-os/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.452Z",
+  "fetchedAt": "2026-12-11T21:06:32.298Z",
   "links": {}
  },
  "trigcondition/analog-emu/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.457Z",
+  "fetchedAt": "2026-12-11T21:06:32.326Z",
   "links": {}
  },
  "iced-cream/rytm-mods-boot-report/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.508Z",
+  "fetchedAt": "2026-12-11T21:06:32.364Z",
   "links": {}
  },
  "eleklabs/digikit/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.533Z",
+  "fetchedAt": "2026-12-11T21:06:32.382Z",
   "links": {
    "play": "https://github.com/ElekLabs/digikit/blob/HEAD/docs/images/workbench-emulator.png"
   }
  },
  "a1o1/trig-seedr/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.534Z",
+  "fetchedAt": "2026-12-11T21:06:32.329Z",
   "links": {
    "manual": "https://a1o1.github.io/trig-seedr/manual/concepts/",
    "play": "https://a1o1.github.io/trig-seedr/getting-started/emulator/"
   }
  },
  "water-feature/taktone/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.536Z",
+  "fetchedAt": "2026-12-11T21:06:32.390Z",
   "links": {}
  },
  "joshklomp/emu-elektron/head/": {
@@ -3909,66 +3908,66 @@
   "links": {}
  },
  "elekloader/digiemu/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.555Z",
+  "fetchedAt": "2026-12-11T21:06:32.455Z",
   "links": {}
  },
  "irpina/digiscreen/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.718Z",
+  "fetchedAt": "2026-12-11T21:06:32.401Z",
   "links": {}
  },
  "endlea/digimod/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.728Z",
+  "fetchedAt": "2026-12-11T21:06:32.441Z",
   "links": {}
  },
  "toonst/digi_macro/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.754Z",
+  "fetchedAt": "2026-12-11T21:06:32.402Z",
   "links": {}
  },
  "nzimas/digirust/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.790Z",
+  "fetchedAt": "2026-12-11T21:06:32.502Z",
   "links": {
    "video": "https://www.youtube.com/shorts/BoazPrfJgIs",
    "manual": "https://nzimas.github.io/digirust/manual.html"
   }
  },
  "complex-ping/digitone-2-modding-skill/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.826Z",
+  "fetchedAt": "2026-12-11T21:06:32.470Z",
   "links": {}
  },
  "michaeltietjen/digiglide/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.842Z",
+  "fetchedAt": "2026-12-11T21:06:32.496Z",
   "links": {
    "manual": "https://github.com/michaeltietjen/digiglide/blob/HEAD/MANUAL.md"
   }
  },
  "armio/dn2-dt2-firmware-research/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.946Z",
+  "fetchedAt": "2026-12-11T21:06:32.471Z",
   "links": {}
  },
  "jmamma/mdx/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.951Z",
+  "fetchedAt": "2026-12-11T21:06:32.518Z",
   "links": {}
  },
  "zzzzzpt/machinedrum-usr-bydrelva/head/": {
-  "fetchedAt": "2026-12-04T16:46:26.979Z",
+  "fetchedAt": "2026-12-11T21:06:32.510Z",
   "links": {
    "manual": "https://zzzzzpt.github.io/Machinedrum-USR-byDrelva/manual_en.html"
   }
  },
  "moncalamari/dbx-k2/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.001Z",
+  "fetchedAt": "2026-12-11T21:06:32.548Z",
   "links": {}
  },
  "repocent/machinedrum-firmware/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.066Z",
+  "fetchedAt": "2026-12-11T21:06:32.588Z",
   "links": {}
  },
  "moncalamari/dbx-dr/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.107Z",
+  "fetchedAt": "2026-12-11T21:06:32.566Z",
   "links": {}
  },
  "repocent/elektron-machinedrum-fw/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.201Z",
+  "fetchedAt": "2026-12-11T21:06:32.599Z",
   "links": {}
  },
  "jick238/monomachine-lab/head/": {
@@ -3978,7 +3977,7 @@
   }
  },
  "bryantysinger/octa-bt-pt/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.241Z",
+  "fetchedAt": "2026-12-11T21:06:32.592Z",
   "links": {}
  },
  "guildfordia/zen-delay-mod/head/": {
@@ -3986,35 +3985,35 @@
   "links": {}
  },
  "bengleg/syntakt-project/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.306Z",
+  "fetchedAt": "2026-12-11T21:06:32.616Z",
   "links": {
    "manual": "https://github.com/bengleg/syntakt-project/blob/HEAD/MANUAL.md"
   }
  },
  "nordseele/otype-docs/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.339Z",
+  "fetchedAt": "2026-12-11T21:06:32.621Z",
   "links": {}
  },
  "hteah/ot-mods/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.440Z",
+  "fetchedAt": "2026-12-11T21:06:32.641Z",
   "links": {
    "manual": "https://github.com/Hteah/ot-mods/blob/HEAD/mods/samplers.md"
   }
  },
  "rxuting/sy-fm4/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.467Z",
+  "fetchedAt": "2026-12-11T21:06:32.686Z",
   "links": {}
  },
  "humgic/syntakt-machine45-research/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.491Z",
+  "fetchedAt": "2026-12-11T21:06:32.722Z",
   "links": {}
  },
  "ghnmrec/syntaktperformancemods/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.503Z",
+  "fetchedAt": "2026-12-11T21:06:32.683Z",
   "links": {}
  },
  "humgic/fracture-os/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.528Z",
+  "fetchedAt": "2026-12-11T21:06:32.705Z",
   "links": {}
  },
  "clickysteve/clatter-pocket/head/": {
@@ -4022,25 +4021,25 @@
   "links": {}
  },
  "brandon-tallent/assimilxr/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.614Z",
+  "fetchedAt": "2026-12-11T21:06:32.703Z",
   "links": {
    "manual": "https://brandon-tallent.github.io/assimilxr/manual.html"
   }
  },
  "radekdymacz/mdmm/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.705Z",
+  "fetchedAt": "2026-12-11T21:06:32.533Z",
   "links": {}
  },
  "gregsadetsky/lxr02-recomp/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.709Z",
+  "fetchedAt": "2026-12-11T21:06:32.697Z",
   "links": {}
  },
  "araz4github/rxl-20/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.720Z",
+  "fetchedAt": "2026-12-11T21:06:32.709Z",
   "links": {}
  },
  "thirstyice/sq64/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.780Z",
+  "fetchedAt": "2026-12-11T21:06:32.772Z",
   "links": {}
  },
  "biontz/maquina/head/": {
@@ -4048,94 +4047,96 @@
   "links": {}
  },
  "ivanvihe/jungle-sq64-bloom/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.819Z",
+  "fetchedAt": "2026-12-11T21:06:32.779Z",
   "links": {}
  },
  "malgamoe/lxr02-qeonda/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.820Z",
+  "fetchedAt": "2026-12-11T21:06:32.757Z",
   "links": {
    "manual": "https://github.com/MalgAmoe/LXR02-QEONDA/blob/HEAD/docs/USER-GUIDE.md#saving-and-restart"
   }
  },
  "freakofspeed/lumon-os-xl/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.870Z",
+  "fetchedAt": "2026-12-11T21:06:32.811Z",
   "links": {
    "manual": "https://github.com/Freakofspeed/lumon-os-xl/blob/HEAD/docs/MANUAL.md"
   }
  },
  "labestiaroot/vbassreworkd/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.915Z",
+  "fetchedAt": "2026-12-11T21:06:32.780Z",
   "links": {
    "manual": "https://github.com/labestiaroot/vbassreworkd/blob/HEAD/USAGE.md"
   }
  },
  "28spawn/pocket-onyx/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.949Z",
+  "fetchedAt": "2026-12-11T21:06:32.757Z",
   "links": {
    "editor": "https://github.com/28spawn/Pocket-Onyx/blob/HEAD/custom-fw/web/Onyx_Web_Editor.html",
    "play": "https://github.com/28spawn/Pocket-Onyx/blob/HEAD/custom-fw/emu/ui.html"
   }
  },
  "vitoramaral10/pocket-amp-tools/head/": {
-  "fetchedAt": "2026-12-04T16:46:27.997Z",
+  "fetchedAt": "2026-12-11T21:06:32.802Z",
   "links": {}
  },
  "28spawn/icarus/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.063Z",
+  "fetchedAt": "2026-12-11T21:06:32.858Z",
   "links": {
    "editor": "https://github.com/28spawn/Icarus/blob/HEAD/custom-fw/web/Icarus_Web_Editor.html",
    "play": "https://github.com/28spawn/Icarus/blob/HEAD/custom-fw/emu/"
   }
  },
  "hugelton/pendel-bsp/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.094Z",
+  "fetchedAt": "2026-12-11T21:06:32.849Z",
   "links": {}
  },
  "jsmith13/cr_stereo/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.122Z",
+  "fetchedAt": "2026-12-11T21:06:32.880Z",
   "links": {}
  },
  "ghillermo/circuit-remix/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.132Z",
+  "fetchedAt": "2026-12-11T21:06:32.936Z",
   "links": {
    "manual": "https://github.com/Ghillermo/CIRCUIT-REMIX/blob/HEAD/docs/MANUAL.md",
    "video": "https://www.youtube.com/watch?v=YXhqOaYEHcU"
   }
  },
  "nzimas/steamroller/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.149Z",
+  "fetchedAt": "2026-12-11T21:06:32.909Z",
   "links": {}
  },
  "dc138/launchpad-pro-circuit/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.241Z",
+  "fetchedAt": "2026-12-11T21:06:32.982Z",
   "links": {}
  },
  "llcoolkm/arrhythmia/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.248Z",
-  "links": {}
+  "fetchedAt": "2026-12-11T21:06:32.869Z",
+  "links": {
+   "video": "https://youtu.be/2QAi-_iHK5Q"
+  }
  },
  "sloppyjoo/freeplay/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.296Z",
+  "fetchedAt": "2026-12-11T21:06:32.915Z",
   "links": {}
  },
  "envyuu/play-envyu/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.303Z",
+  "fetchedAt": "2026-12-11T21:06:32.942Z",
   "links": {
    "video": "https://youtu.be/DHh3lllCfoM"
   }
  },
  "cliffordmanasseh/moth-sdk/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.335Z",
+  "fetchedAt": "2026-12-11T21:06:32.955Z",
   "links": {}
  },
  "sandlbn/sidtracker/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.345Z",
+  "fetchedAt": "2026-12-11T21:06:32.965Z",
   "links": {
    "manual": "https://github.com/sandlbn/SidTracker/blob/HEAD/docs/MANUAL.md"
   }
  },
  "cliffordmanasseh/moth/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.369Z",
+  "fetchedAt": "2026-12-11T21:06:32.947Z",
   "links": {
    "manual": "https://github.com/cliffordmanasseh/moth/blob/HEAD/docs/MANUAL.md"
   }
@@ -4147,59 +4148,59 @@
   }
  },
  "lark-tracker/lark-os/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.485Z",
+  "fetchedAt": "2026-12-11T21:06:33.003Z",
   "links": {}
  },
  "mranthropology/tracker-firmware-mod/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.486Z",
+  "fetchedAt": "2026-12-11T21:06:32.998Z",
   "links": {}
  },
  "iamsolmare/ephemera-engine-tracker/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.539Z",
+  "fetchedAt": "2026-12-11T21:06:33.032Z",
   "links": {
-   "manual": "https://github.com/iamsolmare/ephemera-engine-tracker/blob/HEAD/manual/EphemeraEngine-0.8.2-beta-Quickstart.pdf"
+   "manual": "https://github.com/iamsolmare/ephemera-engine-tracker/blob/HEAD/manual/EphemeraEngine-0.8.3-beta-Quickstart.pdf"
   }
  },
  "llozd/tracker-enhanced/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.580Z",
+  "fetchedAt": "2026-12-11T21:06:33.027Z",
   "links": {}
  },
  "5ckmmz97rw-svg/alpaca/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.585Z",
+  "fetchedAt": "2026-12-11T21:06:33.038Z",
   "links": {}
  },
  "jayveechen1984/sculpt-og-manual/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.592Z",
+  "fetchedAt": "2026-12-11T21:06:33.080Z",
   "links": {
    "manual": "https://github.com/jayveechen1984/sculpt-og-manual/blob/HEAD/manual.md"
   }
  },
  "hostingghosts/ptsdj/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.595Z",
+  "fetchedAt": "2026-12-11T21:06:33.035Z",
   "links": {
    "manual": "https://github.com/hostingghosts/ptsdj/blob/HEAD/docs/PTSDJ_Manual.pdf"
   }
  },
  "keebz/ptsdj/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.620Z",
+  "fetchedAt": "2026-12-11T21:06:33.054Z",
   "links": {
    "manual": "https://github.com/keebz/ptsdj/blob/HEAD/docs/PTSDJ_Manual.pdf"
   }
  },
  "marekstodolny/libre-tr8s/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.697Z",
+  "fetchedAt": "2026-12-11T21:06:33.095Z",
   "links": {}
  },
  "hannibalpeck/polytracker/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.756Z",
+  "fetchedAt": "2026-12-11T21:06:33.094Z",
   "links": {}
  },
  "mmockett/op-xy-extensions/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.850Z",
+  "fetchedAt": "2026-12-11T21:06:33.155Z",
   "links": {}
  },
  "codebrulee/opxy-performance-recorder/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.888Z",
+  "fetchedAt": "2026-12-11T21:06:33.118Z",
   "links": {}
  },
  "peteranthony1st/pzd-daisy-pod-groovebox/head/": {
@@ -4210,15 +4211,15 @@
   }
  },
  "bagofwaffles/ferret/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.900Z",
+  "fetchedAt": "2026-12-11T21:06:33.120Z",
   "links": {}
  },
  "codebrulee/opxy-cpu-warning/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.940Z",
+  "fetchedAt": "2026-12-11T21:06:33.164Z",
   "links": {}
  },
  "blen2r/open-xy-bar-tools/head/": {
-  "fetchedAt": "2026-12-04T16:46:28.967Z",
+  "fetchedAt": "2026-12-11T21:06:33.194Z",
   "links": {}
  },
  "luisga521/galax-z/head/": {
@@ -4234,13 +4235,13 @@
   }
  },
  "timknapen/sp-1-dev/head/": {
-  "fetchedAt": "2026-12-04T16:46:29.172Z",
+  "fetchedAt": "2026-12-11T21:06:33.212Z",
   "links": {
    "manual": "https://github.com/timknapen/SP-1-dev/wiki"
   }
  },
  "jay-maculate/zo-33/head/": {
-  "fetchedAt": "2026-12-04T16:46:29.202Z",
+  "fetchedAt": "2026-12-11T21:06:33.217Z",
   "links": {}
  },
  "olegglzr-tech/smc-mixer-opz/head/": {
@@ -4248,7 +4249,7 @@
   "links": {}
  },
  "sp-1200/mod_pr4x1s/head/": {
-  "fetchedAt": "2026-12-04T16:46:29.473Z",
+  "fetchedAt": "2026-12-11T21:06:33.344Z",
   "links": {}
  },
  "irpina/digiswarm/head/": {
@@ -4371,6 +4372,46 @@
  },
  "xrcstrecords/fm1-xchord/head/": {
   "fetchedAt": "2026-12-09T18:02:53.776Z",
+  "links": {}
+ },
+ "p-n-e-m/pnem-tracker-ce/head/": {
+  "fetchedAt": "2026-12-11T21:06:12.459Z",
+  "links": {}
+ },
+ "texasradio/bb-bob-firmware/head/": {
+  "fetchedAt": "2026-12-11T21:06:31.965Z",
+  "links": {
+   "play": "https://thebigbeat.app/bb-bob/",
+   "manual": "https://thebigbeat.app/bb-bob/manual.html"
+  }
+ },
+ "70b185/aggregat/head/": {
+  "fetchedAt": "2026-12-11T21:06:32.401Z",
+  "links": {}
+ },
+ "tnecul/dt2-advanced-sequencer-patcher/head/": {
+  "fetchedAt": "2026-12-11T21:06:32.440Z",
+  "links": {}
+ },
+ "timandtheocean/volca-modular/head/": {
+  "fetchedAt": "2026-12-11T21:06:32.775Z",
+  "links": {
+   "manual": "https://github.com/timandtheocean/volca-modular/blob/HEAD/USER_MANUAL.md"
+  }
+ },
+ "mhellar/wobblelooperpocketamp/head/": {
+  "fetchedAt": "2026-12-11T21:06:32.830Z",
+  "links": {
+   "manual": "https://github.com/mhellar/wobblelooperpocketamp/blob/HEAD/docs/MANUAL.md",
+   "cheatsheet": "https://github.com/mhellar/wobblelooperpocketamp/blob/HEAD/docs/CHEATSHEET.md"
+  }
+ },
+ "codebrulee/xyphemera/head/": {
+  "fetchedAt": "2026-12-11T21:06:33.114Z",
+  "links": {}
+ },
+ "codebrulee/opxy-fx3/head/": {
+  "fetchedAt": "2026-12-11T21:06:33.207Z",
   "links": {}
  }
 }

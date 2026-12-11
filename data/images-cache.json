@@ -4581,7 +4581,48 @@
    }
   },
   "xrcstrecords/fm1-xchord/head/": {
-   "fetchedAt": "2026-12-09T18:02:53.795Z",
+   "fetchedAt": "2026-12-11T21:06:33.473Z",
+   "image": null
+  },
+  "p-n-e-m/pnem-tracker-ce/head/": {
+   "fetchedAt": "2026-12-11T21:06:33.367Z",
+   "image": null
+  },
+  "texasradio/bb-bob-firmware/head/": {
+   "fetchedAt": "2026-12-11T21:06:33.707Z",
+   "image": null
+  },
+  "70b185/aggregat/head/": {
+   "fetchedAt": "2026-12-11T21:06:33.909Z",
+   "image": null
+  },
+  "tnecul/dt2-advanced-sequencer-patcher/head/": {
+   "fetchedAt": "2026-12-11T21:06:34.422Z",
+   "image": null
+  },
+  "timandtheocean/volca-modular/head/": {
+   "fetchedAt": "2026-12-11T21:06:34.586Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/timandtheocean/volca-modular/HEAD/docs/KorgVolcaModular.jpg",
+    "alt": "Korg volca modular"
+   }
+  },
+  "mhellar/wobblelooperpocketamp/head/": {
+   "fetchedAt": "2026-12-11T21:06:34.596Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/mhellar/wobblelooperpocketamp/HEAD/docs/screens.png",
+    "alt": "Pendel's screens: HOME, the effects, the amp, the tape and MENU, in three palettes"
+   }
+  },
+  "codebrulee/xyphemera/head/": {
+   "fetchedAt": "2026-12-11T21:06:34.609Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/codebrulee/xyphemera/HEAD/earthshine/screens/page1.png",
+    "alt": "Earthshine"
+   }
+  },
+  "codebrulee/opxy-fx3/head/": {
+   "fetchedAt": "2026-12-11T21:06:34.640Z",
    "image": null
   }
  },
@@ -6059,7 +6100,7 @@
    "screens": []
   },
   "nicodesy06/fm1trasmitter-for-pico/head/": {
-   "fetchedAt": "2026-12-04T16:34:40.979Z",
+   "fetchedAt": "2026-12-11T21:06:34.563Z",
    "screens": []
   },
   "ocean/fm-switch/head/": {
@@ -7379,7 +7420,7 @@
    "screens": []
   },
   "esbenvb/fm1-dx747/head/": {
-   "fetchedAt": "2026-12-04T16:47:47.639Z",
+   "fetchedAt": "2026-12-11T21:06:34.409Z",
    "screens": [
     "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/1a-parts-default.png",
     "https://raw.githubusercontent.com/esbenvb/fm1-dx747/master/docs/screens/baseline/00-startup-t0-overview.png",
@@ -7850,7 +7891,7 @@
    "screens": []
   },
   "ruppert/organvave/head/": {
-   "fetchedAt": "2026-12-09T18:02:54.266Z",
+   "fetchedAt": "2026-12-11T21:06:33.876Z",
    "screens": [
     "https://raw.githubusercontent.com/ruppert/organvave/main/docs/mockups/screen_home.png",
     "https://raw.githubusercontent.com/ruppert/organvave/main/docs/screen_home.png",
@@ -7871,6 +7912,17 @@
   "perilcrosser/perilcrosser-fm1/head/": {
    "fetchedAt": "2026-12-10T16:37:31.281Z",
    "screens": []
+  },
+  "texasradio/bb-bob-firmware/head/": {
+   "fetchedAt": "2026-12-11T21:06:37.459Z",
+   "screens": [
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/001.png",
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/002-no-clock.png",
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/002.png",
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/003.png",
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/004.png",
+    "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/010.png"
+   ]
   }
  },
  "extra": {
@@ -10050,8 +10102,11 @@
    "image": null
   },
   "xrcstrecords/fm1-xchord/head/": {
-   "fetchedAt": "2026-12-09T18:03:13.795Z",
-   "image": null
+   "fetchedAt": "2026-12-11T21:06:33.678Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png",
+    "alt": ""
+   }
   },
   "texasradio/smk37-elite-firmware/head/": {
    "fetchedAt": "2026-12-10T16:37:29.836Z",
@@ -10076,6 +10131,29 @@
   },
   "sloppyjoo/freeplay/head/": {
    "fetchedAt": "2026-12-10T19:54:33.525Z",
+   "image": null
+  },
+  "tnecul/dt2-advanced-sequencer-patcher/head/": {
+   "fetchedAt": "2026-12-11T21:06:35.206Z",
+   "image": null
+  },
+  "texasradio/bb-bob-firmware/head/": {
+   "fetchedAt": "2026-12-11T21:06:37.361Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/source/now-no-clock.png",
+    "alt": ""
+   }
+  },
+  "p-n-e-m/pnem-tracker-ce/head/": {
+   "fetchedAt": "2026-12-11T21:06:53.368Z",
+   "image": null
+  },
+  "70b185/aggregat/head/": {
+   "fetchedAt": "2026-12-11T21:06:53.909Z",
+   "image": null
+  },
+  "codebrulee/opxy-fx3/head/": {
+   "fetchedAt": "2026-12-11T21:06:54.640Z",
    "image": null
   }
  },
@@ -12018,6 +12096,22 @@
   },
   "sloppyjoo/freeplay/head/": {
    "fetchedAt": "2026-12-10T19:54:45.063Z",
+   "image": null
+  },
+  "tnecul/dt2-advanced-sequencer-patcher/head/": {
+   "fetchedAt": "2026-12-11T21:06:35.214Z",
+   "image": null
+  },
+  "codebrulee/opxy-fx3/head/": {
+   "fetchedAt": "2026-12-11T21:07:06.084Z",
+   "image": null
+  },
+  "p-n-e-m/pnem-tracker-ce/head/": {
+   "fetchedAt": "2026-12-11T21:07:13.368Z",
+   "image": null
+  },
+  "70b185/aggregat/head/": {
+   "fetchedAt": "2026-12-11T21:07:24.866Z",
    "image": null
   }
  }

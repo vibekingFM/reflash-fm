@@ -3458,31 +3458,31 @@
   "h": 600
  },
  "/screens/m-vave/fm-1/oplbox.png": {
-  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "checkedAt": "2026-12-11T21:08:14.257Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "/screens/m-vave/fm-1/felucca-mpe-2.png": {
-  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "checkedAt": "2026-12-11T21:08:14.257Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "/screens/m-vave/fm-1/sloop-dx7-banks.png": {
-  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "checkedAt": "2026-12-11T21:08:14.257Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "/screens/m-vave/fm-1/sloop-floyd-fm.png": {
-  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "checkedAt": "2026-12-11T21:08:14.257Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "/screens/m-vave/fm-1/merthsloop.png": {
-  "checkedAt": "2026-12-08T15:40:23.884Z",
+  "checkedAt": "2026-12-11T21:08:14.257Z",
   "state": "ok",
   "w": 480,
   "h": 480
@@ -3778,5 +3778,29 @@
   "state": "ok",
   "w": 320,
   "h": 240
+ },
+ "/screens/m-vave/fm-1/switch-blade.png": {
+  "checkedAt": "2026-12-11T21:08:14.257Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/001.png": {
+  "checkedAt": "2026-12-11T21:08:14.257Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/codebrulee/xyphemera/HEAD/earthshine/screens/page1.png": {
+  "checkedAt": "2026-12-11T21:08:14.258Z",
+  "state": "ok",
+  "w": 960,
+  "h": 440
+ },
+ "https://raw.githubusercontent.com/timandtheocean/volca-modular/HEAD/docs/KorgVolcaModular.jpg": {
+  "checkedAt": "2026-12-11T21:08:14.257Z",
+  "state": "ok",
+  "w": 1000,
+  "h": 697
  }
 }

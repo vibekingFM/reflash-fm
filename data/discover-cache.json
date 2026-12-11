@@ -1,6 +1,56 @@
 {
- "fetchedAt": "2026-12-04T16:53:43.906Z",
+ "fetchedAt": "2026-12-11T21:02:32.602Z",
  "entries": [
+  {
+   "brand": "M-VAVE",
+   "device": "SMK-37",
+   "name": "smk37-elite-firmware",
+   "url": "https://github.com/TexasRADIO/smk37-elite-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "telegram-101-fm1-firmware",
+   "url": "https://github.com/TexasRADIO/telegram-101-fm1-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "bb-bob-firmware",
+   "url": "https://github.com/TexasRADIO/bb-bob-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "compas-firmware",
+   "url": "https://github.com/TexasRADIO/compas-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "bb1-firmware",
+   "url": "https://github.com/TexasRADIO/bb1-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
   {
    "brand": "Ableton",
    "device": "Move",
@@ -124,8 +174,8 @@
   {
    "brand": "Akai",
    "device": "MPC Sample",
-   "name": "henryskillz-mpc-sample-mod-kit",
-   "url": "https://github.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit",
+   "name": "GRIDZILLA",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA",
    "external": false,
    "description": "",
    "category": null,
@@ -134,8 +184,8 @@
   {
    "brand": "Akai",
    "device": "MPC Sample",
-   "name": "GRIDZILLA",
-   "url": "https://github.com/ZootedandRebooted/GRIDZILLA",
+   "name": "GRIDZILLA-1.4",
+   "url": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4",
    "external": false,
    "description": "",
    "category": null,
@@ -156,16 +206,6 @@
    "device": "MPC Sample",
    "name": "touch-sample",
    "url": "https://github.com/savilionmusic/touch-sample",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Akai",
-   "device": "MPC Sample",
-   "name": "GRIDZILLA-1.4",
-   "url": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4",
    "external": false,
    "description": "",
    "category": null,
@@ -294,6 +334,16 @@
   {
    "brand": "Elektron",
    "device": "Digitakt",
+   "name": "Aggregat",
+   "url": "https://github.com/70b185/Aggregat",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
    "name": "digitakt-ii-firmware-research-public",
    "url": "https://github.com/lalzart/digitakt-ii-firmware-research-public",
    "external": false,
@@ -336,6 +386,16 @@
    "device": "Digitakt",
    "name": "digi_macro",
    "url": "https://github.com/toonst/digi_macro",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "dt2-advanced-sequencer-patcher",
+   "url": "https://github.com/tnecul/dt2-advanced-sequencer-patcher",
    "external": false,
    "description": "",
    "category": null,
@@ -694,6 +754,16 @@
   {
    "brand": "Erica Synths",
    "device": "LXR-02",
+   "name": "RXl-20",
+   "url": "https://github.com/araz4github/RXl-20",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Erica Synths",
+   "device": "LXR-02",
    "name": "assimilxr",
    "url": "https://github.com/brandon-tallent/assimilxr",
    "external": false,
@@ -706,16 +776,6 @@
    "device": "LXR-02",
    "name": "lxr02-recomp",
    "url": "https://github.com/gregsadetsky/lxr02-recomp",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Erica Synths",
-   "device": "LXR-02",
-   "name": "RXl-20",
-   "url": "https://github.com/araz4github/RXl-20",
    "external": false,
    "description": "",
    "category": null,
@@ -774,8 +834,8 @@
   {
    "brand": "Korg",
    "device": "Volca",
-   "name": "lumon-os-xl",
-   "url": "https://github.com/Freakofspeed/lumon-os-xl",
+   "name": "volca-modular",
+   "url": "https://github.com/timandtheocean/volca-modular",
    "external": false,
    "description": "",
    "category": null,
@@ -786,6 +846,16 @@
    "device": "Volca",
    "name": "vbassreworkd",
    "url": "https://github.com/labestiaroot/vbassreworkd",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
+   "name": "lumon-os-xl",
+   "url": "https://github.com/Freakofspeed/lumon-os-xl",
    "external": false,
    "description": "",
    "category": null,
@@ -826,6 +896,16 @@
    "device": "Pocket AMP",
    "name": "Icarus",
    "url": "https://github.com/28spawn/Icarus",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "wobblelooperpocketamp",
+   "url": "https://github.com/mhellar/wobblelooperpocketamp",
    "external": false,
    "description": "",
    "category": null,
@@ -1103,6 +1183,16 @@
   },
   {
    "brand": "Roland",
+   "device": "TR-8",
+   "name": "tr8-re",
+   "url": "https://github.com/yo1frenchtoast/tr8-re",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Roland",
    "device": "TR-8S",
    "name": "libre-tr8s",
    "url": "https://github.com/marekstodolny/libre-tr8s",
@@ -1126,6 +1216,16 @@
    "device": "OP-XY",
    "name": "ferret",
    "url": "https://github.com/bagofwaffles/ferret",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "xyphemera",
+   "url": "https://github.com/codebrulee/xyphemera",
    "external": false,
    "description": "",
    "category": null,
@@ -1164,6 +1264,16 @@
   {
    "brand": "Teenage Engineering",
    "device": "OP-XY",
+   "name": "opxy-fx3",
+   "url": "https://github.com/codebrulee/opxy-fx3",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
    "name": "open-xy-bar-tools",
    "url": "https://github.com/blen2r/open-xy-bar-tools",
    "external": false,
@@ -1176,16 +1286,6 @@
    "device": "OP-Z",
    "name": "opz-firmware-notes",
    "url": "https://github.com/ioma8/opz-firmware-notes",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Teenage Engineering",
-   "device": "Pocket Operators",
-   "name": "midi-adapter-software",
-   "url": "https://github.com/Hanz-Tech/midi-adapter-software",
    "external": false,
    "description": "",
    "category": null,
