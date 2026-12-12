@@ -678,8 +678,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Schema („Papier hell“); dunkles Petrol nur, wenn der Besucher es per Knopf wählt (gespeichert als
   `synthcoders:theme = dark`). Wer früher schon hell gewählt hatte, bleibt hell.
 
-### Umzug von Vercel zu Cloudflare (Branch `cloudflare`)
-- **[Vorschau]** Inhaber 2026-12-12: „bitte wechsle das hosting zu cloudflare“, nach Erklärung von Aufwand und
+### Umzug von Vercel zu Cloudflare
+- **[Live]** Seit 2026-12-12 („Ja, umschalten“) in `main`, synthcoders.com und www hängen am Worker.
+- **[Erledigt]** Inhaber 2026-12-12: „bitte wechsle das hosting zu cloudflare“, nach Erklärung von Aufwand und
   Ablauf: „Ja, vorbereiten“. Ablauf: Cloudflare baut zuerst unter einer Test-Adresse, Vercel bleibt so lange
   live; erst danach zieht die Domain um, dann wird Vercel abgeschaltet. Anleitung mit allen Schritten für den
   Inhaber und der Technik: `docs/CLOUDFLARE.md`.

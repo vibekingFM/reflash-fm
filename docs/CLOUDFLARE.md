@@ -84,7 +84,12 @@ Wenn dort alles stimmt: Claude merged `cloudflare` in `main`. Dann baut Cloudfla
 Eine eigene Domain kann ein Worker nur bekommen, wenn Cloudflare die DNS-Einträge der Domain verwaltet. Die
 Domain selbst bleibt bei All-Inkl (Vertrag, Rechnung), nur die Nameserver wechseln.
 
-**Stand 2026-12-12:** 3a und der Nameserver-Wechsel sind erledigt. Die Zone ist aktiv (Nameserver
+**Live seit 2026-12-12:** Branch in `main`, die Vercel-Einträge (A, `www`) sind gelöscht, `synthcoders.com` und
+`www.synthcoders.com` hängen als eigene Domains am Worker, und die Regel „Umleitung von WWW zum
+Stammverzeichnis“ leitet `www` dauerhaft (301) auf die Hauptadresse um. Offen: Abschnitt 4 (Vercel abschalten)
+nach ein paar ruhigen Tagen, Web Analytics (2c) nach Wunsch.
+
+Davor: 3a und der Nameserver-Wechsel sind erledigt. Die Zone ist aktiv (Nameserver
 `adam.ns.cloudflare.com` und `clarissa.ns.cloudflare.com`). Alle acht Einträge aus dem KAS stehen bei
 Cloudflare, auch DKIM (`kas202612041617._domainkey`), alle auf „Nur DNS“. Die Seite zeigt deshalb noch auf
 Vercel. Offen: Branch `cloudflare` in `main` übernehmen, dann die Domain an den Worker hängen (3c).

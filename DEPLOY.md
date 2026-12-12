@@ -1,7 +1,7 @@
 # synthcoders online bringen
 
-> **Umzug zu Cloudflare vorbereitet (2026-12-12):** siehe `docs/CLOUDFLARE.md`. Bis die Domain umgezogen ist,
-> gilt diese Anleitung (Vercel) weiter.
+> **Seit 2026-12-12 läuft die Seite bei Cloudflare**, siehe `docs/CLOUDFLARE.md`. Die Teile zu Vercel und den
+> alten DNS-Einträgen unten sind überholt.
 
 Ablauf: Der Code liegt auf **GitHub**. **Vercel** baut daraus die Seite und stellt sie online, bei
 jeder Änderung neu. Einmal täglich aktualisiert eine **GitHub Action** den Katalog.
