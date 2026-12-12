@@ -1,7 +1,6 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { deviceTotal, firmwareOnly, playable } from "@/lib/catalog";
+import { ICON_SVG } from "@/lib/iconSvg";
 
 // The picture a shared link shows (Reddit, Discord, chat apps) for every page without one of its own:
 // start page, device lists, /new, /play and the rest. Firmware and guide pages keep their screenshot.
@@ -10,7 +9,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default async function Image() {
-  const icon = await readFile(join(process.cwd(), "src/app/icon.svg"));
+  const icon = Buffer.from(ICON_SVG);
   const stats = [`${firmwareOnly.length} firmwares`, `${deviceTotal} devices`, `${playable().length} playable in the browser`];
   return new ImageResponse(
     (

@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
@@ -77,8 +76,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </p>
           </div>
         </footer>
-        {/* visitor counts without cookies, script served from our own domain; see /privacy */}
-        <Analytics />
+        {/* Visitor counts without cookies (Cloudflare Web Analytics, see /privacy). The token is public; it is set as a
+            build variable in Cloudflare (docs/CLOUDFLARE.md). Without it, nothing is counted. */}
+        {process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN })}
+          />
+        )}
       </body>
     </html>
   );

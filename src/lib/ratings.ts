@@ -1,5 +1,5 @@
-// Server only: visitors' star ratings, kept in Postgres at Neon (the owner connects the database in
-// Vercel, which sets DATABASE_URL). No account: a random id in a cookie marks the browser, so one
+// Server only: visitors' star ratings, kept in Postgres at Neon (the owner sets DATABASE_URL as a secret
+// with the host, Cloudflare; see docs/CLOUDFLARE.md). No account: a random id in a cookie marks the browser, so one
 // browser has one rating per firmware and can change it. Against mass voting, at most MAX_PER_IP
 // browsers behind one internet connection count per firmware; the address is stored only as a
 // salted hash that can't be turned back into it.

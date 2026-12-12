@@ -1,6 +1,6 @@
 # Refreshes the catalog once a day: new firmwares, GitHub facts, screenshots, installable packages,
 # and real screen captures of new firmwares from the emulator.
-# Commits only when something changed and the site still builds; Vercel then deploys the new state.
+# Commits only when something changed and the site still builds; the host (Cloudflare Workers Builds) then deploys the new state.
 name: Daily catalog import
 
 on:

@@ -6,4 +6,4 @@ export const OWNER = {
   country: "Germany",
   email: "info@synthcoders.com",
 };
-export const LEGAL_UPDATED = "2026-12-07";
+export const LEGAL_UPDATED = "2026-12-12";

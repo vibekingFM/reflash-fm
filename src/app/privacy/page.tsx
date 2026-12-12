@@ -28,9 +28,9 @@ export default function PrivacyPage() {
 
       <h2>In short</h2>
       <p>
-        No ads, no tracking, no third-party cookies. We count visits with Vercel Web Analytics, which uses no cookies and
-        cannot recognise you on another day. You can use the whole site without an account. That is also why there is no
-        cookie banner: the site only stores what it needs to work, and only in your browser or when you rate or like
+        No ads, no tracking, no third-party cookies. We count visits with Cloudflare Web Analytics, which uses no cookies and
+        does not follow you across days or websites. You can use the whole site without an account. That is also why there
+        is no cookie banner: the site only stores what it needs to work, and only in your browser or when you rate
         something.
       </p>
 
@@ -42,22 +42,21 @@ export default function PrivacyPage() {
 
       <h2>Hosting and server logs</h2>
       <p>
-        The site runs on Vercel (Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA). When you open a page, your
-        browser sends technical data that the host records for a limited time: IP address, date and time, the page, the
-        referring page and the browser. We use this only to deliver the site and keep it secure (Art. 6 (1) (f) GDPR). Vercel
-        processes the data for us under a data processing agreement. Data can reach the USA; Vercel is certified under the
-        EU-US Data Privacy Framework, and the agreement includes the EU Standard Contractual Clauses.
+        The site runs on Cloudflare (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). When you open a page,
+        your browser sends technical data that the host records for a limited time: IP address, date and time, the page, the
+        referring page and the browser. We use this only to deliver the site and keep it secure (Art. 6 (1) (f) GDPR).
+        Cloudflare processes the data for us under a data processing agreement. Data can reach the USA; Cloudflare is
+        certified under the EU-US Data Privacy Framework, and the agreement includes the EU Standard Contractual Clauses.
       </p>
 
       <h2>Visitor statistics</h2>
       <p>
-        To see how many people use the site and which pages help them, we use Vercel Web Analytics, run by our host Vercel
-        (see above). A small script, served from our own domain, reports each page view: the page, the referring website,
-        your country (worked out from the IP address, which is not stored), the browser, the operating system and the
-        device type. It sets no cookies and stores nothing in your browser. To tell visitors apart within one day, Vercel
-        uses a hash of the request that is discarded after 24 hours, so you cannot be recognised across days or across
+        To see how many people use the site and which pages help them, we use Cloudflare Web Analytics, run by our host
+        Cloudflare (see above). A small script from static.cloudflareinsights.com reports each page view: the page, the
+        referring website, your country, the browser, the operating system, the device type and how fast the page loaded.
+        It sets no cookies, stores nothing in your browser and does not build a profile of you or recognise you across
         websites. We only see totals, never single people. Legal basis: Art. 6 (1) (f) GDPR (our interest in knowing how
-        the site is used, so we can improve it). The data processing agreement with Vercel covers this too.
+        the site is used, so we can improve it). The data processing agreement with Cloudflare covers this too.
       </p>
 
       <h2>Star ratings</h2>

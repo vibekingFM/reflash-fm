@@ -1,22 +1,22 @@
 // Server only: the /admin password check and saving src/data/curation.json through GitHub.
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { cookies } from "next/headers";
+import bundled from "@/data/curation.json";
 import { allFirmwares } from "@/lib/catalog";
 import { TIERS, type Curation, type Tier } from "@/lib/curation";
 
 /**
- * Two secrets, set by the owner in Vercel (Settings, Environment Variables):
- * ADMIN_PASSWORD for /admin, ADMIN_GITHUB_TOKEN (fine-grained, Contents read and write on this
- * repository only) to save. Saving commits to the branch the deployment was built from, so a
- * preview saves to its branch and production to main; Vercel then builds the site again.
+ * Two secrets, set by the owner with the host (Cloudflare: Worker, Settings, Variables and Secrets; see
+ * docs/CLOUDFLARE.md): ADMIN_PASSWORD for /admin, ADMIN_GITHUB_TOKEN (fine-grained, Contents read and write on
+ * this repository only) to save. Saving commits to the branch the deployment was built from (GIT_BRANCH, set at
+ * build time in next.config.ts), so a preview saves to its branch and production to main; the host then builds
+ * the site again.
  */
 const COOKIE = "sc_admin";
 export const HINT = "sc_admin_hint";
 const FILE = "src/data/curation.json";
-const REPO = `${process.env.VERCEL_GIT_REPO_OWNER ?? "vibekingFM"}/${process.env.VERCEL_GIT_REPO_SLUG ?? "reflash-fm"}`;
-const BRANCH = process.env.VERCEL_GIT_COMMIT_REF ?? "main";
+const REPO = "vibekingFM/reflash-fm";
+const BRANCH = process.env.GIT_BRANCH || "main";
 
 function token(password: string) {
   return createHmac("sha256", password).update("synthcoders-admin-v1").digest("hex");
@@ -76,7 +76,7 @@ const api = (url: string, init?: RequestInit) =>
     },
   });
 
-/** The latest saved picks: from GitHub when saving is set up (it may be newer than this build), else the local file. */
+/** The latest saved picks: from GitHub when saving is set up (it may be newer than this build), else the built-in copy. */
 export async function readCuration(): Promise<{ curation: Curation; sha: string | null }> {
   if (savingSet()) {
     const res = await api(`contents/${FILE}?ref=${encodeURIComponent(BRANCH)}`);
@@ -85,8 +85,8 @@ export async function readCuration(): Promise<{ curation: Curation; sha: string 
       return { curation: complete(JSON.parse(Buffer.from(body.content, "base64").toString("utf8"))), sha: body.sha };
     }
   }
-  const text = await readFile(path.join(process.cwd(), FILE), "utf8");
-  return { curation: complete(JSON.parse(text)), sha: null };
+  // No file system on Cloudflare Workers: the copy bundled with this build.
+  return { curation: complete(bundled as Partial<Curation>), sha: null };
 }
 
 /** Files saved before a field existed get it empty. */

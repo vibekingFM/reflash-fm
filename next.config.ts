@@ -2,8 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // cacheComponents and partialPrefetching are off: OpenNext on Cloudflare does not support them yet (requests hung).
+  // The site uses no "use cache" or other parts of them. See docs/CLOUDFLARE.md.
+  env: {
+    // The git branch this build comes from, so /admin saves to it (src/lib/admin.ts). Cloudflare Workers Builds
+    // sets WORKERS_CI_BRANCH, Vercel VERCEL_GIT_COMMIT_REF.
+    GIT_BRANCH: process.env.WORKERS_CI_BRANCH || process.env.VERCEL_GIT_COMMIT_REF || "",
+  },
 };
 
 export default nextConfig;

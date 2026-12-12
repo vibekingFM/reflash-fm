@@ -1,0 +1,16 @@
+{
+  // Cloudflare Workers via OpenNext (owner, 2026-12-12: move hosting from Vercel to Cloudflare). See docs/CLOUDFLARE.md.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "synthcoders",
+  "main": ".open-next/worker.js",
+  "upload_source_maps": true,
+  "compatibility_date": "2026-12-12",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

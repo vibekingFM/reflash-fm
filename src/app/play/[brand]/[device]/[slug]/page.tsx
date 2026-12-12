@@ -26,7 +26,8 @@ import {
   playerHref,
 } from "@/lib/catalog";
 
-export const ensureStatic = "navigation";
+// Only the pages built ahead exist, so unknown slugs return a real 404.
+export const dynamicParams = false;
 
 type Params = Promise<{ brand: string; device: string; slug: string }>;
 

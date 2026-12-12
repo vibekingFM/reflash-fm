@@ -213,7 +213,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
       <section className="mx-auto mt-16 max-w-[56ch]">
         <h1 className="m-0 text-3xl font-bold tracking-tight">Admin ist noch nicht eingerichtet</h1>
         <p className="mt-3 text-fg-2">
-          Trag <code>ADMIN_PASSWORD</code> in Vercel ein (Settings, Environment Variables) und lass die Seite neu bauen.
+          Trag <code>ADMIN_PASSWORD</code> bei Cloudflare ein (Worker, Settings, Variables and Secrets) und lass die Seite neu bauen.
         </p>
       </section>
     );
@@ -257,7 +257,7 @@ export function AdminApp({ entries, generatedAt }: { entries: AdminEntry[]; gene
       {!status.canSave && (
         <p className="mt-6 flex items-center gap-2 rounded-lg border border-danger/40 px-4 py-3 text-sm text-danger">
           <WarningCircle size={18} aria-hidden="true" />
-          Speichern ist noch nicht eingerichtet: <code>ADMIN_GITHUB_TOKEN</code> fehlt in Vercel. Ausprobieren geht, Speichern nicht.
+          Speichern ist noch nicht eingerichtet: <code>ADMIN_GITHUB_TOKEN</code> fehlt bei Cloudflare. Ausprobieren geht, Speichern nicht.
         </p>
       )}
 
