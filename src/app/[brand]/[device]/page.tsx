@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { ArticleTile, RichText } from "@/components/Articles";
 import { DeviceArt } from "@/components/DeviceArt";
+import { deviceGuides } from "@/content/devices";
+import { articleHref, articlesForDevice } from "@/lib/articles";
 import { layoutFor } from "@/lib/layouts";
 import { describe } from "@/lib/seo";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
@@ -63,6 +66,18 @@ export default async function DevicePage({ params }: { params: Params }) {
   const list = firmwaresFor(b, d);
   const installDevice = INSTALL_DEVICES[`${b}/${d}`];
   const official = OFFICIAL_PACKAGES[`${b}/${d}`];
+  const guide = deviceGuides[`${b}/${d}`];
+  const reading = articlesForDevice(`${b}/${d}`);
+  const fwCount = list.filter((f) => f.kind === "firmware").length;
+  const toolCount = list.length - fwCount;
+  const playCount = list.filter((f) => f.install && EMULATOR.pages[`${b}/${d}`]).length;
+  const installCount = installDevice ? list.filter((f) => f.install || f.installPage).length : 0;
+  // Pages without words of ours get one line from the catalog, so every device page says what it offers.
+  const summaryLine = [
+    `${fwCount} custom ${fwCount === 1 ? "firmware" : "firmwares"}${toolCount ? ` and ${toolCount} ${toolCount === 1 ? "tool" : "tools"}` : ""} for the ${title}`,
+    installCount ? `${installCount} install from the browser` : "",
+    playCount ? `${playCount} can be played in the [browser emulator](/play) first` : "",
+  ].filter(Boolean);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -75,6 +90,18 @@ export default async function DevicePage({ params }: { params: Params }) {
           { "@type": "ListItem", position: 3, name: device.name, item: `${SITE_URL}${deviceHref(b, d)}` },
         ],
       },
+      ...(guide
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: guide.faq.map((x) => ({
+                "@type": "Question",
+                name: x.q,
+                acceptedAnswer: { "@type": "Answer", text: x.a.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1") },
+              })),
+            },
+          ]
+        : []),
       {
         "@type": "ItemList",
         name: `${title} custom firmware`,
@@ -98,6 +125,19 @@ export default async function DevicePage({ params }: { params: Params }) {
             <h1 className="m-0">{title} custom firmware</h1>
             <OwnToggle deviceKey={`${b}/${d}`} label={title} />
           </div>
+          <div className="device-intro">
+            {guide ? (
+              guide.intro.map((t, i) => (
+                <p key={i}>
+                  <RichText text={t} />
+                </p>
+              ))
+            ) : (
+              <p>
+                <RichText text={`${summaryLine.join(", ").replace(/, ([^,]*)$/, summaryLine.length > 2 ? ", and $1" : " and $1")}. Back up your device before you install anything.`} />
+              </p>
+            )}
+          </div>
         </div>
       </section>
       <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} updatedAt={generatedAt} />
@@ -114,6 +154,31 @@ export default async function DevicePage({ params }: { params: Params }) {
             firmwareName={`the official firmware ${official.version}`}
             device={installDevice}
           />
+        </section>
+      )}
+      {guide && (
+        <section className="device-faq" aria-labelledby="faq-h">
+          <h2 id="faq-h">{title} custom firmware: questions and answers</h2>
+          {guide.faq.map((x) => (
+            <details key={x.q}>
+              <summary>{x.q}</summary>
+              <p>
+                <RichText text={x.a} />
+              </p>
+            </details>
+          ))}
+        </section>
+      )}
+      {reading.length > 0 && (
+        <section aria-labelledby="reading-h" className="mt-12">
+          <h2 id="reading-h">Guides for the {device.name}</h2>
+          <ul className="grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
+            {reading.map((a) => (
+              <li key={articleHref(a)}>
+                <ArticleTile a={a} />
+              </li>
+            ))}
+          </ul>
         </section>
       )}
     </>

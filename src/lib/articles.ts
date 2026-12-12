@@ -70,3 +70,23 @@ export function currentPick() {
 export function formatDate(day: string) {
   return new Date(`${day}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
+
+/** The firmware ids an article is about: its cover and every firmware it presents. */
+function idsOf(a: Article) {
+  return [a.cover, ...a.body.flatMap((b) => (b.type === "firmware" ? [b.id] : []))];
+}
+
+/** Articles about a device (brand/device), most about it first, for links from its page. */
+export function articlesForDevice(key: string, max = 4) {
+  return articles
+    .map((a) => ({ a, n: idsOf(a).filter((id) => id.startsWith(`${key}/`)).length }))
+    .filter((x) => x.n > 0)
+    .sort((x, y) => y.n - x.n)
+    .slice(0, max)
+    .map((x) => x.a);
+}
+
+/** Articles that present a firmware, for links from its page. */
+export function articlesForFirmware(id: string, max = 3) {
+  return articles.filter((a) => idsOf(a).includes(id)).slice(0, max);
+}

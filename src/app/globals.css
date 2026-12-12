@@ -286,3 +286,16 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 .play-teaser h2 { margin: 0 0 4px; }
 .play-teaser p { margin: 0; max-width: 620px; }
 }
+
+/* Device pages: the editors' introduction under the title, and questions and answers under the list (src/content/devices.ts) */
+.device-intro { max-width: 68ch; margin-top: 10px; color: var(--text-2); font-size: 16px; line-height: 1.6; }
+.device-intro p { margin: 0 0 8px; }
+.device-faq { margin-top: 48px; max-width: 820px; }
+.device-faq h2 { margin-bottom: 12px; }
+.device-faq details { border-top: 1px solid var(--border); }
+.device-faq details:last-of-type { border-bottom: 1px solid var(--border); }
+.device-faq summary { cursor: pointer; padding: 14px 28px 14px 0; font-weight: 600; list-style: none; position: relative; }
+.device-faq summary::-webkit-details-marker { display: none; }
+.device-faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font: 400 20px/1 var(--font-mono); color: var(--text-3); }
+.device-faq details[open] summary::after { content: "\2212"; }
+.device-faq details p { margin: 0 0 16px; color: var(--text-2); line-height: 1.6; max-width: 68ch; }

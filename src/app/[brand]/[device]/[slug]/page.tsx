@@ -16,6 +16,8 @@ import {
   Tag,
 } from "@phosphor-icons/react/dist/ssr";
 import { AdminBar } from "@/components/AdminBar";
+import { ArticleTile } from "@/components/Articles";
+import { articleHref, articlesForFirmware } from "@/lib/articles";
 import { RatingStars } from "@/components/RatingStars";
 import { editorRatings } from "@/lib/curation";
 import { ControlsMap } from "@/components/ControlsMap";
@@ -139,6 +141,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const images = screens.length ? screens : f.image ? [f.image.src] : [];
   const pixel = screens.length > 0 || !!f.image?.display;
   const player = playerHref(f);
+  const reading = articlesForFirmware(f.id);
   const version = g?.release?.tag ?? f.install?.version ?? f.version?.tag;
 
   // Own entries (not on GitHub, src/data/own-entries.json) show the maker's version and license instead.
@@ -434,6 +437,21 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                     <span className="line-clamp-2 text-fg-2">{r.description}</span>
                   </span>
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {reading.length > 0 && (
+        <section aria-labelledby="read-h" className="mt-16">
+          <h2 id="read-h" className="m-0 text-2xl">
+            Read about {f.name}
+          </h2>
+          <ul className="mt-6 grid list-none grid-cols-1 gap-6 p-0 sm:grid-cols-2 xl:grid-cols-3">
+            {reading.map((a) => (
+              <li key={articleHref(a)}>
+                <ArticleTile a={a} />
               </li>
             ))}
           </ul>
