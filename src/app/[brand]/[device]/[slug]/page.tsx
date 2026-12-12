@@ -17,9 +17,11 @@ import {
 } from "@phosphor-icons/react/dist/ssr";
 import { AdminBar } from "@/components/AdminBar";
 import { ArticleTile } from "@/components/Articles";
+import { CopyBlock } from "@/components/CopyBlock";
 import { articleHref, articlesForFirmware } from "@/lib/articles";
 import { RatingStars } from "@/components/RatingStars";
 import { editorRatings } from "@/lib/curation";
+import visitorRatings from "@/data/ratings.json";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
@@ -49,6 +51,11 @@ import {
   playerHref,
   relativeDays,
 } from "@/lib/catalog";
+
+// Visitors' ratings as of the last daily import (scripts/ratings-snapshot.mjs). Search engines get them as an
+// AggregateRating only from this many ratings on, so one or two votes do not make a star rating in the results.
+const MIN_RATINGS_FOR_SEARCH = 3;
+const ratingsSnapshot = visitorRatings as Record<string, { average: number; count: number }>;
 
 // Pages are built ahead. An address that is no longer one (a firmware hidden or dropped from the catalog, a device
 // with too few firmwares) is answered on request with a permanent redirect to what is left (fallbackHref), so
@@ -109,6 +116,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
     .sort((x, y) => Number(y.category === f.category) - Number(x.category === f.category) || (y.github?.stars ?? 0) - (x.github?.stars ?? 0))
     .slice(0, 4);
 
+  const rated = ratingsSnapshot[f.id];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -126,6 +134,18 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         ...(g?.release ? { softwareVersion: g.release.tag } : {}),
         ...(g?.pushedAt ? { dateModified: g.pushedAt } : {}),
         ...(f.paid ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
+        ...(rated && rated.count >= MIN_RATINGS_FOR_SEARCH
+          ? { aggregateRating: { "@type": "AggregateRating", ratingValue: rated.average, ratingCount: rated.count, bestRating: 5, worstRating: 1 } }
+          : {}),
+        ...(editorRatings.has(f.id)
+          ? {
+              review: {
+                "@type": "Review",
+                reviewRating: { "@type": "Rating", ratingValue: editorRatings.get(f.id), bestRating: 5, worstRating: 1 },
+                author: { "@type": "Organization", name: "synthcoders.com editors", url: SITE_URL },
+              },
+            }
+          : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -443,6 +463,15 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         </section>
       )}
 
+      <details className="maker-badge mt-16">
+        <summary>Made {f.name}? Add a badge to your README</summary>
+        <p>
+          A badge in your project&apos;s README sends people to this page{player ? ", where they can play it in the browser" : ""}. The
+          picture comes from shields.io; paste the line into your README.md.
+        </p>
+        <CopyBlock label="Markdown for your README" text={badgeMarkdown(f.id, f.name, player)} />
+      </details>
+
       {reading.length > 0 && (
         <section aria-labelledby="read-h" className="mt-16">
           <h2 id="read-h" className="m-0 text-2xl">
@@ -462,6 +491,13 @@ export default async function FirmwarePage({ params }: { params: Params }) {
 }
 
 /** The owner's own verdict, labelled as such so it is never mistaken for visitors' votes. */
+/** A README badge for makers: links from their repositories are what search engines weigh most. */
+function badgeMarkdown(id: string, name: string, player: string | null) {
+  const shield = (label: string) => `https://img.shields.io/badge/${label}-synthcoders.com-2f6f6b`;
+  const listed = `[![${name} on synthcoders.com](${shield("listed_on")})](${SITE_URL}/${id})`;
+  return player ? `[![Play ${name} in your browser](${shield("play_in_browser")})](${SITE_URL}${player})\n${listed}` : listed;
+}
+
 function EditorRating({ stars }: { stars: number }) {
   return (
     <p className="mt-5 mb-0 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-fg-2">
