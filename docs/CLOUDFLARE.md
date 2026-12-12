@@ -24,7 +24,7 @@ Millionen Aufrufe im Monat; darüber kostet es ein paar Cent pro Million.
 
 ## 2. Seite bei Cloudflare bauen lassen
 
-**Stand 2026-12-12:** 2a ist erledigt (Worker `synthcoders`, GitHub-App nur für `reflash-fm`). Die Test-Adresse
+**Stand 2026-12-12:** 2a und 2b sind erledigt (Admin-Werte für Produktion und Vorschauen gesetzt, D1 verbunden). 2a ist erledigt (Worker `synthcoders`, GitHub-App nur für `reflash-fm`). Die Test-Adresse
 läuft im Gratis-Tarif: 36 Aufrufe ohne Fehler, ein Neubau lädt etwa 6 Minuten lang hoch.
 
 ### 2a. Mit GitHub verbinden
