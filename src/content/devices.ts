@@ -27,15 +27,15 @@ export const deviceGuides: Record<string, DeviceGuide> = {
       },
       {
         q: "Can custom firmware brick my FM-1?",
-        a: "It is rare, but back up first. [m-bootloader](/m-vave/fm-1/m-bootloader) adds a recovery menu you reach by holding PLAY while switching the FM-1 on, and [M-Flasher](https://github.com/jvitkauskas/m-flasher) can back up, restore and install firmware over USB even when the firmware is broken. For a unit nothing else reaches any more, [flipper-fm1-recovery](/m-vave/fm-1/flipper-fm1-recovery) puts the FM-1 into its chip's ROM recovery mode with a Flipper Zero and restores the flash from a Windows PC.",
+        a: "It is rare, but back up first. [m-bootloader](/m-vave/fm-1/m-bootloader) adds a recovery menu you reach by holding PLAY while switching the FM-1 on, and [M-Flasher](https://github.com/jvitkauskas/m-flasher) can back up, restore and install firmware over USB even when the firmware is broken. For a unit nothing else reaches any more, [flipper-fm1-recovery](/m-vave/fm-1/flipper-fm1-recovery) puts the FM-1 into its chip's ROM recovery mode with a Flipper Zero and restores the flash from a Windows PC. Our [backup and rescue guide](/guides/fm-1-backup-bootloader-rescue) goes through it step by step.",
       },
       {
         q: "How do I go back to the official firmware?",
-        a: "Further down this page, Back to the official firmware installs M-VAVE's own firmware 016, the file M-VAVE publishes, checked against its known checksum. M-VAVE's own browser tool [FM1 Workbench](/m-vave/fm-1/fm1-workbench) also offers a way back to the stock firmware.",
+        a: "Further down this page, Back to the official firmware installs M-VAVE's own firmware 016, the file M-VAVE publishes, checked against its known checksum. M-VAVE's own browser tool [FM1 Workbench](/m-vave/fm-1/fm1-workbench) also offers a way back to the stock firmware. More in our guide to [updating the FM-1](/guides/update-m-vave-fm-1-official-firmware).",
       },
       {
         q: "What is fm1-dock?",
-        a: "[fm1-dock](/m-vave/fm-1/fm1-dock) is a firmware you install once. After that, synths are modules in flash slots: you pick one from the HOME screen and send new ones over USB MIDI, without installing a whole firmware again.",
+        a: "[fm1-dock](/m-vave/fm-1/fm1-dock) is a firmware you install once. After that, synths are modules in flash slots: you pick one from the HOME screen and send new ones over USB MIDI, without installing a whole firmware again. Our [fm1-dock guide](/guides/fm1-dock-many-synths-one-firmware) shows what to add first.",
       },
       {
         q: "Do FM-1 firmwares run on the SMK-37?",
