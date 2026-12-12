@@ -678,3 +678,20 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Schema („Papier hell“); dunkles Petrol nur, wenn der Besucher es per Knopf wählt (gespeichert als
   `synthcoders:theme = dark`). Wer früher schon hell gewählt hatte, bleibt hell.
 
+### Umzug von Vercel zu Cloudflare (Branch `cloudflare`)
+- **[Vorschau]** Inhaber 2026-12-12: „bitte wechsle das hosting zu cloudflare“, nach Erklärung von Aufwand und
+  Ablauf: „Ja, vorbereiten“. Ablauf: Cloudflare baut zuerst unter einer Test-Adresse, Vercel bleibt so lange
+  live; erst danach zieht die Domain um, dann wird Vercel abgeschaltet. Anleitung mit allen Schritten für den
+  Inhaber und der Technik: `docs/CLOUDFLARE.md`.
+- Tarif: Workers Paid (5 $ im Monat), weil der Gratis-Tarif pro Aufruf zu wenig Rechenzeit erlaubt.
+- Besucherzählung: Cloudflare Web Analytics (ohne Cookies) statt Vercel Analytics; Datenschutzseite angepasst.
+- Code-Folgen: Cache Components und `ensureStatic` abgeschaltet (laufen auf Cloudflare noch nicht),
+  `/admin` und Teilen-Bild ohne Dateizugriff, Bild-Proxys mit eigenem Cache, Notfall-Adresse des Players
+  jetzt synthcoders.com statt reflash-fm.vercel.app.
+- Den Branch erst mergen, wenn die Test-Adresse geprüft ist; die Datenschutzseite nennt dann schon Cloudflare.
+- 2026-12-12: Inhaber will **nur den Gratis-Tarif** („nur kostenlos“), kein Workers Paid. Worker `synthcoders` bei
+  Cloudflare angelegt, GitHub-App nur für `reflash-fm` freigegeben, Vorschau-Builds an. Ob die Seite mit 10 ms
+  Rechenzeit pro Aufruf auskommt, zeigt die Test-Adresse.
+- 2026-12-12: Bewertungen von Neon zu **Cloudflare D1** (Inhaber: „gibt es bei cloudflare nicht eine eigene datenbank?“,
+  dann „es gibt eh nur meine eigenen bewertungen bisher. wir können auch neu anfangen“). Neustart ohne alte
+  Bewertungen, Datenbank im Hoheitsgebiet EU, kein `DATABASE_URL`/`RATING_SALT` mehr. Datenschutzseite angepasst.

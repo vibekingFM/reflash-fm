@@ -8,10 +8,11 @@ const noSubscribe = () => () => {};
 
 /**
  * The emulator runs on its own site and fetches the package from our /api/package over https.
- * A local http dev server cannot serve it, and Vercel's preview deployments sit behind a login the
- * emulator's site cannot pass (the fetch ends in "Failed to fetch"): both use the live site's copy.
+ * A local http dev server cannot serve it, and Vercel's preview deployments (from before the move to Cloudflare)
+ * sit behind a login the emulator's site cannot pass (the fetch ends in "Failed to fetch"): both use the live
+ * site's copy.
  */
-const FALLBACK_ORIGIN = process.env.NEXT_PUBLIC_PACKAGE_ORIGIN ?? "https://reflash-fm.vercel.app";
+const FALLBACK_ORIGIN = process.env.NEXT_PUBLIC_PACKAGE_ORIGIN ?? "https://synthcoders.com";
 
 /**
  * `mhz`: the clock this firmware needs at least, as fm1-emu measured it (src/data/emulator-clocks.json).

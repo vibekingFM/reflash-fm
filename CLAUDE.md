@@ -24,7 +24,7 @@ Diese Datei liest Claude Code bei jedem Start in diesem Repo. Sie ist das gemein
 4. **Größere Umbauten nur nach seinem OK.** Erst erklären, was geplant ist, dann umsetzen.
 5. **Testen:** Build (`npm run build`) und ein kurzer Blick auf die Seite reichen. Der Inhaber
    testet selbst; keine ausführlichen Testläufe.
-6. Push auf `main` geht über Vercel sofort live. Riskante oder sichtbare Umbauten (z. B. Redesign)
+6. Push auf `main` geht über Vercel sofort live (Umzug zu Cloudflare vorbereitet, siehe `docs/CLOUDFLARE.md`). Riskante oder sichtbare Umbauten (z. B. Redesign)
    auf einem eigenen Branch mit Vorschau-Adresse, Merge erst nach seinem OK.
 
 ## Qualitätsanspruch

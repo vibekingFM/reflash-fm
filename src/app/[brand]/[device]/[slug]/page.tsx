@@ -46,8 +46,8 @@ import {
   relativeDays,
 } from "@/lib/catalog";
 
-// Fully static, so unknown slugs return a real 404 instead of a streamed one.
-export const ensureStatic = "navigation";
+// Only the pages built ahead exist, so unknown slugs return a real 404.
+export const dynamicParams = false;
 
 type Params = Promise<{ brand: string; device: string; slug: string }>;
 

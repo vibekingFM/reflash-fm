@@ -16,7 +16,7 @@ import { CAPTURES_FILE, SCREENS_DIR, applyCaptures, loadCaptures } from "./captu
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG = path.join(ROOT, "src", "data", "catalog.json");
-const ORIGIN = process.env.PACKAGE_ORIGIN ?? "https://reflash-fm.vercel.app";
+const ORIGIN = process.env.PACKAGE_ORIGIN ?? "https://synthcoders.com";
 // Same pages as EMULATOR.pages in src/lib/catalog.ts.
 const EMULATOR = {
   "m-vave/fm-1": "https://joakimeriksson.github.io/fm1-emu/",
