@@ -4,6 +4,7 @@ export const digitakt: Article = {
   slug: "digitakt-custom-firmware",
   kind: "guide",
   title: "Custom firmware for the Digitakt: new drums, synths, filters and mods",
+  seoTitle: "Elektron Digitakt custom firmware and mods: the best ones",
   summary:
     "The Elektron Digitakt has a lively modding scene: new percussion and synth machines, extra filters and effects, and builders for the Digitakt II. What is out there and how it works.",
   date: "2026-12-07",

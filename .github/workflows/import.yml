@@ -48,6 +48,11 @@ jobs:
         continue-on-error: true # if the emulator changed so that a patch no longer applies, the old copy stays
         run: node scripts/sync-emulator.mjs
 
+      - name: Copy the visitors' ratings for search engines
+        # Averages and counts from the site's /api/rating into src/data/ratings.json (stars in search results).
+        continue-on-error: true # the last copy stays if the site does not answer
+        run: node scripts/ratings-snapshot.mjs
+
       - name: Install the browser for screen captures
         continue-on-error: true
         run: npx playwright-core install --with-deps chromium

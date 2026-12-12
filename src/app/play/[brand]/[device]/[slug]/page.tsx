@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { EmulatorFrame } from "@/components/EmulatorFrame";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
@@ -15,6 +15,7 @@ import {
   SITE_URL,
   deviceHref,
   deviceTitle,
+  fallbackHref,
   feedbackUrl,
   firmwareHref,
   firmwareLink,
@@ -26,8 +27,10 @@ import {
   playerHref,
 } from "@/lib/catalog";
 
-// Only the pages built ahead exist, so unknown slugs return a real 404.
-export const dynamicParams = false;
+// Pages are built ahead. An address that is no longer one (a firmware hidden or dropped from the catalog, a device
+// with too few firmwares) is answered on request with a permanent redirect to what is left (its firmware page, or fallbackHref), so
+// links and search results keep working; anything else is a 404.
+export const dynamicParams = true;
 
 type Params = Promise<{ brand: string; device: string; slug: string }>;
 
@@ -43,7 +46,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const title = deviceTitle(hit.brand, hit.device);
   return {
     title: `Play ${f.name} in your browser (${title} emulator)`,
-    description: `Try ${f.name} for the ${title} in your browser before you flash it: the real firmware running in an emulator, with your computer keyboard or a MIDI keyboard.`,
+    description: `Play ${f.name} online in a ${title} emulator before you flash it: the real firmware running in your browser, with your computer keyboard or a MIDI keyboard. Free, nothing to install.`,
     alternates: { canonical: playerHref(f)! },
     ...(f.image ? { openGraph: { images: [f.image.src] } } : {}),
   };
@@ -55,7 +58,11 @@ export default async function PlayerPage({ params }: { params: Params }) {
   const hit = getDevice(b, d);
   const base = EMULATOR.pages[`${b}/${d}`];
   const installDevice = INSTALL_DEVICES[`${b}/${d}`];
-  if (!f || !hit || !f.install || !base || !installDevice) notFound();
+  if (!f || !hit || !f.install || !base || !installDevice) {
+    const to = f && hit ? firmwareHref(f) : fallbackHref(b, d);
+    if (to) permanentRedirect(to);
+    notFound();
+  }
   const title = deviceTitle(hit.brand, hit.device);
   const others = playable()
     .filter((x) => x.brand === b && x.device === d && x.id !== f.id)

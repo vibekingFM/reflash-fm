@@ -260,6 +260,16 @@ export function getDevice(brandSlug: string, deviceSlug: string) {
   return brand && device ? { brand, device } : undefined;
 }
 
+/**
+ * Where an address that is no longer a page should send people (and search engines, with a permanent redirect):
+ * a firmware that was hidden or dropped goes to its device, a dropped device to its brand. Null: nothing left to
+ * point at, so the page is a plain 404.
+ */
+export function fallbackHref(brandSlug: string, deviceSlug?: string): string | null {
+  if (deviceSlug && getDevice(brandSlug, deviceSlug)) return deviceHref(brandSlug, deviceSlug);
+  return getBrand(brandSlug) ? `/${brandSlug}` : null;
+}
+
 export function getFirmware(brandSlug: string, deviceSlug: string, slug: string) {
   return firmwares.find((f) => f.id === `${brandSlug}/${deviceSlug}/${slug}`);
 }

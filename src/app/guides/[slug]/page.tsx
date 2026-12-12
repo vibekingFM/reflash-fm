@@ -5,15 +5,10 @@ import { notFound } from "next/navigation";
 import { ArticleTile, FirmwareFeature, RichText } from "@/components/Articles";
 import { KIND_LABEL, articleHref, articles, cardOf, formatDate, getArticle } from "@/lib/articles";
 import { SITE_NAME, SITE_URL } from "@/lib/catalog";
+import { snippet } from "@/lib/seo";
 
 type Params = Promise<{ slug: string }>;
 
-/** Search results show about 155 characters; cut a longer summary at a word. */
-function snippet(text: string, max = 155) {
-  if (text.length <= max) return text;
-  const cut = text.slice(0, max - 1);
-  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "")}…`;
-}
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -24,7 +19,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!a) return {};
   const cover = cardOf(a.cover)?.image;
   return {
-    title: a.title,
+    title: a.seoTitle ?? a.title,
     description: snippet(a.summary),
     alternates: { canonical: articleHref(a) },
     openGraph: { type: "article", title: a.title, description: snippet(a.summary, 200), publishedTime: a.date, ...(cover ? { images: [cover] } : {}) },
@@ -48,6 +43,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
         headline: a.title,
         description: a.summary,
         datePublished: a.date,
+        dateModified: a.updated ?? a.date,
         url: `${SITE_URL}${articleHref(a)}`,
         author: { "@type": "Organization", name: `${SITE_NAME} editors`, url: SITE_URL },
         publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
@@ -76,6 +72,11 @@ export default async function ArticlePage({ params }: { params: Params }) {
         <p className="m-0 mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-fg-3">
           <span>
             By the {SITE_NAME} editors · <time dateTime={a.date}>{formatDate(a.date)}</time>
+            {a.updated && a.updated !== a.date && (
+              <>
+                {" "}· updated <time dateTime={a.updated}>{formatDate(a.updated)}</time>
+              </>
+            )}
           </span>
           {a.maker && (
             <a href={`https://github.com/${a.maker.github}`} rel="noopener" className="inline-flex items-center gap-1.5 text-fg-2">

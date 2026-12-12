@@ -41,3 +41,33 @@ seit der Domain synthcoders.com). Nur Zahlen der eigenen Seite, keine Besucherda
 8. **Ladezeit:** Suchliste (rund 800 KB) erst bei Bedarf laden.
 
 Nach jeder Runde in der Search Console nachsehen (Leistung, 28 Tage, Spalte Position), was sich bewegt hat.
+
+## Umgesetzt (live seit 2026-12-12)
+
+Inhaber: „sämtliche seo optimierungen ... umsetzen. mach das ordentlich“.
+
+1. **Geräteseiten:** Einleitung und Fragen mit Antworten (auch als FAQPage-Daten) für FM-1, SMK-37, Pocket AMP,
+   Syntakt, Digitone, Polyend Play in `src/content/devices.ts`. Alle anderen Geräte bekommen eine Zeile aus dem
+   Katalog (Anzahl, im Browser installierbar, spielbar). Darunter „Guides for the …“ mit passenden Ratgebern.
+   Am Handy ist die Einleitung auf drei Zeilen gekürzt (Entscheidung 2026-12-07: dort zuerst die Liste).
+   Titel jetzt „… custom firmware and mods“. Hinweis: Google zeigt FAQ-Ausklapper seit 2023 fast nur noch bei
+   Behörden- und Gesundheitsseiten; die Fragen helfen trotzdem, weil sie die Suchbegriffe im Text beantworten.
+2. **Ratgeber „Which FM-1 firmware“:** Suchtitel „Best M-VAVE FM-1 firmware: which one to start with“,
+   neue Zusammenfassung, Datum „updated“. Weitere Ratgeber haben einen eigenen Suchtitel (`seoTitle`).
+3. **Spielen:** /play heißt in Google „M-VAVE FM-1 and SMK-37 emulator online“, Spiel-Seiten „play online“.
+4. **Firmware-Seiten:** Titel mit „: play it online“ bzw. „: install it“, wenn es passt; Beschreibung nennt
+   Spielen im Browser und Installation. Links zu Ratgebern über die Firmware.
+5. **Sterne in Google:** Die tägliche Action kopiert die Besucher-Bewertungen in `src/data/ratings.json`
+   (`scripts/ratings-snapshot.mjs`). Ab 3 Bewertungen bekommt die Firmware-Seite AggregateRating-Daten,
+   Redaktions-Sterne aus /admin gehen als Review mit. Heute hat noch keine Firmware 3 Bewertungen.
+6. **404:** Nicht mehr vorhandene Firmware-Adressen leiten dauerhaft (308) auf die Geräteseite, weggefallene Geräte
+   auf die Marke, Spiel-Seiten ohne Player auf die Firmware-Seite. Völlig Unbekanntes bleibt 404.
+7. **Neue Ratgeber:** FM-1 Backup, Bootloader und Rettung; FM-1 Update und M-UPGRADE; fm1-dock.
+   FM-2: Es gibt nur eine Ankündigung in der Presse, keine Fakten. Darum kein eigener Artikel, sondern eine
+   ehrliche Antwort in den Fragen der FM-1-Seite. Eigene Seite, sobald es Firmware dafür gibt.
+8. **Links von außen:** Jede Firmware-Seite hat unten „Made X? Add a badge to your README“ mit fertigem
+   Markdown (Bild von shields.io, Link auf unsere Seite bzw. den Player). Einträge in fremden Listen oder Foren
+   schreibt der Inhaber selbst oder gibt sie einzeln frei.
+9. **Ladezeit:** Die Suchliste aller Firmwares steckte über die 404-Ansicht unsichtbar in **jeder** Seite
+   (rund 700 KB pro Seite). Sie lädt jetzt erst beim Tippen (`/api/search`). Eine Firmware-Seite ist dadurch
+   etwa 85 % kleiner.
