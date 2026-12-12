@@ -698,8 +698,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   dann „es gibt eh nur meine eigenen bewertungen bisher. wir können auch neu anfangen“). Neustart ohne alte
   Bewertungen, Datenbank im Hoheitsgebiet EU, kein `DATABASE_URL`/`RATING_SALT` mehr. Datenschutzseite angepasst.
 
-### Eigener Player: Emulator auf synthcoders.com (Branch `eigener-player`)
-- **[Vorschau]** Inhaber 2026-12-12: Beim Online-Emulator muss man „manchmal dreimal auf Play klicken“, ob das
+### Eigener Player: Emulator auf synthcoders.com (live seit 2026-12-12)
+- **[Live]** „Ja, live schalten“ nach Test der Vorschau. Inhaber 2026-12-12: Beim Online-Emulator muss man „manchmal dreimal auf Play klicken“, ob das
   mit einem Klick geht oder ein eigener Player möglich ist. Nach Erklärung (Klick 1 Play-Link, Klick 2 unser
   Datenschutz-Knopf, weil der Emulator von GitHub Pages kam, Klick 3 Start im Emulator) und drei Wegen:
   „A, bau den eigenen Player“.
