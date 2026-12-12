@@ -711,3 +711,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   startet ihn selbst. Getestet: ein Klick auf die Karte unter /play, und FM-1 und SMK-37 laufen mit Ton.
 - Datenschutzerklärung angepasst (eigene Kopie; nur die freiwillige 3D-Ansicht lädt eine Grafikbibliothek von
   jsDelivr).
+
+### Player optisch in die Seite eingebunden (Branch `player-design`)
+- **[Vorschau]** Inhaber 2026-12-12: „könne wir den player optisch noch schöner in die webseite integrieren?“
+- Die Seite legt ihre Farben und Schriften über den Emulator (`src/lib/emulatorSkin.ts`, ein `<style>` im
+  Frame, die Kopie in `public/emu` bleibt unverändert) und folgt hell/dunkel sofort. Der Rahmen wächst mit dem
+  Inhalt (kein dunkler Kasten mit Leerraum, keine eigene Scrollleiste). Das Gerät liegt auf einer dunklen Fläche
+  in der Farbe seines eigenen Hintergrunds, wie Bilder und Bildschirme sonst auf der Seite.
+- Eigener „full page“-Link des Emulators ausgeblendet; unter dem Player eine Tastenhilfe mit Tasten-Kacheln
+  statt eines Fließtexts, daneben der Link zum vollen Emulator.

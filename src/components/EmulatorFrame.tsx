@@ -1,6 +1,8 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { ArrowSquareOut } from "@phosphor-icons/react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
+import { applySkin } from "@/lib/emulatorSkin";
 
 const noSubscribe = () => () => {};
 
@@ -31,24 +33,77 @@ export function emulatorUrl(base: string, packagePath: string, name: string, ori
 export function EmulatorFrame({ base, full, packagePath, name, mhz }: { base: string; full: string; packagePath: string; name: string; mhz?: number }) {
   const origin = useSyncExternalStore(noSubscribe, () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN), () => null);
 
+  const frame = useRef<HTMLIFrameElement>(null);
+
+  // The site's look in the frame, and the frame as tall as what is in it (no box with empty room or a scrollbar).
+  useEffect(() => {
+    const f = frame.current;
+    if (!f) return;
+    let observed: Element | null = null;
+    const fit = new ResizeObserver(() => {
+      const doc = f.contentDocument;
+      if (doc?.body) f.style.height = `${Math.ceil(doc.body.getBoundingClientRect().height)}px`;
+    });
+    const dress = () => {
+      if (!applySkin(f)) return false;
+      const body = f.contentDocument?.body;
+      if (body && body !== observed) {
+        if (observed) fit.unobserve(observed);
+        fit.observe(body);
+        observed = body;
+      }
+      return true;
+    };
+    // as soon as the frame's page has a head (before its scripts and the chip load), so it never shows dark first
+    const early = window.setInterval(() => dress() && window.clearInterval(early), 30);
+    f.addEventListener("load", dress);
+    const theme = new MutationObserver(dress);
+    theme.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    window.addEventListener("resize", dress);
+    return () => {
+      window.clearInterval(early);
+      f.removeEventListener("load", dress);
+      theme.disconnect();
+      fit.disconnect();
+      window.removeEventListener("resize", dress);
+    };
+  }, [origin]);
+
   if (!origin) return <div className="emulator-frame emulator-loading" aria-hidden="true" />;
   const src = emulatorUrl(base, packagePath, name, origin, mhz, true);
   return (
     <div className="emulator-wrap">
       <iframe
+        ref={frame}
         className="emulator-frame"
         src={src}
         title={`${name} running in the FM-1 emulator`}
         allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
       />
-      <p className="small muted" style={{ margin: "6px 0 0" }}>
-        It starts by itself; if your browser wants a click first, press <strong>Start</strong>. Some firmwares open with a setup guide or menu: follow it on the screen first (often <strong>HOME</strong> skips it), then the keys play. Keys: <span className="mono">A S D F G H J K L</span> (white),{" "}
-        <span className="mono">W E R Y U O P</span> (black), <span className="mono">Z X</span> octave. Sound stutters?
-        Pick a lower clock in the emulator or close the browser&apos;s developer tools.{" "}
-        <a href={emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "")} target="_blank" rel="noopener">
-          Open the full emulator ↗
-        </a>
-      </p>
+      <div className="emulator-help">
+        <dl className="keymap">
+          <div>
+            <dt>White keys</dt>
+            <dd>{"ASDFGHJKL".split("").map((k) => <kbd key={k}>{k}</kbd>)}</dd>
+          </div>
+          <div>
+            <dt>Black keys</dt>
+            <dd>{"WERYUOP".split("").map((k) => <kbd key={k}>{k}</kbd>)}</dd>
+          </div>
+          <div>
+            <dt>Octave</dt>
+            <dd><kbd>Z</kbd><kbd>X</kbd></dd>
+          </div>
+        </dl>
+        <p className="small muted m-0">
+          It starts by itself; if your browser wants a click first, press <strong>Start</strong>. Some firmwares open with a
+          setup guide or menu: follow it on the screen first (often <strong>HOME</strong> skips it). Sound stutters? Pick a
+          lower clock below the synth or close the browser&apos;s developer tools.{" "}
+          <a href={emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "")} target="_blank" rel="noopener" className="inline-flex items-center gap-1">
+            Full emulator <ArrowSquareOut size={14} aria-hidden="true" />
+          </a>
+        </p>
+      </div>
     </div>
   );
 }
