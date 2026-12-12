@@ -43,6 +43,11 @@ jobs:
         continue-on-error: true # the last known list stays if the emulator's site does not answer
         run: node scripts/emulator-clocks.mjs
 
+      - name: Update the web player's copy of the emulator
+        # fm1-emu's latest build from its GitHub Pages into public/emu (the player runs it from this site).
+        continue-on-error: true # if the emulator changed so that a patch no longer applies, the old copy stays
+        run: node scripts/sync-emulator.mjs
+
       - name: Install the browser for screen captures
         continue-on-error: true
         run: npx playwright-core install --with-deps chromium
@@ -58,12 +63,12 @@ jobs:
 
       - name: Commit if the catalog changed
         run: |
-          if git diff --quiet -- src/data data && [ -z "$(git status --porcelain -- public/screens)" ]; then
+          if git diff --quiet -- src/data data && [ -z "$(git status --porcelain -- public/screens public/emu)" ]; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data data public/screens
+          git add src/data data public/screens public/emu
           git commit -m "Catalog import $(date -u +%Y-%m-%d)"
           git push

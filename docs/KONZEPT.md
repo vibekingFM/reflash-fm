@@ -697,3 +697,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - 2026-12-12: Bewertungen von Neon zu **Cloudflare D1** (Inhaber: „gibt es bei cloudflare nicht eine eigene datenbank?“,
   dann „es gibt eh nur meine eigenen bewertungen bisher. wir können auch neu anfangen“). Neustart ohne alte
   Bewertungen, Datenbank im Hoheitsgebiet EU, kein `DATABASE_URL`/`RATING_SALT` mehr. Datenschutzseite angepasst.
+
+### Eigener Player: Emulator auf synthcoders.com (Branch `eigener-player`)
+- **[Vorschau]** Inhaber 2026-12-12: Beim Online-Emulator muss man „manchmal dreimal auf Play klicken“, ob das
+  mit einem Klick geht oder ein eigener Player möglich ist. Nach Erklärung (Klick 1 Play-Link, Klick 2 unser
+  Datenschutz-Knopf, weil der Emulator von GitHub Pages kam, Klick 3 Start im Emulator) und drei Wegen:
+  „A, bau den eigenen Player“.
+- Kein neuer Emulator, sondern eine Kopie von fm1-emu (MIT, Joakim Eriksson) in `public/emu`, geholt von
+  `scripts/sync-emulator.mjs` (läuft im täglichen Import mit). Vier geprüfte kleine Änderungen an der Kopie:
+  kein Abruf der Hub-Liste bei verlinktem Paket, `?autostart=1` startet sofort (wo der Browser Ton ohne Klick
+  erlaubt, sonst bleibt Start), kein fremdes Bild, „full page“ zeigt auf die Seite des Entwicklers.
+- Der Player lädt den Emulator sofort (kein Datenschutz-Klick mehr, es lädt nichts von fremden Seiten) und
+  startet ihn selbst. Getestet: ein Klick auf die Karte unter /play, und FM-1 und SMK-37 laufen mit Ton.
+- Datenschutzerklärung angepasst (eigene Kopie; nur die freiwillige 3D-Ansicht lädt eine Grafikbibliothek von
+  jsDelivr).

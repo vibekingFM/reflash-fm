@@ -74,7 +74,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
       </p>
 
       <div className="player">
-        <EmulatorFrame base={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
+        <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
 
         <aside className="player-side" aria-label={`About ${f.name}`}>
           <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
@@ -117,7 +117,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
         <a href={EMULATOR.repo} rel="noopener">
           {EMULATOR.name}
         </a>{" "}
-        by {EMULATOR.author} ({EMULATOR.license}). It runs the device&apos;s own chip code, so what you hear is the
+        by {EMULATOR.author} ({EMULATOR.license}), run from our own copy of it. It runs the device&apos;s own chip code, so what you hear is the
         firmware itself; timing and sound can still differ a little from the hardware. Firmware by its developer:{" "}
         <a href={firmwareLink(f)} rel="noopener">
           {websiteOf(f) ? "website" : "source"}
