@@ -727,10 +727,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Texte der Geräteseiten in `src/content/devices.ts` (von Hand, nur belegte Fakten), neue Ratgeber in
   `src/content/articles/`.
 - **[entschieden]** 2026-12-12 Inhaber zur Einleitung am Handy (drei Zeilen, zweiter Absatz ausgeblendet): „So lassen“.
-- [Branch] 2026-12-12 Inhaber: „sind die langen synth beschreibungen gut für seo? sonst fände ich kurze fakten mit
+- [Live] 2026-12-12 Inhaber: „sind die langen synth beschreibungen gut für seo? sonst fände ich kurze fakten mit
   unterpunkten sortiert mit passenden icons besser. der im browser spiel button sollte auch besser hervorgehoben
   werden und am handy auch in der übersicht erscheinen“. Nach Entwürfen: „die knöpfe passen so“, gemeint war die
-  Beschreibung auf der Firmware-Seite, dann „Ja, beides“. Branch `fakten-play`:
+  Beschreibung auf der Firmware-Seite, dann „Ja, beides“, nach der Vorschau „Ja, live“. Branch `fakten-play`:
   - Firmware-Seite: statt Fließtext ein Einleitungssatz und sortierte Fakten mit festen Icons und Rubriken (Sound,
     Tracks, Playing, Effects, Game, Screen, Features, Connects, Runs on, Built on, Note; Note in Bernstein). Für alle
     Firmwares aus den bisherigen Texten umgeformt, ohne neue Behauptungen. Der Fließtext bleibt als Rückfall in
