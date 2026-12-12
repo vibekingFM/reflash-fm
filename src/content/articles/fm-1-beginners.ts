@@ -4,9 +4,11 @@ export const fm1Beginners: Article = {
   slug: "which-fm-1-firmware-to-start-with",
   kind: "guide",
   title: "Which FM-1 firmware should you start with?",
+  seoTitle: "Best M-VAVE FM-1 firmware: which one to start with",
   summary:
-    "More than 250 custom firmwares run on the M-VAVE FM-1. Here is where to start, sorted by what you want to do with it: make beats, play one deep instrument, let it play by itself or learn the keys.",
+    "The best M-VAVE FM-1 firmware to start with, out of more than 250: our picks for making beats, playing one deep instrument, music that plays itself and learning the keys, each one playable in your browser first.",
   date: "2026-12-07",
+  updated: "2026-12-12",
   cover: "m-vave/fm-1/sloop",
   body: [
     {

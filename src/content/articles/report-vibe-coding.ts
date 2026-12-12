@@ -4,6 +4,7 @@ export const reportVibeCoding: Article = {
   slug: "vibe-coding-synth-firmware",
   kind: "report",
   title: "Vibe-coded firmware: how AI turned synth owners into firmware makers, and what comes next",
+  seoTitle: "Vibe-coded synth firmware: how AI made owners into makers",
   summary:
     "In a few months, musicians with AI coding agents have written hundreds of firmwares for synths, samplers and grooveboxes, and manufacturers have started to open their instruments in response. What happened, what it means, and what hardware is coming.",
   date: "2026-12-07",

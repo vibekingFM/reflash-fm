@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import {
   ArrowSquareOut,
   CaretRight,
@@ -27,6 +27,7 @@ import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
 import { FlashWarning } from "@/components/FlashWarning";
 import { OWNER } from "@/lib/legal";
+import { describe, fitTitle } from "@/lib/seo";
 import { Thumb } from "@/components/Thumb";
 import {
   INSTALL_DEVICES,
@@ -42,12 +43,15 @@ import {
   firmwaresFor,
   getDevice,
   getFirmware,
+  fallbackHref,
   playerHref,
   relativeDays,
 } from "@/lib/catalog";
 
-// Only the pages built ahead exist, so unknown slugs return a real 404.
-export const dynamicParams = false;
+// Pages are built ahead. An address that is no longer one (a firmware hidden or dropped from the catalog, a device
+// with too few firmwares) is answered on request with a permanent redirect to what is left (fallbackHref), so
+// links and search results keep working; anything else is a 404.
+export const dynamicParams = true;
 
 type Params = Promise<{ brand: string; device: string; slug: string }>;
 
@@ -61,9 +65,18 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const hit = getDevice(brand, device);
   if (!f || !hit) return {};
   const title = deviceTitle(hit.brand, hit.device);
+  // What the developer's own repository does not offer is what makes people pick this result: playing it in the
+  // browser and installing it from the browser.
+  const play = Boolean(playerHref(f));
+  const install = Boolean(f.install || f.installPage);
+  const lead = f.description ? `${f.name}: ${f.description}` : `${f.name}, ${f.kind === "tool" ? "a tool" : "custom firmware"} for the ${title}.`;
   return {
-    title: `${f.name} for ${title}`,
-    description: `${f.name}: ${f.description} ${f.kind === "tool" ? "Tool" : "Custom firmware"} for the ${title}.`.slice(0, 300),
+    title: fitTitle(`${f.name} for ${title}`, play ? ": play it online" : install ? ": install it" : ""),
+    description: describe(lead, [
+      play ? "Try it in the browser emulator first." : "",
+      install ? "Installs from Chrome or Edge over USB." : "",
+      f.description ? `${f.kind === "tool" ? "Tool" : "Custom firmware"} for the ${title}.` : "",
+    ]),
     alternates: { canonical: firmwareHref(f) },
     ...(f.image ? { openGraph: { images: [f.image.src] } } : {}),
   };
@@ -73,7 +86,11 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const { brand: b, device: d, slug } = await params;
   const f = getFirmware(b, d, slug);
   const hit = getDevice(b, d);
-  if (!f || !hit) notFound();
+  if (!f || !hit) {
+    const to = fallbackHref(b, d);
+    if (to) permanentRedirect(to);
+    notFound();
+  }
   const { brand, device } = hit;
   const title = deviceTitle(brand, device);
   const g = f.github;

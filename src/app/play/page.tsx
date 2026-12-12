@@ -4,9 +4,9 @@ import { Thumb } from "@/components/Thumb";
 import { EMULATOR, deviceTitle, getDevice, playable, playerHref } from "@/lib/catalog";
 
 export const metadata: Metadata = {
-  title: "Play firmware in your browser",
+  title: "M-VAVE FM-1 and SMK-37 emulator online: play firmware in your browser",
   description:
-    "Try custom FM-1 and SMK-37 firmware in your browser before you flash it: the real firmware running in an emulator, playable with your computer keyboard or a MIDI keyboard.",
+    "An M-VAVE FM-1 and SMK-37 emulator in your browser: play real custom firmware before you flash it, with your computer keyboard or a MIDI keyboard. Free, nothing to install.",
   alternates: { canonical: "/play" },
 };
 
@@ -24,8 +24,9 @@ export default function PlayIndex() {
           Play before you <span className="accent">flash</span>.
         </h1>
         <p className="lead">
-          {playable().length} firmwares run right here in your browser: the real package on an emulated device. Play it
-          with your computer keyboard or a MIDI keyboard, then install it in one click if you like it.
+          {playable().length} firmwares run right here in your browser, in an emulator of the M-VAVE FM-1 and SMK-37: the
+          real package on an emulated device, nothing installed. Play it with your computer keyboard or a MIDI keyboard,
+          then install it in one click if you like it.
         </p>
       </section>
 

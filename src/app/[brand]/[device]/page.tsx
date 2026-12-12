@@ -1,26 +1,31 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { DeviceArt } from "@/components/DeviceArt";
 import { layoutFor } from "@/lib/layouts";
+import { describe } from "@/lib/seo";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
 import { Installer } from "@/components/Installer";
 import { OwnToggle } from "@/components/MyDevices";
 import {
+  EMULATOR,
   INSTALL_DEVICES,
   OFFICIAL_PACKAGES,
   SITE_URL,
   allDevices,
   deviceHref,
   deviceTitle,
+  fallbackHref,
   firmwaresFor,
   generatedAt,
   getDevice,
   toCard,
 } from "@/lib/catalog";
 
-// Only the pages built ahead exist, so unknown slugs return a real 404.
-export const dynamicParams = false;
+// Pages are built ahead. An address that is no longer one (a firmware hidden or dropped from the catalog, a device
+// with too few firmwares) is answered on request with a permanent redirect to what is left (fallbackHref), so
+// links and search results keep working; anything else is a 404.
+export const dynamicParams = true;
 
 type Params = Promise<{ brand: string; device: string }>;
 
@@ -35,9 +40,12 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const title = deviceTitle(hit.brand, hit.device);
   const list = firmwaresFor(brand, device).filter((f) => f.kind === "firmware");
   const names = list.slice(0, 4).map((f) => f.name).join(", ");
+  const key = `${brand}/${device}`;
   return {
-    title: `${title} custom firmware`,
-    description: `${hit.device.firmwareCount} custom firmwares for the ${title}${names ? `, including ${names}` : ""}. Compare, filter and find installers.`,
+    title: `${title} custom firmware and mods`,
+    description: describe(`${hit.device.firmwareCount} custom firmwares and mods for the ${title}${names ? `, including ${names}` : ""}.`, [
+      EMULATOR.pages[key] ? "Play them in the browser emulator, then install in one click." : INSTALL_DEVICES[key] ? "Install from the browser." : "Compare them and find the installers.",
+    ]),
     alternates: { canonical: deviceHref(brand, device) },
   };
 }
@@ -45,7 +53,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 export default async function DevicePage({ params }: { params: Params }) {
   const { brand: b, device: d } = await params;
   const hit = getDevice(b, d);
-  if (!hit) notFound();
+  if (!hit) {
+    const to = fallbackHref(b);
+    if (to) permanentRedirect(to);
+    notFound();
+  }
   const { brand, device } = hit;
   const title = deviceTitle(brand, device);
   const list = firmwaresFor(b, d);

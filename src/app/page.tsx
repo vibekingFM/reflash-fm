@@ -41,7 +41,7 @@ export default function Home() {
             Looking for one in particular?
           </h2>
           <div className="mt-4 [&_.search-row]:m-0">
-            <GlobalSearch cards={firmwares.map(toCard)} placeholder={`Search ${firmwares.length} firmwares and tools`} />
+            <GlobalSearch placeholder={`Search ${firmwares.length} firmwares and tools`} />
           </div>
         </div>
         <div className="flex flex-col items-start gap-4 rounded-2xl border border-line p-6">

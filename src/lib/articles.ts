@@ -19,6 +19,10 @@ export type Article = {
   slug: string;
   kind: ArticleKind;
   title: string;
+  /** The title in search results, when it should say what people search for more plainly than the headline. */
+  seoTitle?: string;
+  /** Day of the last real revision, YYYY-MM-DD, shown and given to search engines. */
+  updated?: string;
   /** One or two sentences: under the title, in lists and as the meta description. */
   summary: string;
   /** Publication day, YYYY-MM-DD. */
