@@ -84,6 +84,11 @@ Wenn dort alles stimmt: Claude merged `cloudflare` in `main`. Dann baut Cloudfla
 Eine eigene Domain kann ein Worker nur bekommen, wenn Cloudflare die DNS-Einträge der Domain verwaltet. Die
 Domain selbst bleibt bei All-Inkl (Vertrag, Rechnung), nur die Nameserver wechseln.
 
+**Stand 2026-12-12:** 3a und der Nameserver-Wechsel sind erledigt. Die Zone ist aktiv (Nameserver
+`adam.ns.cloudflare.com` und `clarissa.ns.cloudflare.com`). Alle acht Einträge aus dem KAS stehen bei
+Cloudflare, auch DKIM (`kas202612041617._domainkey`), alle auf „Nur DNS“. Die Seite zeigt deshalb noch auf
+Vercel. Offen: Branch `cloudflare` in `main` übernehmen, dann die Domain an den Worker hängen (3c).
+
 ### 3a. Domain bei Cloudflare anlegen
 
 1. Cloudflare → **Add a domain** → `synthcoders.com` → Tarif **Free** (reicht für die Domain).
