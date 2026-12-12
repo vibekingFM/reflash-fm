@@ -61,6 +61,24 @@ const PAGE = 40;
 
 /** "?sort=updated" in the link (from the start page) opens the list already sorted. */
 const noSubscribe = () => () => {};
+
+type View = { sort?: Sort | null; kind?: "firmware" | "tool" | "all"; category?: string; heartsOnly?: boolean; all?: boolean };
+const viewKey = () => `synthcoders:view:${location.pathname}`;
+function readView(): View | null {
+  try {
+    const raw = sessionStorage.getItem(viewKey());
+    return raw ? (JSON.parse(raw) as View) : null;
+  } catch {
+    return null;
+  }
+}
+function writeView(v: View) {
+  try {
+    sessionStorage.setItem(viewKey(), JSON.stringify(v));
+  } catch {
+    // storage blocked: the list simply starts fresh next time
+  }
+}
 const sortFromUrl = (): Sort | null => {
   const s = new URLSearchParams(location.search).get("sort");
   return SORTS.some(([k]) => k === s) ? (s as Sort) : null;
@@ -159,6 +177,30 @@ export function FirmwareBrowser({
   };
   const { hearts, ready: heartsRead } = useHearts();
   const [heartsOnly, setHeartsOnly] = useState(false);
+
+  // The visitor's view of this list (order, kind, category, "show all") survives a visit to a firmware page and the
+  // browser's Back button (owner, 2026-12-12). Kept per page for this tab in sessionStorage, restored after loading.
+  const [restored, setRestored] = useState(false);
+  useEffect(() => {
+    let live = true;
+    Promise.resolve(readView()).then((v) => {
+      if (!live) return;
+      if (v) {
+        if (v.sort && SORTS.some(([k]) => k === v.sort)) setSort(v.sort);
+        if (v.kind && (v.kind === "all" || cards.some((c) => c.kind === v.kind))) setKind(v.kind);
+        if (typeof v.category === "string") setCategory(v.category);
+        if (v.heartsOnly) setHeartsOnly(true);
+        if (v.all) setAll(true);
+      }
+      setRestored(true);
+    });
+    return () => {
+      live = false;
+    };
+  }, [cards]);
+  useEffect(() => {
+    if (restored) writeView({ sort: picked, kind, category, heartsOnly, all });
+  }, [restored, picked, kind, category, heartsOnly, all]);
 
   // Visitors' star ratings (src/app/api/rating). The last ones seen show at once, the fresh ones
   // replace them. Without the database the list simply shows none.
