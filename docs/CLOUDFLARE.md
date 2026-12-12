@@ -49,14 +49,13 @@ stehen bei Vercel (Projekt → Settings → Environment Variables) bzw. bei Neon
 
 | Name | Woher | Hinweis |
 | --- | --- | --- |
-| `DATABASE_URL` | Vercel bzw. Neon (Connection string) | genau den Wert aus Vercel nehmen |
-| `RATING_SALT` | Vercel | **nur falls es ihn dort gibt**, dann genau übernehmen, sonst zählen alte Bewertungen doppelt |
+| `DATABASE_URL` | Neon: console.neon.tech → Projekt → **Connect** → Connection string (Connection pooling an) | Passwort im String mitkopieren |
+| `RATING_SALT` | Vercel, falls es ihn dort gibt | sonst Zeile weglassen; er sichert nur die Grenze „höchstens N Browser pro Internetanschluss“ ab, Bewertungen bleiben in jedem Fall erhalten |
 | `ADMIN_PASSWORD` | neu ausdenken | gute Gelegenheit, das alte Passwort zu ersetzen |
 | `ADMIN_GITHUB_TOKEN` | neu bei GitHub erzeugen | fein eingestellt: nur `reflash-fm`, **Contents: Read and write** |
 
-Falls es bei Vercel `POSTGRES_URL` statt `DATABASE_URL` gibt: unter dem Namen `DATABASE_URL` eintragen und
-`RATING_SALT` prüfen (gibt es ihn nicht, nimmt die Seite die Datenbank-Adresse als Salz; dann muss die
-Adresse genau dieselbe sein wie bei Vercel).
+Die Bewertungen selbst liegen bei Neon und bleiben beim Umzug erhalten. Ändert sich das Salz (oder ohne
+`RATING_SALT` die Datenbank-Adresse), beginnt nur die Zählung „Browser pro Internetanschluss“ neu.
 
 ### 2c. Besucherzählung
 
