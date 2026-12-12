@@ -128,9 +128,8 @@ Erst wenn synthcoders.com ein paar Tage sauber bei Cloudflare läuft:
 
 1. Vercel → Projekt `reflash-fm` → **Settings** → **Domains**: `synthcoders.com` und `www` entfernen.
 2. **Settings** → **Git** → **Disconnect** (dann baut Vercel nichts mehr).
-3. Später das Projekt ganz löschen (**Settings** → **Advanced** → **Delete Project**). Die Datenbank liegt bei
-   Neon, nicht bei Vercel. Falls sie über Vercel angelegt wurde: vorher bei Neon prüfen, dass das Konto dort
-   unabhängig weiterläuft.
+3. Später das Projekt ganz löschen (**Settings** → **Advanced** → **Delete Project**). Die alte Neon-Datenbank
+   wird nicht mehr gebraucht und kann mit gelöscht werden (bei Neon oder, falls über Vercel angelegt, dort).
 
 ---
 
