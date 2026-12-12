@@ -24,6 +24,9 @@ Millionen Aufrufe im Monat; darüber kostet es ein paar Cent pro Million.
 
 ## 2. Seite bei Cloudflare bauen lassen
 
+**Stand 2026-12-12:** 2a ist erledigt (Worker `synthcoders`, GitHub-App nur für `reflash-fm`). Die Test-Adresse
+läuft im Gratis-Tarif: 36 Aufrufe ohne Fehler, ein Neubau lädt etwa 6 Minuten lang hoch.
+
 ### 2a. Mit GitHub verbinden
 
 1. **Workers & Pages** → **Create** → **Import a repository** → **Connect GitHub**.
@@ -39,7 +42,9 @@ Millionen Aufrufe im Monat; darüber kostet es ein paar Cent pro Million.
 
 ### 2b. Geheime Werte eintragen
 
-Im Worker `synthcoders` → **Settings** → **Variables and Secrets** → **Add**, Typ **Secret**. Die Werte
+Im Worker `synthcoders` → **Einstellungen** → **Laufzeitvariablen und Geheimnisse** → **Variable hinzufügen**,
+Typ **Geheimnis**. Zweimal eintragen: einmal unter **Produktion** und einmal unter **Vorschau-Basis** (die
+Test-Adressen haben eigene Werte). Neue Werte gelten für Test-Versionen erst nach dem nächsten Bau. Die Werte
 stehen bei Vercel (Projekt → Settings → Environment Variables) bzw. bei Neon. Claude fasst sie nicht an.
 
 | Name | Woher | Hinweis |
@@ -67,12 +72,13 @@ Ohne Token zählt die Seite einfach nichts; sie läuft trotzdem.
 ### 2d. Test-Adresse prüfen
 
 Jeder Push auf den Branch `cloudflare` baut eine Vorschau. Sie steht im Worker unter **Deployments** und hat
-eine Adresse wie `https://cloudflare-synthcoders.<dein-name>.workers.dev`. Diese Adresse an Claude geben;
+die Adresse `https://cloudflare-synthcoders.grassinger-moritz.workers.dev` (Branch-Name vorn). Diese Adresse an Claude geben;
 Claude prüft dann Startseite, Firmware-Seiten, Player, Bewertungen und /admin. Anders als bei Vercel ist die
 Vorschau ohne Login erreichbar (nicht verlinkt, aber nicht geheim).
 
 Wenn dort alles stimmt: Claude merged `cloudflare` in `main`. Dann baut Cloudflare die echte Seite unter
-`https://synthcoders.<dein-name>.workers.dev`. Vercel baut `main` auch noch und bleibt bis Teil 3 live.
+`https://synthcoders.grassinger-moritz.workers.dev`
+(unter **Domänen** erst einschalten; die Vorschau-Adressen sind seit 2026-12-12 an). Vercel baut `main` auch noch und bleibt bis Teil 3 live.
 
 ## 3. Domain zu Cloudflare umziehen
 
