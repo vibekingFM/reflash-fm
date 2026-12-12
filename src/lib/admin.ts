@@ -72,6 +72,8 @@ const api = (url: string, init?: RequestInit) =>
       Accept: "application/vnd.github+json",
       Authorization: `Bearer ${process.env.ADMIN_GITHUB_TOKEN}`,
       "X-GitHub-Api-Version": "2022-11-28",
+      // GitHub refuses requests without one (403). Node sent its own; Cloudflare Workers send none.
+      "User-Agent": "synthcoders-admin",
       ...init?.headers,
     },
   });
