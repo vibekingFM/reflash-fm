@@ -95,6 +95,7 @@ export async function readCuration(): Promise<{ curation: Curation; sha: string 
 const complete = (c: Partial<Curation>): Curation => ({ features: c.features ?? [], hidden: c.hidden ?? [], tiers: c.tiers ?? [], ratings: c.ratings ?? [] });
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const ID = /^[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+$/;
 const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
 /** Accepts only well-formed picks for entries that exist; anything else is dropped. */
@@ -116,7 +117,8 @@ export function cleanCuration(input: unknown): Curation {
   seen.clear();
   const hidden = (Array.isArray(raw.hidden) ? raw.hidden : [])
     .map((h) => h as Record<string, unknown>)
-    .filter((h) => typeof h.id === "string" && once(h.id))
+    // Also entries that are not in the catalog right now (a duplicate that left an upstream list can come back).
+    .filter((h) => typeof h.id === "string" && (known.has(h.id) || ID.test(h.id)) && !seen.has(h.id) && Boolean(seen.add(h.id)))
     .map((h) => ({ id: h.id as string, reason: text(h.reason, 200), at: typeof h.at === "string" && DATE.test(h.at) ? h.at : "" }));
   seen.clear();
   const tiers = (Array.isArray(raw.tiers) ? raw.tiers : [])

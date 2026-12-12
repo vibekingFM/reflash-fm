@@ -39,6 +39,31 @@
   ],
   "hidden": [
     {
+      "id": "elektron/digitakt/digiemu",
+      "reason": "Doppelt: Projekt zu elekloader/digiemu umgezogen, steht als digiemu (2)",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "elektron/digitakt-ii/digikit",
+      "reason": "Doppelt: Projekt zu ElekLabs/digikit umgezogen, steht beim Digitakt",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/felucca-8-patterns-2",
+      "reason": "Doppelt: beide Adressen führen zu echoe/argo_fm1",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/tessera-melodee-tess",
+      "reason": "Doppelt: melodee-tess wurde in Tessera umbenannt",
+      "at": "2026-12-07"
+    },
+    {
+      "id": "m-vave/fm-1/terkinstein",
+      "reason": "Doppelt: TERKINSTEIN wurde in Crepuscular Homunculus umbenannt",
+      "at": "2026-12-07"
+    },
+    {
       "id": "elektron/machinedrum/elektron-machinedrum-fw",
       "reason": "Doppelt: gleicher Maker und gleiches README wie Machinedrum firmware",
       "at": "2026-12-07"
