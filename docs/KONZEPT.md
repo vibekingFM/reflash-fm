@@ -686,6 +686,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Inhaber und der Technik: `docs/CLOUDFLARE.md`.
 - Tarif: Workers Paid (5 $ im Monat), weil der Gratis-Tarif pro Aufruf zu wenig Rechenzeit erlaubt.
 - Besucherzählung: Cloudflare Web Analytics (ohne Cookies) statt Vercel Analytics; Datenschutzseite angepasst.
+  **[Live]** 2026-12-12 mit automatischer Einrichtung (Cloudflare fügt den Zähler selbst ein, kein Token im Code).
 - Code-Folgen: Cache Components und `ensureStatic` abgeschaltet (laufen auf Cloudflare noch nicht),
   `/admin` und Teilen-Bild ohne Dateizugriff, Bild-Proxys mit eigenem Cache, Notfall-Adresse des Players
   jetzt synthcoders.com statt reflash-fm.vercel.app.

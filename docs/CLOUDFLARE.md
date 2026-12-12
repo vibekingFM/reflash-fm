@@ -59,6 +59,14 @@ werden.
 
 ### 2c. Besucherzählung
 
+**Erledigt 2026-12-12** („wie tracke ich die besucher auf cloudflare? bitte einrichten“): Web Analytics für
+`synthcoders.com` mit **automatischer Einrichtung**. Cloudflare baut den Zähler selbst in jede Seite ein, die über
+die Domain ausgeliefert wird (nur bei Browser-Aufrufen, nicht bei `curl`), zählte sofort. Kein Token im Code nötig;
+`NEXT_PUBLIC_CF_ANALYTICS_TOKEN` bleibt leer, sonst würde doppelt gezählt. Zahlen: Cloudflare → **Web
+Analytics** → `synthcoders.com`.
+
+Der manuelle Weg (nur falls die automatische Einrichtung einmal abgeschaltet wird):
+
 1. Links **Analytics & Logs** → **Web Analytics** → **Add a site** → `synthcoders.com` → **Manual setup**
    (kein automatisches Einfügen).
 2. Cloudflare zeigt einen kurzen Code mit `"token": "…"`. Nur diesen Token kopieren. Er ist nicht geheim.
@@ -87,7 +95,7 @@ Domain selbst bleibt bei All-Inkl (Vertrag, Rechnung), nur die Nameserver wechse
 **Live seit 2026-12-12:** Branch in `main`, die Vercel-Einträge (A, `www`) sind gelöscht, `synthcoders.com` und
 `www.synthcoders.com` hängen als eigene Domains am Worker, und die Regel „Umleitung von WWW zum
 Stammverzeichnis“ leitet `www` dauerhaft (301) auf die Hauptadresse um. Offen: Abschnitt 4 (Vercel abschalten)
-nach ein paar ruhigen Tagen, Web Analytics (2c) nach Wunsch.
+nach ein paar ruhigen Tagen. Web Analytics (2c) ist eingerichtet.
 
 Davor: 3a und der Nameserver-Wechsel sind erledigt. Die Zone ist aktiv (Nameserver
 `adam.ns.cloudflare.com` und `clarissa.ns.cloudflare.com`). Alle acht Einträge aus dem KAS stehen bei
