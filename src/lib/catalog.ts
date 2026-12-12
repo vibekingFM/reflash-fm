@@ -151,6 +151,7 @@ const fixes = corrections as {
   installPages: Record<string, string | null>;
   onSiteInstall: string[];
   noOnSiteInstall: string[];
+  mainScreens?: Record<string, string>;
 };
 /** Hand-written texts: a better list line and a longer text for the firmware page. */
 const texts = descriptions as unknown as Record<string, { short?: string; long?: string; lead?: string; facts?: unknown } | undefined>;
@@ -163,6 +164,10 @@ export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
   // A corrected category also settles the kind: "Tool" moves an entry to the tools, anything else to the firmwares.
   const fixed = fixes.categories[f.id];
   const text = texts[f.id];
+  // A picture set by hand leads (owner, 2026-12-12: fm1-dock showed its AMB-1 screen, the same as AMB-1's own page).
+  const main = fixes.mainScreens?.[f.id];
+  const screens = main ? [main, ...(f.screens ?? []).filter((s) => s !== main)] : f.screens;
+  const image = main ? { src: main, alt: f.image?.alt ?? `${f.name} on the display`, display: true } : f.image;
   return {
     ...f,
     description: text?.short ?? f.description,
@@ -172,8 +177,8 @@ export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
     kind: fixed ? (fixed === "Tool" ? "tool" : "firmware") : f.kind,
     installPage,
     installHere: Boolean(f.install) && !noOnSite.has(f.id) && (!installPage || onSite.has(f.id)),
-    image: f.image ? { ...f.image, src: viaUs(f.image.src) } : f.image,
-    ...(f.screens ? { screens: f.screens.map(viaUs) } : {}),
+    image: image ? { ...image, src: viaUs(image.src) } : image,
+    ...(screens ? { screens: screens.map(viaUs) } : {}),
   };
 });
 const deviceKey = (f: Pick<Firmware, "brand" | "device">) => `${f.brand}/${f.device}`;

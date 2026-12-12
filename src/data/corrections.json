@@ -1,5 +1,5 @@
 {
- "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all.",
+ "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware.",
  "categories": {
   "1010music/various-1010music-devices/blackbox-mod": "OS mod",
   "1010music/various-1010music-devices/bluelex": "OS mod",
@@ -220,5 +220,8 @@
  },
  "installPages": {},
  "onSiteInstall": [],
- "noOnSiteInstall": []
+ "noOnSiteInstall": [],
+ "mainScreens": {
+  "m-vave/fm-1/fm1-dock": "https://raw.githubusercontent.com/joakimeriksson/fm1-dock/main/docs/media/screen_picker.png"
+ }
 }
