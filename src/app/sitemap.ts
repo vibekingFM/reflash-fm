@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/new`, lastModified: at, changeFrequency: "daily", priority: 0.7 },
     { url: `${SITE_URL}/play`, lastModified: at, changeFrequency: "daily", priority: 0.8 },
     { url: `${SITE_URL}/guides`, lastModified: articles[0]?.date ?? at, changeFrequency: "weekly", priority: 0.8 },
-    ...articles.map((a) => ({ url: `${SITE_URL}${articleHref(a)}`, lastModified: a.date, priority: 0.7 })),
+    ...articles.map((a) => ({ url: `${SITE_URL}${articleHref(a)}`, lastModified: a.updated ?? a.date, priority: 0.7 })),
     { url: `${SITE_URL}/submit`, priority: 0.4 },
     { url: `${SITE_URL}/build`, priority: 0.6 },
     { url: `${SITE_URL}/about`, priority: 0.3 },

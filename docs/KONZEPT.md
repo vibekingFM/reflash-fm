@@ -711,3 +711,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   startet ihn selbst. Getestet: ein Klick auf die Karte unter /play, und FM-1 und SMK-37 laufen mit Ton.
 - Datenschutzerklärung angepasst (eigene Kopie; nur die freiwillige 3D-Ansicht lädt eine Grafikbibliothek von
   jsDelivr).
+
+### Google: Suchmaschinen-Paket (Branch `seo`)
+- **[Vorschau]** Inhaber 2026-12-12: „sämtliche seo optimierungen die du oben heaurgefunden hast umsetzen. mach das
+  ordentlich“. Grundlage: Search-Console-Auswertung in `docs/SEO.md`, dort auch die Liste, was umgesetzt ist.
+  Texte der Geräteseiten in `src/content/devices.ts` (von Hand, nur belegte Fakten), neue Ratgeber in
+  `src/content/articles/`. Vor dem Merge: Inhaber schaut die Vorschau an.
+

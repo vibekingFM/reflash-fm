@@ -78,13 +78,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   // browser and installing it from the browser.
   const play = Boolean(playerHref(f));
   const install = Boolean(f.install || f.installPage);
-  const lead = f.description ? `${f.name}: ${f.description}` : `${f.name}, ${f.kind === "tool" ? "a tool" : "custom firmware"} for the ${title}.`;
+  const lead = `${f.name}, ${f.kind === "tool" ? "a tool" : "custom firmware"} for the ${title}${f.description ? `: ${lowerFirst(f.description)}` : "."}`;
   return {
     title: fitTitle(`${f.name} for ${title}`, play ? ": play it online" : install ? ": install it" : ""),
     description: describe(lead, [
-      play ? "Try it in the browser emulator first." : "",
-      install ? "Installs from Chrome or Edge over USB." : "",
-      f.description ? `${f.kind === "tool" ? "Tool" : "Custom firmware"} for the ${title}.` : "",
+      play && install ? "Play it in your browser, then install it over USB." : play ? "Play it in your browser first." : install ? "Installs from the browser over USB." : "",
     ]),
     alternates: { canonical: firmwareHref(f) },
     ...(f.image ? { openGraph: { images: [f.image.src] } } : {}),
@@ -491,6 +489,11 @@ export default async function FirmwarePage({ params }: { params: Params }) {
 }
 
 /** The owner's own verdict, labelled as such so it is never mistaken for visitors' votes. */
+/** "A groovebox" reads on after a colon as "a groovebox"; a sentence that starts with a name keeps its capital. */
+function lowerFirst(s: string) {
+  return /^(A|An|The|One|Two|Three|Four|Six|Eight|Sixteen)\s/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
+}
+
 /** A README badge for makers: links from their repositories are what search engines weigh most. */
 function badgeMarkdown(id: string, name: string, player: string | null) {
   const shield = (label: string) => `https://img.shields.io/badge/${label}-synthcoders.com-2f6f6b`;

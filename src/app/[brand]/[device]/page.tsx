@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!hit) return {};
   const title = deviceTitle(hit.brand, hit.device);
   const list = firmwaresFor(brand, device).filter((f) => f.kind === "firmware");
-  const names = list.slice(0, 4).map((f) => f.name).join(", ");
+  const names = list.slice(0, 3).map((f) => f.name).join(", ");
   const key = `${brand}/${device}`;
   return {
     title: `${title} custom firmware and mods`,
