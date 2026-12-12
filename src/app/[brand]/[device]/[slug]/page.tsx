@@ -23,6 +23,7 @@ import { RatingStars } from "@/components/RatingStars";
 import { editorRatings } from "@/lib/curation";
 import visitorRatings from "@/data/ratings.json";
 import { ControlsMap } from "@/components/ControlsMap";
+import { FirmwareFacts } from "@/components/FirmwareFacts";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
 import { imageClass } from "@/lib/imageClass";
@@ -255,7 +256,11 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 </span>
               </a>
             )}
-            <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.about ?? f.description}</p>
+            {f.lead && f.facts ? (
+              <FirmwareFacts lead={f.lead} facts={f.facts} />
+            ) : (
+              <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.about ?? f.description}</p>
+            )}
             {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
             <RatingStars id={f.id} name={f.name} />
           </div>
