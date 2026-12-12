@@ -726,4 +726,5 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   ordentlich“. Grundlage: Search-Console-Auswertung in `docs/SEO.md`, dort auch die Liste, was umgesetzt ist.
   Texte der Geräteseiten in `src/content/devices.ts` (von Hand, nur belegte Fakten), neue Ratgeber in
   `src/content/articles/`.
+- **[entschieden]** 2026-12-12 Inhaber zur Einleitung am Handy (drei Zeilen, zweiter Absatz ausgeblendet): „So lassen“.
 
