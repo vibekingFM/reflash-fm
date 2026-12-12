@@ -4413,5 +4413,17 @@
  "codebrulee/opxy-fx3/head/": {
   "fetchedAt": "2026-12-11T21:06:33.207Z",
   "links": {}
+ },
+ "raydnoper/fm1-jambox/head/": {
+  "fetchedAt": "2026-12-12T15:37:24.845Z",
+  "links": {
+   "video": "https://www.youtube.com/watch?v=pahaM6nzucE",
+   "play": "https://raydnoper.github.io/fm1-jambox/emu/",
+   "editor": "https://raydnoper.github.io/fm1-jambox/editor/"
+  }
+ },
+ "tristanosuriani/bluehare/head/": {
+  "fetchedAt": "2026-12-12T15:37:25.351Z",
+  "links": {}
  }
 }

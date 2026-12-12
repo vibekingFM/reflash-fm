@@ -3622,5 +3622,13 @@
    "sha256": "f6a693e63a9d8a4ccff9d7b0d7a9a968ef377ea0a199c373fd40021f1579d027",
    "product": "FM-1_92361051"
   }
+ },
+ "fm-1:tristanosuriani/bluehare/head/": {
+  "fetchedAt": "2026-12-12T15:37:45.369Z",
+  "pkg": null
+ },
+ "fm-1:raydnoper/fm1-jambox/head/": {
+  "fetchedAt": "2026-12-12T15:37:45.369Z",
+  "pkg": null
  }
 }

@@ -4624,6 +4624,20 @@
   "codebrulee/opxy-fx3/head/": {
    "fetchedAt": "2026-12-11T21:06:34.640Z",
    "image": null
+  },
+  "raydnoper/fm1-jambox/head/": {
+   "fetchedAt": "2026-12-12T15:37:25.372Z",
+   "image": {
+    "src": "https://img.youtube.com/vi/pahaM6nzucE/maxresdefault.jpg",
+    "alt": "FoMni-1, which Jambox FM-1 is forked from, running on the FM-1 (watch on YouTube)"
+   }
+  },
+  "tristanosuriani/bluehare/head/": {
+   "fetchedAt": "2026-12-12T15:37:25.378Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/TristanoSuriani/bluehare/HEAD/docs/controls.jpg",
+    "alt": "FM-1 controls with Felucca"
+   }
   }
  },
  "display": {
@@ -7923,6 +7937,19 @@
     "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/004.png",
     "https://raw.githubusercontent.com/TexasRADIO/bb-bob-firmware/main/assets/art2/frames/010.png"
    ]
+  },
+  "raydnoper/fm1-jambox/head/": {
+   "fetchedAt": "2026-12-12T15:37:25.740Z",
+   "screens": [
+    "https://raw.githubusercontent.com/RayDNoper/fm1-jambox/main/docs/img/screen-chord.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-jambox/main/docs/img/screen-pads.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-jambox/main/docs/img/screen-rhythm.png",
+    "https://raw.githubusercontent.com/RayDNoper/fm1-jambox/main/docs/img/screen-strum.png"
+   ]
+  },
+  "tristanosuriani/bluehare/head/": {
+   "fetchedAt": "2026-12-12T15:37:26.221Z",
+   "screens": []
   }
  },
  "extra": {
