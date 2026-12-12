@@ -1,6 +1,7 @@
 import data from "@/data/catalog.json";
 import corrections from "@/data/corrections.json";
 import descriptions from "@/data/descriptions.json";
+import { sortedFacts, type Fact } from "@/lib/facts";
 import recent from "@/data/recent-stars.json";
 import { editorRatings, hiddenIds, tierOverrides, type Tier } from "@/lib/curation";
 
@@ -80,6 +81,9 @@ export type Firmware = OwnFacts & {
   installPage?: string | null;
   /** The longer hand-written text for the firmware page (src/data/descriptions.json). */
   about?: string;
+  /** The same as a lead sentence and sorted facts (src/lib/facts.ts); shown instead of `about` when present. */
+  lead?: string;
+  facts?: Fact[];
   /** Our installer is offered: there is a package and the maker has no installer of their own (or asked for ours). */
   installHere?: boolean;
   links?: FirmwareLinks;
@@ -149,7 +153,7 @@ const fixes = corrections as {
   noOnSiteInstall: string[];
 };
 /** Hand-written texts: a better list line and a longer text for the firmware page. */
-const texts = descriptions as unknown as Record<string, { short?: string; long?: string } | undefined>;
+const texts = descriptions as unknown as Record<string, { short?: string; long?: string; lead?: string; facts?: unknown } | undefined>;
 const onSite = new Set(fixes.onSiteInstall);
 const noOnSite = new Set(fixes.noOnSiteInstall);
 /** Every entry, including the ones the owner hid on /admin. */
@@ -163,6 +167,7 @@ export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
     ...f,
     description: text?.short ?? f.description,
     ...(text?.long ? { about: text.long } : {}),
+    ...(text?.lead && sortedFacts(text.facts).length ? { lead: text.lead, facts: sortedFacts(text.facts) } : {}),
     category: fixed ?? f.category,
     kind: fixed ? (fixed === "Tool" ? "tool" : "firmware") : f.kind,
     installPage,

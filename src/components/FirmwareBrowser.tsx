@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart } from "@phosphor-icons/react";
+import { ArrowSquareOut, CaretDown, CaretUp, DownloadSimple, GithubLogo, Heart, PlayCircle } from "@phosphor-icons/react";
 import Link from "next/link";
 import { imageClass } from "@/lib/imageClass";
 import { toggleHeart, useHearts } from "@/lib/hearts";
@@ -111,6 +111,12 @@ function Picture({ c, className }: { c: FirmwareCard; className: string }) {
  * A device's firmware as a ranking: biggest number first, the newest updates beside it.
  * Filters, search and the browser installer work as before.
  */
+/** The row's buttons: one main (filled) and the others outlined, the same size, full width on a computer. */
+const BTN =
+  "inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-xl px-3.5 text-sm font-semibold whitespace-nowrap no-underline active:scale-[0.98] sm:h-12 sm:w-full sm:flex-none sm:gap-2 sm:px-6 sm:text-base";
+const BTN_MAIN = "border border-accent bg-accent text-on-accent hover:brightness-110";
+const BTN_SECOND = "border border-line-strong bg-transparent text-fg hover:border-fg-3";
+
 export function FirmwareBrowser({
   cards,
   showDevice = false,
@@ -207,7 +213,9 @@ export function FirmwareBrowser({
   };
   const pill = "inline-flex h-9 items-center rounded-full border px-3.5 text-sm whitespace-nowrap";
 
-  const row = (c: FirmwareCard, i: number, rank: boolean) => (
+  const row = (c: FirmwareCard, i: number, rank: boolean) => {
+    const playable = Boolean(c.player || c.links?.play);
+    return (
     <li
       key={c.id}
       // The whole row opens the entry (the name's link stretches over it); heart and buttons sit above that.
@@ -271,13 +279,32 @@ export function FirmwareBrowser({
           {c.external && <span className="badge badge-muted font-sans">External</span>}
         </p>
       </div>
-      <div className="relative z-10 col-start-2 flex flex-wrap items-center gap-2 max-sm:[&_.fw-links]:hidden sm:col-start-auto sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
+      <div className="relative z-10 col-span-full flex flex-wrap items-center gap-2 max-sm:[&_.fw-links]:hidden sm:col-span-1 sm:col-start-auto sm:w-[248px] sm:flex-col sm:items-stretch [&_.fw-links]:flex-wrap [&_.fw-links]:gap-1.5 sm:[&_.fw-links]:justify-end [&_.link-icon]:h-11 [&_.link-icon]:w-11 [&_.link-icon]:min-w-0 [&_.link-icon]:rounded-xl [&_.link-icon]:border [&_.link-icon]:border-line [&_.link-icon]:px-1 [&_.link-icon_svg]:size-[22px]">
+        {/* Playing first (owner, 2026-12-12): our web player, or else the developer's own demo, as the row's main button,
+            on the phone too; Install then steps back to an outlined button. */}
+        {c.player ? (
+          <Link
+            href={c.player}
+            className={`${BTN} ${BTN_MAIN}`}
+            aria-label={`Play ${c.name} in your browser`}
+          >
+            <PlayCircle size={20} weight="fill" aria-hidden="true" />
+            <span className="sm:hidden">Play</span>
+            <span className="max-sm:hidden">Play in browser</span>
+          </Link>
+        ) : c.links?.play ? (
+          <button type="button" className={`${BTN} ${BTN_MAIN}`} onClick={() => setPlaying({ url: c.links!.play!, name: c.name })} aria-label={`Play ${c.name}'s demo in your browser`}>
+            <PlayCircle size={20} weight="fill" aria-hidden="true" />
+            <span className="sm:hidden">Play</span>
+            <span className="max-sm:hidden">Play demo</span>
+          </button>
+        ) : null}
         {installDevice && c.installPage && (
           <a
             href={c.installPage}
             target="_blank"
             rel="noopener"
-            className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-3.5 text-sm font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full no-underline"
+            className={`${BTN} ${playable ? BTN_SECOND : BTN_MAIN}`}
             aria-label={`Install ${c.name} with its maker's own installer (opens a new tab)`}
             title="Opens the maker's own installer"
           >
@@ -289,7 +316,7 @@ export function FirmwareBrowser({
         {installDevice && c.install && c.installHere && !c.installPage && (
           <button
             type="button"
-            className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border-accent bg-accent px-3.5 text-sm font-semibold sm:h-12 sm:gap-2 sm:px-6 sm:text-base whitespace-nowrap text-on-accent hover:brightness-110 active:scale-[0.98] sm:w-full"
+            className={`${BTN} ${playable ? BTN_SECOND : BTN_MAIN}`}
             onClick={() => setInstalling({ id: c.id, name: c.name, pkg: c.install!, sourceHref: c.url })}
             aria-label={`Install ${c.name} on your ${installDevice.label}`}
           >
@@ -299,12 +326,13 @@ export function FirmwareBrowser({
         )}
         <FirmwareLinks
           name={c.name}
-          set={{ links: c.links, notes: c.notes, feedback: c.feedback, player: c.player }}
+          set={{ links: playable ? { ...c.links, play: undefined } : c.links, notes: c.notes, feedback: c.feedback, player: null }}
           onPlay={(url) => setPlaying({ url, name: c.name })}
         />
       </div>
     </li>
-  );
+    );
+  };
 
   return (
     <section aria-label="Firmware list" className="mt-8">
