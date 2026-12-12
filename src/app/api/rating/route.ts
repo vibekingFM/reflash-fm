@@ -48,7 +48,7 @@ export async function POST(req: Request) {
 
   const voter = await ensureVoter();
   try {
-    const ok = await rate(id, voter, hashIp(clientIp(req)), stars);
+    const ok = await rate(id, voter, await hashIp(clientIp(req)), stars);
     if (!ok) return json({ error: "Too many ratings for this firmware from your connection." }, 429);
     return json({ ...(await summary(id)), mine: stars });
   } catch {

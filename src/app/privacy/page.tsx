@@ -65,8 +65,8 @@ export default function PrivacyPage() {
         <code>sc_voter</code> and a salted one-way hash of your IP address. The hash cannot be turned back into the address;
         it only limits how many votes one network can cast, so ratings stay fair. We do not store your IP address itself or
         anything that names you. Legal basis: Art. 6 (1) (f) GDPR (fair, honest ratings) and, for the cookie, § 25 (2) no. 2
-        TDDDG. The database is Neon (Databricks, Inc., USA), which processes the data for us under a data processing agreement
-        with the EU Standard Contractual Clauses. To remove a rating, write to us. The heart in the lists is different: it
+        TDDDG. The ratings are kept in a database at our host Cloudflare that is restricted to the European Union, under the
+        data processing agreement named above. To remove a rating, write to us. The heart in the lists is different: it
         stays in your browser only (see below) and we never learn about it.
       </p>
 

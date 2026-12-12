@@ -1,79 +1,109 @@
-// Server only: visitors' star ratings, kept in Postgres at Neon (the owner sets DATABASE_URL as a secret
-// with the host, Cloudflare; see docs/CLOUDFLARE.md). No account: a random id in a cookie marks the browser, so one
-// browser has one rating per firmware and can change it. Against mass voting, at most MAX_PER_IP
-// browsers behind one internet connection count per firmware; the address is stored only as a
-// salted hash that can't be turned back into it.
-import { neon } from "@neondatabase/serverless";
-import { createHash } from "node:crypto";
+// Server only: visitors' star ratings, kept in Cloudflare D1 (database "synthcoders", EU jurisdiction, bound as
+// DB in wrangler.jsonc; see docs/CLOUDFLARE.md). No account: a random id in a cookie marks the browser, so one
+// browser has one rating per firmware and can change it. Against mass voting, at most MAX_PER_IP browsers behind
+// one internet connection count per firmware; the address is stored only as a salted hash that can't be turned
+// back into it. The salt is made once at random and kept in the database, so there is no secret to set up.
+import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { createHash, randomUUID } from "node:crypto";
 
-const URL = process.env.DATABASE_URL ?? process.env.POSTGRES_URL ?? "";
 const MAX_PER_IP = 3;
 
-export const ratingsSet = () => Boolean(URL);
+/** The parts of Cloudflare's D1 interface used here. */
+type D1Statement = {
+  bind(...values: unknown[]): D1Statement;
+  first<T>(): Promise<T | null>;
+  all<T>(): Promise<{ results: T[] }>;
+  run(): Promise<unknown>;
+};
+type D1 = { prepare(query: string): D1Statement; batch(statements: D1Statement[]): Promise<unknown> };
 
-const sql = URL ? neon(URL) : null;
-let ready: Promise<unknown> | null = null;
+/** The database, or null where there is none (a plain `next build`, or a host without the binding). */
+function binding(): D1 | null {
+  try {
+    return ((getCloudflareContext().env as Record<string, unknown>).DB as D1 | undefined) ?? null;
+  } catch {
+    return null;
+  }
+}
 
-/** Creates the table on first use, so connecting the database is all the setup there is. */
-function db() {
-  if (!sql) throw new Error("DATABASE_URL is not set");
-  ready ??= sql`
-    CREATE TABLE IF NOT EXISTS ratings (
-      firmware_id text NOT NULL,
-      voter text NOT NULL,
-      ip_hash text NOT NULL,
-      stars smallint NOT NULL CHECK (stars BETWEEN 1 AND 5),
-      updated_at timestamptz NOT NULL DEFAULT now(),
-      PRIMARY KEY (firmware_id, voter)
-    )`.catch((err) => {
+export const ratingsSet = () => binding() !== null;
+
+let ready: Promise<string> | null = null;
+
+/** Creates the tables and the salt on first use, so binding the database is all the setup there is. */
+async function db(): Promise<{ q: D1; salt: string }> {
+  const q = binding();
+  if (!q) throw new Error("The ratings database (DB) is not bound");
+  ready ??= (async () => {
+    await q.batch([
+      q.prepare(`CREATE TABLE IF NOT EXISTS ratings (
+        firmware_id TEXT NOT NULL,
+        voter TEXT NOT NULL,
+        ip_hash TEXT NOT NULL,
+        stars INTEGER NOT NULL CHECK (stars BETWEEN 1 AND 5),
+        updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+        PRIMARY KEY (firmware_id, voter)
+      )`),
+      q.prepare("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)"),
+      q.prepare("INSERT OR IGNORE INTO settings (key, value) VALUES ('ip_salt', ?)").bind(randomUUID()),
+    ]);
+    const row = await q.prepare("SELECT value FROM settings WHERE key = 'ip_salt'").first<{ value: string }>();
+    if (!row) throw new Error("No salt in the ratings database");
+    return row.value;
+  })().catch((err) => {
     ready = null;
     throw err;
   });
-  return ready.then(() => sql);
+  return { q, salt: await ready };
 }
 
-export function hashIp(ip: string) {
-  const salt = process.env.RATING_SALT ?? URL;
+export async function hashIp(ip: string) {
+  const { salt } = await db();
   return createHash("sha256").update(`${salt}|${ip}`).digest("hex").slice(0, 32);
 }
 
 export type Summary = { average: number; count: number };
 
 export async function summary(id: string): Promise<Summary> {
-  const q = await db();
-  const rows = (await q`SELECT avg(stars)::float AS average, count(*)::int AS count FROM ratings WHERE firmware_id = ${id}`) as {
-    average: number | null;
-    count: number;
-  }[];
-  return { average: rows[0]?.average ?? 0, count: rows[0]?.count ?? 0 };
+  const { q } = await db();
+  const row = await q
+    .prepare("SELECT avg(stars) AS average, count(*) AS count FROM ratings WHERE firmware_id = ?")
+    .bind(id)
+    .first<{ average: number | null; count: number }>();
+  return { average: row?.average ?? 0, count: row?.count ?? 0 };
 }
 
 /** All firmwares with at least one rating, for lists and ranking. */
 export async function allSummaries(): Promise<Record<string, Summary>> {
-  const q = await db();
-  const rows = (await q`SELECT firmware_id, avg(stars)::float AS average, count(*)::int AS count FROM ratings GROUP BY firmware_id`) as {
-    firmware_id: string;
-    average: number;
-    count: number;
-  }[];
-  return Object.fromEntries(rows.map((r) => [r.firmware_id, { average: r.average, count: r.count }]));
+  const { q } = await db();
+  const { results } = await q
+    .prepare("SELECT firmware_id, avg(stars) AS average, count(*) AS count FROM ratings GROUP BY firmware_id")
+    .all<{ firmware_id: string; average: number; count: number }>();
+  return Object.fromEntries(results.map((r) => [r.firmware_id, { average: r.average, count: r.count }]));
 }
 
 export async function myRating(id: string, voter: string) {
-  const q = await db();
-  const rows = (await q`SELECT stars FROM ratings WHERE firmware_id = ${id} AND voter = ${voter}`) as { stars: number }[];
-  return rows[0]?.stars ?? null;
+  const { q } = await db();
+  const row = await q.prepare("SELECT stars FROM ratings WHERE firmware_id = ? AND voter = ?").bind(id, voter).first<{ stars: number }>();
+  return row?.stars ?? null;
 }
 
 /** Saves or changes this browser's rating. False when the connection already rated it too often. */
 export async function rate(id: string, voter: string, ipHash: string, stars: number) {
-  const q = await db();
-  const others = (await q`
-    SELECT count(*)::int AS n FROM ratings WHERE firmware_id = ${id} AND ip_hash = ${ipHash} AND voter <> ${voter}`) as { n: number }[];
-  if ((others[0]?.n ?? 0) >= MAX_PER_IP) return false;
-  await q`
-    INSERT INTO ratings (firmware_id, voter, ip_hash, stars) VALUES (${id}, ${voter}, ${ipHash}, ${stars})
-    ON CONFLICT (firmware_id, voter) DO UPDATE SET stars = EXCLUDED.stars, ip_hash = EXCLUDED.ip_hash, updated_at = now()`;
+  const { q } = await db();
+  const others = await q
+    .prepare("SELECT count(*) AS n FROM ratings WHERE firmware_id = ? AND ip_hash = ? AND voter <> ?")
+    .bind(id, ipHash, voter)
+    .first<{ n: number }>();
+  if ((others?.n ?? 0) >= MAX_PER_IP) return false;
+  await q
+    .prepare(
+      `INSERT INTO ratings (firmware_id, voter, ip_hash, stars) VALUES (?, ?, ?, ?)
+       ON CONFLICT (firmware_id, voter) DO UPDATE SET stars = excluded.stars, ip_hash = excluded.ip_hash,
+       updated_at = CURRENT_TIMESTAMP`,
+    )
+    .bind(id, voter, ipHash, stars)
+    .run();
   return true;
 }
 

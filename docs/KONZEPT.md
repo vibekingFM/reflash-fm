@@ -692,3 +692,6 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - 2026-12-12: Inhaber will **nur den Gratis-Tarif** („nur kostenlos“), kein Workers Paid. Worker `synthcoders` bei
   Cloudflare angelegt, GitHub-App nur für `reflash-fm` freigegeben, Vorschau-Builds an. Ob die Seite mit 10 ms
   Rechenzeit pro Aufruf auskommt, zeigt die Test-Adresse.
+- 2026-12-12: Bewertungen von Neon zu **Cloudflare D1** (Inhaber: „gibt es bei cloudflare nicht eine eigene datenbank?“,
+  dann „es gibt eh nur meine eigenen bewertungen bisher. wir können auch neu anfangen“). Neustart ohne alte
+  Bewertungen, Datenbank im Hoheitsgebiet EU, kein `DATABASE_URL`/`RATING_SALT` mehr. Datenschutzseite angepasst.

@@ -44,18 +44,18 @@ läuft im Gratis-Tarif: 36 Aufrufe ohne Fehler, ein Neubau lädt etwa 6 Minuten 
 
 Im Worker `synthcoders` → **Einstellungen** → **Laufzeitvariablen und Geheimnisse** → **Variable hinzufügen**,
 Typ **Geheimnis**. Zweimal eintragen: einmal unter **Produktion** und einmal unter **Vorschau-Basis** (die
-Test-Adressen haben eigene Werte). Neue Werte gelten für Test-Versionen erst nach dem nächsten Bau. Die Werte
-stehen bei Vercel (Projekt → Settings → Environment Variables) bzw. bei Neon. Claude fasst sie nicht an.
+Test-Adressen haben eigene Werte). Neue Werte gelten für Test-Versionen erst nach dem nächsten Bau. Claude fasst sie nicht an.
 
 | Name | Woher | Hinweis |
 | --- | --- | --- |
-| `DATABASE_URL` | Neon: console.neon.tech → Projekt → **Connect** → Connection string (Connection pooling an) | Passwort im String mitkopieren |
-| `RATING_SALT` | Vercel, falls es ihn dort gibt | sonst Zeile weglassen; er sichert nur die Grenze „höchstens N Browser pro Internetanschluss“ ab, Bewertungen bleiben in jedem Fall erhalten |
 | `ADMIN_PASSWORD` | neu ausdenken | gute Gelegenheit, das alte Passwort zu ersetzen |
 | `ADMIN_GITHUB_TOKEN` | neu bei GitHub erzeugen | fein eingestellt: nur `reflash-fm`, **Contents: Read and write** |
 
-Die Bewertungen selbst liegen bei Neon und bleiben beim Umzug erhalten. Ändert sich das Salz (oder ohne
-`RATING_SALT` die Datenbank-Adresse), beginnt nur die Zählung „Browser pro Internetanschluss“ neu.
+Die Bewertungen liegen seit 2026-12-12 in **Cloudflare D1** (Datenbank `synthcoders`, Hoheitsgebiet EU, in
+`wrangler.jsonc` als `DB` eingebunden). Dafür ist kein geheimer Wert nötig; das Salz für die IP-Hashes legt die
+Seite beim ersten Aufruf selbst in der Datenbank an. Neon wird nicht mehr gebraucht (Inhaber: „es gibt eh nur
+meine eigenen bewertungen bisher. wir können auch neu anfangen“); das Neon-Projekt kann nach dem Umzug gelöscht
+werden.
 
 ### 2c. Besucherzählung
 
@@ -154,3 +154,6 @@ Erst wenn synthcoders.com ein paar Tage sauber bei Cloudflare läuft:
   würde jedes Bild bei jedem Aufruf neu beim Maker geholt. Wirkt nur auf der eigenen Domain, nicht auf workers.dev.
 - **Besucherzählung:** Cloudflare Web Analytics statt Vercel Analytics, nur wenn
   `NEXT_PUBLIC_CF_ANALYTICS_TOKEN` beim Bauen gesetzt ist. Datenschutzseite angepasst.
+
+- **Bewertungen in D1:** `src/lib/ratings.ts` holt die Datenbank über `getCloudflareContext().env.DB`. In `next dev`
+  stellt `initOpenNextCloudflareForDev()` (in `next.config.ts`) eine lokale Kopie in `.wrangler` bereit.
