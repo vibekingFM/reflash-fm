@@ -15,7 +15,8 @@ Ablauf in vier Teilen:
 ## 1. Konto und Tarif
 
 1. Auf <https://dash.cloudflare.com/sign-up> ein Konto anlegen (E-Mail und Passwort, beides nur bei dir).
-2. Links **Workers & Pages** → **Plans** → **Workers Paid** (5 $ im Monat) buchen.
+2. Tarif: Der Inhaber hat sich 2026-12-12 für den **Gratis-Tarif** entschieden. Reicht er nicht (Fehler 1102
+   „Worker exceeded resource limits“), wäre **Workers Paid** (5 $ im Monat) der nächste Schritt.
 
 Warum nicht der Gratis-Tarif: Er erlaubt pro Seitenaufruf nur 10 ms Rechenzeit. Unsere Seiten bringen den
 ganzen Suchkatalog mit (rund 800 KB pro Seite), das Ausliefern braucht mehr. Der Bezahltarif enthält 10
