@@ -107,9 +107,12 @@ export default function PrivacyPage() {
 
       <h2>Browser player and emulators</h2>
       <p>
-        Some firmwares can be tried in the browser. The emulator or player loads only when you press Start or Play, and it
-        comes from its author&apos;s website (for example GitHub Pages, GitHub Inc., USA). That website then receives your IP
-        address and its own privacy policy applies.
+        Firmwares for the M-VAVE FM-1 and SMK-37 play in our own copy of the fm1-emu emulator, delivered from our server
+        like the rest of the site; it contacts no other site. Only its optional 3D view, if you switch it on, loads a
+        graphics library from jsDelivr (a service of Prospect One, Poland), which then receives your IP address. Some other
+        firmwares have their developer&apos;s own browser demo: it loads only when you press Play, from that developer&apos;s
+        website (for example GitHub Pages, GitHub Inc., USA), which then receives your IP address under its own privacy
+        policy. The emulator keeps a firmware&apos;s saved state in your browser&apos;s storage, on your device only.
       </p>
 
       <h2>Links to other websites</h2>

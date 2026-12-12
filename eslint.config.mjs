@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Cloudflare build output (OpenNext, Wrangler):
     ".open-next/**",
+    // fm1-emu, copied as built (scripts/sync-emulator.mjs):
+    "public/emu/**",
     ".wrangler/**",
     "cloudflare-env.d.ts",
   ]),
