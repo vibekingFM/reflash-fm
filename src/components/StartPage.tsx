@@ -8,7 +8,8 @@ import type { FirmwareCard } from "@/lib/catalog";
 import type { CuratedFeature } from "@/lib/curation";
 import { imageClass } from "@/lib/imageClass";
 import { useMyDevices } from "@/lib/myDevices";
-import { SynthPicker, type DeviceOption } from "./SynthPicker";
+import type { DeviceOption } from "./SynthPicker";
+import { SynthRow } from "./SynthRow";
 
 export type { DeviceOption } from "./SynthPicker";
 
@@ -191,15 +192,8 @@ export function StartPage({
         </h1>
       </section>
 
-      {/* ------------------------------------------------------------ pick your synth: maker first, then device */}
-      <section aria-labelledby="synth-h" className="mt-8 scroll-mt-6">
-        <p className="m-0 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent-ink uppercase">Start here</p>
-        <h2 id="synth-h" className="m-0 mt-1.5 text-[30px] leading-[1.1] font-bold tracking-[-0.03em] md:text-[34px]">
-          Which synth do you have?
-        </h2>
-        <SynthPicker devices={devices} />
-
-      </section>
+      {/* ------------------------------------------------------------ your synth: one slim row (owner, 2026-12-13) */}
+      <SynthRow devices={devices} />
 
       {editorial}
 
