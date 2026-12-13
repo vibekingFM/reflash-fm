@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowSquareOut, ArrowsOut, DeviceRotate, X } from "@phosphor-icons/react";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { applySkin, setFullView } from "@/lib/emulatorSkin";
 
 const noSubscribe = () => () => {};
@@ -30,7 +30,22 @@ export function emulatorUrl(base: string, packagePath: string, name: string, ori
  * starts by itself where the browser allows sound without a click (after the click on Play that led here,
  * in most browsers); otherwise its Start button is the one click left.
  */
-export function EmulatorFrame({ base, full, packagePath, name, mhz }: { base: string; full: string; packagePath: string; name: string; mhz?: number }) {
+export function EmulatorFrame({
+  base,
+  full,
+  packagePath,
+  name,
+  mhz,
+  toolbar,
+}: {
+  base: string;
+  full: string;
+  packagePath: string;
+  name: string;
+  mhz?: number;
+  /** Shown in the bar over the player, before Fullscreen (the page's "Play another" dropdown). */
+  toolbar?: ReactNode;
+}) {
   const origin = useSyncExternalStore(noSubscribe, () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN), () => null);
 
   const frame = useRef<HTMLIFrameElement>(null);
@@ -121,7 +136,8 @@ export function EmulatorFrame({ base, full, packagePath, name, mhz }: { base: st
   return (
     <div ref={wrap} className={big ? "emulator-wrap is-full" : "emulator-wrap"}>
       <div className="emulator-bar">
-        <button type="button" className="button" onClick={enter}>
+        {toolbar}
+        <button type="button" className="button emulator-fs" onClick={enter}>
           <ArrowsOut size={18} weight="bold" aria-hidden="true" />
           Fullscreen
         </button>
@@ -160,9 +176,7 @@ export function EmulatorFrame({ base, full, packagePath, name, mhz }: { base: st
           </div>
         </dl>
         <p className="small muted m-0">
-          It starts by itself; if your browser wants a click first, press <strong>Start</strong>. Some firmwares open with a
-          setup guide or menu: follow it on the screen first (often <strong>HOME</strong> skips it). Sound stutters? Pick a
-          lower clock below the synth or close the browser&apos;s developer tools.{" "}
+          Press <strong>Start</strong> if your browser asks for a click. Sound stutters? Pick another clock under the synth.{" "}
           <a href={emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "")} target="_blank" rel="noopener" className="inline-flex items-center gap-1">
             Full emulator <ArrowSquareOut size={14} aria-hidden="true" />
           </a>

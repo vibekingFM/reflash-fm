@@ -9,7 +9,6 @@ import { controlsFor } from "@/data/controls";
 import emulatorClocks from "@/data/emulator-clocks.json";
 import { layoutFor } from "@/lib/layouts";
 import { PlayerInstall } from "@/components/PlayerInstall";
-import { Thumb } from "@/components/Thumb";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -82,15 +81,12 @@ export default async function PlayerPage({ params }: { params: Params }) {
       </p>
 
       <div className="player">
-        <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
-
-        <PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />
+        <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
+          toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
+        />
 
         <aside className="player-side" aria-label={`About ${f.name}`}>
-          <div className="player-thumb">
-            <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
-          </div>
-          <p className="small muted" style={{ margin: "10px 0 2px" }}>
+          <p className="small muted" style={{ margin: "0 0 2px" }}>
             {title} · {f.category}
           </p>
           <p style={{ margin: 0 }}>{f.description}</p>
@@ -102,21 +98,6 @@ export default async function PlayerPage({ params }: { params: Params }) {
           </div>
           <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
 
-          {others.length > 0 && (
-            <>
-              <h2 className="player-h player-others">Play another {hit.device.name} firmware</h2>
-              <ul className="player-list player-others">
-                {others.map((o) => (
-                  <li key={o.id}>
-                    <Link href={playerHref(o)!}>
-                      <span>{o.name}</span>
-                      <span className="small muted">{o.category}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
         </aside>
       </div>
 

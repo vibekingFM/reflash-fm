@@ -51,7 +51,7 @@ header.site { display: none; }
    as pictures and screens do on this site */
 .stage { border: 0; border-radius: 10px; background: #18191b; box-shadow: none; }
 /* the whole synth in view in the page's window (the frame grows with its content, so its own height says nothing) */
-canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 210px) * var(--aspect, 1.56))); }
+canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--aspect, 1.56))); }
 .view button { border-radius: 10px; font-size: 14px; }
 .view button[aria-pressed="true"] { background: ${v("--accent")}; border-color: ${v("--accent")}; color: ${v("--on-accent")}; }
 select { border-radius: 8px; }
@@ -73,6 +73,22 @@ html[data-sc-compact] #status, html[data-sc-compact] .view, html[data-sc-compact
 html[data-sc-compact] .hint, html[data-sc-compact] .side { display: none !important; }
 html[data-sc-compact] .deck { gap: 0; }
 html[data-sc-compact] .player { gap: 10px; }
+/* a computer (owner, 2026-12-13: "entschlacken und schöner anordnen"): the synth first, then every setting in one slim
+   row under it (Big screen, 3D, colours, clock, theme, MIDI), no status line. The emulator's own boxes are dissolved
+   (display: contents) so their controls line up as one row. */
+html:not([data-sc-compact]):not([data-sc-full]) #status, html:not([data-sc-compact]):not([data-sc-full]) .deck-head,
+html:not([data-sc-compact]):not([data-sc-full]) .box .row,
+html:not([data-sc-compact]):not([data-sc-full]) .save-box { display: none !important; }
+html:not([data-sc-compact]):not([data-sc-full]) .player { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+html:not([data-sc-compact]):not([data-sc-full]) :is(.deck, .side, .box) { display: contents; }
+html:not([data-sc-compact]):not([data-sc-full]) #perfwarn { order: 0; flex-basis: 100%; }
+html:not([data-sc-compact]):not([data-sc-full]) #big { order: 1; flex-basis: 100%; }
+html:not([data-sc-compact]):not([data-sc-full]) .stage { order: 2; flex-basis: 100%; }
+html:not([data-sc-compact]):not([data-sc-full]) .view { order: 3; gap: 8px 18px; }
+html:not([data-sc-compact]):not([data-sc-full]) .box > label { order: 4; gap: 8px; font-size: 13px; }
+html:not([data-sc-compact]):not([data-sc-full]) .view label { font-size: 13px; }
+html:not([data-sc-compact]):not([data-sc-full]) :is(.view button, .view select, .box select) { min-height: 34px; font-size: 13px; }
+html:not([data-sc-compact]):not([data-sc-full]) .view button { padding: 0 12px; }
 /* fullscreen (EmulatorFrame): only the synth, as large as the screen allows, centred on its dark mat */
 html[data-sc-full], html[data-sc-full] body { height: 100%; overflow: hidden; background: #18191b; }
 html[data-sc-full] body { display: flex; align-items: center; justify-content: center; }

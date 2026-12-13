@@ -755,3 +755,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   alles. Stockt der Ton, bietet die Warnung des Emulators weiter den schnelleren Takt an.
   Danach: „Play another FM-1 firmware als dropdown unter fullscreen“: am Handy eine Auswahlliste direkt unter dem
   Fullscreen-Knopf, sie ersetzt dort die lange Liste; am Computer bleibt die Liste in der Seitenspalte.
+- [Branch] 2026-12-13 Inhaber: „die seite wenn man auf play im browser klickt auch am desktop entschlacken und schöner
+  anordnen“. Branch `player-desktop`: Über dem Synth eine Leiste mit „Play another FM-1 firmware“ (Auswahlliste, jetzt
+  auch am Computer) links und „Fullscreen“ rechts. Der Synth passt ganz auf den ersten Bildschirm. Alle Einstellungen
+  (Big screen, 3D, Bildschirmfarben, Takt, Panel-Farbe, MIDI) stehen in einer schmalen Reihe direkt darunter, ohne
+  Kästen; die Statuszeile entfällt. Seitenspalte nur noch Gerät, Kurzbeschreibung, Install, Details und Links, ohne das
+  Firmware-Bild und ohne die lange, eigens scrollende Liste. Hilfetext auf einen Satz gekürzt.
