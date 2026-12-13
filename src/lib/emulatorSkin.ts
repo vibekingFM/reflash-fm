@@ -59,6 +59,23 @@ select { border-radius: 8px; }
 #start, #perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
 #start:hover { background: ${v("--accent-ink")}; }
 ::selection { background: ${v("--accent-bg")}; }
+/* fm1-emu sizes the panel to its own window's height on a phone held sideways; in our frame, which grows with its
+   content, that window grows with the panel and the two kept pushing each other (the picture jumped). Here the
+   panel follows the page's width and height instead. */
+@media (orientation: landscape) and (max-height: 560px) {
+  html:not([data-sc-full]) main { padding-block: 0; }
+  html:not([data-sc-full]) canvas { width: 100%; height: auto; }
+}
+/* fullscreen (EmulatorFrame): only the synth, as large as the screen allows, centred on its dark mat */
+html[data-sc-full], html[data-sc-full] body { height: 100%; overflow: hidden; background: #18191b; }
+html[data-sc-full] body { display: flex; align-items: center; justify-content: center; }
+html[data-sc-full] body > :not(main) { display: none !important; }
+html[data-sc-full] main { width: 100%; padding: 0 !important; }
+html[data-sc-full] .player, html[data-sc-full] .deck { display: block; }
+html[data-sc-full] .player > :not(.deck), html[data-sc-full] .deck > :not(.stage) { display: none !important; }
+html[data-sc-full] .stage { padding: 0; border-radius: 0; background: #18191b; }
+html[data-sc-full] canvas#panel { width: min(100vw, calc(100vh * var(--aspect, 1.56))) !important; height: auto !important;
+  max-width: none !important; margin: 0 auto; }
 `;
 }
 
@@ -73,6 +90,22 @@ export function applySkin(frame: HTMLIFrameElement): boolean {
     doc.head.append(style);
   }
   style.textContent = skin();
-  doc.documentElement.style.setProperty("--site-vh", `${window.innerHeight}px`);
+  // The page's height, kept while only the height changes: a phone's address bar comes and goes while scrolling,
+  // and resizing the synth each time made the page jump under the finger.
+  if (frame.dataset.vw !== String(window.innerWidth) || !doc.documentElement.style.getPropertyValue("--site-vh")) {
+    frame.dataset.vw = String(window.innerWidth);
+    doc.documentElement.style.setProperty("--site-vh", `${window.innerHeight}px`);
+  }
   return true;
+}
+
+/** Switches the frame's page between the normal player and the fullscreen view (only the synth). */
+export function setFullView(frame: HTMLIFrameElement, on: boolean) {
+  frame.dataset.full = on ? "1" : "0";
+  const root = frame.contentDocument?.documentElement;
+  if (!root) return;
+  if (on) root.setAttribute("data-sc-full", "");
+  else root.removeAttribute("data-sc-full");
+  // fm1-emu measures what sits above the panel on resize; tell it the layout changed
+  frame.contentWindow?.dispatchEvent(new Event("resize"));
 }

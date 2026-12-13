@@ -424,7 +424,7 @@ export function FirmwareBrowser({
         )}
       </div>
 
-      <div className="chips mt-3 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none]" role="group" aria-label="Category">
+      <div className="chips relative mt-3 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none]" role="group" aria-label="Category">
         {mine.length > 0 && (
           <button
             type="button"

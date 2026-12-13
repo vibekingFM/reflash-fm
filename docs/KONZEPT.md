@@ -738,3 +738,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Liste: spielbare Firmwares haben „Play in browser“ als farbigen Hauptknopf, auch am Handy („Play“ neben
     „Install“); Install wird dann zum umrandeten Knopf. Für SEO zählen die Wörter, nicht das Format: die Fakten
     tragen dieselben Begriffe, die Fragen und Antworten auf den Geräteseiten bleiben.
+- [Branch] 2026-12-13 Inhaber: „auf mobil eine möglichkeit einbauen dass emulator mit einem klick im querformat im
+  vollbild läuft. Aktuell gibt es im querformat bildstörungen. außerdem mobilansicht überprüfen. teilweise kann man nach
+  rechts ins leere scrollen.“ Branch `mobil-vollbild`:
+  - Player: Knopf „Fullscreen“ über dem Emulator. Zeigt nur den Synth, bildschirmfüllend, mit Schließen-Knopf; wo der
+    Browser es kann (Android), echtes Vollbild und Querformat, auf dem iPhone deckt der Player die Seite ab und bittet
+    ums Drehen. Ursache der Bildstörungen: der Emulator richtete sich im Querformat nach der Höhe seines Rahmens, der
+    Rahmen nach dem Emulator, beide schaukelten sich auf. Dazu sprang er, wenn die Adressleiste beim Scrollen kam und ging.
+  - Rechts-Scrollen: die Kopfzeile war zwischen 721 und 1060 px (Handy quer) und unter 400 px (kleine Handys) zu breit,
+    und unsichtbare Screenreader-Texte in den Wischreihen ragten über den Rand. Behoben; dazu ein Sicherheitsnetz, damit
+    die Seite nie mehr seitlich scrollt. 22 Seiten in beiden Handy-Breiten geprüft.
