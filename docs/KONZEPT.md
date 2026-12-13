@@ -761,3 +761,5 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (Big screen, 3D, Bildschirmfarben, Takt, Panel-Farbe, MIDI) stehen in einer schmalen Reihe direkt darunter, ohne
   Kästen; die Statuszeile entfällt. Seitenspalte nur noch Gerät, Kurzbeschreibung, Install, Details und Links, ohne das
   Firmware-Bild und ohne die lange, eigens scrollende Liste. Hilfetext auf einen Satz gekürzt.
+  Dazu „der install knopf mobil und desktop besser hervorheben“: „Install on your FM-1“ ist jetzt ein gefüllter
+  Knopf in Akzentfarbe, volle Breite, 48 px hoch, mit Download-Zeichen; „Details and screens“ darunter in voller Breite.
