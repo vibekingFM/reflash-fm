@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowSquareOut } from "@phosphor-icons/react";
+import { ArrowSquareOut, DownloadSimple } from "@phosphor-icons/react";
 import { useState } from "react";
 import type { Package } from "@/lib/catalog";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
@@ -27,7 +27,8 @@ export function PlayerInstall({
   const [target, setTarget] = useState<InstallTarget | null>(null);
   if (installPage)
     return (
-      <a className="button button-primary inline-flex items-center gap-2" href={installPage} target="_blank" rel="noopener">
+      <a className="button player-install" href={installPage} target="_blank" rel="noopener">
+        <DownloadSimple size={20} weight="bold" aria-hidden="true" />
         Install on your {device.label}
         <ArrowSquareOut size={16} aria-hidden="true" />
       </a>
@@ -35,7 +36,8 @@ export function PlayerInstall({
   if (!installHere) return null;
   return (
     <>
-      <button type="button" className="button button-primary" onClick={() => setTarget({ id, name, pkg, sourceHref })}>
+      <button type="button" className="button player-install" onClick={() => setTarget({ id, name, pkg, sourceHref })}>
+        <DownloadSimple size={20} weight="bold" aria-hidden="true" />
         Install on your {device.label}
       </button>
       <InstallDialog target={target} device={device} onClose={() => setTarget(null)} />
