@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { EmulatorFrame } from "@/components/EmulatorFrame";
+import { PlayAnother } from "@/components/PlayAnother";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
@@ -83,6 +84,8 @@ export default async function PlayerPage({ params }: { params: Params }) {
       <div className="player">
         <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
 
+        <PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />
+
         <aside className="player-side" aria-label={`About ${f.name}`}>
           <div className="player-thumb">
             <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
@@ -101,8 +104,8 @@ export default async function PlayerPage({ params }: { params: Params }) {
 
           {others.length > 0 && (
             <>
-              <h2 className="player-h">Play another {hit.device.name} firmware</h2>
-              <ul className="player-list">
+              <h2 className="player-h player-others">Play another {hit.device.name} firmware</h2>
+              <ul className="player-list player-others">
                 {others.map((o) => (
                   <li key={o.id}>
                     <Link href={playerHref(o)!}>

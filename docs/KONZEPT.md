@@ -753,3 +753,5 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   „Fullscreen“-Knopf. Ausgeblendet: Einleitungssatz, Statuszeile, Big screen, 3D, Bildschirmfarben, Hinweis zum
   Drehen, Takt, Panel-Farbe, MIDI, Tastatur-Belegung, Hilfetext und das Bild der Firmware daneben. Am Computer bleibt
   alles. Stockt der Ton, bietet die Warnung des Emulators weiter den schnelleren Takt an.
+  Danach: „Play another FM-1 firmware als dropdown unter fullscreen“: am Handy eine Auswahlliste direkt unter dem
+  Fullscreen-Knopf, sie ersetzt dort die lange Liste; am Computer bleibt die Liste in der Seitenspalte.
