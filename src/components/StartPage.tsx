@@ -176,7 +176,7 @@ export function StartPage({
           </h2>
           {toPicker}
         </div>
-        <ul className="m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 max-sm:flex max-sm:snap-x max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none] sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
+        <ul className="relative m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 max-sm:flex max-sm:snap-x max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none] sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
       </section>
     );
 

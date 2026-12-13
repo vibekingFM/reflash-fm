@@ -55,7 +55,7 @@ export function Gallery({ name, images, pixel, logo = null }: { name: string; im
       </Dialog>
 
       {count > 1 && (
-        <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] sm:grid sm:grid-cols-6 sm:gap-3">
+        <div className="relative flex gap-2 overflow-x-auto [scrollbar-width:none] sm:grid sm:grid-cols-6 sm:gap-3">
           {images.map((src, i) => (
             <button
               key={src}

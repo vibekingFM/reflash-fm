@@ -44,7 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
-              synth<span className="text-accent">coders</span><span className="text-fg-3">.com</span>
+              synth<span className="text-accent">coders</span><span className="logo-tld text-fg-3">.com</span>
             </Link>
             <nav aria-label="Main" className="desktop-nav">
               {NAV.map(([href, label]) => (
