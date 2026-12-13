@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { EmulatorFrame } from "@/components/EmulatorFrame";
+import { PlayAnother } from "@/components/PlayAnother";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
@@ -75,7 +76,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
         / {f.name}
       </p>
       <h1 style={{ marginBottom: 4 }}>Play {f.name}</h1>
-      <p className="muted" style={{ marginTop: 0 }}>
+      <p className="muted play-lead" style={{ marginTop: 0 }}>
         The real {f.install.version ? `${f.install.version} ` : ""}package, running on an emulated {title}. Nothing is
         installed; try it, then flash it if you like it.
       </p>
@@ -83,8 +84,12 @@ export default async function PlayerPage({ params }: { params: Params }) {
       <div className="player">
         <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
 
+        <PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />
+
         <aside className="player-side" aria-label={`About ${f.name}`}>
-          <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
+          <div className="player-thumb">
+            <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
+          </div>
           <p className="small muted" style={{ margin: "10px 0 2px" }}>
             {title} · {f.category}
           </p>
@@ -99,8 +104,8 @@ export default async function PlayerPage({ params }: { params: Params }) {
 
           {others.length > 0 && (
             <>
-              <h2 className="player-h">Play another {hit.device.name} firmware</h2>
-              <ul className="player-list">
+              <h2 className="player-h player-others">Play another {hit.device.name} firmware</h2>
+              <ul className="player-list player-others">
                 {others.map((o) => (
                   <li key={o.id}>
                     <Link href={playerHref(o)!}>
