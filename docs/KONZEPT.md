@@ -748,3 +748,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Rechts-Scrollen: die Kopfzeile war zwischen 721 und 1060 px (Handy quer) und unter 400 px (kleine Handys) zu breit,
     und unsichtbare Screenreader-Texte in den Wischreihen ragten über den Rand. Behoben; dazu ein Sicherheitsnetz, damit
     die Seite nie mehr seitlich scrollt. 22 Seiten in beiden Handy-Breiten geprüft.
+- [Branch] 2026-12-13 Inhaber zum Player am Handy (mit Bildschirmfoto): „Die Ansicht aufräumen weniger Informationen.“
+  Branch `player-handy`: am Handy (bis 720 px) unter dem Titel nur noch der Synth und darunter ein großer farbiger
+  „Fullscreen“-Knopf. Ausgeblendet: Einleitungssatz, Statuszeile, Big screen, 3D, Bildschirmfarben, Hinweis zum
+  Drehen, Takt, Panel-Farbe, MIDI, Tastatur-Belegung, Hilfetext und das Bild der Firmware daneben. Am Computer bleibt
+  alles. Stockt der Ton, bietet die Warnung des Emulators weiter den schnelleren Takt an.

@@ -66,6 +66,13 @@ select { border-radius: 8px; }
   html:not([data-sc-full]) main { padding-block: 0; }
   html:not([data-sc-full]) canvas { width: 100%; height: auto; }
 }
+/* a phone (the page is narrow, data-sc-compact): only the synth (owner, 2026-12-13: "aufräumen, weniger Informationen").
+   Big screen, 3D, colours, the status line, clock, theme and MIDI stay on a computer; when the sound stutters, the
+   emulator's own warning (#perfwarn, in the deck) still offers the faster clock. */
+html[data-sc-compact] #status, html[data-sc-compact] .view, html[data-sc-compact] #big, html[data-sc-compact] .rotate,
+html[data-sc-compact] .hint, html[data-sc-compact] .side { display: none !important; }
+html[data-sc-compact] .deck { gap: 0; }
+html[data-sc-compact] .player { gap: 10px; }
 /* fullscreen (EmulatorFrame): only the synth, as large as the screen allows, centred on its dark mat */
 html[data-sc-full], html[data-sc-full] body { height: 100%; overflow: hidden; background: #18191b; }
 html[data-sc-full] body { display: flex; align-items: center; justify-content: center; }
@@ -90,6 +97,8 @@ export function applySkin(frame: HTMLIFrameElement): boolean {
     doc.head.append(style);
   }
   style.textContent = skin();
+  if (window.innerWidth <= 720) doc.documentElement.setAttribute("data-sc-compact", "");
+  else doc.documentElement.removeAttribute("data-sc-compact");
   // The page's height, kept while only the height changes: a phone's address bar comes and goes while scrolling,
   // and resizing the synth each time made the page jump under the finger.
   if (frame.dataset.vw !== String(window.innerWidth) || !doc.documentElement.style.getPropertyValue("--site-vh")) {

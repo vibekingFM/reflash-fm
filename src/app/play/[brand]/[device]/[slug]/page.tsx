@@ -75,7 +75,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
         / {f.name}
       </p>
       <h1 style={{ marginBottom: 4 }}>Play {f.name}</h1>
-      <p className="muted" style={{ marginTop: 0 }}>
+      <p className="muted play-lead" style={{ marginTop: 0 }}>
         The real {f.install.version ? `${f.install.version} ` : ""}package, running on an emulated {title}. Nothing is
         installed; try it, then flash it if you like it.
       </p>
@@ -84,7 +84,9 @@ export default async function PlayerPage({ params }: { params: Params }) {
         <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]} />
 
         <aside className="player-side" aria-label={`About ${f.name}`}>
-          <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
+          <div className="player-thumb">
+            <Thumb name={f.name} category={f.category} src={f.image?.src} alt={f.image?.alt} display={f.image?.display} logo={f.image?.logo} height={150} fit="contain" />
+          </div>
           <p className="small muted" style={{ margin: "10px 0 2px" }}>
             {title} · {f.category}
           </p>
