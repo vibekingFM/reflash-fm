@@ -755,3 +755,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   alles. Stockt der Ton, bietet die Warnung des Emulators weiter den schnelleren Takt an.
   Danach: „Play another FM-1 firmware als dropdown unter fullscreen“: am Handy eine Auswahlliste direkt unter dem
   Fullscreen-Knopf, sie ersetzt dort die lange Liste; am Computer bleibt die Liste in der Seitenspalte.
+- [Branch] 2026-12-13 Inhaber: „ich weiß nicht ob die synth auswahl auf der startseite soviel sinn macht“, nach
+  dem Vorschlag „Schmale Zeile“. Branch `startseite-zeile`: Statt „Start here · Which synth do you have?“ mit
+  Hersteller-Knöpfen steht unter dem Claim eine schmale Zeile „Your synth“ mit sechs Geräten (eigene „My synths“
+  zuerst, sonst die mit den meisten Firmwares) und „All devices“. Ein Tipp öffnet die Geräteseite; am Handy wischt
+  man die Zeile seitlich. Die volle Auswahl (Hersteller, dann Gerät) bleibt auf /devices. Grund: rund die Hälfte
+  aller Firmwares ist für den FM-1, die große Auswahl kostete den ganzen ersten Bildschirm für einen Tipp.
