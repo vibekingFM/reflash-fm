@@ -2338,5 +2338,53 @@
  "https://raw.githubusercontent.com/TristanoSuriani/bluehare/HEAD/docs/controls.jpg": {
   "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
   "at": "2026-12-12T15:38:06.123Z"
+ },
+ "https://raw.githubusercontent.com/timchurches/Mutated-Mutables/master/yarns/scale_editor/static/bg_main.jpg": {
+  "hash": "92efe910331907c0d3df66809dbb7a0d5cbf1118",
+  "at": "2026-12-13T19:17:50.183Z"
+ },
+ "https://raw.githubusercontent.com/jmamma/MCL/master/docs/manual/assets/images/megacommand_gui.png": {
+  "hash": "01be6152504c05b38925a72f9c3cb7b238a89bc3",
+  "at": "2026-12-13T19:17:50.198Z"
+ },
+ "https://raw.githubusercontent.com/pichenettes/eurorack/HEAD/yarns/scale_editor/static/bg_main.jpg": {
+  "hash": "92efe910331907c0d3df66809dbb7a0d5cbf1118",
+  "at": "2026-12-13T19:17:50.252Z"
+ },
+ "https://raw.githubusercontent.com/FatRodzianko/Modular-Trackular/master/patch/colorsong/images/firmware_comparison.png": {
+  "hash": "8f1433aac98748f331e32292a3e725c4c76aeecd",
+  "at": "2026-12-13T19:17:50.296Z"
+ },
+ "https://beatops.io/assets/images/og-v3/og-default.png": {
+  "hash": "94cc1a8cb9a22477c9b1ab13b9611d686b0446b1",
+  "at": "2026-12-13T19:17:50.356Z"
+ },
+ "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/studio/ear/img/screen-home.png": {
+  "hash": "23eccb97649cb415005204b47019e54ea6dc0fd3",
+  "at": "2026-12-13T19:17:50.364Z"
+ },
+ "https://raw.githubusercontent.com/stampman3000-jpg/rytm-builder/master/src-tauri/icons/icon.png": {
+  "hash": "f78e8fa295f61374f0b21c8409be8e4ff3c875c6",
+  "at": "2026-12-13T19:17:50.370Z"
+ },
+ "https://raw.githubusercontent.com/DigiAlchemydsp/Tone-FX/master/DIGITAKT%20PORT/digi1_mods-main/docs/img/digipoly_trig.png": {
+  "hash": "156850e75fafaf1d37557aae20489ae123780b8b",
+  "at": "2026-12-13T19:17:50.380Z"
+ },
+ "https://raw.githubusercontent.com/daemon-summoner/fm1-soundplant/main/docs/img/screen-beat-playing.png": {
+  "hash": "5c7667447f5702d45a1e3947293b32d88b6698d4",
+  "at": "2026-12-13T19:17:50.399Z"
+ },
+ "https://raw.githubusercontent.com/sloppyjoo/freeplay/main/site/img/poster.webp": {
+  "hash": "21697e252834651e760dc5a2ea5f6497b9dac7bf",
+  "at": "2026-12-13T19:17:50.425Z"
+ },
+ "https://raw.githubusercontent.com/timhastie/octa-panel/master/docs/img/workbench-remix.png": {
+  "hash": "2c6b150674b0408e8aecd7aef5d38eb39af8533c",
+  "at": "2026-12-13T19:17:50.439Z"
+ },
+ "https://raw.githubusercontent.com/gaumondp/patricktronics/master/docs/controls.jpg": {
+  "hash": "d2f565f43c8bae58dfd93df51b08cb91745bda48",
+  "at": "2026-12-13T19:17:50.477Z"
  }
 }

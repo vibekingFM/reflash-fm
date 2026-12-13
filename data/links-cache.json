@@ -4425,5 +4425,12 @@
  "tristanosuriani/bluehare/head/": {
   "fetchedAt": "2026-12-12T15:37:25.351Z",
   "links": {}
+ },
+ "daemon-summoner/fm1-soundplant/head/": {
+  "fetchedAt": "2026-12-13T19:15:21.972Z",
+  "links": {
+   "manual": "https://github.com/daemon-summoner/fm1-soundplant/blob/HEAD/docs/MANUAL.md",
+   "play": "https://daemon-summoner.github.io/fm1-soundplant/emu/"
+  }
  }
 }

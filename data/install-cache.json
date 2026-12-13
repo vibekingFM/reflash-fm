@@ -1102,5 +1102,9 @@
  "m-vave/fm-1/bb-bob-firmware|https://thebigbeat.app/bb-bob/about/": {
   "fetchedAt": "2026-12-11T21:08:13.058Z",
   "page": null
+ },
+ "m-vave/fm-1/soundplant|https://daemon-summoner.github.io/fm1-soundplant/": {
+  "fetchedAt": "2026-12-13T19:17:49.922Z",
+  "page": "https://daemon-summoner.github.io/fm1-soundplant/install/"
  }
 }

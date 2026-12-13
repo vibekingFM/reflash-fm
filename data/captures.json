@@ -414,10 +414,10 @@
   "capturedAt": "2026-12-07T13:24:08.032Z"
  },
  "m-vave/fm-1/spampy": {
-  "sha256": "040df1eda4d8598895eaf7510245b2c4a223e1fce1361470e5e7a0b0d946cf83",
-  "version": "v1.2-r080",
+  "sha256": "4cf2b8863584073d236ffd93d469cf1af700b4adc19e1bcd256959aa1d1d3d34",
+  "version": "v1.8",
   "file": "screens/m-vave/fm-1/spampy.png",
-  "capturedAt": "2026-12-07T13:24:26.304Z"
+  "capturedAt": "2026-12-13T19:20:31.601Z"
  },
  "m-vave/fm-1/fm80s": {
   "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
