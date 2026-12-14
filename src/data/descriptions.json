@@ -683,6 +683,29 @@
    ]
   ]
  },
+ "akai/mpc-live-one-x-key-and-force/az0x-open-source": {
+  "short": "Archives of the open source code behind Akai MPC, Force and Engine OS devices: patched Linux kernel and libraries, no firmware",
+  "long": "This is the source code that inMusic Brands publishes to meet the licenses of the open source parts in its Linux-based products. It holds archives for the MPC X, Live, One and Key lines, the MPC XL and Live III generation, the MPC Sample, Force and the Engine OS devices from Denon DJ, Numark and Rane. Very few changes sit on top of the upstream projects, and the maker says it aims to send relevant patches back. It is not a firmware you flash, but a reference for developers who need matching sources or toolchains.",
+  "lead": "Open source code archives for Akai MPC and Force units and the Engine OS DJ players, for developers rather than for flashing.",
+  "facts": [
+   [
+    "features",
+    "archives of the patched Linux kernel and open source libraries used in the devices"
+   ],
+   [
+    "runs",
+    "MPC X, Live, One, Key, XL, Live III, MPC Sample and Force, plus Engine OS players from Denon DJ, Numark and Rane"
+   ],
+   [
+    "base",
+    "upstream open source projects, with few changes, published by inMusic Brands"
+   ],
+   [
+    "note",
+    "sources only, not a firmware you can install"
+   ]
+  ]
+ },
  "akai/mpc-live-one-x-key-and-force/granola-openmpc": {
   "short": "Boots an MPC One (Gen 1) into a five-track granular synth with gesture loops, generative drums and a built-in sample composer.",
   "long": "Granola MPC replaces the stock application on a first-generation MPC One and turns it into a five-voice granular instrument. Each track draws hundreds of grains a second from a sample around a playhead you move by hand, with its own filter, nine LFOs, four grain windows, twelve parameter-lock pads and gesture loops recorded without quantising. Beneath the clouds runs an eight-channel synthesised drum section with generative patterns and breaks, plus shared delay, reverb and sixteen Airwindows effects on the pads. With no sample at hand, a source generator composes one through engines such as a DX7 clone, Plaits or bytebeat. It runs on the OpenMPC framework inside the stock OS, is not an Akai product and voids the warranty.",
@@ -1573,6 +1596,33 @@
    ]
   ]
  },
+ "elektron/digitakt/aggregat": {
+  "short": "A directory of Elektron mods and custom firmware with test status, plus a hardware knowledge base for mod developers",
+  "long": "Aggregat is a directory, not a firmware. It lists community mods, firmware and tools for Elektron devices such as the Digitakt, Digitone, Syntakt, Octatrack and Analog Rytm, and says how far each was tested: on a real unit, in an emulator only, or not yet. It also holds a knowledge base for developers, with how the hardware works, incidents on real units, bugs in Elektron's own OS and a checklist before release. Files, an MCP server and a database make it usable by coding agents. Only metadata is kept, never firmware, and every entry links to the original project.",
+  "lead": "A catalogue of Elektron mods and a hardware knowledge base for people who build them, with no firmware of its own.",
+  "facts": [
+   [
+    "features",
+    "lists mods per device with how far each was tested, which OS it needs and how it installs"
+   ],
+   [
+    "screen",
+    "website with device pages and a feed of new entries"
+   ],
+   [
+    "connect",
+    "MCP server and JSON and SQLite exports for coding agents"
+   ],
+   [
+    "runs",
+    "Elektron devices including Digitakt, Digitone, Syntakt, Octatrack, Rytm, Analog Four and Machinedrum"
+   ],
+   [
+    "note",
+    "metadata only, read each project's own instructions before flashing"
+   ]
+  ]
+ },
  "elektron/digitakt/digi-macro": {
   "short": "Eight performance macro knobs for the Digitakt II and Digitone II, each moving up to four parameters on tracks you choose",
   "long": "digi_macro adds a macro mode to the Digitakt II and Digitone II: hold PAGE and press MOD, and the eight encoders become macro knobs, each moving up to four sound parameters on the tracks you pick. Like the stock modulation, macros ride on top of the sound without changing your kit, which helps when using the Digitakt as an MPE sound module. Macros can be named, moved together with the data knob, and stored per project or per kit, and projects still open on the official OS. You build the firmware yourself from your own copy of Digitakt II OS 1.17 or Digitone II OS 1.12. It is experimental, and the Digitone II version has only run in an emulator.",
@@ -1986,6 +2036,33 @@
    [
     "note",
     "most confirmed on hardware, not designed to work alongside other developers' mods"
+   ]
+  ]
+ },
+ "elektron/digitone-ii/multitone": {
+  "short": "A small boot kernel that starts other Digitone II firmwares from the +Drive, falls back safely and lets them share data",
+  "long": "Multitone lets several Digitone II firmwares live on one unit and share its +Drive. A small boot kernel starts a firmware kept on the +Drive instead of the one in flash, and falls back to a safe one after two failed boots. A shared rule sets where each firmware keeps its extra data, how a firmware is named and how a project made with another firmware is recognised and shown. A browser installer, a device manager and a protocol for firmware makers come with it. The installer builds the kernel from your own official OS 1.12, and the maker lists the project as work in progress.",
+  "lead": "Lets several firmwares share one Digitone II by booting them from the +Drive, with a safe fallback and a common data format.",
+  "facts": [
+   [
+    "features",
+    "boot kernel that starts firmwares from the +Drive, falls back after 2 failed boots, shared data rules"
+   ],
+   [
+    "screen",
+    "browser installer and device manager for firmwares, projects, presets, kits, backups and samples"
+   ],
+   [
+    "connect",
+    "manager talks to the unit over USB"
+   ],
+   [
+    "runs",
+    "Digitone II, built from your own official OS 1.12"
+   ],
+   [
+    "note",
+    "early stage, other firmwares must follow its protocol to run as guests"
    ]
   ]
  },
@@ -3343,6 +3420,37 @@
    ]
   ]
  },
+ "korg/volca/volca-modular": {
+  "short": "Patches for volca modular 1.08: generative sequencer modes, step edit, delay and reverb presets, chain recording and Swarm link",
+  "long": "This set of patches extends the Korg volca modular on its stock version 1.08. The combined build adds a generative sequencer with 16 modes and step edit, live recording of 64 steps of motion and notes across chains, sequencer MIDI note output, soft takeover for knob and MIDI CC control, and a stereo delay and reverb with 16 presets. A link mode lets several units work together as a swarm. You play the update WAV into the SYNC IN jack, never through speakers. The bootloader stays byte-identical to stock, and the stock WAV can be flashed again to go back.",
+  "lead": "Custom patches for the Korg volca modular that add generative sequencing, step editing, chain recording and reverb.",
+  "facts": [
+   [
+    "tracks",
+    "generative sequencer with 16 modes, step edit with probability and conditions, 64-step motion and step recording"
+   ],
+   [
+    "effects",
+    "stereo delay and reverb with 16 presets"
+   ],
+   [
+    "play",
+    "knob and MIDI CC soft takeover, link mode for several units"
+   ],
+   [
+    "connect",
+    "sequencer MIDI note output"
+   ],
+   [
+    "runs",
+    "volca modular on stock 1.08, flashed as audio into SYNC IN, stock can be restored"
+   ],
+   [
+    "note",
+    "never play the update WAV through speakers or headphones"
+   ]
+  ]
+ },
  "m-vave/fm-1/386dx": {
   "short": "Singing karaoke robot with a band, after Alexei Shulgin's 386 DX: it sings karaoke files and typed lines to the notes you play",
   "long": "386DX turns the FM-1 into a karaoke robot with a band, an homage to Alexei Shulgin's 386 DX, billed as the first cyberpunk band. It sings songs imported from karaoke and MIDI files, or lines you type on the FM-1, to the notes you play on the keys, while an animated face opens its mouth, follows the pitch and shakes with the vibrato. Keys, Bass and Drums play along, written a phrase at a time and arranged into a song, and sixteen effects punch in under your fingers. In the SLAMJAM mode a robot poet makes up new poems, eight bands play them and you join on any track. A web page installs it and fills its eight song slots, with thirteen public-domain standards included; the singing voice is its own project, the 386 DX Engine.",
@@ -3879,6 +3987,33 @@
    [
     "note",
     "has run on a real FM-1, resets to the factory pattern at each start, storage change from other firmware not yet checked"
+   ]
+  ]
+ },
+ "m-vave/fm-1/bb-bob-firmware": {
+  "short": "Western swing bandstand with 50 tunes, a generator for original songs, band cues and acid bass and drum beats with Then / Now",
+  "long": "BB-BOB is a Western swing bandstand for the FM-1 by Big Beat Studio. You choose one of 50 tunes or generate an original, cue the band, and bring in acid bass and drum machine beats with the Then and Now controls. Home opens the Dance Hall and Seq opens Play Keys, and the band page has a funk control. An animated show appears after a few idle seconds during playback. The full package holds the application, timbre bank, show and voice bank and artwork bank, and installs without any earlier BB-BOB package. A browser version and a USB editor exist for earlier builds.",
+  "lead": "A Western swing band for the M-VAVE FM-1 with 50 tunes, song generation and acid bass and drum beats.",
+  "facts": [
+   [
+    "sound",
+    "50 Western swing tunes, acid bass and drum machine beats"
+   ],
+   [
+    "play",
+    "generate original songs, cue the band, Then and Now controls, a funk control on the band page"
+   ],
+   [
+    "screen",
+    "Dance Hall and Play Keys pages, animated show after idle time, browser version"
+   ],
+   [
+    "runs",
+    "FM-1, single package with application, timbre, show and artwork banks, browser installer"
+   ],
+   [
+    "note",
+    "tested on one unit, unknown flash chips are refused"
    ]
   ]
  },
@@ -6392,6 +6527,33 @@
    ]
   ]
  },
+ "m-vave/fm-1/fm1-xchord": {
+  "short": "Chord and scale MIDI controller: every key plays a chord over USB and Bluetooth MIDI, with a 16-step sequencer",
+  "long": "FM1-xchord makes every key of the FM-1 play a chord, or a single note in NOTES mode, over USB MIDI and Bluetooth LE MIDI to whatever synth is listening. In scale mode only the keys in your chosen scale light up and each plays the diatonic chord on its pitch, while white-key mode lays the chords out in order from the lowest key. Per key you set complexity from triad to add11, inversion, octave and sus. A 16-step sequencer and a small preview sound, off by default, were added later. It comes as a standalone firmware or as an add-on module for fm1-dock, under GPL-3.0.",
+  "lead": "Turns the M-VAVE FM-1 into a chord and scale MIDI controller where every key plays a chord.",
+  "facts": [
+   [
+    "play",
+    "scale, white-key and notes modes, per-key complexity, inversion, octave and sus settings"
+   ],
+   [
+    "features",
+    "16-step sequencer and an optional preview sound, screen shows chord name and scale degree"
+   ],
+   [
+    "connect",
+    "USB MIDI and Bluetooth LE MIDI"
+   ],
+   [
+    "runs",
+    "FM-1, as standalone firmware or as an fm1-dock add-on, with a web installer and browser demo"
+   ],
+   [
+    "base",
+    "reuses GPL code, licensed GPL-3.0"
+   ]
+  ]
+ },
  "m-vave/fm-1/fm80s": {
   "short": "Synth looper heading for synthwave: for now SLOOP 2.5's four-track live groovebox under a new name, with eight tracks planned",
   "long": "FM80S turns the FM-1 into a synth looper: you play a loop on the keys, let it run, play another instrument over it or program steps, and chain loops into a song. It is a fork of SLOOP 2.5 by isod89, built on Felucca by Leo Kuroshita of Hügelton Instruments, and its first release is SLOOP 2.5 under the FM80S name with identical sound and functions, so SLOOP's manuals apply. Planned next are a virtual FM-1 in the browser, eight tracks instead of four and a strong synthwave theme with its own sounds and screens. Made by Floydus; the README is in French.",
@@ -7381,6 +7543,37 @@
    [
     "base",
     "a fork of Felucca by Leo Kuroshita (Hügelton Instruments)"
+   ]
+  ]
+ },
+ "m-vave/fm-1/jiant-fm": {
+  "short": "A bio-generative FM-1 instrument: six tracks, eleven engines, a 64-step sequencer, a song mode, DRONE CLAY and a chord identifier",
+  "long": "JIANT FM turns the FM-1 into an instrument for playing live and building whole songs without a computer. It has six tracks, eleven synthesis engines plus one for external signals, and a 64-step sequencer with step components you can play live. A song mode you perform and record, a generator, DRONE CLAY and effects sit alongside. The cards on screen show each value with its unit and gauge, and playing three or more notes shows the chord's name in the header. It is a fork of Felucca by Hügelton Instruments and takes its song system from SLOOP. A browser emulator, installer and editor exist, and the maker advises backing up your projects before updating.",
+  "lead": "An evolving instrument for the FM-1 made for live play and whole songs, with six tracks and a performable song mode.",
+  "facts": [
+   [
+    "sound",
+    "11 synthesis engines plus one for external signals, DRONE CLAY"
+   ],
+   [
+    "tracks",
+    "6 tracks and a 64-step sequencer with step components you can play live"
+   ],
+   [
+    "play",
+    "song mode you perform and record, generator, chord identifier for 3 or more notes"
+   ],
+   [
+    "screen",
+    "value cards with gauges, browser emulator, installer and editor"
+   ],
+   [
+    "base",
+    "Felucca by Hügelton Instruments, song system from SLOOP"
+   ],
+   [
+    "note",
+    "back up your projects before updating"
    ]
   ]
  },
@@ -9125,6 +9318,37 @@
    ]
   ]
  },
+ "m-vave/fm-1/organvave-1": {
+  "short": "Tonewheel organ with nine drawbars and eight patches, ported from setBfree; early version, not yet tested on a real FM-1",
+  "long": "OrganVave is a tonewheel organ for the FM-1 by Guilherme Ruppert, modelled on the classic electromechanical consoles. It is ported from setBfree to integer C for the unit's chip. The current version plays the upper manual with nine drawbars on setBfree's tone generator, including the key click, crosstalk and temperaments, and comes with eight factory patches. Percussion, vibrato and chorus, a rotary speaker, a lower manual and pedals are planned in later steps. It has not been tested on a real FM-1 by its owner, and a version for the SMK-37 exists as a beta.",
+  "lead": "A tonewheel organ for the M-VAVE FM-1 with nine drawbars, ported from setBfree.",
+  "facts": [
+   [
+    "sound",
+    "tonewheel organ with nine drawbars, key click, crosstalk and temperaments, 8 factory patches"
+   ],
+   [
+    "play",
+    "upper manual only for now, drawbar page on the screen"
+   ],
+   [
+    "features",
+    "percussion, vibrato, rotary speaker, lower manual and pedals are planned"
+   ],
+   [
+    "runs",
+    "FM-1, with a beta branch for the M-Vave SMK-37"
+   ],
+   [
+    "base",
+    "setBfree, ported by Guilherme Ruppert"
+   ],
+   [
+    "note",
+    "early version, not tested on a real FM-1, only install if you know how to recover it"
+   ]
+  ]
+ },
  "m-vave/fm-1/patchwerk": {
   "short": "A modular synth with over 80 modules patched on screen, from CZ and FM voices to sequencers, a sampler and effects",
   "long": "Patchwerk turns the FM-1 into a modular synthesizer: over 80 modules joined by virtual cables on its own screen and knobs, including oscillators, a Casio CZ and a TX81Z-style FM voice, six filter circuits, drums, a sampler and granular player, step, Euclid, Turing and piano-roll sequencers, effects, envelopes and LFOs. Each patch holds 16 snapshots, and a PERFORM page, mutes, MUTATE and a SONG mode that arranges snapshots make it a live instrument. It handles MIDI over USB and TRS, USB audio in both directions and four sample banks. A browser emulator runs the same firmware with a visual patch bay and syncs with a connected FM-1. Built on fm1-base and felucca-bsp, with the CZ module ported from Melodee and MAME and the FM module from ymfm.",
@@ -9223,6 +9447,29 @@
    [
     "base",
     "by deamonSLINKY, a fork of HYP-1 and so of AMB-1"
+   ]
+  ]
+ },
+ "m-vave/fm-1/perilcrosser": {
+  "short": "Piano practice firmware: scales, arpeggios and left-hand progressions with printed fingering and a judge that checks each note",
+  "long": "PerilCrosser turns the FM-1 into a piano practice tool. You name a key and an exercise, the score scrolls on the keyboard's screen at your pace, the keys under your hand light up, and every note is judged as you play it, one hand at a time. It teaches six scales in all twelve keys with printed fingering, five arpeggio types with inversions, and eight left-hand progressions plus one you write yourself. Scale Flow deals a sight-reading stream that never repeats. Chords are judged note by note. A browser version lets you try it without an FM-1.",
+  "lead": "A piano practice tool for the M-VAVE FM-1 that scrolls the score on screen and judges every note you play.",
+  "facts": [
+   [
+    "features",
+    "6 scales in 12 keys with printed fingering, 5 arpeggio types with inversions, 8 left-hand progressions plus your own"
+   ],
+   [
+    "play",
+    "Scale Flow sight-reading stream, a judge that waits for the right note, chords judged note by note"
+   ],
+   [
+    "screen",
+    "scrolling score on the keyboard's screen, lit keys, browser version to try without an FM-1"
+   ],
+   [
+    "runs",
+    "FM-1, installs from a browser or a firmware file"
    ]
   ]
  },
@@ -10260,6 +10507,41 @@
    ]
   ]
  },
+ "m-vave/fm-1/soundplant": {
+  "short": "Eight-track super-synth with 9-genre beat machine, 60 drum kits, a generative suite and a roguelike RPG, a LOOM-8 fork",
+  "long": "SoundPlant turns the FM-1 into an eight-track machine built around one layered super-synth called Flora, a Kit engine and a MIDI engine. Flora combines analog, wavetable, 2-op FM, chord, modal and sample, slice and grain sounds, with hundreds of factory presets and 60 drum kits. A beat machine builds complete tracks in nine genres, with live mutes, fills, sound swaps and drops, and a generative suite, chord studio and glitch lab sit beside a sequencer of up to 256 steps. A master bus has eight editable presets. A six-stage roguelike RPG runs on the same keyboard. It is a fork of LOOM-8 by Charles Vestal, with USB audio and Bluetooth and TRS MIDI.",
+  "lead": "An eight-track super-synth and beat machine for the FM-1 with nine genres and a roguelike game built in.",
+  "facts": [
+   [
+    "sound",
+    "layered Flora synth with analog, wavetable, FM, chord, modal and sample engines, plus 60 drum kits"
+   ],
+   [
+    "tracks",
+    "8 tracks, sequencer up to 256 steps with parameter locks and conditions, song mode and scenes"
+   ],
+   [
+    "play",
+    "9-genre beat machine with live mutes, fills, sound swaps and drops, generative suite, chord studio, glitch lab"
+   ],
+   [
+    "effects",
+    "master bus with 8 editable presets"
+   ],
+   [
+    "game",
+    "6-stage roguelike incremental RPG with boss fights"
+   ],
+   [
+    "connect",
+    "10-channel USB audio, Bluetooth and TRS MIDI"
+   ],
+   [
+    "base",
+    "LOOM-8 by Charles Vestal"
+   ]
+  ]
+ },
  "m-vave/fm-1/spampy": {
   "short": "Felucca and SLOOP based firmware with a synthwave-style interface, scenes, drum processing, effects and built-in games",
   "long": "SPAMPY is a custom FM-1 firmware based on Felucca and SLOOP, with a synthwave-inspired interface, sound tools, scenes, drum processing and effects. It also includes games such as Neon Pang and Neon Bubbles. A video guide accompanies the release.",
@@ -10404,6 +10686,41 @@
    [
     "note",
     "installing overwrites what other firmwares saved, so back up first"
+   ]
+  ]
+ },
+ "m-vave/fm-1/switch-blade": {
+  "short": "Four-part groovebox with eight synth machines, 16 scenes with live effects and one-button drums, a Felucca fork",
+  "long": "Switch Blade turns the FM-1 into a four-part groovebox with eight synth machines, any four at once, one per part. They are OB-Z, a brassy poly, WAVE, a wavetable synth, NANO, a 303 plus a polyphonic subtractive synth, JUNO with chorus, a JP-8000 style super saw, a Casio CZ phase distortion synth, a Prophet-5 and a Microwave-style wavetable. Each has 50 presets. A performance page holds 16 scenes with morphing and 16 live effects, and BEAT-Z adds eight drum voices in eight styles. It is a fork of Felucca by Leo Kuroshita of Hügelton Instruments, licensed GPL-3.0, and install is at your own risk.",
+  "lead": "A four-part synth groovebox for the FM-1 with eight machines, scenes, live effects and a drum machine on one button.",
+  "facts": [
+   [
+    "sound",
+    "8 synth machines, any 4 at once, 50 presets each, including a Prophet-5, Juno and CZ style voices"
+   ],
+   [
+    "tracks",
+    "4 parts, a sequencer and BEAT-Z with 8 drum voices in 8 styles"
+   ],
+   [
+    "play",
+    "16 scenes with morphing, 16 live effects, mutes and fills on the keys"
+   ],
+   [
+    "effects",
+    "16 live effects and a Juno-style chorus"
+   ],
+   [
+    "connect",
+    "scene control on MIDI channel 16"
+   ],
+   [
+    "base",
+    "Felucca by Leo Kuroshita, Hügelton Instruments"
+   ],
+   [
+    "note",
+    "independent project, install at your own risk"
    ]
   ]
  },
@@ -11320,6 +11637,41 @@
    ]
   ]
  },
+ "m-vave/pocket-amp/wobblelooperpocketamp": {
+  "short": "Wobble bass, a scratchable looper and 36 punch-in effects for the Pocket AMP, with USB audio and a MIDI controller bridge",
+  "long": "SKRATCH and WOB turns the M-VAVE Pocket AMP into a wobble bass and looper instrument. WOB writes dubstep riffs in time with the loop, with three voices and six LFO shapes. GRAB turns the last beats into the loop, which you can scratch with 18 techniques, freeze, brake or backspin. LOOP FX, a seven-second tape looper that wears and evolves, and 36 punch-in effects in three banks complete it, and USB audio carries 2 in and 2 out. A MIDI bridge lets a nanoKONTROL2 or other controller play it. It is a fork of Pendel by Leo Kuroshita of Hügelton Instruments, and you flash it at your own risk.",
+  "lead": "A wobble bass, a scratchable looper and punch-in effects for the Pocket AMP, played from a MIDI controller.",
+  "facts": [
+   [
+    "sound",
+    "WOB wobble bass with 3 voices and 6 LFO shapes that writes its own riffs"
+   ],
+   [
+    "tracks",
+    "loop you can scratch with 18 techniques, 7-second tape looper with wear and evolve"
+   ],
+   [
+    "play",
+    "GRAB takes the last beats into the loop, controlled from a nanoKONTROL2, any MIDI controller or the unit's buttons"
+   ],
+   [
+    "effects",
+    "36 punch-in effects in 3 banks, loop effects and Pendel's effect slots, amp models and tuner"
+   ],
+   [
+    "connect",
+    "USB audio, 2 in and 2 out, MIDI bridge"
+   ],
+   [
+    "base",
+    "Pendel by Leo Kuroshita, Hügelton Instruments"
+   ],
+   [
+    "note",
+    "flash at your own risk"
+   ]
+  ]
+ },
  "m-vave/smk-37/amb-1-for-the-smk-37": {
   "short": "Self-playing ambient music after Eno's Music for Airports, with the bells on the pads",
   "long": "This port brings AMB-1 to the SMK-37: a generative ambient machine inspired by Brian Eno's Music for Airports that plays as soon as it is switched on. Breathing pad voices, soft bells on tape loops of unequal length, a gliding bass and quiet Euclidean percussion run through a tape echo, a long tape loop and a plate reverb. You tend it rather than perform it: choose one of eight pieces and a scale, add or remove notes and move to the next chord, with the bells on the pads. Built on Felucca's platform by Leo Kuroshita (Hügelton Instruments). Until official SMK-37 packages exist, unofficial builds install from a separate web installer.",
@@ -11741,6 +12093,37 @@
    [
     "note",
     "beta"
+   ]
+  ]
+ },
+ "make-noise/various-make-noise-devices/morphagene-patcher": {
+  "short": "Browser patcher for the Morphagene: reel banks, wider Varispeed notches, independent Gene density and settings reload without stopping",
+  "long": "This patcher adds options to the Morphagene firmware. You drop your own official mg204 WAV into a browser editor, which works locally and gives back a patched WAV for audio installation or a file for an existing SD updater. Reel banks give you the card root plus up to seven folders with 32 reel slots each, a picker can audition reels and splices, and splices can play through in order. Further options cover unity notches for Varispeed, independent Gene density, wet-only recording and S.O.S. curves, and settings that reload without stopping playback. It is an unofficial extension by vwal, built on Briskcat's Morphagene mods.",
+  "lead": "An unofficial extension for the Morphagene that adds reel banks, finer Varispeed and Gene control and live settings reload.",
+  "facts": [
+   [
+    "features",
+    "reel banks with up to 8 folders of 32 reels, audition picker, splice play-through, wet-only recording and S.O.S. curves"
+   ],
+   [
+    "play",
+    "wider Varispeed unity notches, independent Gene density, Morph loop, optional return to forward +1x"
+   ],
+   [
+    "screen",
+    "browser patcher and options editor, also as an offline HTML file"
+   ],
+   [
+    "runs",
+    "Morphagene, patched from your own official mg204 WAV, processed locally"
+   ],
+   [
+    "base",
+    "Briskcat's Morphagene mods, extended by vwal"
+   ],
+   [
+    "note",
+    "unofficial, no firmware is shipped"
    ]
   ]
  },
@@ -12858,6 +13241,33 @@
    ]
   ]
  },
+ "roland/tr-8/tr8-samples": {
+  "short": "Adds your own WAV files as extra or replacement tones on every TR-8 instrument, built from Roland's official update",
+  "long": "tr8-samples lets the TR-8 play your own WAV files. A file named with a tone number in an instrument's folder adds a new tone for that voice, or replaces a stock tone if the number is within the stock range. All ten instrument groups work this way, the stock tones stay untouched, and kits can use the new tones like any other. A tool reads Roland's official update file and writes a modified copy that the TR-8's own updater accepts. The repository holds no Roland code. Back up your kits and patterns first, and flash at your own risk.",
+  "lead": "Plays your own WAV files as extra or replacement tones on the TR-8 drum voices.",
+  "facts": [
+   [
+    "sound",
+    "your own WAV files as new or replacement tones for every instrument, from 8 to 32-bit, mono or stereo"
+   ],
+   [
+    "features",
+    "stock tones stay untouched, kits can use the new tones"
+   ],
+   [
+    "runs",
+    "TR-8, built from Roland's official system program 1.61 with a Python tool, flashed with the normal updater"
+   ],
+   [
+    "base",
+    "Roland's own update file, no Roland code in the repository"
+   ],
+   [
+    "note",
+    "back up kits and patterns first, flash at your own risk"
+   ]
+  ]
+ },
  "roland/various-roland-devices/openmk": {
   "short": "Browser emulation of the Roland MKS-20 and Rhodes MK-80 pianos from their own chips, using your own ROM files",
   "long": "OpenMK is an SA-synthesis electric piano that plays in the browser with nothing to install, once you supply ROM images from an instrument you own. It runs the rdpiano emulator by Giulio Zausa, a chip-level emulation of the sound board in the Roland RD-1000, MKS-20 and Rhodes MK-80, rebuilt from decapped chips. All 16 patches of the MK-80 and MKS-20 are there, from Rhodes and pianos to clavi, vibraphone and harpsichord, with a stereo chorus and a tape echo with wear. You play it from a MIDI keyboard, the computer keys or the screen, with a damper pedal and a chord helper that names what you play. A companion project to OpenDX7.",
@@ -12893,6 +13303,41 @@
    [
     "runs",
     "built from your own copy of the 1.04 firmware, runs from memory"
+   ]
+  ]
+ },
+ "sonicware/various-sonicware-devices/strata": {
+  "short": "8-track techno performance groovebox: synthesized drums, basses and chords next to samples, parameter locks, trig conditions and a looper",
+  "long": "STRATA is a techno groovebox for the Sonicware SmplTrek that adds synthesized drums, basses and chords next to samples. It has eight tracks and a step sequencer with parameter locks and trig conditions, so every step can change the sound. Mutes, scenes, macros, a performance mixer and a looper keep a live set evolving without stopping. It is an app for Enaga, a replacement firmware that turns the SmplTrek into a platform for apps. Ten starter projects and a sample pack can be added. It is a beta, and an official SmplTrek update restores the unit fully.",
+  "lead": "A groovebox app for the Sonicware SmplTrek built for long live techno sets.",
+  "facts": [
+   [
+    "sound",
+    "synthesized drums, basses and chords next to samples"
+   ],
+   [
+    "tracks",
+    "8 tracks with a step sequencer, parameter locks and trig conditions"
+   ],
+   [
+    "play",
+    "mutes, scenes, macros, performance mixer and looper"
+   ],
+   [
+    "screen",
+    "grid, generate, perform, mixer, edit and arp views, plus a browser emulator"
+   ],
+   [
+    "runs",
+    "SmplTrek, as an app on Enaga firmware, installed with a browser tool or by SD card"
+   ],
+   [
+    "base",
+    "an app for Enaga"
+   ],
+   [
+    "note",
+    "beta, install at your own risk"
    ]
   ]
  },
@@ -13091,6 +13536,33 @@
    ]
   ]
  },
+ "teenage-engineering/op-xy/opxy-fx3": {
+  "short": "A third send effect for the OP-XY on Aux 5, the audio input track, working like FX I and II",
+  "long": "FX III adds a third send effect to the OP-XY on Aux 5, the audio input track, which then works as FX I and II do. Turning the Input encoder past main out to send makes Aux 5 take every track's aux send and return it through an effect. Shift and Aux 5 open the effect list, and the effect's own page shows on M1. In the mixer, Shift and encoder 1 set a track's send to FX III. The choice, its controls and the bypass are saved with the project. It is an Open-XY extension that needs an SDK with the third send, and runs on OS 1.2.1 only.",
+  "lead": "Adds a third send effect to the OP-XY on the Aux 5 audio input track.",
+  "facts": [
+   [
+    "effects",
+    "a third send effect on Aux 5, with the effect list and its own page"
+   ],
+   [
+    "play",
+    "send levels set per track in the mixer, saved with the project"
+   ],
+   [
+    "runs",
+    "OP-XY on OS 1.2.1 only, built into your own firmware with an Open-XY SDK that has the third send"
+   ],
+   [
+    "base",
+    "an Open-XY extension, MIT licensed"
+   ],
+   [
+    "note",
+    "effect stops after about six seconds of silence until sound returns"
+   ]
+  ]
+ },
  "teenage-engineering/op-xy/opxy-performance-recorder": {
   "short": "Records scene switches, mutes and punch-ins on the OP-XY as a new song, with overdub and undo",
   "long": "Performance recorder is an Open-XY firmware extension for the OP-XY. Hold Record, press Arrange and then Play, and it records your scene switches, mutes and punch-ins as a new song; pressing Arrange again overdubs, and Shift with Stop undoes the last take. It is still in development and needs extension events from a fork of Open-XY that are not in Open-XY itself yet.",
@@ -13103,6 +13575,37 @@
    [
     "note",
     "in development; needs extension events from an Open-XY fork that are not in Open-XY yet"
+   ]
+  ]
+ },
+ "teenage-engineering/op-xy/xyphemera": {
+  "short": "Two Open-XY effects for the OP-XY: Earthshine, a bipolar shimmer reverb, and Earthgrain, a granular drone looper",
+  "long": "Xyphemera is a set of effect machines for the OP-XY built with the Open-XY SDK. Earthshine is a send effect that takes on a bipolar shimmer reverb, with a screen about light touching the earth. Earthgrain is a granular looper that holds your last phrase as a drone, in four modes called Weather, Satellite, Orbit and Plates. You build them into your own firmware from the OS on your own device, as no firmware is shared. This writes a modified OS to the OP-XY, and the SDK's authors warn a faulty image may not be recoverable, though the stock OS update restores the original.",
+  "lead": "Two effect machines for the OP-XY, a shimmer reverb and a granular drone looper, that you build into your own firmware.",
+  "facts": [
+   [
+    "effects",
+    "Earthshine, a bipolar shimmer reverb, and Earthgrain, a granular looper with 4 modes"
+   ],
+   [
+    "screen",
+    "each machine has its own screen about light, time and memory"
+   ],
+   [
+    "play",
+    "send effects chosen with Shift and M1 on an FX send track"
+   ],
+   [
+    "runs",
+    "OP-XY on OS 1.2.1, built with the Open-XY SDK from your own OS file"
+   ],
+   [
+    "base",
+    "Open-XY"
+   ],
+   [
+    "note",
+    "build it yourself, a faulty image may not be recoverable"
    ]
   ]
  },
