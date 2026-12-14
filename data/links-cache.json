@@ -4253,105 +4253,105 @@
   "links": {}
  },
  "irpina/digiswarm/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.046Z",
+  "fetchedAt": "2026-12-14T21:08:28.838Z",
   "links": {}
  },
  "irpina/digiprism/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.048Z",
+  "fetchedAt": "2026-12-14T21:08:28.763Z",
   "links": {}
  },
  "iced-cream/rytm-mods-src/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.053Z",
+  "fetchedAt": "2026-12-14T21:08:28.746Z",
   "links": {}
  },
  "open-mpc/mpc-vst-plugins/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.054Z",
+  "fetchedAt": "2026-12-14T21:08:28.749Z",
   "links": {
    "manual": "https://github.com/open-mpc/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
   }
  },
  "w0ts/multitone/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.055Z",
+  "fetchedAt": "2026-12-14T21:08:28.756Z",
   "links": {}
  },
  "aveycole/supermodel/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.057Z",
+  "fetchedAt": "2026-12-14T21:08:28.781Z",
   "links": {
    "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
   }
  },
  "inmusic-software/az0x-open-source/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.058Z",
+  "fetchedAt": "2026-12-14T21:08:28.745Z",
   "links": {}
  },
  "elekloader/digihealth/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.064Z",
+  "fetchedAt": "2026-12-14T21:08:28.820Z",
   "links": {}
  },
  "andrdobr666/tr8-samples/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.152Z",
+  "fetchedAt": "2026-12-14T21:08:28.873Z",
   "links": {}
  },
  "devko/strata/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.157Z",
+  "fetchedAt": "2026-12-14T21:08:28.947Z",
   "links": {
    "manual": "https://github.com/Devko/STRATA/blob/HEAD/docs/MANUAL.md",
    "cheatsheet": "https://github.com/Devko/STRATA/blob/HEAD/docs/CHEATSHEET.md"
   }
  },
  "aleph-void/av-emu-korg-sq-64/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.160Z",
+  "fetchedAt": "2026-12-14T21:08:28.848Z",
   "links": {}
  },
  "seawaffle/enaga/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.161Z",
+  "fetchedAt": "2026-12-14T21:08:28.916Z",
   "links": {}
  },
  "vwal/morphagene-patcher/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.162Z",
+  "fetchedAt": "2026-12-14T21:08:28.839Z",
   "links": {
    "manual": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-manual-letter.pdf#page=14",
    "editor": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-options-editor.html"
   }
  },
  "briskcat/morphagene-mods/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.165Z",
+  "fetchedAt": "2026-12-14T21:08:28.849Z",
   "links": {}
  },
  "yo1frenchtoast/tr8-re/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.177Z",
+  "fetchedAt": "2026-12-14T21:08:28.855Z",
   "links": {}
  },
  "tracelistener/sp-etc/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.232Z",
+  "fetchedAt": "2026-12-14T21:08:28.857Z",
   "links": {
    "manual": "https://tracelistener.github.io/SP-ETC/manual/"
   }
  },
  "victorvillena/cydrums-multitrack/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.252Z",
+  "fetchedAt": "2026-12-14T21:08:28.946Z",
   "links": {}
  },
  "seawaffle/smpltrek-re/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.264Z",
+  "fetchedAt": "2026-12-14T21:08:28.948Z",
   "links": {
    "manual": "https://www.ti.com/lit/pdf/spruh79"
   }
  },
  "ericlewis/libpo/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.270Z",
+  "fetchedAt": "2026-12-14T21:08:28.920Z",
   "links": {}
  },
  "dimmkirr/modd/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.771Z",
+  "fetchedAt": "2026-12-14T21:08:29.369Z",
   "links": {}
  },
  "rgrvmusic/fluyt/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.826Z",
+  "fetchedAt": "2026-12-14T21:08:29.393Z",
   "links": {}
  },
  "echoe/argo_fm1/head/": {
-  "fetchedAt": "2026-12-07T15:35:40.914Z",
+  "fetchedAt": "2026-12-14T21:08:29.402Z",
   "links": {
    "editor": "https://echoe.github.io/argo_fm1/webapp/editor/"
   }
@@ -4432,5 +4432,9 @@
    "manual": "https://github.com/daemon-summoner/fm1-soundplant/blob/HEAD/docs/MANUAL.md",
    "play": "https://daemon-summoner.github.io/fm1-soundplant/emu/"
   }
+ },
+ "du-song/fm1-sizhu/head/": {
+  "fetchedAt": "2026-12-14T21:08:29.477Z",
+  "links": {}
  }
 }

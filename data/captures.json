@@ -114,10 +114,10 @@
   "capturedAt": "2026-12-07T13:08:00.170Z"
  },
  "m-vave/fm-1/araminta": {
-  "sha256": "0d9e3888a848bd20f8c870a81276a533e24d93b3b1b0c7918ec48b5639633632",
-  "version": "v5.0",
+  "sha256": "300219a8cad3f84c376269346cba37f3d849853d6660410109eda71dc6db4c97",
+  "version": "v6.0",
   "file": "screens/m-vave/fm-1/araminta.png",
-  "capturedAt": "2026-12-07T15:39:27.285Z"
+  "capturedAt": "2026-12-14T21:11:52.389Z"
  },
  "m-vave/fm-1/therefmb1rth": {
   "sha256": "5f9182ee31762088ab01dc6bc00913e6705b896c97182c09221cd3bd29fcb031",
@@ -414,10 +414,10 @@
   "capturedAt": "2026-12-07T13:24:08.032Z"
  },
  "m-vave/fm-1/spampy": {
-  "sha256": "4cf2b8863584073d236ffd93d469cf1af700b4adc19e1bcd256959aa1d1d3d34",
-  "version": "v1.8",
+  "sha256": "8a3ffcd65934e89c0c29d32f3a39a1b4f5c6336c93ac1140234a498e81a36dac",
+  "version": "v2.0",
   "file": "screens/m-vave/fm-1/spampy.png",
-  "capturedAt": "2026-12-13T19:20:31.601Z"
+  "capturedAt": "2026-12-14T21:12:50.356Z"
  },
  "m-vave/fm-1/fm80s": {
   "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
