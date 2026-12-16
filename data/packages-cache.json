@@ -1,6 +1,6 @@
 {
  "fm-1:hugelton/felucca/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.210Z",
+  "fetchedAt": "2026-12-16T00:32:28.557Z",
   "pkg": {
    "url": "https://github.com/hugelton/Felucca/releases/download/v1.8.5/felucca-1.8.5.fwsc",
    "file": "felucca-1.8.5.fwsc",
@@ -12,7 +12,7 @@
   }
  },
  "fm-1:isod89/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.210Z",
+  "fetchedAt": "2026-12-16T00:32:28.558Z",
   "pkg": {
    "url": "https://github.com/isod89/sloop-fm1/releases/download/v2.8.5/sloop-2.8.5.fwsc",
    "file": "sloop-2.8.5.fwsc",
@@ -24,19 +24,19 @@
   }
  },
  "fm-1:texasradio/bb1-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.668Z",
+  "fetchedAt": "2026-12-16T00:32:29.248Z",
   "pkg": {
-   "url": "https://github.com/TexasRADIO/bb1-firmware/releases/download/v2.4/bb1-2.4.fwsc",
-   "file": "bb1-2.4.fwsc",
+   "url": "https://github.com/TexasRADIO/bb1-firmware/releases/download/v2.4/bb1-2.4-hub.fwsc",
+   "file": "bb1-2.4-hub.fwsc",
    "version": "v2.4",
    "source": "release",
-   "size": 610157,
-   "sha256": "98f32ea9ab7cb19f5f241dd97cf61660637d2163abf3050d9b91671270948c9a",
+   "size": 1056701,
+   "sha256": "411d9d8398653ee0ff3c46fdf2829fb85d31517ae02495b2b407d64f04cbd006",
    "product": "FM-1_922002400"
   }
  },
  "fm-1:charlesvestal/fm1-x0x/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.708Z",
+  "fetchedAt": "2026-12-16T00:32:29.422Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-x0x/releases/download/v1.3.1/x0x-1.3.1.fwsc",
    "file": "x0x-1.3.1.fwsc",
@@ -48,7 +48,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-amb/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.151Z",
+  "fetchedAt": "2026-12-16T00:32:29.632Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-amb/releases/download/v1.3.3/amb-1.3.3.fwsc",
    "file": "amb-1.3.3.fwsc",
@@ -60,7 +60,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-fomni/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.146Z",
+  "fetchedAt": "2026-12-16T00:32:29.547Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-fomni/releases/download/v0.5.1/omni-0.5.1.fwsc",
    "file": "omni-0.5.1.fwsc",
@@ -72,7 +72,7 @@
   }
  },
  "fm-1:dspaudio/orbit/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.621Z",
+  "fetchedAt": "2026-12-16T00:32:29.895Z",
   "pkg": {
    "url": "https://github.com/dspaudio/orbit/releases/download/v1.0.0/orbit.fwsc",
    "file": "orbit.fwsc",
@@ -84,7 +84,7 @@
   }
  },
  "fm-1:zednaked/jangada/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.624Z",
+  "fetchedAt": "2026-12-16T00:32:29.997Z",
   "pkg": {
    "url": "https://github.com/zednaked/jangada/releases/download/v1.0.1/jangada-1.0.1.fwsc",
    "file": "jangada-1.0.1.fwsc",
@@ -96,7 +96,7 @@
   }
  },
  "fm-1:adamcharleswilsonmusic-code/fart-machine-one/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.646Z",
+  "fetchedAt": "2026-12-16T00:32:30.084Z",
   "pkg": {
    "url": "https://github.com/adamcharleswilsonmusic-code/Fart-Machine-One/releases/download/V1.1.0/fart-machine-one.fwsc",
    "file": "fart-machine-one.fwsc",
@@ -108,7 +108,7 @@
   }
  },
  "fm-1:joshbartlettband-web/felucca-rainbow/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.069Z",
+  "fetchedAt": "2026-12-16T00:32:30.318Z",
   "pkg": {
    "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/download/rainbow-9/rainbow-mode-9-da.fwsc",
    "file": "rainbow-mode-9-da.fwsc",
@@ -120,7 +120,7 @@
   }
  },
  "fm-1:okumurari2/maku/head/": {
-  "fetchedAt": "2026-12-14T21:08:41.774Z",
+  "fetchedAt": "2026-12-16T00:32:30.168Z",
   "pkg": {
    "url": "https://github.com/okumurari2/maku/releases/download/maku-v1.0/maku-1.0.fwsc",
    "file": "maku-1.0.fwsc",
@@ -132,7 +132,7 @@
   }
  },
  "fm-1:jasonpersinger/ghoulbox-fm1-dungeon-synth/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.110Z",
+  "fetchedAt": "2026-12-16T00:32:30.569Z",
   "pkg": {
    "url": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/releases/download/ghoulbox-v2.4.1/ghoulbox-2.4.1.fwsc",
    "file": "ghoulbox-2.4.1.fwsc",
@@ -144,19 +144,19 @@
   }
  },
  "fm-1:quixotic7/choralrootfm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.195Z",
+  "fetchedAt": "2026-12-16T00:32:30.640Z",
   "pkg": {
-   "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.46/choralroot-0.46-1core.fwsc",
-   "file": "choralroot-0.46-1core.fwsc",
-   "version": "v0.46",
+   "url": "https://github.com/Quixotic7/ChoralRootFM1/releases/download/v0.47/choralroot-0.47-1core.fwsc",
+   "file": "choralroot-0.47-1core.fwsc",
+   "version": "v0.47",
    "source": "release",
    "size": 676628,
-   "sha256": "7404e0fcfb0b4f278ec1c7a7b73213ca66f0491b1fd7303a30eb717237aaee61",
+   "sha256": "1f3e003c5e7a28a957961a14c16b05b611954041aa031169071e51fdb9da71ad",
    "product": "FM-1_920"
   }
  },
  "fm-1:profikid/fm1-break-choppah/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.208Z",
+  "fetchedAt": "2026-12-16T00:32:30.713Z",
   "pkg": {
    "url": "https://github.com/profikid/fm1-break-choppah/releases/download/v1.6/choppah-1.6.fwsc",
    "file": "choppah-1.6.fwsc",
@@ -168,7 +168,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-polly/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.594Z",
+  "fetchedAt": "2026-12-16T00:32:30.913Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-polly/releases/download/v0.6.5/polly-0.6.5.fwsc",
    "file": "polly-0.6.5.fwsc",
@@ -180,7 +180,7 @@
   }
  },
  "fm-1:kidbee85-beep/mutable-dreams/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.670Z",
+  "fetchedAt": "2026-12-16T00:32:31.362Z",
   "pkg": {
    "url": "https://github.com/kidbee85-beep/mutable-dreams/releases/download/v2.5/Mutable-Dreams-2.5.fwsc",
    "file": "Mutable-Dreams-2.5.fwsc",
@@ -192,7 +192,7 @@
   }
  },
  "fm-1:dmajka/elixir/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.695Z",
+  "fetchedAt": "2026-12-16T00:32:31.441Z",
   "pkg": {
    "url": "https://github.com/dmajka/elixir/releases/download/v1.7.1/elixir-1.7.1.fwsc",
    "file": "elixir-1.7.1.fwsc",
@@ -204,7 +204,7 @@
   }
  },
  "fm-1:keremimo/melodee/head/": {
-  "fetchedAt": "2026-12-14T21:08:43.048Z",
+  "fetchedAt": "2026-12-16T00:32:31.505Z",
   "pkg": {
    "url": "https://github.com/keremimo/melodee/releases/download/v1.6.1/melodee-1.6.1.fwsc",
    "file": "melodee-1.6.1.fwsc",
@@ -216,7 +216,7 @@
   }
  },
  "fm-1:keremimo/saadet/head/": {
-  "fetchedAt": "2026-12-14T21:08:43.135Z",
+  "fetchedAt": "2026-12-16T00:32:31.921Z",
   "pkg": {
    "url": "https://github.com/keremimo/saadet/releases/download/v1.1.0/saadet-1.1.0.fwsc",
    "file": "saadet-1.1.0.fwsc",
@@ -228,7 +228,7 @@
   }
  },
  "fm-1:jakehandy/h1/head/": {
-  "fetchedAt": "2026-12-14T21:08:43.137Z",
+  "fetchedAt": "2026-12-16T00:32:31.996Z",
   "pkg": {
    "url": "https://github.com/jakehandy/h1/releases/download/v0.4.0/h1-0.4.0.fwsc",
    "file": "h1-0.4.0.fwsc",
@@ -240,7 +240,7 @@
   }
  },
  "fm-1:texasradio/telegram-101-fm1-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:08:43.546Z",
+  "fetchedAt": "2026-12-16T00:32:32.008Z",
   "pkg": {
    "url": "https://github.com/TexasRADIO/telegram-101-fm1-firmware/releases/download/build-857/Telegram-101-FM1-857.fwsc",
    "file": "Telegram-101-FM1-857.fwsc",
@@ -252,7 +252,7 @@
   }
  },
  "smk-37:genkigenki/sloop-fm1/snoop37/": {
-  "fetchedAt": "2026-12-14T21:08:43.572Z",
+  "fetchedAt": "2026-12-16T00:32:32.375Z",
   "pkg": {
    "url": "https://github.com/genkigenki/sloop-fm1/releases/download/v2.8.5/snoop37-mke.fwsc",
    "file": "snoop37-mke.fwsc",
@@ -264,7 +264,7 @@
   }
  },
  "smk-37:genkigenki/fm1-x0x/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:44.017Z",
+  "fetchedAt": "2026-12-16T00:32:32.458Z",
   "pkg": {
    "url": "https://github.com/genkigenki/fm1-x0x/releases/download/smk37-v0.2/x0x-smk37-0.2-mke.fwsc",
    "file": "x0x-smk37-0.2-mke.fwsc",
@@ -276,7 +276,7 @@
   }
  },
  "smk-37:genkigenki/makkuro37/head/": {
-  "fetchedAt": "2026-12-14T21:08:43.554Z",
+  "fetchedAt": "2026-12-16T00:32:32.071Z",
   "pkg": {
    "url": "https://github.com/genkigenki/Makkuro37/releases/download/v0.3/makkuro37-mke-0.3.fwsc",
    "file": "makkuro37-mke-0.3.fwsc",
@@ -288,7 +288,7 @@
   }
  },
  "smk-37:genkigenki/fm1-fomni/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:44.328Z",
+  "fetchedAt": "2026-12-16T00:32:32.512Z",
   "pkg": {
    "url": "https://github.com/genkigenki/fm1-fomni/releases/download/smk37-v0.2/fomni-smk37-0.2-mke.fwsc",
    "file": "fomni-smk37-0.2-mke.fwsc",
@@ -300,7 +300,7 @@
   }
  },
  "smk-37:genkigenki/maku37/head/": {
-  "fetchedAt": "2026-12-14T21:08:44.470Z",
+  "fetchedAt": "2026-12-16T00:32:32.882Z",
   "pkg": {
    "url": "https://github.com/genkigenki/MAKU37/releases/download/v0.1/maku37-0.1-mke.fwsc",
    "file": "maku37-0.1-mke.fwsc",
@@ -312,7 +312,7 @@
   }
  },
  "smk-37:genkigenki/rainbow37/head/": {
-  "fetchedAt": "2026-12-14T21:08:44.479Z",
+  "fetchedAt": "2026-12-16T00:32:33.190Z",
   "pkg": {
    "url": "https://github.com/genkigenki/RAINBOW37/releases/download/v0.2/rainbow37-0.2-mke.fwsc",
    "file": "rainbow37-0.2-mke.fwsc",
@@ -324,7 +324,7 @@
   }
  },
  "smk-37:genkigenki/felucca/ghoulbox-smk37/": {
-  "fetchedAt": "2026-12-14T21:08:44.707Z",
+  "fetchedAt": "2026-12-16T00:32:33.209Z",
   "pkg": {
    "url": "https://github.com/genkigenki/Felucca/releases/download/ghoulbox-smk37-v2.1/ghoulbox-smk37-2.1-mke.fwsc",
    "file": "ghoulbox-smk37-2.1-mke.fwsc",
@@ -336,7 +336,7 @@
   }
  },
  "smk-37:genkigenki/orbit/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:45.135Z",
+  "fetchedAt": "2026-12-16T00:32:33.827Z",
   "pkg": {
    "url": "https://github.com/genkigenki/orbit/releases/download/smk37-v0.7.0/orbit-smk37-mke.fwsc",
    "file": "orbit-smk37-mke.fwsc",
@@ -348,7 +348,7 @@
   }
  },
  "smk-37:genkigenki/choralrootfm1/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:45.066Z",
+  "fetchedAt": "2026-12-16T00:32:33.250Z",
   "pkg": {
    "url": "https://github.com/genkigenki/ChoralRootFM1/releases/download/smk37-v0.21/choralroot-smk37-mke.fwsc",
    "file": "choralroot-smk37-mke.fwsc",
@@ -360,7 +360,7 @@
   }
  },
  "smk-37:genkigenki/fm1-amb/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:45.192Z",
+  "fetchedAt": "2026-12-16T00:32:33.934Z",
   "pkg": {
    "url": "https://github.com/genkigenki/fm1-amb/releases/download/smk37-v1.1/amb-smk37-mke.fwsc",
    "file": "amb-smk37-mke.fwsc",
@@ -372,7 +372,7 @@
   }
  },
  "smk-37:genkigenki/fm1-polly/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:45.410Z",
+  "fetchedAt": "2026-12-16T00:32:33.969Z",
   "pkg": {
    "url": "https://github.com/genkigenki/fm1-polly/releases/download/smk37-v0.4.1/polly-smk37-mke.fwsc",
    "file": "polly-smk37-mke.fwsc",
@@ -384,7 +384,7 @@
   }
  },
  "smk-37:genkigenki/winampfm/smk37/": {
-  "fetchedAt": "2026-12-14T21:08:45.808Z",
+  "fetchedAt": "2026-12-16T00:32:34.006Z",
   "pkg": {
    "url": "https://github.com/genkigenki/winampFM/releases/download/smk37-v0.1/winamp-smk37-mke.fwsc",
    "file": "winamp-smk37-mke.fwsc",
@@ -396,7 +396,7 @@
   }
  },
  "smk-37:texasradio/smk37-elite-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:08:46.546Z",
+  "fetchedAt": "2026-12-16T00:32:34.738Z",
   "pkg": {
    "url": "https://github.com/TexasRADIO/smk37-elite-firmware/releases/download/build-860/BB-37-MKE-P37-860.fwsc",
    "file": "BB-37-MKE-P37-860.fwsc",
@@ -408,7 +408,7 @@
   }
  },
  "fm-1:zvenson/zp12/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.379Z",
+  "fetchedAt": "2026-12-16T00:32:35.614Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/zvenson/zp12/main/docs/install/firmware/zp12-3.0.fwsc",
    "file": "zp12-3.0.fwsc",
@@ -420,7 +420,7 @@
   }
  },
  "fm-1:zvenson/dxsloop/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.262Z",
+  "fetchedAt": "2026-12-16T00:32:35.438Z",
   "pkg": {
    "url": "https://github.com/zvenson/dxsloop/releases/download/v4.0.2/felucca-4.0.2.fwsc",
    "file": "felucca-4.0.2.fwsc",
@@ -432,7 +432,7 @@
   }
  },
  "fm-1:deadactive/hortator/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.351Z",
+  "fetchedAt": "2026-12-16T00:32:35.472Z",
   "pkg": {
    "url": "https://github.com/DeadActive/hortator/releases/download/drum-v1.0.1/hortator-1.0.1-bluetooth.fwsc",
    "file": "hortator-1.0.1-bluetooth.fwsc",
@@ -444,7 +444,7 @@
   }
  },
  "fm-1:eli7vh/felucca/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.844Z",
+  "fetchedAt": "2026-12-16T00:32:35.967Z",
   "pkg": {
    "url": "https://github.com/ELI7VH/Felucca/releases/download/1.0.5.2-midi23/felucca-1.0.5.2-midi23.fwsc",
    "file": "felucca-1.0.5.2-midi23.fwsc",
@@ -456,7 +456,7 @@
   }
  },
  "fm-1:shaw-core/sloop_alg02/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.217Z",
+  "fetchedAt": "2026-12-16T00:32:36.253Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/shaw-core/Sloop_ALG02/main/firmware/sloop-ALG05-TEST.fwsc",
    "file": "sloop-ALG05-TEST.fwsc",
@@ -468,7 +468,7 @@
   }
  },
  "fm-1:hericdk/fm1-quest/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.165Z",
+  "fetchedAt": "2026-12-16T00:32:36.190Z",
   "pkg": {
    "url": "https://github.com/hericdk/fm1-quest/releases/download/quest-43/fm1-quest-43.fwsc",
    "file": "fm1-quest-43.fwsc",
@@ -480,7 +480,7 @@
   }
  },
  "fm-1:w0ts/optimist/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.415Z",
+  "fetchedAt": "2026-12-16T00:32:36.543Z",
   "pkg": {
    "url": "https://github.com/w0ts/optimist/releases/download/v0.6/optimist-0.6-drum-machines.fwsc",
    "file": "optimist-0.6-drum-machines.fwsc",
@@ -492,7 +492,7 @@
   }
  },
  "fm-1:catacombius/notesorcery/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.633Z",
+  "fetchedAt": "2026-12-16T00:32:36.652Z",
   "pkg": {
    "url": "https://github.com/catacombius/NoteSorcery/releases/download/botanica-v0.3/botanica-0.3.fwsc",
    "file": "botanica-0.3.fwsc",
@@ -504,7 +504,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-monk/head/": {
-  "fetchedAt": "2026-12-14T21:08:49.566Z",
+  "fetchedAt": "2026-12-16T00:32:37.315Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-monk/releases/download/v0.10.1/monk-0.10.1.fwsc",
    "file": "monk-0.10.1.fwsc",
@@ -516,7 +516,7 @@
   }
  },
  "fm-1:dspaudio/mc-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:50.281Z",
+  "fetchedAt": "2026-12-16T00:32:37.766Z",
   "pkg": {
    "url": "https://github.com/dspaudio/mc-1/releases/download/v1.2.0/mc-1-1.2.0.fwsc",
    "file": "mc-1-1.2.0.fwsc",
@@ -528,7 +528,7 @@
   }
  },
  "fm-1:erbubar23/bubba-machine/head/": {
-  "fetchedAt": "2026-12-14T21:08:50.749Z",
+  "fetchedAt": "2026-12-16T00:32:38.022Z",
   "pkg": {
    "url": "https://github.com/Erbubar23/bubba-machine/releases/download/v0.10.0-beta/bubba-diag-0.10.0-beta.fwsc",
    "file": "bubba-diag-0.10.0-beta.fwsc",
@@ -540,7 +540,7 @@
   }
  },
  "fm-1:illuminus5/skiff/head/": {
-  "fetchedAt": "2026-12-14T21:08:50.776Z",
+  "fetchedAt": "2026-12-16T00:32:38.031Z",
   "pkg": {
    "url": "https://github.com/illuminus5/skiff/releases/download/v2.8/skiff-2.8.fwsc",
    "file": "skiff-2.8.fwsc",
@@ -552,7 +552,7 @@
   }
  },
  "fm-1:nzimas/tonitor/head/": {
-  "fetchedAt": "2026-12-14T21:08:51.167Z",
+  "fetchedAt": "2026-12-16T00:32:38.236Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/nzimas/tonitor/main/docs/firmware/tonitor.fwsc",
    "file": "tonitor.fwsc",
@@ -564,7 +564,7 @@
   }
  },
  "fm-1:oscillr/duell/head/": {
-  "fetchedAt": "2026-12-14T21:08:51.234Z",
+  "fetchedAt": "2026-12-16T00:32:38.451Z",
   "pkg": {
    "url": "https://github.com/oscillr/DUELL/releases/download/v1.5.6/duell-1.5.6.fwsc",
    "file": "duell-1.5.6.fwsc",
@@ -576,7 +576,7 @@
   }
  },
  "fm-1:patttf/fm-106/head/": {
-  "fetchedAt": "2026-12-14T21:08:51.275Z",
+  "fetchedAt": "2026-12-16T00:32:38.472Z",
   "pkg": {
    "url": "https://github.com/PatttF/fm-106/releases/download/1.02/fm106.fwsc",
    "file": "fm106.fwsc",
@@ -588,7 +588,7 @@
   }
  },
  "fm-1:sikkenworks/beetle/head/": {
-  "fetchedAt": "2026-12-14T21:08:52.654Z",
+  "fetchedAt": "2026-12-16T00:32:39.308Z",
   "pkg": {
    "url": "https://github.com/SikkenWorks/BEETLE/releases/download/V1.90.0/BEETLE-V1.9.fwsc",
    "file": "BEETLE-V1.9.fwsc",
@@ -600,7 +600,7 @@
   }
  },
  "fm-1:sikkenworks/etch/head/": {
-  "fetchedAt": "2026-12-14T21:08:52.666Z",
+  "fetchedAt": "2026-12-16T00:32:39.413Z",
   "pkg": {
    "url": "https://github.com/SikkenWorks/ETCH/releases/download/V1.88/ETCH-V1.88.fwsc",
    "file": "ETCH-V1.88.fwsc",
@@ -612,7 +612,7 @@
   }
  },
  "fm-1:twochannels/cs-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:52.700Z",
+  "fetchedAt": "2026-12-16T00:32:39.491Z",
   "pkg": {
    "url": "https://github.com/twochannels/CS-1/releases/download/v0.3.2/cs1-0.3.2.fwsc",
    "file": "cs1-0.3.2.fwsc",
@@ -624,7 +624,7 @@
   }
  },
  "fm-1:wulgaren/araminta/head/": {
-  "fetchedAt": "2026-12-14T21:08:52.937Z",
+  "fetchedAt": "2026-12-16T00:32:39.570Z",
   "pkg": {
    "url": "https://github.com/Wulgaren/Araminta/releases/download/v6.0/felucca-6.0.fwsc",
    "file": "felucca-6.0.fwsc",
@@ -636,7 +636,7 @@
   }
  },
  "fm-1:devrvega/lcd-4/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.656Z",
+  "fetchedAt": "2026-12-16T00:32:40.277Z",
   "pkg": {
    "url": "https://github.com/devrvega/LCD-4/releases/download/v1.0.0/lcd4-1.0.0.fwsc",
    "file": "lcd4-1.0.0.fwsc",
@@ -648,7 +648,7 @@
   }
  },
  "fm-1:dsablic/sidou/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.853Z",
+  "fetchedAt": "2026-12-16T00:32:40.390Z",
   "pkg": {
    "url": "https://github.com/dsablic/sidou/releases/download/v2.1.1/sidou-2.1.1.fwsc",
    "file": "sidou-2.1.1.fwsc",
@@ -660,7 +660,7 @@
   }
  },
  "fm-1:pjac1810/duodrone/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.264Z",
+  "fetchedAt": "2026-12-16T00:32:40.830Z",
   "pkg": {
    "url": "https://github.com/pjac1810/duodrone/releases/download/v0.1/duodrone-0.1.fwsc",
    "file": "duodrone-0.1.fwsc",
@@ -672,7 +672,7 @@
   }
  },
  "fm-1:evanyerburgh/niagara-drift/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.036Z",
+  "fetchedAt": "2026-12-16T00:32:40.698Z",
   "pkg": {
    "url": "https://github.com/evanyerburgh/niagara-drift/releases/download/v0.5/niagara-drift-0.5.fwsc",
    "file": "niagara-drift-0.5.fwsc",
@@ -684,7 +684,7 @@
   }
  },
  "fm-1:ficusficusov/coralflower/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.362Z",
+  "fetchedAt": "2026-12-16T00:32:40.914Z",
   "pkg": {
    "url": "https://github.com/FicusFicusov/CoralFlower/releases/download/v8.0.2/coralflower-8.0.2.fwsc",
    "file": "coralflower-8.0.2.fwsc",
@@ -696,7 +696,7 @@
   }
  },
  "fm-1:fvalente/gammawave-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.482Z",
+  "fetchedAt": "2026-12-16T00:32:41.075Z",
   "pkg": {
    "url": "https://github.com/fvalente/GammaWave-FM1/releases/download/v1.2.1-GW/felucca-1.2.1-GW.fwsc",
    "file": "felucca-1.2.1-GW.fwsc",
@@ -708,7 +708,7 @@
   }
  },
  "fm-1:zvenson/obervave/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.803Z",
+  "fetchedAt": "2026-12-16T00:32:41.362Z",
   "pkg": {
    "url": "https://github.com/zvenson/obervave/releases/download/v4.0/obervave-4.0.fwsc",
    "file": "obervave-4.0.fwsc",
@@ -720,19 +720,19 @@
   }
  },
  "fm-1:rastapopolix/tessera/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.905Z",
+  "fetchedAt": "2026-12-16T00:32:41.386Z",
   "pkg": {
-   "url": "https://github.com/Rastapopolix/tessera/releases/download/v3.7.7/tessera-3.7.7-1core.fwsc",
-   "file": "tessera-3.7.7-1core.fwsc",
-   "version": "v3.7.7",
+   "url": "https://github.com/Rastapopolix/tessera/releases/download/v3.7.8/tessera-3.7.8-1core.fwsc",
+   "file": "tessera-3.7.8-1core.fwsc",
+   "version": "v3.7.8",
    "source": "release",
    "size": 610617,
-   "sha256": "3eea6c001bba7c6d11facc003ac4cb5cddbb314532e8e0e9c732c25e1b0f4b28",
+   "sha256": "8c4f3b60269fe2ecda36115f2b905e74da9f439cb4a9f4a8e978f60cef56fb42",
    "product": "FM-1_837"
   }
  },
  "fm-1:konsumer/fomajam/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.339Z",
+  "fetchedAt": "2026-12-16T00:32:41.805Z",
   "pkg": {
    "url": "https://github.com/konsumer/fomajam/releases/download/v0.1.12/fomajam-0.1.12.fwsc",
    "file": "fomajam-0.1.12.fwsc",
@@ -744,7 +744,7 @@
   }
  },
  "fm-1:reytian/fm1-min1/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.602Z",
+  "fetchedAt": "2026-12-16T00:32:41.870Z",
   "pkg": {
    "url": "https://github.com/Reytian/fm1-min1/releases/download/v0.2.2/min-0.2.2.fwsc",
    "file": "min-0.2.2.fwsc",
@@ -756,7 +756,7 @@
   }
  },
  "fm-1:miketsak/evanders-music-box--fm-1-larp-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.805Z",
+  "fetchedAt": "2026-12-16T00:32:42.016Z",
   "pkg": {
    "url": "https://github.com/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware/releases/download/v1.5.2/emb.fwsc",
    "file": "emb.fwsc",
@@ -768,7 +768,7 @@
   }
  },
  "fm-1:terkwerx/crepuscular_homunculus/head/": {
-  "fetchedAt": "2026-12-14T21:08:56.315Z",
+  "fetchedAt": "2026-12-16T00:32:42.325Z",
   "pkg": {
    "url": "https://github.com/TerkWerX/Crepuscular_Homunculus/releases/download/v0.26.19/Crepuscular-Homunculus-0.26.19.fwsc",
    "file": "Crepuscular-Homunculus-0.26.19.fwsc",
@@ -780,7 +780,7 @@
   }
  },
  "fm-1:theshrimpblimp/pigeon/head/": {
-  "fetchedAt": "2026-12-14T21:08:56.716Z",
+  "fetchedAt": "2026-12-16T00:32:42.563Z",
   "pkg": {
    "url": "https://github.com/TheShrimpBlimp/pigeon/releases/download/v0.5.0-beta.1/pigeon-0.5.0-beta.1.fwsc",
    "file": "pigeon-0.5.0-beta.1.fwsc",
@@ -792,7 +792,7 @@
   }
  },
  "fm-1:aceyprime/zen-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:56.822Z",
+  "fetchedAt": "2026-12-16T00:32:42.700Z",
   "pkg": {
    "url": "https://github.com/aceyprime/zen-1/releases/download/v1.2/zen-1-1.2.fwsc",
    "file": "zen-1-1.2.fwsc",
@@ -804,7 +804,7 @@
   }
  },
  "fm-1:andrewgg88/s1vave/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.044Z",
+  "fetchedAt": "2026-12-16T00:32:42.822Z",
   "pkg": {
    "url": "https://github.com/AndrewGG88/S1Vave/releases/download/v2.0.1/s1vave-2.0.1.fwsc",
    "file": "s1vave-2.0.1.fwsc",
@@ -816,7 +816,7 @@
   }
  },
  "fm-1:antonioaltea/fmel-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.186Z",
+  "fetchedAt": "2026-12-16T00:32:42.950Z",
   "pkg": {
    "url": "https://github.com/AntonioAltea/fmel-1/releases/download/v1.3/mel-1.3.fwsc",
    "file": "mel-1.3.fwsc",
@@ -828,7 +828,7 @@
   }
  },
  "fm-1:benbadio/hera-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.311Z",
+  "fetchedAt": "2026-12-16T00:32:43.140Z",
   "pkg": {
    "url": "https://github.com/benbadio/hera-fm1/releases/download/v1.1/hera-1.1.fwsc",
    "file": "hera-1.1.fwsc",
@@ -840,7 +840,7 @@
   }
  },
  "fm-1:bonszaimusic/caravel/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.700Z",
+  "fetchedAt": "2026-12-16T00:32:43.446Z",
   "pkg": {
    "url": "https://github.com/bonszaimusic/caravel/releases/download/v2.2.0/caravel-2.2.0.fwsc",
    "file": "caravel-2.2.0.fwsc",
@@ -852,7 +852,7 @@
   }
  },
  "fm-1:bunglesociety/modular-one/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.767Z",
+  "fetchedAt": "2026-12-16T00:32:43.595Z",
   "pkg": {
    "url": "https://github.com/bunglesociety/modular-one/releases/download/v0.5.9-beta/modular-one-0.5.9.fwsc",
    "file": "modular-one-0.5.9.fwsc",
@@ -864,19 +864,19 @@
   }
  },
  "fm-1:charlesvestal/fm1-loom/head/": {
-  "fetchedAt": "2026-12-14T21:08:58.219Z",
+  "fetchedAt": "2026-12-16T00:32:43.597Z",
   "pkg": {
-   "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.36/loom-0.36.fwsc",
-   "file": "loom-0.36.fwsc",
-   "version": "v0.36",
+   "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.37/loom-0.37.fwsc",
+   "file": "loom-0.37.fwsc",
+   "version": "v0.37",
    "source": "release",
-   "size": 723220,
-   "sha256": "b47292a885019a7d315c36910675f6cb34a90fb2c42258cd6fc06c7946907f1e",
-   "product": "FM-1_10003600"
+   "size": 723476,
+   "sha256": "e18424dcec442c307bdd3b8c8084de7b82f8f100ec80f5a4bd3ceb3211bc921b",
+   "product": "FM-1_10003700"
   }
  },
  "fm-1:co-oscillator/loom-fm-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:58.661Z",
+  "fetchedAt": "2026-12-16T00:32:44.072Z",
   "pkg": {
    "url": "https://github.com/Co-oscillator/Loom-FM-1/releases/download/v0.1.0/loom-groovebox.fwsc",
    "file": "loom-groovebox.fwsc",
@@ -888,7 +888,7 @@
   }
  },
  "fm-1:cotrino/fm1-cofrade/head/": {
-  "fetchedAt": "2026-12-14T21:08:58.685Z",
+  "fetchedAt": "2026-12-16T00:32:44.098Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/cotrino/fm1-cofrade/main/dist/FM1_COFRADE.fwsc",
    "file": "FM1_COFRADE.fwsc",
@@ -900,7 +900,7 @@
   }
  },
  "fm-1:davidpryan/haunted-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:59.186Z",
+  "fetchedAt": "2026-12-16T00:32:44.530Z",
   "pkg": {
    "url": "https://github.com/davidpryan/haunted-fm1/releases/download/v0.1/halflight-0.1.fwsc",
    "file": "halflight-0.1.fwsc",
@@ -912,19 +912,19 @@
   }
  },
  "fm-1:de-pattern/ravel_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:59.672Z",
+  "fetchedAt": "2026-12-16T00:32:44.716Z",
   "pkg": {
-   "url": "https://github.com/De-Pattern/Ravel_FM1/releases/download/v1.49.0/Ravel-FM1.fwsc",
+   "url": "https://github.com/De-Pattern/Ravel_FM1/releases/download/v1.50.0/Ravel-FM1.fwsc",
    "file": "Ravel-FM1.fwsc",
-   "version": "v1.49.0",
+   "version": "v1.50.0",
    "source": "release",
    "size": 609686,
-   "sha256": "7dc0a5d98aaf2ee3fa9906b9cdb2642a2dd426e68caccf38a188a150648d166d",
-   "product": "FM-1_82014900"
+   "sha256": "19a6d336a5bb3a1ff75cd4a539c9143ab3880ef5c852ad3c3194d0b26692216f",
+   "product": "FM-1_82015000"
   }
  },
  "fm-1:deabrewcontato-code/selva1/head/": {
-  "fetchedAt": "2026-12-14T21:08:59.843Z",
+  "fetchedAt": "2026-12-16T00:32:44.856Z",
   "pkg": {
    "url": "https://github.com/deabrewcontato-code/Selva1/releases/download/v0.2.0/selva1-fm1-0.1.fwsc",
    "file": "selva1-fm1-0.1.fwsc",
@@ -936,7 +936,7 @@
   }
  },
  "fm-1:delirioux/flyfish/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.116Z",
+  "fetchedAt": "2026-12-16T00:32:45.132Z",
   "pkg": {
    "url": "https://github.com/delirioux/flyfish/releases/download/v1.1.1/flyfish-1.1.1-9abe2e8.fwsc",
    "file": "flyfish-1.1.1-9abe2e8.fwsc",
@@ -948,7 +948,7 @@
   }
  },
  "fm-1:delirioux/makohai/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.196Z",
+  "fetchedAt": "2026-12-16T00:32:45.250Z",
   "pkg": {
    "url": "https://github.com/delirioux/makohai/releases/download/v1.4/makohai-1.4.fwsc",
    "file": "makohai-1.4.fwsc",
@@ -960,7 +960,7 @@
   }
  },
  "fm-1:delirioux/tuna/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.344Z",
+  "fetchedAt": "2026-12-16T00:32:45.401Z",
   "pkg": {
    "url": "https://github.com/delirioux/tuna/releases/download/v1.2/tuna-1.2-3f1567b.fwsc",
    "file": "tuna-1.2-3f1567b.fwsc",
@@ -972,7 +972,7 @@
   }
  },
  "fm-1:devrvega/bop-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.531Z",
+  "fetchedAt": "2026-12-16T00:32:45.432Z",
   "pkg": {
    "url": "https://github.com/devrvega/BOP-1/releases/download/v1.0.0/bop1-1.0.0.fwsc",
    "file": "bop1-1.0.0.fwsc",
@@ -984,7 +984,7 @@
   }
  },
  "fm-1:devrvega/rom-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.630Z",
+  "fetchedAt": "2026-12-16T00:32:45.638Z",
   "pkg": {
    "url": "https://github.com/devrvega/ROM-1/releases/download/v1.0.0/rom1-1.0.0.fwsc",
    "file": "rom1-1.0.0.fwsc",
@@ -996,7 +996,7 @@
   }
  },
  "fm-1:dpwe/fm1-amy/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.760Z",
+  "fetchedAt": "2026-12-16T00:32:45.774Z",
   "pkg": {
    "url": "https://github.com/dpwe/fm1-amy/releases/download/v0.1.0/fm1-amy-0.1.0.fwsc",
    "file": "fm1-amy-0.1.0.fwsc",
@@ -1008,7 +1008,7 @@
   }
  },
  "fm-1:eldontyrellcorp/mini-vision/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.158Z",
+  "fetchedAt": "2026-12-16T00:32:46.126Z",
   "pkg": {
    "url": "https://github.com/eldontyrellcorp/Mini-Vision/releases/download/minivision-1.0.1/minivision-1.0.1.fwsc",
    "file": "minivision-1.0.1.fwsc",
@@ -1020,7 +1020,7 @@
   }
  },
  "fm-1:electro-dig/function-acid-fw/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.293Z",
+  "fetchedAt": "2026-12-16T00:32:46.317Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/Electro-Dig/function-acid-fw/main/web/installer/function-acid.fwsc",
    "file": "function-acid.fwsc",
@@ -1032,7 +1032,7 @@
   }
  },
  "fm-1:eremansim/fm1dnbchatgpt/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.582Z",
+  "fetchedAt": "2026-12-16T00:32:46.475Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/EremanSim/Fm1dnbchatgpt/main/releases/break174-0.2.0-alpha.fwsc",
    "file": "break174-0.2.0-alpha.fwsc",
@@ -1044,7 +1044,7 @@
   }
  },
  "fm-1:fbnfrtg/drift-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.588Z",
+  "fetchedAt": "2026-12-16T00:32:46.580Z",
   "pkg": {
    "url": "https://github.com/FBNFRTG/drift-fm1/releases/download/v1.1.1/drift-fm1-1.1.1.fwsc",
    "file": "drift-fm1-1.1.1.fwsc",
@@ -1056,7 +1056,7 @@
   }
  },
  "fm-1:gadlele/golana/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.035Z",
+  "fetchedAt": "2026-12-16T00:32:47.000Z",
   "pkg": {
    "url": "https://github.com/Gadlele/Golana/releases/download/golana-v1.3/Golana-1.3.fwsc",
    "file": "Golana-1.3.fwsc",
@@ -1068,7 +1068,7 @@
   }
  },
  "fm-1:galfaroth/mnm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.208Z",
+  "fetchedAt": "2026-12-16T00:32:47.060Z",
   "pkg": {
    "url": "https://github.com/galfaroth/mnm1/releases/download/v1.0.1/mnm1-1.0.1.fwsc",
    "file": "mnm1-1.0.1.fwsc",
@@ -1080,7 +1080,7 @@
   }
  },
  "fm-1:genkigenki/speak37/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.272Z",
+  "fetchedAt": "2026-12-16T00:32:47.120Z",
   "pkg": {
    "url": "https://github.com/genkigenki/Speak37/releases/download/v1.0/speak37-fm1-1.0.fwsc",
    "file": "speak37-fm1-1.0.fwsc",
@@ -1092,7 +1092,7 @@
   }
  },
  "fm-1:genkigenki/erik37/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.477Z",
+  "fetchedAt": "2026-12-16T00:32:47.150Z",
   "pkg": {
    "url": "https://github.com/genkigenki/erik37/releases/download/v1.3/erik37-fm1.fwsc",
    "file": "erik37-fm1.fwsc",
@@ -1104,19 +1104,19 @@
   }
  },
  "fm-1:glvno/matryoshka/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.574Z",
+  "fetchedAt": "2026-12-16T00:32:47.594Z",
   "pkg": {
-   "url": "https://github.com/glvno/matryoshka/releases/download/v1.43.2/matryoshka-1.43.2.fwsc",
-   "file": "matryoshka-1.43.2.fwsc",
-   "version": "v1.43.2",
+   "url": "https://github.com/glvno/matryoshka/releases/download/v1.44.0/matryoshka-1.44.0.fwsc",
+   "file": "matryoshka-1.44.0.fwsc",
+   "version": "v1.44.0",
    "source": "release",
    "size": 610615,
-   "sha256": "83a71da565799d0822caa258e795f249b98f9f823d6183846b27cee3466b3b6e",
-   "product": "FM-1_7014302"
+   "sha256": "2cbcdc5e61a622ffa753e1c1af8f3ed24921317e8a19b1cfc2a72fd705b90b50",
+   "product": "FM-1_7014400"
   }
  },
  "fm-1:grimmbient/grimm/head/": {
-  "fetchedAt": "2026-12-14T21:09:02.704Z",
+  "fetchedAt": "2026-12-16T00:32:47.719Z",
   "pkg": {
    "url": "https://github.com/GRiMMBIENT/grimm/releases/download/v3.0/grimm.fwsc",
    "file": "grimm.fwsc",
@@ -1128,7 +1128,7 @@
   }
  },
  "fm-1:guizmoh/kawa-tracker-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.132Z",
+  "fetchedAt": "2026-12-16T00:32:47.836Z",
   "pkg": {
    "url": "https://github.com/Guizmoh/Kawa-Tracker-Fm1/releases/download/v0.9/kawa-0.9.fwsc",
    "file": "kawa-0.9.fwsc",
@@ -1140,7 +1140,7 @@
   }
  },
  "fm-1:hericdk/nomanskyfm/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.137Z",
+  "fetchedAt": "2026-12-16T00:32:48.052Z",
   "pkg": {
    "url": "https://github.com/hericdk/nomanskyFM/releases/download/v0.9/nmsfm-0.9.fwsc",
    "file": "nmsfm-0.9.fwsc",
@@ -1152,7 +1152,7 @@
   }
  },
  "fm-1:hiroikezawa/brutal-fm/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.223Z",
+  "fetchedAt": "2026-12-16T00:32:48.189Z",
   "pkg": {
    "url": "https://github.com/hiroikezawa/brutal-fm/releases/download/v0.1.5/brutal-fm-v0.1.5.fwsc",
    "file": "brutal-fm-v0.1.5.fwsc",
@@ -1164,7 +1164,7 @@
   }
  },
  "fm-1:inigohernandez/demake-synth/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.653Z",
+  "fetchedAt": "2026-12-16T00:32:48.586Z",
   "pkg": {
    "url": "https://github.com/InigoHernandez/demake-synth/releases/download/v1.0.0/demake-1.0.0.fwsc",
    "file": "demake-1.0.0.fwsc",
@@ -1176,7 +1176,7 @@
   }
  },
  "fm-1:inigohernandez/mono2k/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.745Z",
+  "fetchedAt": "2026-12-16T00:32:48.671Z",
   "pkg": {
    "url": "https://github.com/InigoHernandez/mono2k/releases/download/v1.13/mono2k-1.13.fwsc",
    "file": "mono2k-1.13.fwsc",
@@ -1188,7 +1188,7 @@
   }
  },
  "fm-1:isod89/clipper-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.101Z",
+  "fetchedAt": "2026-12-16T00:32:48.715Z",
   "pkg": {
    "url": "https://github.com/isod89/clipper-fm1/releases/download/v1.3.1/clipper-1.3.1.fwsc",
    "file": "clipper-1.3.1.fwsc",
@@ -1200,7 +1200,7 @@
   }
  },
  "fm-1:jackiealacrity2373/fm1-j6/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.203Z",
+  "fetchedAt": "2026-12-16T00:32:49.080Z",
   "pkg": {
    "url": "https://github.com/JackieAlacrity2373/fm1-j6/releases/download/v1.4.0/j6-1.4.0.fwsc",
    "file": "j6-1.4.0.fwsc",
@@ -1212,7 +1212,7 @@
   }
  },
  "fm-1:jartificer/fm1-gm/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.533Z",
+  "fetchedAt": "2026-12-16T00:32:49.159Z",
   "pkg": {
    "url": "https://github.com/jartificer/fm1-gm/releases/download/v1.2.0/fm1gm.fwsc",
    "file": "fm1gm.fwsc",
@@ -1224,7 +1224,7 @@
   }
  },
  "fm-1:jiripisa/fm1-berlinan/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.585Z",
+  "fetchedAt": "2026-12-16T00:32:49.184Z",
   "pkg": {
    "url": "https://github.com/jiripisa/fm1-berlinan/releases/download/v0.5.1/berlinan-0.5.1.fwsc",
    "file": "berlinan-0.5.1.fwsc",
@@ -1236,7 +1236,7 @@
   }
  },
  "fm-1:joakimeriksson/fm1-dock/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.612Z",
+  "fetchedAt": "2026-12-16T00:32:49.586Z",
   "pkg": {
    "url": "https://github.com/joakimeriksson/fm1-dock/releases/download/v1.1.3/fm1-dock-1.1.3-analog.fwsc",
    "file": "fm1-dock-1.1.3-analog.fwsc",
@@ -1248,7 +1248,7 @@
   }
  },
  "fm-1:joakimeriksson/fm1-sid/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.043Z",
+  "fetchedAt": "2026-12-16T00:32:49.659Z",
   "pkg": {
    "url": "https://github.com/joakimeriksson/fm1-sid/releases/download/v0.4/fm1-sid-0.4.fwsc",
    "file": "fm1-sid-0.4.fwsc",
@@ -1260,7 +1260,7 @@
   }
  },
  "fm-1:joakimeriksson/scintilla-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.085Z",
+  "fetchedAt": "2026-12-16T00:32:49.683Z",
   "pkg": {
    "url": "https://github.com/joakimeriksson/scintilla-fm1/releases/download/v0.3.3/scintilla-0.3.3.fwsc",
    "file": "scintilla-0.3.3.fwsc",
@@ -1272,7 +1272,7 @@
   }
  },
  "fm-1:jsmith13/fm_lab/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.173Z",
+  "fetchedAt": "2026-12-16T00:32:50.072Z",
   "pkg": {
    "url": "https://github.com/jsmith13/fm_lab/releases/download/v1.4.0/fmlab-1.4.0.fwsc",
    "file": "fmlab-1.4.0.fwsc",
@@ -1284,7 +1284,7 @@
   }
  },
  "fm-1:justynroberts/fm1-finton/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.585Z",
+  "fetchedAt": "2026-12-16T00:32:50.185Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/justynroberts/fm1-finton/main/web/firmware/finton.fwsc",
    "file": "finton.fwsc",
@@ -1296,7 +1296,7 @@
   }
  },
  "fm-1:kayman18/fm1-genamb/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.689Z",
+  "fetchedAt": "2026-12-16T00:32:50.205Z",
   "pkg": {
    "url": "https://github.com/Kayman18/FM1-genAMB/releases/download/v1.1/genAMB-Nature-1.1-256.fwsc",
    "file": "genAMB-Nature-1.1-256.fwsc",
@@ -1308,7 +1308,7 @@
   }
  },
  "fm-1:kidbee85-beep/amb-1-evolved/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.014Z",
+  "fetchedAt": "2026-12-16T00:32:50.596Z",
   "pkg": {
    "url": "https://github.com/kidbee85-beep/AMB-1-Evolved/releases/download/E1/amb1-evolved-e1.fwsc",
    "file": "amb1-evolved-e1.fwsc",
@@ -1320,7 +1320,7 @@
   }
  },
  "fm-1:kidbee85-beep/bunker-evolved/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.190Z",
+  "fetchedAt": "2026-12-16T00:32:50.742Z",
   "pkg": {
    "url": "https://github.com/kidbee85-beep/bunker-evolved/releases/download/v1.0.0/bunker-evolved-rc2.fwsc",
    "file": "bunker-evolved-rc2.fwsc",
@@ -1332,7 +1332,7 @@
   }
  },
  "fm-1:kpalaniuk/gnomad-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.436Z",
+  "fetchedAt": "2026-12-16T00:32:51.117Z",
   "pkg": {
    "url": "https://github.com/kpalaniuk/gnomad-firmware/releases/download/v1.0.0-r12/gnomad-v1-115e11e.fwsc",
    "file": "gnomad-v1-115e11e.fwsc",
@@ -1344,7 +1344,7 @@
   }
  },
  "fm-1:lxxero/oplbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.740Z",
+  "fetchedAt": "2026-12-16T00:32:51.317Z",
   "pkg": {
    "url": "https://github.com/LXXero/oplbox/releases/download/v0.4.2/oplbox-0.4.2.fwsc",
    "file": "oplbox-0.4.2.fwsc",
@@ -1356,7 +1356,7 @@
   }
  },
  "fm-1:marksweiss/tastywaves/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.029Z",
+  "fetchedAt": "2026-12-16T00:32:51.680Z",
   "pkg": {
    "url": "https://github.com/marksweiss/tastywaves/releases/download/v1.0.1/tastywaves-1.0.1.fwsc",
    "file": "tastywaves-1.0.1.fwsc",
@@ -1368,7 +1368,7 @@
   }
  },
  "fm-1:markterm/monohull/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.100Z",
+  "fetchedAt": "2026-12-16T00:32:51.725Z",
   "pkg": {
    "url": "https://github.com/markterm/monohull/releases/download/v0.2.0/monohull.fwsc",
    "file": "monohull.fwsc",
@@ -1380,7 +1380,7 @@
   }
  },
  "fm-1:mhellar/numetal-skratchmaster-pro-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.660Z",
+  "fetchedAt": "2026-12-16T00:32:52.173Z",
   "pkg": {
    "url": "https://github.com/mhellar/numetal-skratchmaster-pro-fm1/releases/download/v3.0/numetal-pro-3.0.fwsc",
    "file": "numetal-pro-3.0.fwsc",
@@ -1392,7 +1392,7 @@
   }
  },
  "fm-1:michaeljsmalley/synthesthetic/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.804Z",
+  "fetchedAt": "2026-12-16T00:32:52.181Z",
   "pkg": {
    "url": "https://github.com/michaeljsmalley/synthesthetic/releases/download/v0.3-beta/synthesthetic-0.3.fwsc",
    "file": "synthesthetic-0.3.fwsc",
@@ -1404,7 +1404,7 @@
   }
  },
  "fm-1:mentalcells/ambwave/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.466Z",
+  "fetchedAt": "2026-12-16T00:32:52.016Z",
   "pkg": {
    "url": "https://github.com/mentalcells/ambwave/releases/download/v0.1.0/ambwave-0.1.0.fwsc",
    "file": "ambwave-0.1.0.fwsc",
@@ -1416,7 +1416,7 @@
   }
  },
  "fm-1:mr-roboto/fm1-x0x-rmx/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.904Z",
+  "fetchedAt": "2026-12-16T00:32:52.445Z",
   "pkg": {
    "url": "https://github.com/Mr-Roboto/fm1-x0x-rmx/releases/download/v1.1.0/x0x-1.1.0.fwsc",
    "file": "x0x-1.1.0.fwsc",
@@ -1428,7 +1428,7 @@
   }
  },
  "fm-1:nacsez/fmer/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.014Z",
+  "fetchedAt": "2026-12-16T00:32:52.504Z",
   "pkg": {
    "url": "https://github.com/Nacsez/FMER/releases/download/build-736-r2/fmer736-compatible-r2.fwsc",
    "file": "fmer736-compatible-r2.fwsc",
@@ -1440,7 +1440,7 @@
   }
  },
  "fm-1:nicholaspratt/prysm/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.358Z",
+  "fetchedAt": "2026-12-16T00:32:52.838Z",
   "pkg": {
    "url": "https://github.com/NicholasPratt/Prysm/releases/download/v1.7/prysm-1.7.fwsc",
    "file": "prysm-1.7.fwsc",
@@ -1452,7 +1452,7 @@
   }
  },
  "fm-1:npi3pak/fm1-gator/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.532Z",
+  "fetchedAt": "2026-12-16T00:32:53.049Z",
   "pkg": {
    "url": "https://github.com/npi3pak/fm1-gator/releases/download/v0.6/gator-0.6.fwsc",
    "file": "gator-0.6.fwsc",
@@ -1464,7 +1464,7 @@
   }
  },
  "fm-1:nzimas/bigorna/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.821Z",
+  "fetchedAt": "2026-12-16T00:32:53.113Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/nzimas/bigorna/main/docs/firmware/bigorna.fwsc",
    "file": "bigorna.fwsc",
@@ -1476,7 +1476,7 @@
   }
  },
  "fm-1:nzimas/norilsk/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.990Z",
+  "fetchedAt": "2026-12-16T00:32:53.421Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/nzimas/norilsk/main/docs/firmware/norilsk.fwsc",
    "file": "norilsk.fwsc",
@@ -1488,7 +1488,7 @@
   }
  },
  "fm-1:ocean/estampie/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.055Z",
+  "fetchedAt": "2026-12-16T00:32:53.423Z",
   "pkg": {
    "url": "https://github.com/ocean/estampie/releases/download/v0.4.0/estampie-0.4.0.fwsc",
    "file": "estampie-0.4.0.fwsc",
@@ -1500,7 +1500,7 @@
   }
  },
  "fm-1:ograndebe/fm1wheel/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.444Z",
+  "fetchedAt": "2026-12-16T00:32:53.516Z",
   "pkg": {
    "url": "https://github.com/ograndebe/fm1wheel/releases/download/v0.2.2/fm1-wheel-0.2.2.fwsc",
    "file": "fm1-wheel-0.2.2.fwsc",
@@ -1512,7 +1512,7 @@
   }
  },
  "fm-1:owenkirby/carnac-os/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.882Z",
+  "fetchedAt": "2026-12-16T00:32:53.907Z",
   "pkg": {
    "url": "https://github.com/OwenKirby/carnac-os/releases/download/v0.9.6/carnac-0.9.6.fwsc",
    "file": "carnac-0.9.6.fwsc",
@@ -1524,7 +1524,7 @@
   }
  },
  "fm-1:pbarilla/chipbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.948Z",
+  "fetchedAt": "2026-12-16T00:32:53.997Z",
   "pkg": {
    "url": "https://github.com/pbarilla/chipbox/releases/download/v1.7.0-signatureshowcase/chipbox-1.7.0-signatureshowcase.fwsc",
    "file": "chipbox-1.7.0-signatureshowcase.fwsc",
@@ -1536,7 +1536,7 @@
   }
  },
  "fm-1:pianomansam/fm1-vnl/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.058Z",
+  "fetchedAt": "2026-12-16T00:32:54.268Z",
   "pkg": {
    "url": "https://github.com/pianomansam/fm1-vnl/releases/download/v0.9.2/vnl-1-0.9.2.fwsc",
    "file": "vnl-1-0.9.2.fwsc",
@@ -1548,7 +1548,7 @@
   }
  },
  "fm-1:polarpatch/arctic-scream-fm-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.363Z",
+  "fetchedAt": "2026-12-16T00:32:54.352Z",
   "pkg": {
    "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/releases/download/v2.2.1/arctic-scream-2.2.1.fwsc",
    "file": "arctic-scream-2.2.1.fwsc",
@@ -1560,7 +1560,7 @@
   }
  },
  "fm-1:rahelpuest/tonic-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.840Z",
+  "fetchedAt": "2026-12-16T00:32:54.829Z",
   "pkg": {
    "url": "https://github.com/RahelPuest/tonic-fm1/releases/download/v0.12/tonic-0.12.fwsc",
    "file": "tonic-0.12.fwsc",
@@ -1572,7 +1572,7 @@
   }
  },
  "fm-1:reytian/fm1-luogu/head/": {
-  "fetchedAt": "2026-12-14T21:09:11.105Z",
+  "fetchedAt": "2026-12-16T00:32:55.024Z",
   "pkg": {
    "url": "https://github.com/Reytian/fm1-luogu/releases/download/v1.0.2/luogu-1.0.2.fwsc",
    "file": "luogu-1.0.2.fwsc",
@@ -1584,7 +1584,7 @@
   }
  },
  "fm-1:ruppert/fmini-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:11.337Z",
+  "fetchedAt": "2026-12-16T00:32:55.351Z",
   "pkg": {
    "url": "https://github.com/ruppert/fmini-1/releases/download/v2.6.0/fmini-1-fm1-2.6.0.fwsc",
    "file": "fmini-1-fm1-2.6.0.fwsc",
@@ -1596,7 +1596,7 @@
   }
  },
  "fm-1:sbegueria/fm1-dub/head/": {
-  "fetchedAt": "2026-12-14T21:09:11.756Z",
+  "fetchedAt": "2026-12-16T00:32:55.764Z",
   "pkg": {
    "url": "https://github.com/sbegueria/fm1-dub/releases/download/v1.6.2/dub-1.6.2.fwsc",
    "file": "dub-1.6.2.fwsc",
@@ -1608,7 +1608,7 @@
   }
  },
  "fm-1:seajaysec/386-dx-fm1-karaokebot/head/": {
-  "fetchedAt": "2026-12-14T21:09:12.032Z",
+  "fetchedAt": "2026-12-16T00:32:55.846Z",
   "pkg": {
    "url": "https://github.com/seajaysec/386-DX-FM1-KaraokeBot/releases/download/v2.0/386dx-2.0.fwsc",
    "file": "386dx-2.0.fwsc",
@@ -1620,7 +1620,7 @@
   }
  },
  "fm-1:spike-the-percussionist/noiz_demons/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.288Z",
+  "fetchedAt": "2026-12-16T00:32:56.440Z",
   "pkg": {
    "url": "https://github.com/SPIKE-the-Percussionist/noiz_demons/releases/download/v666/noiz_demons.fwsc",
    "file": "noiz_demons.fwsc",
@@ -1632,7 +1632,7 @@
   }
  },
  "fm-1:styvesgoupil/frasil/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.412Z",
+  "fetchedAt": "2026-12-16T00:32:56.936Z",
   "pkg": {
    "url": "https://github.com/styvesgoupil/frasil/releases/download/v3.5/frasil-3.5.fwsc",
    "file": "frasil-3.5.fwsc",
@@ -1644,7 +1644,7 @@
   }
  },
  "fm-1:sylarpu-x/nightfall-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.457Z",
+  "fetchedAt": "2026-12-16T00:32:57.047Z",
   "pkg": {
    "url": "https://github.com/SylarPu-X/nightfall-fm1/releases/download/v0.1.0-green2-experimental/NIGHTFALL-FM1-999-GREEN2.fwsc",
    "file": "NIGHTFALL-FM1-999-GREEN2.fwsc",
@@ -1656,7 +1656,7 @@
   }
  },
  "fm-1:thecemeterygates/masif-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.854Z",
+  "fetchedAt": "2026-12-16T00:32:57.278Z",
   "pkg": {
    "url": "https://github.com/thecemeterygates/masif-fm1/releases/download/v0.1/masif-0.1.fwsc",
    "file": "masif-0.1.fwsc",
@@ -1668,7 +1668,7 @@
   }
  },
  "fm-1:unkleblairy/bbl-jam-box/head/": {
-  "fetchedAt": "2026-12-14T21:09:14.603Z",
+  "fetchedAt": "2026-12-16T00:32:57.740Z",
   "pkg": {
    "url": "https://github.com/UnkleBlairy/BBL-JAM-BOX/releases/download/jambox-1.0.1/bbl-jam-box-1.0.1.fwsc",
    "file": "bbl-jam-box-1.0.1.fwsc",
@@ -1680,7 +1680,7 @@
   }
  },
  "fm-1:sikkenworks/b1-drawbar-organ/head/": {
-  "fetchedAt": "2026-12-14T21:09:12.191Z",
+  "fetchedAt": "2026-12-16T00:32:55.979Z",
   "pkg": {
    "url": "https://github.com/SikkenWorks/B1-Drawbar-Organ/releases/download/V5.9/SikkenWorks-B1-V5.9.fwsc",
    "file": "SikkenWorks-B1-V5.9.fwsc",
@@ -1692,7 +1692,7 @@
   }
  },
  "fm-1:wiggismodular/modular-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:15.049Z",
+  "fetchedAt": "2026-12-16T00:32:57.858Z",
   "pkg": {
    "url": "https://github.com/WiggisModular/Modular-1/releases/download/v1.0.3/modular-1.fwsc",
    "file": "modular-1.fwsc",
@@ -1704,7 +1704,7 @@
   }
  },
  "fm-1:willcmcc/kidboy-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:09:15.137Z",
+  "fetchedAt": "2026-12-16T00:32:58.263Z",
   "pkg": {
    "url": "https://github.com/WillCMcC/kidboy-firmware/releases/download/v0.1/kidboy-2e400c2.fwsc",
    "file": "kidboy-2e400c2.fwsc",
@@ -1716,7 +1716,7 @@
   }
  },
  "fm-1:zvenson/shineon/head/": {
-  "fetchedAt": "2026-12-14T21:09:15.659Z",
+  "fetchedAt": "2026-12-16T00:32:58.427Z",
   "pkg": {
    "url": "https://github.com/zvenson/shineon/releases/download/v3.5.2/shineon-3.5.2.fwsc",
    "file": "shineon-3.5.2.fwsc",
@@ -1728,19 +1728,19 @@
   }
  },
  "fm-1:guizmoh/k-wasub_firmware_for_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:16.064Z",
+  "fetchedAt": "2026-12-16T00:32:58.545Z",
   "pkg": {
-   "url": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/releases/download/v1.2.17b/k-wasub-1.2.17b.fwsc",
-   "file": "k-wasub-1.2.17b.fwsc",
-   "version": "v1.2.17b",
+   "url": "https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/releases/download/v1.2.19b/k-wasub-1.2.19b.fwsc",
+   "file": "k-wasub-1.2.19b.fwsc",
+   "version": "v1.2.19b",
    "source": "release",
    "size": 610280,
-   "sha256": "2d2b9506d7f56350ac8adad245a2ab94d2c9881098220db27af12bed0ce7f80b",
+   "sha256": "b3d1693ac03773338c83a2afdf70f6e4004af0bdc4189ad952ce7f6836f6fd50",
    "product": "FM-1_1990"
   }
  },
  "fm-1:twistedgenetics/dreadnought/head/": {
-  "fetchedAt": "2026-12-14T21:09:16.173Z",
+  "fetchedAt": "2026-12-16T00:32:58.708Z",
   "pkg": {
    "url": "https://github.com/TwistedGenetics/DREADNOUGHT/releases/download/v0.44/DREADNOUGHT-0.44.fwsc",
    "file": "DREADNOUGHT-0.44.fwsc",
@@ -1752,7 +1752,7 @@
   }
  },
  "fm-1:devrvega/crt-4/head/": {
-  "fetchedAt": "2026-12-14T21:09:16.541Z",
+  "fetchedAt": "2026-12-16T00:32:58.770Z",
   "pkg": {
    "url": "https://github.com/devrvega/CRT-4/releases/download/v1.0.0/crt4-1.0.0.fwsc",
    "file": "crt4-1.0.0.fwsc",
@@ -1764,7 +1764,7 @@
   }
  },
  "fm-1:devrvega/seq-4/head/": {
-  "fetchedAt": "2026-12-14T21:09:16.654Z",
+  "fetchedAt": "2026-12-16T00:32:58.914Z",
   "pkg": {
    "url": "https://github.com/devrvega/SEQ-4/releases/download/v1.0.0/seq4-1.0.0.fwsc",
    "file": "seq4-1.0.0.fwsc",
@@ -1776,7 +1776,7 @@
   }
  },
  "fm-1:ignis32/midimonitor_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:16.673Z",
+  "fetchedAt": "2026-12-16T00:32:59.013Z",
   "pkg": {
    "url": "https://github.com/ignis32/midimonitor_fm1/releases/download/v0.5/midimon-0.5.fwsc",
    "file": "midimon-0.5.fwsc",
@@ -1788,7 +1788,7 @@
   }
  },
  "fm-1:reytian/fm1-trio/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.035Z",
+  "fetchedAt": "2026-12-16T00:32:59.217Z",
   "pkg": {
    "url": "https://github.com/Reytian/fm1-trio/releases/download/v0.1.1/trio-0.1.1.fwsc",
    "file": "trio-0.1.1.fwsc",
@@ -1800,7 +1800,7 @@
   }
  },
  "fm-1:sikkenworks/beetle-blue/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.194Z",
+  "fetchedAt": "2026-12-16T00:32:59.341Z",
   "pkg": {
    "url": "https://github.com/SikkenWorks/BEETLE-BLUE/releases/download/V1.4.0/BEETLE-BLUE-V1.4.fwsc",
    "file": "BEETLE-BLUE-V1.4.fwsc",
@@ -1812,7 +1812,7 @@
   }
  },
  "fm-1:kclack/acid-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.309Z",
+  "fetchedAt": "2026-12-16T00:32:59.491Z",
   "pkg": {
    "url": "https://github.com/kclack/acid-fm1/releases/download/v0.1.0/acid-fm1-0.1.0.fwsc",
    "file": "acid-fm1-0.1.0.fwsc",
@@ -1824,7 +1824,7 @@
   }
  },
  "fm-1:pjac1810/spellbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:18.471Z",
+  "fetchedAt": "2026-12-16T00:33:00.087Z",
   "pkg": {
    "url": "https://github.com/pjac1810/spellbox/releases/download/v0.3/spellbox-0.3.fwsc",
    "file": "spellbox-0.3.fwsc",
@@ -1836,7 +1836,7 @@
   }
  },
  "fm-1:pjac1810/lax32/head/": {
-  "fetchedAt": "2026-12-14T21:09:18.694Z",
+  "fetchedAt": "2026-12-16T00:33:00.289Z",
   "pkg": {
    "url": "https://github.com/pjac1810/lax32/releases/download/v0.2/lax-32-0.2.fwsc",
    "file": "lax-32-0.2.fwsc",
@@ -1848,7 +1848,7 @@
   }
  },
  "fm-1:pjac1810/miaou/head/": {
-  "fetchedAt": "2026-12-14T21:09:18.871Z",
+  "fetchedAt": "2026-12-16T00:33:00.429Z",
   "pkg": {
    "url": "https://github.com/pjac1810/miaou/releases/download/v0.1/miaou-0.1.fwsc",
    "file": "miaou-0.1.fwsc",
@@ -1860,7 +1860,7 @@
   }
  },
  "fm-1:texasradio/compas-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.080Z",
+  "fetchedAt": "2026-12-16T00:33:00.785Z",
   "pkg": {
    "url": "https://github.com/TexasRADIO/compas-firmware/releases/download/compas-v1.4/compas-1.4-en.fwsc",
    "file": "compas-1.4-en.fwsc",
@@ -1872,7 +1872,7 @@
   }
  },
  "fm-1:kashiwayo-593/uta-box/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.576Z",
+  "fetchedAt": "2026-12-16T00:33:01.288Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/Kashiwayo-593/uta-box/main/firmware/utabox-rose.fwsc",
    "file": "utabox-rose.fwsc",
@@ -1884,7 +1884,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-mocky/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.927Z",
+  "fetchedAt": "2026-12-16T00:33:01.412Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-mocky/releases/download/v0.9.3/mocky-0.9.3.fwsc",
    "file": "mocky-0.9.3.fwsc",
@@ -1896,7 +1896,7 @@
   }
  },
  "fm-1:seanohollaren/fm1-doom/head/": {
-  "fetchedAt": "2026-12-14T21:09:20.743Z",
+  "fetchedAt": "2026-12-16T00:33:02.018Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/seanohollaren/fm1-doom/main/site/frontend/public/firmware/doom-b16.fwsc",
    "file": "doom-b16.fwsc",
@@ -1908,7 +1908,7 @@
   }
  },
  "fm-1:chancethemaker/doom-fm1-smk/head/": {
-  "fetchedAt": "2026-12-14T21:09:21.190Z",
+  "fetchedAt": "2026-12-16T00:33:02.040Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/ChanceTheMaker/doom-fm1-smk/main/site/restore-stock/FM-1-v15.fwsc",
    "file": "FM-1-v15.fwsc",
@@ -1920,7 +1920,7 @@
   }
  },
  "fm-1:chancethemaker/gamedude-fm1-smk/head/": {
-  "fetchedAt": "2026-12-14T21:09:21.470Z",
+  "fetchedAt": "2026-12-16T00:33:02.228Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/ChanceTheMaker/gamedude-fm1-smk/main/web/firmware/fm1-original.fwsc",
    "file": "fm1-original.fwsc",
@@ -1932,7 +1932,7 @@
   }
  },
  "fm-1:chancethemaker/nesynth-fm1-smk/head/": {
-  "fetchedAt": "2026-12-14T21:09:21.528Z",
+  "fetchedAt": "2026-12-16T00:33:02.503Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/ChanceTheMaker/NESynth-FM1-SMK/main/web/firmware/fm1-original.fwsc",
    "file": "fm1-original.fwsc",
@@ -1944,7 +1944,7 @@
   }
  },
  "fm-1:ignis32/trireme_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:21.797Z",
+  "fetchedAt": "2026-12-16T00:33:02.562Z",
   "pkg": {
    "url": "https://github.com/ignis32/trireme_fm1/releases/download/v0.1.1/trireme-fm1-v0.1.1.fwsc",
    "file": "trireme-fm1-v0.1.1.fwsc",
@@ -1956,7 +1956,7 @@
   }
  },
  "fm-1:adamcharleswilsonmusic-code/rambeaver/head/": {
-  "fetchedAt": "2026-12-14T21:09:22.487Z",
+  "fetchedAt": "2026-12-16T00:33:02.836Z",
   "pkg": {
    "url": "https://github.com/adamcharleswilsonmusic-code/RAMBEAVER/releases/download/v745-hub/RAMBEAVER-FM-1_745.fwsc",
    "file": "RAMBEAVER-FM-1_745.fwsc",
@@ -1968,7 +1968,7 @@
   }
  },
  "fm-1:adamcharleswilsonmusic-code/hungry-travis/head/": {
-  "fetchedAt": "2026-12-14T21:09:22.585Z",
+  "fetchedAt": "2026-12-16T00:33:03.024Z",
   "pkg": {
    "url": "https://github.com/adamcharleswilsonmusic-code/Hungry-Travis/releases/download/fm1-797/HUNGRY-TRAVIS-FM-1_797.fwsc",
    "file": "HUNGRY-TRAVIS-FM-1_797.fwsc",
@@ -1980,7 +1980,7 @@
   }
  },
  "fm-1:quixotic7/transitfm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.077Z",
+  "fetchedAt": "2026-12-16T00:33:03.475Z",
   "pkg": {
    "url": "https://github.com/Quixotic7/TransitFM1/releases/download/v0.1.4/transit-0.1.4.fwsc",
    "file": "transit-0.1.4.fwsc",
@@ -1992,7 +1992,7 @@
   }
  },
  "smk-37:isod89/sloop-pro/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.754Z",
+  "fetchedAt": "2026-12-16T00:33:03.713Z",
   "pkg": {
    "url": "https://github.com/isod89/sloop-pro/releases/download/v2.8.4/sloop-pro-mke-2.8.4.fwsc",
    "file": "sloop-pro-mke-2.8.4.fwsc",
@@ -2004,7 +2004,7 @@
   }
  },
  "fm-1:gybe808-dotcom/feluccawavetableodeathmod/head/": {
-  "fetchedAt": "2026-12-14T21:09:24.821Z",
+  "fetchedAt": "2026-12-16T00:33:04.642Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/gybe808-dotcom/FeluccaWavetableOdeathMod/main/firmware/felucca.fwsc",
    "file": "felucca.fwsc",
@@ -2016,7 +2016,7 @@
   }
  },
  "fm-1:stanleygurvich/feluccampe/head/": {
-  "fetchedAt": "2026-12-14T21:09:25.183Z",
+  "fetchedAt": "2026-12-16T00:33:04.683Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/stanleygurvich/FeluccaMPE/main/prebuilt/felucca-mpe-1.6.1.fwsc",
    "file": "felucca-mpe-1.6.1.fwsc",
@@ -2028,7 +2028,7 @@
   }
  },
  "fm-1:thomasgregorymarsden-code/felucca-opx/head/": {
-  "fetchedAt": "2026-12-14T21:09:26.644Z",
+  "fetchedAt": "2026-12-16T00:33:05.614Z",
   "pkg": {
    "url": "https://github.com/thomasgregorymarsden-code/Felucca-opx/releases/download/v0.2.0/opx-0.2.0.fwsc",
    "file": "opx-0.2.0.fwsc",
@@ -2040,7 +2040,7 @@
   }
  },
  "fm-1:fenderberg/fm1-nc-companion/head/": {
-  "fetchedAt": "2026-12-14T21:09:27.654Z",
+  "fetchedAt": "2026-12-16T00:33:06.174Z",
   "pkg": {
    "url": "https://github.com/fenderberg/fm1-nc-companion/releases/download/v0.7/ncc-0.7.fwsc",
    "file": "ncc-0.7.fwsc",
@@ -2052,7 +2052,7 @@
   }
  },
  "fm-1:galfaroth/veffbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:27.787Z",
+  "fetchedAt": "2026-12-16T00:33:06.357Z",
   "pkg": {
    "url": "https://github.com/galfaroth/veffbox/releases/download/v0.11.0/veffbox-0.11.0.fwsc",
    "file": "veffbox-0.11.0.fwsc",
@@ -2064,7 +2064,7 @@
   }
  },
  "fm-1:spampy-droid/spampy-0.0-r949/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.109Z",
+  "fetchedAt": "2026-12-16T00:33:06.488Z",
   "pkg": {
    "url": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949/releases/download/v2.0/SPAMPY-FM-1-v2.0.fwsc",
    "file": "SPAMPY-FM-1-v2.0.fwsc",
@@ -2076,7 +2076,7 @@
   }
  },
  "fm-1:y6zkcqnf5r-hue/fm1-fm80s/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.680Z",
+  "fetchedAt": "2026-12-16T00:33:07.198Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/y6zkcqnf5r-hue/fm1-fm80s/main/docs/firmware/sloop-2.5.fwsc",
    "file": "sloop-2.5.fwsc",
@@ -2088,7 +2088,7 @@
   }
  },
  "fm-1:majnikool/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.747Z",
+  "fetchedAt": "2026-12-16T00:33:07.390Z",
   "pkg": {
    "url": "https://github.com/majnikool/sloop-fm1/releases/download/v2.5-b28-test/sloop-2.5-b28.fwsc",
    "file": "sloop-2.5-b28.fwsc",
@@ -2100,7 +2100,7 @@
   }
  },
  "fm-1:renebohne/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.022Z",
+  "fetchedAt": "2026-12-16T00:33:07.506Z",
   "pkg": {
    "url": "https://github.com/renebohne/sloop-fm1/releases/download/v2.4/felucca-2.4.fwsc",
    "file": "felucca-2.4.fwsc",
@@ -2112,7 +2112,7 @@
   }
  },
  "fm-1:imijes/fm-dub/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.241Z",
+  "fetchedAt": "2026-12-16T00:33:07.625Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/imijes/fm-dub/main/docs/firmware/sloop-2.5.fwsc",
    "file": "sloop-2.5.fwsc",
@@ -2124,7 +2124,7 @@
   }
  },
  "fm-1:schwartzworld/shifl/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.437Z",
+  "fetchedAt": "2026-12-16T00:33:07.667Z",
   "pkg": {
    "url": "https://github.com/schwartzworld/shifl/releases/download/v1.0.0/felucca.fwsc",
    "file": "felucca.fwsc",
@@ -2136,7 +2136,7 @@
   }
  },
  "fm-1:merthsoft/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.548Z",
+  "fetchedAt": "2026-12-16T00:33:07.950Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/merthsoft/sloop-fm1/main/docs/firmware/sloop-2.8.3.fwsc",
    "file": "sloop-2.8.3.fwsc",
@@ -2148,7 +2148,7 @@
   }
  },
  "fm-1:eatyourgreensstudio-dotcom/karma-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.876Z",
+  "fetchedAt": "2026-12-16T00:33:08.143Z",
   "pkg": {
    "url": "https://github.com/eatyourgreensstudio-dotcom/karma-fm1/releases/download/v3.1.6/karma-3.1.6.fwsc",
    "file": "karma-3.1.6.fwsc",
@@ -2160,7 +2160,7 @@
   }
  },
  "fm-1:kuwamashine/mashine-4-mpe/head/": {
-  "fetchedAt": "2026-12-14T21:09:30.413Z",
+  "fetchedAt": "2026-12-16T00:33:08.554Z",
   "pkg": {
    "url": "https://github.com/KuwaMashine/mashine-4-mpe/releases/download/v0.5.5-lab/mashine-4-mpe-0.5.5-lab.fwsc",
    "file": "mashine-4-mpe-0.5.5-lab.fwsc",
@@ -2172,7 +2172,7 @@
   }
  },
  "fm-1:xmagelonx/fm1-guitar/head/": {
-  "fetchedAt": "2026-12-14T21:09:30.506Z",
+  "fetchedAt": "2026-12-16T00:33:08.576Z",
   "pkg": {
    "url": "https://github.com/xMagElonx/fm1-guitar/releases/download/b1.6.2/fm1-guitar-b1.6.2.fwsc",
    "file": "fm1-guitar-b1.6.2.fwsc",
@@ -2184,7 +2184,7 @@
   }
  },
  "fm-1:teg-lizard-man/cyma-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.230Z",
+  "fetchedAt": "2026-12-16T00:33:09.710Z",
   "pkg": {
    "url": "https://github.com/TEG-Lizard-Man/cyma-1/releases/download/v1.1.3/cyma-1-v1.1.3.fwsc",
    "file": "cyma-1-v1.1.3.fwsc",
@@ -2196,7 +2196,7 @@
   }
  },
  "fm-1:philip-bos/echofield-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.698Z",
+  "fetchedAt": "2026-12-16T00:33:10.166Z",
   "pkg": {
    "url": "https://github.com/Philip-Bos/echofield-fm1/releases/download/v0.2.15/echofield-0.2.15.fwsc",
    "file": "echofield-0.2.15.fwsc",
@@ -2208,7 +2208,7 @@
   }
  },
  "fm-1:jartificer/fm1-trax/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.372Z",
+  "fetchedAt": "2026-12-16T00:33:10.094Z",
   "pkg": {
    "url": "https://github.com/jartificer/fm1-trax/releases/download/v0.9.6/fm1trax.fwsc",
    "file": "fm1trax.fwsc",
@@ -2220,7 +2220,7 @@
   }
  },
  "fm-1:ejtb76/amenity/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.727Z",
+  "fetchedAt": "2026-12-16T00:33:10.198Z",
   "pkg": {
    "url": "https://github.com/ejtb76/amenity/releases/download/v2.1.1/amenity-2.1.1.fwsc",
    "file": "amenity-2.1.1.fwsc",
@@ -2232,7 +2232,7 @@
   }
  },
  "fm-1:matttallison/quadro-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.168Z",
+  "fetchedAt": "2026-12-16T00:33:10.656Z",
   "pkg": {
    "url": "https://github.com/matttallison/quadro-fm1/releases/download/1.8/quadro-1.8.fwsc",
    "file": "quadro-1.8.fwsc",
@@ -2244,7 +2244,7 @@
   }
  },
  "fm-1:arrastao/baile-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.201Z",
+  "fetchedAt": "2026-12-16T00:33:10.769Z",
   "pkg": {
    "url": "https://github.com/arrastao/baile-fm1/releases/download/v0.8.0/BAILE-0.8-FM1.fwsc",
    "file": "BAILE-0.8-FM1.fwsc",
@@ -2256,7 +2256,7 @@
   }
  },
  "fm-1:apiel/fm1-lila/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.313Z",
+  "fetchedAt": "2026-12-16T00:33:10.841Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/apiel/fm1-lila/main/dist/lila-1.3-beta.fwsc",
    "file": "lila-1.3-beta.fwsc",
@@ -2268,7 +2268,7 @@
   }
  },
  "fm-1:michaelaperry/miku-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.758Z",
+  "fetchedAt": "2026-12-16T00:33:10.223Z",
   "pkg": {
    "url": "https://github.com/MichaelAPerry/MIKU-FM1/releases/download/v0.9/miku-fm-0.9.fwsc",
    "file": "miku-fm-0.9.fwsc",
@@ -2280,7 +2280,7 @@
   }
  },
  "fm-1:gggguto/revo/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.512Z",
+  "fetchedAt": "2026-12-16T00:33:11.002Z",
   "pkg": {
    "url": "https://github.com/gggguto/ReVo/releases/download/v1.0.0/ReVo-development.fwsc",
    "file": "ReVo-development.fwsc",
@@ -2292,7 +2292,7 @@
   }
  },
  "fm-1:stephencummins/fm1-aisling/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.634Z",
+  "fetchedAt": "2026-12-16T00:33:11.263Z",
   "pkg": {
    "url": "https://github.com/stephencummins/fm1-aisling/releases/download/v1.9.1/aisling-1.9.1.fwsc",
    "file": "aisling-1.9.1.fwsc",
@@ -2304,7 +2304,7 @@
   }
  },
  "fm-1:historyofsky/m-pyre/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.778Z",
+  "fetchedAt": "2026-12-16T00:33:11.311Z",
   "pkg": {
    "url": "https://github.com/HistoryOfSky/m-pyre/releases/download/v1.0.3/m-pyre-1.0.3.fwsc",
    "file": "m-pyre-1.0.3.fwsc",
@@ -2316,7 +2316,7 @@
   }
  },
  "fm-1:aarongrando/jamesos/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.103Z",
+  "fetchedAt": "2026-12-16T00:33:11.473Z",
   "pkg": {
    "url": "https://github.com/aarongrando/JamesOS/releases/download/v1.0.1/JamesOS-1.0.1-build-3597.fwsc",
    "file": "JamesOS-1.0.1-build-3597.fwsc",
@@ -2328,7 +2328,7 @@
   }
  },
  "fm-1:romainguy/adrift/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.595Z",
+  "fetchedAt": "2026-12-16T00:33:11.861Z",
   "pkg": {
    "url": "https://github.com/romainguy/adrift/releases/download/v0.4.0/adrift-0.4.0.fwsc",
    "file": "adrift-0.4.0.fwsc",
@@ -2340,7 +2340,7 @@
   }
  },
  "fm-1:orianbsilva/obssynth-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.922Z",
+  "fetchedAt": "2026-12-16T00:33:12.304Z",
   "pkg": {
    "url": "https://github.com/orianbsilva/obssynth-fm1/releases/download/v0.2.0/obssynth-fm1-0.2.0.fwsc",
    "file": "obssynth-fm1-0.2.0.fwsc",
@@ -2352,7 +2352,7 @@
   }
  },
  "fm-1:elpabl0/pocketband/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.967Z",
+  "fetchedAt": "2026-12-16T00:33:12.353Z",
   "pkg": {
    "url": "https://github.com/elpabl0/pocketband/releases/download/v0.4/pocketband.fwsc",
    "file": "pocketband.fwsc",
@@ -2364,7 +2364,7 @@
   }
  },
  "fm-1:mammothcheese/splitmilk/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.062Z",
+  "fetchedAt": "2026-12-16T00:33:12.426Z",
   "pkg": {
    "url": "https://github.com/MammothCheese/SPLITMILK/releases/download/v1.0/splitmilk-1.0.fwsc",
    "file": "splitmilk-1.0.fwsc",
@@ -2376,7 +2376,7 @@
   }
  },
  "fm-1:shan-sherif/fm-1-chimera-vocal/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.408Z",
+  "fetchedAt": "2026-12-16T00:33:12.566Z",
   "pkg": {
    "url": "https://github.com/shan-sherif/fm-1-chimera-vocal/releases/download/v1.1.1/chimera-1.1.1.fwsc",
    "file": "chimera-1.1.1.fwsc",
@@ -2388,7 +2388,7 @@
   }
  },
  "fm-1:quixotic7/evilgenius/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.413Z",
+  "fetchedAt": "2026-12-16T00:33:12.814Z",
   "pkg": {
    "url": "https://github.com/Quixotic7/evilgenius/releases/download/v0.1.4/evilgenius-0.1.4.fwsc",
    "file": "evilgenius-0.1.4.fwsc",
@@ -2400,7 +2400,7 @@
   }
  },
  "fm-1:r-jeb/setbfree-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.471Z",
+  "fetchedAt": "2026-12-16T00:33:12.939Z",
   "pkg": {
    "url": "https://github.com/R-Jeb/setBfree-fm1/releases/download/v0.7.4/b3organ-0.7.4.fwsc",
    "file": "b3organ-0.7.4.fwsc",
@@ -2412,7 +2412,7 @@
   }
  },
  "fm-1:fenderberg/fm1-sy1/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.862Z",
+  "fetchedAt": "2026-12-16T00:33:13.011Z",
   "pkg": {
    "url": "https://github.com/fenderberg/fm1-sy1/releases/download/v1.0.0/sy1-1.0.0.fwsc",
    "file": "sy1-1.0.0.fwsc",
@@ -2424,7 +2424,7 @@
   }
  },
  "fm-1:daviddwlee84/fm1-morse/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.544Z",
+  "fetchedAt": "2026-12-16T00:33:12.962Z",
   "pkg": {
    "url": "https://github.com/daviddwlee84/fm1-morse/releases/download/v0.8/morse-0.8.fwsc",
    "file": "morse-0.8.fwsc",
@@ -2436,7 +2436,7 @@
   }
  },
  "fm-1:madmooneyham/penumbra/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.895Z",
+  "fetchedAt": "2026-12-16T00:33:13.297Z",
   "pkg": {
    "url": "https://github.com/MadMooneyham/Penumbra/releases/download/v1.14/penumbra-1.14.fwsc",
    "file": "penumbra-1.14.fwsc",
@@ -2448,7 +2448,7 @@
   }
  },
  "fm-1:maxmaximoff/volna/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.929Z",
+  "fetchedAt": "2026-12-16T00:33:13.480Z",
   "pkg": {
    "url": "https://github.com/MaxMaximoff/volna/releases/download/v1.1/volna-1.1.fwsc",
    "file": "volna-1.1.fwsc",
@@ -2460,7 +2460,7 @@
   }
  },
  "fm-1:morriskraken/ravefm2/head/": {
-  "fetchedAt": "2026-12-14T21:09:35.981Z",
+  "fetchedAt": "2026-12-16T00:33:13.488Z",
   "pkg": {
    "url": "https://github.com/MorrisKraken/ravefm2/releases/download/v2.0/RAVEFM2.fwsc",
    "file": "RAVEFM2.fwsc",
@@ -2472,7 +2472,7 @@
   }
  },
  "fm-1:leonardolopezchavira/sq80-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.410Z",
+  "fetchedAt": "2026-12-16T00:33:13.561Z",
   "pkg": {
    "url": "https://github.com/leonardolopezchavira/sq80-fm1/releases/download/v0.14.0/sq80-0.14.0.fwsc",
    "file": "sq80-0.14.0.fwsc",
@@ -2484,7 +2484,7 @@
   }
  },
  "fm-1:r-jeb/rdpno-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.447Z",
+  "fetchedAt": "2026-12-16T00:33:13.936Z",
   "pkg": {
    "url": "https://github.com/R-Jeb/rdpno-fm1/releases/download/v0.3.3/rdpno-0.3.3.fwsc",
    "file": "rdpno-0.3.3.fwsc",
@@ -2496,7 +2496,7 @@
   }
  },
  "fm-1:joelio/melisma-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.422Z",
+  "fetchedAt": "2026-12-16T00:33:13.774Z",
   "pkg": {
    "url": "https://github.com/joelio/melisma-fm1/releases/download/v1.0/melisma-1.0.fwsc",
    "file": "melisma-1.0.fwsc",
@@ -2508,7 +2508,7 @@
   }
  },
  "fm-1:swtdr34mz-afk/offworld/v0.5.0/": {
-  "fetchedAt": "2026-12-14T21:09:36.471Z",
+  "fetchedAt": "2026-12-16T00:33:14.040Z",
   "pkg": {
    "url": "https://github.com/swtdr34mz-afk/OFFWORLD/releases/download/v0.6.0/offworld-0.6.0.fwsc",
    "file": "offworld-0.6.0.fwsc",
@@ -2520,7 +2520,7 @@
   }
  },
  "fm-1:alex32125/cardbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.923Z",
+  "fetchedAt": "2026-12-16T00:33:14.076Z",
   "pkg": {
    "url": "https://github.com/alex32125/cardbox/releases/download/v0.6/cardbox_v0.6.fwsc",
    "file": "cardbox_v0.6.fwsc",
@@ -2532,7 +2532,7 @@
   }
  },
  "fm-1:mattkuebrich/patchwerk/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.358Z",
+  "fetchedAt": "2026-12-16T00:33:14.604Z",
   "pkg": {
    "url": "https://github.com/MattKuebrich/patchwerk/releases/download/v1.0.3/patchwerk-v1.0.3.fwsc",
    "file": "patchwerk-v1.0.3.fwsc",
@@ -2544,7 +2544,7 @@
   }
  },
  "fm-1:adamcharleswilsonmusic-code/trumpagotchi/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.401Z",
+  "fetchedAt": "2026-12-16T00:33:14.869Z",
   "pkg": {
    "url": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/releases/download/v1.0.1/trumpagotchi.fwsc",
    "file": "trumpagotchi.fwsc",
@@ -2556,7 +2556,7 @@
   }
  },
  "fm-1:ejtb76/fmlarynx/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.975Z",
+  "fetchedAt": "2026-12-16T00:33:14.555Z",
   "pkg": {
    "url": "https://github.com/ejtb76/FMLarynx/releases/download/v0.4.2/fmlarynx-0.4.2.fwsc",
    "file": "fmlarynx-0.4.2.fwsc",
@@ -2568,7 +2568,7 @@
   }
  },
  "fm-1:acidsound/picovave/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.462Z",
+  "fetchedAt": "2026-12-16T00:33:15.016Z",
   "pkg": {
    "url": "https://github.com/acidsound/picovave/releases/download/12822759/picovave-fm1.fwsc",
    "file": "picovave-fm1.fwsc",
@@ -2580,7 +2580,7 @@
   }
  },
  "fm-1:shan-sherif/fm-1-midi-mania/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.928Z",
+  "fetchedAt": "2026-12-16T00:33:15.323Z",
   "pkg": {
    "url": "https://github.com/shan-sherif/fm-1-midi-mania/releases/download/v0.9.4/midi-mania-0.9.4.fwsc",
    "file": "midi-mania-0.9.4.fwsc",
@@ -2592,7 +2592,7 @@
   }
  },
  "fm-1:kevinelliott/fm-1-agent-deck/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.951Z",
+  "fetchedAt": "2026-12-16T00:33:15.338Z",
   "pkg": {
    "url": "https://github.com/kevinelliott/fm-1-agent-deck/releases/download/v0.7/agtdeck-0.7.fwsc",
    "file": "agtdeck-0.7.fwsc",
@@ -2604,7 +2604,7 @@
   }
  },
  "fm-1:jonludwig1234/stack-trace-arcade-rat-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:38.371Z",
+  "fetchedAt": "2026-12-16T00:33:15.493Z",
   "pkg": {
    "url": "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc",
    "file": "arcade_rat_fm1.fwsc",
@@ -2616,7 +2616,7 @@
   }
  },
  "fm-1:nicodesy06/fm1-move/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.929Z",
+  "fetchedAt": "2026-12-16T00:32:36.926Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/Nicodesy06/FM1-MOVE/master/docs/firmware/sloop-2.5.fwsc",
    "file": "sloop-2.5.fwsc",
@@ -2628,7 +2628,7 @@
   }
  },
  "fm-1:cartesive/fumi-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.665Z",
+  "fetchedAt": "2026-12-16T00:32:35.714Z",
   "pkg": {
    "url": "https://github.com/cartesive/fumi-1/releases/download/fumi-1.1.1/fumi-1.1.1.fwsc",
    "file": "fumi-1.1.1.fwsc",
@@ -2640,7 +2640,7 @@
   }
  },
  "fm-1:devrvega/ind-1/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.488Z",
+  "fetchedAt": "2026-12-16T00:32:40.086Z",
   "pkg": {
    "url": "https://github.com/devrvega/IND-1/releases/download/v1.0.0/ind-1.0.0.fwsc",
    "file": "ind-1.0.0.fwsc",
@@ -2652,7 +2652,7 @@
   }
  },
  "fm-1:deamonslinky/perf-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:00.055Z",
+  "fetchedAt": "2026-12-16T00:32:44.976Z",
   "pkg": {
    "url": "https://github.com/deamonSLINKY/PERF-1/releases/download/v1.1.0/perf1-1.1.0.fwsc",
    "file": "perf1-1.1.0.fwsc",
@@ -2664,7 +2664,7 @@
   }
  },
  "fm-1:eldontyrellcorp/mini-tone/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.114Z",
+  "fetchedAt": "2026-12-16T00:32:45.975Z",
   "pkg": {
    "url": "https://github.com/eldontyrellcorp/Mini-Tone/releases/download/minitone-1.0.5/minitone-1.0.5.fwsc",
    "file": "minitone-1.0.5.fwsc",
@@ -2676,7 +2676,7 @@
   }
  },
  "fm-1:gadlele/fantasma/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.939Z",
+  "fetchedAt": "2026-12-16T00:32:46.634Z",
   "pkg": {
    "url": "https://github.com/Gadlele/Fantasma/releases/download/fantasma-v1.1/Fantasma-1.1.fwsc",
    "file": "Fantasma-1.1.fwsc",
@@ -2688,7 +2688,7 @@
   }
  },
  "fm-1:math0ne/fm1-chord/head/": {
-  "fetchedAt": "2026-12-14T21:08:47.715Z",
+  "fetchedAt": "2026-12-16T00:32:35.920Z",
   "pkg": {
    "url": "https://github.com/math0ne/fm1-chord/releases/download/v0.3/fm1-chord-0.3.fwsc",
    "file": "fm1-chord-0.3.fwsc",
@@ -2700,7 +2700,7 @@
   }
  },
  "fm-1:jsopdebeeck/fm1-delrio/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.551Z",
+  "fetchedAt": "2026-12-16T00:32:50.104Z",
   "pkg": {
    "url": "https://github.com/jsopdebeeck/fm1-delrio/releases/download/v1.0.1/delrio-1.0.1.fwsc",
    "file": "delrio-1.0.1.fwsc",
@@ -2712,7 +2712,7 @@
   }
  },
  "fm-1:hirakos999/modelar/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.174Z",
+  "fetchedAt": "2026-12-16T00:32:48.075Z",
   "pkg": {
    "url": "https://github.com/hirakos999/MODELAR/releases/download/v0.3/modelar-0.3.fwsc",
    "file": "modelar-0.3.fwsc",
@@ -2724,7 +2724,7 @@
   }
  },
  "fm-1:kidbee85-beep/cut-a-dor-release/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.217Z",
+  "fetchedAt": "2026-12-16T00:32:50.777Z",
   "pkg": {
    "url": "https://github.com/kidbee85-beep/cut-a-dor-release/releases/download/v1.2.1/Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
    "file": "Cut-A-Dor-1.2.1-Sensei-FM1.fwsc",
@@ -2736,7 +2736,7 @@
   }
  },
  "fm-1:leonardomirabal/frodhes/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.481Z",
+  "fetchedAt": "2026-12-16T00:32:51.228Z",
   "pkg": {
    "url": "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.19/frodhes-0.9.19-c1.fwsc",
    "file": "frodhes-0.9.19-c1.fwsc",
@@ -2748,7 +2748,7 @@
   }
  },
  "fm-1:putchdev/opn-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.429Z",
+  "fetchedAt": "2026-12-16T00:32:54.468Z",
   "pkg": {
    "url": "https://github.com/putchdev/opn-1/releases/download/v2.0.1/opn1-2.0.1.fwsc",
    "file": "opn1-2.0.1.fwsc",
@@ -2760,7 +2760,7 @@
   }
  },
  "fm-1:llozd/bytemania/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.648Z",
+  "fetchedAt": "2026-12-16T00:32:51.252Z",
   "pkg": {
    "url": "https://github.com/llozd/bytemania/releases/download/v1.3.3/bytemania-1.3.3.fwsc",
    "file": "bytemania-1.3.3.fwsc",
@@ -2772,7 +2772,7 @@
   }
  },
  "fm-1:putchdev/sid-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.628Z",
+  "fetchedAt": "2026-12-16T00:32:54.520Z",
   "pkg": {
    "url": "https://github.com/putchdev/sid-1/releases/download/v1.0.1/sid1-1.0.1.fwsc",
    "file": "sid1-1.0.1.fwsc",
@@ -2784,7 +2784,7 @@
   }
  },
  "fm-1:rcell233/openifw-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.927Z",
+  "fetchedAt": "2026-12-16T00:32:54.973Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/rcell233/OpenIFW-fm1/main/firmware-bin/OpenIFW-FM1-0.4.7-rc1.fwsc",
    "file": "OpenIFW-FM1-0.4.7-rc1.fwsc",
@@ -2796,7 +2796,7 @@
   }
  },
  "fm-1:quixotic7/fizz/head/": {
-  "fetchedAt": "2026-12-14T21:09:10.719Z",
+  "fetchedAt": "2026-12-16T00:32:54.787Z",
   "pkg": {
    "url": "https://github.com/Quixotic7/FIZZ/releases/download/v0.13.0/fizz-0.13.0.fwsc",
    "file": "fizz-0.13.0.fwsc",
@@ -2808,19 +2808,19 @@
   }
  },
  "fm-1:marcgoudy/guru-600/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.330Z",
+  "fetchedAt": "2026-12-16T00:33:00.912Z",
   "pkg": {
-   "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.8.0/guru-600-1.8.0.fwsc",
-   "file": "guru-600-1.8.0.fwsc",
-   "version": "v1.8.0",
+   "url": "https://github.com/MarcGoudy/guru-600/releases/download/v1.9.0/guru-600-1.9.0.fwsc",
+   "file": "guru-600-1.9.0.fwsc",
+   "version": "v1.9.0",
    "source": "release",
    "size": 695828,
-   "sha256": "c74f26a6afa0b3a43c8364ac64f595abc8f69fbd5ddc7c0577cac2c6bec4497d",
+   "sha256": "0d002b618d0fc19c88e2d3e121ed1b1171907d49b1b3c0a49c6c0583dcbac217",
    "product": "FM-1_600600"
   }
  },
  "fm-1:esbenvb/fm1-dx747/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.159Z",
+  "fetchedAt": "2026-12-16T00:33:00.833Z",
   "pkg": {
    "url": "https://github.com/esbenvb/fm1-dx747/releases/download/v0.1/FM1_DX747.fwsc",
    "file": "FM1_DX747.fwsc",
@@ -2832,7 +2832,7 @@
   }
  },
  "fm-1:leeman1982/sloop-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.736Z",
+  "fetchedAt": "2026-12-16T00:33:08.035Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/Leeman1982/sloop-fm1/main/docs/firmware/sloop-2.8.fwsc",
    "file": "sloop-2.8.fwsc",
@@ -2844,7 +2844,7 @@
   }
  },
  "fm-1:chasedeanda/cord-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.859Z",
+  "fetchedAt": "2026-12-16T00:33:11.978Z",
   "pkg": {
    "url": "https://github.com/chasedeanda/cord-fm1/releases/download/v1.0.3/cord-1.0.3.fwsc",
    "file": "cord-1.0.3.fwsc",
@@ -2856,7 +2856,7 @@
   }
  },
  "fm-1:apiel/fm1-tribe/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.959Z",
+  "fetchedAt": "2026-12-16T00:32:37.100Z",
   "pkg": {
    "url": "https://github.com/apiel/fm1-tribe/releases/download/v0.3-beta/tribe-0.3-beta.fwsc",
    "file": "tribe-0.3-beta.fwsc",
@@ -2868,7 +2868,7 @@
   }
  },
  "fm-1:chancethemaker/felucca/head/": {
-  "fetchedAt": "2026-12-14T21:08:49.278Z",
+  "fetchedAt": "2026-12-16T00:32:37.262Z",
   "pkg": {
    "url": "https://github.com/ChanceTheMaker/Felucca/releases/download/v0.9-salt14/felucca-0.9-salt14.fwsc",
    "file": "felucca-0.9-salt14.fwsc",
@@ -2892,7 +2892,7 @@
   }
  },
  "fm-1:actuallysparky/fm-1-unholy-union-generative-drone-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.091Z",
+  "fetchedAt": "2026-12-16T00:32:39.806Z",
   "pkg": {
    "url": "https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware/releases/download/v0.2.3/unholyunion-permutation-0.2.3.fwsc",
    "file": "unholyunion-permutation-0.2.3.fwsc",
@@ -2904,7 +2904,7 @@
   }
  },
  "fm-1:alexanderseel/therefmb1rth/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.186Z",
+  "fetchedAt": "2026-12-16T00:32:39.973Z",
   "pkg": {
    "url": "https://github.com/AlexanderSeel/TheReFmB1rth/releases/download/v0.1.0-beta.18/TheReFmB1rth-experimental.fwsc",
    "file": "TheReFmB1rth-experimental.fwsc",
@@ -2916,7 +2916,7 @@
   }
  },
  "fm-1:megagott/mycelium-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.011Z",
+  "fetchedAt": "2026-12-16T00:32:41.627Z",
   "pkg": {
    "url": "https://github.com/megagott/mycelium-fm1/releases/download/v1.0-test/Mycelium-FM1-1.0.fwsc",
    "file": "Mycelium-FM1-1.0.fwsc",
@@ -2928,7 +2928,7 @@
   }
  },
  "fm-1:chmess/fm1-keyboard-academy/head/": {
-  "fetchedAt": "2026-12-14T21:08:58.660Z",
+  "fetchedAt": "2026-12-16T00:32:44.026Z",
   "pkg": {
    "url": "https://github.com/chmess/fm1-keyboard-academy/releases/download/v0.1.2/FM1_KEYBOARD_ACADEMY_V04.fwsc",
    "file": "FM1_KEYBOARD_ACADEMY_V04.fwsc",
@@ -2940,7 +2940,7 @@
   }
  },
  "fm-1:dzwerg/golana-dz/head/": {
-  "fetchedAt": "2026-12-14T21:09:01.080Z",
+  "fetchedAt": "2026-12-16T00:32:45.974Z",
   "pkg": {
    "url": "https://github.com/dzwerg/Golana-DZ/releases/download/v0.2.2-beta1/felucca-0.2.2-beta1.fwsc",
    "file": "felucca-0.2.2-beta1.fwsc",
@@ -2952,7 +2952,7 @@
   }
  },
  "fm-1:impossibleknot/bongo-cat-studio/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.644Z",
+  "fetchedAt": "2026-12-16T00:32:48.507Z",
   "pkg": {
    "url": "https://github.com/ImpossibleKnot/bongo-cat-studio/releases/download/v0.4.0-rc1/bongo-cat-studio-0.4.0-rc1.fwsc",
    "file": "bongo-cat-studio-0.4.0-rc1.fwsc",
@@ -2964,7 +2964,7 @@
   }
  },
  "fm-1:keyboy250/fm1-x0x-acultur8/head/": {
-  "fetchedAt": "2026-12-14T21:09:05.750Z",
+  "fetchedAt": "2026-12-16T00:32:50.566Z",
   "pkg": {
    "url": "https://github.com/keyboy250/fm1-x0x-acultur8/releases/download/v0.1.60-stoppedtrace/x0x-0.1.59-monosteady.fwsc",
    "file": "x0x-0.1.59-monosteady.fwsc",
@@ -2976,7 +2976,7 @@
   }
  },
  "fm-1:megagott/launchparty-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:07.175Z",
+  "fetchedAt": "2026-12-16T00:32:51.865Z",
   "pkg": {
    "url": "https://github.com/megagott/launchparty-fm1/releases/download/v0.3.2-public/launchparty-0.3.2-public.fwsc",
    "file": "launchparty-0.3.2-public.fwsc",
@@ -2988,7 +2988,7 @@
   }
  },
  "fm-1:slothpallas/mope-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:12.672Z",
+  "fetchedAt": "2026-12-16T00:32:56.323Z",
   "pkg": {
    "url": "https://github.com/slothpallas/mope-1/releases/download/v0.5.0/mope-0.5.0.fwsc",
    "file": "mope-0.5.0.fwsc",
@@ -3000,7 +3000,7 @@
   }
  },
  "fm-1:karlalex732-dotcom/red-mass-vampire-os-for-m-vave-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.604Z",
+  "fetchedAt": "2026-12-16T00:32:59.509Z",
   "pkg": {
    "url": "https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1/releases/download/v0.5.2-beta/RED-MASS-VAMPIRE-OS-v0.5.2-beta-FM1.fwsc",
    "file": "RED-MASS-VAMPIRE-OS-v0.5.2-beta-FM1.fwsc",
@@ -3012,7 +3012,7 @@
   }
  },
  "fm-1:jaeggerr/moondaw-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:18.487Z",
+  "fetchedAt": "2026-12-16T00:33:00.243Z",
   "pkg": {
    "url": "https://github.com/jaeggerr/moondaw-fm1/releases/download/v0.3/moondaw-0.3.fwsc",
    "file": "moondaw-0.3.fwsc",
@@ -3024,7 +3024,7 @@
   }
  },
  "fm-1:charlesvestal/fm1-radio/head/": {
-  "fetchedAt": "2026-12-14T21:09:20.705Z",
+  "fetchedAt": "2026-12-16T00:33:01.927Z",
   "pkg": {
    "url": "https://github.com/charlesvestal/fm1-radio/releases/download/v1.3.1/radio-1.3.1.fwsc",
    "file": "radio-1.3.1.fwsc",
@@ -3048,7 +3048,7 @@
   }
  },
  "fm-1:jrdntnnr/sardab/head/": {
-  "fetchedAt": "2026-12-14T21:09:25.981Z",
+  "fetchedAt": "2026-12-16T00:33:05.236Z",
   "pkg": {
    "url": "https://github.com/jrdntnnr/sardab/releases/download/microtonal-v1.4-preview2/ghoulbox-1.4-microtonal-preview2.fwsc",
    "file": "ghoulbox-1.4-microtonal-preview2.fwsc",
@@ -3060,7 +3060,7 @@
   }
  },
  "fm-1:eremansim/choralrootj-6/head/": {
-  "fetchedAt": "2026-12-14T21:09:26.812Z",
+  "fetchedAt": "2026-12-16T00:33:05.854Z",
   "pkg": {
    "url": "https://github.com/EremanSim/ChoralRootj-6/releases/download/v0.23-j6/choralroot-0.23-j6.fwsc",
    "file": "choralroot-0.23-j6.fwsc",
@@ -3084,7 +3084,7 @@
   }
  },
  "fm-1:emilystgeist/fiendbox/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.219Z",
+  "fetchedAt": "2026-12-16T00:33:06.494Z",
   "pkg": {
    "url": "https://github.com/emilystgeist/fiendbox/releases/download/fiendbox-v0.9/fiendbox-0.9.fwsc",
    "file": "fiendbox-0.9.fwsc",
@@ -3108,7 +3108,7 @@
   }
  },
  "fm-1:ttreu/fm1-glitch/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.724Z",
+  "fetchedAt": "2026-12-16T00:33:09.561Z",
   "pkg": {
    "url": "https://github.com/ttreu/fm1-glitch/releases/download/v0.3.0-beta/FM1-GLITCH.fwsc",
    "file": "FM1-GLITCH.fwsc",
@@ -3120,7 +3120,7 @@
   }
  },
  "fm-1:ttreu/fm1-glider/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.506Z",
+  "fetchedAt": "2026-12-16T00:33:09.446Z",
   "pkg": {
    "url": "https://github.com/ttreu/fm1-glider/releases/download/v0.5.0-beta/FM1-GLIDER.fwsc",
    "file": "FM1-GLIDER.fwsc",
@@ -3132,7 +3132,7 @@
   }
  },
  "fm-1:ttreu/fm1-arphony/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.148Z",
+  "fetchedAt": "2026-12-16T00:33:09.611Z",
   "pkg": {
    "url": "https://github.com/ttreu/fm1-arphony/releases/download/v0.4.0-beta/FM1-ARPHONY.fwsc",
    "file": "FM1-ARPHONY.fwsc",
@@ -3144,7 +3144,7 @@
   }
  },
  "fm-1:78hz/kist/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.239Z",
+  "fetchedAt": "2026-12-16T00:33:11.708Z",
   "pkg": {
    "url": "https://github.com/78Hz/kist/releases/download/v0.3/kist-0.3.fwsc",
    "file": "kist-0.3.fwsc",
@@ -3156,7 +3156,7 @@
   }
  },
  "fm-1:ockm-studio/satie-1/head/": {
-  "fetchedAt": "2026-12-14T21:09:34.298Z",
+  "fetchedAt": "2026-12-16T00:33:11.778Z",
   "pkg": {
    "url": "https://github.com/OCKM-STUDIO/SATIE-1/releases/download/v0.1.3-beta/satie-1-0.1.3-beta.fwsc",
    "file": "satie-1-0.1.3-beta.fwsc",
@@ -3168,7 +3168,7 @@
   }
  },
  "fm-1:nasonliu/retrodash/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.807Z",
+  "fetchedAt": "2026-12-16T00:33:15.113Z",
   "pkg": {
    "url": "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc",
    "file": "retrodash-0.2.0-beta.fwsc",
@@ -3180,11 +3180,11 @@
   }
  },
  "fm-1:m-vave/fm1_open/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.209Z",
+  "fetchedAt": "2026-12-16T00:32:28.557Z",
   "pkg": null
  },
  "fm-1:juanjiant-bit/jiant/head/": {
-  "fetchedAt": "2026-12-14T21:08:40.210Z",
+  "fetchedAt": "2026-12-16T00:32:28.558Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/studio/ear/firmware/felucca-EAR-beta118.fwsc",
    "file": "felucca-EAR-beta118.fwsc",
@@ -3196,11 +3196,11 @@
   }
  },
  "smk-37:milomeowzers/mewcoder-smk37/mewcoder/": {
-  "fetchedAt": "2026-12-14T21:08:45.919Z",
+  "fetchedAt": "2026-12-16T00:32:34.489Z",
   "pkg": null
  },
  "fm-1:hericdk/winampfm/head/": {
-  "fetchedAt": "2026-12-14T21:08:42.668Z",
+  "fetchedAt": "2026-12-16T00:32:31.205Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/hericdk/winampFM/HEAD/release/winampfm-0.12.fwsc",
    "file": "winampfm-0.12.fwsc",
@@ -3212,91 +3212,91 @@
   }
  },
  "smk-37:milomeowzers/mewcoder-smk37/harmoniser/": {
-  "fetchedAt": "2026-12-14T21:08:46.096Z",
+  "fetchedAt": "2026-12-16T00:32:34.687Z",
   "pkg": null
  },
  "smk-37:milomeowzers/mewcoder-smk37/head/": {
-  "fetchedAt": "2026-12-14T21:08:46.263Z",
+  "fetchedAt": "2026-12-16T00:32:34.700Z",
   "pkg": null
  },
  "fm-1:novalenti/fm1-polyseq/head/": {
-  "fetchedAt": "2026-12-14T21:08:48.316Z",
+  "fetchedAt": "2026-12-16T00:32:36.405Z",
   "pkg": null
  },
  "fm-1:charlesvestal/fm1-velocity/head/": {
-  "fetchedAt": "2026-12-14T21:08:49.836Z",
+  "fetchedAt": "2026-12-16T00:32:37.632Z",
   "pkg": null
  },
  "fm-1:cmlarsen/fm1-rocket-os/head/": {
-  "fetchedAt": "2026-12-14T21:08:50.021Z",
+  "fetchedAt": "2026-12-16T00:32:37.658Z",
   "pkg": null
  },
  "fm-1:rustypawz/fm1-hyp1/head/": {
-  "fetchedAt": "2026-12-14T21:08:51.475Z",
+  "fetchedAt": "2026-12-16T00:32:38.698Z",
   "pkg": null
  },
  "fm-1:rustypawz/fm1-hyp1/main/lof1": {
-  "fetchedAt": "2026-12-14T21:08:51.630Z",
+  "fetchedAt": "2026-12-16T00:32:38.766Z",
   "pkg": null
  },
  "fm-1:rustypawz/fm1-hyp1/main/eco1": {
-  "fetchedAt": "2026-12-14T21:08:51.706Z",
+  "fetchedAt": "2026-12-16T00:32:38.916Z",
   "pkg": null
  },
  "fm-1:rustypawz/fm1-hyp1/main/grav1": {
-  "fetchedAt": "2026-12-14T21:08:52.121Z",
+  "fetchedAt": "2026-12-16T00:32:38.963Z",
   "pkg": null
  },
  "fm-1:anonymousacademe/fm-1-tripdeck/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.162Z",
+  "fetchedAt": "2026-12-16T00:32:39.888Z",
   "pkg": null
  },
  "fm-1:erikdevos/glitchbox/head/": {
-  "fetchedAt": "2026-12-14T21:08:53.906Z",
+  "fetchedAt": "2026-12-16T00:32:40.690Z",
   "pkg": null
  },
  "fm-1:gaumondp/patricktronics/head/": {
-  "fetchedAt": "2026-12-14T21:08:54.794Z",
+  "fetchedAt": "2026-12-16T00:32:41.196Z",
   "pkg": null
  },
  "fm-1:kemsthesage/reggae-os/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.237Z",
+  "fetchedAt": "2026-12-16T00:32:41.665Z",
   "pkg": null
  },
  "fm-1:tensor-programming/fm1-t1/head/": {
-  "fetchedAt": "2026-12-14T21:08:55.926Z",
+  "fetchedAt": "2026-12-16T00:32:42.211Z",
   "pkg": null
  },
  "fm-1:johnskiller/driftseq/head/": {
-  "fetchedAt": "2026-12-14T21:08:56.094Z",
+  "fetchedAt": "2026-12-16T00:32:42.295Z",
   "pkg": null
  },
  "fm-1:tradiuz/fm1-barge/head/": {
-  "fetchedAt": "2026-12-14T21:08:56.735Z",
+  "fetchedAt": "2026-12-16T00:32:42.602Z",
   "pkg": null
  },
  "fm-1:benbadio/morpheus-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.471Z",
+  "fetchedAt": "2026-12-16T00:32:43.244Z",
   "pkg": null
  },
  "fm-1:chinotto1/unibox/head/": {
-  "fetchedAt": "2026-12-14T21:08:58.362Z",
+  "fetchedAt": "2026-12-16T00:32:43.953Z",
   "pkg": null
  },
  "fm-1:d0pe1/md-one/head/": {
-  "fetchedAt": "2026-12-14T21:08:59.132Z",
+  "fetchedAt": "2026-12-16T00:32:44.321Z",
   "pkg": null
  },
  "fm-1:i-am-maxpower/drift-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:03.633Z",
+  "fetchedAt": "2026-12-16T00:32:48.291Z",
   "pkg": null
  },
  "fm-1:davidpryan/witchbox/head/": {
-  "fetchedAt": "2026-12-14T21:08:59.210Z",
+  "fetchedAt": "2026-12-16T00:32:44.632Z",
   "pkg": null
  },
  "fm-1:aveycole/fm1-field/head/": {
-  "fetchedAt": "2026-12-14T21:08:57.271Z",
+  "fetchedAt": "2026-12-16T00:32:43.075Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/AveyCole/FM1-Field/HEAD/docs/firmware/field-0.1.19-alpha.fwsc",
    "file": "field-0.1.19-alpha.fwsc",
@@ -3308,15 +3308,15 @@
   }
  },
  "fm-1:marcocasanova00/amaru-os/head/": {
-  "fetchedAt": "2026-12-14T21:09:06.925Z",
+  "fetchedAt": "2026-12-16T00:32:51.632Z",
   "pkg": null
  },
  "fm-1:narti-live/fm1-fm-plaits/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.234Z",
+  "fetchedAt": "2026-12-16T00:32:52.775Z",
   "pkg": null
  },
  "fm-1:ollienicklinuk/switchblade/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.614Z",
+  "fetchedAt": "2026-12-16T00:32:53.793Z",
   "pkg": {
    "url": "https://github.com/OllieNicklinUK/switchblade/releases/download/v2.0/switchblade-2.0.fwsc",
    "file": "switchblade-2.0.fwsc",
@@ -3328,15 +3328,15 @@
   }
  },
  "fm-1:norfolkhacker/braindancer/head/": {
-  "fetchedAt": "2026-12-14T21:09:08.497Z",
+  "fetchedAt": "2026-12-16T00:32:52.953Z",
   "pkg": null
  },
  "fm-1:joshbartlettband-web/album-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:09.822Z",
+  "fetchedAt": "2026-12-16T00:32:53.894Z",
   "pkg": null
  },
  "fm-1:jamesusmusic/fm1-studio-tess/head/": {
-  "fetchedAt": "2026-12-14T21:09:04.208Z",
+  "fetchedAt": "2026-12-16T00:32:49.109Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/jamesusmusic/fm1-studio-tess/HEAD/performance6/firmware-candidates/studio-melodee-tess-1.4.1-dual-performance6.fwsc",
    "file": "studio-melodee-tess-1.4.1-dual-performance6.fwsc",
@@ -3348,15 +3348,15 @@
   }
  },
  "fm-1:sinscum/dirge/head/": {
-  "fetchedAt": "2026-12-14T21:09:12.231Z",
+  "fetchedAt": "2026-12-16T00:32:56.129Z",
   "pkg": null
  },
  "fm-1:sirpearson/fm-1-monomachine/head/": {
-  "fetchedAt": "2026-12-14T21:09:12.481Z",
+  "fetchedAt": "2026-12-16T00:32:56.227Z",
   "pkg": null
  },
  "fm-1:spiralfractalplugins/spiralfm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.386Z",
+  "fetchedAt": "2026-12-16T00:32:56.522Z",
   "pkg": null
  },
  "fm-1:ruppert/organvave-1/head/": {
@@ -3364,7 +3364,7 @@
   "pkg": null
  },
  "fm-1:rosen-wav/more-chords-m-vave-fm-1-custom-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:09:11.201Z",
+  "fetchedAt": "2026-12-16T00:32:55.264Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/rosen-wav/more-chords-M-VAVE-FM-1-Custom-Firmware/HEAD/site/firmware/more-chords-v61-94860e05c005.fwsc",
    "file": "more-chords-v61-94860e05c005.fwsc",
@@ -3376,91 +3376,91 @@
   }
  },
  "fm-1:thebrodi/fm1-haave/head/": {
-  "fetchedAt": "2026-12-14T21:09:13.799Z",
+  "fetchedAt": "2026-12-16T00:32:57.207Z",
   "pkg": null
  },
  "fm-1:twaroshinto/aether/head/": {
-  "fetchedAt": "2026-12-14T21:09:14.297Z",
+  "fetchedAt": "2026-12-16T00:32:57.519Z",
   "pkg": null
  },
  "fm-1:thefriendlyhedgehog/fm-cat1/head/": {
-  "fetchedAt": "2026-12-14T21:09:14.128Z",
+  "fetchedAt": "2026-12-16T00:32:57.416Z",
   "pkg": null
  },
  "fm-1:vaayaa/rift-fw/head/": {
-  "fetchedAt": "2026-12-14T21:09:14.704Z",
+  "fetchedAt": "2026-12-16T00:32:57.768Z",
   "pkg": null
  },
  "fm-1:zisonzishen/crate-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:15.581Z",
+  "fetchedAt": "2026-12-16T00:32:58.350Z",
   "pkg": null
  },
  "fm-1:orbitator/oneclick-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.631Z",
+  "fetchedAt": "2026-12-16T00:32:59.682Z",
   "pkg": null
  },
  "fm-1:mighty-stack444/chords-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.743Z",
+  "fetchedAt": "2026-12-16T00:32:59.868Z",
   "pkg": null
  },
  "fm-1:joakimskurk/fm1mello/head/": {
-  "fetchedAt": "2026-12-14T21:09:17.902Z",
+  "fetchedAt": "2026-12-16T00:33:00.062Z",
   "pkg": null
  },
  "fm-1:mykeln/fm1-rift/head/": {
-  "fetchedAt": "2026-12-14T21:09:18.981Z",
+  "fetchedAt": "2026-12-16T00:33:00.581Z",
   "pkg": null
  },
  "fm-1:tulpasoftworks/quod/head/": {
-  "fetchedAt": "2026-12-14T21:09:14.377Z",
+  "fetchedAt": "2026-12-16T00:32:57.638Z",
   "pkg": null
  },
  "fm-1:beashoko/april-os/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.502Z",
+  "fetchedAt": "2026-12-16T00:33:00.992Z",
   "pkg": null
  },
  "fm-1:zvenson/fm1doom/head/": {
-  "fetchedAt": "2026-12-14T21:09:19.827Z",
+  "fetchedAt": "2026-12-16T00:33:01.339Z",
   "pkg": null
  },
  "fm-1:keitark/fm1-mdx/head/": {
-  "fetchedAt": "2026-12-14T21:09:20.288Z",
+  "fetchedAt": "2026-12-16T00:33:01.455Z",
   "pkg": null
  },
  "fm-1:keitark/fm1-nes/head/": {
-  "fetchedAt": "2026-12-14T21:09:20.507Z",
+  "fetchedAt": "2026-12-16T00:33:01.679Z",
   "pkg": null
  },
  "fm-1:keitark/fm1-doom/head/": {
-  "fetchedAt": "2026-12-14T21:09:20.684Z",
+  "fetchedAt": "2026-12-16T00:33:01.899Z",
   "pkg": null
  },
  "fm-1:deadactive/fmdj/head/": {
-  "fetchedAt": "2026-12-14T21:09:22.831Z",
+  "fetchedAt": "2026-12-16T00:33:03.077Z",
   "pkg": null
  },
  "fm-1:johnskiller/fm1-ctrl/head/": {
-  "fetchedAt": "2026-12-14T21:09:22.250Z",
+  "fetchedAt": "2026-12-16T00:33:02.834Z",
   "pkg": null
  },
  "fm-1:joolo09/noct-fm/head/": {
-  "fetchedAt": "2026-12-14T21:09:22.999Z",
+  "fetchedAt": "2026-12-16T00:33:03.261Z",
   "pkg": null
  },
  "fm-1:notakerbal/threadboard-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.431Z",
+  "fetchedAt": "2026-12-16T00:33:03.568Z",
   "pkg": null
  },
  "fm-1:kiwi3p/fm1-deal-or-no-deal/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.053Z",
+  "fetchedAt": "2026-12-16T00:33:03.325Z",
   "pkg": null
  },
  "fm-1:rfb/fm1-time-signal-source/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.573Z",
+  "fetchedAt": "2026-12-16T00:33:03.661Z",
   "pkg": null
  },
  "smk-37:edco/jellybean-37/head/": {
-  "fetchedAt": "2026-12-14T21:09:24.220Z",
+  "fetchedAt": "2026-12-16T00:33:03.949Z",
   "pkg": null
  },
  "smk-37:milomeowzers/sloop-smk37/head/": {
@@ -3472,31 +3472,31 @@
   "pkg": null
  },
  "smk-37:genkigenki/vector37/head/": {
-  "fetchedAt": "2026-12-14T21:09:23.908Z",
+  "fetchedAt": "2026-12-16T00:33:03.899Z",
   "pkg": null
  },
  "fm-1:gadlele/pelucco/head/": {
-  "fetchedAt": "2026-12-14T21:09:24.654Z",
+  "fetchedAt": "2026-12-16T00:33:04.305Z",
   "pkg": null
  },
  "fm-1:tamabotmusic/tamampe/head/": {
-  "fetchedAt": "2026-12-14T21:09:25.294Z",
+  "fetchedAt": "2026-12-16T00:33:05.128Z",
   "pkg": null
  },
  "fm-1:runestone74/simorgh/head/": {
-  "fetchedAt": "2026-12-14T21:09:26.169Z",
+  "fetchedAt": "2026-12-16T00:33:05.481Z",
   "pkg": null
  },
  "smk-37:amalahama/smk37-firmware-custom-mod/head/": {
-  "fetchedAt": "2026-12-14T21:09:24.272Z",
+  "fetchedAt": "2026-12-16T00:33:04.002Z",
   "pkg": null
  },
  "fm-1:izumoe/yanfei/head/": {
-  "fetchedAt": "2026-12-14T21:09:26.302Z",
+  "fetchedAt": "2026-12-16T00:33:05.525Z",
   "pkg": null
  },
  "fm-1:briwil/felucca/head/": {
-  "fetchedAt": "2026-12-14T21:09:26.770Z",
+  "fetchedAt": "2026-12-16T00:33:05.831Z",
   "pkg": null
  },
  "fm-1:tristanosuriani/fel-tracker/head/": {
@@ -3504,27 +3504,27 @@
   "pkg": null
  },
  "fm-1:synthi/fm1-1971/head/": {
-  "fetchedAt": "2026-12-14T21:09:27.109Z",
+  "fetchedAt": "2026-12-16T00:33:05.879Z",
   "pkg": null
  },
  "fm-1:jb-interactive/felucca-meow/head/": {
-  "fetchedAt": "2026-12-14T21:09:27.287Z",
+  "fetchedAt": "2026-12-16T00:33:06.139Z",
   "pkg": null
  },
  "fm-1:davydegravy/teachie-beachie-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:29.932Z",
+  "fetchedAt": "2026-12-16T00:33:08.190Z",
   "pkg": null
  },
  "fm-1:jonbenderr/fm1-p6/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.000Z",
+  "fetchedAt": "2026-12-16T00:33:09.029Z",
   "pkg": null
  },
  "fm-1:y6zkcqnf5r-hue/fm1-trawler/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.022Z",
+  "fetchedAt": "2026-12-16T00:33:09.076Z",
   "pkg": null
  },
  "fm-1:jukejutsu/fm2000/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.207Z",
+  "fetchedAt": "2026-12-16T00:33:09.109Z",
   "pkg": null
  },
  "fm-1:raydnoper/fm1-fomnium/head/": {
@@ -3532,15 +3532,15 @@
   "pkg": null
  },
  "fm-1:gadlele/cosmos/head/": {
-  "fetchedAt": "2026-12-14T21:09:31.489Z",
+  "fetchedAt": "2026-12-16T00:33:09.360Z",
   "pkg": null
  },
  "fm-1:callieschmallie/beetroot-tempura/head/": {
-  "fetchedAt": "2026-12-14T21:09:32.899Z",
+  "fetchedAt": "2026-12-16T00:33:10.639Z",
   "pkg": null
  },
  "fm-1:friendsmakenoise-prog/fm1-pocket-sampler/head/": {
-  "fetchedAt": "2026-12-14T21:09:30.840Z",
+  "fetchedAt": "2026-12-16T00:33:08.667Z",
   "pkg": {
    "url": "https://raw.githubusercontent.com/friendsmakenoise-prog/fm1-pocket-sampler/HEAD/hardware/ac791n/reference/FM803_authenticated_playable.fwsc",
    "file": "FM803_authenticated_playable.fwsc",
@@ -3552,11 +3552,11 @@
   }
  },
  "fm-1:odshech/microton/head/": {
-  "fetchedAt": "2026-12-14T21:09:33.994Z",
+  "fetchedAt": "2026-12-16T00:33:11.363Z",
   "pkg": null
  },
  "fm-1:snpwball/fm1-neverhood/head/": {
-  "fetchedAt": "2026-12-14T21:09:37.446Z",
+  "fetchedAt": "2026-12-16T00:33:14.955Z",
   "pkg": null
  },
  "fm-1:28spawn/m-vave-pocket-amp-onyx/head/": {
@@ -3564,7 +3564,7 @@
   "pkg": null
  },
  "fm-1:echoe/argo_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:50.746Z",
+  "fetchedAt": "2026-12-16T00:32:37.989Z",
   "pkg": {
    "url": "https://github.com/echoe/argo_fm1/releases/download/v1.8.8/argo-1.8.8.fwsc",
    "file": "argo-1.8.8.fwsc",
@@ -3576,7 +3576,7 @@
   }
  },
  "fm-1:ruppert/organvave/head/": {
-  "fetchedAt": "2026-12-14T21:09:11.545Z",
+  "fetchedAt": "2026-12-16T00:32:55.490Z",
   "pkg": {
    "url": "https://github.com/ruppert/organvave/releases/download/v.1.1.0/organvave-fm1-v1.1.0.fwsc",
    "file": "organvave-fm1-v1.1.0.fwsc",
@@ -3588,7 +3588,7 @@
   }
  },
  "fm-1:perilcrosser/perilcrosser-fm1/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.956Z",
+  "fetchedAt": "2026-12-16T00:33:14.270Z",
   "pkg": {
    "url": "https://github.com/PerilCrosser/perilcrosser-fm1/releases/download/v1.1.0/perilcrosser-1.1.0.fwsc",
    "file": "perilcrosser-1.1.0.fwsc",
@@ -3600,7 +3600,7 @@
   }
  },
  "fm-1:xrcstrecords/fm1-xchord/head/": {
-  "fetchedAt": "2026-12-14T21:09:36.972Z",
+  "fetchedAt": "2026-12-16T00:33:14.462Z",
   "pkg": {
    "url": "https://github.com/xrcstrecords/fm1-xchord/releases/download/v0.4.4/xchord-0.4.4.fwsc",
    "file": "xchord-0.4.4.fwsc",
@@ -3612,7 +3612,7 @@
   }
  },
  "fm-1:texasradio/bb-bob-firmware/head/": {
-  "fetchedAt": "2026-12-14T21:09:38.389Z",
+  "fetchedAt": "2026-12-16T00:33:15.765Z",
   "pkg": {
    "url": "https://github.com/TexasRADIO/bb-bob-firmware/releases/download/r51/BB-BOB-r51-full.fwsc",
    "file": "BB-BOB-r51-full.fwsc",
@@ -3624,15 +3624,15 @@
   }
  },
  "fm-1:tristanosuriani/bluehare/head/": {
-  "fetchedAt": "2026-12-14T21:09:25.857Z",
+  "fetchedAt": "2026-12-16T00:33:05.173Z",
   "pkg": null
  },
  "fm-1:raydnoper/fm1-jambox/head/": {
-  "fetchedAt": "2026-12-14T21:09:30.792Z",
+  "fetchedAt": "2026-12-16T00:33:08.666Z",
   "pkg": null
  },
  "fm-1:daemon-summoner/fm1-soundplant/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.280Z",
+  "fetchedAt": "2026-12-16T00:33:06.691Z",
   "pkg": {
    "url": "https://github.com/daemon-summoner/fm1-soundplant/releases/download/v2.2.0/soundplant-2.2.0.fwsc",
    "file": "soundplant-2.2.0.fwsc",
@@ -3644,15 +3644,39 @@
   }
  },
  "fm-1:du-song/fm1-sizhu/head/": {
-  "fetchedAt": "2026-12-14T21:09:28.585Z",
+  "fetchedAt": "2026-12-16T00:33:06.916Z",
   "pkg": {
-   "url": "https://github.com/du-song/fm1-sizhu/releases/download/sz0048/sizhu-sz0048.fwsc",
-   "file": "sizhu-sz0048.fwsc",
-   "version": "sz0048",
+   "url": "https://github.com/du-song/fm1-sizhu/releases/download/sz0049/sizhu-sz0049.fwsc",
+   "file": "sizhu-sz0049.fwsc",
+   "version": "sz0049",
    "source": "release",
    "size": 612216,
-   "sha256": "1a2518888b6004bd69377a6fbd4271471fc62c9260ac846b885183dc42a628d4",
-   "product": "FM-1_89640048"
+   "sha256": "ea9d30046adbaf44001b13e8162ebaa87dafd18fd0a99a414b6384195cb4215a",
+   "product": "FM-1_89640049"
+  }
+ },
+ "fm-1:jianniscamel/camel-groove/head/": {
+  "fetchedAt": "2026-12-16T00:33:07.027Z",
+  "pkg": {
+   "url": "https://github.com/JiannisCamel/camel-groove/releases/download/v0.2.45-beta/camel-groove-0.2.45-beta.fwsc",
+   "file": "camel-groove-0.2.45-beta.fwsc",
+   "version": "v0.2.45-beta",
+   "source": "release",
+   "size": 609817,
+   "sha256": "bcfd9b71da3349ef6c2d44a0b65d84605d2f81ddd37d99224fe8662586eb3bb9",
+   "product": "FM-1_302"
+  }
+ },
+ "fm-1:marcvannuffel/muckefm/head/": {
+  "fetchedAt": "2026-12-16T00:33:07.098Z",
+  "pkg": {
+   "url": "https://github.com/marcvannuffel/MuckeFM/releases/download/v0.1.0/muckefm-fm1.fwsc",
+   "file": "muckefm-fm1.fwsc",
+   "version": "v0.1.0",
+   "source": "release",
+   "size": 612223,
+   "sha256": "3f0b89c5a3fc11785bbedac5ce55ed4025f086e7e081b978bc5ead69781d6895",
+   "product": "FM-1_6633000100"
   }
  }
 }

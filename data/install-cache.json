@@ -1084,11 +1084,11 @@
   "page": "https://juanjiant-bit.github.io/JIANT/webapp/installer/"
  },
  "m-vave/fm-1/perilcrosser|https://www.perilcrosser.com": {
-  "fetchedAt": "2026-12-08T15:40:22.387Z",
+  "fetchedAt": "2026-12-16T00:33:16.318Z",
   "page": "https://perilcrosser.github.io/perilcrosser-fm1/install/"
  },
  "m-vave/fm-1/organvave-1|https://ruppert.github.io/organvave/": {
-  "fetchedAt": "2026-12-08T15:40:22.386Z",
+  "fetchedAt": "2026-12-16T00:33:16.317Z",
   "page": null
  },
  "m-vave/fm-1/fm1-xchord|https://xrcstrecords.github.io/fm1-xchord/": {
@@ -1110,5 +1110,13 @@
  "m-vave/fm-1/sizhu|https://sizhu.rollingcode.org": {
   "fetchedAt": "2026-12-14T21:10:08.941Z",
   "page": "https://sizhu.rollingcode.org/#firmware"
+ },
+ "m-vave/fm-1/mucke-fm|": {
+  "fetchedAt": "2026-12-16T00:33:16.318Z",
+  "page": "https://marcvannuffel.github.io/MuckeFM/install/"
+ },
+ "m-vave/fm-1/camel-groove|": {
+  "fetchedAt": "2026-12-16T00:33:16.317Z",
+  "page": null
  }
 }

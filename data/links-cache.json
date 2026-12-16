@@ -4357,14 +4357,14 @@
   }
  },
  "perilcrosser/perilcrosser-fm1/head/": {
-  "fetchedAt": "2026-12-08T15:38:37.821Z",
+  "fetchedAt": "2026-12-16T00:31:23.600Z",
   "links": {
    "play": "https://emu.perilcrosser.com/",
    "manual": "https://perilcrosser.github.io/perilcrosser-fm1/manual/"
   }
  },
  "ruppert/organvave/head/": {
-  "fetchedAt": "2026-12-08T15:38:37.932Z",
+  "fetchedAt": "2026-12-16T00:31:23.781Z",
   "links": {
    "play": "https://ruppert.github.io/organvave/emu/",
    "editor": "https://ruppert.github.io/organvave/editor/"
@@ -4436,5 +4436,17 @@
  "du-song/fm1-sizhu/head/": {
   "fetchedAt": "2026-12-14T21:08:29.477Z",
   "links": {}
+ },
+ "marcvannuffel/muckefm/head/": {
+  "fetchedAt": "2026-12-16T00:31:24.081Z",
+  "links": {
+   "play": "https://marcvannuffel.github.io/MuckeFM/demo/"
+  }
+ },
+ "jianniscamel/camel-groove/head/": {
+  "fetchedAt": "2026-12-16T00:31:24.107Z",
+  "links": {
+   "manual": "https://github.com/JiannisCamel/camel-groove/blob/HEAD/docs/CAMEL-XOX_USER_GUIDE.md"
+  }
  }
 }

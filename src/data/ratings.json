@@ -15,6 +15,10 @@
   "average": 3,
   "count": 1
  },
+ "m-vave/fm-1/felucca": {
+  "average": 3,
+  "count": 1
+ },
  "m-vave/fm-1/fm-1-chimera-vocal": {
   "average": 5,
   "count": 1
@@ -43,11 +47,19 @@
   "average": 5,
   "count": 1
  },
+ "m-vave/fm-1/shrub": {
+  "average": 5,
+  "count": 1
+ },
  "m-vave/pocket-amp/pendel": {
   "average": 5,
   "count": 1
  },
  "m-vave/pocket-amp/pocket-onyx": {
+  "average": 5,
+  "count": 1
+ },
+ "m-vave/smk-37/fm1-to-smk37": {
   "average": 5,
   "count": 1
  },
