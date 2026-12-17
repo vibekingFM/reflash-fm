@@ -4371,7 +4371,7 @@
   }
  },
  "xrcstrecords/fm1-xchord/head/": {
-  "fetchedAt": "2026-12-09T18:02:53.776Z",
+  "fetchedAt": "2026-12-17T11:04:08.469Z",
   "links": {}
  },
  "p-n-e-m/pnem-tracker-ce/head/": {
@@ -4447,6 +4447,24 @@
   "fetchedAt": "2026-12-16T00:31:24.107Z",
   "links": {
    "manual": "https://github.com/JiannisCamel/camel-groove/blob/HEAD/docs/CAMEL-XOX_USER_GUIDE.md"
+  }
+ },
+ "fantasmoslam/paleotone/head/": {
+  "fetchedAt": "2026-12-17T11:04:07.989Z",
+  "links": {
+   "play": "https://fantasmoslam.github.io/Paleotone/webapp/emu/",
+   "editor": "https://fantasmoslam.github.io/Paleotone/webapp/editor/",
+   "manual": "https://fantasmoslam.github.io/Paleotone/webapp/guide/"
+  }
+ },
+ "davydegravy/tater-coralflower-8.0.1-fm1/head/": {
+  "fetchedAt": "2026-12-17T11:04:08.336Z",
+  "links": {}
+ },
+ "davydegravy/tater-sloop2/head/": {
+  "fetchedAt": "2026-12-17T11:04:08.484Z",
+  "links": {
+   "editor": "https://davydegravy.github.io/tater-sloop2/webapp/editor/"
   }
  }
 }

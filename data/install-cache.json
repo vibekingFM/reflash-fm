@@ -1092,11 +1092,11 @@
   "page": null
  },
  "m-vave/fm-1/fm1-xchord|https://xrcstrecords.github.io/fm1-xchord/": {
-  "fetchedAt": "2026-12-09T18:05:37.879Z",
+  "fetchedAt": "2026-12-17T11:05:02.968Z",
   "page": null
  },
  "m-vave/fm-1/switch-blade|https://ollienicklin.com/switchblade/": {
-  "fetchedAt": "2026-12-09T18:05:37.878Z",
+  "fetchedAt": "2026-12-17T11:05:02.881Z",
   "page": null
  },
  "m-vave/fm-1/bb-bob-firmware|https://thebigbeat.app/bb-bob/about/": {
@@ -1117,6 +1117,18 @@
  },
  "m-vave/fm-1/camel-groove|": {
   "fetchedAt": "2026-12-16T00:33:16.317Z",
+  "page": null
+ },
+ "m-vave/fm-1/paleotone|https://fantasmoslam.github.io/Paleotone/": {
+  "fetchedAt": "2026-12-17T11:05:02.880Z",
+  "page": "https://fantasmoslam.github.io/Paleotone/webapp/installer/"
+ },
+ "m-vave/fm-1/tater-for-coralflower-8-0-1|https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/": {
+  "fetchedAt": "2026-12-17T11:05:02.882Z",
+  "page": "https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/"
+ },
+ "m-vave/fm-1/tater-for-sloop-2-8-5|https://davydegravy.github.io/tater-sloop2/webapp/installer/": {
+  "fetchedAt": "2026-12-17T11:05:02.882Z",
   "page": null
  }
 }

@@ -570,9 +570,9 @@
   "capturedAt": "2026-12-10T19:57:06.689Z"
  },
  "m-vave/fm-1/camel-groove": {
-  "sha256": "bcfd9b71da3349ef6c2d44a0b65d84605d2f81ddd37d99224fe8662586eb3bb9",
-  "version": "v0.2.45-beta",
+  "sha256": "b3cc5b4d3745c69859f662ace13cbfe4c096056fc3f39155ffe33a7133ddbcf6",
+  "version": "v0.2.59-beta",
   "file": "screens/m-vave/fm-1/camel-groove.png",
-  "capturedAt": "2026-12-16T15:32:22.691Z"
+  "capturedAt": "2026-12-17T11:07:22.200Z"
  }
 }

@@ -214,7 +214,7 @@
   "h": 1040
  },
  "https://raw.githubusercontent.com/francoisgeorgy/microfreak-reverse/master/public/logo512.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 512,
   "h": 512
@@ -404,7 +404,7 @@
   "h": 894
  },
  "https://raw.githubusercontent.com/KaiDrange/OctaChainer/master/resources/octachainer-logo.png": {
-  "checkedAt": "2026-12-13T19:17:50.494Z",
+  "checkedAt": "2026-12-17T11:05:03.797Z",
   "state": "ok",
   "w": 100,
   "h": 100
@@ -3512,37 +3512,37 @@
   "h": 480
  },
  "/screens/m-vave/fm-1/perilcrosser.png": {
-  "checkedAt": "2026-12-13T19:17:50.637Z",
+  "checkedAt": "2026-12-17T11:05:03.896Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "https://raw.githubusercontent.com/xrcstrecords/fm1-xchord/main/docs/img/screen.png": {
-  "checkedAt": "2026-12-13T19:17:50.637Z",
+  "checkedAt": "2026-12-17T11:05:03.896Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "https://github.com/9m6ck5g5sd-spec.png?size=96": {
-  "checkedAt": "2026-12-13T19:17:50.606Z",
+  "checkedAt": "2026-12-17T11:05:03.880Z",
   "state": "ok",
   "w": 420,
   "h": 420
  },
  "https://shrub.audio/art/screens/serum-2-filters.png": {
-  "checkedAt": "2026-12-13T19:17:50.745Z",
+  "checkedAt": "2026-12-17T11:05:03.903Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "https://shrub.audio/art/screens/wavetables-in-3d.png": {
-  "checkedAt": "2026-12-13T19:17:50.735Z",
+  "checkedAt": "2026-12-17T11:05:03.897Z",
   "state": "ok",
   "w": 480,
   "h": 480
  },
  "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/docs/images/patcher-0.1.0-done.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 2080,
   "h": 1280
@@ -3554,7 +3554,7 @@
   "h": 591
  },
  "https://raw.githubusercontent.com/stampman3000-jpg/mpc-tributary/HEAD/screenshots/tributary.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.795Z",
   "state": "ok",
   "w": 1280,
   "h": 628
@@ -3804,61 +3804,59 @@
   "h": 697
  },
  "https://raw.githubusercontent.com/jmamma/MCL/master/docs/manual/assets/images/megacommand_gui.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 1641,
   "h": 1086
  },
  "https://raw.githubusercontent.com/juanjiant-bit/JIANT/HEAD/web/studio/ear/img/screen-home.png": {
-  "checkedAt": "2026-12-13T19:17:50.503Z",
+  "checkedAt": "2026-12-17T11:05:03.817Z",
   "state": "ok",
   "w": 240,
   "h": 240
  },
  "https://raw.githubusercontent.com/FatRodzianko/Modular-Trackular/master/patch/colorsong/images/firmware_comparison.png": {
-  "checkedAt": "2026-12-13T19:17:50.598Z",
+  "checkedAt": "2026-12-17T11:05:03.877Z",
   "state": "ok",
   "w": 1992,
   "h": 668
  },
  "https://raw.githubusercontent.com/pichenettes/eurorack/HEAD/yarns/scale_editor/static/bg_main.jpg": {
-  "checkedAt": "2026-12-13T19:17:50.513Z",
+  "checkedAt": "2026-12-17T11:05:03.873Z",
   "state": "ok",
   "w": 813,
   "h": 948
  },
  "https://raw.githubusercontent.com/DigiAlchemydsp/Tone-FX/master/DIGITAKT%20PORT/digi1_mods-main/docs/img/digipoly_trig.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 512,
   "h": 256
  },
  "https://raw.githubusercontent.com/stampman3000-jpg/rytm-builder/master/src-tauri/icons/icon.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 512,
   "h": 512
  },
  "https://beatops.io/assets/images/og-v3/og-default.png": {
-  "checkedAt": "2026-12-13T19:17:50.749Z",
+  "checkedAt": "2026-12-17T11:05:03.904Z",
   "state": "ok",
   "w": 1200,
   "h": 630
  },
  "https://raw.githubusercontent.com/daemon-summoner/fm1-soundplant/main/docs/img/screen-beat-playing.png": {
-  "checkedAt": "2026-12-13T19:17:50.608Z",
-  "state": "ok",
-  "w": 480,
-  "h": 480
+  "checkedAt": "2026-12-17T11:05:03.887Z",
+  "state": "broken"
  },
  "https://raw.githubusercontent.com/timhastie/octa-panel/master/docs/img/workbench-remix.png": {
-  "checkedAt": "2026-12-13T19:17:50.482Z",
+  "checkedAt": "2026-12-17T11:05:03.796Z",
   "state": "ok",
   "w": 3420,
   "h": 2044
  },
  "https://raw.githubusercontent.com/sloppyjoo/freeplay/main/site/img/poster.webp": {
-  "checkedAt": "2026-12-13T19:17:50.766Z",
+  "checkedAt": "2026-12-17T11:05:03.911Z",
   "state": "ok",
   "w": 1400,
   "h": 990
@@ -3898,5 +3896,17 @@
   "state": "ok",
   "w": 1200,
   "h": 630
+ },
+ "/screens/m-vave/fm-1/camel-groove.png": {
+  "checkedAt": "2026-12-17T11:05:03.895Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/davydegravy/tater-sloop2/main/port/evidence/course-navigation/overview.png": {
+  "checkedAt": "2026-12-17T11:05:03.895Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
  }
 }

@@ -2410,5 +2410,17 @@
  "https://raw.githubusercontent.com/marcvannuffel/MuckeFM/main/web/guide/img/home-held.png": {
   "hash": "32de4fee44cf45863141531660bfb89f1087346f",
   "at": "2026-12-16T00:33:17.559Z"
+ },
+ "https://raw.githubusercontent.com/davydegravy/tater-sloop2/main/port/evidence/course-navigation/overview.png": {
+  "hash": "0ff74ce2a14b81cc69dcbaf436b1a8f8da475c08",
+  "at": "2026-12-17T11:05:03.750Z"
+ },
+ "https://raw.githubusercontent.com/fantasmoslam/Paleotone/main/assets/screens/live-grid.png": {
+  "hash": "9c96c9a3ea66a3fcc3fb52c0cac0ecb669a6a553",
+  "at": "2026-12-17T11:05:03.755Z"
+ },
+ "https://raw.githubusercontent.com/davydegravy/tater-coralflower-8.0.1-fm1/master/firmware/docs/images/home.png": {
+  "hash": "363bc279aa738d6fa228dc815c4148b77f75dadd",
+  "at": "2026-12-17T11:05:03.791Z"
  }
 }
