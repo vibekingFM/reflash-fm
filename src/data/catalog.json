@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:04:07.876Z",
+ "generatedAt": "2026-12-18T10:40:30.296Z",
  "source": {
   "name": "awesome-music-gear-firmware",
   "url": "https://github.com/Lapin/awesome-music-gear-firmware",
@@ -343,8 +343,8 @@
      "slug": "fm-1",
      "name": "FM-1",
      "form": "keys",
-     "count": 357,
-     "firmwareCount": 266
+     "count": 358,
+     "firmwareCount": 267
     },
     {
      "slug": "smk-37",
@@ -2368,7 +2368,7 @@
    },
    "quality": {
     "tier": "normal",
-    "score": 10,
+    "score": 9,
     "picture": "good",
     "reasons": [
      "no release"
@@ -3406,15 +3406,14 @@
      "date": "2026-11-20T19:55:16Z"
     }
    },
-   "image": {
-    "src": "https://izmar.nl/images/vmpc2000xl-full-gui-screenshot.jpg",
-    "alt": ""
-   },
+   "image": null,
    "quality": {
-    "tier": "top",
-    "score": 14,
-    "picture": "good",
-    "reasons": []
+    "tier": "normal",
+    "score": 9,
+    "picture": "none",
+    "reasons": [
+     "no picture"
+    ]
    },
    "added": "2026-12-06"
   },
@@ -9122,7 +9121,7 @@
     }
    },
    "links": {
-    "manual": "https://github.com/profikid/fm1-break-choppah/blob/HEAD/app/docs/MANUAL.md",
+    "manual": "https://choppah.app/manual/",
     "play": "https://fm1-emulator.atst.tools/"
    },
    "image": {
@@ -9573,7 +9572,7 @@
    },
    "quality": {
     "tier": "top",
-    "score": 13,
+    "score": 14,
     "picture": "good",
     "reasons": []
    },
@@ -9845,7 +9844,7 @@
    "screens": [],
    "quality": {
     "tier": "experiment",
-    "score": 7,
+    "score": 8,
     "picture": "good",
     "reasons": [
      "no release"
@@ -18913,11 +18912,11 @@
    },
    "screens": [
     "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-beat-playing.png",
-    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-play.png",
     "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-arrange.png",
-    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-beat.png",
-    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-character.png",
-    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-chords.png"
+    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-engine-knit.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-engine-rayon.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-mix.png",
+    "https://raw.githubusercontent.com/charlesvestal/fm1-loom/main/docs/img/screen-song.png"
    ],
    "install": {
     "url": "https://github.com/charlesvestal/fm1-loom/releases/download/v0.37/loom-0.37.fwsc",
@@ -20060,7 +20059,11 @@
     "editor": "https://fantasmoslam.github.io/Paleotone/webapp/editor/",
     "manual": "https://fantasmoslam.github.io/Paleotone/webapp/guide/"
    },
-   "image": null,
+   "image": {
+    "src": "/screens/m-vave/fm-1/paleotone.png",
+    "alt": "PALEOTONE running in the emulator",
+    "display": true
+   },
    "install": {
     "url": "https://github.com/fantasmoslam/Paleotone/releases/download/v2.8.4/paleotone-fm1-2.8.4.fwsc",
     "file": "paleotone-fm1-2.8.4.fwsc",
@@ -20081,7 +20084,10 @@
      "0 stars"
     ]
    },
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "screens": [
+    "/screens/m-vave/fm-1/paleotone.png"
+   ]
   },
   {
    "id": "m-vave/fm-1/drift-fabian-freitag",
@@ -20459,7 +20465,7 @@
     "repo": "matryoshka",
     "stars": 16,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T22:44:13Z",
+    "pushedAt": "2026-12-18T09:06:13Z",
     "createdAt": "2026-10-13T02:54:29Z",
     "archived": false,
     "release": {
@@ -20924,7 +20930,7 @@
    "github": {
     "owner": "InigoHernandez",
     "repo": "mono2k",
-    "stars": 46,
+    "stars": 47,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-20T14:47:42Z",
     "createdAt": "2026-10-16T19:31:42Z",
@@ -20985,7 +20991,7 @@
    "github": {
     "owner": "isod89",
     "repo": "clipper-fm1",
-    "stars": 101,
+    "stars": 102,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-04T02:34:27Z",
     "createdAt": "2026-10-19T00:01:24Z",
@@ -21042,7 +21048,7 @@
    "github": {
     "owner": "JackieAlacrity2373",
     "repo": "fm1-j6",
-    "stars": 2,
+    "stars": 3,
     "license": "MPL-2.0",
     "pushedAt": "2026-10-29T20:02:11Z",
     "createdAt": "2026-10-27T02:55:32Z",
@@ -21076,12 +21082,9 @@
    ],
    "quality": {
     "tier": "normal",
-    "score": 10,
+    "score": 11,
     "picture": "good",
-    "reasons": [
-     "new, grace period",
-     "2 stars"
-    ]
+    "reasons": []
    },
    "added": "2026-12-06"
   },
@@ -21155,7 +21158,7 @@
    "github": {
     "owner": "jartificer",
     "repo": "fm1-gm",
-    "stars": 16,
+    "stars": 17,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-08T11:33:56Z",
     "createdAt": "2026-10-18T09:49:20Z",
@@ -21274,7 +21277,7 @@
     "repo": "fm1-dock",
     "stars": 87,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T21:58:20Z",
+    "pushedAt": "2026-12-16T20:25:20Z",
     "createdAt": "2026-10-21T18:49:37Z",
     "archived": false,
     "release": {
@@ -21971,12 +21974,12 @@
     "repo": "frodhes",
     "stars": 22,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-16T12:38:20Z",
+    "pushedAt": "2026-12-16T19:34:30Z",
     "createdAt": "2026-10-14T22:37:37Z",
     "archived": false,
     "release": {
-     "tag": "v0.9.19",
-     "date": "2026-12-12T10:30:46Z"
+     "tag": "v0.9.20",
+     "date": "2026-12-16T18:51:43Z"
     }
    },
    "links": {
@@ -22762,7 +22765,7 @@
     "repo": "bigorna",
     "stars": 20,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T16:16:04Z",
+    "pushedAt": "2026-12-17T19:46:17Z",
     "createdAt": "2026-10-20T11:17:37Z",
     "archived": false,
     "release": null
@@ -22816,7 +22819,7 @@
     "repo": "norilsk",
     "stars": 3,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T16:16:07Z",
+    "pushedAt": "2026-12-17T19:46:24Z",
     "createdAt": "2026-10-25T12:22:30Z",
     "archived": false,
     "release": null
@@ -22870,7 +22873,7 @@
     "repo": "estampie",
     "stars": 7,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-13T12:43:16Z",
+    "pushedAt": "2026-12-17T04:23:52Z",
     "createdAt": "2026-10-15T07:04:51Z",
     "archived": false,
     "release": {
@@ -23160,7 +23163,7 @@
    "github": {
     "owner": "DimmKirr",
     "repo": "modd",
-    "stars": 3,
+    "stars": 4,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-13T21:02:56Z",
     "createdAt": "2026-10-21T11:26:07Z",
@@ -23448,7 +23451,7 @@
    "github": {
     "owner": "Quixotic7",
     "repo": "FIZZ",
-    "stars": 6,
+    "stars": 8,
     "license": "MPL-2.0",
     "pushedAt": "2026-11-15T21:42:37Z",
     "createdAt": "2026-10-19T18:59:00Z",
@@ -23799,9 +23802,9 @@
    "github": {
     "owner": "ruppert",
     "repo": "organvave",
-    "stars": 9,
+    "stars": 10,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-12T23:44:17Z",
+    "pushedAt": "2026-12-17T18:53:57Z",
     "createdAt": "2026-10-20T18:49:18Z",
     "archived": false,
     "release": {
@@ -23837,7 +23840,7 @@
    },
    "quality": {
     "tier": "top",
-    "score": 11,
+    "score": 12,
     "picture": "good",
     "reasons": []
    },
@@ -24380,7 +24383,7 @@
     "repo": "Modular-1",
     "stars": 4,
     "license": "GPL-3.0",
-    "pushedAt": "2026-10-21T22:04:29Z",
+    "pushedAt": "2026-12-16T21:42:23Z",
     "createdAt": "2026-10-10T16:48:28Z",
     "archived": false,
     "release": {
@@ -24556,7 +24559,7 @@
     "repo": "K-WASUB_Firmware_for_FM1",
     "stars": 8,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-16T01:11:10Z",
+    "pushedAt": "2026-12-18T00:11:02Z",
     "createdAt": "2026-10-24T06:50:10Z",
     "archived": false,
     "release": {
@@ -25729,7 +25732,7 @@
    "github": {
     "owner": "seanohollaren",
     "repo": "fm1-doom",
-    "stars": 4,
+    "stars": 5,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-13T14:41:23Z",
     "createdAt": "2026-10-10T05:52:32Z",
@@ -25754,7 +25757,7 @@
     "product": "FM-1_666"
    },
    "quality": {
-    "tier": "normal",
+    "tier": "top",
     "score": 11,
     "picture": "good",
     "reasons": []
@@ -26657,9 +26660,9 @@
    "github": {
     "owner": "joakimeriksson",
     "repo": "fm1-emu",
-    "stars": 408,
+    "stars": 412,
     "license": "MIT",
-    "pushedAt": "2026-12-16T02:40:14Z",
+    "pushedAt": "2026-12-17T12:59:08Z",
     "createdAt": "2026-10-12T15:57:42Z",
     "archived": false,
     "release": {
@@ -26776,9 +26779,9 @@
    "github": {
     "owner": "hugelton",
     "repo": "felucca-bsp",
-    "stars": 28,
+    "stars": 29,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-12T12:41:43Z",
+    "pushedAt": "2026-12-17T16:37:32Z",
     "createdAt": "2026-10-09T02:30:27Z",
     "archived": false,
     "release": null
@@ -26813,7 +26816,7 @@
    "github": {
     "owner": "hugelton",
     "repo": "Felucca-Engines",
-    "stars": 14,
+    "stars": 16,
     "license": "MIT",
     "pushedAt": "2026-11-27T13:26:22Z",
     "createdAt": "2026-10-14T06:16:10Z",
@@ -26889,7 +26892,7 @@
    "github": {
     "owner": "rgrvmusic",
     "repo": "fluyt",
-    "stars": 7,
+    "stars": 8,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-07T14:17:28Z",
     "createdAt": "2026-10-12T05:13:05Z",
@@ -26928,7 +26931,7 @@
    "github": {
     "owner": "smhgzll",
     "repo": "sloopy-sloop-32",
-    "stars": 1,
+    "stars": 2,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-10T19:12:56Z",
     "createdAt": "2026-10-07T20:52:42Z",
@@ -26946,7 +26949,7 @@
     "picture": "good",
     "reasons": [
      "no release",
-     "1 stars"
+     "2 stars"
     ]
    },
    "added": "2026-12-06"
@@ -27643,7 +27646,7 @@
    "github": {
     "owner": "jvitkauskas",
     "repo": "m-bootloader",
-    "stars": 95,
+    "stars": 97,
     "license": "MIT",
     "pushedAt": "2026-12-10T02:23:15Z",
     "createdAt": "2026-10-16T22:42:52Z",
@@ -27724,7 +27727,7 @@
    "github": {
     "owner": "ocean",
     "repo": "FM-SWITCH",
-    "stars": 38,
+    "stars": 39,
     "license": "MPL-2.0",
     "pushedAt": "2026-12-15T20:59:12Z",
     "createdAt": "2026-10-16T06:09:21Z",
@@ -27884,7 +27887,7 @@
    "github": {
     "owner": "jbschooley",
     "repo": "Virtual-FM-1",
-    "stars": 65,
+    "stars": 66,
     "license": "GPL-3.0",
     "pushedAt": "2026-10-16T21:45:31Z",
     "createdAt": "2026-09-29T18:22:28Z",
@@ -28172,7 +28175,7 @@
    "github": {
     "owner": "pfkellogg",
     "repo": "fm1-bonus-box",
-    "stars": 6,
+    "stars": 7,
     "license": null,
     "pushedAt": "2026-11-14T15:26:37Z",
     "createdAt": "2026-09-23T17:06:42Z",
@@ -28660,7 +28663,7 @@
     "repo": "octo-vave",
     "stars": 5,
     "license": "MIT",
-    "pushedAt": "2026-12-16T02:30:04Z",
+    "pushedAt": "2026-12-17T13:31:18Z",
     "createdAt": "2026-10-18T16:00:44Z",
     "archived": false,
     "release": {
@@ -29553,7 +29556,7 @@
     "repo": "fiendbox",
     "stars": 5,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-12T23:50:25Z",
+    "pushedAt": "2026-12-17T18:53:40Z",
     "createdAt": "2026-11-07T06:47:52Z",
     "archived": false,
     "release": {
@@ -29614,7 +29617,7 @@
     "repo": "fm1-sizhu",
     "stars": 6,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-16T12:27:36Z",
+    "pushedAt": "2026-12-18T06:56:33Z",
     "createdAt": "2026-12-13T05:26:33Z",
     "archived": false,
     "release": {
@@ -29656,25 +29659,25 @@
    "name": "Camel Groove",
    "url": "https://github.com/JiannisCamel/camel-groove",
    "external": false,
-   "description": "",
+   "description": "Generative techno groovebox firmware for the M-VAVE FM-1 — techno rebetiko, zeibekiko 9/8, synthesized bouzouki & baglamas. Browser emulator included.",
    "brand": "m-vave",
    "device": "fm-1",
-   "category": "Other",
+   "category": "Generative",
    "kind": "firmware",
    "status": "Released",
    "paid": false,
-   "homepage": null,
+   "homepage": "https://camel-x0x.netlify.app",
    "github": {
     "owner": "JiannisCamel",
     "repo": "camel-groove",
     "stars": 0,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T23:47:04Z",
+    "pushedAt": "2026-12-18T08:10:13Z",
     "createdAt": "2026-12-10T21:17:13Z",
     "archived": false,
     "release": {
-     "tag": "v0.2.45-beta",
-     "date": "2026-12-15T00:36:03Z"
+     "tag": "v0.2.61-beta",
+     "date": "2026-12-17T22:32:17Z"
     }
    },
    "links": {
@@ -29698,11 +29701,11 @@
     "product": "FM-1_302"
    },
    "quality": {
-    "tier": "experiment",
-    "score": 8,
+    "tier": "normal",
+    "score": 9,
     "picture": "good",
     "reasons": [
-     "short description",
+     "new, grace period",
      "0 stars",
      "brand new"
     ]
@@ -29715,20 +29718,20 @@
    "name": "MUCKE FM",
    "url": "https://github.com/marcvannuffel/MuckeFM",
    "external": false,
-   "description": "",
+   "description": "Live groovebox firmware for the M-VAVE FM-1: four tracks, five own instruments, scenes, live FX. Try it in the browser.",
    "brand": "m-vave",
    "device": "fm-1",
-   "category": "Other",
+   "category": "Groovebox",
    "kind": "firmware",
    "status": "Listed",
    "paid": false,
-   "homepage": null,
+   "homepage": "https://marcvannuffel.github.io/MuckeFM/",
    "github": {
     "owner": "marcvannuffel",
     "repo": "MuckeFM",
-    "stars": 0,
+    "stars": 1,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-15T21:14:09Z",
+    "pushedAt": "2026-12-18T08:33:49Z",
     "createdAt": "2026-12-12T17:53:00Z",
     "archived": false,
     "release": null
@@ -29760,12 +29763,12 @@
    },
    "installPage": "https://marcvannuffel.github.io/MuckeFM/install/",
    "quality": {
-    "tier": "experiment",
-    "score": 8,
+    "tier": "normal",
+    "score": 9,
     "picture": "good",
     "reasons": [
-     "short description",
-     "0 stars",
+     "new, grace period",
+     "1 stars",
      "brand new"
     ]
    },
@@ -30479,7 +30482,7 @@
     "repo": "fm1-pocket-sampler",
     "stars": 1,
     "license": null,
-    "pushedAt": "2026-12-15T14:28:44Z",
+    "pushedAt": "2026-12-18T10:07:35Z",
     "createdAt": "2026-10-02T09:41:00Z",
     "archived": false,
     "release": null
@@ -30760,7 +30763,7 @@
    "github": {
     "owner": "jartificer",
     "repo": "fm1-trax",
-    "stars": 5,
+    "stars": 7,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-03T18:42:21Z",
     "createdAt": "2026-10-29T10:16:05Z",
@@ -31242,7 +31245,7 @@
     "repo": "fm1-aisling",
     "stars": 6,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T15:56:48Z",
+    "pushedAt": "2026-12-17T07:33:53Z",
     "createdAt": "2026-10-30T17:49:11Z",
     "archived": false,
     "release": {
@@ -31366,7 +31369,7 @@
    "github": {
     "owner": "aarongrando",
     "repo": "JamesOS",
-    "stars": 19,
+    "stars": 21,
     "license": "GPL-3.0",
     "pushedAt": "2026-12-16T01:12:29Z",
     "createdAt": "2026-11-08T19:39:31Z",
@@ -31404,7 +31407,7 @@
    },
    "quality": {
     "tier": "top",
-    "score": 12,
+    "score": 13,
     "picture": "good",
     "reasons": []
    },
@@ -31961,7 +31964,7 @@
     "repo": "setBfree-fm1",
     "stars": 8,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-11T15:31:50Z",
+    "pushedAt": "2026-12-18T08:30:14Z",
     "createdAt": "2026-10-22T12:09:18Z",
     "archived": false,
     "release": {
@@ -32058,7 +32061,7 @@
    },
    "quality": {
     "tier": "normal",
-    "score": 9,
+    "score": 10,
     "picture": "good",
     "reasons": [
      "new, grace period",
@@ -32507,14 +32510,14 @@
    "github": {
     "owner": "swtdr34mz-afk",
     "repo": "OFFWORLD",
-    "stars": 32,
+    "stars": 36,
     "license": "MPL-2.0",
-    "pushedAt": "2026-12-12T07:41:04Z",
+    "pushedAt": "2026-12-17T05:36:26Z",
     "createdAt": "2026-11-22T07:35:02Z",
     "archived": false,
     "release": {
-     "tag": "v0.6.0",
-     "date": "2026-12-12T07:41:04Z"
+     "tag": "v0.7.0",
+     "date": "2026-12-17T05:36:27Z"
     }
    },
    "links": {
@@ -32630,7 +32633,7 @@
    "github": {
     "owner": "PerilCrosser",
     "repo": "perilcrosser-fm1",
-    "stars": 1,
+    "stars": 2,
     "license": "MPL-2.0",
     "pushedAt": "2026-12-10T01:34:37Z",
     "createdAt": "2026-12-04T08:27:57Z",
@@ -32668,8 +32671,7 @@
     "picture": "good",
     "reasons": [
      "new, grace period",
-     "1 stars",
-     "brand new"
+     "2 stars"
     ]
    },
    "added": "2026-12-08"
@@ -32731,6 +32733,57 @@
     ]
    },
    "added": "2026-12-09"
+  },
+  {
+   "id": "m-vave/fm-1/seq-1",
+   "slug": "seq-1",
+   "name": "SEQ-1",
+   "url": "https://github.com/PaoloQuaranta/SEQ-1",
+   "external": false,
+   "description": "complex 16 tracks sequencer for MVAVE FM-1",
+   "brand": "m-vave",
+   "device": "fm-1",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": false,
+   "homepage": "https://paoloquaranta.github.io/SEQ-1/",
+   "github": {
+    "owner": "PaoloQuaranta",
+    "repo": "SEQ-1",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "pushedAt": "2026-12-17T19:54:31Z",
+    "createdAt": "2026-12-14T14:53:45Z",
+    "archived": false,
+    "release": {
+     "tag": "v0.3.1",
+     "date": "2026-12-17T19:25:26Z"
+    }
+   },
+   "image": null,
+   "screens": [],
+   "install": {
+    "url": "https://github.com/PaoloQuaranta/SEQ-1/releases/download/v0.3.1/SEQ-1_v0.3.1.fwsc",
+    "file": "SEQ-1_v0.3.1.fwsc",
+    "version": "v0.3.1",
+    "source": "release",
+    "size": 492084,
+    "sha256": "a8c57708f9cbf40f90f861c61fd81c92dadbcfc4a97227b732d2eb365193decd",
+    "product": "FM-1_8530100"
+   },
+   "installPage": "https://paoloquaranta.github.io/SEQ-1/",
+   "quality": {
+    "tier": "experiment",
+    "score": 4,
+    "picture": "none",
+    "reasons": [
+     "no picture",
+     "0 stars",
+     "brand new"
+    ]
+   },
+   "added": "2026-12-18"
   },
   {
    "id": "m-vave/fm-1/fmlarynx",
@@ -32849,7 +32902,7 @@
     "repo": "patchwerk",
     "stars": 16,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T20:08:39Z",
+    "pushedAt": "2026-12-17T14:41:44Z",
     "createdAt": "2026-11-07T13:47:09Z",
     "archived": false,
     "release": {
@@ -33579,7 +33632,7 @@
    "github": {
     "owner": "snarebes",
     "repo": "SampQOL-OS",
-    "stars": 160,
+    "stars": 162,
     "license": null,
     "pushedAt": "2026-12-13T17:00:46Z",
     "createdAt": "2026-10-26T22:19:54Z",
@@ -33623,9 +33676,9 @@
    "github": {
     "owner": "pxcm",
     "repo": "SampleBoot",
-    "stars": 47,
+    "stars": 49,
     "license": null,
-    "pushedAt": "2026-12-13T23:33:00Z",
+    "pushedAt": "2026-12-17T22:50:34Z",
     "createdAt": "2026-11-16T01:56:46Z",
     "archived": false,
     "release": {
@@ -33667,7 +33720,7 @@
     "repo": "virtual-mpc-sample",
     "stars": 38,
     "license": "MIT",
-    "pushedAt": "2026-12-05T17:42:06Z",
+    "pushedAt": "2026-12-17T17:26:26Z",
     "createdAt": "2026-10-27T15:54:57Z",
     "archived": false,
     "release": null
@@ -33782,9 +33835,9 @@
    "github": {
     "owner": "2wenty2wo",
     "repo": "samplemods",
-    "stars": 20,
+    "stars": 21,
     "license": null,
-    "pushedAt": "2026-12-16T12:53:51Z",
+    "pushedAt": "2026-12-18T10:34:23Z",
     "createdAt": "2026-11-14T10:31:44Z",
     "archived": false,
     "release": null
@@ -34309,9 +34362,9 @@
    "github": {
     "owner": "ElekLabs",
     "repo": "digikit",
-    "stars": 74,
+    "stars": 76,
     "license": "AGPL-3.0",
-    "pushedAt": "2026-12-16T13:35:25Z",
+    "pushedAt": "2026-12-18T10:37:57Z",
     "createdAt": "2026-09-08T08:31:54Z",
     "archived": false,
     "release": null
@@ -34352,7 +34405,7 @@
     "repo": "Aggregat",
     "stars": 19,
     "license": "CC0-1.0",
-    "pushedAt": "2026-12-16T08:07:23Z",
+    "pushedAt": "2026-12-18T06:24:53Z",
     "createdAt": "2026-10-31T11:56:15Z",
     "archived": false,
     "release": null
@@ -34652,7 +34705,7 @@
    "github": {
     "owner": "nzimas",
     "repo": "digirust",
-    "stars": 6,
+    "stars": 7,
     "license": "MIT",
     "pushedAt": "2026-12-15T16:16:14Z",
     "createdAt": "2026-10-12T09:49:59Z",
@@ -35736,9 +35789,9 @@
    "github": {
     "owner": "vitoramaral10",
     "repo": "pocket-amp-tools",
-    "stars": 12,
+    "stars": 13,
     "license": "GPL-3.0",
-    "pushedAt": "2026-12-15T12:45:11Z",
+    "pushedAt": "2026-12-17T12:26:01Z",
     "createdAt": "2026-10-20T00:48:46Z",
     "archived": false,
     "release": {
@@ -35775,7 +35828,7 @@
    "github": {
     "owner": "28spawn",
     "repo": "Icarus",
-    "stars": 8,
+    "stars": 9,
     "license": "GPL-3.0",
     "pushedAt": "2026-11-22T22:11:36Z",
     "createdAt": "2026-11-08T08:20:19Z",
@@ -36028,7 +36081,7 @@
     "repo": "steamroller",
     "stars": 3,
     "license": null,
-    "pushedAt": "2026-12-15T16:16:33Z",
+    "pushedAt": "2026-12-17T19:46:50Z",
     "createdAt": "2026-10-17T20:34:52Z",
     "archived": false,
     "release": null
@@ -36103,7 +36156,7 @@
    "github": {
     "owner": "sloppyjoo",
     "repo": "freeplay",
-    "stars": 15,
+    "stars": 16,
     "license": null,
     "pushedAt": "2026-12-07T10:59:59Z",
     "createdAt": "2026-11-06T18:10:22Z",
@@ -36142,9 +36195,9 @@
    "github": {
     "owner": "envyuu",
     "repo": "play-envyu",
-    "stars": 14,
+    "stars": 15,
     "license": "MIT",
-    "pushedAt": "2026-12-15T01:33:26Z",
+    "pushedAt": "2026-12-17T12:57:55Z",
     "createdAt": "2026-11-05T16:15:26Z",
     "archived": false,
     "release": null
@@ -36185,7 +36238,7 @@
    "github": {
     "owner": "cliffordmanasseh",
     "repo": "moth",
-    "stars": 7,
+    "stars": 8,
     "license": "MIT",
     "pushedAt": "2026-12-08T22:31:26Z",
     "createdAt": "2026-12-02T18:21:54Z",
@@ -36227,7 +36280,7 @@
    "github": {
     "owner": "cliffordmanasseh",
     "repo": "moth-sdk",
-    "stars": 2,
+    "stars": 3,
     "license": "MIT",
     "pushedAt": "2026-12-08T19:59:17Z",
     "createdAt": "2026-12-02T18:21:27Z",
@@ -36240,11 +36293,10 @@
    },
    "quality": {
     "tier": "experiment",
-    "score": 6,
+    "score": 7,
     "picture": "good",
     "reasons": [
-     "no release",
-     "2 stars"
+     "no release"
     ]
    },
    "added": "2026-12-06"
@@ -36345,7 +36397,7 @@
    "github": {
     "owner": "lark-tracker",
     "repo": "lark-os",
-    "stars": 7,
+    "stars": 8,
     "license": "MIT",
     "pushedAt": "2026-12-12T14:40:49Z",
     "createdAt": "2026-11-25T01:17:50Z",
@@ -36683,7 +36735,7 @@
    "github": {
     "owner": "marekstodolny",
     "repo": "libre-tr8s",
-    "stars": 5,
+    "stars": 11,
     "license": null,
     "pushedAt": "2026-12-12T18:36:37Z",
     "createdAt": "2026-12-02T18:46:57Z",
@@ -36693,7 +36745,7 @@
    "image": null,
    "quality": {
     "tier": "experiment",
-    "score": 1,
+    "score": 2,
     "picture": "none",
     "reasons": [
      "no release",
@@ -36800,7 +36852,7 @@
     "repo": "xyphemera",
     "stars": 1,
     "license": "MIT",
-    "pushedAt": "2026-11-19T08:59:31Z",
+    "pushedAt": "2026-12-16T22:54:35Z",
     "createdAt": "2026-11-07T17:22:35Z",
     "archived": false,
     "release": null
@@ -37062,7 +37114,7 @@
    "github": {
     "owner": "timknapen",
     "repo": "SP-1-dev",
-    "stars": 125,
+    "stars": 126,
     "license": "MIT",
     "pushedAt": "2026-05-29T08:04:40Z",
     "createdAt": "2026-03-03T07:57:33Z",

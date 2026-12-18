@@ -574,5 +574,11 @@
   "version": "v0.2.59-beta",
   "file": "screens/m-vave/fm-1/camel-groove.png",
   "capturedAt": "2026-12-17T11:07:22.200Z"
+ },
+ "m-vave/fm-1/paleotone": {
+  "sha256": "74d0e7304d4d9cca6ad0a92e07b9a1c4a2e7f728a41dac9fbaa061432fbfce10",
+  "version": "v2.8.4",
+  "file": "screens/m-vave/fm-1/paleotone.png",
+  "capturedAt": "2026-12-18T10:43:14.836Z"
  }
 }

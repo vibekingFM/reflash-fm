@@ -1130,5 +1130,17 @@
  "m-vave/fm-1/tater-for-sloop-2-8-5|https://davydegravy.github.io/tater-sloop2/webapp/installer/": {
   "fetchedAt": "2026-12-17T11:05:02.882Z",
   "page": null
+ },
+ "m-vave/fm-1/seq-1|https://paoloquaranta.github.io/SEQ-1/": {
+  "fetchedAt": "2026-12-18T10:41:44.147Z",
+  "page": "https://paoloquaranta.github.io/SEQ-1/"
+ },
+ "m-vave/fm-1/mucke-fm|https://marcvannuffel.github.io/MuckeFM/": {
+  "fetchedAt": "2026-12-18T10:41:44.147Z",
+  "page": "https://marcvannuffel.github.io/MuckeFM/install/"
+ },
+ "m-vave/fm-1/camel-groove|https://camel-x0x.netlify.app": {
+  "fetchedAt": "2026-12-18T10:41:44.146Z",
+  "page": null
  }
 }

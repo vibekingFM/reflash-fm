@@ -3706,5 +3706,17 @@
    "sha256": "c29cc61ff30b17644d7a3682da9b57ea73654ed958a0da32567a2eae26004ab8",
    "product": "FM-1_930"
   }
+ },
+ "fm-1:paoloquaranta/seq-1/head/": {
+  "fetchedAt": "2026-12-18T10:41:43.400Z",
+  "pkg": {
+   "url": "https://github.com/PaoloQuaranta/SEQ-1/releases/download/v0.3.1/SEQ-1_v0.3.1.fwsc",
+   "file": "SEQ-1_v0.3.1.fwsc",
+   "version": "v0.3.1",
+   "source": "release",
+   "size": 492084,
+   "sha256": "a8c57708f9cbf40f90f861c61fd81c92dadbcfc4a97227b732d2eb365193decd",
+   "product": "FM-1_8530100"
+  }
  }
 }
