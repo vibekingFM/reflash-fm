@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T21:02:32.602Z",
+ "fetchedAt": "2026-12-19T10:09:28.403Z",
  "entries": [
   {
    "brand": "M-VAVE",
@@ -14,8 +14,18 @@
   {
    "brand": "M-VAVE",
    "device": "FM-1",
-   "name": "telegram-101-fm1-firmware",
-   "url": "https://github.com/TexasRADIO/telegram-101-fm1-firmware",
+   "name": "mellodron",
+   "url": "https://github.com/eduskii/mellodron",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "compas-firmware",
+   "url": "https://github.com/TexasRADIO/compas-firmware",
    "external": false,
    "description": "",
    "category": null,
@@ -34,8 +44,8 @@
   {
    "brand": "M-VAVE",
    "device": "FM-1",
-   "name": "compas-firmware",
-   "url": "https://github.com/TexasRADIO/compas-firmware",
+   "name": "telegram-101-fm1-firmware",
+   "url": "https://github.com/TexasRADIO/telegram-101-fm1-firmware",
    "external": false,
    "description": "",
    "category": null,
@@ -92,6 +102,16 @@
    "via": "github-search"
   },
   {
+   "brand": "Ableton",
+   "device": "Push 2 and Push 3 Controller",
+   "name": "DeluQ",
+   "url": "https://github.com/ericdahl-dev/DeluQ",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
    "brand": "Akai",
    "device": "MPC Sample",
    "name": "SampQOL-OS",
@@ -134,8 +154,8 @@
   {
    "brand": "Akai",
    "device": "MPC Sample",
-   "name": "mpc-sample-lab",
-   "url": "https://github.com/gospodindilly-ops/mpc-sample-lab",
+   "name": "samplemods",
+   "url": "https://github.com/2wenty2wo/samplemods",
    "external": false,
    "description": "",
    "category": null,
@@ -144,8 +164,8 @@
   {
    "brand": "Akai",
    "device": "MPC Sample",
-   "name": "samplemods",
-   "url": "https://github.com/2wenty2wo/samplemods",
+   "name": "mpc-sample-lab",
+   "url": "https://github.com/gospodindilly-ops/mpc-sample-lab",
    "external": false,
    "description": "",
    "category": null,
@@ -166,26 +186,6 @@
    "device": "MPC Sample",
    "name": "mpselector",
    "url": "https://github.com/fomoPhil/mpselector",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Akai",
-   "device": "MPC Sample",
-   "name": "GRIDZILLA",
-   "url": "https://github.com/ZootedandRebooted/GRIDZILLA",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Akai",
-   "device": "MPC Sample",
-   "name": "GRIDZILLA-1.4",
-   "url": "https://github.com/ZootedandRebooted/GRIDZILLA-1.4",
    "external": false,
    "description": "",
    "category": null,
@@ -312,20 +312,20 @@
    "via": "github-search"
   },
   {
-   "brand": "Teenage Engineering",
-   "device": "OP-XY",
-   "name": "digichain",
-   "url": "https://github.com/brian3kb/digichain",
+   "brand": "Elektron",
+   "device": "Digitakt",
+   "name": "digikit",
+   "url": "https://github.com/ElekLabs/digikit",
    "external": false,
    "description": "",
    "category": null,
    "via": "github-search"
   },
   {
-   "brand": "Elektron",
-   "device": "Digitakt",
-   "name": "digikit",
-   "url": "https://github.com/ElekLabs/digikit",
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
+   "name": "digichain",
+   "url": "https://github.com/brian3kb/digichain",
    "external": false,
    "description": "",
    "category": null,
@@ -834,6 +834,16 @@
   {
    "brand": "Korg",
    "device": "Volca",
+   "name": "vbassreworkd",
+   "url": "https://github.com/labestiaroot/vbassreworkd",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Korg",
+   "device": "Volca",
    "name": "volca-modular",
    "url": "https://github.com/timandtheocean/volca-modular",
    "external": false,
@@ -844,8 +854,8 @@
   {
    "brand": "Korg",
    "device": "Volca",
-   "name": "vbassreworkd",
-   "url": "https://github.com/labestiaroot/vbassreworkd",
+   "name": "KORG-VOLCA-revival",
+   "url": "https://github.com/fantuz/KORG-VOLCA-revival",
    "external": false,
    "description": "",
    "category": null,
@@ -932,6 +942,16 @@
    "via": "github-search"
   },
   {
+   "brand": "M-VAVE",
+   "device": "Pocket AMP",
+   "name": "nightshade-pocketamp",
+   "url": "https://github.com/mhellar/nightshade-pocketamp",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
    "brand": "Novation",
    "device": "Circuit",
    "name": "tracelistener-circuit-extended",
@@ -964,8 +984,8 @@
   {
    "brand": "Novation",
    "device": "Circuit",
-   "name": "cr_stereo",
-   "url": "https://github.com/jsmith13/cr_stereo",
+   "name": "steamroller",
+   "url": "https://github.com/nzimas/steamroller",
    "external": false,
    "description": "",
    "category": null,
@@ -974,8 +994,8 @@
   {
    "brand": "Novation",
    "device": "Circuit",
-   "name": "steamroller",
-   "url": "https://github.com/nzimas/steamroller",
+   "name": "cr_stereo",
+   "url": "https://github.com/jsmith13/cr_stereo",
    "external": false,
    "description": "",
    "category": null,
@@ -1033,6 +1053,16 @@
   },
   {
    "brand": "Polyend",
+   "device": "Play",
+   "name": "fly",
+   "url": "https://github.com/gramster/fly",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
    "device": "Tracker",
    "name": "RETracker",
    "url": "https://github.com/patois/RETracker",
@@ -1074,6 +1104,16 @@
   {
    "brand": "Polyend",
    "device": "Tracker",
+   "name": "lark-os",
+   "url": "https://github.com/lark-tracker/lark-os",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
    "name": "Tracker-Firmware-Mod",
    "url": "https://github.com/mranthropology/Tracker-Firmware-Mod",
    "external": false,
@@ -1086,16 +1126,6 @@
    "device": "Tracker",
    "name": "tracker-ce-mods",
    "url": "https://github.com/simoianni/tracker-ce-mods",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Polyend",
-   "device": "Tracker",
-   "name": "lark-os",
-   "url": "https://github.com/lark-tracker/lark-os",
    "external": false,
    "description": "",
    "category": null,
@@ -1136,6 +1166,16 @@
    "device": "Tracker",
    "name": "ptsdj",
    "url": "https://github.com/hostingghosts/ptsdj",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Polyend",
+   "device": "Tracker",
+   "name": "tracker",
+   "url": "https://github.com/gucasbot/tracker",
    "external": false,
    "description": "",
    "category": null,
@@ -1264,6 +1304,16 @@
   {
    "brand": "Teenage Engineering",
    "device": "OP-XY",
+   "name": "shaper-ott-opxy",
+   "url": "https://github.com/pluto777111/shaper-ott-opxy",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Teenage Engineering",
+   "device": "OP-XY",
    "name": "opxy-fx3",
    "url": "https://github.com/codebrulee/opxy-fx3",
    "external": false,
@@ -1346,6 +1396,16 @@
    "device": "LiveTrak L6",
    "name": "zoom-l6-firmware",
    "url": "https://github.com/thade/zoom-l6-firmware",
+   "external": false,
+   "description": "",
+   "category": null,
+   "via": "github-search"
+  },
+  {
+   "brand": "Zoom",
+   "device": "LiveTrak L6",
+   "name": "zoom-livetrak-l6",
+   "url": "https://github.com/Bubasis/zoom-livetrak-l6",
    "external": false,
    "description": "",
    "category": null,

@@ -4682,6 +4682,60 @@
   "paoloquaranta/seq-1/head/": {
    "fetchedAt": "2026-12-18T10:41:36.264Z",
    "image": null
+  },
+  "eduskii/mellodron/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.891Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/eduskii/mellodron/HEAD/screenshots/model-d-home.png",
+    "alt": "MODEL D, HOME"
+   }
+  },
+  "izzieg-byte/tallfree/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.893Z",
+   "image": null
+  },
+  "fantuz/korg-volca-revival/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.896Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/fantuz/KORG-VOLCA-revival/HEAD/workstation/live.png",
+    "alt": "OpenTheremin input and Volca FM2 preview with MIDI ports off"
+   }
+  },
+  "mhellar/nightshade-pocketamp/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.897Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/mhellar/nightshade-pocketamp/HEAD/docs/screens.png",
+    "alt": "NIGHTSHADE's screens: the ignition, DECK, CLOUD, ECHO, MORPH and SLICE"
+   }
+  },
+  "bubasis/zoom-livetrak-l6/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.909Z",
+   "image": null
+  },
+  "ericdahl-dev/deluq/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.949Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/ericdahl-dev/DeluQ/HEAD/site/assets/hdmi-mix-page.png",
+    "alt": "DeluQ's HDMI screen as its code draws it: the song, the transport and the engine's health along the top, and a strip for each of 8 tracks"
+   }
+  },
+  "gucasbot/tracker/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.974Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/gucasbot/tracker/HEAD/screenshot.png",
+    "alt": "The Tracker instrument in a browser, with the demo pattern on screen"
+   }
+  },
+  "pluto777111/shaper-ott-opxy/head/": {
+   "fetchedAt": "2026-12-19T10:13:48.978Z",
+   "image": null
+  },
+  "gramster/fly/head/": {
+   "fetchedAt": "2026-12-19T10:13:49.034Z",
+   "image": {
+    "src": "https://raw.githubusercontent.com/gramster/fly/HEAD/docs/fly-panel.png",
+    "alt": "Fly playing an eight-lane STEP pattern on the full PlayEmu Play RT panel"
+   }
   }
  },
  "display": {
@@ -10357,6 +10411,18 @@
   "paoloquaranta/seq-1/head/": {
    "fetchedAt": "2026-12-18T10:41:37.506Z",
    "image": null
+  },
+  "izzieg-byte/tallfree/head/": {
+   "fetchedAt": "2026-12-19T10:14:08.894Z",
+   "image": null
+  },
+  "bubasis/zoom-livetrak-l6/head/": {
+   "fetchedAt": "2026-12-19T10:14:08.910Z",
+   "image": null
+  },
+  "pluto777111/shaper-ott-opxy/head/": {
+   "fetchedAt": "2026-12-19T10:14:08.979Z",
+   "image": null
   }
  },
  "logo": {
@@ -12330,6 +12396,18 @@
   },
   "paoloquaranta/seq-1/head/": {
    "fetchedAt": "2026-12-18T10:41:37.515Z",
+   "image": null
+  },
+  "izzieg-byte/tallfree/head/": {
+   "fetchedAt": "2026-12-19T10:14:28.895Z",
+   "image": null
+  },
+  "bubasis/zoom-livetrak-l6/head/": {
+   "fetchedAt": "2026-12-19T10:14:28.911Z",
+   "image": null
+  },
+  "pluto777111/shaper-ott-opxy/head/": {
+   "fetchedAt": "2026-12-19T10:14:28.980Z",
    "image": null
   }
  }

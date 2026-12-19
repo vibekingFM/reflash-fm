@@ -2422,5 +2422,29 @@
  "https://raw.githubusercontent.com/davydegravy/tater-coralflower-8.0.1-fm1/master/firmware/docs/images/home.png": {
   "hash": "363bc279aa738d6fa228dc815c4148b77f75dadd",
   "at": "2026-12-17T11:05:03.791Z"
+ },
+ "https://raw.githubusercontent.com/fantuz/KORG-VOLCA-revival/HEAD/workstation/live.png": {
+  "hash": "ec0185e074810473036cbd826e5fabedc9eb9a36",
+  "at": "2026-12-19T10:16:03.520Z"
+ },
+ "https://raw.githubusercontent.com/eduskii/mellodron/HEAD/screenshots/model-d-home.png": {
+  "hash": "2818d25a4b2c32e67f6d6ce6841d50d4c29fc1b1",
+  "at": "2026-12-19T10:16:03.523Z"
+ },
+ "https://raw.githubusercontent.com/ericdahl-dev/DeluQ/HEAD/site/assets/hdmi-mix-page.png": {
+  "hash": "8cee4e9572620c353fb18ca70a0eef4be75c112d",
+  "at": "2026-12-19T10:16:03.524Z"
+ },
+ "https://raw.githubusercontent.com/mhellar/nightshade-pocketamp/HEAD/docs/screens.png": {
+  "hash": "a13500865831d95f9eb8f7472e0405eae24adfea",
+  "at": "2026-12-19T10:16:03.566Z"
+ },
+ "https://raw.githubusercontent.com/gramster/fly/HEAD/docs/fly-panel.png": {
+  "hash": "716ae550990ea9134b96e9afc4a988e697aa46e0",
+  "at": "2026-12-19T10:16:03.680Z"
+ },
+ "https://raw.githubusercontent.com/gucasbot/tracker/HEAD/screenshot.png": {
+  "hash": "aa8fcb5a2e58577e18f5dd5aaa95a0b15107903b",
+  "at": "2026-12-19T10:16:03.766Z"
  }
 }

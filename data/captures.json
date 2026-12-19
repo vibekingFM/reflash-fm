@@ -570,15 +570,21 @@
   "capturedAt": "2026-12-10T19:57:06.689Z"
  },
  "m-vave/fm-1/camel-groove": {
-  "sha256": "b3cc5b4d3745c69859f662ace13cbfe4c096056fc3f39155ffe33a7133ddbcf6",
-  "version": "v0.2.59-beta",
+  "sha256": "a3ac7fa79fd81d57c5e99e2bf1effc70d48b4add5cc0964e111cba2422e52cce",
+  "version": "v0.2.61-beta",
   "file": "screens/m-vave/fm-1/camel-groove.png",
-  "capturedAt": "2026-12-17T11:07:22.200Z"
+  "capturedAt": "2026-12-19T10:18:20.521Z"
  },
  "m-vave/fm-1/paleotone": {
-  "sha256": "74d0e7304d4d9cca6ad0a92e07b9a1c4a2e7f728a41dac9fbaa061432fbfce10",
-  "version": "v2.8.4",
+  "sha256": "26e768118501805f0d8f0c0b7fa8e83beb96859dccf13184c87f2171aa3b1cd5",
+  "version": "v2.8.5",
   "file": "screens/m-vave/fm-1/paleotone.png",
-  "capturedAt": "2026-12-18T10:43:14.836Z"
+  "capturedAt": "2026-12-19T10:17:22.713Z"
+ },
+ "m-vave/fm-1/seq-1": {
+  "sha256": "a8c57708f9cbf40f90f861c61fd81c92dadbcfc4a97227b732d2eb365193decd",
+  "version": "v0.3.1",
+  "file": "screens/m-vave/fm-1/seq-1.png",
+  "capturedAt": "2026-12-19T10:19:18.447Z"
  }
 }
