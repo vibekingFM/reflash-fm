@@ -688,7 +688,7 @@
   "h": 240
  },
  "https://img.youtube.com/vi/1F6wx2ftFVA/hqdefault.jpg": {
-  "checkedAt": "2026-12-06T13:27:38.813Z",
+  "checkedAt": "2026-12-20T10:18:10.271Z",
   "state": "ok",
   "w": 480,
   "h": 360
@@ -3948,5 +3948,23 @@
   "state": "ok",
   "w": 1280,
   "h": 800
+ },
+ "/screens/m-vave/fm-1/seq-1.png": {
+  "checkedAt": "2026-12-20T10:18:10.272Z",
+  "state": "ok",
+  "w": 480,
+  "h": 480
+ },
+ "https://raw.githubusercontent.com/eduskii/mellodron/main/screenshots/ivory-home.png": {
+  "checkedAt": "2026-12-20T10:18:10.272Z",
+  "state": "ok",
+  "w": 240,
+  "h": 240
+ },
+ "https://raw.githubusercontent.com/johnskiller/fm1-wave/main/app/docs/img/wv-reso.png": {
+  "checkedAt": "2026-12-20T10:18:10.272Z",
+  "state": "ok",
+  "w": 1540,
+  "h": 868
  }
 }

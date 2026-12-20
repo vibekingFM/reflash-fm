@@ -4419,7 +4419,7 @@
   "links": {}
  },
  "raydnoper/fm1-jambox/head/": {
-  "fetchedAt": "2026-12-12T15:37:24.845Z",
+  "fetchedAt": "2026-12-20T10:16:36.106Z",
   "links": {
    "video": "https://www.youtube.com/watch?v=pahaM6nzucE",
    "play": "https://raydnoper.github.io/fm1-jambox/emu/",
@@ -4427,7 +4427,7 @@
   }
  },
  "tristanosuriani/bluehare/head/": {
-  "fetchedAt": "2026-12-12T15:37:25.351Z",
+  "fetchedAt": "2026-12-20T10:16:36.462Z",
   "links": {}
  },
  "daemon-summoner/fm1-soundplant/head/": {
@@ -4524,6 +4524,12 @@
   "fetchedAt": "2026-12-19T10:13:48.668Z",
   "links": {
    "manual": "https://github.com/Bubasis/zoom-livetrak-l6/blob/HEAD/firmware/docs/manual.md"
+  }
+ },
+ "johnskiller/fm1-wave/head/": {
+  "fetchedAt": "2026-12-20T10:16:36.462Z",
+  "links": {
+   "manual": "https://github.com/johnskiller/fm1-wave/blob/HEAD/app/docs/MANUAL.md"
   }
  }
 }
