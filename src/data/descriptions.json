@@ -429,6 +429,37 @@
    ]
   ]
  },
+ "ableton/push-2-and-push-3-controller/deluq": {
+  "short": "The Deluge's firmware engine running headless on an Arduino UNO Q, with an Ableton Push 2 as its front panel",
+  "long": "DeluQ runs the open-source firmware engine of the Synthstrom Deluge on a small Linux board, an Arduino UNO Q, with no Deluge hardware at all. An Ableton Push 2 serves as the front panel, an Audient EVO 4 supplies the audio, and an HDMI monitor shows a mirror of the Push display plus a dashboard. The engine starts about 15 seconds after power-up and plays the song on the card. It is built on the upstream DelugeFirmware with a small, documented series of engine patches. Status is early: the Push display, MIDI link and pad colours have run on a real Push, while page left and right and note repeat pass the tests but have not been tried on the Push. An unofficial project, not affiliated with Synthstrom Audible or Ableton.",
+  "lead": "The Synthstrom Deluge's engine on an Arduino UNO Q, played from an Ableton Push 2.",
+  "facts": [
+   [
+    "play",
+    "the Push 2 is the front panel, with its display and pad colours working on a real Push"
+   ],
+   [
+    "screen",
+    "an HDMI monitor shows a mirror of the Push display and a dashboard"
+   ],
+   [
+    "connect",
+    "Audient EVO 4 for audio, the Push 2 over MIDI"
+   ],
+   [
+    "runs",
+    "headless on an Arduino UNO Q, the engine is up about 15 seconds after power-up"
+   ],
+   [
+    "base",
+    "the upstream Deluge firmware by Synthstrom Audible, plus a small patch series"
+   ],
+   [
+    "note",
+    "early status, some Push functions pass tests but are not yet tried on the board, unofficial"
+   ]
+  ]
+ },
  "ableton/push-2-and-push-3-controller/pta-module-bcaseq": {
   "short": "MIDI step sequencer for Push with three switchable pad layouts, chords on a step, per-step probability, ratchets and scales.",
   "long": "BCA Seq turns an Ableton Push into a MIDI step sequencer, running as a PTA process module. The Layout button switches between three views: four tracks as 4x4 step grids, pairs of tracks next to their pitch grids, or one 16-step grid beside three pitch grids, while the functions stay the same. A step can hold a chord and has its own velocity, gate, probability, offset, repeat count and note length, and the Scene buttons set each track's rate from 1/4 to 1/32 triplets. A Scale menu sets key and scale for all tracks or per track, and the sequencer can lead or follow MIDI clock and save and load sequences.",
@@ -3320,6 +3351,33 @@
    ]
   ]
  },
+ "korg/volca/korg-volca-revival": {
+  "short": "An archive and revival project for the discontinued Volca and Monotribe line, with a Studio app, librarian and backup tools",
+  "long": "KORG VOLCA Revival aims to preserve, archive and bring newer features to the discontinued Volca and Monotribe products. Its centre is Studio, an app that runs in the browser or as a desktop package for Windows, macOS and Linux. It includes a librarian for saving and restoring backups, recovery rehearsals on generated data, replay of MIDI captures, and a set area where you can arrange songs, rehearse a loop and record a WAV. The project also documents firmware research with public hashes and sources. The README is clear that physical restoration of an instrument is still unverified and recovery for Bass and Keys remains theoretical. Desktop packages lack publisher signatures and Apple notarization.",
+  "lead": "A preservation project for the discontinued Volca and Monotribe line, with a Studio app and backup librarian.",
+  "facts": [
+   [
+    "features",
+    "librarian to save and restore backups, recovery rehearsals, replay of private MIDI captures"
+   ],
+   [
+    "screen",
+    "Studio runs in the browser or as a desktop package, with a set area that records a WAV"
+   ],
+   [
+    "runs",
+    "Windows, macOS and Linux packages plus a portable web edition, with checksums"
+   ],
+   [
+    "connect",
+    "MIDI timing tools to prepare and record a set"
+   ],
+   [
+    "note",
+    "physical restoration is unverified and Bass and Keys recovery is theoretical, desktop packages are unsigned"
+   ]
+  ]
+ },
  "korg/volca/lumon-os-xl": {
   "short": "Volca Sample firmware with eight-bar step sequences, microtiming, echo and ratchets, scales, and live repeat, backcue and freeze",
   "long": "LUMON OS XL turns the first-generation Korg Volca Sample into a more musical sequencer. Every step of every part can follow its own eight-bar sequence, combined with four-bar filtering, and hits can be nudged ahead of or behind the beat, echoed or ratcheted. A span of steps can loop inside the bar, samples play in sixteen scales with musical pitch envelopes and sixteen slice zones, and live pads add octave shifts, a gate, beat repeat, backcue gestures and scratch, plus a tempo-synced lo-fi delay or a frozen loop. It installs through SYNC IN as an audio updater and keeps Korg's MIDI, and an optional Volca Studio XL companion manages kits and patterns. By DataBeat (Michele Ibba); the Volca Sample 2 is not supported.",
@@ -4428,6 +4486,41 @@
    [
     "base",
     "Dinghy"
+   ]
+  ]
+ },
+ "m-vave/fm-1/camel-groove": {
+  "short": "A generative techno groovebox with 808 drums, a 303 acid bass and synthesized bouzouki, built around techno rebetiko and breakbeat",
+  "long": "CAMEL GROOVE turns the FM-1 into a five-part groovebox: an 808 drum machine, a 303-style acid bassline, an FM bass synth, a second synth with VA, FM and PLUCK voices for bouzouki, tzouras, baglamas and kithara, and a preset synth. All five parts play at once, each with its own pattern lane. A generator writes patterns in three genres, techno, techno rebetiko and breakbeat, and the patterns chain into songs. Knob moves can be recorded, and the mix runs in stereo with shared reverb, delay and master processing. Over USB the FM-1 shows up as a MIDI device and an audio input without a driver. Made by JiannisCamel, still marked beta, with a browser emulator and manuals in English and Greek.",
+  "lead": "A generative techno groovebox for the FM-1 with 808 drums, a 303 bassline and synthesized Greek strings.",
+  "facts": [
+   [
+    "sound",
+    "808 drums, 303 acid bass, FM bass, a VA/FM/PLUCK synth for bouzouki, tzouras, baglamas and kithara, and a preset synth"
+   ],
+   [
+    "tracks",
+    "five parts at once, each with its own pattern and sequencer lane, patterns chained into songs"
+   ],
+   [
+    "play",
+    "generator in three genres: techno, techno rebetiko and breakbeat, with recordable knob moves"
+   ],
+   [
+    "effects",
+    "shared reverb, delay and master processing in stereo"
+   ],
+   [
+    "connect",
+    "USB MIDI device and audio input, no driver needed"
+   ],
+   [
+    "runs",
+    "FM-1, with a browser emulator and installer"
+   ],
+   [
+    "note",
+    "beta"
    ]
   ]
  },
@@ -8189,6 +8282,41 @@
    ]
   ]
  },
+ "m-vave/fm-1/mellodron": {
+  "short": "A tape-inspired ambient instrument with three Mellotron-style sounds, variable tape speed, four delays and four reverbs",
+  "long": "mellodron turns the FM-1 into an ambient instrument inspired by the Mellotron. It has three tape-style instruments, Layer, LO-FI and the original GRAIN engine, with variable tape speed, four delays, four reverbs and separate Freeze controls. An arpeggiator and a 16-step sequencer are included, along with 16 factory and 16 user presets and two looks, MODEL D and M400 IVORY. It takes USB MIDI and TRS MIDI input and sends stereo USB audio. The sample recordings carry their own credits, among them FLUTE, STRINGS and CHOIR by Bernie Kornowicz. Built on FMEL-1. The author physically tested it on one FM-1 variant with a Puya flash chip, and a second chip type is handled but not yet checked on hardware.",
+  "lead": "A tape-inspired ambient instrument for the FM-1, with Mellotron-style sounds, tape speed and Freeze.",
+  "facts": [
+   [
+    "sound",
+    "three tape-style instruments, Layer, LO-FI and GRAIN, with variable tape speed"
+   ],
+   [
+    "tracks",
+    "16-step sequencer and an arpeggiator, 16 factory and 16 user presets"
+   ],
+   [
+    "effects",
+    "four delays, four reverbs and separate Freeze controls"
+   ],
+   [
+    "screen",
+    "two looks: MODEL D and M400 IVORY"
+   ],
+   [
+    "connect",
+    "USB MIDI, TRS MIDI input and stereo USB audio"
+   ],
+   [
+    "base",
+    "FMEL-1, with FLUTE, STRINGS and CHOIR recordings by Bernie Kornowicz"
+   ],
+   [
+    "note",
+    "tested on one FM-1 flash chip type, a second type is not yet checked on hardware"
+   ]
+  ]
+ },
  "m-vave/fm-1/melodee": {
   "short": "Synth and sequencer with four synth parts, four extra MIDI tracks, 64-section songs and Bluetooth MIDI",
   "long": "Melodee turns the FM-1 into a multi-engine synth and sequencer with four internal synth parts and four more tracks that only send MIDI. Songs run up to 64 sections, each with timed punch effects, and you get 16 patterns, 32 projects, AUTO harmony and CR-78 and FM drum kits. It connects widely: Bluetooth MIDI, USB host for audio and MIDI devices, MIDI clock in and out and song position. A modified version of Felucca by Leo Kuroshita (Hügelton Instruments) that follows Felucca 1.0's design. Newer releases recover to update mode if an install is interrupted, and the installer backs up your data first.",
@@ -8773,6 +8901,41 @@
    ]
   ]
  },
+ "m-vave/fm-1/mucke-fm": {
+  "short": "Four-track live groovebox with five own instruments modelled on classics: DFAM, Taurus, Plaits drums, Minimoog and string machines",
+  "long": "MuckeFM turns the FM-1 into a live groovebox with four tracks that can each take any of five instruments of its own: Mutter for percussion in the manner of the Moog DFAM, Stier for bass in the manner of the Moog Taurus, Kiesel for drums after the Plaits models, Mops after the Minimoog Model D and Nebel after the string machines of the late 1970s. There are no samples, every sound is computed live. Up to 16 steps per track with chance and ratchets, 16 scenes, a song chain, 16 live effects you punch in and a Dice function for new sounds and grooves complete it. Eight demo songs come with the firmware. Built on Fune and still an alpha, so back up your songs before updating.",
+  "lead": "A live groovebox for the FM-1 with five own instruments modelled on analogue and string machine classics.",
+  "facts": [
+   [
+    "sound",
+    "five instruments: Mutter, Stier, Kiesel, Mops and Nebel, all computed live without samples"
+   ],
+   [
+    "tracks",
+    "four tracks with any instrument on any track, up to 16 steps each, with chance, ratchet and own length"
+   ],
+   [
+    "play",
+    "16 scenes, a song chain, live mode on fixed keys, Dice for new sounds or whole grooves"
+   ],
+   [
+    "effects",
+    "16 live punch-in effects such as stutter, filter sweeps, gate and throw"
+   ],
+   [
+    "runs",
+    "FM-1, with a browser version to try first"
+   ],
+   [
+    "base",
+    "Fune"
+   ],
+   [
+    "note",
+    "alpha, back up your songs before updating"
+   ]
+  ]
+ },
  "m-vave/fm-1/mutable-dreams": {
   "short": "Generative musical garden: six assignable tracks, 24 sound models, 664 Tones and Biomes and Dreams that play by themselves",
   "long": "Mutable Dreams turns the FM-1 into an open-source musical garden by Kid Bunka. Six freely assignable tracks draw on 24 sound models and 664 Tones, and you can swap the sound on any track while its notes and rhythm keep going. Biomes, composed Dreams and Bloom Studies give it ready-made worlds, with performance views, live macros and timed Biome changes for playing them. It sends six channels of MIDI notes and eight channels of audio over USB and announces its screens to the FM-1 Screen Reader. Updates can erase favourites and your own Biomes, so export your banks first; it is independent of M-VAVE and Mutable Instruments.",
@@ -9346,6 +9509,41 @@
    [
     "note",
     "early version, not tested on a real FM-1, only install if you know how to recover it"
+   ]
+  ]
+ },
+ "m-vave/fm-1/paleotone": {
+  "short": "A prehistoric six-track groovebox with creature-call and drone engines, 200+ dinosaur-named sounds and a stone-slab look",
+  "long": "PALEOTONE turns the FM-1 into a six-track groovebox with a prehistoric sound: three synth tracks, an SFX track, a CALLS track and drums. SAURUS plays creature calls, one note per call with twenty creatures to choose from, and ROAR adds drones, war drums and rituals. More than 200 presets sit in ten kinds, each with a dinosaur or western name, and twelve ready-made six-track songs can be loaded as sets. Everything SLOOP does is still there, from the sequencer and song mode to parameter locks. It builds on SLOOP 2.8.4 by isod89, which is itself built on Felucca, and it has a browser emulator you can try first. Back up your projects with the editor before installing.",
+  "lead": "A prehistoric six-track groovebox for the FM-1, with creature calls, drones and war drums.",
+  "facts": [
+   [
+    "sound",
+    "SAURUS creature calls with twenty creatures, ROAR drones and war drums, 200+ presets in ten kinds"
+   ],
+   [
+    "tracks",
+    "six tracks: three synths, SFX, CALLS and drums, plus twelve ready-made songs as sets"
+   ],
+   [
+    "play",
+    "everything SLOOP does: sequencer, song mode, punch-in effects, piano roll, parameter locks"
+   ],
+   [
+    "screen",
+    "cut-stone STRATA look, with the green TERMINAL look still in the menu"
+   ],
+   [
+    "runs",
+    "FM-1, with a browser emulator and a browser installer"
+   ],
+   [
+    "base",
+    "SLOOP 2.8.4 by isod89, built on Felucca, and the earlier PALEOTONE"
+   ],
+   [
+    "note",
+    "back up your projects with the editor before installing"
    ]
   ]
  },
@@ -10124,6 +10322,41 @@
    ]
   ]
  },
+ "m-vave/fm-1/seq-1": {
+  "short": "A 16-track polymetric MIDI sequencer: the FM-1's synths are replaced by a sequencing engine with USB, BLE and DIN MIDI",
+  "long": "SEQ-1 replaces the FM-1's internal groovebox synths with a MIDI sequencing engine, so the FM-1 becomes a hardware sequencer for other gear. It has 16 tracks with four patterns each and up to 64 steps, mapped to MIDI channels 1 to 16, and every track has seven polymetric lanes for triggers, pitch, velocity, octave, two CC mods and an aux lane with conditions and micro-tables. It also offers generative functions and a serial MIDI FX chain. It sends over USB-MIDI, BLE-MIDI and TRS DIN MIDI, and a browser workbench handles simulation, flashing and backups. Built on the official fm1_open SDK. SEQ-1 uses the user flash for its own project banks and does not read other firmwares' projects, so back up first.",
+  "lead": "A 16-track polymetric MIDI sequencer that turns the FM-1 into a controller for the rest of your setup.",
+  "facts": [
+   [
+    "tracks",
+    "16 tracks with 4 patterns each, up to 64 steps, on MIDI channels 1 to 16"
+   ],
+   [
+    "play",
+    "seven lanes per track: trigger, pitch, velocity, octave, two CC mods and aux with conditions and micro-tables"
+   ],
+   [
+    "features",
+    "generative functions, Euclidean arp, LFOs and a serial MIDI FX chain"
+   ],
+   [
+    "screen",
+    "colour-coded knob pages, and a browser workbench with simulator, flasher and bank backup"
+   ],
+   [
+    "connect",
+    "USB-MIDI, BLE-MIDI and TRS DIN MIDI, analog clock sync"
+   ],
+   [
+    "base",
+    "the official fm1_open SDK"
+   ],
+   [
+    "note",
+    "uses the FM-1's user flash for its own banks and ignores other firmwares' projects, back up first"
+   ]
+  ]
+ },
  "m-vave/fm-1/seq-4": {
   "short": "Four MIDI sequencers for the synths around you, each in one of six modes from melody and chords to drums and generative",
   "long": "SEQ-4 turns the FM-1 into a controller with four MIDI sequencers for the instruments around it; apart from a metronome click it makes no sound itself. Each sequencer plays on its own channel and one of four USB ports, in one of six modes: a mono melody in 31 scales, poly steps of up to seven notes, chords with voicing, strum and arpeggiator, eight drum tracks with Euclidean and drum generators, a stochastic mode that improvises from note chances, and the multi-lane Matriceal mode. The screen is a 16 by 8 grid of lit pads, and each step carries velocity, gate, glide, timing offset, repeats and conditions. Built on CRT-4; hardware synths need a computer or USB MIDI host in between, and its saves replace what other firmwares kept in the same flash area.",
@@ -10306,6 +10539,41 @@
    [
     "note",
     "still an early project"
+   ]
+  ]
+ },
+ "m-vave/fm-1/sizhu": {
+  "short": "Traditional Chinese instruments for the FM-1: 54 sounds with playing techniques on the knobs, such as guzheng sweeps and erhu bow pressure",
+  "long": "SiZhu turns the FM-1 into an instrument for Chinese music: it synthesizes 54 sounds live, and the four HOME knobs change the playing technique with the instrument. On a guzheng K3 controls a sweep across the strings, on an erhu bow pressure and on a dizi flutter tonguing. The instrument names and techniques show in Simplified Chinese on the screen. It keeps Felucca's FM6, PHYS, SAMPLE and DRUM engines, the four-track sequencer with up to 64 steps per track, SONG mode with 16 sections, and the effects. You can record knob movements or set a technique for a single step. Built on Felucca, with a browser studio where you can hear it without the hardware.",
+  "lead": "Chinese instruments such as guzheng, erhu and dizi, played with real techniques on the FM-1's knobs.",
+  "facts": [
+   [
+    "sound",
+    "54 sounds synthesized live, plus Felucca's FM6, PHYS, SAMPLE and DRUM engines"
+   ],
+   [
+    "tracks",
+    "four tracks with up to 64 steps each, SONG mode with 16 sections, four tracks share eight voices"
+   ],
+   [
+    "play",
+    "four HOME knobs change technique per instrument, recordable or set per step, 27 keys that can be split into zones"
+   ],
+   [
+    "effects",
+    "Felucca's effects"
+   ],
+   [
+    "screen",
+    "instrument names and techniques in Simplified Chinese, the drawing follows the notes"
+   ],
+   [
+    "connect",
+    "MIDI file playback from a USB disk"
+   ],
+   [
+    "base",
+    "Felucca"
    ]
   ]
  },
@@ -10822,6 +11090,76 @@
    [
     "base",
     "Dinghy, which is built on Felucca and SLOOP"
+   ]
+  ]
+ },
+ "m-vave/fm-1/tater-for-coralflower-8-0-1": {
+  "short": "CoralFlower with a built-in lesson player: chord lessons in English and French, loaded over USB",
+  "long": "TATER for CoralFlower 8.0.1 adds the TATER lesson player to CoralFlower, so the FM-1 can teach you chords while you play. A lesson lights a button, asks for a phrase and listens for your answer, for example choosing major on a black key and playing the root on a white key. It offers 30 CoralFlower Basics lessons in English or French, plus a lesson called One Chord, Two Moods. Supported lesson changes load over USB without reflashing, and anyone can make lessons from a narrated video of their own session. The author tested it on an M-VAVE FM-1, so check compatibility in the installer and back up your FM-1 first. Built on the TATER kit, Teachie Beachie and CoralFlower, which follows ChoralRoot and Felucca.",
+  "lead": "CoralFlower with a lesson player built in, so the FM-1 teaches you chords as you play.",
+  "facts": [
+   [
+    "game",
+    "30 CoralFlower Basics lessons plus One Chord, Two Moods"
+   ],
+   [
+    "play",
+    "lessons light up buttons, ask for a phrase and check your answer on the instrument"
+   ],
+   [
+    "features",
+    "make your own lessons from a narrated video and an exported backup"
+   ],
+   [
+    "screen",
+    "lessons in English or French"
+   ],
+   [
+    "connect",
+    "supported lesson changes load over USB without reflashing"
+   ],
+   [
+    "runs",
+    "tested by the author on an M-VAVE FM-1, compatibility is checked in the installer"
+   ],
+   [
+    "base",
+    "TATER kit, Teachie Beachie and CoralFlower, after ChoralRoot and Felucca"
+   ]
+  ]
+ },
+ "m-vave/fm-1/tater-for-sloop-2-8-5": {
+  "short": "SLOOP with a built-in lesson player: learn to make a song in 30 interactive lessons, in English and French",
+  "long": "TATER for SLOOP 2.8.5 is SLOOP with the TATER lesson player built in, so the FM-1 can teach you while you use it. A lesson shows instructions beside SLOOP's interface, lights up buttons and keys, guides knob moves and reacts to what you actually do. Lessons can bring their own music, such as a beat or a half-finished song to jam along with. The included Learn How to Make a Song course has 30 lessons on beats, bass lines, chords, effects and arranging, and a French version is available too. New lessons are sent over USB without reflashing, and you can write your own with the authoring tools, helped by an AI coding assistant. The FM-1 holds one lesson pack at a time, and some lessons replace your working loop, so export your music first.",
+  "lead": "SLOOP with a lesson player built in, so the FM-1 teaches you to make a song step by step.",
+  "facts": [
+   [
+    "game",
+    "30 interactive lessons on beats, bass lines, chords, effects and arranging"
+   ],
+   [
+    "play",
+    "lessons light up buttons and keys, guide knob moves and check what you do"
+   ],
+   [
+    "features",
+    "lessons can include music, and you can write your own with the authoring tools"
+   ],
+   [
+    "screen",
+    "lessons in English and French, menus stay in English"
+   ],
+   [
+    "connect",
+    "new lessons load over USB without reflashing"
+   ],
+   [
+    "base",
+    "SLOOP 2.8.5 by isod89, with the TATER kit"
+   ],
+   [
+    "note",
+    "one lesson pack at a time, some lessons replace your working loop, export your music first"
    ]
   ]
  },
@@ -11549,6 +11887,41 @@
    [
     "note",
     "work in progress, back up first"
+   ]
+  ]
+ },
+ "m-vave/pocket-amp/nightshade-pocketamp": {
+  "short": "A scratch looper you play with one big wheel: five modes from turntable scratching to grain clouds, tape echo and slicing",
+  "long": "NIGHTSHADE turns the Pocket AMP into a scratch looper that you play with one big wheel, meant to wear the NIGHTSHADE clear acrylic wheel on the PARAM knob. You catch a loop, then scratch, freeze, slice, echo and bend it. Five modes cover it: DECK for 18 turntablist techniques locked to the beat, CLOUD for walking through grains, ECHO for a tape echo with a dub throw, MORPH with ten one-knob effects, and SLICE, which plays the next hit with every wheel click. GRAB turns the last bar you played into the loop, and the 8-second looper offers bar-locked recording, MIDI clock over USB, four amp models and USB audio, 2 in and 2 out. A fork of Pendel by Hügelton Instruments, installable from the browser.",
+  "lead": "A scratch looper for the Pocket AMP that you play with one big wheel.",
+  "facts": [
+   [
+    "sound",
+    "four amp models and a demo beat"
+   ],
+   [
+    "play",
+    "five wheel modes: DECK, CLOUD, ECHO, MORPH and SLICE, with GRAB to turn the last bar into a loop"
+   ],
+   [
+    "tracks",
+    "8-second looper with tape wear, evolve and bar-locked recording of 1 or 2 bars"
+   ],
+   [
+    "effects",
+    "tape echo with dub throw and ten one-knob MORPH effects"
+   ],
+   [
+    "connect",
+    "MIDI clock over USB and USB audio, 2 in and 2 out at 44.1 kHz"
+   ],
+   [
+    "runs",
+    "M-VAVE Pocket AMP, installed from the browser"
+   ],
+   [
+    "base",
+    "a fork of Pendel by Hügelton Instruments"
    ]
   ]
  },
@@ -12471,6 +12844,37 @@
    ]
   ]
  },
+ "polyend/play/fly": {
+  "short": "A 16-track instrument for the i.MX Polyend Play and Play+ with 17 step generators, samples, synth patches and clip-based songs",
+  "long": "Fly turns the second-generation Polyend Play and Play+ into a 16-track instrument. You can write steps by hand or choose from 17 generators, play samples, shape synth patches with Polyend's synth engines and arrange clips into a song. Holding a trigger edits it, and Shift-tapping several triggers changes them together. It follows Moth by Clifford Manasseh, which targeted the older Play with the K66 processor, and uses the more powerful i.MX boards. Fly 0.1.0 is experimental: the default 600 MHz setting exceeds the rating of 528 MHz parts and the optional 720 MHz overclock exceeds both ratings. Back up your whole card and use it at your own risk.",
+  "lead": "A 16-track instrument for the i.MX Polyend Play and Play+ with step generators and clip-based songs.",
+  "facts": [
+   [
+    "sound",
+    "samples and synth patches using Polyend's synth engines"
+   ],
+   [
+    "tracks",
+    "16 tracks, 17 step generators or steps written by hand, clips arranged into a song"
+   ],
+   [
+    "play",
+    "hold a trigger to edit it, Shift-tap several triggers to change them together"
+   ],
+   [
+    "runs",
+    "Gen 2 (i.MX RT) Play and Play+, installed from the microSD card"
+   ],
+   [
+    "base",
+    "built on Moth by Clifford Manasseh"
+   ],
+   [
+    "note",
+    "experimental, the default 600 MHz clock exceeds the 528 MHz rating, back up your card, at your own risk"
+   ]
+  ]
+ },
  "polyend/play/freeplay": {
   "short": "Unofficial open-source custom firmware for the Polyend Play+ and the Play (RT), in beta",
   "long": "FreePlay is an unofficial, open-source custom firmware for the Polyend Play+ and the Play (RT). It is in beta, and its author says a first full release is coming soon.",
@@ -12968,6 +13372,33 @@
    [
     "note",
     "unofficial; keep the stock firmware to go back"
+   ]
+  ]
+ },
+ "polyend/tracker/tracker": {
+  "short": "The Polyend Tracker Community Edition firmware running in a browser tab, with the keyboard and mouse as the panel",
+  "long": "This is the Polyend Tracker Community Edition firmware compiled to run as an instrument in a browser tab, so you can try the Tracker without the hardware. Click the screen to power it on, and a short demo pattern starts on its own. The keyboard maps to the screen keys, pattern cursor, jog wheel and pads, you can drop a WAV onto the instrument to add a sample, and a key map can be shown on the panel. The sequencer and sampler are the original Tracker firmware compiled with WebAssembly, with audio in an AudioWorklet, and the screen is painted by a software renderer. It works in a desktop browser and falls back to a simple view on phones.",
+  "lead": "The Polyend Tracker Community Edition firmware, running as an instrument in a browser tab.",
+  "facts": [
+   [
+    "play",
+    "keyboard and mouse control the screen keys, jog wheel, pads and pattern cursor"
+   ],
+   [
+    "features",
+    "drop a WAV onto the page to add a sample, with a built-in keyboard map"
+   ],
+   [
+    "screen",
+    "the firmware's display is painted live into a canvas, with a simple fallback on phones"
+   ],
+   [
+    "runs",
+    "any current browser, the original firmware compiled with WebAssembly and AudioWorklet"
+   ],
+   [
+    "base",
+    "the Polyend Tracker Community Edition firmware"
    ]
   ]
  },
@@ -13578,6 +14009,37 @@
    ]
   ]
  },
+ "teenage-engineering/op-xy/shaper-ott-opxy": {
+  "short": "Track insert effects for the OP-XY: a Shaper, an OTT compressor and a step Gate on up to four instrument tracks",
+  "long": "Track Inserts adds an insert effect to up to four instrument tracks on the OP-XY. For each track you choose a Shaper, a Track OTT or a Gate, with its own bypass, and the settings are saved with the project. The insert sits after the instrument filter and before the fader and sends. Track OTT is a port of the co.xfer_ott compressor by David Braun, and Shaper is inspired by the behaviour of the LHI Audio ST4B. You open it with M2 from an instrument track's Envelope page and cycle effects with Shift and encoder 3. You build it yourself on the Open-XY SDK from your own stock OS 1.2.1 file. Device testing of this package is still pending, so back up first and report problems in the issues.",
+  "lead": "Per-track Shaper, OTT and Gate inserts for up to four instrument tracks on the OP-XY.",
+  "facts": [
+   [
+    "features",
+    "choose Shaper, Track OTT or Gate on up to four instrument tracks, each with its own bypass, saved with the project"
+   ],
+   [
+    "effects",
+    "Shaper, Track OTT and a Gate with pattern, rate, filter, phaser and pan"
+   ],
+   [
+    "play",
+    "press M2 on the Envelope page to open it, Shift plus encoder 3 cycles effects, Shift plus encoder 4 bypasses"
+   ],
+   [
+    "runs",
+    "OP-XY OS 1.2.1, built yourself with the Open-XY SDK from your own stock os.ldr"
+   ],
+   [
+    "base",
+    "Open-XY SDK, Track OTT from David Braun's co.xfer_ott, Shaper inspired by LHI Audio ST4B"
+   ],
+   [
+    "note",
+    "device testing still pending, back up first"
+   ]
+  ]
+ },
  "teenage-engineering/op-xy/xyphemera": {
   "short": "Two Open-XY effects for the OP-XY: Earthshine, a bipolar shimmer reverb, and Earthgrain, a granular drone looper",
   "long": "Xyphemera is a set of effect machines for the OP-XY built with the Open-XY SDK. Earthshine is a send effect that takes on a bipolar shimmer reverb, with a screen about light touching the earth. Earthgrain is a granular looper that holds your last phrase as a drone, in four modes called Weather, Satellite, Orbit and Plates. You build them into your own firmware from the OS on your own device, as no firmware is shared. This writes a modified OS to the OP-XY, and the SDK's authors warn a faulty image may not be recoverable, though the stock OS update restores the original.",
@@ -13801,6 +14263,29 @@
    [
     "features",
     "per-layer effects, keyboard splits, pitch bend and a grid mode for use with norns"
+   ]
+  ]
+ },
+ "zoom/livetrak-l6/zoom-livetrak-l6": {
+  "short": "Custom firmware for the Zoom LiveTrak L6 with sound-pad controls, stereo AUX, MIDI controller pages and extended scenes",
+  "long": "This project provides custom firmware for the original Zoom LiveTrak L6 mixer. It adds custom sound-pad controls, a stereo AUX, MIDI controller pages, extended scenes and Editor-port MIDI messages. You make the firmware yourself in the browser with a patcher page, starting from Zoom's own v1.20 firmware, and a supplemental manual covers the new features. A Mac editor and controller plugins for Akai MPC standalone are listed as coming soon. It is independent work, not affiliated with or endorsed by Zoom, and released under the MIT licence.",
+  "lead": "Custom firmware for the Zoom LiveTrak L6 mixer, patched in your browser from Zoom's own firmware.",
+  "facts": [
+   [
+    "features",
+    "custom sound-pad controls, stereo AUX, extended scenes"
+   ],
+   [
+    "connect",
+    "MIDI controller pages and Editor-port MIDI messages"
+   ],
+   [
+    "runs",
+    "Zoom LiveTrak L6, made in your browser from Zoom's own v1.20 firmware with a patcher page"
+   ],
+   [
+    "note",
+    "unofficial, a Mac editor and MPC plugins are still coming"
    ]
   ]
  },
