@@ -1146,5 +1146,13 @@
  "m-vave/fm-1/mellodron|": {
   "fetchedAt": "2026-12-19T10:16:01.922Z",
   "page": null
+ },
+ "m-vave/fm-1/caravel|https://bonszaimusic.github.io/caravel/": {
+  "fetchedAt": "2026-12-21T12:06:55.968Z",
+  "page": "https://bonszaimusic.github.io/caravel/webapp/installer/"
+ },
+ "m-vave/fm-1/simurgh|": {
+  "fetchedAt": "2026-12-21T12:06:55.967Z",
+  "page": null
  }
 }

@@ -1,6 +1,6 @@
 // The app inside an FM-1 update package (.fwsc), for the browser and Node.
 //
-//   import { appFromPackage } from "./fwsc.js?v=05c3ba2";
+//   import { appFromPackage } from "./fwsc.js?v=4c1d881";
 //   const app = appFromPackage(new Uint8Array(bytes));   // the app.bin the FM-1 runs from 0x02000120
 //
 // The format (JieLi's UFW/JLFS, as M-VAVE's updater and the community installers use it):
@@ -16,7 +16,7 @@
 // Written for the emulator's web page; on 2026-10-10 it gave byte for byte the apps Felucca's
 // own package code (web/fm1pkg.js, GPL-3.0, not used here) extracts, for every package in
 // web/firmwares.json.
-import { MAX_PACKAGE } from "./persistence.js?v=05c3ba2";
+import { MAX_PACKAGE } from "./persistence.js?v=4c1d881";
 
 function unmask(buf, off, len, key = 0xffff) {
   for (let i = 0; i < len; i++) {

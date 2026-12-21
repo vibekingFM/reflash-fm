@@ -4531,5 +4531,33 @@
   "links": {
    "manual": "https://github.com/johnskiller/fm1-wave/blob/HEAD/app/docs/MANUAL.md"
   }
+ },
+ "vmax/theminilabhub/head/": {
+  "fetchedAt": "2026-12-21T11:59:39.709Z",
+  "links": {}
+ },
+ "akumanara/openlab-minilab3/head/": {
+  "fetchedAt": "2026-12-21T11:59:39.718Z",
+  "links": {}
+ },
+ "alexknip-volgastimme/compute-blackbox/head/": {
+  "fetchedAt": "2026-12-21T11:59:39.731Z",
+  "links": {
+   "editor": "https://alexknip-volgastimme.github.io/compute-blackbox/editor.html"
+  }
+ },
+ "jonnosan/jtx-undocumented-midi-details/head/": {
+  "fetchedAt": "2026-12-21T11:59:39.746Z",
+  "links": {}
+ },
+ "sinedied/zoon/head/": {
+  "fetchedAt": "2026-12-21T11:59:39.775Z",
+  "links": {}
+ },
+ "du-song/fm1-simurgh/head/": {
+  "fetchedAt": "2026-12-21T11:59:40.610Z",
+  "links": {
+   "manual": "https://commons.wikimedia.org/wiki/File:Market_recorded_audio.ogg"
+  }
  }
 }
