@@ -3746,5 +3746,65 @@
    "sha256": "aa91ba8128ef724aee68f6415800d3862856b7b34afac7364e1da6b8dee022d5",
    "product": "FM-1_730004"
   }
+ },
+ "fm-1:toonvank/fm1-oxide/head/": {
+  "fetchedAt": "2026-12-22T11:46:52.346Z",
+  "pkg": {
+   "url": "https://github.com/toonvank/fm1-oxide/releases/download/v1.4/oxide.fwsc",
+   "file": "oxide.fwsc",
+   "version": "v1.4",
+   "source": "release",
+   "size": 611118,
+   "sha256": "dfe29057589bda1f0beda074c8a2956d6af0202766a521b74d4567e5ab299fb2",
+   "product": "FM-1_69433"
+  }
+ },
+ "fm-1:benwager/fm1-elements/head/": {
+  "fetchedAt": "2026-12-22T11:46:52.346Z",
+  "pkg": {
+   "url": "https://github.com/benwager/fm1-elements/releases/download/v1.0.2/elements-1.0.2.fwsc",
+   "file": "elements-1.0.2.fwsc",
+   "version": "v1.0.2",
+   "source": "release",
+   "size": 610131,
+   "sha256": "5b16a1cd10369c956bd07c10a956fe4f6ab358300d84c1056767ff2585e835a2",
+   "product": "FM-1_972010002"
+  }
+ },
+ "fm-1:gilhorevai/deaf/head/": {
+  "fetchedAt": "2026-12-22T11:46:52.344Z",
+  "pkg": {
+   "url": "https://github.com/gilhorevai/DEAF/releases/download/v1.0-beta2/deaf-1.0-beta2.fwsc",
+   "file": "deaf-1.0-beta2.fwsc",
+   "version": "v1.0-beta2",
+   "source": "release",
+   "size": 612216,
+   "sha256": "840bcada310c5cff13c62ece27d1a878e0bea4a4a3075cd78f80af05ecf476a0",
+   "product": "FM-1_4710"
+  }
+ },
+ "fm-1:potatostudios/hellraiser/head/": {
+  "fetchedAt": "2026-12-22T11:46:52.345Z",
+  "pkg": {
+   "url": "https://github.com/PotatoStudios/HellRaiser/releases/download/v1.0.8-beta/PEELER_HELLRAISER_B00010_1.0.8_320MHz.fwsc",
+   "file": "PEELER_HELLRAISER_B00010_1.0.8_320MHz.fwsc",
+   "version": "v1.0.8-beta",
+   "source": "release",
+   "size": 603156,
+   "sha256": "6dc58171dcf2342a1af0a1e50ad3ad5f84ca809ec6d42dce20c34bbb7b22048d",
+   "product": "FM-1_901"
+  }
+ },
+ "fm-1:epinero-muzik/fm1-lofi-sampler/head/": {
+  "fetchedAt": "2026-12-22T11:46:52.893Z",
+  "pkg": {
+   "url": "https://github.com/epinero-muzik/fm1-lofi-sampler/releases/download/chopbox-v0.1/CHOPBOX-OS-v0.1.fwsc",
+   "file": "CHOPBOX-OS-v0.1.fwsc",
+   "version": "chopbox-v0.1",
+   "source": "release",
+   "size": 492084,
+   "sha256": "801073baf77be2e29f077aa4bb0d13581f75d69576e9b76201fc814b7f101242",
+   "product": "FM-1_8000014"
+  }
  }
 }

@@ -4255,105 +4255,105 @@
   "links": {}
  },
  "irpina/digiswarm/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.838Z",
+  "fetchedAt": "2026-12-22T11:46:38.275Z",
   "links": {}
  },
  "irpina/digiprism/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.763Z",
+  "fetchedAt": "2026-12-22T11:46:38.251Z",
   "links": {}
  },
  "iced-cream/rytm-mods-src/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.746Z",
+  "fetchedAt": "2026-12-22T11:46:38.442Z",
   "links": {}
  },
  "open-mpc/mpc-vst-plugins/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.749Z",
+  "fetchedAt": "2026-12-22T11:46:38.239Z",
   "links": {
    "manual": "https://github.com/open-mpc/mpc-vst-plugins/blob/HEAD/docs/GETTING_STARTED.md"
   }
  },
  "w0ts/multitone/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.756Z",
+  "fetchedAt": "2026-12-22T11:46:38.429Z",
   "links": {}
  },
  "aveycole/supermodel/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.781Z",
+  "fetchedAt": "2026-12-22T11:46:38.290Z",
   "links": {
    "manual": "https://aveycole.github.io/Modded-Cycles/guide/"
   }
  },
  "inmusic-software/az0x-open-source/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.745Z",
+  "fetchedAt": "2026-12-22T11:46:38.259Z",
   "links": {}
  },
  "elekloader/digihealth/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.820Z",
+  "fetchedAt": "2026-12-22T11:46:38.194Z",
   "links": {}
  },
  "andrdobr666/tr8-samples/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.873Z",
+  "fetchedAt": "2026-12-22T11:46:38.415Z",
   "links": {}
  },
  "devko/strata/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.947Z",
+  "fetchedAt": "2026-12-22T11:46:38.529Z",
   "links": {
    "manual": "https://github.com/Devko/STRATA/blob/HEAD/docs/MANUAL.md",
    "cheatsheet": "https://github.com/Devko/STRATA/blob/HEAD/docs/CHEATSHEET.md"
   }
  },
  "aleph-void/av-emu-korg-sq-64/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.848Z",
+  "fetchedAt": "2026-12-22T11:46:38.312Z",
   "links": {}
  },
  "seawaffle/enaga/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.916Z",
+  "fetchedAt": "2026-12-22T11:46:38.543Z",
   "links": {}
  },
  "vwal/morphagene-patcher/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.839Z",
+  "fetchedAt": "2026-12-22T11:46:38.391Z",
   "links": {
    "manual": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-manual-letter.pdf#page=14",
    "editor": "https://github.com/vwal/morphagene-patcher/blob/HEAD/web/morphagene-options-editor.html"
   }
  },
  "briskcat/morphagene-mods/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.849Z",
+  "fetchedAt": "2026-12-22T11:46:38.376Z",
   "links": {}
  },
  "yo1frenchtoast/tr8-re/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.855Z",
+  "fetchedAt": "2026-12-22T11:46:38.419Z",
   "links": {}
  },
  "tracelistener/sp-etc/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.857Z",
+  "fetchedAt": "2026-12-22T11:46:38.435Z",
   "links": {
    "manual": "https://tracelistener.github.io/SP-ETC/manual/"
   }
  },
  "victorvillena/cydrums-multitrack/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.946Z",
+  "fetchedAt": "2026-12-22T11:46:38.513Z",
   "links": {}
  },
  "seawaffle/smpltrek-re/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.948Z",
+  "fetchedAt": "2026-12-22T11:46:38.672Z",
   "links": {
    "manual": "https://www.ti.com/lit/pdf/spruh79"
   }
  },
  "ericlewis/libpo/head/": {
-  "fetchedAt": "2026-12-14T21:08:28.920Z",
+  "fetchedAt": "2026-12-22T11:46:38.586Z",
   "links": {}
  },
  "dimmkirr/modd/head/": {
-  "fetchedAt": "2026-12-14T21:08:29.369Z",
+  "fetchedAt": "2026-12-22T11:46:39.488Z",
   "links": {}
  },
  "rgrvmusic/fluyt/head/": {
-  "fetchedAt": "2026-12-14T21:08:29.393Z",
+  "fetchedAt": "2026-12-22T11:46:39.537Z",
   "links": {}
  },
  "echoe/argo_fm1/head/": {
-  "fetchedAt": "2026-12-14T21:08:29.402Z",
+  "fetchedAt": "2026-12-22T11:46:39.424Z",
   "links": {
    "editor": "https://echoe.github.io/argo_fm1/webapp/editor/"
   }
@@ -4438,7 +4438,7 @@
   }
  },
  "du-song/fm1-sizhu/head/": {
-  "fetchedAt": "2026-12-14T21:08:29.477Z",
+  "fetchedAt": "2026-12-22T11:46:39.587Z",
   "links": {}
  },
  "marcvannuffel/muckefm/head/": {
@@ -4559,5 +4559,32 @@
   "links": {
    "manual": "https://commons.wikimedia.org/wiki/File:Market_recorded_audio.ogg"
   }
+ },
+ "benwager/fm1-elements/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.038Z",
+  "links": {
+   "play": "https://benwager.github.io/fm1-elements/",
+   "manual": "https://github.com/benwager/fm1-elements/blob/HEAD/docs/player-guide.md"
+  }
+ },
+ "gilhorevai/deaf/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.491Z",
+  "links": {}
+ },
+ "potatostudios/hellraiser/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.560Z",
+  "links": {}
+ },
+ "la-2500/la500/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.563Z",
+  "links": {}
+ },
+ "toonvank/fm1-oxide/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.726Z",
+  "links": {}
+ },
+ "epinero-muzik/fm1-lofi-sampler/head/": {
+  "fetchedAt": "2026-12-22T11:46:39.984Z",
+  "links": {}
  }
 }

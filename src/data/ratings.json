@@ -11,6 +11,14 @@
   "average": 5,
   "count": 3
  },
+ "m-vave/fm-1/arctic-scream": {
+  "average": 5,
+  "count": 1
+ },
+ "m-vave/fm-1/clipper": {
+  "average": 5,
+  "count": 1
+ },
  "m-vave/fm-1/drift-fabian-freitag": {
   "average": 3,
   "count": 1
@@ -28,14 +36,18 @@
   "count": 1
  },
  "m-vave/fm-1/fm1-dock": {
-  "average": 5,
-  "count": 1
+  "average": 3.5,
+  "count": 2
  },
  "m-vave/fm-1/fm1-doom-deadlock": {
   "average": 1,
   "count": 1
  },
  "m-vave/fm-1/fmini-1": {
+  "average": 5,
+  "count": 1
+ },
+ "m-vave/fm-1/frasil": {
   "average": 5,
   "count": 1
  },
@@ -49,7 +61,7 @@
  },
  "m-vave/fm-1/obervave": {
   "average": 5,
-  "count": 1
+  "count": 2
  },
  "m-vave/fm-1/offworld": {
   "average": 5,
@@ -60,6 +72,10 @@
   "count": 1
  },
  "m-vave/fm-1/sloop": {
+  "average": 5,
+  "count": 1
+ },
+ "m-vave/fm-1/tessera": {
   "average": 5,
   "count": 1
  },

@@ -3,9 +3,9 @@
 // that runs the emulator. Every firmware boots from its whole update package (.fwsc), unpacked
 // in the wasm: a catalog entry's fetched from its author's site, or one opened from this
 // computer (M-VAVE's own: their server does not let other pages fetch it).
-import { fetchPackage, hubNewcomers, hubCardUrl } from "./fwsc.js?v=4c1d881";
-import { SaveStore, packageHash, changedSectors, packSectors, exportSave, importSave } from "./persistence.js?v=4c1d881";
-import { tryOutOf, loadTryOut } from "./tryout.js?v=4c1d881";
+import { fetchPackage, hubNewcomers, hubCardUrl } from "./fwsc.js?v=c782d1e";
+import { SaveStore, packageHash, changedSectors, packSectors, exportSave, importSave } from "./persistence.js?v=c782d1e";
+import { tryOutOf, loadTryOut } from "./tryout.js?v=c782d1e";
 
 const CLOCKS = [60, 80, 100, 120, 160, 200, 240];
 // The device this page is for: the FM-1 (index.html) or the SMK-37 (smk37/index.html, <html
@@ -31,7 +31,7 @@ async function needed(what, load) {
   }
 }
 const loaded = (r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r; };
-const catalog = await needed("the list of firmwares", async () => loaded(await fetch("firmwares.json?v=4c1d881")).json());
+const catalog = await needed("the list of firmwares", async () => loaded(await fetch("firmwares.json?v=c782d1e")).json());
 // The Hub's firmwares not in the file yet, listed last as not yet run here (none when the Hub
 // does not answer in time; the read goes on for the package fallback). The SMK-37's list is its own.
 let hubWait;
@@ -129,7 +129,7 @@ const memoryRecords = new Map();
 const saveMessage = (text, failed = false) => { saveStatus.textContent = text; saveStatus.dataset.error = String(failed); };
 const saveFailure = error => saveMessage(`Not saved in browser: ${error.message}. Export a backup to keep your changes.`, true);
 
-const wasm = await needed("the emulator", async () => loaded(await fetch("fm1_web.wasm?v=4c1d881")).arrayBuffer());   // the worklet gets its own copy
+const wasm = await needed("the emulator", async () => loaded(await fetch("fm1_web.wasm?v=c782d1e")).arrayBuffer());   // the worklet gets its own copy
 // (the panel's instance runs no machine: its JIT import is never called)
 const ui = (await needed("the emulator", () => WebAssembly.instantiate(wasm, { env: { fm1_jit_compile: () => 0 } }))).instance.exports;
 // the panel drawn: 0 the FM-1's, 1 the SMK-37's (setBoard; the canvas takes its size)
@@ -226,7 +226,7 @@ if (themeSel) {
 // pictures of the firmwares' screens beside this page (tools/firmware_shots.py): each card's, and
 // the wall at the top; by the start of the picture's hash, so a new picture is fetched again
 let shots = {};
-try { shots = await (await fetch("shots/shots.json?v=4c1d881")).json(); } catch { /* (no pictures here: cards without) */ }
+try { shots = await (await fetch("shots/shots.json?v=c782d1e")).json(); } catch { /* (no pictures here: cards without) */ }
 const shotUrl = (id) => (shots[id]?.v ? `shots/${encodeURIComponent(id)}.webp?v=${shots[id].v}` : null);
 const picture = (id, cls) => {
   const img = document.createElement("img");
@@ -250,7 +250,7 @@ const UNTESTED = "New on the Hub: not yet run in the emulator, so it may not wor
 const twins = new Map();
 if (DEVICE === "fm1") {
   try {
-    for (const s of (await (await fetch("smk37/firmwares.json?v=4c1d881")).json()).firmwares) if (s.fm1) twins.set(s.fm1, s.id);
+    for (const s of (await (await fetch("smk37/firmwares.json?v=c782d1e")).json()).firmwares) if (s.fm1) twins.set(s.fm1, s.id);
   } catch { /* (no SMK-37 catalog next to this page: no links) */ }
 }
 {
@@ -774,7 +774,7 @@ async function set3d(on) {
   if (view3d || loading3d) return;          // (shown, or on its way: one view only)
   btn3d.disabled = true;
   try {
-    loading3d = import("./panel3d.js?v=4c1d881").then(({ panel3d }) => panel3d(canvas));
+    loading3d = import("./panel3d.js?v=c782d1e").then(({ panel3d }) => panel3d(canvas));
     const view = await loading3d;
     if (btn3d.getAttribute("aria-pressed") !== "true") { view.remove(); return; }
     view3d = view;
@@ -1391,7 +1391,7 @@ async function startAudio(auto = false) {
   // (a browser has the audio worklet only for a page it trusts: one from https, or from this computer. Over plain
   // http from another one, as a build tried from a second device, there is none, and nothing to run the emulator in)
   if (!ac.audioWorklet) throw new Error("this page is not on https or localhost, and the browser gives such a page no audio worklet to run the emulator in");
-  await ac.audioWorklet.addModule("worklet.js?v=4c1d881");
+  await ac.audioWorklet.addModule("worklet.js?v=c782d1e");
   node = new AudioWorkletNode(ac, "fm1", { numberOfInputs: 0, outputChannelCount: [2] });
   node.connect(ac.destination);
   node.port.onmessage = onWorklet;
