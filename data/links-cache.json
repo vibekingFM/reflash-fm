@@ -4359,14 +4359,14 @@
   }
  },
  "perilcrosser/perilcrosser-fm1/head/": {
-  "fetchedAt": "2026-12-16T00:31:23.600Z",
+  "fetchedAt": "2026-12-23T11:37:33.809Z",
   "links": {
    "play": "https://emu.perilcrosser.com/",
    "manual": "https://perilcrosser.github.io/perilcrosser-fm1/manual/"
   }
  },
  "ruppert/organvave/head/": {
-  "fetchedAt": "2026-12-16T00:31:23.781Z",
+  "fetchedAt": "2026-12-23T11:37:33.908Z",
   "links": {
    "play": "https://ruppert.github.io/organvave/emu/",
    "editor": "https://ruppert.github.io/organvave/editor/"
@@ -4442,13 +4442,15 @@
   "links": {}
  },
  "marcvannuffel/muckefm/head/": {
-  "fetchedAt": "2026-12-16T00:31:24.081Z",
+  "fetchedAt": "2026-12-23T11:37:33.867Z",
   "links": {
-   "play": "https://marcvannuffel.github.io/MuckeFM/demo/"
+   "play": "https://marcvannuffel.github.io/MuckeFM/app/",
+   "manual": "https://marcvannuffel.github.io/MuckeFM/guide/",
+   "cheatsheet": "https://marcvannuffel.github.io/MuckeFM/cheatsheet.html"
   }
  },
  "jianniscamel/camel-groove/head/": {
-  "fetchedAt": "2026-12-16T00:31:24.107Z",
+  "fetchedAt": "2026-12-23T11:37:34.421Z",
   "links": {
    "manual": "https://github.com/JiannisCamel/camel-groove/blob/HEAD/docs/CAMEL-XOX_USER_GUIDE.md"
   }
@@ -4585,6 +4587,10 @@
  },
  "epinero-muzik/fm1-lofi-sampler/head/": {
   "fetchedAt": "2026-12-22T11:46:39.984Z",
+  "links": {}
+ },
+ "aarongrando/local/head/": {
+  "fetchedAt": "2026-12-23T11:37:34.431Z",
   "links": {}
  }
 }

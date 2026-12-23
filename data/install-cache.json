@@ -1084,11 +1084,11 @@
   "page": "https://juanjiant-bit.github.io/JIANT/webapp/installer/"
  },
  "m-vave/fm-1/perilcrosser|https://www.perilcrosser.com": {
-  "fetchedAt": "2026-12-16T00:33:16.318Z",
+  "fetchedAt": "2026-12-23T11:38:46.162Z",
   "page": "https://perilcrosser.github.io/perilcrosser-fm1/install/"
  },
  "m-vave/fm-1/organvave-1|https://ruppert.github.io/organvave/": {
-  "fetchedAt": "2026-12-16T00:33:16.317Z",
+  "fetchedAt": "2026-12-23T11:38:46.161Z",
   "page": null
  },
  "m-vave/fm-1/fm1-xchord|https://xrcstrecords.github.io/fm1-xchord/": {
@@ -1174,5 +1174,9 @@
  "m-vave/fm-1/elements|": {
   "fetchedAt": "2026-12-22T11:47:55.593Z",
   "page": "https://benwager.github.io/fm1-elements/"
+ },
+ "m-vave/fm-1/local|https://gjelly.com/LOCAL": {
+  "fetchedAt": "2026-12-23T11:38:46.163Z",
+  "page": null
  }
 }
