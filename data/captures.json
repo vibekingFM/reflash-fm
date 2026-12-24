@@ -102,10 +102,10 @@
   "capturedAt": "2026-12-07T13:07:23.972Z"
  },
  "m-vave/fm-1/duell": {
-  "sha256": "64747db49c0e62940c37e7662238fa1afedf990d3ea1691a4e1f21cc0e45a435",
-  "version": "v1.5.6",
+  "sha256": "328900f324328b645dd4bc8f5296d31196be31e4e77eb87ad121b25ce90efb04",
+  "version": "v1.6.1",
   "file": "screens/m-vave/fm-1/duell.png",
-  "capturedAt": "2026-12-07T15:39:09.515Z"
+  "capturedAt": "2026-12-24T11:47:30.202Z"
  },
  "m-vave/fm-1/etch": {
   "sha256": "65bcb51012d81c9c8206c4843ce04b5c03177b8f09ed74313799ebec0798330f",
@@ -186,10 +186,10 @@
   "capturedAt": "2026-12-07T13:11:35.894Z"
  },
  "m-vave/fm-1/tuna": {
-  "sha256": "b1c330ce0d11971069f87d6dde952c1447afba65acbe03ce77f2228def9e0182",
-  "version": "v1.2",
+  "sha256": "a1da7d8d19d9a9c9b7d5e81df05fbb6b7355406e3e03d333e7d5c2ae89d44c09",
+  "version": "v1.3.2",
   "file": "screens/m-vave/fm-1/tuna.png",
-  "capturedAt": "2026-12-07T13:11:53.862Z"
+  "capturedAt": "2026-12-24T11:47:48.023Z"
  },
  "m-vave/fm-1/fm1-amy": {
   "sha256": "6aeeddcc5737c8d92192943ffc3d42b4b4cffbc0a7b50b3cf0b09826eb77162d",
@@ -570,10 +570,10 @@
   "capturedAt": "2026-12-10T19:57:06.689Z"
  },
  "m-vave/fm-1/camel-groove": {
-  "sha256": "682066f385d4e67b8e1ac3e4b42a29a5ed325c697d12d15cf2fcf76529923982",
-  "version": "v0.2.66-beta",
+  "sha256": "04963e3b9ae585935112fd352643b748ccb9937cd57206f41eb797ecbac9f8a2",
+  "version": "v0.2.69-beta",
   "file": "screens/m-vave/fm-1/camel-groove.png",
-  "capturedAt": "2026-12-21T12:10:24.326Z"
+  "capturedAt": "2026-12-24T11:48:45.814Z"
  },
  "m-vave/fm-1/paleotone": {
   "sha256": "3bc66cb6d1d1b7ebb1bc4c4ec47b0ed0d20625fef4cb258eb521a07beff0edbe",
@@ -586,5 +586,23 @@
   "version": "v0.4.1",
   "file": "screens/m-vave/fm-1/seq-1.png",
   "capturedAt": "2026-12-21T12:10:44.124Z"
+ },
+ "m-vave/fm-1/hellraiser": {
+  "sha256": "6dc58171dcf2342a1af0a1e50ad3ad5f84ca809ec6d42dce20c34bbb7b22048d",
+  "version": "v1.0.8-beta",
+  "file": "screens/m-vave/fm-1/hellraiser.png",
+  "capturedAt": "2026-12-24T11:49:03.622Z"
+ },
+ "m-vave/fm-1/oxide-fm1-oxide": {
+  "sha256": "dfe29057589bda1f0beda074c8a2956d6af0202766a521b74d4567e5ab299fb2",
+  "version": "v1.4",
+  "file": "screens/m-vave/fm-1/oxide-fm1-oxide.png",
+  "capturedAt": "2026-12-24T11:49:21.486Z"
+ },
+ "m-vave/fm-1/local": {
+  "sha256": "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
+  "version": "v1.0",
+  "file": "screens/m-vave/fm-1/local.png",
+  "capturedAt": "2026-12-24T11:49:39.301Z"
  }
 }

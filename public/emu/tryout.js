@@ -11,7 +11,7 @@
 // Both are fetched from this page's own origin only (a path, or a URL on it): never from another
 // site. A try-out is a session of its own: it neither loads nor saves this browser's saved flash.
 // Nothing of it goes anywhere but into the emulated machine (no MIDI port of the computer).
-import { FLASH_SIZE, SECTOR_SIZE, validateSectors } from './persistence.js?v=e8efd2a';
+import { FLASH_SIZE, SECTOR_SIZE, validateSectors } from './persistence.js?v=80943d6';
 
 export const MAX_SCRIPT = 1 << 20;
 const RECORD = 4 + SECTOR_SIZE;

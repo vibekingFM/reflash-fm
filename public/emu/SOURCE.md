@@ -1,4 +1,4 @@
 # fm1-emu
 
 A copy of [fm1-emu](https://github.com/joakimeriksson/fm1-emu) by Joakim Eriksson (MIT, see LICENSE), taken from
-https://joakimeriksson.github.io/fm1-emu/ (build e8efd2a) by scripts/sync-emulator.mjs. Do not edit here: run the script.
+https://joakimeriksson.github.io/fm1-emu/ (build 80943d6) by scripts/sync-emulator.mjs. Do not edit here: run the script.

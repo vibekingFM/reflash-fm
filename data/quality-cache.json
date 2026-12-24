@@ -706,7 +706,7 @@
   "h": 480
  },
  "https://raw.githubusercontent.com/qiemem/eurorack/master/yarns/scale_editor/static/logo.jpg": {
-  "checkedAt": "2026-12-06T13:27:38.791Z",
+  "checkedAt": "2026-12-24T11:45:28.455Z",
   "state": "ok",
   "w": 181,
   "h": 177
@@ -4030,5 +4030,29 @@
   "state": "ok",
   "w": 168,
   "h": 205
+ },
+ "https://raw.githubusercontent.com/sloppyjoo/freeplay/HEAD/screens/home.png": {
+  "checkedAt": "2026-12-24T11:45:28.456Z",
+  "state": "ok",
+  "w": 640,
+  "h": 480
+ },
+ "https://yo1frenchtoast.github.io/tr8-re/og.png": {
+  "checkedAt": "2026-12-24T11:45:28.456Z",
+  "state": "ok",
+  "w": 1200,
+  "h": 630
+ },
+ "https://raw.githubusercontent.com/marekstodolny/libre-tr8s/HEAD/docs/assets/img/libre-tr8s-header.jpg": {
+  "checkedAt": "2026-12-24T11:45:28.456Z",
+  "state": "ok",
+  "w": 1600,
+  "h": 805
+ },
+ "https://raw.githubusercontent.com/NOVALENTI/NOVALENTI/main/workbench/img/sequencer.png": {
+  "checkedAt": "2026-12-24T11:45:28.456Z",
+  "state": "ok",
+  "w": 1280,
+  "h": 800
  }
 }
