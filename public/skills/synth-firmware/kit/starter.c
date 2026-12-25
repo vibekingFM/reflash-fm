@@ -131,7 +131,7 @@ static void app_idle(void) { if (idle_ok) midi_poll(1); }
 static void app_main(void)
 {
     uint32_t dirty = 0, t_change = 0, k;
-    kit_load(&kit, KIT_TIGHT); groove_load(0, groove); sound_load(0); settings_get();
+    band.max = 5; kit_load(&kit, KIT_TIGHT); groove_load(0, groove); sound_load(0); settings_get();
     for (;;) {
         uint32_t b, tapped; int32_t e;
         if (mirror_poll()) paint_all();
