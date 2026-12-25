@@ -1,32 +1,25 @@
 "use client";
 
-import { CaretDown } from "@phosphor-icons/react";
 import { useRouter } from "next/navigation";
+import { startTransition } from "react";
+import { Choose } from "./Choose";
 
 /**
- * Phones: the other playable firmwares of this device as one dropdown under Fullscreen (owner, 2026-12-13), in place
- * of the long list further down. Picking one opens its player.
+ * The other playable firmwares of this device as one dropdown in the bar under the synth (owner, 2026-12-13), in place of
+ * a long list further down. Picking one opens its player.
  */
 export function PlayAnother({ device, options }: { device: string; options: { href: string; name: string; category: string }[] }) {
   const router = useRouter();
   if (!options.length) return null;
+  const label = `Play another ${device} firmware`;
   return (
-    <label className="play-another">
-      <span className="sr-only">Play another {device} firmware</span>
-      <select
-        defaultValue=""
-        onChange={(e) => e.target.value && router.push(e.target.value)}
-      >
-        <option value="" disabled>
-          Play another {device} firmware
-        </option>
-        {options.map((o) => (
-          <option key={o.href} value={o.href}>
-            {o.name} · {o.category}
-          </option>
-        ))}
-      </select>
-      <CaretDown size={16} aria-hidden="true" />
-    </label>
+    <Choose
+      label={label}
+      placeholder={label}
+      value={null}
+      onChange={(href) => startTransition(() => router.push(href))}
+      groups={[{ items: options.map((o) => ({ value: o.href, label: o.name, note: o.category })) }]}
+      className="btn emulator-another"
+    />
   );
 }

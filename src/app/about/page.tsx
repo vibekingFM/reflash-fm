@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { PageHead } from "@/components/PageHead";
 import { SourceCredit } from "@/components/SourceCredit";
 import { generatedAt } from "@/lib/catalog";
 
@@ -11,11 +11,9 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="prose">
-      <p className="crumbs">
-        <Link href="/">Home</Link> / About
-      </p>
-      <h1>About synthcoders.com</h1>
+    <>
+      <PageHead title="About synthcoders.com" here="About" text="What this site is, how to flash safely, and how to report a listing." />
+      <div className="prose">
       <p>
         synthcoders.com is a directory of custom, open source and vibe-coded firmware for synthesizers, samplers, grooveboxes
         and other music gear. It links to each project and does not host firmware files: packages for the browser
@@ -88,6 +86,7 @@ export default function AboutPage() {
         To report malware, a broken build, a rights problem or anything else, email <code>report@synthcoders.com</code> with
         the page address. Reports are reviewed and handled promptly.
       </p>
-    </div>
+      </div>
+    </>
   );
 }

@@ -42,7 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
       </head>
       <body>
-        <header className="site-header on-stage">
+        <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
               synth<span className="text-accent">coders</span><span className="logo-tld text-fg-3">.com</span>
@@ -52,7 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <MyGear names={gearNames} />
             <ThemeToggle />
             <MobileMenu />
-            <Link href="/submit" className="button header-submit">
+            <Link href="/submit" className="btn btn-sm btn-plain max-lg:hidden px-3 font-medium">
               Submit firmware
             </Link>
           </div>

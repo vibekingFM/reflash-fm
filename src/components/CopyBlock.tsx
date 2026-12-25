@@ -16,19 +16,15 @@ export function CopyBlock({ text, label }: { text: string; label: string }) {
     }
   };
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-line bg-surface">
-      <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-2">
-        <span className="text-sm font-medium text-fg-2">{label}</span>
-        <button
-          type="button"
-          onClick={copy}
-          className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-line-strong bg-bg px-3 text-sm font-medium hover:border-fg-3 active:scale-[0.98]"
-        >
-          {copied ? <Check size={16} weight="bold" className="text-accent" aria-hidden="true" /> : <Copy size={16} aria-hidden="true" />}
-          {copied ? "Copied" : "Copy"}
+    <div className="tile overflow-hidden">
+      <div className="flex items-center justify-between gap-3 pt-3 pr-3 pl-5">
+        <span className="text-[14px] font-medium text-fg-3">{label}</span>
+        <button type="button" onClick={copy} className="btn btn-sm">
+          {copied ? <Check size={15} weight="bold" aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
+          <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>
         </button>
       </div>
-      <pre className="m-0 overflow-x-auto bg-transparent p-4 text-sm leading-relaxed whitespace-pre-wrap">
+      <pre className="m-0 overflow-x-auto bg-transparent px-5 pt-2 pb-5 text-[13px] leading-relaxed whitespace-pre-wrap">
         <code>{text}</code>
       </pre>
     </div>

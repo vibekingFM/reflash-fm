@@ -1,8 +1,9 @@
-import { ChatsCircle, DownloadSimple, FileText, GithubLogo, Hammer, Play, Star, Usb } from "@phosphor-icons/react/dist/ssr";
+import { ChatsCircle, DownloadSimple, GithubLogo, Hammer, Play, Star, Usb } from "@phosphor-icons/react/dist/ssr";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MakeForm, type MakeBase } from "@/components/MakeForm";
 import { PageHead } from "@/components/PageHead";
+import { Section } from "@/components/Section";
 import { SITE_URL, deviceTitle, firmwareHref, firmwareOnly, firmwares, getDevice } from "@/lib/catalog";
 import { deviceOptions } from "@/lib/deviceOptions";
 
@@ -100,154 +101,126 @@ export default function BuildPage() {
     .filter((f) => f.github && !f.paid)
     .map((f) => ({ id: f.id, name: f.name, repo: `${f.github!.owner}/${f.github!.repo}` }))
     .sort((a, b) => a.name.localeCompare(b.name));
-  const h2 = "m-0 text-[25px] leading-tight font-bold tracking-[-0.03em] max-sm:text-[21px]";
-  const lead = "m-0 mt-1.5 max-w-[72ch] text-[16px] text-fg-2";
-  const card = "rounded-xl bg-raised shadow-card transition-shadow duration-200";
   const label = (f: (typeof firmwares)[number]) => {
     const d = getDevice(f.brand, f.device);
     return d ? deviceTitle(d.brand, d.device) : "";
   };
 
+  const list = "m-0 grid list-none gap-x-10 p-0";
+  const entry = "group block h-full border-t border-line py-5 text-fg no-underline";
+  const name = "text-[17px] font-semibold tracking-[-0.018em] transition-colors group-hover:text-accent-ink";
+  const text = "text-[15px] leading-normal text-fg-2";
+
   return (
     <>
-      <div className="[&_.stage]:pb-22 max-sm:[&_.stage]:pb-15">
-        <PageHead title="Make your own firmware" here="Make your own" text="Say what your synth should become. An AI builds it with our free skill, you play it in your browser, and only then does it go onto your synth. You need no code of your own." />
-      </div>
+      <PageHead title="Make your own firmware" here="Make your own" text="Say what your synth should become. An AI builds it with our free skill, you play it in your browser, and only then does it go onto your synth. You need no code of your own." />
       <MakeForm synths={synths} bases={changeable} siteUrl={SITE_URL} />
 
-      <section aria-labelledby="course-h" className="mt-14">
-        <h2 id="course-h" className={h2}>
-          What happens then
-        </h2>
-        <ol className="m-0 mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
-          {COURSE.map(({ Icon, title, text }, i) => (
-            <li key={title} className={`${card} p-5`}>
-              <Icon size={30} weight="duotone" aria-hidden="true" className="text-accent" />
-              <h3 className="m-0 mt-3 text-[17px] font-bold">
-                {i + 1}. {title}
-              </h3>
-              <p className="m-0 mt-1.5 text-[15px] leading-normal text-fg-2">{text}</p>
+      <Section id="course-h" title="What happens then">
+        <ol className="m-0 grid list-none gap-x-10 gap-y-8 p-0 sm:grid-cols-2 lg:grid-cols-4">
+          {COURSE.map(({ Icon, title, text: body }) => (
+            <li key={title}>
+              <Icon size={28} aria-hidden="true" className="text-accent" />
+              <h3 className="m-0 mt-4 text-[19px] tracking-[-0.02em]">{title}</h3>
+              <p className={`m-0 mt-1.5 ${text}`}>{body}</p>
             </li>
           ))}
         </ol>
-        <p className="mt-4 mb-0 max-w-[80ch] text-[15px] text-fg-3">
+        <p className="mt-8 mb-0 max-w-[80ch] text-[15px] text-fg-3">
           The skill knows the FM-1 best. For other synths the AI first finds out whether they can run your own firmware, and tells you if not. When yours is done, <Link href="/submit">get it listed here</Link>.
         </p>
-      </section>
+      </Section>
 
-      <section aria-labelledby="skill-h" className="mt-14">
-        <h2 id="skill-h" className={h2}>
-          The skill, and more to build on
-        </h2>
-        <p className={lead}>A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself; here it is by hand.</p>
-        <div className="mt-4 grid gap-4 lg:grid-cols-3">
-          <div className={`${card} flex flex-col p-5`}>
-            <h3 className="m-0 text-[18px] font-bold">synth-firmware</h3>
-            <span className="text-[14px] text-fg-3">by synthcoders.com</span>
-            <p className="m-0 mt-2 mb-4 text-[15px] text-fg-2">From an idea to a playable firmware: sound, screens, controls, tests and a safe way onto the synth.</p>
+      <Section id="skill-h" title="The skill, and more to build on" note="A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself; here it is by hand.">
+        <div className="grid gap-4 lg:grid-cols-3">
+          <div className="tile flex flex-col p-7 max-sm:p-5">
+            <h3 className="m-0 text-[21px] tracking-[-0.025em]">synth-firmware</h3>
+            <span className="mt-0.5 text-[14px] text-fg-3">by synthcoders.com</span>
+            <p className={`m-0 mt-3 mb-6 ${text}`}>From an idea to a playable firmware: sound, screens, controls, tests and a safe way onto the synth.</p>
             <div className="mt-auto flex flex-wrap gap-2.5">
-              <a href="/skills/synth-firmware.zip" download className="inline-flex h-11 items-center gap-2 rounded-[10px] bg-accent px-4.5 text-[15px] font-semibold text-on-accent no-underline hover:brightness-110 active:scale-[0.98]">
+              <a href="/skills/synth-firmware.zip" download className="btn btn-main">
                 <DownloadSimple size={18} weight="bold" aria-hidden="true" />
                 Download
               </a>
-              <a href="/skills/synth-firmware/SKILL.md" className="inline-flex h-11 items-center gap-2 rounded-[10px] border border-line-strong px-4.5 text-[15px] font-semibold text-fg no-underline hover:border-fg-3">
-                <FileText size={18} aria-hidden="true" />
+              <a href="/skills/synth-firmware/SKILL.md" className="btn">
                 Read it
               </a>
             </div>
           </div>
           {bases.map(({ f, who, pick, licence }) => (
-            <a key={f.id} href={f.url} rel="noopener" className={`${card} group flex flex-col p-5 text-fg no-underline hover:shadow-lift`}>
-              <span className="text-[18px] font-bold group-hover:text-accent-ink">{f.name}</span>
-              <span className="text-[14px] text-fg-3">
+            <a key={f.id} href={f.url} rel="noopener" className="tile flex flex-col p-7 text-fg no-underline max-sm:p-5">
+              <span className="text-[21px] leading-tight font-semibold tracking-[-0.025em]">{f.name}</span>
+              <span className="mt-0.5 text-[14px] text-fg-3">
                 Open base by {who}, {licence}
               </span>
-              <span className="mt-2 mb-4 text-[15px] text-fg-2">{pick}</span>
+              <span className={`mt-3 mb-6 ${text}`}>{pick}</span>
               <GitHubLine f={f} />
             </a>
           ))}
         </div>
-        <ul className="m-0 mt-4 grid list-none gap-4 p-0 lg:grid-cols-2">
+        <ul className={`${list} mt-9 border-b border-line lg:grid-cols-2`}>
           {OTHER_SKILLS.map((k) => (
             <li key={k.name}>
-              <a href={k.href} rel="noopener" className={`${card} group flex h-full items-start gap-3.5 p-5 text-fg no-underline hover:shadow-lift`}>
-                <GithubLogo size={22} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
-                <span>
-                  <span className="text-[16px] font-bold group-hover:text-accent-ink">{k.name}</span> <span className="text-[14px] text-fg-3">by {k.by}</span>
-                  <span className="mt-1 block text-[15px] text-fg-2">{k.text}</span>
-                </span>
+              <a href={k.href} rel="noopener" className={entry}>
+                <span className={name}>{k.name}</span> <span className="ml-1 text-[14px] text-fg-3">by {k.by}</span>
+                <span className={`mt-1 block ${text}`}>{k.text}</span>
               </a>
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
 
-      <section aria-labelledby="port-h" className="mt-14">
-        <h2 id="port-h" className={h2}>
-          Bringing a firmware to another synth
-        </h2>
-        <p className={lead}>
-          Every synth is different, but the path is always the same. Most of the work is in the first three steps.
-        </p>
-        <ol className="mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      <Section id="port-h" title="Bringing a firmware to another synth" note="Every synth is different, but the path is always the same. Most of the work is in the first three steps.">
+        <ol className="m-0 grid list-none gap-x-10 gap-y-9 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {STEPS.map((s, i) => (
-            <li key={s.title} className={`${card} p-5`}>
-              <h3 className="m-0 text-[17px] font-bold">
-                {i + 1}. {s.title}
-              </h3>
-              <p className="m-0 mt-1.5 text-[15px] leading-normal text-fg-2">{s.body}</p>
+            <li key={s.title} className="grid grid-cols-[26px_minmax(0,1fr)]">
+              <span className="text-[19px] leading-[1.2] font-semibold text-accent tabular-nums">{i + 1}</span>
+              <div>
+                <h3 className="m-0 text-[19px] tracking-[-0.02em]">{s.title}</h3>
+                <p className={`m-0 mt-1.5 ${text}`}>{s.body}</p>
+              </div>
             </li>
           ))}
         </ol>
-      </section>
+      </Section>
 
       {starts.length > 0 && (
-        <section aria-labelledby="sdk-h" className="mt-14">
-          <h2 id="sdk-h" className={h2}>
-            Starting points by synth
-          </h2>
-          <p className={lead}>SDKs, frameworks and templates, the most starred first.</p>
-          <ul className="mt-4 grid list-none gap-3 p-0 md:grid-cols-2 xl:grid-cols-3">
+        <Section id="sdk-h" title="Starting points by synth" note="SDKs, frameworks and templates, the most starred first.">
+          <ul className={`${list} border-b border-line md:grid-cols-2 xl:grid-cols-3`}>
             {starts.map((f) => (
               <li key={f.id}>
-                <Link href={firmwareHref(f)} className={`${card} flex h-full flex-col p-4 text-fg no-underline hover:shadow-lift`}>
+                <Link href={firmwareHref(f)} className={entry}>
                   <span className="flex items-baseline justify-between gap-3">
-                    <span className="font-semibold">{f.name}</span>
+                    <span className={name}>{f.name}</span>
                     {f.github?.stars != null && (
-                      <span className="flex items-center gap-1 text-sm text-fg-3">
-                        <Star size={14} aria-hidden="true" />
+                      <span className="flex items-center gap-1 text-[14px] text-fg-3 tabular-nums">
+                        <Star size={13} aria-hidden="true" />
                         {f.github.stars}
                       </span>
                     )}
                   </span>
-                  <span className="text-sm text-fg-3">{label(f)}</span>
-                  <span className="mt-1 line-clamp-2 text-sm text-fg-2">{f.description}</span>
+                  <span className="text-[14px] text-fg-3">{label(f)}</span>
+                  <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
                 </Link>
               </li>
             ))}
           </ul>
-        </section>
+        </Section>
       )}
 
       {aiKits.length > 0 && (
-        <section aria-labelledby="kits-h" className="mt-14">
-          <h2 id="kits-h" className={h2}>
-            AI kits from the community
-          </h2>
-          <ul className="mt-4 grid list-none gap-3 p-0 md:grid-cols-2">
+        <Section id="kits-h" title="AI kits from the community">
+          <ul className={`${list} border-b border-line md:grid-cols-2`}>
             {aiKits.map((f) => (
               <li key={f.id}>
-                <Link href={firmwareHref(f)} className={`${card} flex h-full items-start gap-3 p-4 text-fg no-underline hover:shadow-lift`}>
-                  <GithubLogo size={20} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
-                  <span>
-                    <span className="font-semibold">{f.name}</span> <span className="text-sm text-fg-3">{label(f)}</span>
-                    <span className="mt-1 line-clamp-2 block text-sm text-fg-2">{f.description}</span>
-                  </span>
+                <Link href={firmwareHref(f)} className={entry}>
+                  <span className={name}>{f.name}</span> <span className="ml-1 text-[14px] text-fg-3">{label(f)}</span>
+                  <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
                 </Link>
               </li>
             ))}
           </ul>
-        </section>
+        </Section>
       )}
     </>
   );

@@ -50,15 +50,17 @@ header.site { display: none; }
 .deck { gap: 10px; }
 /* the panel art has its own dark ground (#18191b): the stage is that colour, so the synth sits on one dark mat,
    as pictures and screens do on this site */
-.stage { border: 0; border-radius: 10px; background: #18191b; box-shadow: none; }
+.stage { border: 0; border-radius: 28px; background: #18191b; box-shadow: none; }
+html[data-sc-compact] .stage { border-radius: 20px; }
 /* the whole synth in view in the page's window (the frame grows with its content, so its own height says nothing) */
 canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--aspect, 1.56))); }
-.view button { border-radius: 10px; font-size: 14px; }
+.view button, .view select, .box select, #perfwarn button { border: 0 !important; border-radius: 999px; background: ${v("--fill")}; color: ${v("--text")}; font-weight: 500; }
 .view button[aria-pressed="true"] { background: ${v("--accent")}; border-color: ${v("--accent")}; color: ${v("--on-accent")}; }
-select { border-radius: 8px; }
-.box { border-radius: 10px; }
-#start, #perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
-#start:hover { background: ${v("--accent-ink")}; }
+.box { border-radius: 14px; }
+#perfwarn { border: 0; border-radius: 16px; background: ${v("--fill")}; color: ${v("--text-2")}; font-size: 14px; }
+#perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
+#start { border: 0; border-radius: 999px; background: #fff; color: #10201e; box-shadow: none; }
+#start:hover { background: #e8efed; }
 ::selection { background: ${v("--accent-bg")}; }
 /* fm1-emu sizes the panel to its own window's height on a phone held sideways; in our frame, which grows with its
    content, that window grows with the panel and the two kept pushing each other (the picture jumped). Here the
@@ -74,19 +76,20 @@ html[data-sc-compact] #status, html[data-sc-compact] .view, html[data-sc-compact
 html[data-sc-compact] .hint, html[data-sc-compact] .side { display: none !important; }
 html[data-sc-compact] .deck { gap: 0; }
 html[data-sc-compact] .player { gap: 10px; }
-/* a computer (owner, 2026-12-13: "entschlacken und schöner anordnen"): the synth first, then every setting in one slim
-   row under it (Big screen, 3D, colours, clock, theme, MIDI), no status line. The emulator's own boxes are dissolved
+/* a computer (owner, 2026-12-13: "entschlacken und schöner anordnen"): the synth, and under it every setting in one slim
+   row (Big screen, 3D, colours, clock, theme, MIDI) while the page's Settings button is on (setSettings), no status line. The emulator's own boxes are dissolved
    (display: contents) so their controls line up as one row. */
 html:not([data-sc-compact]):not([data-sc-full]) #status, html:not([data-sc-compact]):not([data-sc-full]) .deck-head,
 html:not([data-sc-compact]):not([data-sc-full]) .box .row,
 html:not([data-sc-compact]):not([data-sc-full]) .save-box { display: none !important; }
 html:not([data-sc-compact]):not([data-sc-full]) .player { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 html:not([data-sc-compact]):not([data-sc-full]) :is(.deck, .side, .box) { display: contents; }
-html:not([data-sc-compact]):not([data-sc-full]) #perfwarn { order: 0; flex-basis: 100%; }
+html:not([data-sc-compact]):not([data-sc-full]) #perfwarn { order: 3; flex-basis: 100%; }
 html:not([data-sc-compact]):not([data-sc-full]) #big { order: 1; flex-basis: 100%; }
 html:not([data-sc-compact]):not([data-sc-full]) .stage { order: 2; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) .view { order: 3; gap: 8px 18px; }
-html:not([data-sc-compact]):not([data-sc-full]) .box > label { order: 4; gap: 8px; font-size: 13px; }
+html:not([data-sc-compact]):not([data-sc-full]) .view { order: 4; gap: 8px 18px; }
+html:not([data-sc-compact]):not([data-sc-full]) .box > label { order: 5; gap: 8px; font-size: 13px; }
+html:not([data-sc-compact]):not([data-sc-full]):not([data-sc-settings]) :is(.view, .box > label) { display: none; }
 html:not([data-sc-compact]):not([data-sc-full]) .view label { font-size: 13px; }
 html:not([data-sc-compact]):not([data-sc-full]) :is(.view button, .view select, .box select) { min-height: 34px; font-size: 13px; }
 html:not([data-sc-compact]):not([data-sc-full]) .view button { padding: 0 12px; }
@@ -134,4 +137,18 @@ export function setFullView(frame: HTMLIFrameElement, on: boolean) {
   else root.removeAttribute("data-sc-full");
   // fm1-emu measures what sits above the panel on resize; tell it the layout changed
   frame.contentWindow?.dispatchEvent(new Event("resize"));
+}
+
+/** Shows the emulator's own settings under the synth, or puts them away. */
+export function setSettings(frame: HTMLIFrameElement, on: boolean) {
+  frame.contentDocument?.documentElement.toggleAttribute("data-sc-settings", on);
+}
+
+/** The synth runs, or only its Start button is left to press: the browser lets no sound play without a click. */
+export function hasStarted(frame: HTMLIFrameElement): boolean {
+  const doc = frame.contentDocument;
+  const start = doc?.getElementById("start") as HTMLButtonElement | null | undefined;
+  if (!start) return false;
+  const says = doc?.getElementById("status")?.textContent ?? "";
+  return start.hidden || (!start.disabled && /click Start to play|did not start|failed|error/i.test(says));
 }

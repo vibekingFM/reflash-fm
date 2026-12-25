@@ -1,16 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { EmulatorFrame } from "@/components/EmulatorFrame";
-import { PlayAnother } from "@/components/PlayAnother";
 import { ControlsMap } from "@/components/ControlsMap";
-import { FirmwareLinks } from "@/components/FirmwareLinks";
+import { FirmwareView } from "@/components/FirmwareView";
 import { controlsFor } from "@/data/controls";
-import emulatorClocks from "@/data/emulator-clocks.json";
 import { layoutFor } from "@/lib/layouts";
-import { PlayerInstall } from "@/components/PlayerInstall";
-import { RatingStars } from "@/components/RatingStars";
-import { kindName } from "@/lib/categories";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -18,13 +12,11 @@ import {
   deviceHref,
   deviceTitle,
   fallbackHref,
-  feedbackUrl,
   firmwareHref,
   firmwareLink,
   websiteOf,
   getDevice,
   getFirmware,
-  notesUrl,
   playable,
   playerHref,
 } from "@/lib/catalog";
@@ -66,49 +58,17 @@ export default async function PlayerPage({ params }: { params: Params }) {
     notFound();
   }
   const title = deviceTitle(hit.brand, hit.device);
-  const others = playable()
-    .filter((x) => x.brand === b && x.device === d && x.id !== f.id)
-    .sort((x, y) => (y.github?.stars ?? 0) - (x.github?.stars ?? 0));
 
   return (
     <>
-      <div className="stage on-stage pb-10 max-sm:pb-7">
-        <p className="crumbs">
-          <Link href="/">Home</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
-          / {f.name}
-        </p>
-        <h1 className="mt-3 mb-1 text-[32px] leading-tight font-extrabold tracking-[-0.035em] max-sm:text-[25px]">Play {f.name}</h1>
-        <p className="play-lead m-0 text-[16px] text-fg-2">
-          The real {f.install.version ? `${f.install.version} ` : ""}firmware on an emulated {title}. Try it here first, nothing gets installed.
-        </p>
-
-        <div className="player">
-          <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
-            toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
-          />
-
-          <aside className="player-side rounded-xl bg-raised p-5" aria-label={`About ${f.name}`}>
-            <p className="m-0 mb-1 text-[14px] text-fg-3">
-              {title} · {kindName(f.category)}
-            </p>
-            <p className="m-0 text-[16px] leading-snug">{f.description}</p>
-            <RatingStars id={f.id} name={f.name} />
-            <div className="player-actions">
-              <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
-              <Link className="button" href={firmwareHref(f)}>
-                Details and screens
-              </Link>
-            </div>
-            <FirmwareLinks name={f.name} set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
-          </aside>
-        </div>
-      </div>
+      <FirmwareView key={f.id} f={f} brand={hit.brand} device={hit.device} running />
 
       {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
         <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
       )}
 
-      <p className="small muted" style={{ marginTop: 18 }}>
+      <p className="mt-16 mb-0 max-w-[90ch] text-[14px] leading-relaxed text-fg-3">
+        This is the real {f.install.version ? `${f.install.version} ` : ""}firmware on an emulated {title}, and nothing gets installed.{" "}
         Emulation by{" "}
         <a href={EMULATOR.repo} rel="noopener">
           {EMULATOR.name}

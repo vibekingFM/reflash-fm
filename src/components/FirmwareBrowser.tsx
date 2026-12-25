@@ -1,6 +1,6 @@
 "use client";
 
-import { CaretDown, CaretUp, X } from "@phosphor-icons/react";
+import { CaretDown, X } from "@phosphor-icons/react";
 import { useEffect, useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { groupName } from "@/lib/categories";
@@ -9,6 +9,7 @@ import { useMyDevices } from "@/lib/myDevices";
 import { weighted, type Rating, type Ratings } from "@/lib/rating";
 import { QUERY_EVENT, searchScore } from "@/lib/search";
 import { useRatings } from "@/lib/useRatings";
+import { Choose, Segments } from "./Choose";
 import { FilterChips, FilterPanel, type Option, type Toggle } from "./FirmwareFilters";
 import { FirmwareRow } from "./FirmwareRow";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
@@ -245,7 +246,7 @@ export function FirmwareBrowser({
           type="button"
           onClick={() => change(f.clear)}
           aria-label={`Remove the filter ${f.label}`}
-          className={`inline-flex h-8 items-center gap-1.5 rounded-full! border-accent! bg-accent-bg! px-3! text-[14px]! font-medium text-accent-ink! ${"q" in f.clear ? "" : "max-lg:hidden"}`}
+          className={`btn btn-sm h-8 bg-accent-bg pr-2.5 pl-3.5 font-medium text-accent-ink ${"q" in f.clear ? "" : "max-lg:hidden"}`}
         >
           {f.label}
           <X size={13} weight="bold" aria-hidden="true" />
@@ -255,9 +256,9 @@ export function FirmwareBrowser({
   );
 
   return (
-    <section aria-label="Firmware list" className="mt-7 grid gap-x-7 gap-y-4 lg:grid-cols-[256px_minmax(0,1fr)]">
+    <section aria-label="Firmware list" className="mt-10 grid gap-x-12 gap-y-4 max-sm:mt-7 lg:grid-cols-[212px_minmax(0,1fr)]">
       <aside aria-label="Filter" className="max-lg:hidden">
-        <div className="sticky top-21 -m-3 max-h-[calc(100dvh-88px)] overflow-y-auto p-3 [scrollbar-width:thin]">
+        <div className="sticky top-19 -mx-3 max-h-[calc(100dvh-76px)] overflow-y-auto px-3 pt-1.5 pb-8 [scrollbar-width:thin]">
           <FilterPanel
             groups={[
               ...(kinds.length > 1 ? [{ title: "Show", options: kindOptions, value: kind as string, onPick: (k: string) => change({ kind: k as Kind, category: "" }) }] : []),
@@ -273,33 +274,15 @@ export function FirmwareBrowser({
       <div className="min-w-0">
         <div className="flex items-center justify-between gap-2">
           {kinds.length > 1 && (
-            <div role="group" aria-label="Firmwares or tools" className="inline-flex rounded-[10px] bg-raised p-1 shadow-card lg:hidden">
-              {kindOptions.map((o) => (
-                <button
-                  key={o.key}
-                  type="button"
-                  aria-pressed={o.key === kind}
-                  onClick={() => change({ kind: o.key as Kind, category: "" })}
-                  className={`h-9 rounded-[7px]! border-0! px-3.5! text-[15px]! max-sm:px-2.5! max-sm:text-[14px]! ${o.key === kind ? "bg-accent-bg! font-semibold text-accent-ink!" : "bg-transparent! text-fg-2! hover:text-fg!"}`}
-                >
-                  {o.label}
-                  <span className="ml-1.5 text-[13px] font-normal tabular-nums max-sm:hidden">{o.count}</span>
-                </button>
-              ))}
-            </div>
+            <Segments label="Firmwares or tools" value={kind} onChange={(k) => change({ kind: k as Kind, category: "" })} items={kindOptions.map((o) => ({ value: o.key, label: o.label }))} className="lg:hidden" />
           )}
           <div className={`flex min-w-0 flex-1 flex-wrap items-center gap-2 ${kinds.length > 1 ? "max-lg:hidden" : ""}`}>{status}</div>
-          <label className="relative inline-flex min-w-0 items-center">
-            <span className="sr-only">Order</span>
-            <select value={sort} onChange={(e) => change({ sort: e.target.value as Sort })} className="h-11 min-w-0 max-w-full appearance-none text-ellipsis rounded-[10px]! border-line-strong! bg-raised! py-0! pr-9! pl-3.5! text-[15px]! max-sm:pr-7! max-sm:pl-2.5! max-sm:text-[14px]!">
-              {SORTS.filter(([s]) => s !== "rated" || ratingsOn).map(([s, label]) => (
-                <option key={s} value={s}>
-                  {label}
-                </option>
-              ))}
-            </select>
-            <CaretDown size={14} weight="bold" aria-hidden="true" className="pointer-events-none absolute right-3.5 max-sm:right-2.5" />
-          </label>
+          <Choose
+            label="Order"
+            value={sort}
+            onChange={(s) => change({ sort: s as Sort })}
+            groups={[{ items: SORTS.filter(([s]) => s !== "rated" || ratingsOn).map(([value, label]) => ({ value, label })) }]}
+          />
         </div>
 
         <div className="mt-3 lg:hidden">
@@ -309,38 +292,40 @@ export function FirmwareBrowser({
         {kinds.length > 1 && set.length > 0 && <div className="mt-3 flex flex-wrap items-center gap-2 lg:hidden">{status}</div>}
 
         {shown.length === 0 ? (
-          <div className="mt-4 rounded-xl bg-raised p-6 shadow-card">
-            <p className="m-0 text-[17px] font-semibold">Nothing fits.</p>
-            <p className="m-0 mt-1 text-fg-2">Take a filter away, or start over.</p>
-            <button type="button" onClick={() => setView({ kind })} className="mt-4 h-11 rounded-[10px]! border-accent! bg-accent! px-5! text-[15px]! font-semibold text-on-accent!">
+          <div className="mt-6 border-t border-line pt-14 pb-10 text-center">
+            <p className="m-0 text-[21px] font-semibold tracking-[-0.025em]">Nothing fits.</p>
+            <p className="m-0 mt-1.5 text-fg-2">Take a filter away, or start over.</p>
+            <button type="button" onClick={() => setView({ kind })} className="btn mt-6">
               Show all {noun[1]}
             </button>
           </div>
         ) : (
-          <ol className="m-0 mt-3 grid list-none gap-2.5 p-0">{rows.map(row)}</ol>
+          <ol className="m-0 mt-4 list-none border-b border-line p-0">{rows.map(row)}</ol>
         )}
         {main.length > rows.length && (
-          <button type="button" onClick={() => change({ all: true })} className="mt-4 h-12 w-full rounded-[10px]! border-line-strong! bg-raised! text-[15px]! font-semibold hover:border-fg-3!">
-            Show all {main.length}
-          </button>
+          <p className="mt-9 mb-0 text-center">
+            <button type="button" onClick={() => change({ all: true })} className="btn btn-lg">
+              Show all {main.length}
+            </button>
+          </p>
         )}
         {rest.length > 0 && (
-          <div className="mt-6">
+          <div className="mt-9">
             <button
               type="button"
               aria-expanded={showRest}
               onClick={() => setShowRest(!showRest)}
-              className="flex w-full items-center justify-between gap-4 rounded-[10px]! border-dashed! border-line-strong! bg-transparent! px-4! py-3! text-left text-fg-2! hover:text-fg!"
+              className="flex w-full items-center justify-between gap-4 rounded-2xl bg-fill px-5 py-4 text-left font-normal text-fg-2 hover:bg-fill-2"
             >
               <span>
                 <span className="text-[15px] font-semibold text-fg">
                   {showRest ? "Hide" : "Show"} {rest.length} experiments and outdated entries
                 </span>
-                <span className="mt-0.5 block text-sm">Unfinished, hardly used yet or abandoned. Some are worth a look, so they stay listed.</span>
+                <span className="mt-0.5 block text-[14px]">Unfinished, hardly used yet or abandoned. Some are worth a look, so they stay listed.</span>
               </span>
-              {showRest ? <CaretUp size={18} aria-hidden="true" /> : <CaretDown size={18} aria-hidden="true" />}
+              <CaretDown size={17} weight="bold" aria-hidden="true" className={`shrink-0 transition-transform duration-200 ease-out ${showRest ? "rotate-180" : ""}`} />
             </button>
-            {showRest && <ol className="m-0 mt-3 grid list-none gap-2.5 p-0">{rest.map(row)}</ol>}
+            {showRest && <ol className="m-0 mt-4 list-none border-b border-line p-0 [&>li:first-child]:border-t-0">{rest.map(row)}</ol>}
           </div>
         )}
       </div>

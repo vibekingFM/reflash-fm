@@ -135,7 +135,8 @@ export function DeviceDrawing({ layout, height = 96, label, labels = false, mark
     <svg
       viewBox={`-4 -4 ${layout.width + 8} ${layout.height + 8}`}
       width="100%"
-      height={height}
+      height={typeof height === "number" ? height : undefined}
+      style={typeof height === "number" ? undefined : { height }}
       role={label ? "img" : undefined}
       aria-label={label}
       aria-hidden={label ? undefined : true}

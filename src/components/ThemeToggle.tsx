@@ -44,8 +44,8 @@ export function ThemeToggle({ row = false }: { row?: boolean }) {
       title={next === "light" ? "Light colours" : "Dark colours"}
       className={
         row
-          ? "flex min-h-12 w-full items-center justify-between rounded-none! border-0! border-b! border-line! bg-transparent! px-0! text-[17px]! sm:hidden"
-          : "inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full! border-line! p-0! text-fg-2 hover:border-fg-3! hover:text-fg max-sm:hidden"
+          ? "flex min-h-13 w-full items-center justify-between rounded-none border-b border-line bg-transparent px-0 text-[18px] sm:hidden"
+          : "btn btn-icon btn-sm btn-plain shrink-0 max-sm:hidden"
       }
     >
       {row && (next === "light" ? "Light colours" : "Dark colours")}

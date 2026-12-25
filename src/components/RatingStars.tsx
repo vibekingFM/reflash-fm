@@ -67,38 +67,45 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
     setThanks(true);
   }
 
-  const shown = hover || state.mine || 0;
+  const shown = hover || state.average || state.mine || 0;
   return (
-    <div id="rating" className="mt-4 flex min-h-9 flex-wrap items-center gap-x-5 gap-y-1 text-[15px] text-fg-2">
-      {state.count > 0 && (
-        <p className="m-0 inline-flex items-center gap-1.5">
-          <Star size={20} weight="fill" aria-hidden="true" className="text-star" />
-          <span className="text-[19px] font-bold text-fg">{state.average.toFixed(1)}</span> from {state.count} visitor{state.count === 1 ? "" : "s"}
-        </p>
-      )}
-      <div className="flex flex-wrap items-center gap-x-2">
-        <span aria-live="polite">{state.mine ? (thanks ? "Thanks! Your stars:" : "Your stars:") : loaded && !state.count ? `Played ${name}? Be the first to rate it:` : "Rate it:"}</span>
-        <span role="radiogroup" aria-label={`Rate ${name}`} className="-ml-0.5 flex" onMouseLeave={() => setHover(0)}>
-          {[1, 2, 3, 4, 5].map((n) => (
-            <button
-              key={n}
-              type="button"
-              role="radio"
-              aria-checked={state.mine === n}
-              aria-label={`${n} star${n === 1 ? "" : "s"}`}
-              title={state.mine ? `You gave ${state.mine}. Click to change.` : `${n} of 5`}
-              disabled={busy}
-              onMouseEnter={() => setHover(n)}
-              onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(n)}
-              onBlur={() => setHover(0)}
-              onClick={() => send(n)}
-              className={`inline-flex h-9 w-8 cursor-pointer items-center justify-center rounded-md! border-0! bg-transparent! p-0! transition-transform hover:scale-110 disabled:opacity-50 ${n <= shown ? "text-star!" : "text-fg-3!"}`}
-            >
-              <Star size={23} weight={n <= shown ? "fill" : "regular"} aria-hidden="true" />
-            </button>
-          ))}
-        </span>
-      </div>
+    <div id="rating" className="mt-5 flex min-h-8 flex-wrap items-center gap-x-3 gap-y-1 text-[15px] text-fg-2">
+      <span role="radiogroup" aria-label={`Rate ${name}`} className="-ml-1 flex" onMouseLeave={() => setHover(0)}>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button
+            key={n}
+            type="button"
+            role="radio"
+            aria-checked={state.mine === n}
+            aria-label={`${n} star${n === 1 ? "" : "s"}`}
+            title={state.mine ? `You gave ${state.mine}. Click to change.` : `Give ${n} of 5`}
+            disabled={busy}
+            onMouseEnter={() => setHover(n)}
+            onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(n)}
+            onBlur={() => setHover(0)}
+            onClick={() => send(n)}
+            className="relative inline-flex size-8 cursor-pointer items-center justify-center rounded-md bg-transparent p-0 text-star active:scale-85"
+          >
+            <Star size={22} weight="fill" aria-hidden="true" className="opacity-18" />
+            {/* the average, or the stars being given: each one filled as far as it counts */}
+            <span aria-hidden="true" className="absolute inset-y-0 left-[5px] flex items-center overflow-hidden" style={{ width: 22 * Math.min(1, Math.max(0, shown - n + 1)) }}>
+              <Star size={22} weight="fill" className="shrink-0" />
+            </span>
+          </button>
+        ))}
+      </span>
+      <span aria-live="polite">
+        {thanks && state.mine ? (
+          <>Thanks! You gave {state.mine}.</>
+        ) : state.count > 0 ? (
+          <>
+            <span className="font-semibold text-fg">{state.average.toFixed(1)}</span> from {state.count} visitor{state.count === 1 ? "" : "s"}
+            {state.mine ? <span className="text-fg-3"> · you gave {state.mine}</span> : ""}
+          </>
+        ) : (
+          loaded && "Not rated yet. Give it the first stars."
+        )}
+      </span>
       {error && (
         <p role="alert" className="m-0 w-full text-sm text-danger">
           {error}

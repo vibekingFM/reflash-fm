@@ -42,10 +42,10 @@ export function RateInline({
     setOpen(false);
   }
 
-  const button = "inline-flex items-center rounded-md! border-0! bg-transparent! p-0! text-[14px]! disabled:opacity-50";
+  const button = "inline-flex items-center rounded-md bg-transparent p-0 text-[length:inherit] disabled:opacity-50";
   return (
     <span
-      className="relative z-10 inline-flex min-h-7 flex-wrap items-center gap-x-1.5 text-fg-2"
+      className="relative z-10 inline-flex min-h-7 flex-wrap items-center gap-x-1.5"
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => {
         setOpen(false);
@@ -68,15 +68,15 @@ export function RateInline({
               onMouseEnter={() => setHover(n)}
               onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(n)}
               onClick={() => send(n)}
-              className={`${button} size-7 justify-center text-star!`}
+              className={`${button} size-7 justify-center text-star`}
             >
               <Star size={17} weight={n <= (hover || mine || 0) ? "fill" : "regular"} aria-hidden="true" />
             </button>
           ))}
         </span>
       ) : (
-        <button type="button" onClick={() => setOpen(true)} aria-label={rating?.count ? `Rated ${rating.average.toFixed(1)} of 5. Rate ${name}` : `Rate ${name}`} className={`${button} h-7 gap-1.5 text-fg-2!`}>
-          <Star size={16} weight={rating?.count ? "fill" : "regular"} aria-hidden="true" className={rating?.count ? "text-star" : "text-fg-3"} />
+        <button type="button" onClick={() => setOpen(true)} aria-label={rating?.count ? `Rated ${rating.average.toFixed(1)} of 5. Rate ${name}` : `Rate ${name}`} className={`${button} h-7 gap-1.5 font-normal text-fg-3 hover:text-fg`}>
+          <Star size={14} weight={rating?.count ? "fill" : "regular"} aria-hidden="true" className={rating?.count ? "text-star" : "text-fg-3"} />
           {rating?.count ? (
             <span>
               <span className="font-semibold text-fg">{rating.average.toFixed(1)}</span> ({rating.count})

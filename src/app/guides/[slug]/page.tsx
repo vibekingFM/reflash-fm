@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleTile, FirmwareFeature, RichText } from "@/components/Articles";
+import { Crumbs, Unbroken } from "@/components/PageHead";
+import { Section } from "@/components/Section";
 import { KIND_LABEL, articleHref, articles, cardOf, formatDate, getArticle } from "@/lib/articles";
 import { SITE_NAME, SITE_URL } from "@/lib/catalog";
 import { snippet } from "@/lib/seo";
@@ -33,7 +35,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
   // In a guide the firmwares are numbered; a portrait or a pick just shows them.
   let n = 0;
   const numbered = a.kind === "guide";
-  const more = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
+  const more = articles.filter((x) => x.slug !== a.slug).slice(0, 4);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -62,14 +64,15 @@ export default async function ArticlePage({ params }: { params: Params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <article className="prose">
-        <p className="crumbs">
-          <Link href="/">Home</Link> / <Link href="/guides">Guides</Link>
+      <Crumbs way={[["/guides", "Guides"]]} here={KIND_LABEL[a.kind]} />
+      <article className="mx-auto max-w-[720px]">
+        <h1 className="m-0 mt-10 text-[33px] max-sm:mt-6 leading-[1.06] font-bold tracking-[-0.04em] text-balance md:text-[50px]">
+          <Unbroken text={a.title} />
+        </h1>
+        <p className="m-0 mt-5 text-[19px] leading-[1.48] text-pretty text-fg-2 md:text-[21px]">
+          <Unbroken text={a.summary} />
         </p>
-        <p className="m-0 mt-6 text-[15px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</p>
-        <h1 className="m-0 mt-1.5 text-[30px] leading-[1.08] font-extrabold tracking-[-0.035em] md:text-[40px]">{a.title}</h1>
-        <p className="m-0 mt-4 text-lg leading-relaxed text-fg-2">{a.summary}</p>
-        <p className="m-0 mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-fg-3">
+        <p className="m-0 mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[14px] text-fg-3">
           <span>
             By the {SITE_NAME} editors · <time dateTime={a.date}>{formatDate(a.date)}</time>
             {a.updated && a.updated !== a.date && (
@@ -86,14 +89,14 @@ export default async function ArticlePage({ params }: { params: Params }) {
           )}
         </p>
 
-        <div className="mt-8">
+        <div className="mt-9 border-t border-line pt-9">
           {a.body.map((b, i) =>
             b.type === "p" ? (
-              <p key={i} className="leading-relaxed">
+              <p key={i} className="m-0 mt-4 text-[17px] leading-[1.62] first:mt-0">
                 <RichText text={b.text} />
               </p>
             ) : b.type === "h" ? (
-              <h2 key={i} className="mt-10 text-[24px] leading-tight font-bold tracking-[-0.025em]">
+              <h2 key={i} className="mt-12 mb-0 text-[27px] leading-[1.15] font-bold tracking-[-0.032em]">
                 {b.text}
               </h2>
             ) : (
@@ -103,11 +106,11 @@ export default async function ArticlePage({ params }: { params: Params }) {
         </div>
 
         {a.sources && a.sources.length > 0 && (
-          <section aria-labelledby="sources-h" className="mt-12 border-t border-line-strong pt-5">
-            <h2 id="sources-h" className="m-0 text-lg font-bold tracking-[-0.015em]">
+          <section aria-labelledby="sources-h" className="mt-14 border-t border-line pt-7">
+            <h2 id="sources-h" className="m-0 text-[19px] tracking-[-0.02em]">
               Sources
             </h2>
-            <ul className="mt-3 text-sm text-fg-2">
+            <ul className="mt-3 mb-0 pl-5 text-[15px] leading-relaxed text-fg-2">
               {a.sources.map((s) => (
                 <li key={s.url}>
                   <a href={s.url} rel="noopener">
@@ -127,18 +130,15 @@ export default async function ArticlePage({ params }: { params: Params }) {
       </article>
 
       {more.length > 0 && (
-        <section aria-labelledby="more-h" className="mt-16">
-          <h2 id="more-h" className="m-0 border-b border-line-strong pb-2 text-[26px] leading-tight font-bold tracking-[-0.03em]">
-            More guides and stories
-          </h2>
-          <ul className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+        <Section id="more-h" title="More guides and stories" href="/guides" link="All guides">
+          <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-10 p-0 sm:grid-cols-2 xl:grid-cols-4">
             {more.map((x) => (
               <li key={x.slug}>
                 <ArticleTile a={x} />
               </li>
             ))}
           </ul>
-        </section>
+        </Section>
       )}
     </>
   );

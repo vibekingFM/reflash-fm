@@ -17,7 +17,7 @@ export function MyGear({ names }: { names: Record<string, string> }) {
     return (
       <Link
         href="/devices"
-        className={`inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-line-strong bg-raised px-3 text-sm font-semibold whitespace-nowrap text-fg no-underline hover:border-fg-3 sm:px-4 ${ready ? "" : "opacity-0"}`}
+        className={`btn btn-sm max-sm:w-9 max-sm:p-0 ${ready ? "" : "opacity-0"}`}
       >
         <PianoKeys size={18} aria-hidden="true" />
         <span className="max-sm:sr-only">Pick your synth</span>
@@ -25,19 +25,19 @@ export function MyGear({ names }: { names: Record<string, string> }) {
     );
   }
   return (
-    <span role="group" aria-label="My synths" className="inline-flex h-10 min-w-0 shrink-0 items-center rounded-full border border-accent max-sm:shrink bg-accent-bg pl-1 text-sm max-sm:pr-1 font-semibold text-accent-ink">
+    <span role="group" aria-label="My synths" className="inline-flex h-9 min-w-0 shrink-0 items-center rounded-full bg-accent-bg p-0.5 text-[14px] font-semibold text-accent-ink max-sm:shrink">
       {mine.slice(0, SHOWN).map((k, i) => (
         <Link
           key={k}
           href={`/${k}`}
           title={`All firmwares for ${names[k]}`}
-          className={`inline-flex h-8 min-w-0 max-w-28 items-center gap-1.5 truncate rounded-full px-2.5 text-accent-ink no-underline hover:bg-accent hover:text-on-accent ${i ? "max-sm:hidden" : ""}`}
+          className={`inline-flex h-8 min-w-0 max-w-28 items-center gap-1.5 truncate rounded-full px-2.5 text-accent-ink no-underline transition-colors hover:bg-fill ${i ? "max-sm:hidden" : ""}`}
         >
           {i === 0 && <PianoKeys size={16} aria-hidden="true" className="shrink-0 max-[360px]:hidden" />}
           <span className="truncate">{names[k]}</span>
         </Link>
       ))}
-      <Link href="/devices" title="Change My synths" className="inline-flex size-9 items-center justify-center rounded-full text-accent-ink no-underline max-sm:hidden hover:bg-accent hover:text-on-accent">
+      <Link href="/devices" title="Change My synths" className="inline-flex size-8 items-center justify-center rounded-full text-accent-ink no-underline transition-colors hover:bg-fill max-sm:hidden">
         {hidden > 0 ? <span className="text-[13px]">+{hidden}</span> : <Plus size={15} weight="bold" aria-hidden="true" />}
         <span className="sr-only">Change My synths</span>
       </Link>

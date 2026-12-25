@@ -1,10 +1,12 @@
-import { ArrowRight, PlayCircle } from "@phosphor-icons/react/dist/ssr";
+import { Play } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { KIND_LABEL, articleHref, cardOf, formatDate, type Article } from "@/lib/articles";
 import type { FirmwareCard } from "@/lib/catalog";
 import { imageClass } from "@/lib/imageClass";
+import { Unbroken } from "./PageHead";
 import { SafeImage } from "./SafeImage";
+import { Section } from "./Section";
 import { Thumb } from "./Thumb";
 
 /** Article text with links written as [label](/path); site links stay in the app, others open as usual. */
@@ -57,8 +59,8 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
   const c = cardOf(id);
   if (!c) return null;
   return (
-    <section className="not-prose my-8 grid gap-5 border-t border-line-strong pt-6 sm:grid-cols-[220px_minmax(0,1fr)]">
-      <Link href={`/${c.id}`} className="block overflow-hidden rounded-[10px] border border-line" aria-hidden="true" tabIndex={-1}>
+    <section className="not-prose my-10 grid gap-x-7 gap-y-5 border-t border-line pt-8 sm:grid-cols-[220px_minmax(0,1fr)]">
+      <Link href={`/${c.id}`} className="block self-start overflow-hidden rounded-2xl" aria-hidden="true" tabIndex={-1}>
         <CardPicture c={c} className="aspect-[4/3] w-full" whole />
       </Link>
       <div className="min-w-0">
@@ -77,16 +79,15 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
           <RichText text={text} />
         </p>
         <p className="m-0 mt-4 flex flex-wrap gap-2">
-          <Link href={`/${c.id}`} className="button">
-            Details and install
-            <ArrowRight size={15} aria-hidden="true" />
-          </Link>
           {c.player && (
-            <Link href={c.player} className="button">
-              <PlayCircle size={16} aria-hidden="true" />
-              Try it in the browser
+            <Link href={c.player} className="btn btn-sm">
+              <Play size={13} weight="fill" aria-hidden="true" />
+              Play it here
             </Link>
           )}
+          <Link href={`/${c.id}`} className="btn btn-sm">
+            Details and install
+          </Link>
         </p>
       </div>
     </section>
@@ -97,89 +98,91 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
 export function ArticleRow({ a }: { a: Article }) {
   const c = cardOf(a.cover);
   return (
-    <Link href={articleHref(a)} className="group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4 py-3 text-fg no-underline">
-      <span className="block overflow-hidden rounded-[8px] border border-line">{c && <CardPicture c={c} className="aspect-square w-full" />}</span>
+    <Link href={articleHref(a)} className="group grid grid-cols-[76px_minmax(0,1fr)] items-center gap-5 border-t border-line py-4 text-fg no-underline">
+      {c && (
+        <span className="zoom block overflow-hidden rounded-xl">
+          <CardPicture c={c} className="aspect-square w-full" />
+        </span>
+      )}
       <span className="min-w-0">
-        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
-        <span className="mt-0.5 block text-[16px] leading-snug font-bold tracking-[-0.015em] group-hover:text-accent-ink">{a.title}</span>
+        <span className="text-[14px] text-fg-3">{KIND_LABEL[a.kind]}</span>
+        <span className="mt-0.5 block text-[17px] leading-snug font-semibold tracking-[-0.015em]"><Unbroken text={a.title} /></span>
       </span>
     </Link>
   );
 }
 
 /**
- * The start page's editorial block: two large entries stacked on the left, four small ones beside them
- * (owner: "2 größere untereinander und 4 rechts daneben"). Pictures stay small and sharp, the screen captures
- * are only 240 pixels.
+ * The start page's editorial block: two large entries, four small ones beside them (owner: "2 größere untereinander
+ * und 4 rechts daneben"). Pictures stay small and sharp, the screen captures are only 240 pixels.
  */
 export function EditorialSection({ big, small }: { big: Article[]; small: Article[] }) {
   if (!big.length && !small.length) return null;
   return (
-    <section aria-labelledby="guides-h" className="mt-14 max-sm:mt-11">
-      <div className="flex items-baseline justify-between gap-x-5">
-        <h2 id="guides-h" className="m-0 text-[25px] leading-tight font-bold tracking-[-0.03em] max-sm:text-[21px]">
-          Guides and stories
-        </h2>
-        <Link href="/guides" className="inline-flex shrink-0 items-center gap-1.5 text-[15px] font-semibold text-accent-ink no-underline hover:underline">
-          All guides
-          <ArrowRight size={14} weight="bold" aria-hidden="true" />
-        </Link>
-      </div>
-      <div className="mt-4 grid gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
-        <ul className="m-0 flex list-none flex-col gap-4 p-0">
+    <Section id="guides" title="Guides and stories" href="/guides" link="All guides">
+      <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
+        <ul className="m-0 grid list-none gap-4 p-0">
           {big.map((a) => (
-            <li key={a.slug} className="flex flex-1">
-              <PickCard a={a} className="flex-1" />
+            <li key={a.slug}>
+              <PickCard a={a} />
             </li>
           ))}
         </ul>
-        <ul className="m-0 flex list-none flex-col gap-4 p-0 max-lg:grid max-lg:sm:grid-cols-2">
+        <ul className="m-0 flex list-none flex-col justify-between border-b border-line p-0">
           {small.map((a) => (
-            <li key={a.slug} className="flex flex-1 items-center rounded-xl bg-raised shadow-card transition-shadow duration-200 px-3 hover:border-fg-3">
+            <li key={a.slug}>
               <ArticleRow a={a} />
             </li>
           ))}
         </ul>
       </div>
-    </section>
+    </Section>
   );
 }
 
-/** The pick of the week: a small picture beside the text, so a 240-pixel screen capture stays sharp. */
-export function PickCard({ a, className = "self-start" }: { a: Article; className?: string }) {
+/** A large entry: a small picture beside the text, so a 240-pixel screen capture stays sharp. */
+export function PickCard({ a }: { a: Article }) {
   const c = cardOf(a.cover);
   return (
-    <Link
-      href={articleHref(a)}
-      className={`group grid gap-4 ${className} rounded-xl bg-raised shadow-card transition-shadow duration-200 p-4 text-fg no-underline hover:shadow-lift sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center`}
-    >
+    <Link href={articleHref(a)} className="tile group grid h-full gap-x-7 gap-y-5 p-6 text-fg no-underline max-sm:p-5 sm:grid-cols-[190px_minmax(0,1fr)] sm:items-center">
       {c && (
-        <span className="block w-full max-w-[180px] overflow-hidden rounded-[8px] border border-line">
+        <span className="zoom block w-full max-w-[190px] overflow-hidden rounded-xl">
           <CardPicture c={c} className="aspect-square w-full" whole />
         </span>
       )}
-      <span className="flex min-w-0 flex-col">
-        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
-        <span className="mt-1 block text-[22px] leading-tight font-bold tracking-[-0.02em] group-hover:text-accent-ink">{a.title}</span>
-        <span className="mt-2 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
-        <span className="mt-3 text-[13px] text-fg-3">{formatDate(a.date)}</span>
+      <span className="min-w-0">
+        <span className="text-[14px] text-fg-3">
+          {KIND_LABEL[a.kind]} · {formatDate(a.date)}
+        </span>
+        <span className="mt-1.5 block text-[23px] leading-[1.18] font-bold tracking-[-0.028em] text-pretty"><Unbroken text={a.title} /></span>
+        <span className="mt-2.5 block text-[16px] leading-normal text-pretty text-fg-2">{a.summary}</span>
       </span>
     </Link>
   );
 }
 
 /** An article in a list: picture of its cover firmware, kind, title and summary. */
-export function ArticleTile({ a, large = false }: { a: Article; large?: boolean }) {
+export function ArticleTile({ a }: { a: Article }) {
   const c = cardOf(a.cover);
   return (
-    <Link href={articleHref(a)} className="group flex h-full flex-col overflow-hidden rounded-xl bg-raised shadow-card transition-shadow duration-200 text-fg no-underline hover:shadow-lift">
-      {c && <CardPicture c={c} className={`w-full ${large ? "aspect-[16/10]" : "aspect-[16/9]"}`} />}
-      <span className="flex flex-1 flex-col px-4 py-3.5">
-        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
-        <span className={`mt-1 block font-bold tracking-[-0.02em] group-hover:text-accent-ink ${large ? "text-[24px] leading-tight" : "text-lg leading-snug"}`}>{a.title}</span>
-        <span className="mt-1.5 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
-        <span className="mt-auto pt-3 text-[13px] text-fg-3">{formatDate(a.date)}</span>
+    <Link href={articleHref(a)} className="group block text-fg no-underline">
+      {c && (
+        <span className="zoom block overflow-hidden rounded-2xl">
+          {c.display && c.image ? (
+            // A square screen stands whole on a dark ground.
+            <span className="on-stage flex aspect-[16/10] items-center justify-center bg-[#1b1d1f]">
+              <CardPicture c={c} className="aspect-square h-[82%] rounded-lg" whole />
+            </span>
+          ) : (
+            <CardPicture c={c} className="aspect-[16/10] w-full" />
+          )}
+        </span>
+      )}
+      <span className="mt-4 block text-[14px] text-fg-3">
+        {KIND_LABEL[a.kind]} · {formatDate(a.date)}
       </span>
+      <span className="mt-1 block text-[20px] leading-[1.22] font-semibold tracking-[-0.024em] text-pretty"><Unbroken text={a.title} /></span>
+      <span className="mt-2 line-clamp-3 text-[15px] leading-normal text-fg-2">{a.summary}</span>
     </Link>
   );
 }

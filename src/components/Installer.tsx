@@ -184,7 +184,7 @@ export function Installer({
           Installing from the browser needs Web MIDI: use <strong>Chrome or Edge on a computer</strong>. Or download the
           package and use the developer&apos;s own installer.
         </p>
-        <a className="button" href={pkgPath} download={pkg.file}>
+        <a className="btn" href={pkgPath} download={pkg.file}>
           Download {pkg.file}
         </a>
       </div>
@@ -265,15 +265,15 @@ export function Installer({
 
           <div className="actions" style={{ marginTop: 10 }}>
             {phase === "ready" ? (
-              <button className="button button-primary" onClick={run} disabled={!allChecked}>
+              <button className="btn btn-main" onClick={run} disabled={!allChecked}>
                 {found?.updateMode ? `Finish the install with ${firmwareName}` : `Install ${firmwareName}`}
               </button>
             ) : (
-              <button className="button button-primary" onClick={() => connect()} disabled={!allChecked || phase === "connecting"}>
+              <button className="btn btn-main" onClick={() => connect()} disabled={!allChecked || phase === "connecting"}>
                 {phase === "connecting" ? "Looking for the device…" : error?.written ? "Finish the install" : `Connect ${device.label}`}
               </button>
             )}
-            <a className="button" href={pkgPath} download={pkg.file}>
+            <a className="btn" href={pkgPath} download={pkg.file}>
               Download .fwsc
             </a>
           </div>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/PageHead";
 import { OWNER } from "@/lib/legal";
 
 export const metadata: Metadata = {
@@ -10,12 +11,9 @@ export const metadata: Metadata = {
 
 export default function ImprintPage() {
   return (
-    <div className="prose">
-      <p className="crumbs">
-        <Link href="/">Home</Link> / Imprint
-      </p>
-      <h1>Imprint</h1>
-      <p className="muted">Legal notice (Impressum) under German law, § 5 DDG.</p>
+    <>
+      <PageHead title="Imprint" here="Imprint" text="Legal notice (Impressum) under German law, § 5 DDG." />
+      <div className="prose">
 
       <h2>Operator</h2>
       <p>
@@ -55,6 +53,7 @@ export default function ImprintPage() {
       <p>
         See also the <Link href="/privacy">privacy policy</Link>.
       </p>
-    </div>
+      </div>
+    </>
   );
 }

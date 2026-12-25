@@ -244,6 +244,18 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Bewertungen: ein Stern heißt überall nur noch „von Besuchern bewertet“, in eigener Farbe; GitHub-Zahlen tragen das GitHub-Zeichen.
     Abstimmen im Kopf der Firmware-Seite, in der Liste und neu neben dem Player. Reihe „Rated best by visitors“ und Sortierung „Top
     rated“, gewichtet, damit eine einzelne Fünf nicht gewinnt.
+- **[wichtig]** 2026-12-25 Inhaber zum Umbau: „die Richtung ist auf jeden Fall sehr gut“, aber „sloppig, von den Schatten und dem
+  Hover-Effekt“. Er will es „viel cleaner“, „Apple-Style“, minimalistisch und modern, auch auf den Unterseiten. In der
+  Detailansicht war „das auf der Originalseite viel besser“: „da kann man es auch gleich testen“. Animationen „clean, subtil“.
+- **[Vorschau]** 2026-12-25 Überarbeitung dazu, Aufbau und Wege bleiben. Was seitdem gilt:
+  - Schatten nur an dem, was über der Seite schwebt (Menüs, Dialoge). Karten sind Flächen, Listen haben Linien. Beim Zeigen ändert
+    sich nur Farbe oder das Bild rückt leicht näher, nichts hebt ab.
+  - Dunkel ist nur, wo Musik läuft: die Bildschirme, der Player und eine Bühne auf der Startseite. Unterseiten sind hell.
+  - Detailseite wieder wie im Original: Bildschirm groß links, Fakten und „Install“ rechts. „Play it here“ startet den Synth genau
+    dort, wo das Bild war, ohne neue Seite. Takt, Farben und MIDI stehen hinter „Settings“.
+  - Ein Satz Bausteine für alle Seiten: Knopf, Auswahlmenü, Umschalter, Kachel, Seitenkopf (`globals.css`, `src/components`).
+  - Bewegung: unter 300 ms, nur nach einem Klick. Das Bild einer Firmware wandert von der Liste in ihre Seite. Wer im
+    System weniger Bewegung eingestellt hat, sieht keine.
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

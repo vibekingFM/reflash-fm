@@ -1,5 +1,6 @@
 "use client";
 
+import { X } from "@phosphor-icons/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Package } from "@/lib/catalog";
 import { Installer } from "./Installer";
@@ -47,8 +48,8 @@ export function InstallDialog({
     >
       {target && (
         <>
-          <button type="button" className="dialog-close" onClick={onClose} disabled={busy} aria-label="Close">
-            ×
+          <button type="button" className="btn btn-sm btn-icon dialog-close" onClick={onClose} disabled={busy} aria-label="Close">
+            <X size={15} weight="bold" aria-hidden="true" />
           </button>
           <Installer
             key={target.id}

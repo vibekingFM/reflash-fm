@@ -103,16 +103,17 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
           setQ("");
         }}
         onMouseEnter={() => setActive(i)}
-        className={`grid grid-cols-[44px_minmax(0,1fr)_auto] items-center gap-3 rounded-lg px-2 py-1.5 text-fg no-underline ${i === active ? "bg-accent-bg" : ""}`}
+        className={`grid grid-cols-[44px_minmax(0,1fr)] items-center gap-3 rounded-xl px-2 py-1.5 text-fg no-underline ${i === active ? "bg-fill" : ""}`}
       >
-        <span className="block size-11 overflow-hidden rounded-md bg-[#0b0b0a]">
+        <span className="block size-11 overflow-hidden rounded-[10px] bg-[#0b0b0a]">
           {e.image && <SafeImage src={e.image} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-full w-full ${imageClass(e)}`} fallback={null} />}
         </span>
         <span className="min-w-0">
           <span className="block truncate text-[15px] leading-tight font-semibold">{e.name}</span>
-          <span className="block truncate text-[13px] text-fg-3">{e.description}</span>
+          <span className="mt-0.5 block truncate text-[13px] text-fg-3">
+            <span className="text-fg-2">{near.length === 1 && mine.includes(e) ? kindName(e.category) : e.deviceLabel}</span> · {e.description}
+          </span>
         </span>
-        <span className="text-[13px] whitespace-nowrap text-fg-3 max-sm:hidden">{near.length === 1 && mine.includes(e) ? kindName(e.category) : e.deviceLabel}</span>
       </Link>
     </li>
   );
@@ -131,7 +132,7 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
           load();
           requestAnimationFrame(() => input.current?.focus());
         }}
-        className="ml-auto inline-flex size-10 shrink-0 items-center justify-center rounded-full! border-line! p-0! text-fg-2 md:hidden"
+        className="btn btn-icon btn-sm ml-auto md:hidden"
       >
         {phone ? <X size={19} aria-hidden="true" /> : <MagnifyingGlass size={19} aria-hidden="true" />}
       </button>
@@ -146,9 +147,9 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
           } else showAll();
         }}
         onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setOpen(false)}
-        className={`relative min-w-0 flex-1 max-md:absolute max-md:inset-x-0 max-md:top-full max-md:border-b max-md:border-line max-md:bg-bg max-md:px-4 max-md:py-3 md:max-w-[520px] ${phone ? "" : "max-md:hidden"}`}
+        className={`relative min-w-0 flex-1 max-md:absolute max-md:inset-x-0 max-md:top-full max-md:border-b max-md:border-line max-md:bg-bg max-md:px-4 max-md:py-3 md:max-w-[340px] ${phone ? "" : "max-md:hidden"}`}
       >
-        <MagnifyingGlass size={18} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-fg-3 max-md:left-7.5" />
+        <MagnifyingGlass size={17} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-fg-3 max-md:left-8" />
         <input
           ref={input}
           type="search"
@@ -177,10 +178,10 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
               setActive((i) => (e.key === "ArrowDown" ? (i + 1) % options.length : (i <= 0 ? options.length : i) - 1));
             }
           }}
-          className="h-11! w-full rounded-full! border-line-strong! bg-raised! py-0! pr-4! pl-10.5! text-[15px]!"
+          className="h-9 w-full rounded-full py-0 pr-4 pl-10 text-[14px] transition-colors placeholder:text-fg-3 hover:bg-fill-2 max-md:h-12 max-md:pl-11 max-md:text-[16px]"
         />
         {dropdown && (
-          <div className="absolute top-full right-0 left-0 z-50 mt-2 max-h-[70dvh] overflow-y-auto rounded-xl border border-line-strong bg-raised p-2 shadow-[0_18px_40px_rgba(0,0,0,0.18)] max-md:mx-4 max-md:mt-0">
+          <div className="search-menu absolute top-full right-0 z-50 mt-2 max-h-[70dvh] w-[min(460px,100%)] overflow-y-auto rounded-2xl bg-[var(--menu,var(--raised))] p-2 shadow-float md:w-[460px] max-md:left-0 max-md:mx-4 max-md:mt-0 max-md:w-auto">
             {!list && !failed && <p className="m-0 p-2 text-sm text-fg-3">Searching…</p>}
             {failed && <p className="m-0 p-2 text-sm text-fg-2">The search did not load. Check your connection and type again.</p>}
             {list && !options.length && <p className="m-0 p-2 text-sm text-fg-2">Nothing fits “{query}”. Try one word, such as drums, bass or piano.</p>}
@@ -199,7 +200,7 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
               {others.map((e, i) => hit(e, mine.length + i))}
             </ul>
             {count > mine.length && (
-              <button type="submit" onMouseEnter={() => setActive(-1)} className="mt-1 w-full rounded-lg! border-0! bg-transparent! px-2! py-2.5! text-left text-[15px]! font-semibold text-accent-ink! hover:bg-accent-bg!">
+              <button type="submit" onMouseEnter={() => setActive(-1)} className="mt-1 w-full rounded-xl bg-transparent px-2 py-2.5 text-left text-[15px] text-accent-ink hover:bg-fill">
                 Show all {count}
               </button>
             )}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/PageHead";
 import { LEGAL_UPDATED, OWNER } from "@/lib/legal";
 
 export const metadata: Metadata = {
@@ -19,12 +20,9 @@ const STORAGE: [string, string, string][] = [
 
 export default function PrivacyPage() {
   return (
-    <div className="prose">
-      <p className="crumbs">
-        <Link href="/">Home</Link> / Privacy
-      </p>
-      <h1>Privacy policy</h1>
-      <p className="muted">Last updated {LEGAL_UPDATED}.</p>
+    <>
+      <PageHead title="Privacy policy" here="Privacy" text={`Last updated ${LEGAL_UPDATED}.`} />
+      <div className="prose">
 
       <h2>In short</h2>
       <p>
@@ -135,6 +133,7 @@ export default function PrivacyPage() {
         complain to a data protection authority, for example the Bavarian authority BayLDA (Bayerisches Landesamt für
         Datenschutzaufsicht, Promenade 18, 91522 Ansbach, Germany).
       </p>
-    </div>
+      </div>
+    </>
   );
 }

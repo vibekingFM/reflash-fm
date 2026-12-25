@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ArticleTile, PickCard } from "@/components/Articles";
 import { PageHead } from "@/components/PageHead";
+import { Section } from "@/components/Section";
 import { articles, currentPick } from "@/lib/articles";
 
 export const metadata: Metadata = {
@@ -19,18 +20,15 @@ export default function GuidesPage() {
 
   const grid = (id: string, title: string, list: typeof articles) =>
     list.length > 0 && (
-      <section aria-labelledby={id} className="mt-14">
-        <h2 id={id} className="m-0 text-[25px] leading-tight font-bold tracking-[-0.03em]">
-          {title}
-        </h2>
-        <ul className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      <Section id={id} title={title}>
+        <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-11 p-0 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {list.map((a) => (
             <li key={a.slug}>
               <ArticleTile a={a} />
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
     );
 
   return (
@@ -38,7 +36,7 @@ export default function GuidesPage() {
       <PageHead title="Guides and stories" here="Guides" text="Where to start, what is worth installing on your synth, and the people who write the firmware. Written by the synthcoders editors from the projects' own documentation." />
 
       {pick && (
-        <section aria-label="Pick of the week" className="mt-10 max-w-[720px]">
+        <section aria-label="Pick of the week" className="mt-10 max-w-[820px] max-sm:mt-7">
           <PickCard a={pick} />
         </section>
       )}

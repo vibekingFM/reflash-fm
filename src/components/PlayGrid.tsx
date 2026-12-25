@@ -5,6 +5,7 @@ import type { FirmwareCard } from "@/lib/catalog";
 import { groupName } from "@/lib/categories";
 import { useMyDevices } from "@/lib/myDevices";
 import { useRatings } from "@/lib/useRatings";
+import { Segments } from "./Choose";
 import { FilterChips } from "./FirmwareFilters";
 import { FirmwareTile, TILE_GRID } from "./FirmwareTile";
 import { RatingBadge } from "./RatingBadge";
@@ -37,24 +38,25 @@ export function PlayGrid({ synths }: { synths: { key: string; name: string; card
   const list = synth.cards.filter((c) => !kind || c.category === kind);
   const shown = all ? list : list.slice(0, PAGE);
   return (
-    <section aria-label="Firmwares to play" className="mt-6">
-      <div role="group" aria-label="Synth" className="mb-3.5 inline-flex rounded-[10px] bg-raised p-1 shadow-card">
-        {synths.map((s) => (
-          <button
-            key={s.key}
-            type="button"
-            aria-pressed={s === synth}
-            onClick={() => {
-              location.replace(`#${anchor(s.key)}`);
-              setKind("");
-              setAll(false);
-            }}
-            className={`h-10 rounded-[7px]! border-0! px-4! text-[15px]! ${s === synth ? "bg-accent-bg! font-semibold text-accent-ink!" : "bg-transparent! text-fg-2! hover:text-fg!"}`}
-          >
-            {s.name} <span className="ml-1 text-[13px] font-normal tabular-nums">{s.cards.length}</span>
-          </button>
-        ))}
-      </div>
+    <section aria-label="Firmwares to play" className="mt-9 max-sm:mt-6">
+      <Segments
+        label="Synth"
+        value={synth.key}
+        onChange={(key) => {
+          location.replace(`#${anchor(key)}`);
+          setKind("");
+          setAll(false);
+        }}
+        items={synths.map((s) => ({
+          value: s.key,
+          label: (
+            <>
+              {s.name} <span className="font-normal text-fg-3 tabular-nums">{s.cards.length}</span>
+            </>
+          ),
+        }))}
+        className="mb-4"
+      />
       <FilterChips
         options={options}
         value={kind}
@@ -63,7 +65,7 @@ export function PlayGrid({ synths }: { synths: { key: string; name: string; card
           setAll(false);
         }}
       />
-      <ul className={`${TILE_GRID} mt-4!`}>
+      <ul className={`${TILE_GRID} mt-8! max-sm:mt-6!`}>
         {shown.map((c) => (
           <li key={c.id} className="min-w-0">
             <FirmwareTile c={c} plays meta={<RatingBadge r={ratings[c.id]} />} />
@@ -71,9 +73,11 @@ export function PlayGrid({ synths }: { synths: { key: string; name: string; card
         ))}
       </ul>
       {list.length > shown.length && (
-        <button type="button" onClick={() => setAll(true)} className="mt-4 h-12 w-full rounded-[10px]! border-line-strong! bg-raised! text-[15px]! font-semibold hover:border-fg-3!">
-          Show all {list.length}
-        </button>
+        <p className="mt-12 mb-0 text-center">
+          <button type="button" onClick={() => setAll(true)} className="btn btn-lg">
+            Show all {list.length}
+          </button>
+        </p>
       )}
     </section>
   );

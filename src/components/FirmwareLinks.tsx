@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  ArrowUpRight,
   BookOpenText,
   ChatCircleText,
   FilmStrip,
@@ -35,31 +34,31 @@ const KINDS: [Kind, string, PhosphorIcon][] = [
 /** `links.play` is the developer's own demo; our web player has its own button beside this list. */
 export type LinkSet = { links?: Links; website?: string | null; source?: string | null; notes?: string | null; feedback?: string | null };
 
-/** The firmware's own pages, each named. The demo opens in a dialog on our page, the rest in a new tab. */
+/** The firmware's own pages, each a small named link. The demo opens in a dialog on our page, the rest in a new tab. */
 export function FirmwareLinks({ name, set: { links, ...own } }: { name: string; set: LinkSet }) {
   const [playing, setPlaying] = useState<string | null>(null);
   const urls: Partial<Record<Kind, string | null | undefined>> = { ...links, ...own };
   const list = KINDS.filter(([kind]) => urls[kind]);
   if (!list.length) return null;
+  const link = "inline-flex min-h-9 items-center gap-2 rounded-md bg-transparent p-0 text-[15px] font-medium text-fg-2 no-underline transition-colors hover:text-fg";
   return (
     <>
-      <ul className="fw-links">
+      <ul className="m-0 mt-5 flex list-none flex-wrap gap-x-6 gap-y-1 p-0">
         {list.map(([kind, label, Glyph]) => {
           const content = (
             <>
-              <Glyph size={19} aria-hidden="true" />
-              <span>{label}</span>
-              {kind !== "play" && <ArrowUpRight size={15} aria-hidden="true" />}
+              <Glyph size={18} aria-hidden="true" />
+              {label}
             </>
           );
           return (
             <li key={kind}>
               {kind === "play" ? (
-                <button type="button" onClick={() => setPlaying(urls[kind]!)} aria-label={`${label}: ${name}`}>
+                <button type="button" className={link} onClick={() => setPlaying(urls[kind]!)} aria-label={`${label}: ${name}`}>
                   {content}
                 </button>
               ) : (
-                <a href={urls[kind]!} target="_blank" rel="noopener" aria-label={`${label}: ${name}`}>
+                <a href={urls[kind]!} target="_blank" rel="noopener" className={link} aria-label={`${label}: ${name}`}>
                   {content}
                 </a>
               )}

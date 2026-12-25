@@ -14,7 +14,7 @@ export function HeartToggle({ id, name }: { id: string; name: string }) {
       aria-pressed={on}
       aria-label={`Keep ${name} in My hearts`}
       title={on ? "In My hearts. Click to remove" : "Keep in My hearts, to find it again"}
-      className={`inline-flex size-12 shrink-0 items-center justify-center rounded-[10px]! p-0! active:scale-95 ${on ? "border-accent! bg-accent-bg! text-accent-ink!" : "border-line-strong! bg-raised! text-fg-2! hover:border-fg-3!"}`}
+      className="btn btn-lg btn-icon shrink-0"
     >
       <Heart size={21} weight={on ? "fill" : "regular"} aria-hidden="true" />
     </button>

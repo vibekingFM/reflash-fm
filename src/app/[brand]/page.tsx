@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { DeviceGrid } from "@/components/MyDevices";
+import { DeviceGrid } from "@/components/DeviceTile";
 import { PageHead } from "@/components/PageHead";
 import { brands, getBrand, popularDevices } from "@/lib/catalog";
 
@@ -29,19 +29,21 @@ export default async function BrandPage({ params }: { params: Params }) {
   if (!brand) notFound();
   return (
     <>
-      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} text={`Pick a ${brand.name} device to see its firmwares, mods and tools.`} />
+      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} text={"Pick your synth to see its firmwares, mods and tools."} />
+      <div className="mt-10 max-sm:mt-7">
       <DeviceGrid
         choices={popularDevices()
           .filter((x) => x.brand.slug === brand.slug)
           .map(({ device }) => ({
             key: `${brand.slug}/${device.slug}`,
-            brand: brand.name,
+            label: `${brand.name} ${device.name}`,
             name: device.name.startsWith("Various") ? "Other devices" : device.name,
             form: device.form,
             firmwareCount: device.firmwareCount,
             toolCount: device.count - device.firmwareCount,
           }))}
       />
+      </div>
     </>
   );
 }

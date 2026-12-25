@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowSquareOut, ArrowsOut, DeviceRotate, X } from "@phosphor-icons/react";
-import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
-import { applySkin, setFullView } from "@/lib/emulatorSkin";
+import { ArrowSquareOut, ArrowsOut, DeviceRotate, SlidersHorizontal, Stop, X } from "@phosphor-icons/react";
+import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition, type ReactNode } from "react";
+import { applySkin, hasStarted, setFullView, setSettings } from "@/lib/emulatorSkin";
+import { picName } from "@/lib/picName";
 
 const noSubscribe = () => () => {};
 
@@ -31,20 +32,27 @@ export function emulatorUrl(base: string, packagePath: string, name: string, ori
  * in most browsers); otherwise its Start button is the one click left.
  */
 export function EmulatorFrame({
+  id,
   base,
   full,
   packagePath,
   name,
   mhz,
   toolbar,
+  poster,
+  onStop,
 }: {
+  id: string;
   base: string;
   full: string;
   packagePath: string;
   name: string;
   mhz?: number;
-  /** Shown in the bar over the player, before Fullscreen (the page's "Play another" dropdown). */
+  /** At the end of the bar under the synth (the page's "Play another" dropdown). */
   toolbar?: ReactNode;
+  /** The firmware's screen, shown until the synth is there. */
+  poster?: string;
+  onStop: () => void;
 }) {
   const origin = useSyncExternalStore(noSubscribe, () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN), () => null);
 
@@ -54,6 +62,8 @@ export function EmulatorFrame({
   // screen allows. Where the browser has a fullscreen mode it is used and the phone is turned to landscape (Android);
   // an iPhone has none for a page, so the player then simply covers the page and asks to turn the phone.
   const [big, setBig] = useState(false);
+  const [settings, showSettings] = useState(false);
+  const [started, setStarted] = useState(false);
   const enter = () => {
     setBig(true);
     const el = wrap.current as (HTMLDivElement & { webkitRequestFullscreen?: () => void }) | null;
@@ -131,24 +141,36 @@ export function EmulatorFrame({
     };
   }, [origin]);
 
-  if (!origin) return <div className="emulator-frame emulator-loading" aria-hidden="true" />;
-  const src = emulatorUrl(base, packagePath, name, origin, mhz, true);
+  // The poster goes once the synth runs, or waits for the click on Start that the browser wants.
+  useEffect(() => {
+    if (started) return;
+    const look = window.setInterval(() => frame.current && hasStarted(frame.current) && setStarted(true), 150);
+    return () => window.clearInterval(look);
+  }, [started]);
+  useEffect(() => {
+    if (frame.current) setSettings(frame.current, settings);
+  }, [settings, started]);
+
   return (
     <div ref={wrap} className={big ? "emulator-wrap is-full" : "emulator-wrap"}>
-      <div className="emulator-bar">
-        {toolbar}
-        <button type="button" className="button emulator-fs" onClick={enter}>
-          <ArrowsOut size={18} weight="bold" aria-hidden="true" />
-          Fullscreen
-        </button>
-      </div>
-      <iframe
-        ref={frame}
-        className="emulator-frame"
-        src={src}
-        title={`${name} running in the FM-1 emulator`}
-        allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
-      />
+      <ViewTransition name={picName(id)} share="pic" default="none">
+        <div className="emulator-stage">
+          {origin && (
+            <iframe
+              ref={frame}
+              className="emulator-frame"
+              src={emulatorUrl(base, packagePath, name, origin, mhz, true)}
+              title={`${name} running in the browser player`}
+              allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
+            />
+          )}
+          <div className="emulator-poster" data-gone={started || undefined} aria-hidden={started}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- the firmware's screen, from the maker's repository or our captures */}
+            {poster && <img src={poster} alt="" referrerPolicy="no-referrer" />}
+            <p role="status">{started ? "" : `Starting ${name}`}</p>
+          </div>
+        </div>
+      </ViewTransition>
       {big && (
         <>
           <button type="button" className="emulator-close" onClick={leave} aria-label="Leave fullscreen" title="Leave fullscreen">
@@ -160,6 +182,21 @@ export function EmulatorFrame({
           </p>
         </>
       )}
+      <div className="emulator-bar">
+        <button type="button" className="btn emulator-fs" onClick={enter}>
+          <ArrowsOut size={18} weight="bold" aria-hidden="true" />
+          Fullscreen
+        </button>
+        <button type="button" className="btn" onClick={onStop}>
+          <Stop size={16} weight="fill" aria-hidden="true" />
+          Stop
+        </button>
+        <button type="button" className="btn max-md:hidden" aria-pressed={settings} onClick={() => showSettings(!settings)}>
+          <SlidersHorizontal size={18} aria-hidden="true" />
+          Settings
+        </button>
+        {toolbar}
+      </div>
       <div className="emulator-help">
         <dl className="keymap">
           <div>
@@ -175,10 +212,10 @@ export function EmulatorFrame({
             <dd><kbd>Z</kbd><kbd>X</kbd></dd>
           </div>
         </dl>
-        <p className="small muted m-0">
-          Press <strong>Start</strong> if your browser asks for a click. Sound stutters? Pick another clock under the synth.{" "}
-          <a href={emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "")} target="_blank" rel="noopener" className="inline-flex items-center gap-1">
-            Full emulator <ArrowSquareOut size={14} aria-hidden="true" />
+        <p className="m-0 text-[14px] text-fg-3">
+          The sound stutters? Pick another clock under Settings, or try the{" "}
+          <a href={origin ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
+            full emulator <ArrowSquareOut size={14} aria-hidden="true" />
           </a>
         </p>
       </div>

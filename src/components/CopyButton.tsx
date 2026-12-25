@@ -15,11 +15,7 @@ export function CopyButton({ text, label = "Copy the text", className = "" }: { 
     setTimeout(() => setState(""), 2600);
   };
   return (
-    <button
-      type="button"
-      onClick={copy}
-      className={`inline-flex h-12 items-center justify-center gap-2 rounded-[10px]! border-accent! bg-accent! px-6! text-[16px]! font-semibold whitespace-nowrap text-on-accent! hover:brightness-110 active:scale-[0.98] ${className}`}
-    >
+    <button type="button" onClick={copy} className={`btn btn-main btn-lg ${className}`}>
       {state === "done" ? <Check size={19} weight="bold" aria-hidden="true" /> : <Copy size={19} aria-hidden="true" />}
       <span aria-live="polite">{state === "done" ? "Copied. Paste it into your AI" : state === "failed" ? "Select the text and copy it" : label}</span>
     </button>

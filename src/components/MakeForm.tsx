@@ -1,10 +1,10 @@
 "use client";
 
-import { CaretDown } from "@phosphor-icons/react";
 import { useState, useSyncExternalStore } from "react";
 import { makePrompt } from "@/lib/makePrompt";
 import { useMyDevices } from "@/lib/myDevices";
 import { useOrigin } from "@/lib/useOrigin";
+import { Choose } from "./Choose";
 import { CopyButton } from "./CopyButton";
 
 export type MakeSynth = { key: string; label: string };
@@ -12,9 +12,8 @@ export type MakeSynth = { key: string; label: string };
 export type MakeBase = { id: string; name: string; repo: string };
 
 const IDEAS = ["A drum machine on the white keys", "Dreamy pads that play by themselves", "A looper that sounds like old tape", "A game that makes music"];
-const NEW = "";
+const NEW = "new";
 const none = () => () => {};
-const field = "h-12 w-full appearance-none rounded-[10px]! border-line-strong! bg-raised! py-0! pr-10! pl-4! text-[16px]!";
 
 /**
  * Three small questions (which synth, new or changed, what idea), and the text for the visitor's AI grows beside them.
@@ -35,79 +34,63 @@ export function MakeForm({ synths, bases, siteUrl }: { synths: MakeSynth[]; base
   const base = fits.find((b) => b.id === (basePick ?? asked?.id));
   const text = makePrompt({ synth: synth.label, idea, repo: base?.repo }, origin);
 
-  const label = "mb-1.5 block text-[15px] font-semibold";
-  const caret = <CaretDown size={15} weight="bold" aria-hidden="true" className="pointer-events-none absolute right-4 bottom-4" />;
+  const label = "mb-2 block text-[15px] font-semibold";
   return (
-    <section aria-label="Your firmware" className="relative z-10 -mt-12 grid overflow-hidden rounded-2xl bg-raised shadow-lift max-sm:-mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-      <div className="grid content-start gap-5 p-7 max-sm:p-4.5">
-        <div className="grid gap-5 sm:grid-cols-2">
-          <label className="relative block">
+    <section aria-label="Your firmware" className="mt-10 grid gap-4 max-sm:mt-7 lg:grid-cols-2">
+      <div className="tile grid content-start gap-6 p-8 max-sm:p-5">
+        <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2">
+          <div className="min-w-0">
             <span className={label}>Your synth</span>
-            <select
+            <Choose
+              label="Your synth"
               value={synth.key}
-              onChange={(e) => {
-                setSynth(e.target.value);
+              onChange={(key) => {
+                setSynth(key);
                 setBase(NEW);
               }}
-              className={field}
-            >
-              {synths.map((s) => (
-                <option key={s.key} value={s.key}>
-                  {s.label}
-                </option>
-              ))}
-            </select>
-            {caret}
-          </label>
-          <label className="relative block">
+              groups={[{ items: synths.map((s) => ({ value: s.key, label: s.label })) }]}
+              align="start"
+              className="field flex items-center gap-3 pr-4 text-left"
+            />
+          </div>
+          <div className="min-w-0">
             <span className={label}>Start from</span>
-            <select value={base?.id ?? NEW} onChange={(e) => setBase(e.target.value)} className={field}>
-              <option value={NEW}>Something new</option>
-              {fits.length > 0 && (
-                <optgroup label="Change an existing one">
-                  {fits.map((b) => (
-                    <option key={b.id} value={b.id}>
-                      {b.name}
-                    </option>
-                  ))}
-                </optgroup>
-              )}
-            </select>
-            {caret}
-          </label>
+            <Choose
+              label="Start from"
+              value={base?.id ?? NEW}
+              onChange={setBase}
+              groups={[{ items: [{ value: NEW, label: "Something new" }] }, ...(fits.length ? [{ label: "Change an existing one", items: fits.map((b) => ({ value: b.id, label: b.name })) }] : [])]}
+              align="start"
+              className="field flex items-center gap-3 pr-4 text-left"
+            />
+          </div>
         </div>
         <label className="block">
           <span className={label}>{base ? `What should be different in ${base.name}?` : "What should it do?"}</span>
           <textarea
             value={idea}
             onChange={(e) => setIdea(e.target.value)}
-            rows={3}
+            rows={4}
             placeholder={base ? "For example: more drums, bigger letters, a softer sound" : "One sentence is enough. Leave it empty and the AI helps you find an idea."}
-            className="block w-full resize-y rounded-[10px]! border-line-strong! bg-raised! px-4! py-3! font-sans! text-[16px]! leading-normal"
+            className="field block h-auto resize-y px-4 py-3.5 leading-normal font-normal"
           />
         </label>
         {!base && (
-          <div className="-mt-2 flex flex-wrap gap-2 max-sm:-mx-4.5 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-4.5 max-sm:[scrollbar-width:none]" role="group" aria-label="Ideas">
+          <div className="-mt-3 flex flex-wrap gap-2 max-sm:-mx-5 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-5 max-sm:[scrollbar-width:none]" role="group" aria-label="Ideas">
             {IDEAS.map((i) => (
-              <button
-                key={i}
-                type="button"
-                aria-pressed={idea === i}
-                onClick={() => setIdea(idea === i ? "" : i)}
-                className={`h-10 shrink-0 rounded-full! px-3.5! whitespace-nowrap text-[14px]! ${idea === i ? "border-accent! bg-accent-bg! font-semibold text-accent-ink!" : "border-line-strong! bg-transparent! text-fg-2! hover:border-accent! hover:text-fg!"}`}
-              >
+              <button key={i} type="button" aria-pressed={idea === i} onClick={() => setIdea(idea === i ? "" : i)} className="btn btn-sm shrink-0 font-medium">
                 {i}
               </button>
             ))}
           </div>
         )}
       </div>
-      <div className="flex min-w-0 flex-col bg-accent-bg p-7 max-sm:p-4.5">
+      <div className="tile flex min-w-0 flex-col p-8 max-sm:p-5">
         <p className="m-0 mb-2 text-[15px] font-semibold">Your text for the AI</p>
-        <pre className="m-0! max-h-[260px] min-h-[190px] flex-1 overflow-y-auto rounded-[10px]! border-0! bg-raised! p-4.5! font-mono text-[13px]! leading-relaxed break-words whitespace-pre-wrap text-fg-2">{text}</pre>
-        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <pre className="m-0 max-h-[290px] min-h-[190px] flex-1 overflow-y-auto rounded-2xl p-5 font-mono text-[13px] leading-relaxed break-words whitespace-pre-wrap text-fg-2">{text}</pre>
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4">
           <CopyButton text={text} className="max-sm:w-full" />
-          <p className="m-0 text-[14px] leading-snug text-fg-2">
+          <p className="m-0 min-w-0 flex-1 basis-[220px] text-[14px] leading-snug text-fg-3">
             Paste it into <a href="https://claude.com/claude-code" rel="noopener">Claude Code</a>, <a href="https://openai.com/codex/" rel="noopener">Codex</a> or another AI that writes code.
           </p>
         </div>
