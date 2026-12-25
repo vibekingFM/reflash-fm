@@ -519,7 +519,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[gelernt]** Fünf fremde Tester haben fünf Synths des neuen Skills gespielt und fast dasselbe bemängelt: Kick und Bass verschwinden auf dem kleinen Lautsprecher; wer viel drückt, bekommt eine
   Klangwand; wichtige Folgen eines Drucks werden nicht gesagt und nur zufällig gefunden; Hi-Hats klingen immer gleich; am Rand schleichen sich App-Banner ein. Steht jetzt als Grundsatz in `sound.md`,
   `play.md` und SKILL.md, den kleinen Lautsprecher misst das Werkzeug selbst (beliebte Firmwares: 1 bis 5 dB leiser, ab 8 dB fehlt der Boden).
-- **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei.
+- **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei, sonst baut GitHub (siehe oben).
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
