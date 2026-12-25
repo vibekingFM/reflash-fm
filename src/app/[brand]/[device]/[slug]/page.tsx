@@ -168,7 +168,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const canInstall = Boolean(installDevice && (makerInstall || installHere));
   const main = "border-accent bg-accent text-on-accent hover:brightness-110";
   const second = "border-line-strong bg-raised text-fg hover:border-fg-3";
-  const button = "inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border px-6 text-[16px] font-semibold whitespace-nowrap no-underline active:scale-[0.98] max-sm:flex-1 max-sm:px-4";
+  const button = "inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border px-6 text-[16px] font-semibold whitespace-nowrap no-underline active:scale-[0.98] max-sm:flex-1 max-sm:px-4 max-[360px]:px-2.5";
   const panel = "rounded-[10px] border border-line bg-raised p-5";
   const panelTitle = "m-0 mb-1.5 text-[16px] font-bold";
 

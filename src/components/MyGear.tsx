@@ -33,7 +33,7 @@ export function MyGear({ names }: { names: Record<string, string> }) {
           title={`All firmwares for ${names[k]}`}
           className={`inline-flex h-8 min-w-0 max-w-28 items-center gap-1.5 truncate rounded-full px-2.5 text-accent-ink no-underline hover:bg-accent hover:text-on-accent ${i ? "max-sm:hidden" : ""}`}
         >
-          {i === 0 && <PianoKeys size={16} aria-hidden="true" className="shrink-0" />}
+          {i === 0 && <PianoKeys size={16} aria-hidden="true" className="shrink-0 max-[360px]:hidden" />}
           <span className="truncate">{names[k]}</span>
         </Link>
       ))}
