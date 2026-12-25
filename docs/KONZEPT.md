@@ -463,6 +463,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   bleibt X0X, weil sie mehr als einen Takt, Muster, Song und benannte Regler hat. Folge im Skill: Wie tief etwas gehen muss, steht im Wunsch.
 - **[Fehler behoben]** Neue Projekte waren ab Werk 5 dB leiser als die lautesten beliebten Firmwares: Die Grundlage begrenzt den Ausgang auf
   -6 dBFS. `new.py` hebt das auf -1 dBFS, das ist der Wert, den mehrere viel genutzte Firmwares auf echten Geräten nutzen. Auf dem eigenen Gerät noch nicht angehört.
+- **[Wunsch]** 2026-12-25 Inhaber: Klingt schon ganz gut, der Ansatz passt, wenn die Ergebnisse beim Testen wirklich gut sind. Es soll in jeder
+  Hinsicht weitergehen: schnell gut, und trotzdem etwas, das man lange benutzt, mit echter Mühe für jede Art von Wunsch, auch für Spiele. Er
+  testet selbst und gibt Rückmeldung. Agenten, die zum Test Synths bauen, laufen auf mittlerer Stufe (medium), nicht auf hoher.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
