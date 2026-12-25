@@ -21,7 +21,8 @@ decided anything.
 
 - Get a face that belongs to the world: `python3 tools/fm1/font.py --list`, then for example
   `python3 tools/fm1/font.py "Shrikhand" 30 F_BIG --chars "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 " -o firmware/src/fonts.h`.
-  The built-in font is for debugging.
+  The built-in font is for debugging. Draw with `caps(x, y, F_BIG, "PLAY", colour, 1, 255)`: y is the top of the capitals, and
+  `F_BIG_CAP` their height, so words sit exactly in the middle of a box and stay there when you add letters to the font.
 - Two sizes with a clear distance: one big (24 to 90 px capitals) for the thing that matters now, one small (8 to 11 px)
   for labels. Nothing under 7 px capitals. A script or decorative face only big.
 - Few words. A name, a value, a state. Never sentences, never abbreviations you have to guess ("RVB SZ").

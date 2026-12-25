@@ -105,6 +105,7 @@ const PARTS = {
     const base = heard(moment(m, all.notes).sound) ? all.notes : all.playing;
     if (!base) return out;
     const a = measure(moment(m, base, nothing, 900).sound);
+    const alike = (x, y, d) => x.sounding && y.sounding && d < 1.5 && Math.abs(x.loudness - y.loudness) < 2 && Math.abs(x.width - y.width) < 0.1;
     for (const id of ids) { const ends = []; for (const n of [60, -60]) {
       const take = moment(m, base, turn(id, n), 900).sound, b = measure(take), where = `${LABEL(id)} all the way ${n > 0 ? "right" : "left"}`;
       if (!b.sounding) out.push({ note: `${where} leaves silence.` });
@@ -113,7 +114,10 @@ const PARTS = {
       ends.push({ ...b, colour: colour(mono(take)) });
     }
       const [hi, lo] = ends, d = apart(hi.colour, lo.colour);
-      if (/^knob/.test(id) && hi.sounding && lo.sounding && d < 1.5 && Math.abs(hi.loudness - lo.loudness) < 2 && Math.abs(hi.width - lo.width) < 0.1) out.push({ weak: id });
+      if (/^knob/.test(id) && alike(hi, lo, d)) {                      // (drums are over at once: with a beat running it may well be heard)
+        const [r, l] = base === all.notes && all.playing ? [60, -60].map((n) => { const st = moment(m, all.playing, turn(id, n), 4200).sound; return { ...measure(st), colour: colour(mono(st)) }; }) : [];
+        if (!r || alike(r, l, apart(r.colour, l.colour))) out.push({ weak: id });
+      }
     }
     return out;
   },
@@ -224,7 +228,7 @@ export async function probe(pkg, { full = false } = {}) {
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
   const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak).map((e) => LABEL(e.weak));
   for (const e of extremes) if (e.problem) problem(e.problem); else if (e.note) note(e.note);
-  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound of a held chord. Four knobs lie under the hand; each of them should be heard at once.`);
+  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY. Four knobs lie under the hand; each of them should be heard at once.`);
 
   out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {

@@ -84,12 +84,13 @@ def main():
     block = (f"/* font {n}: {origin}; capitals {a.cap} px, line {h} px, {len(data)} bytes. font.py {hashlib.sha1(bytes(data)).hexdigest()[:8]} */\n"
              f"static const uint8_t {n}_DATA[] = {{\n{body}\n}};\nstatic const uint8_t {n}_ADV[] = {{{lst(adv)}}}, {n}_BW[] = {{{lst(bw)}}};\n"
              f"static const uint16_t {n}_OFF[] = {{{lst(off)}}};\n"
+             f"enum {{ {n}_TOP = {-top - a.cap}, {n}_CAP = {a.cap} }};   /* caps(x, y, {n}, ...) puts the top of the capitals at y */\n"
              f"static const felucca_font_t {n} __attribute__((unused)) = {{{h}, {pad}, {first}, {last}, {n}_ADV, {n}_BW, {n}_OFF, {n}_DATA}};\n/* end {n} */\n")
     out = Path(a.out); old = out.read_text(encoding="utf-8") if out.exists() else "/* made by scripts/font.py; include after platform.c */\n#pragma once\n"
     old = re.sub(rf"/\* font {re.escape(n)}: .*?/\* end {re.escape(n)} \*/\n", "", old, flags=re.S)
     out.write_text(old + block, encoding="utf-8")
     print(f"{n}: {origin}. Capitals {a.cap} px, a line is {h} px high, {len(data) / 1024:.1f} KB -> {out}")
-    print(f"  the text starts {-top - a.cap} px above the capitals; a word: " + ", ".join(f"{t} = {round(font.getlength(t)) + a.spacing * len(t)} px" for t in ("PLAY", "120") if all(c in boxes for c in t)))
+    print(f"  caps(x, y, {n}, \"PLAY\", colour, 1, 255) puts the top of the capitals at y; a word: " + ", ".join(f"{t} = {round(font.getlength(t)) + a.spacing * len(t)} px" for t in ("PLAY", "120") if all(c in boxes for c in t)))
 
 
 main()

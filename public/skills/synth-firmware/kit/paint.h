@@ -202,6 +202,9 @@ PT int32_t text(int32_t x, int32_t y, const felucca_font_t *f, const char *s, ui
     }
     return x;
 }
+/* For fonts from font.py: y is the top of the capitals, whatever else is in the font (with umlauts a line starts higher up). F_BIG_CAP is their height.
+ * In the middle of a box: caps(x, y + (h - F_BIG_CAP) / 2, F_BIG, "PLAY", c, 1, 255); */
+#define caps(x, y, F, s, c, align, a) text(x, (y) - (F##_TOP), &F, s, c, align, a)
 PT char *put_s(char *p, const char *s) { while (*s) *p++ = *s++; *p = 0; return p; }     /* p = put_s(buf, "BPM "); p = put_i(p, 120); */
 PT char *put_i(char *p, int32_t v)
 {
