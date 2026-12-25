@@ -430,6 +430,20 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Ergebnis]** Dreifach-Test vor dem Umbau (12 Firmwares, sechs Blindvergleiche): mit Skill sechsmal klar besser als ohne;
   der neue Skill gewann fünfmal gegen den davor, aber nur knapp, einmal verlor er. Grundlage der Kritik oben. Vergleichsseite (privat):
   https://claude.ai/artifact/34A1i2tVmpEz5PDaGPPtMt
+- **[entschieden]** 2026-12-25 Inhaber: Der Nutzer darf „richtig kacke prompten“. Der Skill passt sich an den Wunsch an (Spiel heißt gutes Spiel, Synthesizer heißt gut
+  klingender, gut aussehender Synthesizer), zeigt der KI, wie man das Gerät bedient, und macht das Ergebnis in einer **Verbesserungsschleife** besser. Die KI
+  braucht dafür Mittel, um selbst herauszufinden, was gut und was schlecht ist. Von anderen Synths und aus Recherche zu KI-Prompts lernen.
+- **[Vorschau]** Schleife im Skill: Wunsch verstehen; eine gute und eine schwache Firmware derselben Art spielen und daraus drei bis sechs eigene Fragen
+  schreiben, die nur Spielen beantwortet (eine Frage, die beide nicht unterscheidet, fliegt raus); kleinste Version; spielen, das Schlimmste ändern, alt gegen
+  neu blind vergleichen, die bessere behalten; fremder Prüfer; aufhören, wenn nichts mehr besser wird. Neue Werkzeuge: `versus` (zwei Firmwares, dieselben
+  Hände, welche welche ist steht erst nach dem Urteil da), `hand . back` (Zug zurücknehmen und anders spielen). Zwischen zwei Handgriffen steht die Zeit still,
+  der Zustand wird eingefroren, so bleiben auch lange Spiele schnell.
+- **[Quelle]** Grundsätze, keine Texte: Fremder Prüfer, der das Ergebnis wirklich bedient, weil eine KI eigene Arbeit zu gut bewertet
+  ([Anthropic, Harness design](https://www.anthropic.com/engineering/harness-design-long-running-apps)); Selbstverbesserung ohne Rückmeldung von außen verstärkt
+  die Vorliebe für Eigenes ([arXiv 2402.11436](https://arxiv.org/abs/2402.11436)); ungeprüfte selbst geschriebene Kriterien können das Urteil verschlechtern
+  ([arXiv 2602.05125](https://arxiv.org/html/2602.05125v1)), darum der Abgleich an gut und schwach. Gelesen als Suchergebnis-Zusammenfassung, nicht im Volltext.
+- **[Beobachtung]** Zehn Firmwares aus dem Katalog kurz gespielt: Die beliebten zeigen eine eigene Welt und antworten sofort, die schwache vier Zahlen vor dunklem Grund,
+  sehr leise, Tasten ändern kaum etwas. Kleine Stichprobe, steht deshalb nicht als Regel im Skill.
 - **[offen]** Neuer Test des umgebauten Skills, dazu drei Prompts für die Arten, die der Inhaber genannt hat. Nicht geprüft: echtes Gerät, Klang mit Ohren.
 
 ### Skill: Übergabe Premium-Tricks

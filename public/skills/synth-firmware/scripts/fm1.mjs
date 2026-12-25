@@ -4,8 +4,11 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 
   hand   FW "steps"                          the synth in front of you: it stays on between two calls, so press, look at hand.png,
                                              hand-moments.png, hand-sound.png, and press what you want to press next.
-                                             "hand FW off" switches it off. Is something already running, it also plays the same moment
+                                             Time stands still in between. "hand FW back" takes the last move back ("back 3": three), to try
+                                             the same moment another way; "hand FW off" switches it off. Is something already running, it also plays the same moment
                                              without your hands and says what they changed, and when it was heard
+  versus FW [OTHER.fwsc] ["steps"]           the same hands on two firmwares, by default yours and the build before (all are kept in
+                                             preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one to play
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
@@ -181,8 +184,8 @@ async function doSongs() {
   if (bad) process.exitCode = 1; else say("\nEvery bar is full. Now sing each tune in your head, note by note, against the names above: that a bar is full does not make it the right tune.");
 }
 async function doLook() {
-  const dir = rest[0] ?? ".";
-  await look(dir, firmware(dir), { note: opt.note, chip: opt.chip, say });
+  const dir = rest[0] ?? ".", fw = firmware(dir); keep(fw, opt.out ?? path.join(dir, "preview"));
+  await look(dir, fw, { note: opt.note, chip: opt.chip, say });
 }
 
 async function doPage() {
@@ -220,20 +223,36 @@ async function doCheck() {
   if (bad.length) process.exitCode = 1;
 }
 
-/** The synth in the hand. Everything done since it was switched on is played again quickly, so it is exactly where you left it. */
+const sha = (b) => createHash("sha256").update(b).digest("hex");
+/** Every build that was played is kept, so that an older one can be compared or taken back. */
+function keep(fw, dir) {
+  const to = path.join(dir, "builds"); mkdirSync(to, { recursive: true });
+  const all = readdirSync(to).filter((f) => /^\d+\.fwsc$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b)), last = all.at(-1);
+  if (last && sha(readFileSync(path.join(to, last))) === sha(fw.bytes)) return all.map((f) => path.join(to, f));
+  const name = `${String(last ? parseInt(last) + 1 : 1).padStart(2, "0")}.fwsc`; writeFileSync(path.join(to, name), fw.bytes); return [...all, name].map((f) => path.join(to, f));
+}
+
+/** The synth in the hand. After every call it is frozen as it is; the next one goes on from there, or from one of the moments before. */
 async function doHand() {
-  const fw = firmware(rest[0]), dir = opt.out ?? "preview", file = path.join(dir, "hand.json"), build = createHash("sha256").update(fw.bytes).digest("hex"), now = rest.slice(1).join("\n").trim();
-  if (/^off$/i.test(now)) { rmSync(file, { force: true }); say("Switched off."); return; }
+  const fw = firmware(rest[0]), dir = opt.out ?? "preview", file = path.join(dir, "hand.json"), build = sha(fw.bytes), ice = (n) => path.join(dir, "hand", `${n}.state`), now = rest.slice(1).join("\n").trim(), back = /^back(?:\s+(\d+))?$/i.exec(now);
+  if (/^off$/i.test(now)) { rmSync(file, { force: true }); rmSync(path.join(dir, "hand"), { recursive: true, force: true }); say("Switched off."); return; }
+  const todo = back ? [] : parse(now); keep(fw, dir);
   let was = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null;
   if (was && was.build !== build) { say("Another build: switched off and on again."); was = null; }
-  const todo = parse(now), m = await Machine.boot(fw.bytes, { chip: opt.chip }), held = new Set(), hold = (steps) => steps.forEach((s) => s.v === "hold" ? s.names.forEach((n) => held.add(n)) : s.v === "release" ? s.names.forEach((n) => held.delete(n)) : s.v === "power" ? held.clear() : 0);
-  m.run(2500); if (was) { const old = parse(was.steps.join("\n")); play(m, old); hold(old); }
+  if (back) {
+    const to = (was?.steps.length ?? 0) - Number(back[1] ?? 1); if (!was || to < 0 || !existsSync(ice(to))) throw new Error(`There are ${was?.steps.length ?? 0} moves to go back, and the last 40 are kept.`);
+    say(`Taken back: ${was.steps.slice(to).join("  |  ").replace(/\n/g, "; ")}`); was.steps.length = to;
+  }
+  const n = was?.steps.length ?? 0, frozen = was && existsSync(ice(n)), m = frozen ? await Machine.thaw(fw.bytes, readFileSync(ice(n)), { chip: opt.chip }) : await Machine.boot(fw.bytes, { chip: opt.chip }), held = new Set(), hold = (steps) => steps.forEach((s) => s.v === "hold" ? s.names.forEach((n) => held.add(n)) : s.v === "release" ? s.names.forEach((n) => held.delete(n)) : s.v === "power" ? held.clear() : 0);
+  if (!frozen) { m.run(2500); mkdirSync(path.join(dir, "hand"), { recursive: true }); writeFileSync(ice(0), m.freeze()); }
+  if (was) { const old = parse(was.steps.join("\n")); if (!frozen) play(m, old); hold(old); }
   const gaps = m.starved, before = m.screen(), frames = [], length = todo.reduce((a, s) => a + (s.v === "play" ? s.ms * s.names.length : s.v === "tap" ? 340 * s.times : s.v === "turn" ? Math.abs(s.n) * 14 + 160 : (s.ms ?? 120) + (s.v === "keys" ? 150 : 0)), 0), every = Math.max(80, length / 8); let t = 0, next = every, down = [];
   let alone; const could = todo.length && length < 30000 && !todo.some((x) => x.v === "power" || x.v === "master");      // was it already sounding? then play the same moment without hands first, to know what the hands did
   if (could) { const state = m.save(), first = m.run(300); if (measure(first).loudness > -50) { const more = m.run(length + 400); alone = new Float32Array(first.length + more.length); alone.set(first); alone.set(more, first.length); } m.restore(state); }
   const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
   hold(todo); const p = m.panel([...held]);
-  mkdirSync(dir, { recursive: true }); writeFileSync(file, JSON.stringify({ build, steps: [...(was?.steps ?? []), ...(now ? [now] : [])] }));
+  mkdirSync(dir, { recursive: true }); const steps = [...(was?.steps ?? []), ...(todo.length ? [now] : [])]; writeFileSync(file, JSON.stringify({ build, steps }));
+  if (todo.length && !m.halted) { writeFileSync(ice(steps.length), m.freeze()); rmSync(ice(steps.length - 40), { force: true }); }
   say(`Now:      ${await save(dir, "hand.png", png(p.w, p.h, p.data, 4))}${held.size ? `  (still held: ${[...held].join(" ")})` : ""}`);
   if (todo.length) {
     say(`On the way: ${await save(dir, "hand-moments.png", sheet([{ fb: before, label: "before" }, ...frames]).png())}`);
@@ -250,6 +269,25 @@ async function doHand() {
   }
   if (m.starved > gaps) say("The sound had gaps: too much work for the processor.");
   if (m.halted) { say("IT CRASHED."); process.exitCode = 1; }
+}
+
+/** Two firmwares, the same hands. Which is which is not said: judge first, then ask. */
+async function doVersus() {
+  const dir = opt.out ?? "preview", key = path.join(dir, "versus.json");
+  if (/^who$/i.test(rest[0] ?? "")) { const k = JSON.parse(readFileSync(key, "utf8")); say(`ONE was ${k[0]}\nTWO was ${k[1]}`); return; }
+  const a = firmware(rest[0]), given = rest[1] && existsSync(rest[1]), was = keep(a, dir).filter((f) => sha(readFileSync(f)) !== sha(a.bytes)).at(-1), text = rest.slice(given ? 2 : 1).join("\n").trim() || "keys C4 for 900; wait 500; tap PLAY; wait 6000; keys C4 E4 G4 for 900; wait 900";
+  if (!given && !was) throw new Error("There is no older build yet. Every build you play with hand is kept; or name a second .fwsc.");
+  const b = given ? firmware(rest[1]) : { file: was, bytes: readFileSync(was) }, two = Math.random() < 0.5 ? [a, b] : [b, a], todo = parse(text), done = [];
+  for (const fw of two) {
+    const m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500); const start = m.screen(), { sound, log } = play(m, todo); done.push({ sound, log, start, halted: m.halted });
+  }
+  const pick = (d) => { const all = [{ fb: d.start, label: "before" }, ...d.log.map((l) => ({ fb: l.screen, label: l.line }))]; return all.length <= 8 ? all : Array.from({ length: 8 }, (_, i) => all[Math.round((i * (all.length - 1)) / 7)]); };
+  const rows = done.map(pick); say(`Seen:  ${await save(dir, "versus.png", sheet(rows.flatMap((r, i) => r.map((x) => ({ ...x, note: i ? "TWO" : "ONE" }))), { columns: rows[0].length }).png())}`);
+  for (const [i, d] of done.entries()) {
+    const r = measure(d.sound), name = i ? "TWO" : "ONE"; say(`${name}:   ${words(r)}${d.halted ? "  IT CRASHED" : ""}`); if (!r.sounding) continue;
+    for (const f of faults(d.sound)) say(`  Hear: ${f}.`); say(`       ${await save(dir, `versus-${name.toLowerCase()}.png`, soundPicture(d.sound, d.log.map((l) => ({ at: l.from, label: l.line })), name).png())}`); await save(dir, `versus-${name.toLowerCase()}.wav`, wav(d.sound));
+  }
+  await save(dir, "versus.json", JSON.stringify(two.map((f) => f.file))); say("\nWhich one would you rather have, and why? Decide, then: fm1.mjs versus who");
 }
 
 /** What others have made for this synth, from the open catalog of synthcoders.com: to play, not to copy. */
@@ -273,6 +311,6 @@ async function doOthers() {
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, versus: doVersus, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

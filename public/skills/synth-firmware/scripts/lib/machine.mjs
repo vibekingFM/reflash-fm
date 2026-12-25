@@ -4,6 +4,7 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { homedir } from "node:os";
 import path from "node:path";
+import { gunzipSync, gzipSync } from "node:zlib";
 
 export const RATE = 44100;
 const SOURCES = ["https://synthcoders.com/emu/fm1_web.wasm", "https://joakimeriksson.github.io/fm1-emu/fm1_web.wasm"];
@@ -67,7 +68,7 @@ export class Machine {
     return m;
   }
   #start(sectors) {
-    const m = this, { pkg, mhz, chip } = m; let x, next;
+    const m = this, { pkg, mhz, chip } = m; let x, next; m.compiled = [];
     const env = {
       fm1_jit_compile(ptr, len, hRead, hWrite, hOp) {
         try {
@@ -76,13 +77,13 @@ export class Machine {
           const imports = { memory: x.memory, h_read: table.get(hRead), h_write: table.get(hWrite), h_op: table.get(hOp) };
           const run = new WebAssembly.Instance(new WebAssembly.Module(bytes), { env: imports }).exports.run;
           if (next === undefined || next >= table.length) { next = table.length; table.grow(256); }
-          table.set(next, run);
+          table.set(next, run); m.compiled.push([hRead, hWrite, hOp, bytes]);
           return next++;
         } catch { return 0; }
       },
     };
     x = new WebAssembly.Instance(Machine.module, { env }).exports;
-    m.x = x;
+    m.x = x; m.compile = (h1, h2, h3, b) => { const p = x.fm1_alloc(b.length); new Uint8Array(x.memory.buffer, p, b.length).set(b); env.fm1_jit_compile(p, b.length, h1, h2, h3); };
     x.fm1_jit(1, 0);
     x.fm1_flash_part(chip === "uc25hq80" ? 1 : 0);
     x.fm1_ahead(0);
@@ -152,6 +153,18 @@ export class Machine {
   /** The whole machine as it is now, to come back to: the same moment can be played twice, with and without a press. */
   save() { return new Uint8Array(this.x.memory.buffer).slice(); }
   restore(state) { new Uint8Array(this.x.memory.buffer).set(state); }
+
+  /** The same as a file, to go on in another process. The compiled code goes with it: the memory refers to it by number. */
+  freeze() {
+    const memory = this.save(), code = this.compiled.map(([a, b, c, bytes]) => [a, b, c, bytes.length]), head = Buffer.from(JSON.stringify({ code, pot: this.pot, playing: this.playing, missed: this.missed, memory: memory.length }));
+    const size = Buffer.alloc(4); size.writeUInt32LE(head.length); return gzipSync(Buffer.concat([size, head, ...this.compiled.map((c) => c[3]), memory]), { level: 1 });
+  }
+  static async thaw(pkg, file, options) {
+    const m = await Machine.boot(pkg, options), all = gunzipSync(file), n = all.readUInt32LE(0), head = JSON.parse(all.subarray(4, 4 + n).toString()); let at = 4 + n;
+    for (const [a, b, c, length] of head.code) { m.compile(a, b, c, all.subarray(at, at + length)); at += length; }
+    const more = head.memory - m.x.memory.buffer.byteLength; if (more > 0) m.x.memory.grow(Math.ceil(more / 65536));
+    m.restore(all.subarray(at)); Object.assign(m, { pot: head.pot, playing: head.playing, missed: head.missed }); return m;
+  }
 
   /** The front panel as a picture (RGBA), with the screen, the lights and what is held. */
   panel(held = []) {

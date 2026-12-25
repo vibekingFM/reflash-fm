@@ -150,7 +150,7 @@ export function faults(st) {
   if (cut.length) out.push(`the sound is cut off at ${cut.slice(0, 3).map(at).join(", ")}: a release, or a room, lets it end`);
   let hard = 0, mud = 0, all = 0, n = 0, wall = 0; for (let i = 0; i + 4096 <= m.length; i += 4096) { const s = spectrum(m, i, 4096); let h = 0, u = 0, a = 0; for (let k = 2; k < s.length; k++) { const f = k * RATE / 4096, p = s[k] * s[k]; a += p; if (f > 2800 && f < 9000) h += p; if (f > 180 && f < 480) u += p; } if (a > 1e-4) { hard += h; mud += u; all += a; n++; if (h > a * 0.3) wall++; } }
   if (n && wall > n * 0.5 && n > 8) out.push(`harsh: more than half of the time a third of it lies between 3 and 9 kHz. Fine for a moment, tiring for a minute`);
-  if (all && mud / all > 0.72 && n > 8) out.push(`mud: ${Math.round(100 * mud / all)} % between 180 and 480 Hz. Thinner chords, one part an octave higher, less room on the low ones`);
+  if (all && mud / all > 0.72 && n > 8) out.push(`${Math.round(100 * mud / all)} % between 180 and 480 Hz: normal for a single note, mud when much is playing`);
   if (r.bands[0] > 72 && n > 30) out.push(`${r.bands[0]} % under 120 Hz: nothing of that comes out of a small speaker`);
   if (r.width > 1.3) out.push("left and right work against each other: on one speaker much of it disappears");
   if (r.loudness < -30) out.push(`very quiet (${r.loudness.toFixed(0)} dBFS)`);

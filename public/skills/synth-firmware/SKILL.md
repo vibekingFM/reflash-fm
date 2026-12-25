@@ -1,13 +1,16 @@
 ---
 name: synth-firmware
-description: Make firmware for a small hardware synth and try it by hand before anyone gets it, starting with the M-VAVE FM-1 (also SMK-37, and a path for other devices). Gives you an emulated device to pick up, press, see and measure, the facts about the machine, and tested parts. Also improves and remixes existing firmware. Use it whenever someone wants to make, vibe-code, change, fix, improve, restyle, remix or port something for the FM-1, M-VAVE, Felucca, Dinghy, SLOOP, SMK-37, a .fwsc file or another hackable synth, groovebox or MIDI box, even if they only say "make my synth do something cool", and right after this skill has been installed.
+description: Make firmware for a small hardware synth and try it by hand before anyone gets it, starting with the M-VAVE FM-1 (also SMK-37, and a path for other devices). Turns even a clumsy wish into a good game, instrument, toy or tool: an emulated device to pick up, press, see and measure, other firmware to learn from, and a loop that keeps improving it. Also improves and remixes existing firmware. Use it whenever someone wants to make, vibe-code, change, fix, improve, restyle, remix or port something for the FM-1, M-VAVE, Felucca, Dinghy, SLOOP, SMK-37, a .fwsc file or another hackable synth, groovebox or MIDI box, even if they only say "make my synth do something cool", and right after this skill has been installed.
 license: CC0-1.0
 ---
 
 # Synth firmware
 
-Somebody owns a small machine with keys, knobs, lights, a screen and a speaker, and wants it to be something. What it becomes, and whether it is
-good, you judge yourself. This skill has no recipes. It puts the machine into your hands so that you can find out.
+Somebody owns a small machine with keys, knobs, lights, a screen and a speaker, and wants it to be something. Often they say it in five clumsy words. You
+work out what they mean and make the best one of that they could get. If they want a game, it is a game, not a synth with points; if they want a synth, it is one.
+
+This skill does not tell you what to build, or what is good: that is different for every wish, and you can find out. It gives you the machine in your hands,
+what others made for it, and a loop that turns a first version into a good one.
 
 ## Pick it up
 
@@ -16,35 +19,44 @@ python3 scripts/new.py "Name" FOLDER --colour "#RRGGBB"    # a project that buil
 ./build.sh && node tools/fm1/fm1.mjs hand . "keys C4 for 800"
 ```
 
-`hand` is the machine in front of you. You press something, you get back what it looks like now, what happened on the screen meanwhile and what it
-sounded like. It stays switched on and remembers everything until you say `hand . off` or build again. So do what anybody does with a new thing: press, look, get curious, press
-the next one. Do not write down the whole take beforehand; let what you see decide what your finger does next.
+`hand` is the machine in front of you. You press something, you get back what it looks like now, what the screen did meanwhile and what it sounded like. Look at
+the pictures, then decide what your finger does next. Time stands still between two calls, so you can play even a fast game move by move. `hand . back` takes
+the last move back: play the same moment well, carelessly, or not at all, and see what difference it makes. If something is already running, it also tells you
+what your touch changed, when it was heard and how far from the beat.
 
-Do it early, with the first version that makes a sound, and after every change. You know what people enjoy, what is beautiful and what is
-annoying. Use that on what is in front of you, not on your plan. When something is not right you will notice it here, and you will know what to do.
+## The loop
 
-Then put it down and pick it up again as somebody else: as the person who wrote the wish and knows nothing about what you built. If you can
-start another agent, hand it the file and nothing else, and ask what it did, what it liked and where it stopped.
+**1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment. When two readings are possible, take the one a
+friend of theirs would take.
 
-When something is already running, a loop or a groove, `hand` also plays the same moment without you and tells you what your finger changed, when it
-was heard, and how far from the beat. So you can feel for yourself whether you are playing along or only pressing beside it.
+**2. Find out what makes this kind good.** You know the kind from the world outside this machine. Now meet it here: `node scripts/fm1.mjs others WORD` lists what
+exists, `others SLUG` fetches one to play with `hand`. Play a good one of the kind and a weak one (stars are only a hint) and something quite different that people love.
+What does the good one do to you that the weak one does not? Write three to six questions into `QUESTIONS.md` that only playing can answer, for the hand, the
+ear and the eye, and for what this kind lives on. Put them to the two you just played. A question that both answer alike is no use: find a better one.
 
-## Know what good feels like
+**3. Make the smallest version that can answer the most important question.** Play it. If the heart of it is no fun bare, change the idea, do not decorate it.
 
-Hundreds of firmwares exist for this machine. `node scripts/fm1.mjs others` lists them, `others jam` or `others drum` those with that word,
-`others SLUG` fetches one so that you can pick it up with `hand` like your own. Before you build, play two or three that are near the wish and one that is
-nothing like it. Play them, do not read about them: what makes you press again, what makes you put it down?
+**4. Go round:**
+- Play it as the person who wrote the wish. Answer your questions with what you saw and measured, never with what you meant to build.
+- Name the one thing that hurts most. Change that. Often the change is to take something away.
+- `fm1.mjs versus . "steps"` plays the version before and the new one with the same hands and does not say which is which. Keep the better one, also when it is
+  the old one (`preview/builds/` has them all).
+- When you find something your questions missed, add a question.
 
-Learn from that what quality is on this machine, how full and clear it can sound, how quickly it answers. Do not learn what to make: that one exists already.
-Take over no code, sounds, pictures or names unless the license allows it and you name the maker.
+**5. Let somebody else judge.** You are too kind to your own work. If you can start another agent, give it the wish, the file, the way to use `hand` and your
+questions, not your reasons, and ask what it did, where it got stuck and what it would throw out. Believe it, and go round again. If you cannot, put it away, play the
+good one from step 2 for a while, and come back as a stranger.
 
-When yours is done, play it right after the best of them. If you would rather go back to the other one, you know what is missing.
+**6. Stop** when going round no longer gives a better version, and for this wish you would honestly pick yours over the good one. If the same thing still hurts after
+three tries, the idea is wrong: back to 3. If only the last polish is missing, that is what the last rounds are for: every state, every page, all fingers at once.
+
+Others are there to learn quality from, not to copy: take over no code, sounds, pictures or names unless the license allows it and you name the maker.
 
 ## Where your judgement slips
 
 You are good at this, except in a few places where you cannot feel it by yourself:
 
-- **You add.** It costs you nothing, it costs the player something. Empty buttons are fine. After each round try what happens without a thing.
+- **You add.** It costs you nothing, it costs the player something. An empty button beats a filler. After each round try what happens without a thing.
 - **You make a synthesizer,** because the machine is called one and the shelf is full of parts for it. Read the wish again. Is that what it says?
 - **You put a picture over it** and call it an idea. Cover the screen: what is left in the hand?
 - **You take the first thing that comes to mind,** and so does every other AI with the same wish.
@@ -55,9 +67,9 @@ You are good at this, except in a few places where you cannot feel it by yoursel
 
 ## With the person
 
-A vague wish is enough. Ask only if the answer would change what you build: one short question in their words, never about technique. "You choose"
-means choose. Give them something to play as soon as you like it yourself: `fm1.mjs page .` writes one file that is the whole machine, with sound.
-Say in one sentence what to press first. What they feel with it counts more than anything you measured.
+A vague wish is enough. Ask only if the answer would change what you build: one short question in their words and their language, never about technique. "You choose"
+means choose. Give them something to play as soon as you like it yourself: `fm1.mjs page .` writes one file that is the whole machine, with sound. Say in one sentence
+what to press first. What they feel with it counts more than all your questions; it is the next thing to go round with.
 
 ## When you need it
 
