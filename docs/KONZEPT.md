@@ -383,6 +383,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `claude/clever-mccarthy-xg8xy2`) löst `fm1-firmware` ab. Drin: Gesprächsleitfaden, Regeln für Bedienung, Klang und Bild,
   ein getesteter C-Baukasten auf Dinghy (Stimmen, Drums, Effekte, Zeichnen, Bedienfeld), `new.py` (fertiges Projekt in
   einer Minute) und `fm1.mjs`, das jede Taste und jeden Knopf im Emulator drückt, misst, Bilder macht und einen Film dreht.
+- **[Vorschau]** 2026-12-25 Der Skill wird mit absichtlich schlechten Prompts getestet („mach was cooles mit drums“): frische
+  Agenten bauen damit, die Ergebnisse werden im Emulator angesehen und gemessen, und was sie aufhält, wird im Skill behoben.
+  `fm1.mjs page` baut daraus eine Seite, auf der man jeden Synth im Browser spielt, auch am Handy.
 - **[entschieden]** 2026-12-25 Erst reden, dann bauen: Die KI fragt eine Sache nach der anderen, macht einen Vorschlag und
   baut erst nach dem Ja. Bleibt der Mensch vage, entscheidet die KI und baut trotzdem etwas Gutes.
 - **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.

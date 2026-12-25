@@ -125,8 +125,8 @@ const PARTS = {
     const parts = []; let last = m.screen(), moved = 0;
     for (let i = 0; i < 16; i++) { parts.push(m.run(1000)); const s = m.screen(); moved += pixels(s, last); last = s; }
     const sound = join(parts); if (!heard(sound)) return out;
-    const { bands, air, width, loudness } = measure(sound);
-    return { ...out, moved: moved / 16, bass: bands[0], air, width, loudness, ...loop(mono(sound)) };
+    const { small, air, width, loudness, bands } = measure(sound);
+    return { ...out, moved: moved / 16, bass: bands[0], small, air, width, loudness, ...loop(mono(sound)) };
   },
   /** The first eight sounds of PRESETS with the same chord. */
   async presets(pkg) {
@@ -242,7 +242,7 @@ export async function probe(pkg, { full = false } = {}) {
     out.mhz = ok[0] ?? Infinity;
     const [music] = get("music"), [sounds] = get("presets"), levels = sounds.filter((p) => p.sounding).map((p) => p.loudness).sort((a, b) => a - b);
     if (music.change < 1.45) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens. Let something change after 4 and 8 bars: a fill, another note, a part that drops out.`);
-    if (music.bass > 75) note(`${music.bass} % of the music's energy lies under 120 Hz. On small speakers only a rumble is left: shorten the kick, take the bass down, give both some harmonics (soft).`);
+    if (music.small < -10) note(`On a small speaker (the FM-1's own, a phone) the music loses ${Math.round(-music.small)} dB and sounds thin: ${music.bass} % of its energy lies under 120 Hz. Shorten the kick, give kick and bass harmonics (soft, an octave above), more body between 250 and 800 Hz.`);
     if (music.air < 1.2 && music.bass > 30) note(`Only ${music.air.toFixed(1)} % of the music's energy lies above 2 kHz: dull, as if through a wall. Louder hats and claps, a brighter top on the notes.`);
     if (music.width < 0.12) note("The music sits almost entirely in the middle. Spread hats, chords and effects to the sides, leave kick and bass where they are.");
     if (music.loudness < -27) note(`The music is quiet (${music.loudness.toFixed(0)} dB). -20 to -14 is what other instruments do.`);
