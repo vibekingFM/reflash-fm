@@ -3,7 +3,7 @@
 
   image.py art/room.png ROOM -o firmware/src/art.h                 background or sprite (transparent stays see-through)
   image.py art/room.svg ROOM --size 240x240 ...                    needs cairosvg; or draw with Pillow and save a PNG
-  image.py art/cat-sheet.png CAT --colours 16 -o ...               16 colours = half the flash
+  image.py art/cat-sheet.png CAT --colours 16 --soft -o ...        16 colours = half the flash; --soft: edges and shadows melt into whatever is behind
 
 A full 240 x 240 picture costs 57 KB with up to 255 colours, 29 KB with 16; there are about 400 KB. Draw at 4 x the
 size and let --size shrink it: that is what makes edges and textures look good. Only use pictures you made or may use."""
@@ -38,7 +38,7 @@ def match(rgb, pal, dither, reach):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("picture"); ap.add_argument("name"); ap.add_argument("--size", help="WxH; default: as it is")
-    ap.add_argument("--colours", type=int, default=255); ap.add_argument("--no-dither", action="store_true"); ap.add_argument("-o", "--out", required=True)
+    ap.add_argument("--colours", type=int, default=255); ap.add_argument("--no-dither", action="store_true"); ap.add_argument("--soft", action="store_true", help="keep half see-through edges and shadows (half a byte more for each pixel): for sprites on a changing ground"); ap.add_argument("-o", "--out", required=True)
     a = ap.parse_args()
     from PIL import Image
     if a.picture.endswith(".svg"):
@@ -50,7 +50,8 @@ def main():
     im = im.convert("RGBA")
     if a.size: im = im.resize(tuple(map(int, a.size.split("x"))), Image.LANCZOS)
     if im.width > 960 or im.height > 960: sys.exit(f"image.py: {im.width} x {im.height} is too big. Use --size.")
-    see = im.getchannel("A").point(lambda v: 255 if v < 128 else 0); clear = see.getextrema()[1] > 0
+    soft = bytes((v + 8) // 17 for v in im.getchannel("A").tobytes()) if a.soft else None
+    see = im.getchannel("A").point(lambda v: 255 if v < (9 if a.soft else 128) else 0); clear = see.getextrema()[1] > 0
     n = max(2, min(a.colours, 255)) - (1 if clear and a.colours <= 16 else 0)
     # Quantise in the screen's own colours (5, 6, 5 bits), so that dithering hides its steps and not others.
     rgb = im.convert("RGB")
@@ -69,12 +70,16 @@ def main():
         data = bytes(r[i] << 4 | r[i + 1] for r in rows for i in range(0, im.width, 2))
     else: data = bytes(px)
     c565 = [((p[3 * i] >> 3) << 11) | ((p[3 * i + 1] >> 2) << 5) | (p[3 * i + 2] >> 3) for i in range(n)]
+    edge = ""
+    if soft:
+        rows = [soft[y * im.width:(y + 1) * im.width] + b"\0" for y in range(im.height)]; sd = bytes(r[i] << 4 | r[i + 1] for r in rows for i in range(0, im.width, 2))
+        edge = f"static const uint8_t {a.name}_SOFT[] = {{\n" + "\n".join("    " + "".join(f"{b}," for b in sd[i:i + 40]) for i in range(0, len(sd), 40)) + "\n};\n"
     N = a.name; body = "\n".join("    " + "".join(f"{b}," for b in data[i:i + 40]) for i in range(0, len(data), 40))
     block = (f"/* image {N}: {Path(a.picture).name}, {im.width} x {im.height}, {n} colours, {len(data)} bytes */\nstatic const uint8_t {N}_DATA[] = {{\n{body}\n}};\n"
-             f"static const uint16_t {N}_PAL[] = {{{', '.join(map(str, c565))}}};\nstatic const image_t {N} __attribute__((unused)) = {{{im.width}, {im.height}, {bits}, {key}, {N}_PAL, {N}_DATA}};\n/* end image {N} */\n")
+             f"static const uint16_t {N}_PAL[] = {{{', '.join(map(str, c565))}}};\n{edge}static const image_t {N} __attribute__((unused)) = {{{im.width}, {im.height}, {bits}, {key}, {N}_PAL, {N}_DATA, {N + '_SOFT' if soft else 0}}};\n/* end image {N} */\n")
     out = Path(a.out); old = out.read_text(encoding="utf-8") if out.exists() else "/* made by scripts/image.py; include after paint.h */\n#pragma once\n"
     out.write_text(re.sub(rf"/\* image {re.escape(N)}: .*?/\* end image {re.escape(N)} \*/\n", "", old, flags=re.S) + block, encoding="utf-8")
-    print(f"{N}: {im.width} x {im.height}, {n} colours, {len(data) / 1024:.0f} KB -> {out}")
+    print(f"{N}: {im.width} x {im.height}, {n} colours, {(len(data) + (len(sd) if soft else 0)) / 1024:.0f} KB -> {out}")
 
 
 main()

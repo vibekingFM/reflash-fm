@@ -64,7 +64,7 @@ but stands still, keeping values when off, backup and screen mirroring. Knobs, b
 | build: "constant in the ROM range" | a number between 0xFFC00000 and 0xFFCFFFFF, that is -4194304 to -3145729 | clamp before shifting, or write the sum differently |
 | build: `__udivdi3`, `__divdi3` missing | division of a 64-bit number | shift, or divide 32-bit values |
 | build: "RAM too big" | a large `static` array | put `POOL` behind it |
-| a name is "redefined" | the platform is one big file with yours | it already uses `line`, `box`, `ring`, `card`, `dot`, `text`, `length`, `pal`, `key_note`, `C_DIM`, `C_ACC`, `FS`, `P` and many more: give all of yours a prefix |
+| a name is "redefined" | the platform is one big file with yours | it already uses `line`, `box`, `ring`, `card`, `dot`, `text`, `length`, `pal`, `key_note`, `heard`, `C_WHITE`, `C_DIM`, `C_ACC`, `FS`, `P` and many more: give all of yours a prefix |
 | clicks when a picture is drawn | keys or steps handled in the main loop | everything audible belongs into `app_audio` |
 | the sound tears | too much work in one block | `check` says how close you are; set filters every 16 samples, fewer voices |
 | lights flicker | switched off and on again in each loop | `lights_clear`, `light`, then `lights_show` once |

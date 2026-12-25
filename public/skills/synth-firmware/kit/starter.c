@@ -3,7 +3,7 @@
  * values when off, backup, mirroring. What it becomes is open.
  *
  * What is heard happens in app_audio (the audio interrupt), what is seen and touched in app_main. Keep that split; the rest is yours.
- * Ready parts, if one is wanted: synth.h voices.h drums.h music.h song.h perform.h panel.h paint.h, each explained at its top. */
+ * Ready parts, if one is wanted: synth.h voices.h drums.h samples.h music.h song.h perform.h panel.h paint.h, each explained at its top. */
 #include <stdint.h>
 #define APP_NAME "@NAME@"
 #define BACKUP_TAG0 '@TAG0@'
@@ -18,6 +18,7 @@ static void clock_rt(uint32_t st);
 #include "synth.h"
 #include "voices.h"
 #include "drums.h"
+#include "samples.h"
 #include "music.h"
 #include "perform.h"
 #include "paint.h"

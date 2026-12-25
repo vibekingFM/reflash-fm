@@ -17,7 +17,9 @@ Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `releas
 | `let . nobody masher mine.mjs --seconds 40` | real time, from where `hand` left it. `mine.mjs`: `export default ({ t, light, pixel, tap, memory }) => { ... }`, asked every 20 ms; `fm1.mjs` alone lists all it gets |
 | `versus . "steps"`, `versus . OTHER.fwsc "steps"` | the same hands on the build before, or on another firmware; ONE and TWO until `versus who` |
 | `others`, `others WORDS`, `others SLUG` | what others made; for the loved ones with scenes that show how they are played |
-| `judge . SLUG --wish "..."` | yours and another one as ONE and TWO in `preview/judge/`, with a task for another agent in `task.md`; `judge who` tells you |
+| `shelf . "steps"` | your screen, playing, among the loved ones without names, and how loud and full each is. The first time it fetches and plays them: two minutes, in the background |
+| `hear a.wav b.wav` | sound files measured and drawn |
+| `judge . --wish "..."`, `judge . SLUG --wish "..."` | a task for another agent in `preview/judge/task.md`: alone with yours, or yours and another one as ONE and TWO; `judge who` tells you |
 | `play . "steps"` | `sheet.png` (the screen after every step), `sound.png`, `sound.wav`, a line per note. `shot name` for the moments you want |
 | `look . --note "what changed"` | the moments in `look.txt` (put your own in), before and after side by side, each version kept so that you can go back |
 | `check .` | what crashes, hangs, clips or never ends. It also lists what stayed without an answer: that is information, not a task |

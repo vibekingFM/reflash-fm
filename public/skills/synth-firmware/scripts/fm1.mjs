@@ -15,8 +15,10 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
                                              the loved ones, says how to play it so that you see why
-  judge  PROJECT SLUG --wish "..."            somebody else decides: writes a task for another agent, with yours and a loved one side by side,
-                                             without saying which is which. judge who tells you
+  shelf  FW ["steps"] | A.png B.png          your screen, playing, among the loved ones on one table, without names, and how loud and full each one is;
+                                             or your sketches (240 x 240), before there is anything to build
+  judge  PROJECT [SLUG] --wish "..."          somebody else plays: writes a task for another agent who has never seen it. With a slug: yours and that loved
+                                             one side by side, without saying which is which; judge who tells you
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
   load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps, and when it is too much
@@ -30,6 +32,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
   look   PROJECT                             the views in look.txt, each from the moment of waking up, before and after your change:
                                              look/NN/ with views.png, motion.png, change.png, sound.png and the sources as they are
                                              now. --note "what I changed"
+  hear   A.wav [B.wav..]                      measures and draws sound files the same way: a sound you made next to one you like
   songs  FILE.h                              tunes written like kit/songs.h: is every bar full, has every note a key, what rubs;
                                              writes a WAV of each
   songs  TUNE.mid [--part N] [--bars N]      a MIDI file somebody brings along -> an entry for songs.h, tune and chords
@@ -48,6 +51,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { inflateSync } from "node:zlib";
 import { Machine, RATE, crowded } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
@@ -285,6 +289,16 @@ async function doHand() {
 }
 
 /** Lets somebody play in real time, from the moment `hand` left it in or from waking up. */
+/** WAV files measured and drawn like everything else, side by side: a sound of yours next to one you like. */
+async function doHear() {
+  const dir = opt.out ?? "preview"; if (!rest.length) throw new Error("Which? fm1.mjs hear sounds/KICK.wav ...");
+  for (const f of rest) {
+    const b = readFileSync(f), at = b.indexOf("data") + 8, ch = b.readUInt16LE(22), hz = b.readUInt32LE(24), bits = b.readUInt16LE(34); if (bits !== 16) throw new Error(`${f}: 16 bits a sample, please`);
+    const n = Math.floor((b.length - at) / 2 / ch), out = new Float32Array(2 * Math.floor(n * RATE / hz)), v = (i, c) => (i < n ? b.readInt16LE(at + 2 * (i * ch + Math.min(c, ch - 1))) / 32768 : 0);
+    for (let i = 0; i < out.length / 2; i++) { const p = i * hz / RATE, k = Math.floor(p), t = p - k; for (const c of [0, 1]) out[2 * i + c] = v(k, c) * (1 - t) + v(k + 1, c) * t; }
+    const name = path.basename(f, ".wav"); say(`${name}: ${words(measure(out))}\n  ${await save(dir, `hear-${name}.png`, soundPicture(out, [], name).png())}`);
+  }
+}
 async function doLet() {
   const fw = firmware(rest[0]), dir = opt.out ?? "preview", names = rest.slice(1); if (!names.length) names.push("nobody", "masher");
   const file = path.join(dir, "hand.json"), was = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null, at = was?.build === sha(fw.bytes) && path.join(dir, "hand", `${was.steps.length}.state`), ice = at && existsSync(at) ? readFileSync(at) : null;
@@ -324,11 +338,29 @@ async function doJudge() {
   const dir = path.join(opt.out ?? "preview", "judge"), key = path.join(dir, "..", "judge.json");
   if (/^who$/i.test(rest[0] ?? "")) { const k = JSON.parse(readFileSync([key, "../judge.json", "judge.json"].find(existsSync) ?? key, "utf8")); say(`ONE was ${k[0]}\nTWO was ${k[1]}`); return; }
   const at = rest[0] ?? ".", mine = firmware(at), slug = rest[1], known = loved()[slug], file = slug && (existsSync(slug) ? slug : path.join(homedir(), ".cache", "synth-firmware", "others", `${slug}.fwsc`));
-  if (!slug || !existsSync(file)) throw new Error(`Beside which one? Fetch it first: fm1.mjs others ${slug ?? "SLUG"}`);
+  if (slug && !existsSync(file)) throw new Error(`Fetch it first: fm1.mjs others ${slug}`);
   if (!opt.wish) throw new Error('What was the wish? --wish "the words of the person"');
   const sheet = path.join(at, "controls.json"), row = (ids) => ids.length < 4 ? ids.join(" ") : `${ids[0]} to ${ids.at(-1)}`, line = (x) => `${row(x.ids)}: ${x.does.replace(/\.$/, "")}`;
   const how = (c) => [c.start, ...(c.pages ?? []).map((p, i) => (i ? `${p.name}: ` : "") + p.controls.map(line).join("; ") + ".")].filter(Boolean).join("\n");      // both told in the same way, or the judge knows whose is whose
   const ours = { bytes: mine.bytes, name: `yours (${mine.file})`, how: existsSync(sheet) ? how(JSON.parse(readFileSync(sheet, "utf8"))) : "Nothing is known. Find out." };
+  if (!slug) {                                           // somebody alone with it, who has never seen it
+    await save(dir, "it.fwsc", mine.bytes); await save(dir, "task.md", `Somebody wrote: "${opt.wish}"
+
+They got it.fwsc in this folder, a firmware for a small synth (27 keys, 14 buttons, 7 knobs, a screen of 240 x 240, a small speaker). Nobody explained anything to them. You are that person.
+
+  FM1=${fileURLToPath(import.meta.url)}
+  node $FM1 hand it.fwsc "keys C4 for 800" --out it     the synth in front of you; it stays on between two calls. Look at it/hand.png, it/hand-moments.png and it/hand-sound.png
+                                                   every time, then press what you feel like pressing next. node $FM1 explains the steps
+  node $FM1 let it.fwsc masher --out it            somebody hits everything without looking
+
+Play at least fifteen moves, first without a plan, then trying to get something good out of it. Do not be kind and do not be polite. Answer:
+1. Before touching it: what do you think it is? After three presses: what is it? Were you right?
+2. What did you want to do again, and why? What did you press that told you nothing?
+3. Eye: which part of the picture did somebody really think about, which one looks like any app? Ear: which sound is good on its own, which one is cheap, what is missing on the small speaker?
+4. After ten minutes: is there still something to find, and did it get better the more you put in? What do you do with it in a month?
+5. The one change that would matter most, and the one thing to throw out.
+`); say(`${path.join(dir, "task.md")}: give another agent this file and nothing else.`); return;
+  }
   const theirs = { bytes: readFileSync(file), name: slug, how: known ? [...known.scenes.map((x) => `${x.is} (${x.do})`), known.hands].join("\n") : "Nothing is known. Find out." };
   const two = Math.random() < 0.5 ? [ours, theirs] : [theirs, ours]; await save(dir, "one.fwsc", two[0].bytes); await save(dir, "two.fwsc", two[1].bytes); await save(path.dirname(key), "judge.json", JSON.stringify(two.map((x) => x.name)));
   const tool = fileURLToPath(import.meta.url), text = `Somebody wrote: "${opt.wish}"
@@ -357,18 +389,53 @@ Do not guess from the descriptions and do not be kind. Answer:
 }
 
 /** What others have made for this synth, from the open catalog of synthcoders.com: to play, not to copy. */
+const CACHE = path.join(homedir(), ".cache", "synth-firmware"), get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com";
+async function catalog() {
+  const list = path.join(CACHE, "catalog.json"); if (!existsSync(list) || Date.now() - statSync(list).mtimeMs > 864e5) await save(CACHE, "catalog.json", await (await get(`${site}/api/catalog`)).text());
+  return JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => f.device === (opt.device ?? "fm-1") && f.install);
+}
+async function fetchOne(one) {
+  const file = path.join(CACHE, "others", `${one.slug}.fwsc`), sum = (b) => createHash("sha256").update(b).digest("hex");
+  if (!existsSync(file) || sum(readFileSync(file)) !== one.install.sha256) {
+    const bytes = Buffer.from(await (await get(`${site}/api/package/${one.id}`)).arrayBuffer());
+    if (sum(bytes) !== one.install.sha256) throw new Error("The package is not the one in the catalog (another checksum). Take a different one.");
+    await save(path.dirname(file), path.basename(file), bytes);
+  }
+  return file;
+}
+/** Yours among the loved ones, as if they all lay on one table. What nobody would pick up shows at once. */
+/** A PNG (240 x 240, 8 bits, as Pillow writes it) as the screen would show it. */
+function sketch(f) {
+  const b = readFileSync(f), w = b.readUInt32BE(16), h = b.readUInt32BE(20), ch = { 0: 1, 2: 3, 4: 2, 6: 4 }[b[25]], parts = []; if (w !== 240 || h !== 240 || b[24] !== 8 || !ch || b[28]) throw new Error(`${f}: a sketch is a PNG of 240 x 240 in full colour`);
+  for (let i = 8; i < b.length; i += 12 + b.readUInt32BE(i)) if (b.toString("latin1", i + 4, i + 8) === "IDAT") parts.push(b.subarray(i + 8, i + 8 + b.readUInt32BE(i)));
+  const d = inflateSync(Buffer.concat(parts)), n = w * ch, px = new Uint8Array(n * h), out = new Uint16Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0, t = d[y * (n + 1)]; x < n; x++) {
+    const a = x >= ch ? px[y * n + x - ch] : 0, u = y ? px[(y - 1) * n + x] : 0, c = x >= ch && y ? px[(y - 1) * n + x - ch] : 0, p = a + u - c, pa = Math.abs(p - a), pu = Math.abs(p - u), pc = Math.abs(p - c);
+    px[y * n + x] = d[y * (n + 1) + 1 + x] + (t === 1 ? a : t === 2 ? u : t === 3 ? (a + u) >> 1 : t === 4 ? (pa <= pu && pa <= pc ? a : pu <= pc ? u : c) : 0);
+  }
+  for (let i = 0; i < w * h; i++) { const [r, g, bl] = ch < 3 ? [px[i * ch], px[i * ch], px[i * ch]] : px.subarray(i * ch, i * ch + 3), k = ch === 4 ? px[i * 4 + 3] / 255 : ch === 2 ? px[i * 2 + 1] / 255 : 1; out[i] = ((r * k) >> 3) << 11 | ((g * k) >> 2) << 5 | ((bl * k) >> 3); }
+  return out;
+}
+async function doShelf() {
+  const dir = opt.out ?? "preview", drawn = rest.filter((f) => /\.png$/i.test(f)), mine = drawn.length ? null : firmware(rest[0]), own = rest.slice(1).join(" ") || "tap PLAY; wait 2000; keys C4 E4 G4 for 1200", all = await catalog(), store = path.join(CACHE, "shelf"), items = [];
+  const show = async (bytes, steps) => { const m = await Machine.boot(bytes); m.run(2500); const { sound, log } = play(m, parse(steps)), held = log.filter((l) => ["keys", "hold", "shot"].includes(l.v)).at(-1), r = measure(sound); return { fb: held?.screen ?? m.screen(), r }; };
+  for (const [slug, x] of Object.entries(loved())) {
+    const one = all.find((f) => f.slug === slug); if (!one) continue;
+    const pic = path.join(store, `${slug}-${one.install.sha256.slice(0, 8)}.json`); let got;
+    if (existsSync(pic)) { const j = JSON.parse(readFileSync(pic, "utf8")), b = Buffer.from(j.fb, "base64"); got = { fb: new Uint16Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)), r: j.r }; }
+    else { say(`(first time: playing ${slug})`); got = await show(readFileSync(await fetchOne(one)), x.scenes[0].do); await save(store, path.basename(pic), JSON.stringify({ fb: Buffer.from(got.fb.buffer, got.fb.byteOffset, got.fb.byteLength).toString("base64"), r: got.r })); }
+    items.push({ slug, ...got });
+  }
+  for (const me of mine ? [{ slug: "yours", ...(await show(mine.bytes, own)) }] : drawn.map((f) => ({ slug: `yours (${f})`, fb: sketch(f), r: {} }))) items.splice(Math.floor(Math.random() * (items.length + 1)), 0, me);
+  say(`Shelf: ${await save(dir, "shelf.png", sheet(items.map((x, i) => ({ fb: x.fb, label: String.fromCharCode(65 + i) }))).png())}`);
+  say(`\nLook first, as somebody who has a minute: which one do you want to press? Which look like somebody's evening project? Then find yours.\n\n   as loud as   on the small speaker   bass/low/mid/high %   bright   wide`);
+  for (const [i, x] of items.entries()) if (!x.r.sounding) say(`${String.fromCharCode(65 + i)}  ${x.slug}`); else say(`${String.fromCharCode(65 + i)}  ${x.r.loudness.toFixed(1).padStart(6)} dB   ${(x.r.loudness + x.r.small).toFixed(1).padStart(8)} dB            ${x.r.bands.join("/").padEnd(18)} ${String(Math.round(x.r.brightness)).padStart(6)} Hz  ${x.r.width.toFixed(2)}   ${x.slug}`);
+}
 async function doOthers() {
-  const get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com", dir = path.join(homedir(), ".cache", "synth-firmware");
-  const list = path.join(dir, "catalog.json"); if (!existsSync(list) || Date.now() - statSync(list).mtimeMs > 864e5) await save(dir, "catalog.json", await (await get(`${site}/api/catalog`)).text());
-  const all = JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => f.device === (opt.device ?? "fm-1") && f.install), stars = (f) => f.github?.stars ?? 0, words = rest.map((w) => w.toLowerCase());
+  const all = await catalog(), stars = (f) => f.github?.stars ?? 0, words = rest.map((w) => w.toLowerCase());
   const one = words.length === 1 && all.find((f) => f.slug === words[0]);
   if (one) {
-    const file = path.join(dir, "others", `${one.slug}.fwsc`), sum = (b) => createHash("sha256").update(b).digest("hex");
-    if (!existsSync(file) || sum(readFileSync(file)) !== one.install.sha256) {
-      const bytes = Buffer.from(await (await get(`${site}/api/package/${one.id}`)).arrayBuffer());
-      if (sum(bytes) !== one.install.sha256) throw new Error("The package is not the one in the catalog (another checksum). Take a different one.");
-      await save(path.dirname(file), path.basename(file), bytes);
-    }
+    const file = await fetchOne(one);
     say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}`);
     const known = loved()[one.slug], go = (steps) => `node ${path.relative(".", fileURLToPath(import.meta.url))} hand ${file} "${steps}" --out preview/${one.slug}`;
     if (known) { say(`\nPlay these one after the other, they show it at its best:`); for (const x of known.scenes) say(`\n${x.is}\n  ${go(x.do)}`); say(`\nThen go on by yourself. ${known.hands}`); }
@@ -382,6 +449,6 @@ async function doOthers() {
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, hear: doHear, shelf: doShelf, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

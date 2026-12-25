@@ -29,6 +29,7 @@ PT uint16_t hsv(uint32_t h, uint32_t s, uint32_t v)     /* h 0..1535 (red, yello
     uint32_t r = k == 0 || k == 5 ? v : k == 1 ? dn : k == 4 ? up : lo, g = k == 1 || k == 2 ? v : k == 3 ? dn : k == 0 ? up : lo, b = k == 3 || k == 4 ? v : k == 5 ? dn : k == 2 ? up : lo;
     return RGB(r, g, b);
 }
+PTI int32_t clip_px(int32_t v) { return v < 0 ? 0 : v > 240 ? 240 : v; }
 PTI void dot(int32_t x, int32_t y, uint32_t c, uint32_t a)
 {
     uint16_t *p; if ((uint32_t)x >= 240u || (uint32_t)y >= 240u || !a) return;
@@ -269,13 +270,55 @@ PT char *put_i(char *p, int32_t v)
 }
 
 /* ---- pictures made with scripts/image.py. key: palette index that stays see-through (255 = none) */
-typedef struct { uint16_t w, h; uint8_t bits, key; const uint16_t *pal; const uint8_t *data; } image_t;
+typedef struct { uint16_t w, h; uint8_t bits, key; const uint16_t *pal; const uint8_t *data, *soft; } image_t;      /* soft: how solid each pixel is, 4 bits (image.py --soft): edges melt into any ground */
+PTI uint32_t image_at(const image_t *m, int32_t x, int32_t y, uint32_t *a)          /* the colour there, and how solid, 0..255 */
+{
+    uint32_t i = (uint32_t)y * (m->bits == 4u ? (m->w + 1u) / 2u : m->w), v = m->bits == 4u ? (x & 1 ? m->data[i + ((uint32_t)x >> 1)] & 15u : m->data[i + ((uint32_t)x >> 1)] >> 4) : m->data[i + (uint32_t)x];
+    if (m->soft) { uint8_t b = m->soft[(uint32_t)y * ((m->w + 1u) / 2u) + ((uint32_t)x >> 1)]; *a = (x & 1 ? b & 15u : b >> 4) * 17u; } else *a = v == m->key ? 0 : 255;
+    return m->pal[v == m->key ? 0 : v];
+}
 PT void image_part(int32_t x, int32_t y, const image_t *m, int32_t sx, int32_t sy, int32_t w, int32_t h, uint32_t a)      /* a frame out of a sheet */
 {
     int32_t i, j; uint32_t row = m->bits == 4u ? (m->w + 1u) / 2u : m->w;
+    if (m->soft) { for (j = 0; j < h; j++) if ((uint32_t)(y + j) < 240u) for (i = 0; i < w; i++) { uint32_t k, c = image_at(m, sx + i, sy + j, &k); if (k) dot(x + i, y + j, c, k * a / 255u); } return; }
     for (j = 0; j < h; j++) { const uint8_t *d = m->data + (uint32_t)(sy + j) * row; if ((uint32_t)(y + j) >= 240u) continue;
         for (i = 0; i < w; i++) { uint32_t v = m->bits == 4u ? ((sx + i) & 1 ? d[(sx + i) >> 1] & 15u : d[(sx + i) >> 1] >> 4) : d[sx + i]; if (v != m->key) dot(x + i, y + j, m->pal[v], a); } }
 }
+/* the same turned and sized around its middle (cx, cy whole pixels; or around px, py inside the frame, the pin of a needle, a shoulder): angle 65536 = a full turn,
+ * size 256 = as it is; wide and high apart, for squash and stretch. Soft at every angle. 80 x 80 pixels take about 6 ms */
+PT void image_turn_at(int32_t cx, int32_t cy, const image_t *m, int32_t sx, int32_t sy, int32_t w, int32_t h, int32_t px, int32_t py, uint32_t angle, int32_t wide, int32_t high, uint32_t a)
+{
+    static uint32_t wide_pal[256]; static const uint16_t *was; uint32_t four = m->bits == 4u, row = four ? (m->w + 1u) / 2u : m->w, half = (m->w + 1u) / 2u, full = 0;
+    int32_t s = sin16(angle & 65535u), c = sin16((angle + 16384u) & 65535u), x, y, R = 0, k; if (wide < 8 || high < 8) return;
+    if (was != m->pal) { was = m->pal; for (k = 0; k < (four ? 16 : 256); k++) { uint32_t p = (uint32_t)k == m->key ? 0 : m->pal[k]; wide_pal[k] = (p | p << 16) & 0x07E0F81Fu; } }
+    for (k = 0; k < 4; k++) { int32_t u = ((k & 1 ? w - px : px) * wide) >> 8, v = ((k & 2 ? h - py : py) * high) >> 8, q = root32((uint32_t)(u * u + v * v)) + 2; if (q > R) R = q; }
+    int32_t ux = (c * (65536 / wide)) >> 7, uy = (s * (65536 / wide)) >> 7, vx = -((s * (65536 / high)) >> 7), vy = (c * (65536 / high)) >> 7;      /* a step on the screen, in 65536ths of a pixel of the picture */
+    for (y = clip_px(cy - R); y < clip_px(cy + R + 1); y++) for (x = clip_px(cx - R); x < clip_px(cx + R + 1); x++) {
+        int32_t dx = x - cx, dy = y - cy, u = ((dx * ux + dy * uy) >> 8) + px * 256 - 128, v = ((dx * vx + dy * vy) >> 8) + py * 256 - 128; uint32_t q[4], z[4], al, ar, ag, ab, i, fu, fv, wt[4], sum;
+        if (u < -256 || v < -256 || u >= w * 256 || v >= h * 256) continue;
+        fu = (uint32_t)u & 255u; fv = (uint32_t)v & 255u; u >>= 8; v >>= 8;
+        if (u >= 0 && v >= 0 && u < w - 1 && v < h - 1) {                               /* the inside, where nothing is see-through: four neighbours at once */
+            uint32_t i0 = (uint32_t)(sy + v) * row, i1 = i0 + row, X = (uint32_t)(sx + u), n0, n1, n2, n3, e, g;
+            if (four) { n0 = X & 1u ? m->data[i0 + (X >> 1)] & 15u : m->data[i0 + (X >> 1)] >> 4; n2 = X & 1u ? m->data[i1 + (X >> 1)] & 15u : m->data[i1 + (X >> 1)] >> 4; X++; n1 = X & 1u ? m->data[i0 + (X >> 1)] & 15u : m->data[i0 + (X >> 1)] >> 4; n3 = X & 1u ? m->data[i1 + (X >> 1)] & 15u : m->data[i1 + (X >> 1)] >> 4; X--; }
+            else { n0 = m->data[i0 + X]; n1 = m->data[i0 + X + 1u]; n2 = m->data[i1 + X]; n3 = m->data[i1 + X + 1u]; }
+            if (n0 == m->key && n1 == m->key && n2 == m->key && n3 == m->key) continue;
+            if (m->soft) { const uint8_t *z0 = m->soft + (uint32_t)(sy + v) * half, *z1 = z0 + half; full = X & 1u ? (z0[X >> 1] & 15u) == 15u && z0[(X >> 1) + 1u] >> 4 == 15u && (z1[X >> 1] & 15u) == 15u && z1[(X >> 1) + 1u] >> 4 == 15u : z0[X >> 1] == 255u && z1[X >> 1] == 255u; }
+            else full = n0 != m->key && n1 != m->key && n2 != m->key && n3 != m->key;
+            if (full) {
+                fu >>= 3; fv >>= 3; e = (((wide_pal[n0] * (32u - fu) + wide_pal[n1] * fu) >> 5) & 0x07E0F81Fu); g = (((wide_pal[n2] * (32u - fu) + wide_pal[n3] * fu) >> 5) & 0x07E0F81Fu);
+                e = ((e * (32u - fv) + g * fv) >> 5) & 0x07E0F81Fu; e = (e | e >> 16) & 0xFFFFu;
+                if (a >= 252u) cv_px[y * 240 + x] = swap16(e); else dot(x, y, e, a);
+                continue;
+            }
+        }
+        for (i = 0; i < 4u; i++) { int32_t iu = u + (int32_t)(i & 1u), iv = v + (int32_t)(i >> 1); if (iu < 0 || iv < 0 || iu >= w || iv >= h) { z[i] = 0; q[i] = 0; } else q[i] = image_at(m, sx + iu, sy + iv, &z[i]); }
+        wt[0] = (256u - fu) * (256u - fv) >> 8; wt[1] = fu * (256u - fv) >> 8; wt[2] = (256u - fu) * fv >> 8; wt[3] = fu * fv >> 8; sum = ar = ag = ab = 0;
+        for (i = 0; i < 4u; i++) { uint32_t t = wt[i] * z[i]; sum += t; ar += (q[i] >> 11) * (t >> 4); ag += (q[i] >> 5 & 63u) * (t >> 4); ab += (q[i] & 31u) * (t >> 4); }
+        al = sum >> 8; if (al < 6u) continue; sum >>= 4; if (!sum) continue;
+        dot(x, y, (ar / sum) << 11 | (ag / sum) << 5 | (ab / sum), (al > 255u ? 255u : al) * a / 255u);
+    }
+}
+PT void image_turn(int32_t cx, int32_t cy, const image_t *m, int32_t sx, int32_t sy, int32_t w, int32_t h, uint32_t angle, int32_t size, uint32_t a) { image_turn_at(cx, cy, m, sx, sy, w, h, w / 2, h / 2, angle, size, size, a); }
 /* a painted ground, instead of paint_begin: the whole picture at once (2 ms). light 0..256: dims it, for night, sleep, a flash that fades */
 PT void backdrop(const image_t *m, uint32_t light)
 {

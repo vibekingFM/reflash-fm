@@ -5,7 +5,7 @@ SDK (into `~/fw-AC79_AIoT_SDK`) if they are missing. Tell the person before the 
 
 | Computer | Needs |
 | --- | --- |
-| Linux (x86-64), cloud sessions | Python 3 with Pillow, Node 20 or newer, a C compiler for the tests. ffmpeg for films |
+| Linux (x86-64), cloud sessions | Python 3 with Pillow and numpy, Node 20 or newer, a C compiler for the tests. ffmpeg for films |
 | Mac | the same, and Docker running: the compiler is a Linux program (`build.sh` uses Docker by itself) |
 | Windows | WSL (`wsl --install`, then Ubuntu), and in it everything as on Linux. Work in the Linux folders, not under /mnt/c |
 

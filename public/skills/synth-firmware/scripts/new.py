@@ -71,7 +71,7 @@ def kit_only(P):
     if not P.is_dir(): sys.exit(f"new.py: there is no folder {P}")
     theirs = {n: f.name for f in sorted(src.glob("*.[ch]")) for n in names(f.read_text(encoding="utf-8", errors="replace"))}
     to.mkdir(exist_ok=True); (P / "tools/fm1").mkdir(parents=True, exist_ok=True); shutil.copytree(SKILL / "scripts/lib", P / "tools/fm1/lib", dirs_exist_ok=True)
-    for f in ("fm1.mjs", "font.py", "image.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
+    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
     print(f"The test tool is in {P}/tools/fm1, the kit in {to}. Nothing of yours was changed.")
     for f in sorted((SKILL / "kit").glob("*.h")):
         shutil.copy(f, to / f.name); both = sorted(n for n in names(f.read_text(encoding="utf-8")) if n in theirs and not n.startswith("_"))
@@ -88,8 +88,8 @@ def main():
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9 -]{0,11}", a.name): sys.exit("new.py: the name needs 1 to 12 plain letters, digits, spaces or dashes, and starts with a letter.")
     if not re.fullmatch(r"#?[0-9a-fA-F]{6}", a.colour): sys.exit("new.py: --colour looks like #FF7A3C")
     if a.folder.exists() and any(a.folder.iterdir()): sys.exit(f"new.py: {a.folder} is not empty.")
-    try: import PIL  # noqa: F401
-    except ImportError: sys.exit("new.py: Python needs Pillow: pip3 install Pillow")
+    try: import PIL, numpy  # noqa: F401
+    except ImportError: sys.exit("new.py: Python needs Pillow and numpy: pip3 install Pillow numpy")
     tools(); a.folder.rmdir() if a.folder.exists() else None; base(a.folder)
 
     P, big = a.folder, a.name.upper()
@@ -137,7 +137,7 @@ def main():
     for f in sorted((SKILL / "kit/project").rglob("*")):
         if f.is_file(): t = P / str(f.relative_to(SKILL / "kit/project")).replace("DOT", "."); t.parent.mkdir(parents=True, exist_ok=True); t.write_text(fill(f.read_text(encoding="utf-8")), encoding="utf-8", newline="\n")
     (P / "tools/fm1").mkdir(exist_ok=True); shutil.copytree(SKILL / "scripts/lib", P / "tools/fm1/lib")
-    for f in ("fm1.mjs", "font.py", "image.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
+    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
     for f in ("build.sh", "tools/get_toolchain.sh", "tests/run_tests.sh"): (P / f).chmod(0o755)
 
     r = subprocess.run(["sh", "build.sh"], cwd=P, capture_output=True, text=True)

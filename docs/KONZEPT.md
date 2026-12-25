@@ -474,6 +474,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Wunsch, gilt ab jetzt]** 2026-12-25 Inhaber: Vergleichen ist vielleicht nicht der Kern. Viel tiefer überlegen, was in den Skill gehört, und ihn in
   mehreren Runden verbessern. Ergebnisse sollen den Synthesizer und seine Grenzen gut nutzen, einfach zu verstehen sein, einen guten Stil haben,
   gut klingen und Spaß machen. Keine festen Regeln, sondern Grundsätze.
+- **[Umbau, dritte Runde]** 2026-12-25, nach dem Wunsch „Grundsätze statt Regeln, krank gut, in jeder Hinsicht“:
+  - **Befund:** Die eigenen Bildschirme neben die beliebten gelegt. Die beliebten zeigen eine Welt (Teich, Fenster mit Katze, Holzgehäuse), unsere
+    waren Kästchen, Wörter und dunkler Grund. Ursache war der Werkzeugkasten: Es gab nur Rechteck, Kreis, Schrift und live gerechnete Klänge.
+  - **Atelier:** `art.py` malt Bilder mit Licht, Schatten und Material und baut echte Körper im Raum, `sound.py` macht Klänge wie im Studio vorab,
+    `samples.h` spielt sie (eine Stimme 2 MHz statt rund 15), `image_turn` dreht und staucht Bilder weich, `image.py --soft` für weiche Ränder.
+  - **Regal:** `shelf` legt den eigenen Bildschirm oder Skizzen ohne Namen zwischen die beliebten. `judge` ohne zweiten Synth: ein Fremder allein damit.
+  - **Ablauf:** acht Grundsätze, dann Skizzen vor dem ersten Code (drei Ideen, die sich in der Art unterscheiden, mit Bild, Momenten und Klang), dann das
+    Herzstück, dann Runden mit je einem Sinn (Hand, Ohr, Auge, Zeit, Weniger, Fremder). Der Vergleich ist nur noch ein Mittel davon.
+  - **Entscheidung:** kein eigener Emulator. Der vorhandene führt genau die Datei aus, die aufs Gerät kommt; ein neuer wäre ungenauer.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
