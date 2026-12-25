@@ -9,7 +9,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              without your hands and says what they changed, and when it was heard
   let    FW [PLAYER..] [--seconds 40]        somebody plays in real time, from where hand left it (or from waking up): "nobody", "masher"
                                              (all fingers, not looking), or a file of yours: export default ({ t, light, pixel, tap,
-                                             press, release, turn, memory, random }) => {...}, asked every 20 ms. light("C4") 0..1,
+                                             press, release, turn, memory, random }) => {...}, asked every 20 ms, t in ms. light("C4") 0..1,
                                              pixel(x, y) [r, g, b]. What it sees is --late 200 ms old, as for a human
   versus FW [OTHER.fwsc] ["steps"]           the same hands on two firmwares, by default yours and the build before (all are kept in
                                              preview/builds/). It does not say which is which until you ask: versus who
@@ -338,7 +338,7 @@ async function doHand() {
   mkdirSync(dir, { recursive: true }); const steps = [...(was?.steps ?? []), ...(todo.length ? [now] : [])]; writeFileSync(file, JSON.stringify({ build, steps }));
   if (todo.length && !m.halted) { writeFileSync(ice(steps.length), m.freeze()); rmSync(ice(steps.length - 40), { force: true }); }
   say(`Now:      ${await save(dir, "hand.png", png(p.w, p.h, p.data, 4))}${held.size ? `  (still held: ${[...held].join(" ")})` : ""}`);
-  const on = lit(lights); say(`Lights:   ${on.map((x) => `${LABEL(x.id)}${x.v < 0.5 ? ` ${Math.round(x.v * 100)} %` : ""}`).join(", ") || "all off"}`);
+  const on = lit(lights); say(`Lights:   ${on.map((x) => `${LABEL(x.id)}${x.v < 0.5 ? ` ${Math.round(x.v * 100)} %` : ""}`).join(", ") || (lit(lights, 0.02).length ? `only a glimmer: ${lit(lights, 0.02).map((x) => LABEL(x.id)).join(", ")}` : "all off")}`);
   if (todo.length) {
     say(`On the way: ${await save(dir, "hand-moments.png", sheet([{ fb: before, label: "before" }, ...frames]).png())}`);
     const bad = [...frames.map((f) => f.bad ?? []), crowded(m.said())], seen = [...new Set(bad.flat())].filter((b) => bad.filter((l) => l.includes(b)).length > 1 || bad.at(-1).includes(b));
@@ -351,7 +351,7 @@ async function doHand() {
     if (d.nothing) say("Your part: it was already sounding, and what you did changed nothing in it.");
     else {
       say(`Your part: compared with the same moment without your hands, ${d.level > 3 ? "louder than" : d.level < -12 ? "faint against" : d.level < -4 ? "quieter than" : "about as strong as"} what was running (${d.level.toFixed(0)} dB). Notes that stand out, drums and overtones included: running ${d.running.join(" ") || "none"}; yours ${d.yours.join(" ") || "none"}.`);
-      for (const h of d.heard.slice(0, 12)) say(`          touched at ${h.at} ms: ${h.after === undefined ? "no new beginning to be heard" : `heard ${h.after} ms later${h.off === undefined ? "" : `, ${Math.abs(h.off)} ms ${h.off < 0 ? "before" : "after"} the nearest hit of what was running`}`}`);
+      for (const h of d.heard.slice(0, 12)) say(`          touched at ${h.at} ms: ${h.after === undefined ? "no new beginning to be heard" : `${h.after > 150 ? "stands out" : "heard"} ${h.after} ms later${h.after > 150 ? " (it waits for the beat, or what is running covers its beginning)" : ""}${h.off === undefined ? "" : `, ${Math.abs(h.off)} ms ${h.off < 0 ? "before" : "after"} the nearest hit of what was running`}`}`);
     }
   }
   if (m.starved > gaps) say("The sound had gaps: too much work for the processor.");

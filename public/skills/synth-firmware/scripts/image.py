@@ -6,7 +6,8 @@
   image.py art/cat-sheet.png CAT --colours 16 --soft -o ...        16 colours = half the flash; --soft: edges and shadows melt into whatever is behind
 
 A full 240 x 240 picture costs 57 KB with up to 255 colours, 29 KB with 16; there are about 400 KB. Draw at 4 x the
-size and let --size shrink it: that is what makes edges and textures look good. Only use pictures you made or may use."""
+size and let --size shrink it: that is what makes edges and textures look good. Only use pictures you made or may use.
+The name becomes a name in C: a picture and a sound (sound.py) cannot both be FROG."""
 import argparse, re, sys
 from pathlib import Path
 

@@ -38,4 +38,4 @@ Several lines in one note run one after the other. The person sees each of your 
 | in the cloud, they are on a phone or elsewhere | test with `fm1.mjs` where you are. For them: `fm1.mjs live . --to play`, commit and push that folder to a public repository of theirs (they have to know that it is public), and send the link it prints. Their browser fetches the two files and plays them |
 | in the cloud, nothing public | `fm1.mjs page . --ask`: one file with everything in it. "Tell the AI" copies a few lines, they paste them into the chat, you run `fm1.mjs heard "what they pasted"` |
 
-Only building needs more than a browser: the chip's compiler ([setup.md](setup.md)). What needs another program (`film`, building a twin, `share`) does not run on the page.
+Only building needs more than a browser: the chip's compiler, or GitHub does it ([setup.md](setup.md)). What needs another program (`film`, building a twin, `share`) does not run on the page.

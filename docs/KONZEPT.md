@@ -510,6 +510,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Es sind dieselben Werkzeuge wie in `fm1.mjs`, nur im Browser; die Messwerte sind gleich. Safari und Firefox können keinem Ordner folgen, dort öffnet man die Datei von Hand.
 - **[Sicherheit]** Firmware und Werkzeuge laufen in einem Rahmen ohne Herkunft (sandbox): kein Zugriff auf Cookies, Speicher, unsere Seite oder das Netz. Nur die äußere Seite darf an den Ordner und
   schreibt dort nur in `preview/`, `look/`, `share/` und `bench/`. Links (`/bench/#from=...`) laden nur von `raw.githubusercontent.com`, Texte daraus werden nie als HTML gezeigt.
+- **[gebaut]** Bauen ohne Compiler auf dem eigenen Rechner: `new.py NAME ORDNER --github` und `tools/fm1/github_build.py`. Das GitHub-Projekt des Nutzers baut (Workflow `try.yml`, Zweige `try` und
+  `play`), die fertige Firmware kommt von selbst in den Ordner zurück, die Testbank zeigt sie. Nötig sind nur noch git, Python und ein GitHub-Konto. In einer Nachstellung mit eigenem git-Server geprüft
+  (Erfolg und Baufehler), **auf GitHub selbst noch nicht**: das braucht ein eigenes Testprojekt.
 - **[Vorschau]** Beispiel zum Ausprobieren ohne eigenen Ordner: `/bench/#example` („Jump In“, vom Skill aus einem Satz gebaut, GPL-3.0, Quelltext liegt daneben).
 - **[Inhaber]** Die Tasten des FM-1 sind alle gleichfarbig und liegen in zwei Reihen: es heißt überall „lower keys“ und „upper keys“ (deutsch: untere und obere Tasten). Weiße und schwarze hat nur
   der SMK-37. Die Kurznamen w1 bis w16 und b1 bis b11 in den Werkzeugen bleiben.

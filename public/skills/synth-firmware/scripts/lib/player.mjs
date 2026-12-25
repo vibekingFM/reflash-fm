@@ -6,7 +6,7 @@ import { ALL_CONTROLS, KEYS, LIT, Machine, RATE, control } from "./machine.mjs";
 
 const FULL = 0.09, bright = (v) => Math.min(1, v / FULL);                     // (the lights take turns: this much of the time is fully on)
 /** Which lights are on, and how bright (0..1). A light that blinks or has just gone out is in between. */
-export const lit = (lights) => LIT.map((id, i) => ({ id, v: bright(lights[i]) })).filter((x) => x.v > 0.1);
+export const lit = (lights, from = 0.1) => LIT.map((id, i) => ({ id, v: bright(lights[i]) })).filter((x) => x.v > from);
 
 const dice = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; };
 /** Ready ones, to compare with: nothing at all, and all fingers without looking. */

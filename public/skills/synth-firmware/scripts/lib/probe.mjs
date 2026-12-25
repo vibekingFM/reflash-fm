@@ -247,7 +247,7 @@ export async function probe(pkg, { full = false, busy } = {}) {
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
   const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak && !out.rows.find((r) => r.id === e.weak)?.dead).map((e) => LABEL(e.weak));
   for (const e of extremes) if (e.problem) problem(e.problem); else if (e.note) note(e.note);
-  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY.`);
+  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY. Right for one that changes time, or what comes later: try it with hand.`);
 
   out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {
