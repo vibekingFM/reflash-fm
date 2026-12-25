@@ -1,5 +1,6 @@
 // One HTML file that holds one or more synths, ready to play in any browser, also on a phone, without installing anything.
 import { existsSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { Machine, coreBytes } from "./machine.mjs";
@@ -19,6 +20,12 @@ function sentence(dir) {
   return "";
 }
 
+export const build = (bytes) => createHash("sha256").update(bytes).digest("hex").slice(0, 12);
+/** What a player elsewhere needs to know about it (format synthcoders-live/1). */
+export function about(bytes, dir, firmware) {
+  const f = dir && path.join(dir, "controls.json"); let c = { pages: [] }; try { c = JSON.parse(readFileSync(f, "utf8")); } catch { /* not there yet, or half written */ }
+  return { format: "synthcoders-live/1", build: build(bytes), firmware, name: c.name ?? "My synth", line: dir ? sentence(dir) : "", start: c.start ?? "", pages: c.pages ?? [], by: base(dir) };
+}
 /** synths: [{ dir, bytes, name?, line?, prompt? }] -> the page as text. */
 /** Whose work it stands on, as LICENSING.md of a project made with new.py says. */
 function base(dir) {
@@ -32,21 +39,21 @@ export function twinPage(bytes, dir, { title, line } = {}) {
   const put = { TITLE: text(title ?? p.name), LINE: text(line ?? (dir ? sentence(dir) : "")), START: text(c.start ?? ""), CODE: b64(bytes), PANEL: JSON.stringify(p).replaceAll("<", "\\u003c"), HOW: JSON.stringify(how).replaceAll("<", "\\u003c") };
   return readFileSync(new URL("./twin.html", import.meta.url), "utf8").replace(/%([A-Z]+)%/g, (all, k) => (k in put ? put[k] : all));
 }
-export async function page(synths, { title, lang, more = "" } = {}) {
+export async function page(synths, { title, lang, more = "", ask, live } = {}) {
   const blobs = [], list = [];
   for (const [i, s] of synths.entries()) {
     const f = s.dir && path.join(s.dir, "controls.json"), c = f && existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : { pages: [] };
     const m = await Machine.boot(s.bytes); m.run(3500);
     const id = String(i + 1), screen = m.screen();
     blobs.push([`scr-${id}`, b64(Buffer.from(screen.buffer, screen.byteOffset, screen.byteLength))], [`fw-${id}`, b64(s.bytes)]);
-    list.push({ id, name: s.name ?? c.name ?? "My synth", line: s.line ?? (s.dir ? sentence(s.dir) : ""), prompt: s.prompt, by: s.by ?? base(s.dir), start: c.start ?? "", pages: c.pages ?? [] });
+    list.push({ id, name: s.name ?? c.name ?? "My synth", line: s.line ?? (s.dir ? sentence(s.dir) : ""), prompt: s.prompt, by: s.by ?? base(s.dir), start: c.start ?? "", pages: c.pages ?? [], build: build(s.bytes) });
   }
   blobs.push(["emu", b64(await coreBytes())]);
   const name = title ?? list[0].name, put = {
     TITLE: text(name), MORE: more,
     SEARCH: text(`A playable virtual FM-1 synthesizer: ${list.map((l) => l.name).join(", ")}. Switch it on, press its keys and turn its knobs with a mouse, a finger or the computer keyboard; the page says what every control does.`),
     BLOBS: blobs.map(([id, b]) => `<script type="text/plain" id="${id}">${b}</script>`).join("\n"),
-    DATA: JSON.stringify({ lang, synths: list }).replaceAll("<", "\\u003c"),
+    DATA: JSON.stringify({ lang, ask, live, synths: list }).replaceAll("<", "\\u003c"),
   };
   return readFileSync(new URL("./player.html", import.meta.url), "utf8").replace(/%([A-Z]+)%/g, (all, k) => (k in put ? put[k] : all));
 }

@@ -11,7 +11,7 @@ Only after a clear yes to exactly this. Before it, in plain words:
 3. **A USB data cable straight into the computer**, no hub; the battery not empty; the computer stays awake.
 
 Then the person opens [synthcoders.com/play/open](https://synthcoders.com/play/open) in Chrome or Edge on a computer (Safari, Firefox and iPhones cannot reach a synth),
-drops the `.fwsc` in, can play it there once more, and presses "Install on your FM-1". The file stays on their computer.
+drops the `.fwsc` in (if that page is not there: M-Flasher, below), can play it there once more, and presses "Install on your FM-1". The file stays on their computer.
 
 If that does not work: [M-Flasher](https://github.com/jvitkauskas/m-flasher) (an app for Windows, macOS and Linux; it can also
 make a complete backup, a very good idea the first time), or from the project folder `python3 tools/fm1_install.py

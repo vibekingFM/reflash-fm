@@ -22,5 +22,15 @@ SDK (into `~/fw-AC79_AIoT_SDK`) if they are missing. Tell the person before the 
 - **The test tool** downloads its emulator once from synthcoders.com (4 MB). Without network: `FM1_EMU_WASM=/path/fm1_web.wasm`.
 - `fm1.mjs` needs nothing else installed. `check` takes one to four minutes, a round of `look` ten to thirty seconds; both use all processor cores but one.
 - Shell scripts with Windows line endings do not run: `.gitattributes` with `*.sh text eol=lf`.
-- **Seeing it live:** the player on synthcoders.com opens a `.fwsc` from the computer. The person can play it there with
-  mouse, keyboard and sound before anything is installed. Offer that as soon as it is worth it.
+
+## So that the person can try it
+
+Nothing has to be installed for this, and nothing is put onto a synth.
+
+| Where you work | Do |
+| --- | --- |
+| on their computer | `fm1.mjs live .` in the background, then give them http://localhost:4173/ . It is reachable from this computer only. Each new build appears by itself; what they say is in `preview/said/` |
+| in the cloud, and you can show a private page or send a file | `fm1.mjs page . --ask`: one file, works on a phone too. "Tell the AI" copies a few lines, they paste them into the chat, you run `fm1.mjs heard "what they pasted"` |
+| in the cloud, with a public repository of theirs | `fm1.mjs live . --to play`, commit and push the folder (they have to know that it is public), then the link that the command prints: synthcoders.com fetches the files into their browser and plays them there. Our site stores nothing |
+
+A twin of another synth has `fm1.mjs page twin` only.

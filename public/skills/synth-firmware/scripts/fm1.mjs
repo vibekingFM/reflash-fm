@@ -15,6 +15,9 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
                                              the loved ones, says how to play it so that you see why
+  live   PROJECT [--port 4173]               the synth in the browser while you make it (run it in the background): each new build appears by itself,
+                                             and the person can say "good" or "not good" about a moment. --to FOLDER writes it as files instead
+  heard  [FILE | "text they pasted"]         what they said, and the very moment they meant, played again: pictures, sound, what they had touched
   ready                                      is everything here that is needed? If not, exactly what to do about it
   share  PROJECT --by NAME --line "..."      packs firmware, source, pictures and controls into one file for others. Uploads nothing
   shelf  FW ["steps"] | A.png B.png          your screen, playing, among the loved ones on one table, without names, and how loud and full each one is;
@@ -50,11 +53,12 @@ import { spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
+import { createServer } from "node:http";
 import { homedir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { inflateSync } from "node:zlib";
-import { ALL_CONTROLS, KEYS, LIT, Machine, RATE, control, crowded, usePanel } from "./lib/machine.mjs";
+import { gunzipSync, inflateSync } from "node:zlib";
+import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, LIT, Machine, RATE, control, crowded, usePanel } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { png, sheet } from "./lib/picture.mjs";
@@ -62,11 +66,11 @@ import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
 import { all, lit } from "./lib/player.mjs";
 import { look } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
-import { page, twinPage } from "./lib/page.mjs";
+import { about, build, page, twinPage } from "./lib/page.mjs";
 import { buildTwin, panelIn } from "./lib/twin.mjs";
 
 const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
-for (let i = 0; i < args.length; i++) args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
+for (let i = 0; i < args.length; i++) args[i] === "--ask" ? (opt.ask = true) : args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
 process.stdout.on("error", () => {});                     // (the output was cut off, by "head" for example: go on)
 const say = (s = "") => console.log(s);
 const NOTE = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
@@ -206,11 +210,50 @@ async function doLook() {
   await look(dir, fw, { note: opt.note, chip: opt.chip, say });
 }
 
+/** The machine in the browser while it is being made: every new build is there by itself, and what the person says about a moment comes back here. */
+async function doLive() {
+  const dir = rest[0] ?? ".", out = opt.out ?? path.join(dir, "preview"), at = Number(opt.port ?? 4173), said = path.join(out, "said"); let last, html = "", bytes = Buffer.alloc(0);
+  if (opt.to) {                                              // the same as files, for a place on the web that hands them out
+    const fw = firmware(dir), a = about(fw.bytes, dir, "firmware.fwsc"); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); await save(opt.to, "firmware.fwsc", fw.bytes); await save(opt.to, "about.json", JSON.stringify(a, null, 1)); say(`${opt.to}: about.json and firmware.fwsc (build ${a.build}). Commit and push this folder, then the link is:`);
+    const git = (...x) => spawnSync("git", ["-C", dir, ...x], { encoding: "utf8" }).stdout?.trim() ?? "", repo = /[/:]([\w.-]+\/[\w.-]+?)(?:\.git)?$/.exec(git("remote", "get-url", "origin"))?.[1], top = git("rev-parse", "--show-toplevel"), rel = top ? path.relative(top, path.resolve(opt.to)).split(path.sep).join("/") : opt.to; let open = false; try { open = (await fetch("https://synthcoders.com/play/open", { method: "HEAD" })).ok; } catch { /* no network */ }
+    say(`https://synthcoders.com/play/open#from=https://raw.githubusercontent.com/${repo ?? "OWNER/REPO"}/COMMIT/${rel}/\n(COMMIT: what "git rev-parse HEAD" says after the commit. With the name of a branch the old build can stay for five minutes.)`); if (!open) say("CAREFUL: synthcoders.com does not open links like this yet. Use fm1.mjs page . --ask instead."); return;
+  }
+  const now = async () => { const fw = firmware(dir); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); const b = build(fw.bytes); if (b !== last) { bytes = fw.bytes; last = b; html = ""; keep(fw, out); say(`${new Date().toTimeString().slice(0, 8)}  build ${b}`); } return about(fw.bytes, dir, "firmware.fwsc"); };
+  await now(); const here = [`localhost:${at}`, `127.0.0.1:${at}`], home = "https://synthcoders.com";
+  const server = createServer(async (q, r) => {
+    const from = q.headers.origin, mine = !from || here.some((h) => from === `http://${h}`) || from === home, give = (code, type, body) => { r.writeHead(code, { "content-type": type, "cache-control": "no-store", ...(from === home ? { "access-control-allow-origin": home, "access-control-allow-private-network": "true", vary: "origin" } : {}) }); r.end(body); };
+    if (!here.includes(q.headers.host) || !mine) return give(403, "text/plain", "no");                          // only this computer, and only our own page
+    try {
+      if (q.method === "OPTIONS") return give(204, "text/plain", "");
+      if (q.method === "POST" && q.url === "/note") { const parts = []; let n = 0; for await (const c of q) { n += c.length; if (n > 2e6) return give(413, "text/plain", "too long"); parts.push(c); } mkdirSync(said, { recursive: true }); const name = `${String(readdirSync(said).filter((f) => /^\d+\.txt$/.test(f)).length + 1).padStart(2, "0")}.txt`, t = Buffer.concat(parts).toString("utf8"); writeFileSync(path.join(said, name), t); say(`SAID:     ${t.split("\n")[0]}   (fm1.mjs heard ${path.join(said, name)})`); return give(200, "text/plain", "ok"); }
+      if (q.url === "/about.json") return give(200, "application/json", JSON.stringify(await now()));
+      if (q.url === "/firmware.fwsc") return give(200, "application/octet-stream", bytes);
+      if (q.url === "/") { await now(); html ||= await page([{ dir, bytes }], { lang: opt.lang, ask: true, live: "./" }); return give(200, "text/html; charset=utf-8", html); }
+      give(404, "text/plain", "not here");
+    } catch (e) { give(500, "text/plain", e.message); }
+  });
+  server.on("error", (e) => { say(e.code === "EADDRINUSE" ? `Port ${at} is taken: --port ${at + 1}` : e.message); process.exit(1); });
+  server.listen(at, "127.0.0.1", () => say(`Open:     http://localhost:${at}/\nIt stays open while you build: each new build appears there by itself. What the person says about a moment is written into ${said}/ .`));
+}
+/** What the person said on the page, and the moment they meant: the same touches, played again up to there. */
+async function doHeard() {
+  const dir = opt.out ?? "preview", folder = path.join(dir, "said"); let t = rest.join(" ");
+  if (t && existsSync(t)) t = readFileSync(t, "utf8"); else if (!t) { const all = existsSync(folder) ? readdirSync(folder).filter((f) => /^\d+\.txt$/.test(f)).sort() : []; if (!all.length) { say("Nothing has been said yet."); return; } for (const f of all.slice(-10)) say(`${f}  ${readFileSync(path.join(folder, f), "utf8").split("\n")[0]}`); t = readFileSync(path.join(folder, all.at(-1)), "utf8"); say("\nThe last one:"); }
+  const code = /fm1-note:([A-Za-z0-9+/=]+)/.exec(t); if (!code) throw new Error("There is no fm1-note in it. The person copies it on the page, with \"Tell the AI\"");
+  const n = JSON.parse(gunzipSync(Buffer.from(code[1], "base64"), { maxOutputLength: 4e6 }).toString()), at = path.join(dir, "builds"), old = existsSync(at) ? readdirSync(at).filter((f) => f.endsWith(".fwsc")).map((f) => path.join(at, f)).find((f) => build(readFileSync(f)) === n.b) : null, fw = old ? { file: old, bytes: readFileSync(old) } : firmware(opt.fw ?? ".");
+  if (build(fw.bytes) !== n.b) say("CAREFUL: this was said about a build that is no longer here. What follows is the present one with the same touches.");
+  const m = await Machine.boot(fw.bytes, { chip: opt.chip }), from = Math.max(0, n.t - 10000), names = [...BUTTONS, ...KEYS.slice().sort((a, b) => a.k - b.k).map((k) => k.id)], dials = Object.fromEntries(Object.entries(ENCODERS).map(([k, v]) => [v, k])), parts = [], shots = [], did = []; let now = 0;
+  const to = (ms) => { while (now < ms - 0.5) { const d = Math.min(ms - now, now < from ? from - now : 50), a = m.run(d); if (now >= from) { parts.push(a); if (now - from >= shots.length * (n.t - from) / 8) shots.push({ fb: m.screen(), label: `${((now - n.t) / 1000).toFixed(1)} s` }); } now += d; } };
+  for (const [ms, kind, id, v] of n.e) { if (![0, 1, 2].includes(kind) || !Number.isFinite(ms + id + v)) continue; to(Math.min(ms, n.t)); if (kind === 0 && names[id]) v ? m.press(names[id]) : m.release(names[id]); else if (kind === 1 && dials[id]) m.turn(dials[id], v); else if (kind === 2) m.turn("master", id); if (ms >= from && (kind || v)) did.push(`${((ms - n.t) / 1000).toFixed(1)} s ${kind === 0 ? LABEL(names[id]) : kind === 1 ? `${LABEL(dials[id])} ${v > 0 ? "+" : ""}${v}` : `MASTER ${id}`}`); }
+  to(n.t); shots.push({ fb: m.screen(), label: "then" }); const sound = new Float32Array(parts.reduce((a, p) => a + p.length, 0)); let p = 0; for (const a of parts) { sound.set(a, p); p += a.length; }
+  say(`They said: ${n.g > 0 ? "GOOD" : n.g < 0 ? "NOT GOOD" : "a note"}${n.w ? `: "${String(n.w).slice(0, 400)}"` : ""}, ${(n.t / 1000).toFixed(0)} s after switching on.`); say(`Before that, in the last ten seconds: ${did.slice(-40).join(", ") || "nothing touched"}`);
+  say(`Seen:     ${await save(dir, "heard.png", sheet(shots).png())}`); const r = measure(sound); say(`Sound:    ${words(r)}`); if (r.sounding) { for (const f of faults(sound)) say(`  Hear: ${f}.`); say(`          ${await save(dir, "heard-sound.png", soundPicture(sound, [], "the ten seconds before").png())}`); await save(dir, "heard.wav", wav(sound)); }
+}
 async function doPage() {
   if (!rest.length) rest.push(".");
   const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
   const synths = list.map((s) => ({ ...s, dir: statSync(s.dir).isDirectory() ? s.dir : undefined, bytes: firmware(s.firmware ?? s.dir).bytes }));
-  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
+  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, ask: "ask" in opt, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
   const out = opt.out ?? "preview/play.html"; await save(path.dirname(out), path.basename(out), html);
   say(`Page: ${out} (${(html.length / 1e6).toFixed(1)} MB). Open it in a browser and play.`);
 }
@@ -508,6 +551,6 @@ async function doOthers() {
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, hear: doHear, shelf: doShelf, ready: doReady, share: doShare, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, hear: doHear, shelf: doShelf, ready: doReady, share: doShare, live: doLive, heard: doHeard, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

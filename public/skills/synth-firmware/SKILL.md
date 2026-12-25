@@ -102,8 +102,18 @@ moment late. `versus . "steps"` plays the version before and the new one with th
 ## With the person
 
 A vague wish is enough. Ask only if the answer would change what you build: one short question in their words and their language, never about technique. "You choose"
-means choose. If they are there, show them the three sketches: a picture is easier to answer than a question. Give them something to play as soon as you like it yourself:
-`fm1.mjs page .` writes one file that is the whole machine, with sound. Say in one sentence what to press first. What they feel with it counts more than all of the above.
+means choose.
+
+If they are there, make it together, in three looks:
+
+1. **The three sketches,** each a picture, a sentence and a sound. "Which one, or none?" is easier to answer than any question, and a no costs minutes.
+2. **The heart, as soon as it can be played.** Not a mock-up in HTML: what they play in the browser is the real firmware already, and a mock-up promises what the machine cannot do. On their own computer run
+   `fm1.mjs live .` in the background and give them the address: every new build appears there by itself. From the cloud send them `fm1.mjs page . --ask`, one file with the whole machine in it, or a link:
+   [references/setup.md](references/setup.md). Say in one sentence what to press first.
+3. **Every round after that.** On the page they press "Good" or "Not good" at the moment they mean, with a few words if they like. `fm1.mjs heard` plays you that very moment again, with picture and sound and what they had touched. Take it
+   seriously and not literally: "the hat hurts" may be about the level of everything else.
+
+What they feel with it counts more than all of the above. If they are not there, or say "do it", go through the rounds alone and show them the result.
 
 **If they want to change one that exists,** start from one they know: the one on their synth, one they liked or played. A long list of names tells them nothing. If they cannot
 name it, show two or three pictures and ask which it was.

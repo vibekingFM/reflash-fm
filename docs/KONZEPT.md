@@ -495,8 +495,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Klang und `controls.json` in eine Datei (`share.json`, Format `synthcoders-share/1`), sucht nach privaten Daten und lädt nichts hoch.
 - **[Grenze]** Der Zwilling sagt nicht, ob der echte Prozessor reicht. Geräte ohne offenen Weg hinein bekommen keine Firmware, das sagt der Skill ehrlich. Aufspielen braucht weiter
   einen Computer mit Chrome oder Edge.
-- **[offen]** Firmware bauen direkt auf der Webseite, ohne eigene KI des Nutzers, hieße: wir zahlen KI und Server je Firmware. Entscheidung des Inhabers. Ohne Kosten für uns geht es über
-  die KI des Nutzers in der Cloud, vom Handy aus; die Webseite startet das und spielt das Ergebnis.
+- **[entschieden]** 2026-12-25 Inhaber: Die KI ist immer **die eigene des Nutzers**. Sie läuft bei ihm, nicht bei uns. Ausprobiert wird **über unsere Webseite mit einem Link**, ohne dass der
+  Nutzer etwas installiert, ohne Kosten und ohne Sicherheitslücke für uns.
+- **[entschieden]** Kein eigener HTML-Prototyp vor der Firmware. Was man im Browser spielt, ist schon die echte Firmware; ein Prototyp wäre doppelte Arbeit und verspräche, was das Gerät nicht kann.
+  Stattdessen drei Blicke: Skizzen (Bild, Satz, Klang), dann das spielbare Herzstück, dann jede Runde „Good“ oder „Not good“.
+- **[Vorschau]** `live`: der Synth im Browser, während die KI baut; neue Fassungen erscheinen von selbst. „Good/Not good“ auf der Seite schickt den Moment samt allem, was gedrückt wurde, an die KI,
+  `heard` spielt ihr genau diesen Moment noch einmal vor. In der Cloud: `page --ask`, dort kopiert der Knopf ein paar Zeilen für den Chat.
+- **[Format]** Link `https://synthcoders.com/play/open#from=ADRESSE/`. Unter der Adresse liegen `about.json` (Format `synthcoders-live/1`: build, firmware, name, line, start, pages, by) und die `.fwsc`.
+  Erlaubt nur `raw.githubusercontent.com` und `localhost`. Alles läuft im Browser des Nutzers, unser Server sieht und speichert nichts. **Die Seite dafür fehlt noch** (heute 404), gehört der Webseiten-Session.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
