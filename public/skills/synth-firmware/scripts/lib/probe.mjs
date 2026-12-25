@@ -4,7 +4,7 @@
 import os from "node:os";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import { fileURLToPath } from "node:url";
-import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, Machine, RATE } from "./machine.mjs";
+import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, Machine, RATE, crowded } from "./machine.mjs";
 import { parse, play } from "./take.mjs";
 import { apart, colour, difference, loop, measure, mono, rms } from "./sound.mjs";
 
@@ -165,7 +165,7 @@ const PARTS = {
       m.restore(idle); tapAll(m, id); m.lights(); const st = m.run(90);        // (lights are the average since they were last read)
       const screen = m.screen(), lamps = m.lights(), lit = BUTTONS.filter((_, i) => lamps[i] > 0.045); let weak = BUTTONS.filter((_, i) => lamps[i] > 0.007 && lamps[i] <= 0.045);
       for (let i = 0; i < 4 && weak.length; i++) { m.run(60); const l = m.lights(); weak = weak.filter((b) => { const v = l[BUTTONS.indexOf(b)]; return v > 0.007 && v <= 0.045; }); }     // (a light that blinks with the beat is on or off for longer than that)
-      const page = { id, screen, lit, weak };
+      const page = { id, screen, lit, weak, bad: crowded(m.said()) };
       if (!away(screen) || id === "play" || id === "home" || (!sounds && (heard(st) || heard(m.run(600))))) return page;    // what starts the music is no page
       const here = m.save(); m.run(2600); if (!away(m.screen())) return page;                    // a note on the screen that goes away again is no page either
       m.restore(here);
@@ -257,6 +257,7 @@ export async function probe(pkg, { full = false, busy } = {}) {
     else if (!p.home && !p.again) note(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
     else if (!p.home) note(`HOME does not lead back from the page of ${LABEL(p.id)}.`);
   }
+  for (const b of new Set(out.pages.flatMap((p) => p.bad))) note(`On the screen, ${b}.`);
   const weak = [...new Set(out.pages.flatMap((p) => p.weak))];
   if (weak.length) note(`The lights of ${weak.map(LABEL).join(", ")} are on only part of the time, so they look dim or flicker. (Set each light once per loop.)`);
   const wild = get("wild"); out.wild = wild.map((w) => w.screen).filter(Boolean);

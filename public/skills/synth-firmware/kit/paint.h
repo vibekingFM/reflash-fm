@@ -36,14 +36,14 @@ PTI void dot(int32_t x, int32_t y, uint32_t c, uint32_t a)
 }
 
 /* ---- the picture */
-static uint32_t pt_seen[225]; static uint16_t pt_strip[2][240 * 16]; static uint8_t pt_side;
+static uint32_t pt_pictures, pt_seen[225]; static uint16_t pt_strip[2][240 * 16]; static uint8_t pt_side;
 PT void paint_begin(uint16_t bg) { cv_oy = 0; cv_begin(240, 240, bg); }
 PT void paint_all(void) { uint32_t i; for (i = 0; i < 225u; i++) pt_seen[i] = 0; }      /* the next show sends everything */
 /* 1 when it is time for the next picture (every `ms`). Between pictures the loop has nothing to do, which saves the battery. */
 PT int paint_due(uint32_t ms) { static uint32_t t; if (fm1_ms - t < ms) return 0; t = fm1_ms; return 1; }
 PT uint32_t paint_show(void)                            /* returns how many squares went out (225 = the whole screen) */
 {
-    uint32_t ty, tx, y, x, n, sent = 0;
+    uint32_t ty, tx, y, x, n, sent = 0; pt_pictures++;
     for (ty = 0; ty < 15u; ty++)
         for (tx = 0; tx < 15u; tx += n + 1u) {
             for (n = 0; tx + n < 15u; n++) {
@@ -213,16 +213,28 @@ PT int32_t glyph_of(const felucca_font_t *f, uint32_t c)              /* -1: the
 }
 PT int32_t text_wide(const felucca_font_t *f, const char *s) { int32_t w = 0, g; while (*s) { g = glyph_of(f, (uint8_t)letter(&s)); w += g < 0 ? f->h / 2 : f->adv[g]; } return w; }
 #define text_w text_wide
+/* What was written where in the last pictures. Only the tools read it: they tell when words run out of the picture or into each other. */
+__attribute__((used)) static struct { uint32_t mark[2], n, picture; struct { uint32_t picture; int16_t x0, x1, y0, y1; char s[16]; } t[64]; } pt_said;
+PT void pt_say(int32_t x0, int32_t x1, int32_t y0, int32_t y1, const char *s)
+{
+    uint32_t i, k = pt_said.n++ % 64u; for (i = 0; i < 15u && s[i]; i++) pt_said.t[k].s[i] = s[i];
+    pt_said.t[k].s[i] = 0; pt_said.t[k].picture = pt_pictures; pt_said.picture = pt_pictures; pt_said.mark[0] = 0x57A1D5EEu; pt_said.mark[1] = ~0x57A1D5EEu;
+    pt_said.t[k].x0 = (int16_t)x0; pt_said.t[k].x1 = (int16_t)x1; pt_said.t[k].y0 = (int16_t)y0; pt_said.t[k].y1 = (int16_t)y1;
+}
 PT int32_t text(int32_t x, int32_t y, const felucca_font_t *f, const char *s, uint32_t c, uint32_t align, uint32_t a)   /* align 0 left, 1 middle, 2 right of x. Returns the end */
 {
+    int32_t from, top = 999, end = -999; const char *all = s;
     if (align) x -= align == 1u ? text_w(f, s) / 2 : text_w(f, s);
+    from = x;
     while (*s) {
         int32_t g = glyph_of(f, (uint8_t)letter(&s)); uint32_t w, row, i, j; const uint8_t *d;
         if (g < 0) { int32_t q = f->h / 2 - 2, k; for (k = 0; k < q; k++) { dot(x + k, y + q / 2, c, a); dot(x + k, y + q / 2 + q - 1, c, a); dot(x, y + q / 2 + k, c, a); dot(x + q - 1, y + q / 2 + k, c, a); } x += f->h / 2; continue; }
         w = f->bw[g]; row = (w + 1u) / 2u; d = f->data + f->off[g];
-        for (j = 0; j < f->h; j++) for (i = 0; i < w; i++) { uint32_t v = d[j * row + i / 2u]; v = i & 1u ? v & 15u : v >> 4; if (v) dot(x - f->pad + (int32_t)i, y + (int32_t)j, c, v * 17u * a >> 8); }
+        for (j = 0; j < f->h; j++) { uint32_t ink = 0; for (i = 0; i < w; i++) { uint32_t v = d[j * row + i / 2u]; v = i & 1u ? v & 15u : v >> 4; if (v) { ink |= v; dot(x - f->pad + (int32_t)i, y + (int32_t)j, c, v * 17u * a >> 8); } }
+            if (ink > 7u) { if ((int32_t)j < top) top = (int32_t)j; if ((int32_t)j > end) end = (int32_t)j; } }
         x += f->adv[g];
     }
+    if (a > 40u && end >= top) pt_say(from, x, y + top, y + end, all);
     return x;
 }
 /* For fonts from font.py: y is the top of the capitals, whatever else is in the font (with umlauts a line starts higher up). F_BIG_CAP is their height.

@@ -468,6 +468,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   testet selbst und gibt Rückmeldung. Agenten, die zum Test Synths bauen, laufen auf mittlerer Stufe (medium), nicht auf hoher.
 - **[Prüfung]** Blind gegen die Messlatte, Satz 7 (Loop läuft, Drücken fällt in den Takt): „Drop In“ aus dem neuen Skill gewinnt gegen choppah,
   ein Prüfer, nur aus Bildern und Messwerten. Gründe: läuft sofort, ein Druck holt Bass, Akkorde oder Melodie auf den Schlag dazu. choppah sieht reicher aus.
+- **[Prüfung]** Satz 6 (Groovebox): „Head Nod“ aus dem neuen Skill gewinnt blind gegen sloop, ein Prüfer. Grund vor allem: Kick und Snare sind auf
+  dem kleinen Lautsprecher zu hören, und alles steht auf einem Bild. sloop bleibt für Tiefe und Klangauswahl vorn.
+- **[neu]** Das Zeichenwerkzeug merkt sich, welches Wort wo steht. `hand` und `check` melden Wörter, die ineinander laufen oder abgeschnitten sind.
+- **[Wunsch, gilt ab jetzt]** 2026-12-25 Inhaber: Vergleichen ist vielleicht nicht der Kern. Viel tiefer überlegen, was in den Skill gehört, und ihn in
+  mehreren Runden verbessern. Ergebnisse sollen den Synthesizer und seine Grenzen gut nutzen, einfach zu verstehen sein, einen guten Stil haben,
+  gut klingen und Spaß machen. Keine festen Regeln, sondern Grundsätze.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks

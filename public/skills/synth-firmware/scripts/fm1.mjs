@@ -48,7 +48,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { Machine, RATE } from "./lib/machine.mjs";
+import { Machine, RATE, crowded } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { png, sheet } from "./lib/picture.mjs";
@@ -258,7 +258,7 @@ async function doHand() {
   const gaps = m.starved, before = m.screen(), frames = [], length = todo.reduce((a, s) => a + (s.v === "play" ? s.ms * s.names.length : s.v === "tap" ? 340 * s.times : s.v === "turn" ? Math.abs(s.n) * 14 + 160 : (s.ms ?? 120) + (s.v === "keys" ? 150 : 0)), 0), every = Math.max(80, length / 8); let t = 0, next = every, down = [];
   let alone; const could = todo.length && length < 30000 && !todo.some((x) => x.v === "power" || x.v === "master");      // was it already sounding? then play the same moment without hands first, to know what the hands did
   if (could) { const state = m.save(), first = m.run(300); if (measure(first).loudness > -50) { const more = m.run(length + 400); alone = new Float32Array(first.length + more.length); alone.set(first); alone.set(more, first.length); } m.restore(state); }
-  const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ t, fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
+  const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ t, fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" "), bad: crowded(x.said()) }); next += every; } down = keys; } });
   for (const l of log) if (l.v === "shot") frames.push({ t: l.from / RATE * 1000, fb: l.screen, label: l.name ?? "shot" }); frames.sort((a, b) => a.t - b.t);
   hold(todo); const here = m.save(); m.lights(); m.run(40); const lights = m.lights(), p = m.panel([...held], lights); m.restore(here);
   mkdirSync(dir, { recursive: true }); const steps = [...(was?.steps ?? []), ...(todo.length ? [now] : [])]; writeFileSync(file, JSON.stringify({ build, steps }));
@@ -267,6 +267,8 @@ async function doHand() {
   const on = lit(lights); say(`Lights:   ${on.map((x) => `${LABEL(x.id)}${x.v < 0.5 ? ` ${Math.round(x.v * 100)} %` : ""}`).join(", ") || "all off"}`);
   if (todo.length) {
     say(`On the way: ${await save(dir, "hand-moments.png", sheet([{ fb: before, label: "before" }, ...frames]).png())}`);
+    const bad = [...frames.map((f) => f.bad ?? []), crowded(m.said())], seen = [...new Set(bad.flat())].filter((b) => bad.filter((l) => l.includes(b)).length > 1 || bad.at(-1).includes(b));
+    for (const b of seen.slice(0, 8)) say(`  See: ${b}.`);
     const r = measure(sound); say(`Sound:    ${words(r)}`);
     if (r.sounding) { for (const f of faults(sound)) say(`  Hear: ${f}.`); say(`          ${await save(dir, "hand-sound.png", soundPicture(sound, [], now.replace(/\n/g, "; ")).png())}`); }
   }

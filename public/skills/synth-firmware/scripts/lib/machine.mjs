@@ -58,6 +58,16 @@ export function control(name) {
   throw new Error(`unknown control "${name}". Buttons: ${BUTTONS.join(" ")}. Knobs: ${Object.keys(ENCODERS).join(" ")} master. Keys: w1..w16, b1..b11 or F3..G5.`);
 }
 
+/** Words that run out of the picture or into each other, from Machine.said(). */
+export function crowded(said) {
+  const out = new Set(), t = said.filter((w) => w.s.trim());
+  for (const w of t) { const off = [w.x0 < -1 && "left", w.x1 > 241 && "right", w.y0 < 0 && "top", w.y1 > 239 && "bottom"].filter(Boolean); if (off.length) out.add(`"${w.s}" runs out of the picture (${off.join(", ")})`); }
+  for (const [i, a] of t.entries()) for (const b of t.slice(i + 1)) {
+    const x = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), y = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) + 1, low = Math.min(a.y1 - a.y0, b.y1 - b.y0) + 1;
+    if (a.s !== b.s && x > 0 && y > low / 2) out.add(`"${a.s}" and "${b.s}" run into each other`);
+  }
+  return [...out];
+}
 export class Machine {
   /** mhz: the emulated clock. 240 is the FM-1's; less finds out how much room the sound has. */
   static async boot(pkg, { mhz = 240, chip = "p25q80" } = {}) {
@@ -149,6 +159,18 @@ export class Machine {
 
   screen() { return new Uint16Array(this.x.memory.buffer, this.x.fm1_lcd(), 240 * 240).slice(); }
   lights() { return new Float32Array(this.x.memory.buffer, this.x.fm1_leds(), 41).slice(); }
+
+  /** What kit/paint.h has written into the last whole picture: [{s, x0, x1, y0, y1}]. Empty with another painter. */
+  said() {
+    const mem = Buffer.from(this.x.memory.buffer), mark = Buffer.alloc(8); mark.writeUInt32LE(0x57a1d5ee, 0); mark.writeUInt32LE(~0x57a1d5ee >>> 0, 4);
+    if (this.saidAt === undefined || mem.compare(mark, 0, 8, this.saidAt, this.saidAt + 8)) { const i = mem.indexOf(mark); if (i < 0) return []; this.saidAt = i; }
+    const at = this.saidAt, last = mem.readUInt32LE(at + 12), out = [];
+    for (let k = 0; k < Math.min(64, mem.readUInt32LE(at + 8)); k++) {
+      const p = at + 16 + k * 28, picture = mem.readUInt32LE(p); if (picture !== last - 1 && !(last === 0 && picture === 0)) continue;            // the last one may be half done
+      const s = mem.subarray(p + 12, p + 28); out.push({ s: s.subarray(0, s.indexOf(0)).toString(), x0: mem.readInt16LE(p + 4), x1: mem.readInt16LE(p + 6), y0: mem.readInt16LE(p + 8), y1: mem.readInt16LE(p + 10) });
+    }
+    return out;
+  }
 
   /** The whole machine as it is now, to come back to: the same moment can be played twice, with and without a press. */
   save() { return new Uint8Array(this.x.memory.buffer).slice(); }
