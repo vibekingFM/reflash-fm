@@ -812,6 +812,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Bildschirm-Wand https://claude.ai/artifact/MdVbLL2ZqWzXZmnZnt2PZP,
   Ein Satz https://claude.ai/artifact/YPL9xGCBjXU6C2QH3zonuA.
   Empfehlung von Claude: die Bildschirm-Wand. Im dritten Entwurf dient der Satz jetzt zum Finden von Firmwares, nicht zum Bauen.
+- **[entschieden]** 2026-12-25 Inhaber, Richtung fürs Aussehen (diktiert, über die Skill-Sitzung weitergegeben): „übersichtlich
+  wie so von professionellen [Firmen] so Dashboards […] Vielleicht so ein bisschen Spotify-Style […] dass es nicht so
+  advanced ist, einfach gut verständlich, einfach intuitiv, aber schön aussieht und sehr übersichtlich aufgebaut ist“, Bausteine
+  im Stil von shadcn. Zum Player: „zeige das mit diesem Online-Spielen und so, das ist ja richtig gut“.
+- **[offen]** 2026-12-25 Dazu der vierte Entwurf „Player“ https://claude.ai/artifact/E3gwtbLbQtrLcxHVryydKr: kurze
+  Seitenleiste, Reihen mit Firmware-Covern, der spielbare Synth bleibt beim Stöbern stehen, am Handy Leiste unten und
+  Mini-Player. Er ersetzt die Empfehlung oben. Die ganze Seite wird erst umgebaut, wenn der Inhaber ihn abgenommen hat.
 - **[Idee]** Alle drei Entwürfe ordnen den FM-1 am Handy hochkant neu an (großer Bildschirm, große Tasten, Bedeutung direkt
   auf dem Knopf). Für den echten Player müsste man das Bedienfeld über dem Emulator neu zeichnen.
 - **[Fehler, live]** 2026-12-25 LOOM-8 0.43 startet im Browser-Player nicht („the emulated CPU halted“), auch auf der
