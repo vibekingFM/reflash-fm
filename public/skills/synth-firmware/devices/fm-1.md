@@ -69,6 +69,7 @@ but stands still, keeping values when off, backup and screen mirroring. Knobs, b
 | a name is "redefined" | the platform is one big file with yours | it already uses `line`, `box`, `ring`, `card`, `dot`, `text`, `length`, `pal`, `key_note`, `is_black`, `heard`, `C_WHITE`, `C_DIM`, `C_ACC`, `FS`, `P` and many more: give all of yours a prefix |
 | clicks when a picture is drawn | keys or steps handled in the main loop | everything audible belongs into `app_audio` |
 | the sound tears | too much work in one block | `check` says how close you are; set filters every 16 samples, fewer voices |
+| a ping three times a second that never ends | `echo` halves a time that is too long for its memory (544 ms), and the feedback was made for the longer one | half a beat, darker, less feedback |
 | lights flicker | switched off and on again in each loop | `lights_clear`, `light`, then `lights_show` once |
 | knob clicks get lost or jump | read once per slow picture | `fm1_enc_take` returns all clicks since last time: use its number, not its sign |
 | a hit is missing now and then | two things write the same trigger | one writer; count up instead of setting a flag |

@@ -28,7 +28,7 @@ python3 tools/fm1/image.py art/world.png WORLD --colours 64 -o firmware/src/art.
 two seconds. Look at each PNG with your own eyes, at its real size too, and go on until you like it; five or ten tries are normal and cost nothing. Render living things in several poses,
 from the same light as the ground, and let them change.
 
-- About 400 KB fit in all. A full ground 56 KB, with 16 colours 28. A sprite of 80 x 80 with 16 colours and soft edges (`--soft`) 6 KB.
+- About 450 KB fit in all, pictures and sounds together; the build says how much is taken. A full ground 56 KB, with 16 colours 28. A sprite of 80 x 80 with 16 colours and soft edges (`--soft`) 6 KB.
 - `backdrop(&WORLD, 256)` paints the ground in 2 ms. `image`, `image_part` put sprites on it, `image_turn` turns, sizes, squashes them.
 - A full new screen takes 77 ms on the wire, a tenth of it 5. So: a rich world that stands still, and a few things in it that live. That feels faster than everything moving a bit.
 - 16 bits of colour: dithering is done for you, dark gradients still show it first.

@@ -83,4 +83,4 @@ def main():
     print(f"{N}: {im.width} x {im.height}, {n} colours, {(len(data) + (len(sd) if soft else 0)) / 1024:.0f} KB -> {out}")
 
 
-main()
+if __name__ == "__main__": main()

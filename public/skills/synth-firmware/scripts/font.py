@@ -94,4 +94,4 @@ def main():
     print(f"  caps(x, y, {n}, \"PLAY\", colour, 1, 255) puts the top of the capitals at y; a word: " + ", ".join(f"{t} = {round(font.getlength(t)) + a.spacing * len(t)} px" for t in ("PLAY", "120") if all(c in boxes for c in t)))
 
 
-main()
+if __name__ == "__main__": main()
