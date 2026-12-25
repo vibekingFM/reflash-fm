@@ -71,6 +71,22 @@ of the sound in full), but do not leave it dead.
 - **A shape in time.** Let something happen on a larger scale: after 4, 8, 16 bars. Loops that never change stop being
   heard.
 
+## What makes people stay, and what makes them furious
+
+Seen in many firmwares for this device and in what their players write:
+
+- **One sentence first, depth behind it.** The loved ones do one thing that fits in a sentence. More engines, more tracks and a cute character
+  did not save any that lacked it.
+- **The knobs are drawn as four, in the order of the hand,** with names that can be read while nothing turns. What the keys do now is on the
+  screen: note, chord, slice, drum. A modifier that is not drawn does not exist.
+- **What plays by itself needs a second layer,** or it becomes wallpaper after a week: play along with it, travel somewhere, keep a moment of it.
+- **Something of their own survives.** A loop, a progression, a preset is still there after switching off. Saving happens by itself, in silence,
+  never while something sounds and never with a frozen screen. An update keeps what the old version stored.
+- **It fails softly and says so.** Too much at once: the oldest voice goes, nothing crackles. Memory full: "loop full" on the screen, not lost notes.
+- **Never a trap.** Every firmware can be left again with any installer; the rescue mode of the base stays untouched. This is the one thing people
+  give a single star for.
+- **Never black, never deaf.** The picture stands and the keys sound within half a second of switching on, also during an intro.
+
 ## Three depths
 
 Ten seconds: key, PLAY, one knob. Ten minutes: pages, presets, recording. An hour: what two things do together, a hidden

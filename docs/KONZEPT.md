@@ -408,6 +408,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Quelle]** Grundsätze, keine Texte, aus [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT), impeccable (Apache-2.0),
   emilkowalski/skill (MIT) und web-interface-guidelines (MIT): die naheliegende Antwort benennen und ausschließen; Richtungen
   müssen sich darin unterscheiden, was die Hand tut; Startwerte auswürfeln; ein frischer Betrachter mit wenigen Funden; Korrekturen werden Regeln.
+- **[Quelle]** 2026-12-25 Auswertung der Bewertungen auf [The Firmware Hub](https://thefirmwarehub.com) (Katalog CC-BY-4.0): 20 Firmwares im Emulator angespielt, dazu
+  Notizen der Bewerter. Fast alles steht bei 5 Sternen (Mittel 4,5), deshalb zählt nur, was viele Stimmen hat oder klar beschrieben ist. Gelernt: eine Idee
+  in einem Satz, vier beschriftete Regler, PLAY ist nie leer, Selbstspieler brauchen eine zweite Ebene, Eigenes bleibt gespeichert, und nie ein Gerät
+  einsperren (einziger klarer Grund für 1 Stern). Steht in `references/instrument.md`. Die meistgeladene (sloop) ist nicht die bestbewertete.
 - **[wichtig]** Test der Lieder: `scripts/skill-tests/song.c`. Regeln des Vergleichs: `scripts/skill-tests/dreifach-test.md`.
 
 ### Skill: Übergabe Premium-Tricks
