@@ -40,7 +40,7 @@ know has to play it. If you can start another agent, a new one each time, with n
 Only afterwards compare with CONCEPT.md: if its guess of what this is differs from yours, that is the first point. Write the answer down:
 `fm1.mjs look . --fresh "clean"` or `--fresh "the points"`, fix them, look again. If you cannot start one, take a break from the code, play the
 stranger's takes in check.md in an order you have not used, judge only the pictures and numbers, and say in the handover that no second
-pair of eyes has seen it.
+pair of eyes has seen it. `check` keeps saying so too: that is a remark, not a fault, and no reason to stop earlier than six rounds.
 
 ## When it is finished
 
