@@ -26,7 +26,7 @@
   "scenes": [
    {
     "do": "tap PLAY; wait 300; tap w1; tap w5; tap w9; tap w13; wait 1500; tap b7; wait 200; tap w5; tap w13; wait 300; tap b8; tap w3; tap w7; tap w11; tap w15; wait 4000",
-    "is": "A beat from nothing while it runs: lower keys are the sixteen steps, a upper key picks the drum."
+    "is": "A beat from nothing while it runs: lower keys are the sixteen steps, an upper key picks the drum."
    },
    {
     "do": "tap b1; turn KNOB3 -20; wait 2000; turn KNOB1 +12; wait 2000; tap b8; turn KNOB1 -30; wait 3000",
