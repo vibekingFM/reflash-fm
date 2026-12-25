@@ -42,7 +42,7 @@ function answer(a, b) {
 }
 function direction(before, after) {
   const a = measure(before), b = measure(after), out = [];
-  if (!a.sounding) return "";
+  if (!a.sounding) return b.sounding ? "makes a sound" : "changes";
   if (!b.sounding) return "silent";
   const l = b.loudness - a.loudness, r = b.brightness / Math.max(1, a.brightness);
   if (Math.abs(l) > 1.5) out.push(`${l > 0 ? "+" : ""}${l.toFixed(0)} dB`);
