@@ -25,12 +25,8 @@ const onLetters = (changed: () => void) => {
 };
 
 /**
- * The emulator (our copy in public/emu) fetches the package from /api/package and takes it only over https. A local
- * http dev server cannot give it that, so there it uses the live site's copy (which answers any origin).
- */
-const FALLBACK_ORIGIN = process.env.NEXT_PUBLIC_PACKAGE_ORIGIN ?? "https://synthcoders.com";
-
-/**
+ * The player's address. Our copy of the emulator takes packages from this site only (scripts/sync-emulator.mjs), so no link
+ * can make it run a firmware from elsewhere.
  * `mhz`: the clock this firmware needs at least, as fm1-emu measured it (src/data/emulator-clocks.json).
  * The emulator applies that only to its own list; a package opened by link would start at 100 MHz
  * and stutter or stay silent, so the player asks for the faster chip itself.
@@ -71,7 +67,7 @@ export function EmulatorFrame({
   poster?: string;
   onStop: () => void;
 }) {
-  const origin = useSyncExternalStore(noSubscribe, () => (location.protocol === "https:" ? location.origin : FALLBACK_ORIGIN), () => null);
+  const origin = useSyncExternalStore(noSubscribe, () => location.origin, () => null);
 
   const frame = useRef<HTMLIFrameElement>(null);
   const wrap = useRef<HTMLDivElement>(null);

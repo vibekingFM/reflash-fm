@@ -79,8 +79,8 @@ offiziellen Firmware 016 von M-VAVE (`OFFICIAL_PACKAGES` in `src/lib/catalog.ts`
 
 `/play` listet alle Firmwares, die im Browser laufen; `/play/<brand>/<device>/<slug>` spielt eine davon. Engine ist
 [fm1-emu](https://github.com/joakimeriksson/fm1-emu) von Joakim Eriksson (MIT): Es emuliert den Chip des FM-1 bzw.
-SMK-37 und lädt dasselbe `.fwsc`-Paket wie der Installer, über `/api/package/<id>` (braucht https und CORS, darum nutzt
-ein lokaler http-Server das Paket der Live-Seite, einstellbar mit `NEXT_PUBLIC_PACKAGE_ORIGIN`). Daneben: Infos, Links,
+SMK-37 und lädt dasselbe `.fwsc`-Paket wie der Installer, über `/api/package/<id>`. Von anderen
+Seiten nimmt unser Player keine Pakete an (`scripts/sync-emulator.mjs`). Daneben: Infos, Links,
 „Install on your …“ und eine Liste zum Wechseln. Das Play-Symbol auf den Kacheln führt dorthin; die eigene Demo des
 Entwicklers bleibt auf der Detailseite als „Developer's demo“.
 

@@ -305,6 +305,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Seitenwechsel (`PageMotion.tsx`): Die alte Seite geht in 0,1 Sekunden, die neue kommt in 0,3 Sekunden mit kleinem Anheben, die
     Kopfzeile steht still. Zurück im Browser blendet auch ein. React führt normale Effekte erst nach der Animation aus; was schon
     beim Einblenden stimmen muss, etwa der Filter einer Liste, gehört in `useLayoutEffect`.
+  - Unsere Kopie des Emulators nahm mit `?package=` jede https-Adresse an. Jetzt nur noch die eigene Seite, also nur Pakete aus dem
+    Katalog (`/api/package`).
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

@@ -102,6 +102,12 @@ function patchMain(js, dir) {
     'clockOf(stored(CLOCK)) ?? clockOf(params.get("mhz"))',
     "the kept speed (main.js)",
   );
+  js = patch(
+    js,
+    '  if (url.protocol !== "https:") return null;\n',
+    "  if (url.origin !== location.origin) return null;   // (synthcoders: a link never brings a firmware from another site)\n",
+    "packages from this site only (main.js)",
+  );
   js = patch(js, "let pickedMhz = ", 'const CLOCK = params.has("package") ? `synthcoders:speed:${params.get("package").replace(/^https?:\\/\\/[^/]+/, "")}` : "fm1.mhz";\nlet pickedMhz = ', "the kept speed (main.js)");
   js = js.replace('store("fm1.mhz", pickedMhz)', "store(CLOCK, pickedMhz)").replace('store("fm1.mhz", c)', "store(CLOCK, c)").replace(', "fm1.mhz"].map((k)', ", CLOCK].map((k)");
   if (js.split('"fm1.mhz"').length !== 2) throw new Error("the emulator changed, this no longer applies: the kept speed (main.js)");

@@ -3,9 +3,9 @@
 // that runs the emulator. Every firmware boots from its whole update package (.fwsc), unpacked
 // in the wasm: a catalog entry's fetched from its author's site, or one opened from this
 // computer (M-VAVE's own: their server does not let other pages fetch it).
-import { fetchPackage, hubNewcomers, hubCardUrl } from "./fwsc.js?v=80943d6-932dc98c";
-import { SaveStore, packageHash, changedSectors, packSectors, exportSave, importSave } from "./persistence.js?v=80943d6-932dc98c";
-import { tryOutOf, loadTryOut } from "./tryout.js?v=80943d6-932dc98c";
+import { fetchPackage, hubNewcomers, hubCardUrl } from "./fwsc.js?v=80943d6-b358a69c";
+import { SaveStore, packageHash, changedSectors, packSectors, exportSave, importSave } from "./persistence.js?v=80943d6-b358a69c";
+import { tryOutOf, loadTryOut } from "./tryout.js?v=80943d6-b358a69c";
 
 const CLOCKS = [60, 80, 100, 120, 160, 200, 240];
 // The device this page is for: the FM-1 (index.html) or the SMK-37 (smk37/index.html, <html
@@ -31,7 +31,7 @@ async function needed(what, load) {
   }
 }
 const loaded = (r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r; };
-const catalog = await needed("the list of firmwares", async () => loaded(await fetch("firmwares.json?v=80943d6-932dc98c")).json());
+const catalog = await needed("the list of firmwares", async () => loaded(await fetch("firmwares.json?v=80943d6-b358a69c")).json());
 // The Hub's firmwares not in the file yet, listed last as not yet run here (none when the Hub
 // does not answer in time; the read goes on for the package fallback). The SMK-37's list is its own.
 let hubWait;
@@ -81,7 +81,7 @@ function lastPart(url) {
 function linkedFirmware(q) {
   let url;
   try { url = new URL(q.get("package")); } catch { return null; }
-  if (url.protocol !== "https:") return null;
+  if (url.origin !== location.origin) return null;   // (synthcoders: a link never brings a firmware from another site)
   const name = q.get("name") || lastPart(url).replace(/\.fwsc$/i, "");
   return { id: "link", name, version: "", author: "", license: "", about: "",
     repo: url.href, package: url.href, link: true };
@@ -130,7 +130,7 @@ const memoryRecords = new Map();
 const saveMessage = (text, failed = false) => { saveStatus.textContent = text; saveStatus.dataset.error = String(failed); };
 const saveFailure = error => saveMessage(`Not saved in browser: ${error.message}. Export a backup to keep your changes.`, true);
 
-const wasm = await needed("the emulator", async () => loaded(await fetch("fm1_web.wasm?v=80943d6-932dc98c")).arrayBuffer());   // the worklet gets its own copy
+const wasm = await needed("the emulator", async () => loaded(await fetch("fm1_web.wasm?v=80943d6-b358a69c")).arrayBuffer());   // the worklet gets its own copy
 // (the panel's instance runs no machine: its JIT import is never called)
 const ui = (await needed("the emulator", () => WebAssembly.instantiate(wasm, { env: { fm1_jit_compile: () => 0 } }))).instance.exports;
 // the panel drawn: 0 the FM-1's, 1 the SMK-37's (setBoard; the canvas takes its size)
@@ -227,7 +227,7 @@ if (themeSel) {
 // pictures of the firmwares' screens beside this page (tools/firmware_shots.py): each card's, and
 // the wall at the top; by the start of the picture's hash, so a new picture is fetched again
 let shots = {};
-try { shots = await (await fetch("shots/shots.json?v=80943d6-932dc98c")).json(); } catch { /* (no pictures here: cards without) */ }
+try { shots = await (await fetch("shots/shots.json?v=80943d6-b358a69c")).json(); } catch { /* (no pictures here: cards without) */ }
 const shotUrl = (id) => (shots[id]?.v ? `shots/${encodeURIComponent(id)}.webp?v=${shots[id].v}` : null);
 const picture = (id, cls) => {
   const img = document.createElement("img");
@@ -251,7 +251,7 @@ const UNTESTED = "New on the Hub: not yet run in the emulator, so it may not wor
 const twins = new Map();
 if (DEVICE === "fm1") {
   try {
-    for (const s of (await (await fetch("smk37/firmwares.json?v=80943d6-932dc98c")).json()).firmwares) if (s.fm1) twins.set(s.fm1, s.id);
+    for (const s of (await (await fetch("smk37/firmwares.json?v=80943d6-b358a69c")).json()).firmwares) if (s.fm1) twins.set(s.fm1, s.id);
   } catch { /* (no SMK-37 catalog next to this page: no links) */ }
 }
 {
@@ -775,7 +775,7 @@ async function set3d(on) {
   if (view3d || loading3d) return;          // (shown, or on its way: one view only)
   btn3d.disabled = true;
   try {
-    loading3d = import("./panel3d.js?v=80943d6-932dc98c").then(({ panel3d }) => panel3d(canvas));
+    loading3d = import("./panel3d.js?v=80943d6-b358a69c").then(({ panel3d }) => panel3d(canvas));
     const view = await loading3d;
     if (btn3d.getAttribute("aria-pressed") !== "true") { view.remove(); return; }
     view3d = view;
@@ -964,7 +964,7 @@ const fwKey = () => `${fw.id}@${fw.version || fw.name}`;   // (every package fro
 // holds only for the package it was measured on: another build of the firmware can need more or less.
 const minMhzOf = (f, hash) => f.minMhz && hash.slice(0, 16) === f.minMhzPackage ? f.minMhz : 0;
 const catalogMin = () => Math.max(clockOf(params.get("mhz")) ?? 0, running ? minMhzOf(fw, running.record.hash) : 0);   // (synthcoders: a link's speed is its minimum)
-const WORKLET = new URL("worklet.js?v=80943d6-932dc98c", location.href).href;
+const WORKLET = new URL("worklet.js?v=80943d6-b358a69c", location.href).href;
 // Added to the emulator's main.js (scripts/sync-emulator.mjs): the player mends its own sound.
 // When the sound breaks up although there is time to spare, this device needs a larger audio buffer. fm1-emu offers one
 // and starts the synth anew for it. Here the running synth moves over instead, so nothing that was played is lost.
