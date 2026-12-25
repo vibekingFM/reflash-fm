@@ -13,7 +13,7 @@ SDK (into `~/fw-AC79_AIoT_SDK`) if they are missing. Tell the person before the 
   person to allow it. If the pieces are already on the computer: `JIELI_TOOLCHAIN=.../toolchain`, `AC79_SDK=...`,
   `DINGHY_DIR=...` point to them.
 - **The test tool** downloads its emulator once from synthcoders.com (4 MB). Without network: `FM1_EMU_WASM=/path/fm1_web.wasm`.
-- `fm1.mjs` needs nothing else installed. `check` takes half a minute to a minute and uses all processor cores but one.
+- `fm1.mjs` needs nothing else installed. `check` takes one to four minutes and uses all processor cores but one.
 - Shell scripts with Windows line endings do not run: `.gitattributes` with `*.sh text eol=lf`.
 - **Seeing it live:** the player on synthcoders.com opens a `.fwsc` from the computer. The person can play it there with
   mouse, keyboard and sound before anything is installed. Offer that as soon as it is worth it.

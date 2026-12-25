@@ -5,7 +5,8 @@
  *   kit.kind = KIT_HARD;                     another kit, the settings stay
  *   drum_hit(&kit, DR_KICK, 110);            velocity 1..127; from the sequencer or a key, inside the audio interrupt
  *   kit_tick(&kit, &l, &r);                  every sample: adds the drums to l and r
- *   kit.d[DR_SNARE].tune / .decay / .tone / .level / .pan   0..1023 each, 512 = as designed (pan: middle); change them any time
+ *   kit.d[DR_SNARE].tune / .decay / .tone / .level / .pan   0..1023 each, 512 = as designed (pan: middle); change them any time.
+ *                                            level goes up steeply: 724 is twice as loud, 1023 four times. Loud hats push the whole mix down in the bus: 600 is a lot
  *   kit.kick                                 the kick's share of the last sample: take it off before you send the drums into a room
  *   kit.duck                                 0..32767: how hard the kick is hitting now; multiply the rest of the music
  *                                            with (32767 - kit.duck * amount) and it breathes with the kick */

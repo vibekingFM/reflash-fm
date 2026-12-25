@@ -8,6 +8,7 @@
 //   wait 500 · master 600 (0..1023) · midi 90 3C 64
 //   tempo 120                from here on lengths may be in beats: keys C3 for 2b, play C4 E4 every 0.5b, wait 4b
 //   beat 16                  wait until the 16th beat after the last tap on PLAY: what follows lands in time
+//   power                    off and on again: only what the firmware has saved is still there (give it 5 s to save before)
 //   shot name                keep the screen as it is now, or as it was while the keys of the step before were down.
 //                            Every step keeps one anyway; as soon as there is a shot, the sheet shows only those
 //
@@ -34,8 +35,9 @@ export function parse(text) {
     else if (v === "beat") s.at = number(rest[0], "the beat") * 60000 / tempo;
     else if (v === "master") s.n = number(rest[0], "the position (0..1023)");
     else if (v === "midi") s.bytes = rest.map((h) => parseInt(h, 16));
+    else if (v === "power") ;
     else if (v === "shot") s.name = rest.join(" ");
-    else throw new Error(`"${line}": unknown step. Use tap, keys, play, turn, hold, release, wait, tempo, beat, master, midi or shot.`);
+    else throw new Error(`"${line}": unknown step. Use tap, keys, play, turn, hold, release, wait, tempo, beat, master, midi, power or shot.`);
     if (s.names && !s.names.length) throw new Error(`"${line}": which control? ${ALL_CONTROLS.join(" ")}`);
     s.names?.forEach(control);
     steps.push(s);
@@ -62,6 +64,7 @@ export function play(machine, steps, { slice = Infinity, onSlice } = {}) {
     else if (s.v === "master") { machine.turn("master", s.n); run(60); }
     else if (s.v === "midi") { machine.midi(s.bytes); run(5); }
     else if (s.v === "wait") run(s.ms);
+    else if (s.v === "power") { held.clear(); machine.power(); run(2500); }
     else if (s.v === "beat") run(Math.max(0, s.at - (at - started) * 1000 / RATE));
     log.push({ line: s.line, v: s.v, name: s.name, names: s.names, from, off: off ?? at, to: at, screen: screen ?? (s.v === "shot" && log.at(-1)?.v === "keys" ? log.at(-1).screen : machine.screen()), lights: machine.lights() });
     if (machine.halted) break;

@@ -12,6 +12,7 @@ Play these takes and look at every image and number. Imagine somebody who found 
 node tools/fm1/fm1.mjs play . "wait 1500; keys C4 for 900; wait 900; keys F3 for 900; wait 900; keys G5 for 900; wait 900"
 node tools/fm1/fm1.mjs play . "keys C4 E4 G4 for 1500; turn KNOB1 +25; keys C4 E4 G4 for 1500; turn KNOB1 -50; keys C4 E4 G4 for 1500"
 node tools/fm1/fm1.mjs play . "tap PLAY; wait 8000; play C4 E4 G4 A4 G4 E4 every 250; wait 3000; tap PLAY; wait 2500"
+node tools/fm1/fm1.mjs play . "turn PRESETS +2; turn KNOB1 +30; wait 6000; shot before; power; shot after; keys C4 for 900"   # power = off and on
 ```
 
 - After switching on: do I know what this is? Do I want to touch it?
@@ -32,6 +33,8 @@ node tools/fm1/fm1.mjs play . "tap PLAY; wait 8000; play C4 E4 G4 A4 G4 E4 every
 ## Before it goes to anyone
 
 - [ ] `check` finds nothing more, and every "Look at" is on purpose
+- [ ] the same with everything on: `check . --busy "tap PLAY; tap b1 b2 b3; keys C4 E4 G4 B4 for 2000"` (your own busiest moment:
+      all parts, a recorded loop, a fill, a chord)
 - [ ] `sh tests/run_tests.sh` passes: the way to other firmwares stays open
 - [ ] all presets heard with `tour`, levels within 4 dB, each with a reason
 - [ ] `controls.json` is true for every page, in words a child understands; `start` names the best first touch

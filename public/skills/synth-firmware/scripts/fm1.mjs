@@ -14,7 +14,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              the person. --title, --line "what it is", --lang de
   check  PROJECT                             everything that must be right before anyone gets it
 
-Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)
+Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)   --busy "steps" (check: your busiest moment, with everything on)
 Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +12; hold FX; release FX;
          wait 500; master 600; shot name (then the sheet shows only the shots); tempo 120; beat 16
          Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
@@ -86,7 +86,7 @@ function report(r) {
   if (pages.length) { say(); say("Pages (buttons that change the picture), and what the knobs do there"); for (const p of pages) say(`  ${LABEL(p.id).padEnd(6)} lit: ${p.lit.map(LABEL).join(" ") || "none"}; ${Object.entries(p.knobs).map(([k, v]) => `${LABEL(k)} ${v.join("+") || "nothing"}`).join(", ")}`); }
 }
 async function doProbe(fwPath = rest[0], dir = opt.out ?? "preview", full = false) {
-  const fw = firmware(fwPath), r = await probe(fw.bytes, { full });
+  const fw = firmware(fwPath), r = await probe(fw.bytes, { full, busy: opt.busy });
   if (r.rows.length) {
     report(r);
     const items = [{ fb: r.first, label: "switched on" }, ...r.pages.map((p) => ({ fb: p.screen, label: `after ${LABEL(p.id)}`, note: `lit: ${p.lit.map(LABEL).join(" ") || "none"}` })), ...r.wild.map((fb) => ({ fb, label: "after wild playing" }))];
@@ -153,7 +153,7 @@ async function doCheck() {
   const dir = rest[0] ?? ".", has = (...f) => f.map((x) => path.join(dir, x)).find(existsSync);
   const r = await doProbe(dir, opt.out ?? path.join(dir, "preview"), true), bad = [...r.problems], hint = [...r.notes];
   if (r.rows.length) {
-    say(`Processor: the busiest moment (PLAY running, 8 keys held) still plays without gaps at ${r.mhz} of 240 MHz.`);
+    if (r.mhz <= 240) say(`Processor: the busiest moment (${opt.busy ? "your steps" : "PLAY running, 8 keys held"}) still plays without gaps at ${r.mhz} of 240 MHz.`);
     const m = await Machine.boot(r.fw.bytes); m.run(2500);
     const s = measure(play(m, parse("tap PLAY; wait 1500; keys C4 E4 G4 for 1500; keys F3 A3 C4 E4 G4 B4 D5 for 1500; wait 500")).sound);
     say(`Played hard: ${words(s)}`);

@@ -5,6 +5,7 @@ import os from "node:os";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import { fileURLToPath } from "node:url";
 import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, Machine, RATE } from "./machine.mjs";
+import { parse, play } from "./take.mjs";
 import { apart, colour, difference, loop, measure, mono, rms } from "./sound.mjs";
 
 const KNOBS = Object.keys(ENCODERS), CHORD = ["c4", "e4", "g4"], WAKE = 2600;
@@ -71,6 +72,13 @@ const PARTS = {
     m.run(Math.max(200, WAKE - m.ms));
     const first = m.screen(), all = moments(m);
     return { boot: picture, first, playStarts: "playing" in all, selfPlaying: heard(moment(m, all.idle).sound) };
+  },
+  /** Everything set differently, switched off and on: does it still start, does anything stay? */
+  async again(pkg) {
+    const m = await wake(pkg); for (const k of ["presets", "knob1", "knob2", "knob3", "knob4"]) { m.turn(k, k === "presets" ? 1 : 9); m.run(150); }
+    tapAll(m, "save"); m.run(6000); const kept = m.power(); m.run(2500); if (m.halted) return { halted: true, kept };
+    const calm = m.save(); let sounds = false; for (const n of ["c4", "w1", "w5", "b1", "play"]) { m.restore(calm); m.press(n); sounds ||= heard(m.run(700)); }
+    return { kept, sounds };
   },
   async otherChip(pkg) { return (await wake(pkg, { chip: "uc25hq80" })).halted; },
   async keys(pkg, ids) {
@@ -182,8 +190,9 @@ const PARTS = {
     return { screen, problem: "After wild playing and letting go of everything the sound never ends, not even with PLAY. Hanging notes?" };
   },
   /** Does the busiest moment play without gaps at this clock? */
-  async clean(pkg, mhz) {
+  async clean(pkg, { mhz, busy }) {
     const m = await wake(pkg, { mhz });
+    if (busy) { const was = m.starved; play(m, parse(busy)); return m.starved === was; }
     tapAll(m, "play"); for (const n of ["f3", "a3", "c4", "e4", "g4", "b4", "d5", "g5"]) m.press(n);
     m.run(300); const before = m.starved; m.run(1200);
     return m.starved === before;
@@ -207,10 +216,10 @@ async function together(pkg, jobs) {
 const split = (list, n) => Array.from({ length: n }, (_, i) => list.filter((_, k) => k % n === i)).filter((l) => l.length);
 
 /** full: also the processor's room and the other flash chip (for `check`). */
-export async function probe(pkg, { full = false } = {}) {
+export async function probe(pkg, { full = false, busy } = {}) {
   const speeds = full ? [80, 120, 160, 200, 240] : [], ids = [...BUTTONS, ...KNOBS, "master"];
   const jobs = [["start"], ["wild", 7], ["wild", 99], ...split(KEYS.map((k) => k.id), 2).map((l) => ["keys", l]), ...split(ids, 4).map((l) => ["controls", l]),
-    ...split(KNOBS, 2).map((l) => ["extremes", l]), ...split(BUTTONS, 5).map((l) => ["pages", l]), ...speeds.map((s) => ["clean", s]), ...(full ? [["otherChip"], ["music"], ["presets"]] : [])];
+    ...split(KNOBS, 2).map((l) => ["extremes", l]), ...split(BUTTONS, 5).map((l) => ["pages", l]), ...speeds.map((s) => ["clean", { mhz: s, busy }]), ...(full ? [["otherChip"], ["again"], ["music"], ["presets"]] : [])];
   const done = await together(pkg, jobs), get = (part) => done.filter((_, i) => jobs[i][0] === part), start = get("start")[0];
   const out = { ...start, problems: [], notes: [], rows: [], pages: [] }, problem = (s) => out.problems.push(s), note = (s) => out.notes.push(s);
   if (start.fatal) { problem(start.fatal); return out; }
@@ -259,8 +268,12 @@ export async function probe(pkg, { full = false } = {}) {
     if (twins.length > 1) note(`Neighbouring PRESETS that sound almost alike with a held chord: ${twins.join(", ")}.`);
     if (levels.length > 2 && levels.at(-1) - levels[0] > 7) note(`PRESETS differ by ${(levels.at(-1) - levels[0]).toFixed(0)} dB in loudness. Within 4 nobody reaches for the volume.`);
     out.music = music; out.sounds = sounds;
+    const [again] = get("again");
+    if (again.halted) problem("With other settings saved, switched off and on again, it crashes. Check every saved value before using it.");
+    else if (!again.sounds) problem("With other settings saved, switched off and on again, it stays silent.");
+    else if (!again.kept) note("After switching off and on everything is as on the first day: sound, tempo and knobs are not kept (fm1_flash_write, a few seconds after the last change).");
     if (get("otherChip")[0]) problem("It crashes on FM-1s with the other flash chip (UC25HQ80).");
-    if (out.mhz > 200) problem("The sound breaks up in the busiest moment (PLAY running, 8 keys held): too much work for the processor. Fewer voices or cheaper effects.");
+    if (out.mhz > 200) problem(`The sound breaks up in the busiest moment (${busy ? "your steps" : "PLAY running, 8 keys held"}): too much work for the processor. Fewer voices or cheaper effects.`);
     else if (out.mhz > 160) note("Little room: in the busiest moment more than two thirds of the processor are in use.");
   }
   return out;

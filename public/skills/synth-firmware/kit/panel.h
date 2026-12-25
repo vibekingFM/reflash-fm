@@ -1,5 +1,6 @@
 /* panel.h: the hands' side of the synth without any look of its own. Public domain (CC0-1.0).
- * Include after platform.c and synth.h; what KEY_NOTE and KEY_SPECIAL call has to be declared before this line.
+ * Include after platform.c and synth.h; what KEY_NOTE and KEY_SPECIAL call has to be declared before this line
+ * (one line such as "static int32_t my_special(uint32_t k, uint32_t down);" is enough, the function itself can follow later).
  *
  * Two worlds that must not wait for each other:
  *   the audio interrupt   everything you hear: keys, sequencer, voices, drums. 172 times a second, always on time.

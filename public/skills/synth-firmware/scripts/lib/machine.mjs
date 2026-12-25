@@ -62,7 +62,12 @@ export class Machine {
   static async boot(pkg, { mhz = 240, chip = "p25q80" } = {}) {
     const m = new Machine();
     Machine.module ??= await WebAssembly.compile(await coreBytes());
-    let x, next;
+    m.mhz = mhz; m.chip = chip; m.pkg = pkg; m.samples = 0; m.missed = 0; m.pot = 1023; m.lit = new Float32Array(41);
+    m.#start();
+    return m;
+  }
+  #start(sectors) {
+    const m = this, { pkg, mhz, chip } = m; let x, next;
     const env = {
       fm1_jit_compile(ptr, len, hRead, hWrite, hOp) {
         try {
@@ -76,26 +81,32 @@ export class Machine {
         } catch { return 0; }
       },
     };
-    x = (await WebAssembly.instantiate(Machine.module, { env })).exports;
+    x = new WebAssembly.Instance(Machine.module, { env }).exports;
     m.x = x;
-    m.mhz = mhz;
     x.fm1_jit(1, 0);
     x.fm1_flash_part(chip === "uc25hq80" ? 1 : 0);
     x.fm1_ahead(0);
     x.fm1_lcd_timed(1);                                    // the screen as slow as the real one: 77 ms for a full picture
-    const p = x.fm1_alloc(pkg.length);
-    new Uint8Array(x.memory.buffer, p, pkg.length).set(pkg);
-    if (x.fm1_boot_fwsc(p, pkg.length, 0, 0, mhz) !== 0) throw new Error("not an FM-1 update package (.fwsc)");
-    x.fm1_pot(1023);
+    const put = (b) => { const p = x.fm1_alloc(b.length); new Uint8Array(x.memory.buffer, p, b.length).set(b); return p; };
+    if (x.fm1_boot_fwsc(put(pkg), pkg.length, 0, 0, mhz) !== 0) throw new Error("not an FM-1 update package (.fwsc)");
+    if (sectors?.length && x.fm1_flash_restore(put(sectors), sectors.length) !== 0) throw new Error("the emulated flash could not be put back");
+    x.fm1_pot(m.pot);
     m.board = x.fm1_board();
-    m.samples = 0;
-    m.lit = new Float32Array(41);
-    return m;
+    m.playing = false;
   }
+
+  /** What the firmware has written into the flash since it was installed: [number, 4096 bytes] per sector. */
+  written() {
+    const x = this.x, n = x.fm1_flash_len(), all = new Uint8Array(x.memory.buffer), was = all.subarray(x.fm1_flash_base(), x.fm1_flash_base() + n), is = all.subarray(x.fm1_flash(), x.fm1_flash() + n), out = [];
+    for (let at = 0; at < n; at += 4096) if (is.subarray(at, at + 4096).some((v, i) => v !== was[at + i])) { const s = new Uint8Array(4100); new DataView(s.buffer).setUint32(0, at, true); s.set(is.subarray(at, at + 4096), 4); out.push(s); }
+    return out;
+  }
+  /** Off and on again: only the flash survives, as on the real one. */
+  power() { this.missed += this.x.fm1_starved(); const s = this.written(); this.#start(Buffer.concat(s)); return s.length; }
 
   get ms() { return this.x.fm1_ms(); }
   get halted() { return this.x.fm1_halted() !== 0; }
-  get starved() { return this.x.fm1_starved(); }
+  get starved() { return this.missed + this.x.fm1_starved(); }
 
   /** Runs for `ms`; returns the sound as interleaved floats (zeros before the firmware starts its audio). */
   run(ms) {
@@ -129,7 +140,7 @@ export class Machine {
   }
   turn(name, clicks) {
     const c = control(name);
-    if (c.pot) this.x.fm1_pot(clicks);
+    if (c.pot) this.x.fm1_pot(this.pot = clicks);
     else if (c.enc !== undefined) this.x.fm1_enc(c.enc, clicks);
     else throw new Error(`${name} is no knob`);
   }

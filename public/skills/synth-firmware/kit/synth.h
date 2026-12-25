@@ -225,7 +225,8 @@ SKI int32_t str_tick(str_t *s)
     return s->kill.v ? q15(a, s->kill.v >> 15) : a;
 }
 
-/* ---- space. Each effect keeps its memory in the pool: only what you call is linked. */
+/* ---- space. Each effect keeps its memory in the pool: only what you call is linked. There is ONE echo and ONE hall: call each
+ * once per sample and send everything into it, each sound as much as it needs (x = clap / 2 + acid / 4 + ...). Twice a sample is a mess. */
 #ifndef ECHO_LEN
 #define ECHO_LEN 24000u                                 /* per side: 544 ms, three sixteenths down to 83 BPM; longer times are halved. 2 x 2 bytes each: 96 KB */
 #endif
