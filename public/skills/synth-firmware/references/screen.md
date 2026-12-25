@@ -45,7 +45,9 @@ decided anything.
   When you show what they do, use the same order, and only show all four when it helps. While one is turned, show that
   one big and let the rest step back.
 - Bleed off the edges, overlap, vary the sizes. Four equal boxes are a form, not a picture.
-- Keep 8 px of air to the edge for anything that must be read.
+- Keep 8 px of air to the edge for anything that must be read. Whatever changes (messages, names, song words) goes through `words()`,
+  which breaks it into lines, and gets looked at with its longest text: a word cut off at the edge is the first thing a stranger sees.
+- A panel or a message never stays over the picture by itself, and never two at once: the newer one replaces the older.
 - The other pages belong to the same world: the same light, another corner of it. Not a table on black.
 
 ## Movement

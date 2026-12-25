@@ -119,7 +119,7 @@ static void draw(void)
     paint_begin(RGB(20, 20, 24));
     text(120, 40, &FONT_L, "@NAME@", RGB(120, 120, 130), 1, 255);
     text(120, 80, &FONT_S, "PLACEHOLDER PICTURE", RGB(255, 60, 60), 1, 255);
-    text(120, 110, &FONT_S, page ? PAGES[page].name : SOUNDS[sound].name, C_WHITE, 1, 255);
+    words(120, 118, 220, &FONT_S, page ? PAGES[page].name : SOUNDS[sound].name, C_WHITE, 255);       /* breaks what is too long */
     if (later_waits(&beat_next)) { char b[24]; put_i(put_s(b, "NEXT BEAT IN "), later_beats(&beat_next)); text(120, 180, &FONT_S, b, C_WHITE, 1, 255); }
     if (touched && fm1_ms - touched_ms < 900u) { char b[24]; put_i(put_s(put_s(b, touched->label), " "), touched->hi - touched->lo > 300 ? knob_percent(touched) : *touched->v); text(120, 150, &FONT_L, b, C_WHITE, 1, 255); }
     paint_show();

@@ -228,6 +228,25 @@ PT int32_t text(int32_t x, int32_t y, const felucca_font_t *f, const char *s, ui
 /* For fonts from font.py: y is the top of the capitals, whatever else is in the font (with umlauts a line starts higher up). F_BIG_CAP is their height.
  * In the middle of a box: caps(x, y + (h - F_BIG_CAP) / 2, F_BIG, "PLAY", c, 1, 255); */
 #define caps(x, y, F, s, c, align, a) text(x, (y) - (F##_TOP), &F, s, c, align, a)
+/* Words that change (messages, song and sound names, lyrics) never run out of the picture: broken between words into lines of at most w pixels,
+ * all of them centred on x, the block centred on y. Returns the lines. words(120, 200, 224, &F_BIG, message, c, 255); */
+PT int32_t words(int32_t x, int32_t y, int32_t w, const felucca_font_t *f, const char *s, uint32_t c, uint32_t a)
+{
+    char b[64]; int32_t pass, n = 0, k, i; const char *p, *q, *e;
+    while (*s == ' ') s++;
+    for (pass = 0; pass < 2; pass++, n = k) for (p = s, k = 0; *p; k++) {
+        for (e = q = p; *q; ) {                         /* one more word, as long as the line holds it */
+            while (*q && *q != ' ') q++;
+            for (i = 0; p + i < q && i < 63; i++) b[i] = p[i];
+            b[i] = 0; if (e != p && text_wide(f, b) > w) break;
+            e = q; while (*q == ' ') q++;
+        }
+        for (i = 0; p + i < e && i < 63; i++) b[i] = p[i];
+        b[i] = 0; if (pass) text(x, y - n * f->h / 2 + k * f->h, f, b, c, 1, a);
+        for (p = e; *p == ' '; ) p++;
+    }
+    return n;
+}
 PT char *put_s(char *p, const char *s) { while (*s) *p++ = *s++; *p = 0; return p; }     /* p = put_s(buf, "BPM "); p = put_i(p, 120); */
 PT char *put_i(char *p, int32_t v)
 {
