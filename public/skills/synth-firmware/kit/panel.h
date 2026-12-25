@@ -65,7 +65,8 @@ SK int knobs_poll(const knob_t *k, uint32_t n)
     return any;
 }
 SK int32_t knob_percent(const knob_t *k) { return (*k->v - k->lo) * 100 / (k->hi > k->lo ? k->hi - k->lo : 1); }
-/* takes a volatile setting to the sound without steps: call once per block, use the result for the block */
+/* takes a volatile setting to the sound without steps. Once per app_audio: static int32_t s; int32_t c = smooth(&s, cutoff);
+ * Use what it returns. s is its own memory, 256 times larger: read as a value it makes nothing but noise. */
 SKI int32_t smooth(int32_t *s, int32_t to) { *s += ((to << 8) - *s) >> 3; if (((to << 8) - *s) >> 3 == 0) *s = to << 8; return *s >> 8; }
 
 /* ---- pages. The first one is where you play; the others open with their button and close with it or with HOME.

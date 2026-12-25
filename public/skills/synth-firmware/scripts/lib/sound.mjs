@@ -97,6 +97,7 @@ export const words = (r) => r.sounding === 0 ? "silent the whole time" :
   `on a small speaker ${(r.loudness + r.small).toFixed(1)}, bass/low/mid/high ${r.bands.join("/")} %, brightness ${Math.round(r.brightness)} Hz, stereo ${r.width < 0.02 ? "none (mono)" : r.width.toFixed(2)}` +
   (r.clipped > 0.5 ? `, CLIPPING for ${r.clipped.toFixed(1)} ms` : "") + (r.dc > 0.02 ? `, DC OFFSET ${r.dc.toFixed(3)}` : "");
 
+const pitch = (f) => { const n = Math.round(69 + 12 * Math.log2(f / 440)); return ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"][((n % 12) + 12) % 12] + (Math.floor(n / 12) - 1); };
 /** One note or hit: how it starts, moves and ends. `hz` is the pitch asked for, if one note was played. */
 export function describe(st, from, off, to, hz) {
   const m = mono(st), step = 220, env = [];
@@ -115,13 +116,17 @@ export function describe(st, from, off, to, hz) {
   const parts = [`starts ${ms(first)} ms after the press`, `attack ${ms(Math.max(0, at - first))} ms`, `peak level ${db(top).toFixed(0)} dB`];
   parts.push(held < top * 0.05 ? "gone before the release" : `${(db(held) - db(top)).toFixed(0)} dB when released`);
   parts.push(end >= env.length ? "still sounding at the end of this step" : `gone ${ms(Math.max(0, end - offAt))} ms after the release`);
-  parts.push(`strongest at ${f.toFixed(f < 200 ? 1 : 0)} Hz`, `brightness ${b0} -> ${b1} Hz`);
+  parts.push(`strongest at ${f.toFixed(f < 200 ? 1 : 0)} Hz (${pitch(f)})`, `brightness ${b0} -> ${b1} Hz`);
   if (hz) {
     // Everything that is no harmonic of the note, or of the octave under it: noise, wide detune, FM, or aliasing.
     let on = 0, all = 0;
     for (let i = 8; i < sp.length; i++) { const q = (i * RATE) / n, r = q / (hz / 2), e = sp[i] ** 2, near = Math.abs(r - Math.round(r)) * (hz / 2); all += e; if (near < 6 + q * 0.004) on += e; }
-    parts.push(`${Math.round(100 * (1 - on / (all || 1)))} % of it outside the note's harmonics`);
+    const off = Math.round(100 * (1 - on / (all || 1)));
+    parts.push(off < 40 ? `${off} % of it outside the note's harmonics` : "not the key's own pitch: right for a mapped key, a chord or a drum");
   }
+  const lo = Math.round(300 * n / RATE), hi = Math.round(12000 * n / RATE); let g = 0, e = 0;
+  for (let i = lo; i < hi; i++) { g += Math.log(sp[i] ** 2 + 1e-20); e += sp[i] ** 2; }
+  if (Math.exp(g / (hi - lo)) / (e / (hi - lo) + 1e-20) > 0.2) parts.push("HISS: mostly noise, no note");      // (0.56 = pure noise, a tone is far under 0.01)
   return parts.join(", ");
 }
 

@@ -51,7 +51,7 @@ sound and [references/screen.md](references/screen.md) before the picture. After
 ./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; keys C4 E4 G4 for 1500; tap PLAY; wait 4000"
 ```
 
-  It answers with numbers per note, `sheet.png` (the screen after every step) and `sound.png` (the sound as a picture).
+  It answers with numbers per note, `sheet.png` (the screen after every step; with `shot name` in it only those) and `sound.png` (the sound as a picture).
   **Open both images.** You cannot hear, but you can see silence, clicks, mud and harshness once you know what to look for.
 
 **5. Loop until it is good.** `node tools/fm1/fm1.mjs check .` presses and turns everything the way a curious stranger

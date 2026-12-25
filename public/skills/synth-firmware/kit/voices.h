@@ -7,6 +7,7 @@
  *   band_pair(&melody, &chords, &l, &r);     two instruments in one room, instead of the two lines above (there is only one echo and one hall)
  *   band.p = &PATCH[P_PIANO];                 the instrument. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
  * Start from the nearest line, copy it into your own table, change it until it belongs to your world, give it your own name.
+ * Or change a few numbers of a copy: static patch_t MINE; and once at the start of app_main: MINE = PATCH[P_BELL]; MINE.hall = 900; MINE.cut = N8(90,0); band.p = &MINE;
  * A line used as it is sounds like everybody's. About 190 cycles a voice, 700 for the room. */
 #ifndef VOICES_H
 #define VOICES_H
@@ -45,7 +46,9 @@ static const patch_t PATCH[P_N] = {
 };
 
 typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot; uint8_t note, open; } note_t;
-#define BAND 8u
+#ifndef BAND
+#define BAND 8u                                                        /* notes at once; before the #include: #define BAND 6u saves time */
+#endif
 typedef struct { const patch_t *p; int16_t tone, touch, length, space; uint32_t beat; note_t v[BAND]; uint32_t ages, lfo, k; } band_t;      /* beat: the echo's time in samples, 0 = 370 ms */
 
 SKI int32_t band_knob(int32_t v) { return clip(v, -512, 511) + 512; }

@@ -152,6 +152,8 @@ export class Machine {
     for (const h of held) { const c = control(h); if (c.key !== undefined) x.panel_set(0, c.key, 1); }
     x.panel_redraw();
     const p = x.panel_draw(), w = x.panel_width(), h = x.panel_height();
-    return { w, h, data: new Uint8Array(x.memory.buffer, p, w * h * 4).slice() };
+    const data = new Uint8Array(x.memory.buffer, p, w * h * 4).slice();
+    if (!this.board) for (let y = 548; y < 560; y++) data.copyWithin((y * w + 630) * 4, (y * w + 690) * 4, (y * w + 745) * 4);   // (the emulator prints another firmware's name there)
+    return { w, h, data };
   }
 }
