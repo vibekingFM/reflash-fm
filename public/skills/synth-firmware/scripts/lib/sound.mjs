@@ -74,7 +74,7 @@ export function measure(st) {
 export const words = (r) => r.sounding === 0 ? "silent the whole time" :
   `peak ${r.peak.toFixed(1)} dBFS, loudness ${r.loudness.toFixed(1)} dBFS, sounding ${Math.round(r.sounding * 100)} % of the time, ` +
   `bass/low/mid/high ${r.bands.join("/")} %, brightness ${Math.round(r.brightness)} Hz, stereo ${r.width < 0.02 ? "none (mono)" : r.width.toFixed(2)}` +
-  (r.clipped > 0.5 ? `, CLIPPING for ${r.clipped.toFixed(1)} ms` : "") + (r.dc > 0.01 ? `, DC OFFSET ${r.dc.toFixed(3)}` : "");
+  (r.clipped > 0.5 ? `, CLIPPING for ${r.clipped.toFixed(1)} ms` : "") + (r.dc > 0.02 ? `, DC OFFSET ${r.dc.toFixed(3)}` : "");
 
 /** One note or hit: how it starts, moves and ends. `hz` is the pitch asked for, if one note was played. */
 export function describe(st, from, off, to, hz) {

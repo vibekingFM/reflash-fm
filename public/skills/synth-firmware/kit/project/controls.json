@@ -1,0 +1,9 @@
+{
+  "format": "synthcoders-controls/1",
+  "device": "m-vave/fm-1",
+  "name": "@Name@",
+  "start": "",
+  "pages": [
+    { "id": "main", "name": "PLAY", "controls": [] }
+  ]
+}

@@ -11,7 +11,7 @@ const KNOBS = Object.keys(ENCODERS), CHORD = ["c4", "e4", "g4"], WAKE = 2600;
 export const LABEL = (id) => ({ oct_down: "OCT-", oct_up: "OCT+" })[id] ?? id.toUpperCase();
 const pixels = (a, b) => { let n = 0; for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) n++; return n; };
 // (a light that is fully on reads about 0.09: the rows take turns; a glowing one 0.004)
-const lights = (a, b) => a.some((v, i) => Math.abs(v - b[i]) > 0.03);
+const lights = (a, b) => a.some((v, i) => Math.abs(v - b[i]) > 0.006);
 const heard = (st) => rms(mono(st)) > 0.002;
 const join = (parts) => { const all = new Float32Array(parts.reduce((a, p) => a + p.length, 0)); let at = 0; for (const p of parts) { all.set(p, at); at += p.length; } return all; };
 
@@ -118,7 +118,7 @@ const PARTS = {
     const m = await wake(pkg), idle = m.save(), home = moment(m, idle).screens.at(-1), away = (s) => pixels(s, home) > 2500;
     return ids.map((id) => {
       m.restore(idle); tapAll(m, id);
-      const screen = m.screen(), lit = BUTTONS.filter((_, i) => m.lights()[i] > 0.045), page = { id, screen, lit };
+      const screen = m.screen(), lit = BUTTONS.filter((_, i) => m.lights()[i] > 0.045), weak = BUTTONS.filter((_, i) => m.lights()[i] > 0.007 && m.lights()[i] <= 0.045), page = { id, screen, lit, weak };
       if (!away(screen) || id === "play" || id === "home") return page;
       const here = m.save();
       for (const n of CHORD) m.press(n); m.run(300);
@@ -191,18 +191,22 @@ export async function probe(pkg, { full = false } = {}) {
   if (out.latency > 35) note(`A key needs ${out.latency.toFixed(0)} ms to sound. Under 25 feels immediate.`);
 
   const rows = get("controls").flat(); out.rows = ids.map((id) => rows.find((r) => r.id === id));
+  const pages = get("pages").flat(), leads = pages.some((p) => p.home);            // HOME on the first screen may do nothing, if it leads back there
+  if (leads) for (const r of out.rows) if (r.id === "home" && r.dead) { r.dead = false; r.how = "leads back to the first screen"; }
   const dead = out.rows.filter((r) => r.dead && r.id !== "master").map((r) => LABEL(r.id));
   if (dead.length) problem(`Dead controls (no answer on the screen, in the lights or in the sound): ${dead.join(", ")}.`);
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
   for (const e of get("extremes").flat()) e.problem ? problem(e.problem) : note(e.note);
 
-  const pages = get("pages").flat(); out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
+  out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {
     const idle = ["knob1", "knob2", "knob3", "knob4"].filter((k) => !p.knobs[k].length);
     if (idle.length) note(`On the page of ${LABEL(p.id)}, ${idle.map(LABEL).join(", ")} ${idle.length > 1 ? "do" : "does"} nothing.`);
     if (!p.home && !p.again) problem(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
     else if (!p.home) note(`HOME does not lead back from the page of ${LABEL(p.id)}.`);
   }
+  const weak = [...new Set(out.pages.flatMap((p) => p.weak))];
+  if (weak.length) note(`The lights of ${weak.map(LABEL).join(", ")} are on only part of the time, so they look dim or flicker. Decide what is lit first, then set each light once per loop.`);
   const wild = get("wild"); out.wild = wild.map((w) => w.screen).filter(Boolean);
   for (const w of new Set(wild.map((x) => x.problem).filter(Boolean))) problem(w);
   if (full) {

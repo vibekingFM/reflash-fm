@@ -4,6 +4,9 @@
  * What you hear is in app_audio (the audio interrupt), what you see and touch is in app_main. Nothing in here is sacred
  * except that split. Kit: synth.h (sound), drums.h, music.h, panel.h (keys, knobs, lights), paint.h (picture). */
 #include <stdint.h>
+#define APP_NAME "@NAME@"
+#define BACKUP_TAG0 '@TAG0@'
+#define BACKUP_TAG1 '@TAG1@'
 static void app_idle(void);
 static void clock_rt(uint32_t st);
 #define LCD_IDLE app_idle
@@ -86,11 +89,35 @@ static void app_audio(int32_t *out, uint32_t n)
     bus_glue(out, n, 150);
 }
 
-/* ==== what survives switching off */
+/* ==== sounds to start from (PRESETS steps through them). What the knobs change is everything a sound is. */
+typedef struct { const char *name; int16_t tone, bite, len, space; } sound_t;
+static const sound_t SOUNDS[] = {{"PLAIN", 520, 180, 420, 300}, {"SHORT", 640, 420, 60, 160}, {"LONG", 380, 120, 1000, 800}};
+#define NSOUNDS ((int32_t)(sizeof SOUNDS / sizeof *SOUNDS))
+static volatile int16_t sound;
+static void sound_load(int32_t i) { const sound_t *q = &SOUNDS[i]; sound = (int16_t)i; tone = q->tone; bite = q->bite; len = q->len; space = q->space; }
+
+/* ==== the controls: one row per page */
+static volatile int16_t channel, follow = 1;            /* MIDI: channel 0 = all; follow = take the tempo of a MIDI clock when there is one */
+static const knob_t MAIN[] = {{ENC_KNOB1, "TONE", &tone, 0, 1023, 12}, {ENC_KNOB2, "BITE", &bite, 0, 1000, 12}, {ENC_KNOB3, "LENGTH", &len, 0, 1023, 12},
+                              {ENC_KNOB4, "SPACE", &space, 0, 1023, 12}, {ENC_SELECT, "TEMPO", &tempo, 40, 240, 1}};
+static const knob_t GLOBAL[] = {{ENC_KNOB1, "CHANNEL", &channel, 0, 16, 1}, {ENC_KNOB2, "FOLLOW", &follow, 0, 1, 1}, {ENC_SELECT, "TEMPO", &tempo, 40, 240, 1}};
+static const page_t PAGES[] = {{NO_BTN, "PLAY", MAIN, 5}, {BTN_GLO, "GLOBAL", GLOBAL, 3}};
+#define NPAGES (sizeof PAGES / sizeof *PAGES)
+
+/* ==== what survives switching off: every value in KEEP. Add yours at the end; count SET_VER up when an old one changes its meaning */
 #define SET_VER 1u
-static struct { uint8_t ver, oct; int16_t v[5]; } set;
-static void settings_get(void) { if (settings_load(&set, sizeof set) || set.ver != SET_VER) return; tone = (int16_t)clip(set.v[0], 0, 1023); bite = (int16_t)clip(set.v[1], 0, 1023); len = (int16_t)clip(set.v[2], 0, 1023); space = (int16_t)clip(set.v[3], 0, 1023); tempo = (int16_t)clip(set.v[4], 40, 240); octave = (int16_t)clip((int8_t)set.oct, -2, 2); }
-static void settings_put(void) { set.ver = SET_VER; set.oct = (uint8_t)octave; set.v[0] = tone; set.v[1] = bite; set.v[2] = len; set.v[3] = space; set.v[4] = tempo; settings_save(&set, sizeof set); }
+static volatile int16_t *const KEEP[] = {&tone, &bite, &len, &space, &tempo, &octave, &sound, &channel, &follow};
+#define NKEEP (sizeof KEEP / sizeof *KEEP)
+static struct { uint16_t ver, n; int16_t v[NKEEP]; } set;
+static void settings_get(void)
+{
+    uint32_t i, q, k;
+    if (settings_load(&set, sizeof set) || set.ver != SET_VER || set.n != NKEEP) return;
+    for (i = 0; i < NKEEP; i++) *KEEP[i] = set.v[i];
+    for (q = 0; q < NPAGES; q++) for (k = 0; k < PAGES[q].n; k++) { const knob_t *o = &PAGES[q].k[k]; *o->v = (int16_t)clip(*o->v, o->lo, o->hi); }   /* never trust old data */
+    octave = (int16_t)clip(octave, -2, 2); sound = (int16_t)clip(sound, 0, NSOUNDS - 1);
+}
+static void settings_put(void) { uint32_t i; set.ver = SET_VER; set.n = NKEEP; for (i = 0; i < NKEEP; i++) set.v[i] = *KEEP[i]; settings_save(&set, sizeof set); }
 static int quiet(void) { uint32_t i; for (i = 0; i < VOICES; i++) if (!env_done(&vo[i].amp)) return 0; return !clk_run; }
 
 /* ==== the picture: placeholder. Draw the world of this instrument here (references/screen.md). */
@@ -100,7 +127,8 @@ static void draw(void)
     paint_begin(RGB(20, 20, 24));
     text(120, 40, &FONT_L, "@NAME@", RGB(120, 120, 130), 1, 255);
     text(120, 80, &FONT_S, "PLACEHOLDER PICTURE", RGB(255, 60, 60), 1, 255);
-    if (touched && fm1_ms - touched_ms < 900u) { char b[24]; put_i(put_s(put_s(b, touched->label), " "), knob_percent(touched)); text(120, 150, &FONT_L, b, C_WHITE, 1, 255); }
+    text(120, 110, &FONT_S, page ? PAGES[page].name : SOUNDS[sound].name, C_WHITE, 1, 255);
+    if (touched && fm1_ms - touched_ms < 900u) { char b[24]; put_i(put_s(put_s(b, touched->label), " "), touched->hi - touched->lo > 300 ? knob_percent(touched) : *touched->v); text(120, 150, &FONT_L, b, C_WHITE, 1, 255); }
     paint_show();
 }
 
@@ -109,25 +137,28 @@ static void app_idle(void) { if (idle_ok) midi_poll(1); }
 
 static void app_main(void)
 {
-    static const knob_t MAIN[] = {{ENC_KNOB1, "TONE", &tone, 0, 1023, 12}, {ENC_KNOB2, "BITE", &bite, 0, 1000, 12}, {ENC_KNOB3, "LENGTH", &len, 0, 1023, 12},
-                                  {ENC_KNOB4, "SPACE", &space, 0, 1023, 12}, {ENC_SELECT, "TEMPO", &tempo, 40, 240, 1}};
     uint32_t dirty = 0, t_change = 0, k;
-    settings_get(); kit_load(&kit, KIT_TIGHT); groove_load(0, groove); clk_tempo = (uint32_t)tempo;
+    kit_load(&kit, KIT_TIGHT); groove_load(0, groove); sound_load(0); settings_get();
     for (;;) {
-        uint32_t b;
+        uint32_t b, tapped; int32_t e;
         if (mirror_poll()) paint_all();
         if (backup_poll()) { platform_poll(); continue; }
-        platform_poll(); clock_poll(); midi_poll(0); midi_out_poll(0);
+        platform_poll(); clock_poll(); midi_poll(0); midi_out_poll(channel ? (uint32_t)channel - 1u : 0u);
+        clk_tempo = (uint32_t)tempo; midi_ch = (uint8_t)channel; if (clk_sync_int != !follow) clock_set_sync(!follow);
 
-        b = buttons_poll(0);
-        if (knobs_poll(MAIN, 5)) { dirty = 1; t_change = fm1_ms; clk_tempo = (uint32_t)tempo; }
+        b = buttons_poll(&tapped);
+        pages_poll(PAGES, NPAGES, tapped);
+        if (knobs_poll(PAGES[page].k, PAGES[page].n)) { dirty = 1; t_change = fm1_ms; }
+        if ((e = fm1_enc_take(ENC_PRESETS)) != 0) { sound_load(((sound + (e > 0 ? 1 : -1)) + NSOUNDS) % NSOUNDS); dirty = 1; t_change = fm1_ms; }
         if (b & 1u << BTN_PLAY) clock_toggle();
         if (b & 1u << BTN_OCT_DOWN && octave > -2) { octave--; dirty = 1; t_change = fm1_ms; }
         if (b & 1u << BTN_OCT_UP && octave < 2) { octave++; dirty = 1; t_change = fm1_ms; }
+        /* still without a job, and dead controls feel broken: SEL FX ENV LFO EDIT SAVE ARP SEQ REC, ENC_ALGORITHM */
 
         lights_clear();
-        light(BTN_PLAY, clk_run && fm1_ms % 500u < 400u); light(BTN_OCT_DOWN, octave < 0); light(BTN_OCT_UP, octave > 0);
+        light(PAGES[page].btn, 1); light(BTN_PLAY, clk_run && fm1_ms % 500u < 400u); light(BTN_OCT_DOWN, octave < 0); light(BTN_OCT_UP, octave > 0);
         for (k = 0; k < 27u; k++) if (key_plays[k]) light(KEY_LED(k), 1);
+        lights_show();
 
         idle_ok = 1; draw(); idle_ok = 0;
         if (dirty && fm1_ms - t_change > 2000u && quiet()) { settings_put(); dirty = 0; }     /* saving stops the sound for a moment: only in silence */

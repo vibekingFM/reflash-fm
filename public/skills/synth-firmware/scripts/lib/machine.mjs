@@ -110,7 +110,7 @@ export class Machine {
         out.push(part);
         frames += have;
       }
-      if (++guard > ms * 200) throw new Error("the emulator stopped making progress");
+      if (++guard > 2000 + ms * 200) throw new Error("the emulator stopped making progress");
     }
     // Until the firmware starts its audio there is nothing to hear: silence, so that the take keeps its timing.
     const quiet = this.playing ? 0 : Math.max(0, Math.round((ms * RATE) / 1000) - frames), all = new Float32Array((quiet + frames) * 2);

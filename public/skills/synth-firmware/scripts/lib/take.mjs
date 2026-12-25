@@ -42,7 +42,7 @@ export function parse(text) {
 export function play(machine, steps, { slice = Infinity, onSlice } = {}) {
   const parts = [], log = [], held = new Set(); let at = 0;
   const run = (ms) => {
-    while (ms > 0) { const d = Math.min(ms, slice), a = machine.run(d); parts.push(a); at += a.length / 2; ms -= d; onSlice?.(machine, [...held], a); }
+    while (ms > 0.01) { const d = Math.min(ms, slice), a = machine.run(d); parts.push(a); at += a.length / 2; ms -= d; onSlice?.(machine, [...held], a); }
   };
   const down = (n) => { machine.press(n); held.add(n); }, up = (n) => { machine.release(n); held.delete(n); };
   for (const s of steps) {

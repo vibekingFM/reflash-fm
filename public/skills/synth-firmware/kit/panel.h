@@ -63,6 +63,22 @@ SK int32_t knob_percent(const knob_t *k) { return (*k->v - k->lo) * 100 / (k->hi
 /* takes a volatile setting to the sound without steps: call once per block, use the result for the block */
 SKI int32_t smooth(int32_t *s, int32_t to) { *s += ((to << 8) - *s) >> 3; if (((to << 8) - *s) >> 3 == 0) *s = to << 8; return *s >> 8; }
 
+/* ---- pages. The first one is where you play; the others open with their button and close with it or with HOME.
+ *   static const page_t PAGES[] = {{NO_BTN, "PLAY", MAIN, 4}, {BTN_ENV, "SHAPE", SHAPE, 4}, {BTN_FX, "SPACE", SPACE, 3}};
+ *   pages_poll(PAGES, 3, tapped);  knobs_poll(PAGES[page].k, PAGES[page].n);  light(PAGES[page].btn, 1);
+ * One level, no menus inside menus. Keys and PLAY work the same on every page. */
+#define NO_BTN 255u
+typedef struct { uint8_t btn; const char *name; const knob_t *k; uint8_t n; } page_t;
+static uint32_t page;
+SK int pages_poll(const page_t *p, uint32_t n, uint32_t tapped)
+{
+    uint32_t i, was = page;
+    for (i = 1; i < n; i++) if (tapped >> p[i].btn & 1u) page = page == i ? 0 : i;
+    if (tapped >> BTN_HOME & 1u) page = 0;
+    if (page != was) touched = 0;
+    return page != was;
+}
+
 /* ---- buttons: held or tapped. hold_ms(BTN_FX) > 0 while it is down; tapped = let go within 0.4 s without anything else used meanwhile */
 static uint32_t btn_t[32], btn_used;
 SK uint32_t buttons_poll(uint32_t *tapped)              /* returns what was pressed just now (bits BTN_...) */
@@ -75,10 +91,22 @@ SK uint32_t buttons_poll(uint32_t *tapped)              /* returns what was pres
 SKI uint32_t hold_ms(uint32_t btn) { return btn_t[btn] ? fm1_ms - btn_t[btn] + 1u : 0; }
 SKI void hold_used(uint32_t btn) { btn_used |= 1u << btn; }     /* FX + a key did something: letting go of FX is no tap any more */
 
-/* ---- lights. Everything off, then what is on now; glow = "something is here", on = "this is active" */
-SK void lights_clear(void) { uint32_t i; for (i = 0; i < 14u; i++) { fm1_led_key(i, 0); fm1_led_key_glow(i, 0); } for (i = 0; i < 27u; i++) { fm1_led_key(KEY_LED(i), 0); fm1_led_key_glow(KEY_LED(i), 0); } }
-#define light(id, on) fm1_led_key((id), (on))
-#define light_glow(id, on) fm1_led_key_glow((id), (on))
+/* ---- lights: say what is on now, then show it all at once (switching lamps off and on again in every loop makes them flicker)
+ *   lights_clear();  light(BTN_PLAY, clk_run);  light_glow(KEY_LED(3), 1);  lights_show();
+ * on = this is active; glow (about 1/24 as bright) = here is something to press. Red cannot be chosen: every lamp has its one colour. */
+static uint8_t lamps[41];
+SK void lights_clear(void) { uint32_t i; for (i = 0; i < 41u; i++) lamps[i] = 0; }
+SKI void light(uint32_t id, int on) { if (id < 41u) lamps[id] = on ? 2 : lamps[id] == 2 ? 0 : lamps[id]; }
+SKI void light_glow(uint32_t id, int on) { if (id < 41u && lamps[id] != 2) lamps[id] = on ? 1 : 0; }
+SK void lights_show(void)
+{
+    uint32_t p, r;
+    for (p = 0; p < FM1_NCOL; p++) {
+        uint32_t on = 0, glow_ = 0;
+        for (r = 1; r < 5u; r++) { int32_t id = FM1_KEYMAP[r][p]; if (id < 0 || id > 40) continue; if (lamps[id] == 2) on |= 1u << r; else if (lamps[id]) glow_ |= 1u << r; }
+        fm1_led[p] = (uint8_t)on; fm1_led_dim[p] = (uint8_t)glow_;
+    }
+}
 
 /* ---- a small window into the sound, for drawing it: scope_push(sample) in the interrupt, SCOPE[] in the main loop */
 static int16_t SCOPE[120]; static volatile uint32_t scope_full;
