@@ -388,6 +388,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `fm1.mjs page` baut daraus eine Seite, auf der man jeden Synth im Browser spielt, auch am Handy.
 - **[entschieden]** 2026-12-25 Erst reden, dann bauen: Die KI fragt eine Sache nach der anderen, macht einen Vorschlag und
   baut erst nach dem Ja. Bleibt der Mensch vage, entscheidet die KI und baut trotzdem etwas Gutes.
+- **[Vorschau]** 2026-12-25 Dritte Testrunde: Derselbe Prompt („mach mir was cooles für den fm1“) ergab zweimal ganz
+  Verschiedenes (Hinterhof und Murmelei). Davor waren zwei Agenten bei derselben Waschmaschine gelandet; geholfen haben
+  fünfmal so viele Startideen in `spark.mjs`. Insgesamt sind es jetzt zwölf spielbare Synths.
 - **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.
   Die alten Adressen leitet `public/_redirects` um.
 
