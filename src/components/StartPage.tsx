@@ -139,7 +139,7 @@ export function StartPage({
       )}
 
       {ratingsOn && loved.length >= 3 && (
-        <Section id="rated" title="Rated best by visitors" note="Played one? Give it stars on its page, no account needed." href={`/${current}?sort=rated`} link="See all ratings">
+        <Section id="rated" title="Rated best by visitors" note="Played one? Give it stars on its page, no account needed." href={`/${current}?sort=rated`} link="See all">
           <ul className={TILE_ROW}>
             {loved.map((c) => (
               <li key={c.id} className="min-w-0">

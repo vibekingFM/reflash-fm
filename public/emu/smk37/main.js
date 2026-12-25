@@ -1377,10 +1377,14 @@ function show(session) {
 // the audio graph: a context with the chosen buffer, the emulator's worklet node in it
 async function startAudio(auto = false) {
   bufferRead = false;
-  ac = new AudioContext({ sampleRate: 44100, get latencyHint() { bufferRead = true; return latency; } });
+  // (synthcoders: the press on Play already opened the sound in the page around this frame, src/lib/player.ts)
+  ac = auto && window.parent !== window ? window.parent.synthcodersSound?.() ?? null : null;
+  const opened = ac !== null;
+  if (opened) bufferRead = true;
+  else ac = new AudioContext({ sampleRate: 44100, get latencyHint() { bufferRead = true; return latency; } });
   // (auto: without a click, only where the browser lets this page play: else the context is closed again)
   if (auto && ac.state !== "running" && !await new Promise((resolve) => {
-    const timer = setTimeout(() => resolve(false), 500);
+    const timer = setTimeout(() => resolve(false), opened ? 4000 : 500);
     ac.onstatechange = () => { if (ac.state === "running") { clearTimeout(timer); resolve(true); } };
   })) {
     ac.onstatechange = null;
@@ -1391,7 +1395,7 @@ async function startAudio(auto = false) {
   // (a browser has the audio worklet only for a page it trusts: one from https, or from this computer. Over plain
   // http from another one, as a build tried from a second device, there is none, and nothing to run the emulator in)
   if (!ac.audioWorklet) throw new Error("this page is not on https or localhost, and the browser gives such a page no audio worklet to run the emulator in");
-  await ac.audioWorklet.addModule("worklet.js?v=80943d6");
+  await ac.audioWorklet.addModule(new URL("worklet.js?v=80943d6", location.href).href);
   node = new AudioWorkletNode(ac, "fm1", { numberOfInputs: 0, outputChannelCount: [2] });
   node.connect(ac.destination);
   node.port.onmessage = onWorklet;

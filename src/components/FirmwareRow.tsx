@@ -8,6 +8,7 @@ import { kindName } from "@/lib/categories";
 import { toggleHeart } from "@/lib/hearts";
 import { useCarry } from "@/lib/useCarry";
 import { FirmwarePicture } from "./FirmwarePicture";
+import { PlayLink } from "./PlayLink";
 
 const STATUS_CLASS: Record<string, string> = {
   Beta: "badge-warn",
@@ -72,15 +73,14 @@ export function FirmwareRow({
           </div>
         </ViewTransition>
         {c.player && (
-          <Link
+          <PlayLink
             href={c.player}
-            prefetch={false}
-            onClick={carry}
+            carry={carry}
             aria-label={`Play ${c.name} in your browser`}
             className="absolute right-1.5 bottom-1.5 z-10 inline-flex size-10 items-center justify-center rounded-full bg-white text-[#10201e] active:scale-93 sm:hidden"
           >
             <Play size={16} weight="fill" aria-hidden="true" />
-          </Link>
+          </PlayLink>
         )}
       </div>
       <span className="absolute top-2.5 -right-2.5 z-10 sm:hidden">
@@ -129,10 +129,10 @@ export function FirmwareRow({
         </span>
         {/* Playing first (owner, 2026-12-12): our web player, or else the developer's own demo. */}
         {c.player && (
-          <Link href={c.player} prefetch={false} onClick={carry} className={play} aria-label={`Play ${c.name} in your browser`} title="Play it here in your browser">
+          <PlayLink href={c.player} carry={carry} className={play} aria-label={`Play ${c.name} in your browser`} title="Play it here in your browser">
             <Play size={13} weight="fill" aria-hidden="true" />
             Play
-          </Link>
+          </PlayLink>
         )}
         {demo && (
           <button type="button" className={play} onClick={() => onDemo(demo)} aria-label={`Play ${c.name}'s demo in your browser`} title="Opens the maker's own demo">

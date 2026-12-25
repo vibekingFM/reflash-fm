@@ -2,12 +2,14 @@
 // GitHub Pages site into public/emu, so the player runs on synthcoders.com itself: nothing loads from another site,
 // and one click (or none) starts it. Run by hand or by the weekly import: node scripts/sync-emulator.mjs
 //
-// Three small changes to the copy, each checked (if one no longer applies, the script stops and the old copy stays):
+// Small changes to the copy, each checked (if one no longer applies, the script stops and the old copy stays):
 //   1. main.js does not read the FM-1 Firmware Hub's list when a package is linked (a request to another site,
 //      and up to 3 seconds before the emulator starts).
 //   2. main.js starts at once with ?autostart=1, where the browser lets the page play sound (else Start shows).
-//   3. index.html loads no picture from another site (the release film's preview, hidden in the embed anyway).
-//   4. The embed's "full page" link goes to the author's own site, not to this copy.
+//   3. main.js plays through the sound the page opened with the press on Play (src/lib/player.ts): Safari and iPhones
+//      allow sound only within that press, and the emulator is loaded a moment later.
+//   4. index.html loads no picture from another site (the release film's preview, hidden in the embed anyway).
+//   5. The embed's "full page" link goes to the author's own site, not to this copy.
 import { mkdir, rm, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -47,6 +49,22 @@ function patchMain(js, dir) {
     "the Hub's list (main.js)",
   );
   if (!/^const params = /m.test(js.slice(0, js.indexOf("const newcomers")))) throw new Error("main.js: params is not defined before the Hub's list");
+  js = patch(
+    js,
+    "  ac = new AudioContext({ sampleRate: 44100, get latencyHint() { bufferRead = true; return latency; } });\n",
+    `  // (synthcoders: the press on Play already opened the sound in the page around this frame, src/lib/player.ts)
+  ac = auto && window.parent !== window ? window.parent.synthcodersSound?.() ?? null : null;
+  const opened = ac !== null;
+  if (opened) bufferRead = true;
+  else ac = new AudioContext({ sampleRate: 44100, get latencyHint() { bufferRead = true; return latency; } });
+`,
+    "the page's sound (main.js)",
+  );
+  // (a sound opened by a press is on its way: a busy phone gets the time it needs)
+  js = patch(js, "setTimeout(() => resolve(false), 500)", "setTimeout(() => resolve(false), opened ? 4000 : 500)", "the wait for sound (main.js)");
+  const worklet = js.match(/addModule\(("worklet\.js\?v=[\w-]+")\)/);
+  if (!worklet) throw new Error("the emulator changed, this no longer applies: the worklet's address (main.js)");
+  js = js.replace(worklet[0], `addModule(new URL(${worklet[1]}, location.href).href)`);
   return patch(
     js,
     "  tryStart(true);\n}\n",

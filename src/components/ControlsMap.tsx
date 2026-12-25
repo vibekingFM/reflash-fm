@@ -5,7 +5,6 @@ import { useState } from "react";
 import type { ControlSheet } from "@/data/controls";
 import type { Layout } from "@/lib/layouts";
 import { DeviceDrawing } from "./DeviceDrawing";
-import { Section } from "./Section";
 
 /** A firmware's cheat sheet on the device drawing: point at a control or a line to see which is which. */
 export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; sheet: ControlSheet; name: string; device: string }) {
@@ -15,19 +14,8 @@ export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; s
   const activeEntry = active ? marks[active] : null;
 
   return (
-    <Section
-      id="controls"
-      title="What the buttons do"
-      note={
-        <>
-          From the maker&apos;s manual for {name}.{" "}
-          <a href={sheet.source} rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
-            Full manual
-            <ArrowSquareOut size={14} aria-hidden="true" />
-          </a>
-        </>
-      }
-    >
+    <>
+      <h2 className="sr-only">What the buttons do</h2>
       <div className="grid items-start gap-x-10 gap-y-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
         <div className="tile p-7 text-fg-2 max-sm:p-4 lg:sticky lg:top-20">
           <DeviceDrawing
@@ -66,6 +54,13 @@ export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; s
           })}
         </ol>
       </div>
-    </Section>
+      <p className="mt-6 mb-0 text-[14px] text-fg-3">
+        From the maker&apos;s manual for {name}.{" "}
+        <a href={sheet.source} rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
+          Full manual
+          <ArrowSquareOut size={14} aria-hidden="true" />
+        </a>
+      </p>
+    </>
   );
 }

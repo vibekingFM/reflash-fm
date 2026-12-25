@@ -1,6 +1,7 @@
 "use client";
 
 import { startTransition, useState, ViewTransition, type ReactNode } from "react";
+import { openSound, warmPlayer } from "@/lib/player";
 import { EmulatorFrame } from "./EmulatorFrame";
 import { Gallery } from "./Gallery";
 
@@ -40,6 +41,7 @@ export function PlayStage({
   const toggle = () => {
     // (on a phone the buttons stand under the picture: bring the synth into view)
     if (window.scrollY > 200) window.scrollTo({ top: 0, behavior: "instant" });
+    if (!playing) openSound();
     startTransition(() => setPlaying(!playing));
   };
   return (
@@ -49,7 +51,7 @@ export function PlayStage({
           <EmulatorFrame {...player} id={id} name={name} poster={images[0] && !logo ? images[0] : undefined} onStop={toggle} />
         ) : (
           <>
-            <Gallery id={id} name={name} images={images} pixel={pixel} logo={logo} drawn={drawn} onPlay={player ? toggle : undefined} />
+            <Gallery id={id} name={name} images={images} pixel={pixel} logo={logo} drawn={drawn} onPlay={player ? toggle : undefined} onNear={player ? () => void warmPlayer(id) : undefined} />
             <p className="mt-3 mb-0 text-[13px] text-fg-3">{credit}</p>
           </>
         )}

@@ -1,6 +1,8 @@
-import { ChatsCircle, DownloadSimple, GithubLogo, Hammer, Play, Star, Usb } from "@phosphor-icons/react/dist/ssr";
+import { ChatsCircle, DownloadSimple, Hammer, Play, Plus, Star, Usb } from "@phosphor-icons/react/dist/ssr";
 import type { Metadata } from "next";
 import Link from "next/link";
+import type { ReactNode } from "react";
+import { MakeSteps } from "@/components/MakeCard";
 import { MakeForm, type MakeBase } from "@/components/MakeForm";
 import { PageHead } from "@/components/PageHead";
 import { Section } from "@/components/Section";
@@ -83,7 +85,7 @@ const OTHER_SKILLS = [
 
 export default function BuildPage() {
   const starts = firmwares
-    .filter((f) => f.kind === "tool" && /\b(sdk|framework|template|toolchain|bsp|starter|boilerplate)\b/i.test(f.description))
+    .filter((f) => f.kind === "tool" && !BASES.some((b) => b.id === f.id) && /\b(sdk|framework|template|toolchain|bsp|starter|boilerplate)\b/i.test(f.description))
     .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
     .slice(0, 9);
   const aiKits = firmwares
@@ -106,132 +108,149 @@ export default function BuildPage() {
     return d ? deviceTitle(d.brand, d.device) : "";
   };
 
-  const list = "m-0 grid list-none gap-x-10 p-0";
-  const entry = "group block h-full border-t border-line py-5 text-fg no-underline";
+  const list = "m-0 list-none p-0 pb-4";
+  const entry = "group block border-t border-line py-4 text-fg no-underline";
   const name = "text-[17px] font-semibold tracking-[-0.018em] transition-colors group-hover:text-accent-ink";
   const text = "text-[15px] leading-normal text-fg-2";
 
   return (
     <>
-      <PageHead title="Make your own firmware" here="Make your own" text="Say what your synth should become. An AI builds it with our free skill, you play it in your browser, and only then does it go onto your synth. You need no code of your own." />
-      <MakeForm synths={synths} bases={changeable} siteUrl={SITE_URL} />
+      <PageHead title="Make your own firmware" here="Make your own" text="Copy this into your AI and say what you want. No code needed." />
+      <div className="mt-9 grid items-center gap-x-16 gap-y-10 max-sm:mt-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+        <MakeForm synths={synths} bases={changeable} siteUrl={SITE_URL} />
+        <MakeSteps />
+      </div>
 
-      <Section id="course-h" title="What happens then">
-        <ol className="m-0 grid list-none gap-x-10 gap-y-8 p-0 sm:grid-cols-2 lg:grid-cols-4">
-          {COURSE.map(({ Icon, title, text: body }) => (
-            <li key={title}>
-              <Icon size={28} aria-hidden="true" className="text-accent" />
-              <h3 className="m-0 mt-4 text-[19px] tracking-[-0.02em]">{title}</h3>
-              <p className={`m-0 mt-1.5 ${text}`}>{body}</p>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-8 mb-0 max-w-[80ch] text-[15px] text-fg-3">
-          The skill knows the FM-1 best. For other synths the AI first finds out whether they can run your own firmware, and tells you if not. When yours is done, <Link href="/submit">get it listed here</Link>.
-        </p>
-      </Section>
-
-      <Section id="skill-h" title="The skill, and more to build on" note="A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself; here it is by hand.">
-        <div className="grid gap-4 lg:grid-cols-3">
-          <div className="tile flex flex-col p-7 max-sm:p-5">
-            <h3 className="m-0 text-[21px] tracking-[-0.025em]">synth-firmware</h3>
-            <span className="mt-0.5 text-[14px] text-fg-3">by synthcoders.com</span>
-            <p className={`m-0 mt-3 mb-6 ${text}`}>From an idea to a playable firmware: sound, screens, controls, tests and a safe way onto the synth.</p>
-            <div className="mt-auto flex flex-wrap gap-2.5">
-              <a href="/skills/synth-firmware.zip" download className="btn btn-main">
+      <Section id="more-h" title="Good to know">
+        <div className="faq">
+          <Fold title="What happens after I paste it?">
+            <ol className="m-0 grid list-none gap-5 p-0 pb-7 sm:grid-cols-2">
+              {COURSE.map(({ Icon, title, text: body }) => (
+                <li key={title} className="grid grid-cols-[24px_minmax(0,1fr)] gap-x-3.5">
+                  <Icon size={24} aria-hidden="true" className="text-accent" />
+                  <div>
+                    <h3 className={`m-0 ${name}`}>{title}</h3>
+                    <span className={`mt-1 block ${text}`}>{body}</span>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </Fold>
+          <Fold title="Does it work for every synth?">
+            <p>
+              The skill knows the FM-1 best. For other synths the AI first finds out whether they can run your own firmware, and tells you if not.
+            </p>
+          </Fold>
+          <Fold title="Can others play mine?">
+            <p>
+              Yes. When yours is done, <Link href="/submit">get it listed here</Link>.
+            </p>
+          </Fold>
+          <Fold title="Get the skill by hand">
+            <p>
+              A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself: from an idea to a playable firmware, with sound, screens, controls, tests and a safe way onto the synth.
+            </p>
+            <div className="flex flex-wrap gap-2.5 pb-7">
+              <a href="/skills/synth-firmware.zip" download className="btn">
                 <DownloadSimple size={18} weight="bold" aria-hidden="true" />
-                Download
+                Download synth-firmware
               </a>
               <a href="/skills/synth-firmware/SKILL.md" className="btn">
                 Read it
               </a>
             </div>
-          </div>
-          {bases.map(({ f, who, pick, licence }) => (
-            <a key={f.id} href={f.url} rel="noopener" className="tile flex flex-col p-7 text-fg no-underline max-sm:p-5">
-              <span className="text-[21px] leading-tight font-semibold tracking-[-0.025em]">{f.name}</span>
-              <span className="mt-0.5 text-[14px] text-fg-3">
-                Open base by {who}, {licence}
-              </span>
-              <span className={`mt-3 mb-6 ${text}`}>{pick}</span>
-              <GitHubLine f={f} />
-            </a>
-          ))}
-        </div>
-        <ul className={`${list} mt-9 border-b border-line lg:grid-cols-2`}>
-          {OTHER_SKILLS.map((k) => (
-            <li key={k.name}>
-              <a href={k.href} rel="noopener" className={entry}>
-                <span className={name}>{k.name}</span> <span className="ml-1 text-[14px] text-fg-3">by {k.by}</span>
-                <span className={`mt-1 block ${text}`}>{k.text}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section id="port-h" title="Bringing a firmware to another synth" note="Every synth is different, but the path is always the same. Most of the work is in the first three steps.">
-        <ol className="m-0 grid list-none gap-x-10 gap-y-9 p-0 sm:grid-cols-2 lg:grid-cols-3">
-          {STEPS.map((s, i) => (
-            <li key={s.title} className="grid grid-cols-[26px_minmax(0,1fr)]">
-              <span className="text-[19px] leading-[1.2] font-semibold text-accent tabular-nums">{i + 1}</span>
-              <div>
-                <h3 className="m-0 text-[19px] tracking-[-0.02em]">{s.title}</h3>
-                <p className={`m-0 mt-1.5 ${text}`}>{s.body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </Section>
-
-      {starts.length > 0 && (
-        <Section id="sdk-h" title="Starting points by synth" note="SDKs, frameworks and templates, the most starred first.">
-          <ul className={`${list} border-b border-line md:grid-cols-2 xl:grid-cols-3`}>
-            {starts.map((f) => (
-              <li key={f.id}>
-                <Link href={firmwareHref(f)} className={entry}>
-                  <span className="flex items-baseline justify-between gap-3">
-                    <span className={name}>{f.name}</span>
-                    {f.github?.stars != null && (
-                      <span className="flex items-center gap-1 text-[14px] text-fg-3 tabular-nums">
-                        <Star size={13} aria-hidden="true" />
-                        {f.github.stars}
+          </Fold>
+          <Fold title="More skills and AI kits from the community">
+            <ul className={list}>
+              {OTHER_SKILLS.map((k) => (
+                <li key={k.name}>
+                  <a href={k.href} rel="noopener" className={entry}>
+                    <span className={name}>{k.name}</span> <span className="ml-1 text-[14px] text-fg-3">by {k.by}</span>
+                    <span className={`mt-1 block ${text}`}>{k.text}</span>
+                  </a>
+                </li>
+              ))}
+              {aiKits.map((f) => (
+                <li key={f.id}>
+                  <Link href={firmwareHref(f)} className={entry}>
+                    <span className={name}>{f.name}</span> <span className="ml-1 text-[14px] text-fg-3">{label(f)}</span>
+                    <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Fold>
+          <Fold title="Open bases and SDKs to build on">
+            <ul className={list}>
+              {bases.map(({ f, who, pick, licence }) => (
+                <li key={f.id}>
+                  <a href={f.url} rel="noopener" className={entry}>
+                    <span className="flex items-baseline justify-between gap-3">
+                      <span>
+                        <span className={name}>{f.name}</span>{" "}
+                        <span className="ml-1 text-[14px] text-fg-3">
+                          by {who}, {licence}
+                        </span>
                       </span>
-                    )}
-                  </span>
-                  <span className="text-[14px] text-fg-3">{label(f)}</span>
-                  <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      )}
-
-      {aiKits.length > 0 && (
-        <Section id="kits-h" title="AI kits from the community">
-          <ul className={`${list} border-b border-line md:grid-cols-2`}>
-            {aiKits.map((f) => (
-              <li key={f.id}>
-                <Link href={firmwareHref(f)} className={entry}>
-                  <span className={name}>{f.name}</span> <span className="ml-1 text-[14px] text-fg-3">{label(f)}</span>
-                  <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      )}
+                      <Stars f={f} />
+                    </span>
+                    <span className={`mt-1 block ${text}`}>{pick}</span>
+                  </a>
+                </li>
+              ))}
+              {starts.map((f) => (
+                <li key={f.id}>
+                  <Link href={firmwareHref(f)} className={entry}>
+                    <span className="flex items-baseline justify-between gap-3">
+                      <span>
+                        <span className={name}>{f.name}</span> <span className="ml-1 text-[14px] text-fg-3">{label(f)}</span>
+                      </span>
+                      <Stars f={f} />
+                    </span>
+                    <span className={`mt-1 line-clamp-2 ${text}`}>{f.description}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Fold>
+          <Fold title="Bringing a firmware to another synth, step by step">
+            <ol className="m-0 grid list-none gap-5 p-0 pb-7">
+              {STEPS.map((s, i) => (
+                <li key={s.title} className="grid grid-cols-[24px_minmax(0,1fr)]">
+                  <span className="text-[17px] leading-[1.3] font-semibold text-accent tabular-nums">{i + 1}</span>
+                  <div>
+                    <h3 className={`m-0 ${name}`}>{s.title}</h3>
+                    <span className={`mt-1 block ${text}`}>{s.body}</span>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </Fold>
+        </div>
+      </Section>
     </>
   );
 }
 
-function GitHubLine({ f }: { f: (typeof firmwares)[number] }) {
+/** One question that opens to its answer. */
+function Fold({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <span className="mt-auto inline-flex items-center gap-2 text-[14px] font-semibold text-accent-ink">
-      <GithubLogo size={17} aria-hidden="true" />
-      {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"}
-      {f.github?.stars != null && <span className="font-normal text-fg-3">{f.github.stars} stars</span>}
+    <details>
+      <summary>
+        {title}
+        <Plus size={16} weight="bold" aria-hidden="true" />
+      </summary>
+      {children}
+    </details>
+  );
+}
+
+function Stars({ f }: { f: (typeof firmwares)[number] }) {
+  if (f.github?.stars == null) return null;
+  return (
+    <span className="flex shrink-0 items-center gap-1 text-[14px] text-fg-3 tabular-nums">
+      <Star size={13} aria-hidden="true" />
+      {f.github.stars}
     </span>
   );
 }

@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { startTransition } from "react";
+import { openSound } from "@/lib/player";
 import { Choose } from "./Choose";
 
 /**
@@ -17,7 +18,10 @@ export function PlayAnother({ device, options }: { device: string; options: { hr
       label={label}
       placeholder={label}
       value={null}
-      onChange={(href) => startTransition(() => router.push(href))}
+      onChange={(href) => {
+        openSound();
+        startTransition(() => router.push(href));
+      }}
       groups={[{ items: options.map((o) => ({ value: o.href, label: o.name, note: o.category })) }]}
       className="btn emulator-another"
     />

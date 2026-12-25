@@ -302,6 +302,12 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 .emulator-poster[data-gone] { opacity: 0; visibility: hidden; }
 .emulator-poster img { height: 46%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; image-rendering: pixelated; opacity: 0.9; }
 .emulator-poster p { margin: 0; animation: breathe 1.6s ease-in-out infinite alternate; }
+/* the browser wants a press before it plays sound: the whole synth takes it */
+.emulator-press { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; width: 100%; border: 0; border-radius: inherit;
+  background: rgba(24, 25, 27, 0.5); color: #fff; font: 600 17px/1.2 var(--font-sans); cursor: pointer; transition: background-color 200ms ease; }
+.emulator-press-play { display: inline-flex; align-items: center; justify-content: center; width: 84px; height: 84px; border-radius: 999px; background: #fff; color: #10201e; transition: scale 200ms var(--ease-out); }
+.emulator-press:active .emulator-press-play { scale: 0.95; }
+@media (hover: hover) { .emulator-press:hover { background: rgba(24, 25, 27, 0.36); } }
 @keyframes breathe { from { opacity: 0.55; } }
 @media (prefers-reduced-motion: reduce) { .emulator-poster p { animation: none; } }
 .emulator-another { margin-left: auto; max-width: 300px; }
@@ -344,8 +350,10 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
    the picture of the firmware stay on a computer (owner, 2026-12-13: "aufräumen, weniger Informationen") */
 @media (max-width: 720px) {
   .emulator-help { display: none; }
-  .emulator-wrap { --synth: calc((100cqw - 12px) / 1.56 + 12px); }
+  .emulator-wrap { --synth: calc((100cqw - 2px) / 1.56 + 2px); }
   .emulator-poster { border-radius: 20px; }
+  .emulator-press { gap: 10px; font-size: 15px; }
+  .emulator-press-play { width: 64px; height: 64px; }
   .emulator-bar { gap: 10px; margin-top: 12px; }
   .emulator-bar .btn { flex: 1; height: 48px; font-size: 16px; }
   .emulator-bar .emulator-another { flex: 1 0 100%; max-width: none; margin: 0; }
@@ -396,15 +404,28 @@ a.tile:active { scale: 0.99; }
 :root:not([data-theme="light"]) .zoom::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.09); pointer-events: none; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .group:hover .zoom img { scale: 1.025; } }
 .field { width: 100%; height: 48px; appearance: none; border: 0; border-radius: 14px; background: var(--fill); color: var(--text); padding: 0 42px 0 16px; font: 500 16px/1.4 var(--font-sans); }
+/* "Make your own": the text to copy, with the words one can choose and the line one writes */
+.make-card { min-width: 0; padding: 32px; border-radius: 24px; background: var(--raised); }
+.make-pick { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; height: 38px; padding: 0 13px; border: 0; border-radius: 12px; background: var(--accent-bg); color: var(--accent-ink);
+  font: inherit; line-height: 1; vertical-align: middle; cursor: pointer; transition: background-color 150ms ease; }
+@media (hover: hover) { .make-pick:hover { background: color-mix(in srgb, var(--accent-bg), var(--accent) 12%); } }
+.make-idea { display: block; width: 100%; margin-top: 8px; padding: 13px 16px; border: 0; border-radius: 14px; background: var(--fill); color: var(--text); font: 400 17px/1.45 var(--font-sans); resize: none; field-sizing: content; min-height: 76px; }
+.make-idea::placeholder { color: var(--text-3); }
+@media (max-width: 640px) { .make-card { padding: 20px; border-radius: 20px; } .make-pick { height: 34px; padding: 0 11px; } }
 .field::placeholder { color: var(--text-3); font-weight: 400; }
 /* one choice out of a few: a white piece slides to it */
 .seg { position: relative; isolation: isolate; display: inline-flex; padding: 3px; border-radius: 999px; background: var(--fill); }
 .seg-item { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 36px; padding: 0 16px; border: 0; border-radius: 999px; background: none; color: var(--text-2);
   font: 500 14px/1 var(--font-sans); white-space: nowrap; cursor: pointer; transition: color 180ms ease; }
-.seg-item[data-checked] { color: var(--text); font-weight: 600; }
+.seg-item:is([data-checked], [data-selected]) { color: var(--text); font-weight: 600; }
 .seg-slide { position: absolute; z-index: -1; top: var(--segmented-control-indicator-top); left: var(--segmented-control-indicator-left); width: var(--segmented-control-indicator-width);
   height: var(--segmented-control-indicator-height); border-radius: 999px; background: var(--seg-ground, var(--raised)); transition: top 260ms var(--ease-in-out), left 260ms var(--ease-in-out), width 260ms var(--ease-in-out), height 260ms var(--ease-in-out); }
 .seg-slide:not([data-visible]) { display: none; }
+.seg-slide.is-tab { top: var(--active-tab-top); left: var(--active-tab-left); width: var(--active-tab-width); height: var(--active-tab-height); }
+.seg-item.seg-big { height: 42px; padding: 0 22px; font-size: 16px; }
+.info-panel { transition: opacity 200ms ease; }
+.info-panel[data-starting-style] { opacity: 0; }
+@media (max-width: 640px) { .seg-item.seg-big { padding: 0 10px; font-size: 15px; } }
 .seg-slide[data-activation-direction="none"] { transition: none; }
 :root:not([data-theme="light"]) .seg { --seg-ground: #343a3b; }
 /* menus open from their button */

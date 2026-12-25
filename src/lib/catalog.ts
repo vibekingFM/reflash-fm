@@ -225,8 +225,8 @@ export const INSTALL_DEVICES: Record<string, { model: string; label: string }> =
 /**
  * The web player's engine: fm1-emu by Joakim Eriksson (MIT), which emulates the FM-1's chip and
  * runs the same .fwsc package the installer writes. One page per hardware. `pages` is the author's own
- * site (linked as "the full emulator"); the player runs our copy of it, `local` (public/emu, made by
- * scripts/sync-emulator.mjs), so nothing loads from another site and it starts with one click or none.
+ * site (linked as "the full emulator"); the player runs our copy of it (emulatorPages.ts, public/emu,
+ * made by scripts/sync-emulator.mjs), so nothing loads from another site and one press is enough to start it.
  */
 export const EMULATOR = {
   name: "fm1-emu",
@@ -236,10 +236,6 @@ export const EMULATOR = {
   pages: {
     "m-vave/fm-1": "https://joakimeriksson.github.io/fm1-emu/",
     "m-vave/smk-37": "https://joakimeriksson.github.io/fm1-emu/smk37/",
-  } as Record<string, string>,
-  local: {
-    "m-vave/fm-1": "/emu/index.html",
-    "m-vave/smk-37": "/emu/smk37/index.html",
   } as Record<string, string>,
 };
 

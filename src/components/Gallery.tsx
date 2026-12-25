@@ -8,7 +8,10 @@ import { picName } from "@/lib/picName";
 
 const glass = "inline-flex items-center justify-center rounded-full bg-white/18 p-0 text-white backdrop-blur-xl transition-colors hover:bg-white/28";
 
-/** A firmware's screens on a dark tile: one large, and under it Play and the others. A click on the large one shows it full size. */
+/**
+ * A firmware's screens on a dark tile: one large, and under it Play and the others. A press anywhere on the large one plays
+ * the firmware; the corner shows it full size (where there is nothing to play, the whole picture does).
+ */
 export function Gallery({
   id,
   name,
@@ -17,6 +20,7 @@ export function Gallery({
   logo = null,
   drawn,
   onPlay,
+  onNear,
 }: {
   id: string;
   name: string;
@@ -25,32 +29,42 @@ export function Gallery({
   logo?: "light" | "dark" | null;
   drawn: ReactNode;
   onPlay?: () => void;
+  /** The pointer is on its way to Play. */
+  onNear?: () => void;
 }) {
   const [index, setIndex] = useState(0);
   const count = images.length;
   const step = (d: number) => setIndex((i) => (i + d + count) % count);
   const imgClass = `block h-full w-full object-contain ${pixel ? "[image-rendering:pixelated]" : ""} ${logo ? `p-[14%] ${logo === "light" ? "bg-[#f2f1ee]" : ""}` : ""}`;
+  const picture = <img key={index} src={images[index]} alt={`${name}, screen ${index + 1} of ${count}`} referrerPolicy="no-referrer" className={`${imgClass} transition-opacity duration-150 starting:opacity-0`} />;
 
   return (
     <Dialog>
       <ViewTransition name={picName(id)} share="pic" default="none">
         <div className="on-stage overflow-hidden rounded-3xl bg-[#18191b] max-sm:rounded-2xl">
-          <div className={`group relative w-full bg-[#0b0b0a] ${pixel ? "aspect-square" : "aspect-[4/3]"}`}>
-            {count ? (
-              <DialogTrigger aria-label={`Show ${name} screenshot ${index + 1} full size`} className="block h-full w-full cursor-zoom-in rounded-none bg-transparent p-0">
-                <img key={index} src={images[index]} alt={`${name}, screen ${index + 1} of ${count}`} referrerPolicy="no-referrer" className={`${imgClass} transition-opacity duration-150 starting:opacity-0`} />
-                <span className="pointer-events-none absolute top-4 right-4 inline-flex size-10 items-center justify-center rounded-full bg-black/45 text-white opacity-0 backdrop-blur-xl transition-opacity duration-150 group-focus-within:opacity-100 pointer-fine:group-hover:opacity-100">
-                  <ArrowsOut size={18} aria-hidden="true" />
+          <div onPointerEnter={onNear} className={`group relative w-full bg-[#0b0b0a] ${pixel ? "aspect-square" : "aspect-[4/3]"}`}>
+            {count ? picture : <span className="block h-full [&_.thumb]:mb-0 [&_.thumb]:rounded-none">{drawn}</span>}
+            {onPlay && (
+              // (for the pointer only: the button below says the same to everyone else)
+              <button type="button" tabIndex={-1} aria-hidden="true" onClick={onPlay} className="absolute inset-0 flex h-full w-full items-center justify-center rounded-none bg-transparent p-0">
+                <span className="inline-flex size-20 items-center justify-center rounded-full bg-white text-[#10201e] opacity-0 transition-[opacity,scale] duration-200 ease-out pointer-fine:scale-90 pointer-fine:group-hover:scale-100 pointer-fine:group-hover:opacity-100">
+                  <Play size={32} weight="fill" />
                 </span>
+              </button>
+            )}
+            {count > 0 && (
+              <DialogTrigger
+                aria-label={`Show ${name} screenshot ${index + 1} full size`}
+                className={onPlay ? `${glass} absolute top-3.5 right-3.5 size-10 bg-black/45! opacity-0 transition-opacity duration-150 group-focus-within:opacity-100 pointer-coarse:opacity-100 pointer-fine:group-hover:opacity-100` : "absolute inset-0 h-full w-full cursor-zoom-in rounded-none bg-transparent p-0"}
+              >
+                {onPlay && <ArrowsOut size={18} aria-hidden="true" />}
               </DialogTrigger>
-            ) : (
-              <span className="block h-full [&_.thumb]:mb-0 [&_.thumb]:rounded-none">{drawn}</span>
             )}
           </div>
           {(onPlay || count > 1) && (
             <div className="flex items-center justify-between gap-4 p-4 max-sm:p-3">
               {onPlay && (
-                <button type="button" onClick={onPlay} className="btn btn-main btn-lg shrink-0" aria-label={`Play ${name} here`}>
+                <button type="button" onClick={onPlay} onPointerEnter={onNear} onFocus={onNear} className="btn btn-main btn-lg shrink-0" aria-label={`Play ${name} here`}>
                   <Play size={18} weight="fill" aria-hidden="true" />
                   Play it here
                 </button>

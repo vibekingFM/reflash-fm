@@ -8,6 +8,7 @@ import { Unbroken } from "./PageHead";
 import { SafeImage } from "./SafeImage";
 import { Section } from "./Section";
 import { Thumb } from "./Thumb";
+import { PlayLink } from "./PlayLink";
 
 /** Article text with links written as [label](/path); site links stay in the app, others open as usual. */
 export function RichText({ text }: { text: string }) {
@@ -80,10 +81,10 @@ export function FirmwareFeature({ id, text, index }: { id: string; text: string;
         </p>
         <p className="m-0 mt-4 flex flex-wrap gap-2">
           {c.player && (
-            <Link href={c.player} className="btn btn-sm">
+            <PlayLink href={c.player} className="btn btn-sm">
               <Play size={13} weight="fill" aria-hidden="true" />
               Play it here
-            </Link>
+            </PlayLink>
           )}
           <Link href={`/${c.id}`} className="btn btn-sm">
             Details and install
@@ -144,7 +145,7 @@ export function EditorialSection({ big, small }: { big: Article[]; small: Articl
 export function PickCard({ a }: { a: Article }) {
   const c = cardOf(a.cover);
   return (
-    <Link href={articleHref(a)} className="tile group grid h-full gap-x-7 gap-y-5 p-6 text-fg no-underline max-sm:p-5 sm:grid-cols-[190px_minmax(0,1fr)] sm:items-center">
+    <Link href={articleHref(a)} className="tile group grid h-full items-center gap-x-7 p-6 text-fg no-underline max-sm:grid-cols-[84px_minmax(0,1fr)] max-sm:items-start max-sm:gap-x-4 max-sm:p-4 sm:grid-cols-[190px_minmax(0,1fr)]">
       {c && (
         <span className="zoom block w-full max-w-[190px] overflow-hidden rounded-xl">
           <CardPicture c={c} className="aspect-square w-full" whole />
@@ -154,8 +155,8 @@ export function PickCard({ a }: { a: Article }) {
         <span className="text-[14px] text-fg-3">
           {KIND_LABEL[a.kind]} · {formatDate(a.date)}
         </span>
-        <span className="mt-1.5 block text-[23px] leading-[1.18] font-bold tracking-[-0.028em] text-pretty"><Unbroken text={a.title} /></span>
-        <span className="mt-2.5 block text-[16px] leading-normal text-pretty text-fg-2">{a.summary}</span>
+        <span className="mt-1.5 block text-[23px] leading-[1.18] font-bold tracking-[-0.028em] text-pretty max-sm:mt-0.5 max-sm:text-[18px] max-sm:tracking-[-0.02em]"><Unbroken text={a.title} /></span>
+        <span className="mt-2.5 block text-[16px] leading-normal text-pretty text-fg-2 max-sm:mt-1.5 max-sm:line-clamp-3 max-sm:text-[15px]">{a.summary}</span>
       </span>
     </Link>
   );

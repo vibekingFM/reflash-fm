@@ -8,6 +8,7 @@ import { kindName } from "@/lib/categories";
 import type { Ratings } from "@/lib/rating";
 import { useCarry } from "@/lib/useCarry";
 import { FirmwarePicture } from "./FirmwarePicture";
+import { PlayLink } from "./PlayLink";
 import { RatingBadge } from "./RatingBadge";
 
 function Place({ c, place, ratings }: { c: FirmwareCard; place: number; ratings: Ratings }) {
@@ -26,15 +27,15 @@ function Place({ c, place, ratings }: { c: FirmwareCard; place: number; ratings:
         </Link>
         <span className="mt-1 block truncate text-[14px] text-fg-3">{c.description}</span>
         <span className="mt-0.5 flex gap-x-3 text-[13px] text-fg-3">
-          {kindName(c.category)}
+          <span className="truncate">{kindName(c.category)}</span>
           <RatingBadge r={ratings[c.id]} />
         </span>
       </span>
       {c.player && (
-        <Link href={c.player} onClick={carry} prefetch={false} title={`Play ${c.name} in your browser`} aria-label={`Play ${c.name} in your browser`} className="btn btn-sm relative z-10 text-accent-ink">
+        <PlayLink href={c.player} carry={carry} title={`Play ${c.name} in your browser`} aria-label={`Play ${c.name} in your browser`} className="btn btn-sm relative z-10 text-accent-ink">
           <Play size={13} weight="fill" aria-hidden="true" />
           Play
-        </Link>
+        </PlayLink>
       )}
     </li>
   );

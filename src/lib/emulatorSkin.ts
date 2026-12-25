@@ -59,8 +59,8 @@ canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--asp
 .box { border-radius: 14px; }
 #perfwarn { border: 0; border-radius: 16px; background: ${v("--fill")}; color: ${v("--text-2")}; font-size: 14px; }
 #perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
-#start { border: 0; border-radius: 999px; background: #fff; color: #10201e; box-shadow: none; }
-#start:hover { background: #e8efed; }
+/* the whole synth is the button (EmulatorFrame) */
+#start { display: none !important; }
 ::selection { background: ${v("--accent-bg")}; }
 /* fm1-emu sizes the panel to its own window's height on a phone held sideways; in our frame, which grows with its
    content, that window grows with the panel and the two kept pushing each other (the picture jumped). Here the
@@ -141,14 +141,24 @@ export function setFullView(frame: HTMLIFrameElement, on: boolean) {
 
 /** Shows the emulator's own settings under the synth, or puts them away. */
 export function setSettings(frame: HTMLIFrameElement, on: boolean) {
-  frame.contentDocument?.documentElement.toggleAttribute("data-sc-settings", on);
+  frame.contentDocument?.documentElement?.toggleAttribute("data-sc-settings", on);
 }
 
-/** The synth runs, or only its Start button is left to press: the browser lets no sound play without a click. */
-export function hasStarted(frame: HTMLIFrameElement): boolean {
+/** Where the synth is: still loading, waiting for a press (the browser wants one before it plays sound), or running. */
+export type PlayerState = "loading" | "waiting" | "failed" | "running";
+
+export function playerState(frame: HTMLIFrameElement): PlayerState {
   const doc = frame.contentDocument;
   const start = doc?.getElementById("start") as HTMLButtonElement | null | undefined;
-  if (!start) return false;
+  if (!start) return "loading";
+  if (start.hidden) return "running";
+  if (start.disabled) return "loading";
   const says = doc?.getElementById("status")?.textContent ?? "";
-  return start.hidden || (!start.disabled && /click Start to play|did not start|failed|error/i.test(says));
+  if (/did not start|failed|error/i.test(says)) return "failed";
+  return /click Start to play/i.test(says) ? "waiting" : "loading";
+}
+
+/** Presses the emulator's Start. Call it within the visitor's own press, or the browser lets no sound through. */
+export function pressStart(frame: HTMLIFrameElement) {
+  frame.contentDocument?.getElementById("start")?.click();
 }

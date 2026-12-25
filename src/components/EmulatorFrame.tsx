@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowSquareOut, ArrowsOut, DeviceRotate, SlidersHorizontal, Stop, X } from "@phosphor-icons/react";
+import { ArrowSquareOut, ArrowsOut, DeviceRotate, Play, SlidersHorizontal, Stop, X } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition, type ReactNode } from "react";
-import { applySkin, hasStarted, setFullView, setSettings } from "@/lib/emulatorSkin";
+import { applySkin, playerState, pressStart, setFullView, setSettings, type PlayerState } from "@/lib/emulatorSkin";
+import { holdSound } from "@/lib/player";
 import { picName } from "@/lib/picName";
 
 const noSubscribe = () => () => {};
@@ -27,9 +28,9 @@ export function emulatorUrl(base: string, packagePath: string, name: string, ori
 }
 
 /**
- * The emulated device, playing one firmware package. It is on this site, so it loads with the page and
- * starts by itself where the browser allows sound without a click (after the click on Play that led here,
- * in most browsers); otherwise its Start button is the one click left.
+ * The emulated device, playing one firmware package. After a press on Play it starts by itself, with the sound that press
+ * opened (lib/player.ts). Whoever comes straight to the page (a shared link) sees the synth and presses it anywhere, or any
+ * letter key. From then on the computer's keys play it.
  */
 export function EmulatorFrame({
   id,
@@ -63,7 +64,8 @@ export function EmulatorFrame({
   // an iPhone has none for a page, so the player then simply covers the page and asks to turn the phone.
   const [big, setBig] = useState(false);
   const [settings, showSettings] = useState(false);
-  const [started, setStarted] = useState(false);
+  const [state, setState] = useState<PlayerState>("loading");
+  const started = state === "running";
   const enter = () => {
     setBig(true);
     const el = wrap.current as (HTMLDivElement & { webkitRequestFullscreen?: () => void }) | null;
@@ -141,12 +143,28 @@ export function EmulatorFrame({
     };
   }, [origin]);
 
-  // The poster goes once the synth runs, or waits for the click on Start that the browser wants.
+  useEffect(holdSound, []);
   useEffect(() => {
     if (started) return;
-    const look = window.setInterval(() => frame.current && hasStarted(frame.current) && setStarted(true), 150);
+    const look = window.setInterval(() => frame.current && setState(playerState(frame.current)), 120);
     return () => window.clearInterval(look);
   }, [started]);
+  // The computer's keys go to the synth as soon as it runs (not while the visitor writes in a field).
+  useEffect(() => {
+    if (started && !document.activeElement?.matches("input, textarea, select")) frame.current?.focus({ preventScroll: true });
+  }, [started]);
+  const asks = state === "waiting" || state === "failed";
+  const press = () => {
+    if (!frame.current) return;
+    pressStart(frame.current);
+    setState("loading");
+  };
+  useEffect(() => {
+    if (!asks) return;
+    const key = (e: KeyboardEvent) => /^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target as Element).matches?.("input, textarea, select") && press();
+    window.addEventListener("keydown", key);
+    return () => window.removeEventListener("keydown", key);
+  }, [asks]);
   useEffect(() => {
     if (frame.current) setSettings(frame.current, settings);
   }, [settings, started]);
@@ -164,11 +182,19 @@ export function EmulatorFrame({
               allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
             />
           )}
-          <div className="emulator-poster" data-gone={started || undefined} aria-hidden={started}>
+          <div className="emulator-poster" data-gone={started || asks || undefined} aria-hidden={started || asks}>
             {/* eslint-disable-next-line @next/next/no-img-element -- the firmware's screen, from the maker's repository or our captures */}
             {poster && <img src={poster} alt="" referrerPolicy="no-referrer" />}
-            <p role="status">{started ? "" : `Starting ${name}`}</p>
+            <p role="status">{state === "loading" ? `Starting ${name}` : ""}</p>
           </div>
+          {asks && (
+            <button type="button" className="emulator-press" onClick={press}>
+              <span className="emulator-press-play">
+                <Play size={34} weight="fill" aria-hidden="true" />
+              </span>
+              {state === "failed" ? "It did not start. Press to try again" : `Play ${name}`}
+            </button>
+          )}
         </div>
       </ViewTransition>
       {big && (

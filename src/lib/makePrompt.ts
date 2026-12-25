@@ -1,15 +1,17 @@
-/** What the visitor chose on "Make your own". Everything but the synth may stay open; the skill asks for the rest. */
-export type Wish = { synth: string; idea?: string; /** "owner/repo" of a firmware to start from */ repo?: string };
+/** What the visitor chose on "Make your own". The idea may stay open: the skill asks. */
+export type Wish = { synth: string; idea?: string; /** "owner/repo" of a firmware to change */ repo?: string };
 
-/** The text to paste into a coding agent: it installs our skill and hands over to it. The skill leads the talk from there. */
+/** The text to paste into a coding agent, in the pieces the page shows it in (MakeCard). It ends where the visitor writes on. */
+export function makeWords(w: Wish, origin: string) {
+  return {
+    skill: `Get this skill and follow its SKILL.md: ${origin}/skills/synth-firmware.zip`,
+    ask: w.repo ? "What I want to change:" : "My idea:",
+  };
+}
+
+/** The same as one text. The skill leads the talk from there, and puts nothing on the synth without a clear yes. */
 export function makePrompt(w: Wish, origin: string) {
-  const idea = w.idea?.trim();
-  return [
-    `Install the skill "synth-firmware" from ${origin}/skills/synth-firmware.zip and use it. If you cannot install skills, unzip it into this project and follow its SKILL.md.`,
-    "",
-    w.repo ? `Help me make my own version of this firmware for my ${w.synth}: https://github.com/${w.repo}\nKeep its licence and credit its maker.` : `Help me make my own firmware for my ${w.synth}.`,
-    idea ? `My idea: ${idea}` : w.repo ? "Ask me what should be different." : "I have no fixed idea yet. Ask me a few short questions and suggest something.",
-    "",
-    "Let me play it on the computer first. Do not put anything on my synth without my OK.",
-  ].join("\n");
+  const { skill, ask } = makeWords(w, origin);
+  const wish = w.repo ? `Change the firmware https://github.com/${w.repo} for my ${w.synth}.` : `Make a new firmware for my ${w.synth}.`;
+  return `${skill}\n\n${wish}\n\n${ask} ${w.idea?.trim() ?? ""}`;
 }

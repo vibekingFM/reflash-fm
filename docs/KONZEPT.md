@@ -256,6 +256,19 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Ein Satz Bausteine für alle Seiten: Knopf, Auswahlmenü, Umschalter, Kachel, Seitenkopf (`globals.css`, `src/components`).
   - Bewegung: unter 300 ms, nur nach einem Klick. Das Bild einer Firmware wandert von der Liste in ihre Seite. Wer im
     System weniger Bewegung eingestellt hat, sieht keine.
+- **[wichtig]** 2026-12-25 Inhaber dazu: „die Richtung ist auf jeden Fall gut. Viel besser.“ Er will: beim Spielen „gar nicht
+  drücken muss oder nur einmal“, die Infos übersichtlicher, „dass keine Information verloren geht“, „Make your own“ viel
+  kürzer („einfach kopieren, danach seinen Prompt einschreiben“), alles fürs Handy optimiert.
+- **[Vorschau]** 2026-12-25 Zweite Runde dazu:
+  - Einmal drücken und der Synth läuft, mit Ton: Der Druck auf „Play“ öffnet den Ton schon auf unserer Seite, der Emulator
+    übernimmt ihn (`src/lib/player.ts`, `scripts/sync-emulator.mjs`). Safari und iPhones erlauben Ton nur in diesem Moment.
+    Wer eine Spielseite direkt öffnet, drückt irgendwo auf den Synth oder eine Buchstabentaste. Danach spielt die
+    Computertastatur sofort. Beim Zeigen auf „Play“ lädt der Player schon vor.
+  - Detailseite: Ein Druck aufs große Bild spielt, die Ecke vergrößert. Rechts nur Name, Satz, Sterne, Install und die
+    Eckdaten. Darunter Reiter: „What it does“ (Fakten als Karten, alle Links), „Buttons“, „Install“. Der Install-Knopf öffnet
+    den Reiter, damit die Warnung vor dem Flashen auch beim Installer des Makers zuerst zu sehen ist.
+  - „Make your own“ ist eine Karte mit dem echten Text: Kopieren, einfügen, Idee dazuschreiben. Alles andere steht
+    zugeklappt unter „Good to know“. Die Startseite zeigt dieselbe Karte.
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

@@ -8,18 +8,11 @@ import { CopyBlock } from "@/components/CopyBlock";
 import { articleHref, articlesForFirmware } from "@/lib/articles";
 import { editorRatings } from "@/lib/curation";
 import visitorRatings from "@/data/ratings.json";
-import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareTile, TILE_ROW } from "@/components/FirmwareTile";
-import { FirmwareView, MakerInstallLink } from "@/components/FirmwareView";
+import { FirmwareView } from "@/components/FirmwareView";
 import { Section } from "@/components/Section";
-import { controlsFor } from "@/data/controls";
-import { layoutFor } from "@/lib/layouts";
-import { Installer } from "@/components/Installer";
-import { FlashWarning } from "@/components/FlashWarning";
-import { OWNER } from "@/lib/legal";
 import { describe, fitTitle } from "@/lib/seo";
 import {
-  INSTALL_DEVICES,
   SITE_URL,
   deviceHref,
   deviceTitle,
@@ -32,7 +25,6 @@ import {
   getFirmware,
   fallbackHref,
   playerHref,
-  relativeDays,
   toCard,
 } from "@/lib/catalog";
 
@@ -88,11 +80,6 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const isGitHub = !!g;
   const website = websiteOf(f);
   const screens = f.screens ?? [];
-  // A package of ours, or the maker's own browser installer (own entries such as SHRUB have only that).
-  const installDevice = f.install || f.installPage ? INSTALL_DEVICES[`${b}/${d}`] : undefined;
-  // Owner's decision ("Maker zuerst"): the maker's own installer first; ours only where there is none.
-  const makerInstall = installDevice && f.installPage ? f.installPage : null;
-  const installHere = Boolean(installDevice && f.installHere);
   const related = firmwaresFor(b, d)
     .filter((x) => x.id !== f.id && x.kind === f.kind)
     .sort((x, y) => Number(y.category === f.category) - Number(x.category === f.category) || (y.github?.stars ?? 0) - (x.github?.stars ?? 0))
@@ -142,21 +129,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
 
   const player = playerHref(f);
   const reading = articlesForFirmware(f.id);
-  const version = g?.release?.tag ?? f.install?.version ?? f.version?.tag;
-
-  // Own entries (not on GitHub, src/data/own-entries.json) show the maker's version and license instead.
-  const released = g ? (g.release ? relativeDays(g.release.date) : "No release yet") : f.version ? relativeDays(f.version.date) : null;
-  const details = ([
-    ["For", title],
-    ["Version", version],
-    ["Released", released],
-    ["Last change", relativeDays(g?.pushedAt)],
-    ["License", g ? (g.license ?? "Not stated") : f.licenseNote],
-    ["GitHub stars", g?.stars?.toLocaleString("en-US")],
-    ["Price", f.paid ? "Paid" : null],
-  ] as [string, string | null | undefined][]).filter((x): x is [string, string] => Boolean(x[1]));
   const maker = g?.owner ?? f.maker?.name;
-  const canInstall = Boolean(installDevice && (makerInstall || installHere));
 
   return (
     <>
@@ -164,102 +137,44 @@ export default async function FirmwarePage({ params }: { params: Params }) {
       <AdminBar id={f.id} />
       <FirmwareView f={f} brand={brand} device={device} />
 
-      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
-      )}
-
-      {canInstall && (
-        <Section id="install" title={`Install it on your ${installDevice!.label}`}>
-          <div className="grid items-start gap-x-14 gap-y-6 lg:grid-cols-[minmax(0,720px)_minmax(0,1fr)]">
-            <div>
-              {makerInstall && (
-                <div className="tile p-7 max-sm:p-5">
-                  {installDevice!.model === "FM-1" && <FlashWarning />}
-                  <p className="m-0 mt-5 text-fg-2">
-                    {maker ?? "The maker"} has an installer just for {f.name}. It can also set up sounds and settings, so the install happens there. You need Chrome or Edge on a computer and a USB cable.
-                  </p>
-                  <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-                    <MakerInstallLink href={makerInstall}>Open the installer</MakerInstallLink>
-                    <span className="text-[14px] text-fg-3">Opens {new URL(makerInstall).host}</span>
-                  </div>
-                </div>
-              )}
-              {installHere && makerInstall && <h3 className="mt-8 mb-4 text-[19px]">Or install it from here</h3>}
-              {installHere && f.install && (
-                <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice!} sourceHref={f.url} />
-              )}
-            </div>
-            <p className="m-0 max-w-[48ch] text-[16px] leading-relaxed text-fg-2">
-              Custom firmware can erase your projects, so <Link href="/about#safety">back up first</Link>.{" "}
-              {b === "m-vave" && d === "fm-1" && (
-                <>
-                  You can always <Link href={`${deviceHref(b, d)}#official`}>go back to the official firmware</Link>.{" "}
-                </>
-              )}
-              {b === "m-vave" && d === "smk-37" && "To go back to the official firmware, use M-VAVE's update tool. "}
-              {isGitHub && (
-                <>
-                  Other owners report problems in the <a href={`${f.url}/issues`} rel="noopener">project&apos;s issues on GitHub</a>.{" "}
-                </>
-              )}
-              {installHere && !makerInstall && (
-                <>
-                  If installing from here goes wrong, tell us, not the maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
-                </>
-              )}
-            </p>
-          </div>
-        </Section>
-      )}
-
-      <Section id="details" title="Details">
-        <dl className="m-0 grid grid-cols-2 gap-x-8 gap-y-6 border-t border-line pt-6 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
-          {details.map(([label, value]) => (
-            <div key={label} className="min-w-0">
-              <dt className="text-[14px] text-fg-3">{label}</dt>
-              <dd className="m-0 mt-1 text-[17px] font-semibold tracking-[-0.01em] break-words">{value}</dd>
-            </div>
-          ))}
-        </dl>
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
-          {isGitHub && f.kind === "firmware" && (
-            <div className="tile flex flex-col items-start p-7 max-sm:p-5">
-              <h3 className="m-0 text-[21px] tracking-[-0.025em]">Want it different?</h3>
-              <p className="mt-1.5 mb-6 max-w-[44ch] text-[16px] leading-normal text-fg-2">Let an AI build your own version of {f.name}. You say what to change and play the result here.</p>
-              <Link href={`/build?from=${f.id}`} className="btn mt-auto">
-                <MagicWand size={18} aria-hidden="true" />
-                Make your own version
-              </Link>
-            </div>
-          )}
+      <div className="mt-14 grid gap-4 max-sm:mt-10 md:grid-cols-2">
+        {isGitHub && f.kind === "firmware" && (
           <div className="tile flex flex-col items-start p-7 max-sm:p-5">
-            <h3 className="m-0 text-[21px] tracking-[-0.025em]">Made by {maker}</h3>
-            {g ? (
-              <>
-                <p className="mt-1.5 mb-6 max-w-[44ch] text-[16px] leading-normal text-fg-2">synthcoders.com only links to {f.name}. A star on GitHub helps its maker.</p>
-                <div className="mt-auto flex flex-wrap gap-2.5">
-                  <a href={f.url} rel="noopener" className="btn">
-                    <Star size={18} aria-hidden="true" />
-                    Star it
-                  </a>
-                  <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="btn">
-                    <GitFork size={18} aria-hidden="true" />
-                    Fork it
-                  </a>
-                </div>
-              </>
-            ) : (
-              <p className="mt-1.5 mb-0 max-w-[52ch] text-[16px] leading-normal text-fg-2">
-                {f.name} is {f.maker?.name}&apos;s work{f.maker?.org ? ` at ${f.maker.org}` : ""}. It is not on GitHub: you get it, its updates and its support on{" "}
-                <a href={firmwareLink(f)} rel="noopener">
-                  {new URL(firmwareLink(f)).host}
-                </a>
-                .
-              </p>
-            )}
+            <h3 className="m-0 text-[21px] tracking-[-0.025em]">Want it different?</h3>
+            <p className="mt-1.5 mb-6 max-w-[44ch] text-[16px] leading-normal text-fg-2">Let an AI build your own version of {f.name}. You say what to change and play the result here.</p>
+            <Link href={`/build?from=${f.id}`} className="btn mt-auto">
+              <MagicWand size={18} aria-hidden="true" />
+              Make your own version
+            </Link>
           </div>
+        )}
+        <div className="tile flex flex-col items-start p-7 max-sm:p-5">
+          <h3 className="m-0 text-[21px] tracking-[-0.025em]">Made by {maker}</h3>
+          {g ? (
+            <>
+              <p className="mt-1.5 mb-6 max-w-[44ch] text-[16px] leading-normal text-fg-2">synthcoders.com only links to {f.name}. A star on GitHub helps its maker.</p>
+              <div className="mt-auto flex flex-wrap gap-2.5">
+                <a href={f.url} rel="noopener" className="btn">
+                  <Star size={18} aria-hidden="true" />
+                  Star it
+                </a>
+                <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="btn">
+                  <GitFork size={18} aria-hidden="true" />
+                  Fork it
+                </a>
+              </div>
+            </>
+          ) : (
+            <p className="mt-1.5 mb-0 max-w-[52ch] text-[16px] leading-normal text-fg-2">
+              {f.name} is {f.maker?.name}&apos;s work{f.maker?.org ? ` at ${f.maker.org}` : ""}. It is not on GitHub: you get it, its updates and its support on{" "}
+              <a href={firmwareLink(f)} rel="noopener">
+                {new URL(firmwareLink(f)).host}
+              </a>
+              .
+            </p>
+          )}
         </div>
-      </Section>
+      </div>
 
       {related.length > 0 && (
         <Section id="related" title={`More for the ${device.name}`} href={deviceHref(b, d)} link={`See all ${firmwaresFor(b, d).length}`}>

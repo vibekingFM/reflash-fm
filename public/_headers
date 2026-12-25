@@ -1,0 +1,4 @@
+/emu/*.js
+  Cache-Control: public, max-age=86400
+/emu/*.wasm
+  Cache-Control: public, max-age=604800

@@ -10,6 +10,7 @@ import type { Ratings } from "@/lib/rating";
 import { useCarry } from "@/lib/useCarry";
 import { DeviceDrawing } from "./DeviceDrawing";
 import { FirmwarePicture } from "./FirmwarePicture";
+import { PlayLink } from "./PlayLink";
 import { RatingBadge } from "./RatingBadge";
 
 /** How long each screen stays, in ms. */
@@ -50,7 +51,8 @@ export function Spotlight({ c, shots, badge, device, synth, ratings }: { c: Firm
   const { name, carry } = useCarry(c.id);
   const screens = shots.length ? shots : c.display && c.image ? [c.image] : [];
   const onSynth = screens.length > 0 && layoutFor(device)?.parts.some((p) => p.kind === "screen");
-  const main = c.player ?? `/${c.id}`;
+  const art = "flex justify-center max-md:order-1 md:justify-end";
+  const picture = onSynth ? <RunningSynth key={c.id} device={device} shots={screens} carryName={name} /> : <FirmwarePicture c={c} className="aspect-[4/3] w-full max-w-[460px] rounded-2xl" />;
   return (
     <article className="on-stage mt-5 grid items-center gap-x-12 gap-y-8 rounded-3xl px-14 py-12 max-lg:px-9 max-md:grid-cols-1 max-sm:mt-4 max-sm:px-5 max-sm:pt-7 max-sm:pb-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
       <div className="min-w-0 max-md:order-2">
@@ -62,10 +64,16 @@ export function Spotlight({ c, shots, badge, device, synth, ratings }: { c: Firm
           <RatingBadge r={ratings[c.id]} />
         </p>
         <div className="mt-8 flex flex-wrap gap-2.5 max-sm:mt-6">
-          <Link href={main} onClick={carry} className="btn btn-main btn-lg max-sm:flex-1" aria-label={c.player ? `Play ${c.name} in your browser` : undefined}>
-            {c.player && <Play size={17} weight="fill" aria-hidden="true" />}
-            {c.player ? "Play it now" : `See ${c.name}`}
-          </Link>
+          {c.player ? (
+            <PlayLink href={c.player} carry={carry} className="btn btn-main btn-lg max-sm:flex-1" aria-label={`Play ${c.name} in your browser`}>
+              <Play size={17} weight="fill" aria-hidden="true" />
+              Play it now
+            </PlayLink>
+          ) : (
+            <Link href={`/${c.id}`} onClick={carry} className="btn btn-main btn-lg max-sm:flex-1">
+              See {c.name}
+            </Link>
+          )}
           {c.player && (
             <Link href={`/${c.id}`} onClick={carry} className="btn btn-lg max-sm:flex-1" aria-label={`Details of ${c.name}`}>
               Details
@@ -73,9 +81,15 @@ export function Spotlight({ c, shots, badge, device, synth, ratings }: { c: Firm
           )}
         </div>
       </div>
-      <Link href={main} onClick={carry} tabIndex={-1} aria-hidden="true" title={c.player ? `Play ${c.name} on the ${synth} in your browser` : undefined} className="flex justify-center max-md:order-1 md:justify-end">
-        {onSynth ? <RunningSynth key={c.id} device={device} shots={screens} carryName={name} /> : <FirmwarePicture c={c} className="aspect-[4/3] w-full max-w-[460px] rounded-2xl" />}
-      </Link>
+      {c.player ? (
+        <PlayLink href={c.player} carry={carry} tabIndex={-1} aria-hidden="true" title={`Play ${c.name} on the ${synth} in your browser`} className={art}>
+          {picture}
+        </PlayLink>
+      ) : (
+        <Link href={`/${c.id}`} onClick={carry} tabIndex={-1} aria-hidden="true" className={art}>
+          {picture}
+        </Link>
+      )}
     </article>
   );
 }

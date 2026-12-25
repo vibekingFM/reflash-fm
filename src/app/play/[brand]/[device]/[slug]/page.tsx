@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareView } from "@/components/FirmwareView";
-import { controlsFor } from "@/data/controls";
-import { layoutFor } from "@/lib/layouts";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -62,10 +59,6 @@ export default async function PlayerPage({ params }: { params: Params }) {
   return (
     <>
       <FirmwareView key={f.id} f={f} brand={hit.brand} device={hit.device} running />
-
-      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
-      )}
 
       <p className="mt-16 mb-0 max-w-[90ch] text-[14px] leading-relaxed text-fg-3">
         This is the real {f.install.version ? `${f.install.version} ` : ""}firmware on an emulated {title}, and nothing gets installed.{" "}
