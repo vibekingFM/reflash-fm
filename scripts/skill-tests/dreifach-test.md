@@ -26,7 +26,8 @@ Je Satz drei Läufe mit derselben Agentenart, jeder in einem eigenen Ordner, kei
 
 Zweite Runde am 2026-12-25, für alle sieben Sätze: „ohne Skill“ bleibt gleich (P1 bis P4 sind dieselben Läufe). „Skill davor“ ist der umgebaute Skill
 ohne Verbesserungsschleife (`5123a7f`), „Skill neu“ der mit Schleife und Messlatte. P4, P6 und P7 haben mit der Schleife ohne Messlatte angefangen und sie
-mitten in der Arbeit dazubekommen; P1, P2, P3 und P5 liefen von Anfang an damit. Zusätzlich tritt jedes neue Ergebnis blind gegen eine beliebte Firmware derselben Art an.
+mitten in der Arbeit dazubekommen; P1, P2, P3 und P5 liefen von Anfang an damit. P6 bekam zusätzlich einen Hinweis von außen
+(mehr Tiefe, damit man nach einem Monat noch etwas findet) und ist deshalb kein sauberer Test nur des Skills. Zusätzlich tritt jedes neue Ergebnis blind gegen eine beliebte Firmware derselben Art an.
 
 Der Mensch im Gespräch ist in B und C gleich knapp: auf jede Frage „idk, you choose“, auf einen Vorschlag „ok do it“. Fragt A etwas, gilt dasselbe.
 

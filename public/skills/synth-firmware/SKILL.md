@@ -30,8 +30,8 @@ when it is left alone, whether paying attention is worth it, and how hard it is.
 
 ## The loop
 
-**1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment, and what they still do with it after a month: "press anything" wants
-no depth, "a real one" does. When two readings are possible, take the one a friend of theirs would take.
+**1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment, and what they still do with it after a month: something for a
+party needs no depth, something to make music with does. When two readings are possible, take the one a friend of theirs would take.
 
 **2. Find out what makes this kind good, and hang the bar there.** You know the kind from the world outside this machine. Now meet it here. `node scripts/fm1.mjs others`
 lists loved firmwares of different kinds, `others WORD` everything that exists, `others SLUG` fetches one and tells you how to play it. Play it that way: pressed at random, the
