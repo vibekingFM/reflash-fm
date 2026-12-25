@@ -31,7 +31,7 @@ the bottom).
 | You see | It means | Do |
 | --- | --- | --- |
 | loudness under -28 dBFS with a chord held | too quiet, feels weak | more level per voice. One voice alone peaks at about a third of full level, `bus_glue` catches the sum |
-| -20 to -14 dBFS when played hard (a beat with a big kick: -23 to -17) | right. The device's own volume stage takes 6 dB, so a full mix peaks at about -6 | |
+| -20 to -14 dBFS when played hard (a beat with a big kick: -23 to -17) | right. Peaks at the ceiling and still too quiet: `bus_glue` cannot lift that, round off the drums with `soft` before it. The device's own volume stage takes 6 dB, so a full mix peaks at about -6 | |
 | "on a small speaker" 10 dB or more under the loudness | thin or gone on the built-in speaker, a phone, a laptop: all the weight is below 250 Hz | more body between 250 and 800 Hz: `soft` on the bass, an octave above the kick, longer snare, chords an octave higher |
 | "clipping", flat tops in the wave | broken sound | lower the voices before `bus_glue`, not after |
 | DC offset over 0.02 | clicks on start and stop | `dc_block`, or find the lopsided shaper |

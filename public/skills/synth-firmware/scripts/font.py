@@ -58,6 +58,7 @@ def main():
     from PIL import Image, ImageDraw, ImageFont
     path, origin = fetch(a.family)
     chars = sorted(set(a.chars)) if a.chars else sorted([chr(c) for c in range(32, 127)] + list("ÄÖÜäöüß"))
+    if a.chars and not all(d in chars for d in "0123456789"): print(f"  {a.name} has not all digits: a number written in it shows empty boxes. Add 0123456789 to --chars if it will ever show one.")
     if any(not (32 <= ord(c) <= 126 or 161 <= ord(c) <= 255) for c in chars): sys.exit("font.py: only plain ASCII and the accented letters of western Europe work")
     size = next(s for s in range(4, 400) if -ImageFont.truetype(str(path), s).getbbox("H", anchor="ls")[1] >= a.cap)
     font = ImageFont.truetype(str(path), size)

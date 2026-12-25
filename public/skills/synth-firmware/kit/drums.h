@@ -3,7 +3,7 @@
  *
  *   static kit_t kit;                        kit_load(&kit, KIT_ROUND);           (once: it also resets every drum's settings)
  *   kit.kind = KIT_HARD;                     another kit, the settings stay
- *   drum_hit(&kit, DR_KICK, 110);            velocity 1..127; from the sequencer or a key, inside the audio interrupt
+ *   drum_hit(&kit, DR_KICK, 110);            velocity 1..127 (squared: 90 is half as loud, 64 a quarter, ghost notes 35 to 50); from the sequencer or a key, inside the audio interrupt
  *   kit_tick(&kit, &l, &r);                  every sample: adds the drums to l and r
  *   kit.d[DR_SNARE].tune / .decay / .tone / .level / .pan   0..1023 each, 512 = as designed (pan: middle); change them any time.
  *                                            level goes up steeply: 724 is twice as loud, 1023 four times. Loud hats push the whole mix down in the bus: 600 is a lot
