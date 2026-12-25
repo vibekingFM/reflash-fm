@@ -76,7 +76,8 @@ const PARTS = {
   /** Everything set differently, switched off and on: does it still start, does anything stay? */
   async again(pkg) {
     const m = await wake(pkg); for (const k of ["presets", "knob1", "knob2", "knob3", "knob4"]) { m.turn(k, k === "presets" ? 1 : 9); m.run(150); }
-    tapAll(m, "save"); m.run(6000); const kept = m.power(); m.run(2500); if (m.halted) return { halted: true, kept };
+    tapAll(m, "save"); m.run(4500); for (let i = 0; i < 2; i++) { tapAll(m, "play"); m.run(3500); }       // (some save only when PLAY stops)
+    const kept = m.power(); m.run(2500); if (m.halted) return { halted: true, kept };
     const calm = m.save(); let sounds = false; for (const n of ["c4", "w1", "w5", "b1", "play"]) { m.restore(calm); m.press(n); sounds ||= heard(m.run(700)); }
     return { kept, sounds };
   },
@@ -266,14 +267,14 @@ export async function probe(pkg, { full = false, busy } = {}) {
     if (music.loudness < -27) note(`The music is quiet (${music.loudness.toFixed(0)} dB). -20 to -14 is what other instruments do.`);
     if (music.moved !== undefined && music.moved < 60) note("The picture hardly moves while the music plays.");
     if (music.black > 0.7) note(`${Math.round(music.black * 100)} % of the first picture is black.`);
-    const twins = sounds.flatMap((p, i) => (p.step && !p.step.same && p.step.apart < 1.5 && p.step.level < 3 ? [`${i} and ${i + 1}`] : []));
+    const twins = out.rows.find((r) => r.id === "presets")?.dead ? [] : sounds.flatMap((p, i) => (p.step && !p.step.same && p.step.apart < 1.5 && p.step.level < 3 ? [`${i} and ${i + 1}`] : []));
     if (twins.length > 1) note(`Neighbouring PRESETS that sound almost alike with a held chord: ${twins.join(", ")}.`);
     if (levels.length > 2 && levels.at(-1) - levels[0] > 7) note(`PRESETS differ by ${(levels.at(-1) - levels[0]).toFixed(0)} dB in loudness.`);
     out.music = music; out.sounds = sounds;
     const [again] = get("again");
     if (again.halted) problem("With other settings saved, switched off and on again, it crashes. Check every saved value before using it.");
     else if (!again.sounds) problem("With other settings saved, switched off and on again, it stays silent.");
-    else if (!again.kept) note("After switching off and on everything is as on the first day: sound, tempo and knobs are not kept (fm1_flash_write, a few seconds after the last change).");
+    else if (!again.kept && out.rows.some((r) => /knob|select|presets|algorithm/.test(r.id) && !r.dead)) note("After switching off and on everything is as on the first day: sound, tempo and knobs are not kept (fm1_flash_write, a few seconds after the last change).");
     if (get("otherChip")[0]) problem("It crashes on FM-1s with the other flash chip (UC25HQ80).");
     if (out.mhz > 200) problem(`The sound breaks up in the busiest moment (${busy ? "your steps" : "PLAY running, 8 keys held"}): too much work for the processor. Fewer voices or cheaper effects.`);
     else if (out.mhz > 160) note("Little room: in the busiest moment more than two thirds of the processor are in use.");

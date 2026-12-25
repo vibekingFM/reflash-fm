@@ -26,7 +26,7 @@ smoothly. Drawing: a full fade 4.5 ms, a big disc 4, a large arc 2.3, a line 0.3
 Colours have 16 bits: gradients show steps unless dithered (`fade` does it).
 
 **Processor:** about 5400 cycles a sample. Keep the busiest moment under 3500, which is 160 of the 240 MHz: above that, picture and knobs get slow.
-A saw takes 10, a sine 24, a filter 25, the ladder 85, a string 55, a drum 50 to 200, `chorus` 100, `echo` 110, `hall` 400, a `band_t` voice 250 to 380
+A saw takes 10, a sine 24, a filter 25, the ladder 85, a string 55, a drum 50 to 200 (a whole `kit_t` with everything ringing 700), `chorus` 100, `echo` 110, `hall` 400, a `band_t` voice 250 to 380
 and its room 700. `fm1.mjs load . "steps"` measures it.
 
 **Numbers:** whole ones. Multiply two samples with `q15`, not with `*`; shift after adding. `knob_cut` and `ms_rate` make knobs move the way ears hear.

@@ -167,11 +167,11 @@ export class Machine {
   }
 
   /** The front panel as a picture (RGBA), with the screen, the lights and what is held. */
-  panel(held = []) {
+  panel(held = [], lights = this.lights()) {
     const x = this.x;
     x.panel_board(this.board);
     new Uint16Array(x.memory.buffer, x.panel_lcd(), 240 * 240).set(this.screen());
-    new Float32Array(x.memory.buffer, x.panel_leds(), 41).set(this.lights());
+    new Float32Array(x.memory.buffer, x.panel_leds(), 41).set(lights);
     for (let i = 0; i < 41; i++) x.panel_set(0, i, 0);
     for (const h of held) { const c = control(h); if (c.key !== undefined) x.panel_set(0, c.key, 1); }
     x.panel_redraw();

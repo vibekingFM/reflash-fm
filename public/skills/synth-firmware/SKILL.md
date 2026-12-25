@@ -24,6 +24,10 @@ the pictures, then decide what your finger does next. Time stands still between 
 the last move back: play the same moment well, carelessly, or not at all, and see what difference it makes. If something is already running, it also tells you
 what your touch changed, when it was heard and how far from the beat.
 
+`fm1.mjs let .` puts somebody else in front of it, in real time: `nobody`, `masher` who hits everything without looking, or a player you write in a few lines, who
+sees screen and lights a human moment late. Three of them side by side show what no plan tells you: whether it stays pleasant under careless hands, what happens
+when it is left alone, whether paying attention is worth it, and how hard it is.
+
 ## The loop
 
 **1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment. When two readings are possible, take the one a

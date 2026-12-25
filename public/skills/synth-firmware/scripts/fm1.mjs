@@ -7,6 +7,10 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              Time stands still in between. "hand FW back" takes the last move back ("back 3": three), to try
                                              the same moment another way; "hand FW off" switches it off. Is something already running, it also plays the same moment
                                              without your hands and says what they changed, and when it was heard
+  let    FW [PLAYER..] [--seconds 40]        somebody plays in real time, from where hand left it (or from waking up): "nobody", "masher"
+                                             (all fingers, not looking), or a file of yours: export default ({ t, light, pixel, tap,
+                                             press, release, turn, memory, random }) => {...}, asked every 20 ms. light("C4") 0..1,
+                                             pixel(x, y) [r, g, b]. What it sees is --late 200 ms old, as for a human
   versus FW [OTHER.fwsc] ["steps"]           the same hands on two firmwares, by default yours and the build before (all are kept in
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one to play
@@ -45,6 +49,7 @@ import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { png, sheet } from "./lib/picture.mjs";
 import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
+import { all, lit } from "./lib/player.mjs";
 import { look } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
 import { page } from "./lib/page.mjs";
@@ -250,10 +255,11 @@ async function doHand() {
   let alone; const could = todo.length && length < 30000 && !todo.some((x) => x.v === "power" || x.v === "master");      // was it already sounding? then play the same moment without hands first, to know what the hands did
   if (could) { const state = m.save(), first = m.run(300); if (measure(first).loudness > -50) { const more = m.run(length + 400); alone = new Float32Array(first.length + more.length); alone.set(first); alone.set(more, first.length); } m.restore(state); }
   const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
-  hold(todo); const p = m.panel([...held]);
+  hold(todo); const here = m.save(); m.lights(); m.run(40); const lights = m.lights(), p = m.panel([...held], lights); m.restore(here);
   mkdirSync(dir, { recursive: true }); const steps = [...(was?.steps ?? []), ...(todo.length ? [now] : [])]; writeFileSync(file, JSON.stringify({ build, steps }));
   if (todo.length && !m.halted) { writeFileSync(ice(steps.length), m.freeze()); rmSync(ice(steps.length - 40), { force: true }); }
   say(`Now:      ${await save(dir, "hand.png", png(p.w, p.h, p.data, 4))}${held.size ? `  (still held: ${[...held].join(" ")})` : ""}`);
+  const on = lit(lights); say(`Lights:   ${on.map((x) => `${LABEL(x.id)}${x.v < 0.5 ? ` ${Math.round(x.v * 100)} %` : ""}`).join(", ") || "all off"}`);
   if (todo.length) {
     say(`On the way: ${await save(dir, "hand-moments.png", sheet([{ fb: before, label: "before" }, ...frames]).png())}`);
     const r = measure(sound); say(`Sound:    ${words(r)}`);
@@ -263,12 +269,25 @@ async function doHand() {
     const at = log.flatMap((l) => l.v === "play" ? l.names.map((_, i) => l.from + Math.round(i * todo[log.indexOf(l)].ms * RATE / 1000)) : ["keys", "tap", "hold", "turn"].includes(l.v) ? [l.from] : []), d = added(alone, sound, at);
     if (d.nothing) say("Your part: it was already sounding, and what you did changed nothing in it.");
     else {
-      say(`Your part: compared with the same moment without your hands, ${d.level > 3 ? "louder than" : d.level < -12 ? "faint against" : "about as strong as"} what was running (${d.level.toFixed(0)} dB). Notes, roughly: running ${d.running.join(" ") || "none"}; yours ${d.yours.join(" ") || "none"}.`);
+      say(`Your part: compared with the same moment without your hands, ${d.level > 3 ? "louder than" : d.level < -12 ? "faint against" : d.level < -4 ? "quieter than" : "about as strong as"} what was running (${d.level.toFixed(0)} dB). Notes that stand out, drums and overtones included: running ${d.running.join(" ") || "none"}; yours ${d.yours.join(" ") || "none"}.`);
       for (const h of d.heard.slice(0, 12)) say(`          touched at ${h.at} ms: ${h.after === undefined ? "no new beginning to be heard" : `heard ${h.after} ms later${h.off === undefined ? "" : `, ${Math.abs(h.off)} ms ${h.off < 0 ? "before" : "after"} the nearest hit of what was running`}`}`);
     }
   }
   if (m.starved > gaps) say("The sound had gaps: too much work for the processor.");
   if (m.halted) { say("IT CRASHED."); process.exitCode = 1; }
+}
+
+/** Lets somebody play in real time, from the moment `hand` left it in or from waking up. */
+async function doLet() {
+  const fw = firmware(rest[0]), dir = opt.out ?? "preview", names = rest.slice(1); if (!names.length) names.push("nobody", "masher");
+  const file = path.join(dir, "hand.json"), was = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null, at = was?.build === sha(fw.bytes) && path.join(dir, "hand", `${was.steps.length}.state`), ice = at && existsSync(at) ? readFileSync(at) : null;
+  const done = await all(names, { bytes: fw.bytes, ice, chip: opt.chip, options: { seconds: Number(opt.seconds ?? 40), late: Number(opt.late ?? 200), seed: Number(opt.seed ?? 1), count: 6 } }), rows = done.flatMap((d) => d.shots.map((x) => ({ ...x, note: d.title })));
+  for (const { title, ...d } of done) {
+    say(`${title.padEnd(10)} ${d.seconds.toFixed(0)} s, ${d.presses.length} touches; ${words(measure(d.sound))}`); for (const f of faults(d.sound)) say(`  Hear: ${f}.`);
+    await save(dir, `let-${title}.wav`, wav(d.sound)); if (measure(d.sound).sounding) await save(dir, `let-${title}.png`, soundPicture(d.sound, [], title).png());
+    if (d.gaps) say("  The sound had gaps: too much work for the processor."); if (d.halted) { say("  IT CRASHED."); process.exitCode = 1; }
+  }
+  say(`Seen:      ${await save(dir, "let.png", sheet(rows, { columns: 7 }).png())}\nSound:     ${path.join(dir, "let-NAME.png")} and .wav`);
 }
 
 /** Two firmwares, the same hands. Which is which is not said: judge first, then ask. */
@@ -311,6 +330,6 @@ async function doOthers() {
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, versus: doVersus, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, let: doLet, versus: doVersus, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

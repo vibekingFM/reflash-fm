@@ -1,6 +1,8 @@
 # Play it without the device
 
 `node tools/fm1/fm1.mjs` explains itself. The emulated FM-1 runs the real file. `hand` is for finding out, the rest is for looking closely.
+A `hand` takes a few seconds; `check`, `let` and long `load` or `tour` calls one to three minutes: one per command, in the background if your shell has a time limit.
+`check` presses what every synth has; if your busiest moment is another one, give it with `--busy "steps"`.
 
 ```sh
 ./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; tap PLAY; wait 4000"
@@ -9,6 +11,7 @@
 | | |
 | --- | --- |
 | `hand . "steps"` | go on from where you are; `hand.png` (the whole device now), `hand-moments.png` (the screen on the way), `hand-sound.png`. `hand . back` takes the last move back, `hand . off` switches off |
+| `let . nobody masher mine.mjs --seconds 40` | real time, from where `hand` left it. `mine.mjs`: `export default ({ t, light, pixel, tap, memory }) => { ... }`, asked every 20 ms; `fm1.mjs` alone lists all it gets |
 | `versus . "steps"`, `versus . OTHER.fwsc "steps"` | the same hands on the build before, or on another firmware; ONE and TWO until `versus who` |
 | `others`, `others WORDS`, `others SLUG` | what others made, to play next to yours |
 | `play . "steps"` | `sheet.png` (the screen after every step), `sound.png`, `sound.wav`, a line per note. `shot name` for the moments you want |
