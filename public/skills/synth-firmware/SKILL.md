@@ -59,7 +59,8 @@ would and says what is dead, silent, stuck, too loud or too slow. That is the fl
 [references/check.md](references/check.md), change what is weakest, and go round again. Expect at least three rounds;
 the first version that works is never the good one.
 
-**6. Hand over.** Film it (`fm1.mjs film`), show it, say what to press first, and ask what feels wrong. Installing,
+**6. Hand over.** Film it (`fm1.mjs film`), show it, say what to press first, and ask what feels wrong. They can play it themselves
+before anything is installed: open the `.fwsc` at [synthcoders.com/play/open](https://synthcoders.com/play/open). Installing,
 releasing and publishing: [references/publish.md](references/publish.md).
 
 | They want | Read |

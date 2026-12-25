@@ -10,10 +10,13 @@ Only after a clear yes to exactly this. Before it, in plain words:
    panic, do not unplug while it writes.
 3. **A USB data cable straight into the computer**, no hub; the battery not empty; the computer stays awake.
 
-Then one of these: [M-Flasher](https://github.com/jvitkauskas/m-flasher) (an app for Windows, macOS and Linux; it can also
-make a complete backup, which is a very good idea the first time), or from the project folder
-`python3 tools/fm1_install.py build/NAME.fwsc` (needs `pip install mido python-rtmidi`; from WSL or the cloud the synth is out of reach,
-so the person installs from their own computer). You do not start an install yourself without that yes.
+Then the person opens [synthcoders.com/play/open](https://synthcoders.com/play/open) in Chrome or Edge on their computer,
+drops the `.fwsc` in, can play it there once more, and presses "Install on your FM-1". The file stays on their computer.
+
+If that does not work: [M-Flasher](https://github.com/jvitkauskas/m-flasher) (an app for Windows, macOS and Linux; it can also
+make a complete backup, a very good idea the first time), or from the project folder `python3 tools/fm1_install.py
+build/NAME.fwsc` (needs `pip install mido python-rtmidi`; not from WSL or the cloud, the synth is out of reach there). You do
+not start an install yourself without that yes.
 
 After it, let them try it and ask three things: Is it loud enough? Do the knobs feel right? What did you do first? Then
 adjust. That is a round of the loop, and the best one.

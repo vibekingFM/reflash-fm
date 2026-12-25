@@ -54,6 +54,7 @@ your thoughts, and ask what is confusing, boring or ugly. Its first impression i
     { "id": "fx", "name": "WINDOW", "lit": ["fx"], "controls": [ ] } ] }
 ```
 
-The first page is how it wakes up. `lit` names the buttons whose lights are on while that page is open; that is how the
-site knows which page to show. Labels have at most ten characters. Names: `master select presets algorithm knob1..knob4
+The first page is how it wakes up. `lit` names the page buttons whose lights are on while that page is open; that is how
+the site knows which page to show. Name page buttons only: a light that shows a state (PLAY running, REC armed, SAVE unsaved,
+a played key) does not belong there. No two pages with the same `lit`. Labels have at most ten characters. Names: `master select presets algorithm knob1..knob4
 oct_down oct_up fx sel env lfo edit glo home save arp seq play rec w1..w16 b1..b11`.

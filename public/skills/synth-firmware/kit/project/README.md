@@ -10,9 +10,10 @@ A firmware for the M-VAVE FM-1.
 
 ## Install
 
-Get `@slug@.fwsc` from the [releases](../../releases) or build it, then install it with
-[M-Flasher](https://github.com/jvitkauskas/m-flasher), or with `python3 tools/fm1_install.py @slug@.fwsc` (needs mido and
-python-rtmidi). The original firmware can be put back the same way at any time. If something goes wrong: hold **OCT-**
+Get `@slug@.fwsc` from the [releases](../../releases) or build it, then open it at
+[synthcoders.com/play/open](https://synthcoders.com/play/open) (Chrome or Edge on a computer): play it there, and install it
+from the same page. Other ways: [M-Flasher](https://github.com/jvitkauskas/m-flasher), or `python3 tools/fm1_install.py
+@slug@.fwsc` (needs mido and python-rtmidi). The original firmware can be put back the same way at any time. If something goes wrong: hold **OCT-**
 while switching on, then install again.
 
 ## Build
