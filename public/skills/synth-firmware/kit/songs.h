@@ -14,7 +14,7 @@ static const song_t SONG[] = {
      "G D7 G G,D G D7 G D7,G D,G D,G D,G Em,D G D7 G D7,G"},
     {"AMAZING GRACE", "traditional, 1829", 84, 12, 4,
      "D4:4 | G:8 B:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | D5:12 | -:8 B4:4 |"
-     "D5:8 B4:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | G:12 | -:12 |",
+     "D5:6 B4:2 D5 B4 | G:8 D:4 | E:6 G:2 G E | D:8 D:4 | G:8 B:2 G | B:8 A:4 | G:12 | -:12 |",
      "G G C G G Em D D7 G G C G G D7 G G"},
     {"GREENSLEEVES", "traditional, 1580", 96, 12, 6,
      "A4:2 | C5:4 D:2 E:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:4 A4:2 A:3 G#:1 A:2 | B:4 G#:2 E:4 A:2 |"
