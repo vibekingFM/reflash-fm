@@ -3,6 +3,7 @@
 import { MagnifyingGlass, X } from "@phosphor-icons/react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import { flushSync } from "react-dom";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { SearchEntry } from "@/app/api/search/route";
 import { kindName } from "@/lib/categories";
@@ -49,13 +50,18 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
       });
   };
 
+  /** On a phone the field appears first. The focus follows at once: the next letter typed is for it, and iPhones open their keyboard only then. */
+  const show = () => {
+    flushSync(() => setPhone(true));
+    input.current?.focus();
+  };
+
   useEffect(() => {
     const slash = (e: KeyboardEvent) => {
       const at = e.target as HTMLElement | null;
       if (e.key !== "/" || e.ctrlKey || e.metaKey || at?.closest("input, textarea, select, [contenteditable]")) return;
       e.preventDefault();
-      setPhone(true);
-      requestAnimationFrame(() => input.current?.focus());
+      show();
     };
     window.addEventListener("keydown", slash);
     return () => window.removeEventListener("keydown", slash);
@@ -128,9 +134,8 @@ export function HeaderSearch({ total, names }: { total: number; names: Record<st
         aria-expanded={phone}
         onClick={() => {
           if (phone) return close();
-          setPhone(true);
           load();
-          requestAnimationFrame(() => input.current?.focus());
+          show();
         }}
         className="btn btn-icon btn-sm ml-auto md:hidden"
       >
