@@ -466,6 +466,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Wunsch]** 2026-12-25 Inhaber: Klingt schon ganz gut, der Ansatz passt, wenn die Ergebnisse beim Testen wirklich gut sind. Es soll in jeder
   Hinsicht weitergehen: schnell gut, und trotzdem etwas, das man lange benutzt, mit echter Mühe für jede Art von Wunsch, auch für Spiele. Er
   testet selbst und gibt Rückmeldung. Agenten, die zum Test Synths bauen, laufen auf mittlerer Stufe (medium), nicht auf hoher.
+- **[Prüfung]** Blind gegen die Messlatte, Satz 7 (Loop läuft, Drücken fällt in den Takt): „Drop In“ aus dem neuen Skill gewinnt gegen choppah,
+  ein Prüfer, nur aus Bildern und Messwerten. Gründe: läuft sofort, ein Druck holt Bass, Akkorde oder Melodie auf den Schlag dazu. choppah sieht reicher aus.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
