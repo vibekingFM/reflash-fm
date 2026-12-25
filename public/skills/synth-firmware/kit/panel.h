@@ -1,0 +1,86 @@
+/* panel.h: the hands' side of the synth without any look of its own. Public domain (CC0-1.0).
+ * Include after platform.c and synth.h.
+ *
+ * Two worlds that must not wait for each other:
+ *   the audio interrupt   everything you hear: keys, sequencer, voices, drums. 172 times a second, always on time.
+ *   the main loop         everything you see: knobs, buttons, pages, drawing, saving. May take its time.
+ * The interrupt reads the keys itself (keys_in_audio), so a note never waits for a picture. Settings are plain
+ * volatile numbers that the main loop writes and the interrupt reads. */
+#ifndef PANEL_H
+#define PANEL_H
+
+/* ---- notes: one queue for keys and MIDI, played in the interrupt */
+#ifndef KEY_NOTE
+#define KEY_NOTE(k) (53 + (k))                          /* what key 0..26 plays: replace it with a scale, chords, drums */
+#endif
+static void note_on(uint32_t note, uint32_t vel);       /* yours; called in the interrupt */
+static void note_off(uint32_t note);
+static volatile uint32_t in_ev[32], in_w; static uint32_t in_r;     /* main loop -> interrupt (MIDI) */
+static volatile uint32_t out_ev[32], out_w; static uint32_t out_r;  /* interrupt -> main loop (MIDI out) */
+static uint32_t keys_was; static uint8_t key_plays[27];             /* the note each held key started */
+static volatile uint32_t keys_block;                                /* bit k: key k is used for something else now, stays silent */
+
+SK void note_push(uint32_t on, uint32_t note, uint32_t vel) { in_ev[in_w & 31u] = on << 16 | note << 8 | vel; in_w++; }   /* from the main loop */
+SK void note_tell(uint32_t on, uint32_t note, uint32_t vel) { out_ev[out_w & 31u] = on << 16 | note << 8 | vel; out_w++; }   /* from the interrupt: goes out over MIDI */
+/* first thing in app_audio. key_vel: 1..127, the FM-1's keys have no velocity: vary it for feeling (accents, a knob) */
+SK void keys_in_audio(uint32_t key_vel)
+{
+    uint32_t keys = fm1_in.notes, down = keys & ~keys_was & ~keys_block, up = keys_was & ~keys, k;
+    keys_was = keys;
+    for (k = 0; k < 27u; k++) {
+        if (up >> k & 1u && key_plays[k]) { note_off(key_plays[k]); note_tell(0, key_plays[k], 0); key_plays[k] = 0; }
+        if (down >> k & 1u) { uint32_t n = (uint32_t)KEY_NOTE((int32_t)k); if (n - 1u < 127u) { key_plays[k] = (uint8_t)n; note_on(n, key_vel); note_tell(1, n, key_vel); } }
+    }
+    while (in_r != in_w) { uint32_t e = in_ev[in_r++ & 31u]; if (e >> 16) note_on(e >> 8 & 127u, e & 127u); else note_off(e >> 8 & 127u); }
+}
+SK void midi_out_poll(uint32_t channel)                 /* main loop: what the keys and the sequencer played, over USB. channel 0..15 */
+{
+    if (out_w - out_r > 32u) out_r = out_w - 32u;
+    while (out_r != out_w) { uint32_t e = out_ev[out_r++ & 31u]; midi_send((e >> 16 ? 0x90u : 0x80u) | channel, e >> 8 & 127u, e & 127u); }
+}
+
+/* ---- knobs. A page is a row of them; the same four knobs mean something else on every page.
+ *   static volatile int16_t cutoff = 600, reso = 200;
+ *   static const knob_t SOUND[] = {{ENC_KNOB1, "TONE", &cutoff, 0, 1023, 12}, {ENC_KNOB2, "BITE", &reso, 0, 1023, 12}};
+ *   if (knobs_poll(SOUND, 2)) changed = 1;
+ * step: how far one click goes when turned slowly; a quick turn goes up to 6 times as far. */
+typedef struct { uint8_t enc; const char *label; volatile int16_t *v; int16_t lo, hi, step; } knob_t;
+static const knob_t *touched; static uint32_t touched_ms;   /* the knob in the hand: show its name and value big while fm1_ms - touched_ms < 900 */
+SK int knobs_poll(const knob_t *k, uint32_t n)
+{
+    static uint32_t last[8]; uint32_t i; int any = 0;
+    for (i = 0; i < n; i++) {
+        int32_t e = fm1_enc_take(k[i].enc), v; uint32_t gap = fm1_ms - last[k[i].enc & 7u];
+        if (!e) continue;
+        last[k[i].enc & 7u] = fm1_ms;
+        if (k[i].hi - k[i].lo > 30) e *= gap < 25u ? 6 : gap < 50u ? 4 : gap < 90u ? 2 : 1;
+        v = clip(*k[i].v + e * k[i].step, k[i].lo, k[i].hi);
+        *k[i].v = (int16_t)v; touched = &k[i]; touched_ms = fm1_ms; any = 1;
+    }
+    return any;
+}
+SK int32_t knob_percent(const knob_t *k) { return (*k->v - k->lo) * 100 / (k->hi > k->lo ? k->hi - k->lo : 1); }
+/* takes a volatile setting to the sound without steps: call once per block, use the result for the block */
+SKI int32_t smooth(int32_t *s, int32_t to) { *s += ((to << 8) - *s) >> 3; if (((to << 8) - *s) >> 3 == 0) *s = to << 8; return *s >> 8; }
+
+/* ---- buttons: held or tapped. hold_ms(BTN_FX) > 0 while it is down; tapped = let go within 0.4 s without anything else used meanwhile */
+static uint32_t btn_t[32], btn_used;
+SK uint32_t buttons_poll(uint32_t *tapped)              /* returns what was pressed just now (bits BTN_...) */
+{
+    uint32_t rel, b = fm1_input_edges(&rel), i, t = 0;
+    for (i = 0; i < 14u; i++) { if (b >> i & 1u) { btn_t[i] = fm1_ms | 1u; btn_used &= ~(1u << i); } if (rel >> i & 1u) { if (btn_t[i] && fm1_ms - btn_t[i] < 400u && !(btn_used >> i & 1u)) t |= 1u << i; btn_t[i] = 0; } }
+    if (tapped) *tapped = t;
+    return b;
+}
+SKI uint32_t hold_ms(uint32_t btn) { return btn_t[btn] ? fm1_ms - btn_t[btn] + 1u : 0; }
+SKI void hold_used(uint32_t btn) { btn_used |= 1u << btn; }     /* FX + a key did something: letting go of FX is no tap any more */
+
+/* ---- lights. Everything off, then what is on now; glow = "something is here", on = "this is active" */
+SK void lights_clear(void) { uint32_t i; for (i = 0; i < 14u; i++) { fm1_led_key(i, 0); fm1_led_key_glow(i, 0); } for (i = 0; i < 27u; i++) { fm1_led_key(KEY_LED(i), 0); fm1_led_key_glow(KEY_LED(i), 0); } }
+#define light(id, on) fm1_led_key((id), (on))
+#define light_glow(id, on) fm1_led_key_glow((id), (on))
+
+/* ---- a small window into the sound, for drawing it: scope_push(sample) in the interrupt, SCOPE[] in the main loop */
+static int16_t SCOPE[120]; static volatile uint32_t scope_full;
+SKI void scope_push(int32_t x) { static uint32_t n, wait, skip; static int32_t was; if (wait) { wait--; was = x; return; } if (!n && !(was < 0 && x >= 0) && ++skip < 2000u) { was = x; return; } if (!(n & 3u)) SCOPE[n >> 2] = (int16_t)clip(x, -32767, 32767); if (++n >= 480u) { n = 0; skip = 0; wait = 1200; scope_full++; } }
+#endif

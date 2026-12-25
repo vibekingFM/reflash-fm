@@ -1,0 +1,157 @@
+// The FM-1 (or SMK-37) in software: Joakim Eriksson's fm1-emu core (MIT, github.com/joakimeriksson/fm1-emu), driven
+// from Node. It runs the real .fwsc package, so what you see and hear here is what the device would do.
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { homedir } from "node:os";
+import path from "node:path";
+
+export const RATE = 44100;
+const SOURCES = ["https://synthcoders.com/emu/fm1_web.wasm", "https://joakimeriksson.github.io/fm1-emu/fm1_web.wasm"];
+
+async function core() {
+  const own = process.env.FM1_EMU_WASM;
+  if (own) return readFile(own);
+  const file = path.join(homedir(), ".cache", "synth-firmware", "fm1_web.wasm");
+  if (existsSync(file)) return readFile(file);
+  const errors = [];
+  for (const url of SOURCES) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const bytes = Buffer.from(await r.arrayBuffer());
+      if (bytes.readUInt32LE(0) !== 0x6d736100) throw new Error("not a WebAssembly file");
+      await mkdir(path.dirname(file), { recursive: true });
+      await writeFile(file + ".part", bytes);
+      await rename(file + ".part", file);
+      return bytes;
+    } catch (e) {
+      errors.push(`${url}: ${e.cause?.code ?? e.message}`);
+    }
+  }
+  throw new Error(`The emulator could not be downloaded. Save it by hand and set FM1_EMU_WASM to it.\n${errors.join("\n")}`);
+}
+
+// ---- the panel by name. Ids as on synthcoders.com's device drawing (controls.json uses the same ones).
+export const BUTTONS = ["oct_down", "oct_up", "fx", "sel", "env", "lfo", "edit", "glo", "home", "save", "arp", "seq", "play", "rec"];
+export const ENCODERS = { select: 0, algorithm: 1, knob1: 2, knob2: 3, knob3: 4, knob4: 5, presets: 6 };
+const NOTES = ["c", "c#", "d", "d#", "e", "f", "f#", "g", "g#", "a", "a#", "b"];
+const WHITE = [], BLACK = [];
+for (let k = 0; k < 27; k++) (NOTES[(53 + k) % 12].length === 1 ? WHITE : BLACK).push(k);
+export const KEYS = [...WHITE.map((k, i) => ({ id: `w${i + 1}`, k })), ...BLACK.map((k, i) => ({ id: `b${i + 1}`, k }))];
+export const ALL_CONTROLS = [...BUTTONS, ...Object.keys(ENCODERS), "master", ...KEYS.map((x) => x.id)];
+
+/** What a name means: { key: matrix id } for buttons and keys, { enc } for knobs, { pot }. Notes work too: C4, F#3. */
+export function control(name) {
+  const n = name.toLowerCase().replace("oct-", "oct_down").replace("oct+", "oct_up").replace("algo", "algorithm").replace("algorithmrithm", "algorithm").replace(/^preset$/, "presets");
+  if (BUTTONS.includes(n)) return { key: BUTTONS.indexOf(n) };
+  if (n in ENCODERS) return { enc: ENCODERS[n] };
+  if (n === "master") return { pot: true };
+  const key = KEYS.find((x) => x.id === n);
+  if (key) return { key: 14 + key.k };
+  const m = /^([a-g])(#|b)?(-?\d)$/.exec(n);
+  if (m) {
+    const note = NOTES.indexOf(m[1]) + (m[2] === "#" ? 1 : m[2] === "b" ? -1 : 0) + 12 * (Number(m[3]) + 1);
+    if (note >= 53 && note <= 79) return { key: 14 + note - 53 };
+    throw new Error(`${name}: the keys go from F3 to G5`);
+  }
+  throw new Error(`unknown control "${name}". Buttons: ${BUTTONS.join(" ")}. Knobs: ${Object.keys(ENCODERS).join(" ")} master. Keys: w1..w16, b1..b11 or F3..G5.`);
+}
+
+export class Machine {
+  /** mhz: the emulated clock. 240 is the FM-1's; less finds out how much room the sound has. */
+  static async boot(pkg, { mhz = 240, chip = "p25q80" } = {}) {
+    const m = new Machine();
+    Machine.module ??= await WebAssembly.compile(await core());
+    let x, next;
+    const env = {
+      fm1_jit_compile(ptr, len, hRead, hWrite, hOp) {
+        try {
+          const bytes = new Uint8Array(x.memory.buffer, ptr, len).slice();
+          const table = x.__indirect_function_table;
+          const imports = { memory: x.memory, h_read: table.get(hRead), h_write: table.get(hWrite), h_op: table.get(hOp) };
+          const run = new WebAssembly.Instance(new WebAssembly.Module(bytes), { env: imports }).exports.run;
+          if (next === undefined || next >= table.length) { next = table.length; table.grow(256); }
+          table.set(next, run);
+          return next++;
+        } catch { return 0; }
+      },
+    };
+    x = (await WebAssembly.instantiate(Machine.module, { env })).exports;
+    m.x = x;
+    m.mhz = mhz;
+    x.fm1_jit(1, 0);
+    x.fm1_flash_part(chip === "uc25hq80" ? 1 : 0);
+    x.fm1_ahead(0);
+    x.fm1_lcd_timed(1);                                    // the screen as slow as the real one: 77 ms for a full picture
+    const p = x.fm1_alloc(pkg.length);
+    new Uint8Array(x.memory.buffer, p, pkg.length).set(pkg);
+    if (x.fm1_boot_fwsc(p, pkg.length, 0, 0, mhz) !== 0) throw new Error("not an FM-1 update package (.fwsc)");
+    x.fm1_pot(1023);
+    m.board = x.fm1_board();
+    m.samples = 0;
+    m.lit = new Float32Array(41);
+    return m;
+  }
+
+  get ms() { return this.x.fm1_ms(); }
+  get halted() { return this.x.fm1_halted() !== 0; }
+  get starved() { return this.x.fm1_starved(); }
+
+  /** Runs for `ms`; returns the sound as interleaved floats (zeros before the firmware starts its audio). */
+  run(ms) {
+    const x = this.x, end = this.ms + ms, out = [];
+    let frames = 0, guard = 0;
+    while (this.ms < end && !this.halted) {
+      const have = x.fm1_render(64, this.mhz * 1500);
+      if (have) {
+        const l = new Float32Array(x.memory.buffer, x.fm1_out_l(), have), r = new Float32Array(x.memory.buffer, x.fm1_out_r(), have);
+        const part = new Float32Array(have * 2);
+        for (let i = 0; i < have; i++) { part[2 * i] = l[i]; part[2 * i + 1] = r[i]; }
+        out.push(part);
+        frames += have;
+      }
+      if (++guard > ms * 200) throw new Error("the emulator stopped making progress");
+    }
+    // Until the firmware starts its audio there is nothing to hear: silence, so that the take keeps its timing.
+    const quiet = this.playing ? 0 : Math.max(0, Math.round((ms * RATE) / 1000) - frames), all = new Float32Array((quiet + frames) * 2);
+    this.playing ||= frames > 0;
+    let at = quiet * 2;
+    for (const p of out) { all.set(p, at); at += p.length; }
+    return all;
+  }
+
+  press(name) { this.#key(name, 1); }
+  release(name) { this.#key(name, 0); }
+  #key(name, down) {
+    const c = control(name);
+    if (c.key === undefined) throw new Error(`${name} is a knob: turn it`);
+    this.x.fm1_key(c.key, down);
+  }
+  turn(name, clicks) {
+    const c = control(name);
+    if (c.pot) this.x.fm1_pot(clicks);
+    else if (c.enc !== undefined) this.x.fm1_enc(c.enc, clicks);
+    else throw new Error(`${name} is no knob`);
+  }
+  midi(bytes) { for (const b of bytes) this.x.fm1_midi(b); }
+
+  screen() { return new Uint16Array(this.x.memory.buffer, this.x.fm1_lcd(), 240 * 240).slice(); }
+  lights() { return new Float32Array(this.x.memory.buffer, this.x.fm1_leds(), 41).slice(); }
+
+  /** The whole machine as it is now, to come back to: the same moment can be played twice, with and without a press. */
+  save() { return new Uint8Array(this.x.memory.buffer).slice(); }
+  restore(state) { new Uint8Array(this.x.memory.buffer).set(state); }
+
+  /** The front panel as a picture (RGBA), with the screen, the lights and what is held. */
+  panel(held = []) {
+    const x = this.x;
+    x.panel_board(this.board);
+    new Uint16Array(x.memory.buffer, x.panel_lcd(), 240 * 240).set(this.screen());
+    new Float32Array(x.memory.buffer, x.panel_leds(), 41).set(this.lights());
+    for (let i = 0; i < 41; i++) x.panel_set(0, i, 0);
+    for (const h of held) { const c = control(h); if (c.key !== undefined) x.panel_set(0, c.key, 1); }
+    x.panel_redraw();
+    const p = x.panel_draw(), w = x.panel_width(), h = x.panel_height();
+    return { w, h, data: new Uint8Array(x.memory.buffer, p, w * h * 4).slice() };
+  }
+}

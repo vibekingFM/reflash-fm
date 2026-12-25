@@ -1,0 +1,151 @@
+// Sound for someone who cannot hear it: measurements in plain numbers, a picture of it, and a WAV for the owner.
+import { RATE } from "./machine.mjs";
+import { Picture, CHAR } from "./picture.mjs";
+
+const db = (v) => (v > 1e-7 ? 20 * Math.log10(v) : -140);
+
+function fft(re, im) {
+  const n = re.length;
+  for (let i = 1, j = 0; i < n; i++) {
+    let bit = n >> 1;
+    for (; j & bit; bit >>= 1) j ^= bit;
+    j ^= bit;
+    if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; }
+  }
+  for (let len = 2; len <= n; len <<= 1) {
+    const a = (-2 * Math.PI) / len, wr = Math.cos(a), wi = Math.sin(a);
+    for (let i = 0; i < n; i += len) {
+      let cr = 1, ci = 0;
+      for (let k = 0; k < len / 2; k++) {
+        const p = i + k, q = p + len / 2, tr = re[q] * cr - im[q] * ci, ti = re[q] * ci + im[q] * cr;
+        re[q] = re[p] - tr; im[q] = im[p] - ti; re[p] += tr; im[p] += ti;
+        [cr, ci] = [cr * wr - ci * wi, cr * wi + ci * wr];
+      }
+    }
+  }
+}
+/** Magnitudes 0..n/2 of n samples of `mono` from `at` (zeros past the end), Hann window; a full-scale sine reads 1. */
+function spectrum(mono, at, n) {
+  const re = new Float64Array(n), im = new Float64Array(n), out = new Float64Array(n / 2);
+  for (let i = 0; i < n; i++) re[i] = (mono[at + i] ?? 0) * (0.5 - 0.5 * Math.cos((2 * Math.PI * i) / n));
+  fft(re, im);
+  for (let i = 0; i < n / 2; i++) out[i] = (Math.hypot(re[i], im[i]) * 4) / n;
+  return out;
+}
+export function mono(st) {
+  const m = new Float32Array(st.length / 2);
+  for (let i = 0; i < m.length; i++) m[i] = (st[2 * i] + st[2 * i + 1]) / 2;
+  return m;
+}
+export function peak(a) { let p = 0; for (const v of a) if (Math.abs(v) > p) p = Math.abs(v); return p; }
+export function rms(a, from = 0, to = a.length) { let s = 0; for (let i = from; i < to; i++) s += a[i] * a[i]; return Math.sqrt(s / Math.max(1, to - from)); }
+/** How different two takes are: 0 = the same, 1 = as big a difference as the sound itself. */
+export function difference(a, b) {
+  const n = Math.min(a.length, b.length); let d = 0, s = 0;
+  for (let i = 0; i < n; i++) { d += (a[i] - b[i]) ** 2; s += Math.max(a[i] * a[i], b[i] * b[i]); }
+  return Math.sqrt(d / n) < 2e-4 ? 0 : Math.sqrt(d / Math.max(s, 1e-12));
+}
+
+/** The whole take in numbers. */
+export function measure(st) {
+  const m = mono(st), win = 4410, loud = [];
+  for (let i = 0; i + win <= m.length; i += win) { const r = rms(m, i, i + win); if (r > 0.001) loud.push(r * r); }
+  let dc = 0, clipped = 0, side = 0, mid = 0;
+  for (let i = 0; i < m.length; i++) {
+    dc += m[i];
+    if (Math.abs(st[2 * i]) > 0.985 || Math.abs(st[2 * i + 1]) > 0.985) clipped++;
+    side += ((st[2 * i] - st[2 * i + 1]) / 2) ** 2; mid += m[i] ** 2;
+  }
+  const band = [0, 0, 0, 0], n = 4096; let num = 0, den = 0;
+  for (let i = 0; i + n <= m.length; i += n) {
+    const s = spectrum(m, i, n);
+    for (let k = 1; k < s.length; k++) {
+      const f = (k * RATE) / n, e = s[k] * s[k];
+      band[f < 120 ? 0 : f < 600 ? 1 : f < 4000 ? 2 : 3] += e; num += f * s[k]; den += s[k];
+    }
+  }
+  const all = band.reduce((a, b) => a + b, 0) || 1;
+  return {
+    seconds: m.length / RATE, peak: db(peak(st)), loudness: loud.length ? db(Math.sqrt(loud.reduce((a, b) => a + b, 0) / loud.length)) : -140,
+    sounding: loud.length / Math.max(1, Math.floor(m.length / win)), clipped: clipped / RATE * 1000, dc: Math.abs(dc / m.length),
+    bands: band.map((b) => Math.round((100 * b) / all)), brightness: den ? num / den : 0, width: Math.sqrt(side / Math.max(mid, 1e-12)),
+  };
+}
+export const words = (r) => r.sounding === 0 ? "silent the whole time" :
+  `peak ${r.peak.toFixed(1)} dBFS, loudness ${r.loudness.toFixed(1)} dBFS, sounding ${Math.round(r.sounding * 100)} % of the time, ` +
+  `bass/low/mid/high ${r.bands.join("/")} %, brightness ${Math.round(r.brightness)} Hz, stereo ${r.width < 0.02 ? "none (mono)" : r.width.toFixed(2)}` +
+  (r.clipped > 0.5 ? `, CLIPPING for ${r.clipped.toFixed(1)} ms` : "") + (r.dc > 0.01 ? `, DC OFFSET ${r.dc.toFixed(3)}` : "");
+
+/** One note or hit: how it starts, moves and ends. `hz` is the pitch asked for, if one note was played. */
+export function describe(st, from, off, to, hz) {
+  const m = mono(st), step = 220, env = [];
+  for (let i = from; i + step <= to; i += step) env.push(rms(m, i, i + step));
+  const top = Math.max(...env, 0);
+  if (top < 0.0008) return "no sound";
+  const first = env.findIndex((v) => v > top * 0.05), at = env.findIndex((v) => v > top * 0.9);
+  const offAt = Math.round((off - from) / step), held = env[Math.max(0, Math.min(offAt - 2, env.length - 1))];
+  let end = env.length; while (end > 0 && env[end - 1] < top * 0.05) end--;
+  const ms = (k) => Math.round((k * step * 1000) / RATE);
+  const bright = (p) => { const s = spectrum(m, p, 4096); let a = 0, b = 0; for (let k = 2; k < s.length; k++) { a += (k * RATE / 4096) * s[k]; b += s[k]; } return b ? Math.round(a / b) : 0; };
+  const s0 = from + first * step, b0 = bright(s0), b1 = bright(Math.max(s0, off - 4096));
+  const n = 16384, sp = spectrum(m, Math.min(s0 + 1500, Math.max(s0, off - n)), n);
+  let k = 2; for (let i = 3; i < sp.length - 1; i++) if (sp[i] > sp[k]) k = i;
+  const [a, b, c] = [sp[k - 1], sp[k], sp[k + 1]], f = ((k + (0.5 * (a - c)) / (a - 2 * b + c || 1)) * RATE) / n;
+  const parts = [`starts ${ms(first)} ms after the press`, `attack ${ms(Math.max(0, at - first))} ms`, `peak level ${db(top).toFixed(0)} dB`];
+  parts.push(held < top * 0.05 ? "gone before the release" : `${(db(held) - db(top)).toFixed(0)} dB when released`);
+  parts.push(end >= env.length ? "still sounding at the end of this step" : `gone ${ms(Math.max(0, end - offAt))} ms after the release`);
+  parts.push(`strongest at ${f.toFixed(f < 200 ? 1 : 0)} Hz`, `brightness ${b0} -> ${b1} Hz`);
+  if (hz) {
+    // Everything that is no harmonic of the note, or of the octave under it: noise, wide detune, FM, or aliasing.
+    let on = 0, all = 0;
+    for (let i = 8; i < sp.length; i++) { const q = (i * RATE) / n, r = q / (hz / 2), e = sp[i] ** 2, near = Math.abs(r - Math.round(r)) * (hz / 2); all += e; if (near < 6 + q * 0.004) on += e; }
+    parts.push(`${Math.round(100 * (1 - on / (all || 1)))} % of it outside the note's harmonics`);
+  }
+  return parts.join(", ");
+}
+
+/** Waveform over spectrogram, with the steps of the take marked. marks: [{ at (samples), label }] */
+export function soundPicture(st, marks, title) {
+  const m = mono(st), W = 1200, L = 46, plot = W - L - 10, wave = 110, spec = 330, top = 40, p = new Picture(W, top + wave + spec + 34);
+  const x = (s) => L + Math.floor((s / m.length) * plot);
+  p.text(L, 6, title.slice(0, 185));
+  p.rect(L, top, plot, wave, [14, 15, 18]);
+  for (let i = 0; i < plot; i++) {
+    let lo = 0, hi = 0;
+    for (let s = Math.floor((i / plot) * m.length); s < ((i + 1) / plot) * m.length; s++) { if (m[s] < lo) lo = m[s]; if (m[s] > hi) hi = m[s]; }
+    const y0 = top + wave / 2 - Math.min(1, hi) * (wave / 2), y1 = top + wave / 2 - Math.max(-1, lo) * (wave / 2);
+    p.rect(L + i, Math.floor(y0), 1, Math.max(1, Math.ceil(y1 - y0)), hi > 0.985 || lo < -0.985 ? [255, 90, 80] : [120, 200, 255]);
+  }
+  const N = 2048, y0 = top + wave + 6, lo = 30, hi = 18000;
+  for (let i = 0; i < plot; i++) {
+    const s = spectrum(m, Math.max(0, Math.floor((i / plot) * m.length) - N / 2), N);
+    for (let j = 0; j < spec; j++) {
+      const f = (h) => (lo * (hi / lo) ** (1 - h / spec) * N) / RATE, a = Math.floor(f(j + 1)), b = Math.max(a + 1, Math.ceil(f(j)));
+      let v = 0; for (let k = a; k < b; k++) v = Math.max(v, s[k] ?? 0);
+      const t = Math.max(0, Math.min(1, (db(v) + 84) / 78));
+      p.set(L + i, y0 + j, [255 * Math.min(1, t * 1.7), 255 * Math.min(1, Math.max(0, t * 1.7 - 0.55)), 255 * Math.min(1, t < 0.4 ? t * 1.3 : Math.max(0.52 - (t - 0.4) * 1.6, (t - 0.8) * 4, 0))]);
+    }
+  }
+  for (const f of [50, 100, 200, 500, 1000, 2000, 5000, 10000]) {
+    const y = y0 + Math.round(spec * (1 - Math.log(f / lo) / Math.log(hi / lo)));
+    p.text(4, y - 6, (f >= 1000 ? f / 1000 + "k" : String(f)).padStart(5), [150, 156, 164]);
+    p.rect(L - 4, y, 4, 1, [150, 156, 164]);
+  }
+  let free = -99;
+  for (const k of marks) {
+    const at = x(k.at);
+    for (let y = top; y < y0 + spec; y += 3) p.set(at, y, [255, 214, 90]);
+    if (at > free) { const s = k.label.slice(0, 24); p.text(at + 2, 24, s, [255, 214, 90]); free = at + s.length * CHAR + 8; }
+  }
+  const tick = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20].find((t) => (t * RATE * plot) / m.length > 60) ?? 60;
+  for (let t = 0; t * RATE < m.length; t += tick) p.text(x(t * RATE), y0 + spec + 6, `${+t.toFixed(2)}s`, [150, 156, 164]);
+  return p;
+}
+
+export function wav(st) {
+  const b = Buffer.alloc(44 + st.length * 2);
+  b.write("RIFF", 0); b.writeUInt32LE(36 + st.length * 2, 4); b.write("WAVEfmt ", 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22);
+  b.writeUInt32LE(RATE, 24); b.writeUInt32LE(RATE * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write("data", 36); b.writeUInt32LE(st.length * 2, 40);
+  st.forEach((v, i) => b.writeInt16LE(Math.max(-32768, Math.min(32767, Math.round(v * 32767))), 44 + 2 * i));
+  return b;
+}

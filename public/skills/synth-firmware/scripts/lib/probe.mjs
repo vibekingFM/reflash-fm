@@ -1,0 +1,236 @@
+// The curious stranger: presses and turns everything, from exactly the same moment each time, once with and once
+// without the touch. What differs is what the control does. What never differs is a dead control.
+// The work is cut into independent parts, which run side by side in worker threads.
+import os from "node:os";
+import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
+import { fileURLToPath } from "node:url";
+import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, Machine, RATE } from "./machine.mjs";
+import { difference, measure, mono, rms } from "./sound.mjs";
+
+const KNOBS = Object.keys(ENCODERS), CHORD = ["c4", "e4", "g4"], WAKE = 2600;
+export const LABEL = (id) => ({ oct_down: "OCT-", oct_up: "OCT+" })[id] ?? id.toUpperCase();
+const pixels = (a, b) => { let n = 0; for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) n++; return n; };
+// (a light that is fully on reads about 0.09: the rows take turns; a glowing one 0.004)
+const lights = (a, b) => a.some((v, i) => Math.abs(v - b[i]) > 0.03);
+const heard = (st) => rms(mono(st)) > 0.002;
+const join = (parts) => { const all = new Float32Array(parts.reduce((a, p) => a + p.length, 0)); let at = 0; for (const p of parts) { all.set(p, at); at += p.length; } return all; };
+
+// Every way to act takes exactly the same steps of time, so that the two takes can be laid over each other.
+const act = (each) => (m) => { for (let i = 0; i < 6; i++) { each(m, i); m.run(2); } };
+const nothing = act(() => {});
+const touch = (id) => (m) => { act((x, i) => i || x.press(id))(m); return () => m.release(id); };
+const turn = (id, n) => act((m) => { for (let k = 0; k < Math.abs(n) / 6; k++) m.turn(id, Math.sign(n)); });
+const master = act((m, i) => i || m.turn("master", 250));
+function tapAll(m, ...ids) { for (const id of ids) { m.press(id); m.run(80); m.release(id); m.run(450); } }
+
+/** Plays the moment `state` again with that touch, looking at the screen several times. */
+function moment(m, state, doing = nothing, ms = 600) {
+  m.restore(state);
+  const release = doing(m), screens = [], lit = [], parts = [];
+  for (const d of [80, 100, 170, ms - 350]) {
+    parts.push(m.run(d)); screens.push(m.screen()); lit.push(m.lights());
+    if (screens.length === 1) release?.();
+  }
+  return { sound: join(parts), screens, lit };
+}
+/** What of `b` is an answer to the touch. A moving picture may drift by a frame when more is going on; that is none. */
+function answer(a, b) {
+  const moved = a.screens.map((s, i) => pixels(s, b.screens[i])), restless = Math.max(...a.screens.slice(1).map((s, i) => pixels(s, a.screens[i])));
+  const screen = Math.max(...moved) > Math.max(14, restless * 0.6) || (restless < 40 && moved.filter((n) => n > 5).length >= 3);
+  const sound = difference(a.sound, b.sound);
+  return [screen && "screen", a.lit.some((l, i) => lights(l, b.lit[i])) && "lights", sound > 0.02 && "sound"].filter(Boolean);
+}
+function direction(before, after) {
+  const a = measure(before), b = measure(after), out = [];
+  if (!a.sounding) return "";
+  if (!b.sounding) return "silent";
+  const l = b.loudness - a.loudness, r = b.brightness / Math.max(1, a.brightness);
+  if (Math.abs(l) > 1.5) out.push(`${l > 0 ? "+" : ""}${l.toFixed(0)} dB`);
+  if (r > 1.12 || r < 0.89) out.push(`${r > 1 ? "brighter" : "darker"} ${Math.round(a.brightness)}->${Math.round(b.brightness)} Hz`);
+  if (Math.abs(b.width - a.width) > 0.12) out.push(b.width > a.width ? "wider" : "narrower");
+  return out.join(", ") || "changes";
+}
+
+async function wake(pkg, options) { const m = await Machine.boot(pkg, options); m.run(WAKE); return m; }
+/** The moments everything is tried in: untouched, with a chord held, and after PLAY if that starts something. */
+function moments(m) {
+  const idle = m.save(), all = { idle };
+  for (const n of CHORD) m.press(n); m.run(350); all.notes = m.save();
+  m.restore(idle); tapAll(m, "play"); const after = m.save(), on = heard(moment(m, after).sound) || heard(m.run(900));
+  if (on && !heard(moment(m, idle).sound)) all.playing = after;
+  return all;
+}
+
+// ---- the parts. Each boots its own synth and returns plain data.
+const PARTS = {
+  async start(pkg) {
+    const m = await Machine.boot(pkg); let picture = 0;
+    while (!picture && m.ms < 5000 && !m.halted) { m.run(50); const s = m.screen(); if (pixels(s, new Uint16Array(s.length).fill(s[0])) > 200) picture = m.ms; }
+    if (m.halted) return { fatal: "The firmware crashes while it starts." };
+    if (!picture) return { fatal: "No picture within 5 seconds of switching it on." };
+    m.run(Math.max(200, WAKE - m.ms));
+    const first = m.screen(), all = moments(m);
+    return { boot: picture, first, playStarts: "playing" in all, selfPlaying: heard(moment(m, all.idle).sound) };
+  },
+  async otherChip(pkg) { return (await wake(pkg, { chip: "uc25hq80" })).halted; },
+  async keys(pkg, ids) {
+    const m = await wake(pkg), idle = m.save(), calm = moment(m, idle, nothing, 450);
+    return ids.map((id) => {
+      const s = moment(m, idle, touch(id), 450).sound; let i = 0;
+      while (i < s.length && Math.abs(s[i] - (calm.sound[i] ?? 0)) < 0.002) i++;
+      return { id, silent: i >= s.length, ms: 12 + (i / 2 / RATE) * 1000 };
+    });
+  },
+  async controls(pkg, ids) {
+    const m = await wake(pkg), all = moments(m), calm = {};
+    for (const [k, s] of Object.entries(all)) calm[k] = moment(m, s);
+    return ids.map((id) => {
+      const row = { id, does: {} }, knob = KNOBS.includes(id), acts = id === "master" ? [master] : knob ? [turn(id, 6), turn(id, -6)] : [touch(id)];
+      for (const [name, state] of Object.entries(all)) {
+        let best = [];
+        acts.forEach((doing, i) => {
+          const r = moment(m, state, doing), d = answer(calm[name], r);
+          if (d.includes("sound") && !row.how) row.how = (knob ? (i ? "left: " : "right: ") : "") + direction(calm[name].sound, r.sound);
+          if (d.length > best.length) best = d;
+        });
+        row.does[name] = best;
+      }
+      row.dead = Object.values(row.does).every((d) => !d.length);
+      return row;
+    });
+  },
+  /** How far a knob can be turned before the music is lost. */
+  async extremes(pkg, ids) {
+    const m = await wake(pkg), all = moments(m), out = [];
+    const base = heard(moment(m, all.notes).sound) ? all.notes : all.playing;
+    if (!base) return out;
+    const a = measure(moment(m, base, nothing, 900).sound);
+    for (const id of ids) for (const n of [60, -60]) {
+      const b = measure(moment(m, base, turn(id, n), 900).sound), where = `${LABEL(id)} all the way ${n > 0 ? "right" : "left"}`;
+      if (!b.sounding) out.push({ note: `${where} leaves silence.` });
+      else if (b.loudness - a.loudness > 9) out.push({ note: `${where} is ${(b.loudness - a.loudness).toFixed(0)} dB louder.` });
+      if (b.clipped > 1) out.push({ problem: `${where} makes the sound clip.` });
+    }
+    return out;
+  },
+  /** The page behind a button, its knobs, and the way back. */
+  async pages(pkg, ids) {
+    const m = await wake(pkg), idle = m.save(), home = moment(m, idle).screens.at(-1), away = (s) => pixels(s, home) > 2500;
+    return ids.map((id) => {
+      m.restore(idle); tapAll(m, id);
+      const screen = m.screen(), lit = BUTTONS.filter((_, i) => m.lights()[i] > 0.045), page = { id, screen, lit };
+      if (!away(screen) || id === "play" || id === "home") return page;
+      const here = m.save();
+      for (const n of CHORD) m.press(n); m.run(300);
+      const held = m.save(), calm = moment(m, held, nothing, 420);
+      page.knobs = Object.fromEntries(KNOBS.map((k) => [k, [...new Set([6, -6].flatMap((n) => answer(calm, moment(m, held, turn(k, n), 420))))]]));
+      m.restore(here); tapAll(m, "home"); page.home = !away(m.screen());
+      m.restore(here); tapAll(m, id); page.again = !away(m.screen());
+      return page;
+    });
+  },
+  /** Hands of a child: anything, fast. It has to survive, answer afterwards, and fall silent again. */
+  async wild(pkg, seed) {
+    const m = await wake(pkg), all = [...BUTTONS, ...KEYS.map((k) => k.id)], down = new Set();
+    const rnd = (n) => (seed = (seed * 1103515245 + 12345) & 0x7fffffff) % n;
+    for (let i = 0; i < 260 && !m.halted; i++) {
+      if (rnd(4) === 0) { const k = KNOBS[rnd(KNOBS.length)], n = rnd(2) ? 1 : -1; for (let j = rnd(12); j >= 0; j--) m.turn(k, n); }
+      else { const b = all[rnd(all.length)]; if (down.has(b)) { m.release(b); down.delete(b); } else if (down.size < 7) { m.press(b); down.add(b); } }
+      m.run(20 + rnd(90));
+    }
+    for (const b of down) m.release(b);
+    if (m.halted) return { problem: "It crashes when everything is pressed wildly." };
+    const loud = measure(m.run(1200)), screen = m.screen(), s = m.save(), calm = moment(m, s);
+    if (loud.clipped > 2) return { screen, problem: `After wild playing the sound clips (${loud.clipped.toFixed(0)} ms in a second).` };
+    if (!["c4", "f4", "a4", "home", "play"].some((k) => answer(calm, moment(m, s, touch(k))).length)) return { screen, problem: "After wild playing it no longer answers." };
+    m.restore(s); m.run(8000);
+    if (!heard(m.run(400))) return { screen };
+    const later = m.save();                                    // it may play on purpose: then PLAY has to end it
+    for (const b of [["play"], ["play", "play"], ["home", "play"], ["rec", "play"]]) { m.restore(later); tapAll(m, ...b); m.run(7000); if (!heard(m.run(400))) return { screen }; }
+    return { screen, problem: "After wild playing and letting go of everything the sound never ends, not even with PLAY. Hanging notes?" };
+  },
+  /** Does the busiest moment play without gaps at this clock? */
+  async clean(pkg, mhz) {
+    const m = await wake(pkg, { mhz });
+    tapAll(m, "play"); for (const n of ["f3", "a3", "c4", "e4", "g4", "b4", "d5", "g5"]) m.press(n);
+    m.run(300); const before = m.starved; m.run(1200);
+    return m.starved === before;
+  },
+};
+
+if (!isMainThread && workerData?.probe) parentPort.on("message", async ({ n, part, arg }) => {
+  try { parentPort.postMessage({ n, value: await PARTS[part](workerData.pkg, arg) }); } catch (e) { parentPort.postMessage({ n, error: e.message }); }
+});
+/** Runs [part, arg] jobs side by side and returns their results in order. */
+async function together(pkg, jobs) {
+  const count = Math.max(1, Math.min(jobs.length, Math.floor(os.availableParallelism?.() ?? os.cpus().length) - 1 || 1, 8)), out = []; let next = 0;
+  await Promise.all(Array.from({ length: count }, () => new Promise((ok, no) => {
+    const w = new Worker(fileURLToPath(import.meta.url), { workerData: { probe: true, pkg } });
+    const more = () => { if (next >= jobs.length) { w.terminate(); ok(); return; } const n = next++; w.postMessage({ n, part: jobs[n][0], arg: jobs[n][1] }); };
+    w.on("message", ({ n, value, error }) => { if (error) { w.terminate(); no(new Error(error)); } else { out[n] = value; more(); } });
+    w.on("error", no); more();
+  })));
+  return out;
+}
+const split = (list, n) => Array.from({ length: n }, (_, i) => list.filter((_, k) => k % n === i)).filter((l) => l.length);
+
+/** full: also the processor's room and the other flash chip (for `check`). */
+export async function probe(pkg, { full = false } = {}) {
+  const speeds = full ? [80, 120, 160, 200, 240] : [], ids = [...BUTTONS, ...KNOBS, "master"];
+  const jobs = [["start"], ["wild", 7], ["wild", 99], ...split(KEYS.map((k) => k.id), 2).map((l) => ["keys", l]), ...split(ids, 4).map((l) => ["controls", l]),
+    ...split(KNOBS, 2).map((l) => ["extremes", l]), ...split(BUTTONS, 5).map((l) => ["pages", l]), ...speeds.map((s) => ["clean", s]), ...(full ? [["otherChip"]] : [])];
+  const done = await together(pkg, jobs), get = (part) => done.filter((_, i) => jobs[i][0] === part), start = get("start")[0];
+  const out = { ...start, problems: [], notes: [], rows: [], pages: [] }, problem = (s) => out.problems.push(s), note = (s) => out.notes.push(s);
+  if (start.fatal) { problem(start.fatal); return out; }
+  if (start.boot > 1500) note(`The first picture takes ${(start.boot / 1000).toFixed(1)} s.`);
+
+  const keys = get("keys").flat(), silent = keys.filter((k) => k.silent), quick = keys.filter((k) => !k.silent).map((k) => k.ms).sort((a, b) => a - b);
+  out.latency = quick[quick.length >> 1];
+  if (silent.length === 27) problem("Right after switching it on, no key makes a sound. The first touch has to be rewarded.");
+  else if (silent.length) problem(`Right after switching it on these keys are silent: ${silent.map((k) => k.id).join(" ")}.`);
+  if (out.latency > 35) note(`A key needs ${out.latency.toFixed(0)} ms to sound. Under 25 feels immediate.`);
+
+  const rows = get("controls").flat(); out.rows = ids.map((id) => rows.find((r) => r.id === id));
+  const dead = out.rows.filter((r) => r.dead && r.id !== "master").map((r) => LABEL(r.id));
+  if (dead.length) problem(`Dead controls (no answer on the screen, in the lights or in the sound): ${dead.join(", ")}.`);
+  if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
+  for (const e of get("extremes").flat()) e.problem ? problem(e.problem) : note(e.note);
+
+  const pages = get("pages").flat(); out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
+  for (const p of out.pages.filter((x) => x.knobs)) {
+    const idle = ["knob1", "knob2", "knob3", "knob4"].filter((k) => !p.knobs[k].length);
+    if (idle.length) note(`On the page of ${LABEL(p.id)}, ${idle.map(LABEL).join(", ")} ${idle.length > 1 ? "do" : "does"} nothing.`);
+    if (!p.home && !p.again) problem(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
+    else if (!p.home) note(`HOME does not lead back from the page of ${LABEL(p.id)}.`);
+  }
+  const wild = get("wild"); out.wild = wild.map((w) => w.screen).filter(Boolean);
+  for (const w of new Set(wild.map((x) => x.problem).filter(Boolean))) problem(w);
+  if (full) {
+    const clean = get("clean"), ok = speeds.filter((_, i) => clean.slice(i).every(Boolean));
+    out.mhz = ok[0] ?? Infinity;
+    if (get("otherChip")[0]) problem("It crashes on FM-1s with the other flash chip (UC25HQ80).");
+    if (out.mhz > 200) problem("The sound breaks up in the busiest moment (PLAY running, 8 keys held): too much work for the processor. Fewer voices or cheaper effects.");
+    else if (out.mhz > 160) note("Little room: in the busiest moment more than two thirds of the processor are in use.");
+  }
+  return out;
+}
+
+/** What controls.json says against what the synth does. */
+export function compareControls(json, result) {
+  const bad = [], listed = new Set();
+  if (json.format !== "synthcoders-controls/1") bad.push('controls.json: "format" has to be "synthcoders-controls/1".');
+  if (!json.start) bad.push('controls.json: "start" is missing, one sentence on what to press first.');
+  if (!Array.isArray(json.pages) || !json.pages.length) return [...bad, 'controls.json: "pages" is missing.'];
+  for (const p of json.pages) for (const c of p.controls ?? []) {
+    const where = `controls.json, page ${p.id}, ${(c.ids ?? []).join(" ")}`;
+    for (const i of c.ids ?? []) { if (!ALL_CONTROLS.includes(i)) bad.push(`${where}: unknown control "${i}".`); listed.add(i); }
+    if (!c.label || c.label.length > 10) bad.push(`${where}: the label needs 1 to 10 characters (it is "${c.label ?? ""}").`);
+    if (!c.does) bad.push(`${where}: "does" is missing.`);
+  }
+  if (!result?.rows.length) return bad;
+  const missing = result.rows.filter((r) => !r.dead && !listed.has(r.id)).map((r) => r.id);
+  if (missing.length) bad.push(`These do something but are not in controls.json: ${missing.join(" ")}.`);
+  const first = new Set((json.pages[0].controls ?? []).flatMap((c) => c.ids)), untrue = result.rows.filter((r) => r.dead && first.has(r.id)).map((r) => r.id);
+  if (untrue.length) bad.push(`controls.json promises these on the first page, but nothing happens: ${untrue.join(" ")}.`);
+  return bad;
+}

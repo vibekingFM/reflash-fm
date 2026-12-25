@@ -1,0 +1,150 @@
+#!/usr/bin/env node
+// Play, look at, listen to and check an FM-1 or SMK-37 firmware without the device. Node 20 or newer, nothing to install.
+const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
+
+  play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
+                                             (what it sounds like as a picture), sound.wav, and a line per note
+  probe  FW                                  press and turn everything once: what answers, what is dead, which
+                                             pages there are; writes start.png and pages.png
+  tour   FW --by "turn PRESETS 1" --count 12 [--phrase "keys C4 E4 G4 for 900"]
+                                             the same phrase on every preset: loudness and colour side by side
+  film   FW "steps" [--out film.mp4]         the whole synth playing, with sound (needs ffmpeg)
+  check  PROJECT                             everything that must be right before anyone gets it
+
+Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)
+Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +12; hold FX; release FX;
+         wait 500; master 600; shot name        Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
+         PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
+import { spawn } from "node:child_process";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { Machine, RATE } from "./lib/machine.mjs";
+import { parse, play, seconds } from "./lib/take.mjs";
+import { describe, measure, soundPicture, wav, words } from "./lib/sound.mjs";
+import { sheet } from "./lib/picture.mjs";
+import { LABEL, compareControls, probe } from "./lib/probe.mjs";
+
+const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
+for (let i = 0; i < args.length; i++) args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
+process.stdout.on("error", () => {});                     // (the output was cut off, by "head" for example: go on)
+const say = (s = "") => console.log(s);
+const NOTE = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
+const hz = (n) => { const m = /^([a-g])(#|b)?(\d)$/i.exec(n); return m ? 440 * 2 ** ((NOTE[m[1].toLowerCase()] + (m[2] === "#" ? 1 : m[2] ? -1 : 0) + 12 * (Number(m[3]) + 1) - 69) / 12) : undefined; };
+
+function firmware(p) {
+  if (!p) throw new Error("Which firmware? Give the .fwsc file.");
+  if (statSync(p).isDirectory()) {
+    const found = ["build", "firmware/build", "release", "."].flatMap((d) => existsSync(path.join(p, d)) ? readdirSync(path.join(p, d)).filter((f) => f.endsWith(".fwsc")).map((f) => path.join(p, d, f)) : []);
+    if (!found.length) throw new Error(`No .fwsc in ${p}. Build it first.`);
+    p = found.sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
+  }
+  return { file: p, bytes: readFileSync(p) };
+}
+const save = async (dir, name, data) => { await mkdir(dir, { recursive: true }); const f = path.join(dir, name); await writeFile(f, data); return f; };
+const steps = () => parse(opt.script ? readFileSync(opt.script, "utf8") : rest.slice(1).join("\n"));
+
+async function doPlay() {
+  const fw = firmware(rest[0]), todo = steps(), dir = opt.out ?? "preview";
+  if (!todo.length) throw new Error('Nothing to play. Example: fm1.mjs play x.fwsc "keys C4 E4 G4 for 800; tap PLAY; wait 4000"');
+  const m = await Machine.boot(fw.bytes, { chip: opt.chip });
+  m.run(Number(opt.boot ?? 2500));
+  const start = m.screen(), { sound, log } = play(m, todo), r = measure(sound);
+  say(`${path.basename(fw.file)}: ${words(r)}`);
+  const loud = log.filter((l) => ["keys", "play", "tap", "midi"].includes(l.v));
+  for (const l of log) {
+    const next = loud.find((x) => x.from > l.from), to = Math.min(sound.length / 2, next ? next.from : sound.length / 2, l.off + 4 * RATE);
+    const about = l.v === "keys" ? describe(sound, l.from, l.off, to, l.names.length === 1 ? hz(l.names[0]) : undefined) : l.v === "tap" && l.names.some((n) => /^([a-g]|[wb]\d)/i.test(n) && !/^edit$|^env$/i.test(n)) ? describe(sound, l.from, l.off, to) : "";
+    say(`  ${seconds(l.from).padStart(6)}s  ${l.line}${about ? `\n           ${about}` : ""}`);
+  }
+  if (m.halted) say("THE FIRMWARE CRASHED at the last step.");
+  if (m.starved) say(`THE SOUND HAD GAPS (${m.starved} blocks missed): too much work for the processor.`);
+  const shots = log.some((l) => l.v === "shot") ? log.filter((l) => l.v === "shot") : log;
+  const items = [{ fb: start, label: "switched on" }, ...shots.map((l) => ({ fb: l.screen, label: l.name || l.line, note: `${seconds(l.to)}s` }))].slice(0, 24);
+  say(`Screens:  ${await save(dir, "sheet.png", sheet(items, { columns: items.length < 4 ? items.length : 4 }).png())}`);
+  say(`Sound:    ${await save(dir, "sound.png", soundPicture(sound, log.filter((l) => l.v !== "wait").map((l) => ({ at: l.from, label: l.line })), words(r)).png())}`);
+  say(`Listen:   ${await save(dir, "sound.wav", wav(sound))}`);
+  if (m.halted) process.exitCode = 1;
+}
+
+function report(r) {
+  say(`First picture after ${(r.boot / 1000).toFixed(1)} s. A key sounds ${r.latency?.toFixed(0) ?? "?"} ms after the touch. ${r.selfPlaying ? "It plays by itself after switching on. " : ""}${r.playStarts ? "PLAY starts something." : "PLAY starts nothing you can hear."}`);
+  say(); say("What answers when touched      idle               notes held         playing            in the sound");
+  for (const x of r.rows) say(`  ${LABEL(x.id).padEnd(28)} ${["idle", "notes", "playing"].map((k) => (x.does[k] === undefined ? "" : x.does[k].join("+") || "-").padEnd(18)).join(" ")} ${x.dead ? "DEAD" : x.how ?? ""}`);
+  const pages = r.pages.filter((p) => p.knobs);
+  if (pages.length) { say(); say("Pages (buttons that change the picture), and what the knobs do there"); for (const p of pages) say(`  ${LABEL(p.id).padEnd(6)} lit: ${p.lit.map(LABEL).join(" ") || "none"}; ${Object.entries(p.knobs).map(([k, v]) => `${LABEL(k)} ${v.join("+") || "nothing"}`).join(", ")}`); }
+}
+async function doProbe(fwPath = rest[0], dir = opt.out ?? "preview", full = false) {
+  const fw = firmware(fwPath), r = await probe(fw.bytes, { full });
+  if (r.rows.length) {
+    report(r);
+    const items = [{ fb: r.first, label: "switched on" }, ...r.pages.map((p) => ({ fb: p.screen, label: `after ${LABEL(p.id)}`, note: `lit: ${p.lit.map(LABEL).join(" ") || "none"}` })), ...r.wild.map((fb) => ({ fb, label: "after wild playing" }))];
+    say(); say(`Screens:  ${await save(dir, "pages.png", sheet(items).png())}`);
+    say(`          ${await save(dir, "start.png", sheet([items[0]], { scale: 3 }).png())}`);
+  }
+  return { ...r, fw };
+}
+
+async function doTour() {
+  const fw = firmware(rest[0]), dir = opt.out ?? "preview", by = parse(opt.by ?? "turn PRESETS 1"), phrase = parse(opt.phrase ?? "keys C4 E4 G4 for 900; wait 500"), n = Number(opt.count ?? 8);
+  const m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500);
+  const items = [], rows = [], parts = [];
+  for (let i = 0; i < n; i++) {
+    const here = m.save(), { sound, log } = play(m, phrase), r = measure(sound);
+    rows.push(r); parts.push(sound);
+    items.push({ fb: log[0].screen, label: `${i + 1}`, note: r.sounding ? `${r.loudness.toFixed(0)} dB, ${Math.round(r.brightness)} Hz` : "SILENT" });
+    say(`${String(i + 1).padStart(3)}  ${words(r)}`);
+    m.restore(here); play(m, by);
+  }
+  const l = rows.filter((r) => r.sounding).map((r) => r.loudness).sort((a, b) => a - b), mid = l[l.length >> 1];
+  rows.forEach((r, i) => { if (!r.sounding) say(`  ${i + 1} is silent.`); else if (Math.abs(r.loudness - mid) > 5) say(`  ${i + 1} is ${Math.abs(r.loudness - mid).toFixed(0)} dB ${r.loudness > mid ? "louder" : "quieter"} than the middle one.`); });
+  const all = new Float32Array(parts.reduce((a, p) => a + p.length, 0)), marks = []; let at = 0;
+  parts.forEach((p, i) => { marks.push({ at: at / 2, label: `${i + 1}` }); all.set(p, at); at += p.length; });
+  say(`Screens:  ${await save(dir, "tour.png", sheet(items).png())}`);
+  say(`Sound:    ${await save(dir, "tour-sound.png", soundPicture(all, marks, opt.phrase ?? "the same phrase each time").png())}`);
+  say(`Listen:   ${await save(dir, "tour.wav", wav(all))}`);
+}
+
+async function doFilm() {
+  const fw = firmware(rest[0]), todo = steps(), out = opt.out ?? "preview/film.mp4", fps = 30;
+  await mkdir(path.dirname(out), { recursive: true });
+  const m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500);
+  const first = m.panel(), video = out + ".video.mp4", sound = out + ".wav";
+  const ff = (a, stdin) => new Promise((ok, no) => { const p = spawn("ffmpeg", ["-y", "-loglevel", "error", ...a], { stdio: [stdin ? "pipe" : "ignore", "inherit", "inherit"] }); p.on("error", () => no(new Error("ffmpeg is not installed"))); p.on("close", (c) => (c ? no(new Error(`ffmpeg failed (${c})`)) : ok())); stdin?.(p.stdin); });
+  let pipe; const done = ff(["-f", "rawvideo", "-pix_fmt", "rgba", "-s", `${first.w}x${first.h}`, "-r", String(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", video], (s) => { pipe = s; });
+  let frames = 0, time = 0;
+  const r = play(m, todo, { slice: 1000 / fps, onSlice: (x, held, a) => { time += a.length / 2 / RATE; while (frames / fps < time) { pipe.write(Buffer.from(x.panel(held).data)); frames++; } } });
+  pipe.end(); await done;
+  await writeFile(sound, wav(r.sound));
+  await ff(["-i", video, "-i", sound, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", out]);
+  const { rm } = await import("node:fs/promises"); await rm(video); await rm(sound);
+  say(`Film: ${out} (${time.toFixed(1)} s)`);
+}
+
+async function doCheck() {
+  const dir = rest[0] ?? ".", has = (...f) => f.map((x) => path.join(dir, x)).find(existsSync);
+  const r = await doProbe(dir, opt.out ?? path.join(dir, "preview"), true), bad = [...r.problems], hint = [...r.notes];
+  if (r.rows.length) {
+    say(`Processor: the busiest moment (PLAY running, 8 keys held) still plays without gaps at ${r.mhz} of 240 MHz.`);
+    const m = await Machine.boot(r.fw.bytes); m.run(2500);
+    const s = measure(play(m, parse("tap PLAY; wait 1500; keys C4 E4 G4 for 1500; keys F3 A3 C4 E4 G4 B4 D5 for 1500; wait 500")).sound);
+    say(`Played hard: ${words(s)}`);
+    if (s.clipped > 1) bad.push(`It clips when played hard (${s.clipped.toFixed(0)} ms). Lower the voices or limit the mix.`);
+    if (s.sounding && s.loudness < -32) hint.push(`It is very quiet even when played hard (${s.loudness.toFixed(0)} dBFS). Around -18 to -12 is normal.`);
+  }
+  const c = has("controls.json");
+  if (!c) bad.push("controls.json is missing.");
+  else try { bad.push(...compareControls(JSON.parse(readFileSync(c, "utf8")), r)); } catch (e) { bad.push(`controls.json cannot be read: ${e.message}`); }
+  const readme = has("README.md", "readme.md");
+  if (!readme) bad.push("README.md is missing."); else if (!/licen[cs]e/i.test(readFileSync(readme, "utf8"))) bad.push("The README names no license.");
+  if (!has("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING")) bad.push("There is no LICENSE file.");
+  say();
+  for (const h of hint) say(`Look at:  ${h}`);
+  for (const b of bad) say(`FIX:      ${b}`);
+  say(bad.length ? `\nNot ready: ${bad.length} to fix.` : "\nThe machine finds nothing more. Now look at pages.png and listen with your own judgement.");
+  if (bad.length) process.exitCode = 1;
+}
+
+const run = { play: doPlay, tour: doTour, film: doFilm, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
+try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }
