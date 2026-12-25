@@ -31,6 +31,7 @@ static void app_tick(uint32_t tick, uint32_t ofs) { (void)tick; (void)ofs; }
 #define CLOCK_TICK(tick, ofs) app_tick(tick, ofs)
 #include "kit_clock.h"
 
+static uint32_t hold_ms(uint32_t btn);                  /* for KEY_SPECIAL, which stands before it: is a button held? */
 /* #define KEY_NOTE(k) and KEY_SPECIAL(k, down) here decide what a key does: see panel.h */
 #include "panel.h"
 

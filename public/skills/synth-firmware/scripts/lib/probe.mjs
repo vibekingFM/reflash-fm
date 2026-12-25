@@ -105,6 +105,11 @@ const PARTS = {
         row.does[name] = best;
       }
       row.dead = Object.values(row.does).every((d) => !d.length);
+      if (row.dead && BUTTONS.includes(id)) for (const [name, state] of Object.entries(all)) {      // perhaps it wants to be held, alone or together with keys
+        const hold = (keys) => (x) => { x.press(id); x.run(250); for (const k of keys) x.press(k); }, wait = (keys) => (x) => { x.run(250); for (const k of keys) x.press(k); };
+        for (const keys of [[], ["w1"], ["w5", "b2"]]) { const d = answer(moment(m, state, wait(keys), 900), moment(m, state, hold(keys), 900)); if (d.length) { row.dead = false; row.does[name] = d; row.how = "while it is held"; break; } }
+        if (!row.dead) break;
+      }
       return row;
     });
   },

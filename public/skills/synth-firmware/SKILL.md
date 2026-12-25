@@ -63,7 +63,7 @@ You are good at this, except in a few places where you cannot feel it by yoursel
 - **You add.** It costs you nothing, it costs the player something. An empty button beats a filler. After each round try what happens without a thing.
 - **You make a synthesizer,** because the machine is called one and the shelf is full of parts for it. Read the wish again. Is that what it says?
 - **You put a picture over it** and call it an idea. Cover the screen: what is left in the hand?
-- **You take the first thing that comes to mind,** and so does every other AI with the same wish.
+- **You take the first thing that comes to mind,** and so does every other AI with the same wish. The same goes for the name.
 - **You cannot hear.** Look at the sound picture and believe it rather than the code, listen in every state it can be in and with all fingers down, and compare
   with the good ones. The small speaker loses everything under 250 Hz.
 - **You know where everything is.** Nobody else does.
