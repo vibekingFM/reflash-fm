@@ -12,7 +12,7 @@ Everything is an array at 44100 a second, about -1..1; two columns = stereo unti
   time(s)  sweep(from, to, how_fast, s)  sine(hz)  saw(hz)  square(hz, width)  noise(s)  hz: a number with s=.., or an array      note(60) -> 261.6
   fall(s, t)  t = until it is down to a third   env(s, attack, hold, release)   fm(hz, ratio, depth, s)  pluck(hz, s, bright)  vowel(x, "a", 1)  a e i o u
   low(x, hz, q)  high  band  notch    hz may be an array: a filter that moves      shelf(x, hz, db)
-  mix(a, b, ...)  later(x, s)  drive(x, 2)  fold(x, 2)  squash(x, db)  crush(x, bits, every)  room(x, s, bright, amount)  many(f, n, cents)  tape(x)  trim(x)  loud(x, .9)
+  mix(a, b, ...) also of different length, where a + b fails   later(x, s)  drive(x, 2)  fold(x, 2)  squash(x, db)  crush(x, bits, every)  room(x, s, bright, amount)  many(f, n, cents)  tape(x)  trim(x)  loud(x, .9)
   round_and_round(x, start, end): one stretch goes on seamlessly for as long as a key is held (pads, choirs, organs, rain) -> save(..., loop=...)
 Space: 4 bits a sample. A second at 44100 is 22 KB, at 22050 11 KB (nothing above 11 kHz: fine for kicks, basses, pads, voices)."""
 import re, wave

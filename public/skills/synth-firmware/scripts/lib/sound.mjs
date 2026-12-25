@@ -152,6 +152,7 @@ export function faults(st) {
   if (n && wall > n * 0.5 && n > 8) out.push(`harsh: more than half of the time a third of it lies between 3 and 9 kHz. Fine for a moment, tiring for a minute`);
   if (all && mud / all > 0.72 && n > 8) out.push(`${Math.round(100 * mud / all)} % between 180 and 480 Hz: normal for a single note, mud when much is playing`);
   if (r.bands[0] > 72 && n > 30) out.push(`${r.bands[0]} % under 120 Hz: nothing of that comes out of a small speaker`);
+  else if (r.small < -5.5) out.push(`${Math.round(-r.small)} dB quieter on the small speaker: what carries it lies under 250 Hz. A knock or overtones between 300 and 1500 Hz are heard there`);
   if (r.width > 1.3) out.push("left and right work against each other: on one speaker much of it disappears");
   if (r.loudness < -30) out.push(`very quiet (${r.loudness.toFixed(0)} dBFS)`);
   if (r.peak - r.loudness < 5.5) out.push("pressed flat: no peaks left. Less drive in bus_glue, or fewer things at once");

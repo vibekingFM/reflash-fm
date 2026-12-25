@@ -1,0 +1,286 @@
+{
+ "format": "synthcoders-live/1",
+ "build": "fe9dd0eb1519",
+ "firmware": "firmware.fwsc",
+ "name": "Jump In",
+ "line": "Press a key and somebody jumps onto the stage, right on the beat.",
+ "start": "A loop is already running: press any white key and watch who lands on the beat.",
+ "pages": [
+  {
+   "id": "main",
+   "name": "MAIN",
+   "controls": [
+    {
+     "ids": [
+      "w1"
+     ],
+     "label": "BOOM",
+     "does": "Boom (drums): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w2"
+     ],
+     "label": "SNAP",
+     "does": "Snap (drums): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w3"
+     ],
+     "label": "TICK",
+     "does": "Tick (drums): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w4"
+     ],
+     "label": "SHAKE",
+     "does": "Shake (drums): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w5"
+     ],
+     "label": "BOWLER",
+     "does": "Bowler (bass): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w6"
+     ],
+     "label": "SNOOZE",
+     "does": "Snooze (bass): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w7"
+     ],
+     "label": "HORNS",
+     "does": "Horns (bass): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w8"
+     ],
+     "label": "PHONES",
+     "does": "Phones (bass): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w9"
+     ],
+     "label": "SPROUT",
+     "does": "Sprout (chords): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w10"
+     ],
+     "label": "BLOOM",
+     "does": "Bloom (chords): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w11"
+     ],
+     "label": "PARTY",
+     "does": "Party (chords): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w12"
+     ],
+     "label": "SPECS",
+     "does": "Specs (chords): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w13"
+     ],
+     "label": "PIP",
+     "does": "Pip (tune): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w14"
+     ],
+     "label": "KING",
+     "does": "King (tune): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w15"
+     ],
+     "label": "KITTY",
+     "does": "Kitty (tune): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "w16"
+     ],
+     "label": "ANGEL",
+     "does": "Angel (tune): tap to jump in on the beat, tap again to leave, hold to go wild."
+    },
+    {
+     "ids": [
+      "b1"
+     ],
+     "label": "CRASH",
+     "does": "Throws crash into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b2"
+     ],
+     "label": "CLAP",
+     "does": "Throws clap into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b3"
+     ],
+     "label": "HEY",
+     "does": "Throws hey into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b4"
+     ],
+     "label": "HORN",
+     "does": "Throws horn into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b5"
+     ],
+     "label": "WHEEE",
+     "does": "Throws wheee into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b6"
+     ],
+     "label": "SCRATCH",
+     "does": "Throws scratch into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b7"
+     ],
+     "label": "COWBELL",
+     "does": "Throws cowbell into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b8"
+     ],
+     "label": "TOMS",
+     "does": "Throws toms into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b9"
+     ],
+     "label": "ZAP",
+     "does": "Throws zap into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b10"
+     ],
+     "label": "QUACK",
+     "does": "Throws quack into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "b11"
+     ],
+     "label": "MAGIC",
+     "does": "Throws magic into the loop, on the next eighth."
+    },
+    {
+     "ids": [
+      "fx"
+     ],
+     "label": "UP!",
+     "does": "Hold: everybody jumps. Let go: they all land together on the next beat."
+    },
+    {
+     "ids": [
+      "env",
+      "lfo",
+      "edit",
+      "glo"
+     ],
+     "label": "BANDS",
+     "does": "Tap to keep the band that is on; tap again to bring it back on the next bar. Hold to overwrite."
+    },
+    {
+     "ids": [
+      "play"
+     ],
+     "label": "PLAY",
+     "does": "Stop and start the loop."
+    },
+    {
+     "ids": [
+      "home"
+     ],
+     "label": "JUST TWO",
+     "does": "Back to Boom and Tick, and forget what REC kept."
+    },
+    {
+     "ids": [
+      "save"
+     ],
+     "label": "SAVE",
+     "does": "Keep everything for next time."
+    },
+    {
+     "ids": [
+      "knob1"
+     ],
+     "label": "SPEED",
+     "does": "Faster or slower."
+    },
+    {
+     "ids": [
+      "knob2"
+     ],
+     "label": "AIR",
+     "does": "Turn right: the floor falls away, thin and bright. Left: back to normal."
+    },
+    {
+     "ids": [
+      "knob3"
+     ],
+     "label": "ECHO",
+     "does": "More echo."
+    },
+    {
+     "ids": [
+      "knob4"
+     ],
+     "label": "SWING",
+     "does": "How much the loop swings."
+    },
+    {
+     "ids": [
+      "select"
+     ],
+     "label": "EVENING",
+     "does": "Three different sets of chords."
+    },
+    {
+     "ids": [
+      "rec"
+     ],
+     "label": "KEEP IT",
+     "does": "While lit, what you throw with the black keys goes round every four bars."
+    }
+   ]
+  }
+ ],
+ "by": "Dinghy (zvenson, GPL-3.0)"
+}

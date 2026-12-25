@@ -30,7 +30,7 @@ static volatile uint32_t clk_tempo, clk_run; static void clock_start(void); stat
 /* the clock: 24 ticks a quarter, ours or a MIDI master's (kit_clock.h). It runs after clock_start(); tempo: clk_tempo. ofs = the frame within the block */
 static void app_tick(uint32_t tick, uint32_t ofs) { (void)tick; (void)ofs; }
 #define CLOCK_TICK(tick, ofs) app_tick(tick, ofs)
-#include "kit_clock.h"
+#include "kit_clock.h"                                /* stays, also when you replace everything around it */
 
 static uint32_t hold_ms(uint32_t btn);                  /* for KEY_SPECIAL, which stands before it: is a button held? */
 /* #define KEY_NOTE(k) and KEY_SPECIAL(k, down) here decide what a key does: see panel.h */

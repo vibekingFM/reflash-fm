@@ -510,6 +510,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Es sind dieselben Werkzeuge wie in `fm1.mjs`, nur im Browser; die Messwerte sind gleich. Safari und Firefox können keinem Ordner folgen, dort öffnet man die Datei von Hand.
 - **[Sicherheit]** Firmware und Werkzeuge laufen in einem Rahmen ohne Herkunft (sandbox): kein Zugriff auf Cookies, Speicher, unsere Seite oder das Netz. Nur die äußere Seite darf an den Ordner und
   schreibt dort nur in `preview/`, `look/`, `share/` und `bench/`. Links (`/bench/#from=...`) laden nur von `raw.githubusercontent.com`, Texte daraus werden nie als HTML gezeigt.
+- **[Vorschau]** Beispiel zum Ausprobieren ohne eigenen Ordner: `/bench/#example` („Jump In“, vom Skill aus einem Satz gebaut, GPL-3.0, Quelltext liegt daneben).
+- **[gelernt]** Fünf fremde Tester haben fünf Synths des neuen Skills gespielt und fast dasselbe bemängelt: Kick und Bass verschwinden auf dem kleinen Lautsprecher; wer viel drückt, bekommt eine
+  Klangwand; wichtige Folgen eines Drucks werden nicht gesagt und nur zufällig gefunden; Hi-Hats klingen immer gleich; am Rand schleichen sich App-Banner ein. Steht jetzt als Grundsatz in `sound.md`,
+  `play.md` und SKILL.md, den kleinen Lautsprecher misst das Werkzeug selbst (beliebte Firmwares: 1 bis 5 dB leiser, ab 8 dB fehlt der Boden).
 - **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 

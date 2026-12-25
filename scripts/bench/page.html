@@ -22,6 +22,7 @@ h2{font-size:17px;font-weight:600;margin:0}p{margin:0}.lead{max-width:60ch;color
 .small{color:var(--text-3);font-size:14px;max-width:66ch}.small+.small{margin-top:6px}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:44px}.how div{background:var(--raised);border-radius:14px;padding:20px 22px}.how p{color:var(--text-2);font-size:15px;margin-top:6px}
 .note{background:var(--warn-bg);color:var(--warn-ink);border-radius:10px;padding:12px 16px;margin:16px 0 0;font-size:15px;max-width:80ch}
+#made{margin:0 0 12px;max-width:none}
 .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);gap:14px;align-items:start}
 #stage{border-radius:14px;overflow:hidden;background:#09090b;min-height:420px;display:grid}#stage iframe{display:block;width:100%;height:760px;border:0}#wait{color:#c5cece;place-self:center;padding:60px 20px;text-align:center}
 aside{background:var(--raised);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:12px;max-height:calc(100vh - 24px)}
@@ -37,14 +38,14 @@ aside{background:var(--raised);border-radius:14px;padding:16px;display:flex;flex
 <section id="start">
 <h1>Play your firmware while your AI builds it</h1>
 <p class="lead">Choose the folder your AI works in. The synth appears here, every new build arrives by itself, and your AI can press its keys and look at its screen on this page.</p>
-<div class="ways"><button class="b main" id="folder">Choose the folder</button><button class="b" id="again" hidden></button><button class="b" id="file">Open a firmware file</button><input type="file" id="pick" accept=".fwsc,.twin,.json" multiple hidden></div>
+<div class="ways"><button class="b main" id="folder">Choose the folder</button><button class="b" id="again" hidden></button><button class="b" id="file">Open a firmware file</button><button class="b" id="example">Try an example</button><input type="file" id="pick" accept=".fwsc,.twin,.json" multiple hidden></div>
 <p class="small" id="which"></p>
 <p class="small">Everything runs in this browser tab. Nothing is installed, and nothing is uploaded.</p>
 <p class="note" id="bad" role="alert" hidden></p>
 <div class="how"><div><h2>You talk to your AI as always</h2><p>In the chat you already use. It writes the firmware into a folder on your computer.</p></div><div><h2>This page is the synth</h2><p>Press the keys, turn the knobs, hear it. With “Good” and “Not good” your AI gets the exact moment you mean.</p></div><div><h2>Your AI tests here too</h2><p>It leaves a note in the folder, this page plays it and puts pictures and measurements of the sound back.</p></div></div>
 </section>
 <section id="bench" hidden>
-<p class="note" id="from" hidden></p>
+<p class="note" id="from" hidden></p><p class="small" id="made" hidden>An example, made by an AI with our <a href="/skills/synth-firmware/SKILL.md">skill</a> out of the sentence “a loop is running and when i press stuff it drops in on the beat”. <a href="example/jump-in.zip">Firmware and source</a>, GPL-3.0.</p>
 <div class="work"><div><div id="stage"><p id="wait">Getting the synth ready …</p></div></div>
 <aside><h2>What your AI tries</h2><p class="small" id="none">Nothing yet. Tests of your AI show up here with a picture of what happened.</p><div id="log"></div>
 <form id="ask"><input id="cmd" aria-label="A test to run" placeholder='hand . "tap PLAY; wait 800"' autocomplete="off" spellcheck="false"><button class="b">Run</button></form></aside></div>

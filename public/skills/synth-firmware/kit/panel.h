@@ -15,7 +15,7 @@
 #define KEY_NOTE(k) (53 + (k))                          /* what key 0..26 plays, asked at every press: replace it with a scale, drums, or a function with a memory (the next note of a song) */
 #endif
 #ifndef KEY_SPECIAL
-#define KEY_SPECIAL(k, down) 0                          /* keys that are no notes (fills, mutes, effects while held): do it and return 1; 0 = an ordinary note */
+#define KEY_SPECIAL(k, down) 0                          /* keys that are no notes (fills, mutes, effects while held): do it and return 1; 0 = an ordinary note. You read all keys yourself? Define it as 1, or every press also plays a note */
 #endif
 static void note_on(uint32_t note, uint32_t vel);       /* yours; called in the interrupt */
 static void note_off(uint32_t note);

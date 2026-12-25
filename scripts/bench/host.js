@@ -46,7 +46,7 @@ const ours = async (html) => { const b = new Uint8Array(await (await fetch("sora
 async function show(first) {
   const r = first || isTwin || !player ? await tool(["page", where, "--frame", "--lang", "en", "--out", "/out/page.html"]) : await tool(["live", where, "--to", "/out"]), got = (f) => r.wrote.find(([k]) => k === `/out/${f}`)?.[1].d;
   if (r.code) { $("wait").textContent = r.text.replace(/^fm1: /, ""); $("wait").hidden = false; return false; }
-  if (got("page.html")) { player?.remove(); player = frame(await ours(new TextDecoder().decode(got("page.html"))), "Your synth"); $("wait").hidden = true; $("stage").append(player); }
+  if (got("page.html")) { player?.remove(); player = frame(await ours(new TextDecoder().decode(got("page.html"))), "Your synth"); $("wait").hidden = true; $("stage").style.background = isTwin ? "none" : ""; $("stage").append(player); }
   else player.contentWindow.postMessage({ about: JSON.parse(new TextDecoder().decode(got("about.json"))), pkg: got("firmware.fwsc") }, "*");
   return true;
 }
@@ -103,7 +103,11 @@ async function given(files) {
 }
 async function follow(from) {
   const u = new URL(from); if (u.origin !== "https://raw.githubusercontent.com") return complain("This link points somewhere this page does not load from. Only files on GitHub can be opened by a link.");
-  link = u.href.replace(/\/?$/, "/"); const [, owner, repo] = u.pathname.split("/"); stage(); state(`${owner}/${repo}`); $("from").hidden = false; $("from").textContent = `This comes from ${owner}/${repo} on GitHub, not from our catalog, and nobody here has checked it. It runs closed off inside this tab.`;
+  const [, owner, repo] = u.pathname.split("/"); stage(); state(`${owner}/${repo}`); $("from").hidden = false; $("from").textContent = `This comes from ${owner}/${repo} on GitHub, not from our catalog, and nobody here has checked it. It runs closed off inside this tab.`;
+  await open(u.href.replace(/\/?$/, "/"));
+}
+async function open(address) {
+  link = address;
   try {
     const a = JSON.parse(new TextDecoder().decode(await grab("about.json", 3e5))); if (a.format !== "synthcoders-live/1" || !/^[\w.-]{1,80}\.(fwsc|twin)$/.test(a.firmware)) throw new Error("There is no synth at this address."); const fw = await grab(a.firmware, LIMIT); isTwin = a.firmware.endsWith(".twin");
     (await room()).postMessage({ put: [[`${P}build/${a.firmware}`, { d: fw, m: Date.now() }], [`${P}controls.json`, { d: enc.encode(JSON.stringify({ name: String(a.name ?? ""), start: String(a.start ?? ""), pages: a.pages ?? [] })), m: Date.now() }]] }, "*"); await show(true);
@@ -112,7 +116,8 @@ async function follow(from) {
 const grab = async (name, most) => { const r = await fetch(link + name, { credentials: "omit", cache: "no-cache" }); if (!r.ok) throw new Error(`The link does not work (any more): ${name} is not there.`); const b = new Uint8Array(await r.arrayBuffer()); if (b.length > most) throw new Error(`${name} is too large.`); return b; };
 if (window.showDirectoryPicker) { $("which").textContent = "It is the folder with controls.json in it. The browser asks you once whether this page may use it."; $("folder").onclick = async () => { try { await folder(await showDirectoryPicker({ id: "bench", mode: "readwrite" })); } catch (x) { if (x.name !== "AbortError") complain(x.message); } }; recall().then((h) => { if (h) offer(h, `Go on with ${h.name}`); }); }
 else { $("folder").hidden = true; $("file").classList.add("main"); $("which").textContent = "To follow a folder, use Chrome or Edge on a computer. Here you can open the firmware file your AI gave you, with controls.json if you have it."; }
+const example = () => { stage(); state("Example: Jump In"); $("made").hidden = false; return open("example/"); }; $("example").onclick = example;
 $("file").onclick = () => $("pick").click(); $("pick").onchange = () => given([...$("pick").files]);
 addEventListener("dragover", (e) => { e.preventDefault(); document.body.classList.add("over"); }); addEventListener("dragleave", () => document.body.classList.remove("over"));
 addEventListener("drop", async (e) => { e.preventDefault(); document.body.classList.remove("over"); const files = [...e.dataTransfer.files], hs = await Promise.all([...e.dataTransfer.items].map((i) => i.getAsFileSystemHandle?.())), d = hs.find((h) => h?.kind === "directory"); d ? folder(d).catch((x) => complain(x.message)) : given(files); });
-const from = new URLSearchParams(location.hash.slice(1)).get("from"); if (from) follow(from).catch((x) => complain(x.message));
+const from = new URLSearchParams(location.hash.slice(1)).get("from"); if (from) follow(from).catch((x) => complain(x.message)); else if (location.hash === "#example") example();

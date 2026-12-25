@@ -91,7 +91,8 @@ moment late. `versus . "steps"` plays the version before and the new one with th
 
 - **You take what comes to mind first,** and so does every other AI with the same wish: the same idea, the same name, the same dark blue with one warm colour.
 - **You make a synthesizer,** because the machine is called one. Read the wish again. Is that what it says?
-- **You make an interface.** You think in rows, labels and values, because most of what you know is made of them. Ask what it is, not what it shows.
+- **You make an interface.** You think in rows, labels and values, because most of what you know is made of them. Ask what it is, not what it shows. It creeps back in at the end: around a lovely world stand
+  the same white banner, slider and pause sign as in any app.
 - **You put a picture over it** and call it an idea. Cover the screen: what is left in the hand?
 - **You add.** It costs you nothing, it costs the player something. An empty button beats a filler. But if the wish asks for depth, leaving out is no answer either.
 - **You do a little everywhere.** In every loved one something got absurdly much work. Know what that is in yours, and spend most of your rounds there.

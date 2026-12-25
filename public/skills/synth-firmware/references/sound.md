@@ -8,7 +8,9 @@ It comes out of a speaker the size of a coin, or out of headphones. Both have to
 - **A sound is three things:** what hits, what sings, and where it stands. The first ten milliseconds say what it is, the rest says whether you want to stay.
 - **Alive.** Nothing real sounds the same twice or stands still: a little pitch, a little level, a filter that opens with the note, a vibrato that comes late.
 - **Room for each other.** Two sounds that want the same place at the same time become mud. Move one: an octave, a sixteenth, to the side, shorter. Taking away makes louder than pushing.
-- **The small speaker loses everything under 250 Hz.** A bass is heard there through its overtones, a kick through its knock. Give them some; headphones get the depth on top.
+- **The small speaker loses everything under 250 Hz.** A bass is heard there through its overtones, a kick through its knock between 300 and 1500 Hz.
+  This is what strangers complain about most, also in good ones: the groove has lost its floor. Compare each kick and bass alone, full and "on a small speaker":
+  loved ones are 1 to 5 dB quieter there; at 8 the floor is gone.
 - **Silence is part of it.** What is always there is not heard.
 - **Few, and made for each other.** Better five that belong together than a list to scroll through.
 
@@ -26,7 +28,8 @@ round and round while a key is held, for an eighth of what a live pad costs: so 
 
 - Space: a second costs 11 KB at 22050 (pads, basses, kicks), 22 at 44100 (hats, breath). A good drum kit takes 60, a choir that goes round 20.
 - Moved by more than four or five half tones, a voice or a wooden body becomes a dwarf or a giant. Make one every six or seven half tones, or enjoy the dwarf.
-- Things repeated fast (hats, steps) want two or three takes, or a few 256ths of pitch and level at random.
+- Things repeated fast (hats, steps, a little blip) want two or three takes, or a few 256ths of pitch and level at random. The same one every time is what makes a good beat sound cheap, and a high ping
+  that never stops is the first thing people want to throw out.
 - Live synthesis (`synth.h`, `voices.h`) is right where the hand bends it: a filter under a knob, a glide, a drone that changes for minutes. The best of both: a sampled hit or breath on a live body.
 - Make variations and compare them, as with the pictures. The first kick is never the kick.
 

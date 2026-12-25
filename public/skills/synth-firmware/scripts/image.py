@@ -49,7 +49,7 @@ def main():
     else: im = Image.open(a.picture)
     im = im.convert("RGBA")
     if a.size: im = im.resize(tuple(map(int, a.size.split("x"))), Image.LANCZOS)
-    if im.width > 960 or im.height > 960: sys.exit(f"image.py: {im.width} x {im.height} is too big. Use --size.")
+    if im.width * im.height > 460800 or max(im.size) > 8000: sys.exit(f"image.py: {im.width} x {im.height} is too big. Use --size (a sheet may be long, 1920x60 is fine).")
     soft = bytes((v + 8) // 17 for v in im.getchannel("A").tobytes()) if a.soft else None
     see = im.getchannel("A").point(lambda v: 255 if v < (9 if a.soft else 128) else 0); clear = see.getextrema()[1] > 0
     n = max(2, min(a.colours, 255)) - (1 if clear and a.colours <= 16 else 0)
