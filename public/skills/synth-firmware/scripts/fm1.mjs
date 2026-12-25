@@ -486,7 +486,7 @@ Do not guess from the descriptions and do not be kind. Answer:
 const CACHE = path.join(homedir(), ".cache", "synth-firmware"), get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com";
 async function catalog() {
   const list = path.join(CACHE, "catalog.json"); if (!existsSync(list) || Date.now() - statSync(list).mtimeMs > 864e5) await save(CACHE, "catalog.json", await (await get(`${site}/api/catalog`)).text());
-  return JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => opt.device && opt.device !== "fm-1" ? `${f.brand}/${f.device}`.includes(opt.device.toLowerCase()) : f.device === "fm-1" && f.install);
+  return JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => opt.device && opt.device !== "fm-1" ? opt.device.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).every((w) => `${f.brand}/${f.device}`.includes(w)) : f.device === "fm-1" && f.install);
 }
 async function fetchOne(one) {
   const file = path.join(CACHE, "others", `${one.slug}.fwsc`), sum = (b) => createHash("sha256").update(b).digest("hex");
@@ -559,7 +559,7 @@ async function doShare() {
 }
 async function doOthers() {
   const all = await catalog(), stars = (f) => f.github?.stars ?? 0, words = rest.map((w) => w.toLowerCase());
-  const one = words.length === 1 && all.find((f) => f.slug === words[0]);
+  const one = words.length === 1 && (all.find((f) => f.slug === words[0]) ?? JSON.parse(readFileSync(path.join(CACHE, "catalog.json"), "utf8")).firmwares.find((f) => f.slug === words[0]));
   if (one && !one.install) { say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}\nIt cannot be played from here. Read how it gets onto the device and how it is built: the way in is what you need from it.`); return; }
   if (one) {
     const file = await fetchOne(one);

@@ -43,6 +43,9 @@ node scripts/fm1.mjs hand twin "keys pad1 pad3 for 800; set CUTOFF 300; turn SOU
 - `twin.h` has five functions between your engine and the panel. The same thin layer, written a second time, is what runs on the real device. **The engine in between knows neither.**
 - `hand`, `let`, `play`, `versus`, `hear`, `judge`, `check`, `film` and `page` all work with it. `check twin` tries every control and all of them at once.
 - C and C++, whole numbers or floats. An engine that somebody opened (Plaits, a drum model) usually compiles as it is: `flags` takes include paths.
+- A pad that feels: let `twin_midi` play it, then `midi 90 24 70` in the steps has a velocity (note and force in hexadecimal). `keys` always presses with the same one.
+- Keep three things apart in the folder: `engine/` (sound, game, picture; what both share), `twin/`, `device/` (the thin layer for the real one, with its build). The thin layer can be tried here too: compile it, and run it against a
+  small stand-in for the functions the host gives it. Most first-time failures sit there.
 - Make it honest: the same sample rate, screen size and colours as the real one, and your screen no quicker than its screen.
 
 **What a twin cannot tell** is whether the real processor keeps up. Count it: cycles per second divided by the sample rate is what one sample may cost, everything together. Keep half of it

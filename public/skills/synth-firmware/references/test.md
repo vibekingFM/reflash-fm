@@ -14,7 +14,7 @@ Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `releas
 | | |
 | --- | --- |
 | `hand . "steps"` | go on from where you are; `hand.png` (the whole device now), `hand-moments.png` (the screen on the way), `hand-sound.png`. `hand . back` takes the last move back, `hand . off` switches off |
-| `let . nobody masher mine.mjs --seconds 40` | real time, from where `hand` left it. `mine.mjs`: `export default ({ t, light, pixel, tap, memory }) => { ... }`, asked every 20 ms; `fm1.mjs` alone lists all it gets |
+| `let . nobody masher mine.mjs --seconds 40` | real time, from where `hand` left it. `mine.mjs`: `export default ({ t, light, pixel, tap, memory }) => { ... }`, asked every 20 ms; `fm1.mjs` alone lists all it gets. Right for anything where the rhythm of the hand counts. `hand` goes on from before it, not from its end |
 | `versus . "steps"`, `versus . OTHER.fwsc "steps"` | the same hands on the build before, or on another firmware; ONE and TWO until `versus who` |
 | `others`, `others WORDS`, `others SLUG` | what others made; for the loved ones with scenes that show how they are played |
 | `shelf . "steps"` | your screen, playing, among the loved ones without names, and how loud and full each is. The first time it fetches and plays them: two minutes, in the background |
