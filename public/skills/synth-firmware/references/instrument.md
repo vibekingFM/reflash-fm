@@ -61,7 +61,7 @@ of the sound in full), but do not leave it dead.
 
 ## Music that cannot go wrong
 
-- For people who do not play: put the notes on a scale (`scale_note` over the white keys, `key_place` tells you which
+- For people who do not play: put the notes on a scale (`scale_note` over the white keys, `key_place` in `music.h` tells you which
   key is which) or give every key a chord that fits (`chord`). Light the root so there is a home.
 - For people who do: all twelve notes, a real keyboard, no correction unless they switch it on.
 - **In time.** What is started while something plays starts on the beat or the next step (6 ticks); a new pattern on the

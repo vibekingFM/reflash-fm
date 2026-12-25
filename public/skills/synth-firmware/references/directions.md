@@ -97,7 +97,8 @@ time until the one after it in the hand's own tempo, then they wait. What is lef
 - *The end is a party.* A last chord that rings, something happens in the picture, and the next key begins again.
 - *Your own tunes.* Only what is free: composer dead for over 70 years, or traditional; set it from the bare tune, never from somebody's
   arrangement or a film's version. If they ask for a song that belongs to somebody, say so in a sentence and offer the nearest free one, or
-  something in its mood. Then `fm1.mjs songs firmware/src/songs.h`, and compare note by note: one wrong note in a song that everybody knows ruins all of it.
+  something in its mood, or their own file: `fm1.mjs songs tune.mid` turns a MIDI file they bring into an entry with chords. That stays in
+  their own copy and never goes into a release. Then `fm1.mjs songs firmware/src/songs.h`, and compare note by note: one wrong note in a song that everybody knows ruins all of it.
 
 **Plays by itself.** The player needs a clear influence: mood, density, brightness, key, "again". Choose from good material instead of rolling
 dice over all notes. It should have weather: calm, build, a peak, a clearing.

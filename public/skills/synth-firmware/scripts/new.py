@@ -144,6 +144,7 @@ def main():
     print(f"""{a.name} is ready in {P}  (identity {ident}0, builds in about 2 seconds)
   firmware/src/app.c      yours: the sound, the controls, the picture. Now a plain frame with a placeholder look.
   firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, perform.h, song.h, panel.h, paint.h.
+  CONCEPT.md              fill this in first: the idea, its first minute, a job for every control.
   controls.json           what every control does, for the player. Keep it true.
   ./build.sh              -> build/{slug}.fwsc
   node tools/fm1/fm1.mjs  plays it on an emulated FM-1: play, look, tour, film, check""")

@@ -18,6 +18,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              --fresh "clean" or --fresh "what a fresh player found" (goes to the last round)
   songs  FILE.h                              tunes written like kit/songs.h: is every bar full, has every note a key, what rubs;
                                              writes a WAV of each
+  songs  TUNE.mid [--part N] [--bars N]      a MIDI file somebody brings along -> an entry for songs.h, tune and chords
   check  PROJECT                             everything that must be right before anyone gets it
 
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)   --busy "steps" (check: your busiest moment, with everything on)
@@ -26,14 +27,14 @@ Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +1
          Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
          PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
 import { spawn } from "node:child_process";
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, writeFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Machine, RATE } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { sheet } from "./lib/picture.mjs";
-import { noteName, readSongs, sing } from "./lib/songs.mjs";
+import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
 import { look, rounds, verdict } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
 import { page } from "./lib/page.mjs";
@@ -151,6 +152,11 @@ async function doFilm() {
 
 async function doSongs() {
   const f = rest[0]; if (!f) throw new Error("Which file? For example firmware/src/songs.h");
+  if (/\.(mid|midi|kar)$/i.test(f)) {
+    const r = fromMidi(readFileSync(f), { part: +opt.part || 0, name: opt.name ?? path.basename(f).replace(/\.\w+$/, "").replace(/[_-]+/g, " "), bars: +opt.bars || 64 }), to = opt.out ?? path.join("preview", "song-from-midi.h");
+    mkdirSync(path.dirname(to), { recursive: true }); writeFileSync(to, r.text + "\n"); r.parts.forEach((p) => say(`  part ${p.nr}  ${(p.name || "no name").padEnd(24)} ${String(p.notes).padStart(5)} notes, ${p.range}${p.used ? "   <- taken as the tune (another one: --part N)" : ""}`));
+    say(`\n${r.move ? `Moved by ${r.move} semitones so that every note has a key. ` : ""}${r.folded ? "The tune is wider than the keyboard: some notes jumped by an octave, look at them. " : ""}${r.cut ? "Cut at the length limit (--bars N). " : ""}\nWritten to ${to}. Copy the entry into firmware/src/songs.h, clean it by hand (repeats, slips, the chords are a guess), then: fm1.mjs songs firmware/src/songs.h`); return;
+  }
   const list = readSongs(readFileSync(f, "utf8")), dir = opt.out ?? "preview"; let bad = 0;
   if (!list.length) throw new Error(`No song in ${f}. A song: {"NAME", "who, when", 100, 16, 4, "C4:4 D E F | G:16 |", "C G7"}`);
   for (const s of list) {
@@ -192,6 +198,8 @@ async function doCheck() {
   const c = has("controls.json");
   if (!c) bad.push("controls.json is missing.");
   else try { bad.push(...compareControls(JSON.parse(readFileSync(c, "utf8")), r)); } catch (e) { bad.push(`controls.json cannot be read: ${e.message}`); }
+  const idea = has("CONCEPT.md"), open = idea ? (readFileSync(idea, "utf8").match(/<!--/g) ?? []).length : 0;
+  if (open) bad.push(`CONCEPT.md still has ${open} empty places. It is written before the code, not after: if the first minute was never thought through, do it now and see whether this is still the right instrument (references/directions.md).`);
   const readme = has("README.md", "readme.md");
   if (!readme) bad.push("README.md is missing."); else if (!/licen[cs]e/i.test(readFileSync(readme, "utf8"))) bad.push("The README names no license.");
   if (!has("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING")) bad.push("There is no LICENSE file.");

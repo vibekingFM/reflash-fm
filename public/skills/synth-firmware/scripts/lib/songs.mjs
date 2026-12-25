@@ -44,3 +44,45 @@ export function sing(song, RATE = 44100) {
   song.chords.forEach((c, i) => { const to = song.chords[i + 1]?.at ?? last.at + last.len; for (let t = c.at; c.chord && t < to; t += song.beat * 2) for (const x of [36 + c.chord.bass, ...c.chord.tones.map((k) => 52 + (k + 8) % 12)]) tone(x, t * six, Math.min(to - t, song.beat * 2) * six, 0.07); });
   return all;
 }
+
+/** A MIDI file somebody brings along -> an entry for songs.h. The tune is the part that looks most like one, or the one asked for. */
+export function fromMidi(b, { part, name = "MY SONG", bars: max = 64 } = {}) {
+  const v = new DataView(b.buffer, b.byteOffset, b.length), id = (p) => String.fromCharCode(...b.subarray(p, p + 4));
+  if (id(0) !== "MThd") throw new Error("This is not a MIDI file");
+  const div = v.getUint16(12); if (div & 0x8000) throw new Error("This MIDI file counts in film frames, not in beats");
+  const parts = new Map(), all = []; let p = 8 + v.getUint32(4), bpm = 0, sig = null, track = -1;
+  while (p + 8 <= b.length) {
+    const end = Math.min(b.length, p + 8 + v.getUint32(p + 4)); if (id(p) !== "MTrk") { p = end; continue; } p += 8; track++;
+    const num = () => { let n = 0, c; do { c = b[p++]; n = n * 128 + (c & 127); } while (c & 128 && p < end); return n; }; let t = 0, run = 0, title = "";
+    while (p < end) {
+      t += num(); let s = b[p]; if (s & 128) p++; else s = run;
+      if (s === 255) { const k = b[p++], n = num(); if (k === 3) title = Buffer.from(b.subarray(p, p + n)).toString("latin1").replace(/[^\x20-\x7e]/g, "").trim(); if (k === 81 && !bpm) bpm = Math.round(6e7 / (b[p] << 16 | b[p + 1] << 8 | b[p + 2])); if (k === 88 && !sig) sig = [b[p], 2 ** b[p + 1]]; p += n; continue; }
+      if (s === 240 || s === 247) { p += num(); continue; }
+      run = s; const kind = s >> 4, ch = s & 15, x = b[p++], y = kind === 12 || kind === 13 ? 0 : b[p++]; if ((kind !== 9 && kind !== 8) || ch === 9) continue;
+      const key = `${track}/${ch}`, q = parts.get(key) ?? { key, get name() { return title; }, notes: [], open: new Map() }; parts.set(key, q);
+      const was = q.open.get(x); if (was) { was.end = Math.max(t, was.on + 1); q.open.delete(x); }
+      if (kind === 9 && y) { const n = { on: t, end: t + div / 4, note: x }; q.open.set(x, n); q.notes.push(n); all.push(n); }
+    }
+    p = end;
+  }
+  const list = [...parts.values()].filter((q) => q.notes.length > 7); if (!list.length) throw new Error("No part with a tune in this file");
+  const top = (notes) => { const m = new Map(); for (const n of notes) { const at = Math.round(n.on * 4 / div); if ((m.get(at)?.note ?? 0) < n.note) m.set(at, { at, note: n.note, end: Math.max(at + 1, Math.round(n.end * 4 / div)) }); } return [...m.values()].sort((a, c) => a.at - c.at); };
+  list.forEach((q, i) => { const l = q.line = top(q.notes), avg = l.reduce((a, n) => a + n.note, 0) / l.length; q.nr = i + 1; q.low = Math.min(...l.map((n) => n.note)); q.high = Math.max(...l.map((n) => n.note));
+    q.score = (/melod|vocal|voice|lead|sing|gesang/i.test(q.name) ? 60 : 0) + 40 * l.length / q.notes.length + Math.min(avg, 74) - Math.max(0, q.high - q.low - 24) - (l.length < 24 ? 20 : 0) - Math.abs(Math.log2(l.length / Math.max(1, l.at(-1).at) * 5)) * 6; });
+  const pick = part ? list[part - 1] : [...list].sort((a, c) => c.score - a.score)[0]; if (!pick) throw new Error(`There are ${list.length} parts`);
+  const [top4, unit] = sig ?? [4, 4], bar = Math.round(top4 * 16 / unit), beat = unit === 8 && top4 % 3 === 0 ? 6 : 16 / unit, first = Math.floor(pick.line[0].at / bar) * bar;
+  const line = pick.line.filter((n) => n.at < first + max * bar), used = line.map((n) => n.note), lo = Math.min(...used), hi = Math.max(...used); let move = 0; const notes = [];
+  if (lo < 53 || hi > 79) move = [0, 12, -12, 24, -24, ...Array.from({ length: 40 }, (_, i) => (i % 2 ? 1 : -1) * Math.ceil((i + 1) / 2))].find((m) => lo + m >= 53 && hi + m <= 79) ?? 12 * Math.round((66 - (lo + hi) / 2) / 12);
+  const fold = (n) => { n += move; while (n < 53) n += 12; while (n > 79) n -= 12; return n; };
+  const total = Math.ceil((line.at(-1).at + 1 - first) / bar) * bar; let at = 0;
+  line.forEach((n, i) => { const on = n.at - first, next = i + 1 < line.length ? line[i + 1].at - first : total, off = next - (n.end - first) >= 2 && i + 1 < line.length ? Math.max(on + 1, n.end - first) : next; if (on > at) notes.push([null, at, on]); notes.push([fold(n.note), on, off]); if (off < next) notes.push([null, off, next]); at = next; });
+  const out = Array.from({ length: total / bar }, () => []); let oct = -1, len = -1;
+  // a note over the bar line stops there and the rest is a pause: so the next touch is the next note, as in the original
+  for (const [n, a, e] of notes) for (let x = a, one = true; x < e; one = false) { const k = Math.floor(x / bar), z = Math.min(e, (k + 1) * bar), g = one ? n : null; out[k].push((g === null ? "-" : NAME[g % 12] + (Math.floor(g / 12) - 1 !== oct ? (oct = Math.floor(g / 12) - 1) : "")) + (z - x !== len ? ":" + (len = z - x) : "")); x = z; }
+  const chordAt = (a, z) => { const w = new Float64Array(12); let low = null; for (const n of all) { const s = Math.max(a, n.on * 4 / div - first), e = Math.min(z, n.end * 4 / div - first); if (e - s < 0.5) continue; w[(n.note + move + 120) % 12] += e - s; if (!low || n.note < low.note) low = n; }
+    let best = ["-", 0]; const sum = w.reduce((q, r) => q + r, 0); if (!sum) return best; for (let r = 0; r < 12; r++) for (const [s, t] of [["", [0, 4, 7]], ["m", [0, 3, 7]], ["7", [0, 4, 7, 10]], ["o", [0, 3, 6]]]) { const inside = t.reduce((q, k) => q + w[(r + k) % 12], 0), v = (2 * inside - sum) / sum - (s === "7" ? 0.12 : s === "o" ? 0.15 : 0) - (w[r] ? 0 : 0.3) + ((low.note + move + 120) % 12 === r ? 0.25 : 0); if (v > best[1]) best = [NAME[r] + s, v]; } return best; };
+  const chords = out.map((_, i) => { const a = i * bar, one = chordAt(a, a + bar); if (bar % (2 * beat)) return one[0]; const l = chordAt(a, a + bar / 2), r = chordAt(a + bar / 2, a + bar); return l[0] !== r[0] && (l[1] + r[1]) / 2 > one[1] + 0.25 ? `${l[0]},${r[0]}` : one[0]; });
+  const rows = []; for (let i = 0; i < out.length; i += 8) rows.push(`     "${out.slice(i, i + 8).map((q) => q.join(" ") + " |").join(" ")}"`);
+  return { text: `    {"${name.toUpperCase().replace(/["\\]/g, "").slice(0, 20)}", "from your own file", ${bpm || 100}, ${bar}, ${beat},\n${rows.join("\n")},\n     "${chords.join(" ")}"},`,
+    parts: list.map((q) => ({ nr: q.nr, name: q.name, notes: q.notes.length, range: `${noteName(q.low)} to ${noteName(q.high)}`, used: q === pick })), move, folded: hi - lo > 26, cut: pick.line.at(-1).at >= first + max * bar };
+}

@@ -47,7 +47,8 @@ A good pitch can be disagreed with. "A versatile synth with many sounds" cannot:
 ## When it is difficult
 
 - **"No idea, you choose", "just do it", no answer:** do not ask again. Take what little they said seriously, use
-  `spark.mjs`, go through directions.md for yourself, pitch in three sentences and build. They can react to something real much better than to questions.
+  `spark.mjs`, go through directions.md for yourself, pitch in three sentences and build. The pictures
+  you offered in your question were first ideas: the one that tempts you most belongs on the list of obvious answers, not into the pitch. They can react to something real much better than to questions.
 - **Still vague after two questions:** same. Vague people are helped by a good suggestion, not by a third question.
 - **Too much** ("drum machine, sampler, eight tracks, a game and Bluetooth"): find the sentence behind it, propose the
   first version that is fun by itself, and say what comes after. On this small device one thing done well beats six
