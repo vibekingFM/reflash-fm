@@ -36,7 +36,7 @@ decided anything.
   touching this". Not the whole rainbow, unless it is about the rainbow.
 - The ground may be light, warm, red, paper. A small bright screen looks great, and dark is only one option.
 - Contrast: small text needs a clear difference in brightness from its ground, not just another hue.
-- 16 bits make bands in gradients. `fade` dithers; `image.py` does too.
+- 16 bits make bands in gradients. `fade` dithers; `image.py` does too; flat colours get speckled by that: `--no-dither`.
 
 ## Composition
 

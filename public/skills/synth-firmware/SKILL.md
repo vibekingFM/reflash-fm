@@ -31,7 +31,7 @@ in three sentences what it will be, and build that.
 
 **2. Think it through to the end, before any code and before the pitch.** Read [references/directions.md](references/directions.md):
 name the obvious answer, then find four directions that differ in what the hand does (`node scripts/spark.mjs` for grit), write the
-first minute of each, be hard on them, choose one. After their yes it goes into `CONCEPT.md` (step 3 puts an empty one into the project; fill
+first minute of each, be hard on them, and let the script draw among those that are left (`spark.mjs --of N`): your favourite is every AI's favourite. After their yes it goes into `CONCEPT.md` (step 3 puts an empty one into the project; fill
 in all of it before the first line of code, `check` looks): the sentence, the directions that lost, the first minute, a job for every control ([references/instrument.md](references/instrument.md)), what changes over time, two or three
 tricks from expensive machines ([references/tricks.md](references/tricks.md)), the world it lives in, what you leave out.
 

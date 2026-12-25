@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Unlikely starting points for an instrument, so that not every one becomes the same dark screen with neon lines.
 //   node spark.mjs [--count 4] [--seed 123]
+//   node spark.mjs --of 3        draws one of three: which of the good directions gets built
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import path from "node:path";
@@ -26,6 +27,7 @@ const rnd = (n) => { s = (s + 0x6d2b79f5) >>> 0; let t = Math.imul(s ^ (s >>> 15
 // What came up on this computer lately does not come up again.
 const file = path.join(homedir(), ".cache", "synth-firmware", "sparks.json"), seen = (() => { try { return JSON.parse(readFileSync(file, "utf8")); } catch { return []; } })();
 const lists = Object.fromEntries(Object.entries(L).map(([k, v]) => { const all = v.map((x) => x.trim()), fresh = all.filter((x) => !seen.includes(x)); return [k, fresh.length > 8 ? fresh : all]; })), now = [];
+const of = arg("of", 0); if (of > 0) { console.log(`Number ${1 + rnd(of)} of ${of}.`); process.exit(0); }
 const count = arg("count", 4);
 for (let i = 0; i < count; i++) {
   console.log(`${i + 1}.`);

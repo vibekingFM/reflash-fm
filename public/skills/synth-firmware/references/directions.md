@@ -27,7 +27,9 @@ write **the first minute** as if you were watching somebody:
 a sentence of explanation before it is fun; the picture could belong to another instrument; the machine does the good part and the hand
 only watches; it is a list of features. If none is left, the sentence in step 1 was too vague.
 
-**5. Choose one, say why in two sentences, and what you gave up for it.** This goes to the top of CONCEPT.md. The person hears only the
+**5. Choose one, say why in two sentences, and what you gave up for it.** Two or three survive? Then do not take your favourite: the same wish
+leads every AI to the same favourite, however good its reasons sound. `node scripts/spark.mjs --of 3` draws one; build that, unless the person's own
+words speak for another. This goes to the top of CONCEPT.md. The person hears only the
 winner (talk.md, the pitch), as a scene and not as a comparison.
 
 **6. Try the hands before the world.** Build the first minute with plain kit sounds and no picture, and play it with `fm1.mjs play`. Not sure

@@ -83,6 +83,7 @@ Seen in many firmwares for this device and in what their players write:
 - **Something of their own survives.** A loop, a progression, a preset is still there after switching off. Saving happens by itself, in silence,
   never while something sounds and never with a frozen screen. An update keeps what the old version stored.
 - **It fails softly and says so.** Too much at once: the oldest voice goes, nothing crackles. Memory full: "loop full" on the screen, not lost notes.
+- **PLAY ends it.** Whatever was started, by keys, by a game, by itself: pressing PLAY to stop brings silence within a few seconds (`check` tries it).
 - **Never a trap.** Every firmware can be left again with any installer; the rescue mode of the base stays untouched. This is the one thing people
   give a single star for.
 - **Never black, never deaf.** The picture stands and the keys sound within half a second of switching on, also during an intro.
