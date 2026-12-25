@@ -11,7 +11,6 @@ import {
   Globe,
   PlayCircle,
   Scales,
-  Shuffle,
   ShieldCheck,
   Star,
   Tag,
@@ -20,6 +19,7 @@ import { AdminBar } from "@/components/AdminBar";
 import { ArticleTile } from "@/components/Articles";
 import { CopyBlock } from "@/components/CopyBlock";
 import { articleHref, articlesForFirmware } from "@/lib/articles";
+import { RemixButton } from "@/components/RemixButton";
 import { RatingStars } from "@/components/RatingStars";
 import { editorRatings } from "@/lib/curation";
 import visitorRatings from "@/data/ratings.json";
@@ -286,10 +286,12 @@ export default async function FirmwarePage({ params }: { params: Params }) {
               </Link>
             )}
             {g && f.kind === "firmware" && (
-              <Link href={`/build?remix=${f.id}`} prefetch={false} className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-5 text-base font-medium no-underline transition-transform hover:border-fg-3 active:scale-[0.98] ${player ? "" : "col-span-2"}`}>
-                <Shuffle size={20} className="text-accent" aria-hidden="true" />
-                Remix it
-              </Link>
+              <RemixButton
+                repo={`https://github.com/${g.owner}/${g.repo}`}
+                name={f.name}
+                className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-5 text-base font-medium transition-transform hover:border-fg-3 active:scale-[0.98] ${player ? "" : "col-span-2"}`}
+                noteClassName="col-span-2"
+              />
             )}
             <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player && !(g && f.kind === "firmware") ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
               {website ? <Globe size={20} aria-hidden="true" /> : isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
