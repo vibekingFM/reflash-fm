@@ -37,7 +37,8 @@ export type Package = {
   url: string;
   file: string;
   version: string;
-  source: "release" | "repo" | "official";
+  /** "own": a file from the visitor's computer (/play/open), never in the catalog. */
+  source: "release" | "repo" | "official" | "own";
   size: number;
   sha256: string;
   /** Identity inside the package, e.g. "FM-1_906": model and version. */

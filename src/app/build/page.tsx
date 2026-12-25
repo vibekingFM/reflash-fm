@@ -66,7 +66,7 @@ export default function BuildPage() {
             <li>
               <h3>You put it on your synth</h3>
               <p>
-                The agent walks you through it. <Link href="/about#safety">Back up your projects first</Link>, custom firmware can erase them.
+                When you like it, <Link href="/play/open">the same page</Link> installs it over USB, in Chrome or Edge on a computer. <Link href="/about#safety">Back up your projects first</Link>, custom firmware can erase them.
               </p>
             </li>
             <li>

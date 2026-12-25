@@ -49,9 +49,11 @@ export function Installer({
   title,
   autoConnect = false,
   onBusyChange,
+  bytes,
 }: {
   pkg: Package;
-  pkgPath: string;
+  /** Our address of the package; not needed with `bytes`. */
+  pkgPath?: string;
   firmwareName: string;
   device: { model: string; label: string };
   sourceHref?: string;
@@ -61,6 +63,8 @@ export function Installer({
   autoConnect?: boolean;
   /** Told when the installer starts or stops talking to the device (to lock a dialog). */
   onBusyChange?: (busy: boolean) => void;
+  /** The package itself, for a visitor's own file (pkg.source "own", see src/lib/ownPackage.ts); nothing is downloaded then. */
+  bytes?: Uint8Array;
 }) {
   // null while rendering on the server, then whether this browser can do Web MIDI.
   const supported = useSyncExternalStore(
@@ -154,9 +158,12 @@ export function Installer({
     setStep(null);
     setDownloading(true);
     try {
-      const res = await fetch(pkgPath);
-      if (!res.ok) throw new Error("The package could not be downloaded. Nothing was written.");
-      const raw = new Uint8Array(await res.arrayBuffer());
+      let raw = bytes;
+      if (!raw) {
+        const res = await fetch(pkgPath!);
+        if (!res.ok) throw new Error("The package could not be downloaded. Nothing was written.");
+        raw = new Uint8Array(await res.arrayBuffer());
+      }
       const hash = await sha256Hex(raw);
       if (raw.length !== pkg.size || hash !== pkg.sha256 || packageIdentity(raw) !== pkg.product) {
         throw new Error(
@@ -181,12 +188,14 @@ export function Installer({
       <div className="installer panel">
         <h2 className="installer-title">Install on your {device.label}</h2>
         <p className="small">
-          Installing from the browser needs Web MIDI: use <strong>Chrome or Edge on a computer</strong>. Or download the
-          package and use the developer&apos;s own installer.
+          Installing from the browser needs Web MIDI: use <strong>Chrome or Edge on a computer</strong>
+          {bytes ? " and open your file there." : ". Or download the package and use the developer's own installer."}
         </p>
-        <a className="button" href={pkgPath} download={pkg.file}>
-          Download {pkg.file}
-        </a>
+        {!bytes && (
+          <a className="button" href={pkgPath} download={pkg.file}>
+            Download {pkg.file}
+          </a>
+        )}
       </div>
     );
   }
@@ -198,8 +207,8 @@ export function Installer({
     <div className="installer panel">
       <h2 className="installer-title">{title ?? `Install on your ${device.label}`}</h2>
       <p className="small muted" style={{ marginBottom: 10 }}>
-        {pkg.file} · version {pkg.version} · {(pkg.size / 1024).toFixed(0)} KB ·{" "}
-        {pkg.source === "official" ? "from M-VAVE" : pkg.source === "release" ? "from the latest GitHub release" : "from the project's repository"}
+        {pkg.file}{bytes ? "" : ` · version ${pkg.version}`} · {(pkg.size / 1024).toFixed(0)} KB ·{" "}
+        {pkg.source === "own" ? "your file" : pkg.source === "official" ? "from M-VAVE" : pkg.source === "release" ? "from the latest GitHub release" : "from the project's repository"}
         <br />
         <span className="mono" title={pkg.sha256}>
           SHA-256 {pkg.sha256.slice(0, 16)}…
@@ -208,14 +217,14 @@ export function Installer({
 
       {phase === "done" ? (
         <div className="note note-ok">
-          Done. Your {device.label} now runs <strong>{result}</strong>. You can unplug it.
+          Done. Your {device.label} now runs <strong>{bytes ? firmwareName : result}</strong>. You can unplug it.
         </div>
       ) : phase === "installing" ? (
         <>
           <ol className="steps">
             {STEPS.map((label, i) => (
               <li key={label} className={i < current ? "done" : i === current ? "now" : ""}>
-                {label}
+                {i === 0 && bytes ? "Check the file" : label}
                 {i === 1 && step?.phase === "check" && i === current ? ` (${step.requests})` : ""}
               </li>
             ))}
@@ -273,9 +282,11 @@ export function Installer({
                 {phase === "connecting" ? "Looking for the device…" : error?.written ? "Finish the install" : `Connect ${device.label}`}
               </button>
             )}
-            <a className="button" href={pkgPath} download={pkg.file}>
-              Download .fwsc
-            </a>
+            {!bytes && (
+              <a className="button" href={pkgPath} download={pkg.file}>
+                Download .fwsc
+              </a>
+            )}
           </div>
           {!allChecked && <p className="small muted" style={{ marginTop: 6 }}>Tick all three boxes to continue.</p>}
         </>

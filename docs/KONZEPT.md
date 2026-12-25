@@ -799,6 +799,12 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `/build/bases`.
 - **[Vorschau]** 2026-12-25 `/play/open`: eigene .fwsc-Datei im Player öffnen, auf Wunsch mit controls.json. Die Datei
   bleibt auf dem Rechner.
+- **[Vorschau]** 2026-12-25 Eigene Firmware installieren (Bitte der Skill-Sitzung, noch nicht vom Inhaber abgenommen): Auf
+  `/play/open` folgt nach dem Ausprobieren „Install on your FM-1“ mit unserem vorhandenen Installer, für FM-1 und SMK-37.
+  Statt der bekannten Prüfsumme aus dem Katalog prüft `src/lib/ownPackage.ts` die Prüfsummen in der Datei selbst. Das
+  zeigt, dass die Datei heil ist, nicht dass die Firmware gut ist, und so steht es auch auf der Seite. Falsches Gerät,
+  beschädigte Datei und Bootloader-Pakete werden abgelehnt. Getestet mit 66 echten Paketen und einem nachgebauten FM-1,
+  **nicht mit einem echten Gerät**: Vor dem Merge muss der Inhaber einmal eine eigene Datei auf seinen Synth installieren.
 - **[wichtig]** Vor dem Merge muss der Skill `synth-firmware` auf `main` liegen (als `synth-firmware.zip`, macht die
   andere Sitzung). Der Einzeiler verweist fest darauf.
 - **[offen]** 2026-12-25 Drei Design-Entwürfe zum Anklicken, der Inhaber wählt:
