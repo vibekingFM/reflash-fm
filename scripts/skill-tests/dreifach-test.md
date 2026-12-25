@@ -9,12 +9,20 @@ Festgeschrieben am 2026-12-25, bevor am Skill etwas geändert wurde. Nichts im S
 | P3 | space sounds pls | Klangflächen |
 | P4 | a game but it makes music | Spiel |
 
+Am selben Tag nach der Kritik des Inhabers ergänzt, ebenfalls bevor es dafür Ergebnisse gab:
+
+| | Satz | Richtung |
+| --- | --- | --- |
+| P5 | something where i can press anything and it always sounds good | immer gut |
+| P6 | i wanna make beats like on a real groovebox | Beats bauen |
+| P7 | a loop is running and when i press stuff it drops in on the beat | mitspielen |
+
 Je Satz drei Läufe mit derselben Agentenart, jeder in einem eigenen Ordner, keiner weiß von den anderen:
 
 - **A ohne Skill:** nur die offene Firmware-Basis (Dinghy), Compiler und ein Emulator, der Schritte spielt und Bilder und eine WAV-Datei
   schreibt. Kein Skill-Text, kein Baukasten, keine Messwerte.
 - **B Skill davor:** Stand `43b2712`.
-- **C Skill neu.**
+- **C Skill neu** (Commit in `docs/KONZEPT.md`).
 
 Der Mensch im Gespräch ist in B und C gleich knapp: auf jede Frage „idk, you choose“, auf einen Vorschlag „ok do it“. Fragt A etwas, gilt dasselbe.
 
