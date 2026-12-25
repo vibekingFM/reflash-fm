@@ -90,7 +90,7 @@ static uint32_t btn_t[32], btn_used;
 SK uint32_t buttons_poll(uint32_t *tapped)              /* returns what was pressed just now (bits BTN_...) */
 {
     uint32_t rel, b = fm1_input_edges(&rel), i, t = 0;
-    for (i = 0; i < 14u; i++) { if (b >> i & 1u) { btn_t[i] = fm1_ms | 1u; btn_used &= ~(1u << i); } if (rel >> i & 1u) { if (btn_t[i] && fm1_ms - btn_t[i] < 400u && !(btn_used >> i & 1u)) t |= 1u << i; btn_t[i] = 0; } }
+    for (i = 0; i < 14u; i++) { if (b >> i & 1u) { btn_t[i] = fm1_ms + !fm1_ms; btn_used &= ~(1u << i); } if (rel >> i & 1u) { if (btn_t[i] && fm1_ms - btn_t[i] < 400u && !(btn_used >> i & 1u)) t |= 1u << i; btn_t[i] = 0; } }
     if (tapped) *tapped = t;
     return b;
 }

@@ -7,11 +7,13 @@ import { Machine, coreBytes } from "./machine.mjs";
 const b64 = (bytes) => gzipSync(bytes, { level: 9 }).toString("base64");
 const text = (s) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
-/** The first bold sentence of CONCEPT.md or of the README: what the instrument is. */
+/** What the instrument is, in one sentence: the first bold one in CONCEPT.md or the README, else how the text begins. */
 function sentence(dir) {
   for (const f of ["CONCEPT.md", "README.md"]) {
     const p = path.join(dir, f); if (!existsSync(p)) continue;
-    const m = /\*\*([^*]{15,400}?)\*\*/s.exec(readFileSync(p, "utf8")); if (m) return m[1].replace(/\s+/g, " ").trim();
+    const t = readFileSync(p, "utf8"), clean = (x) => x.replace(/\s+/g, " ").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").trim();
+    const bold = [...t.slice(0, 1200).matchAll(/\*\*([^*]+)\*\*/g)].map((m) => clean(m[1])).find((x) => x.length > 24 && !/[:`]$|^`/.test(x)); if (bold) return bold;
+    const start = t.replace(/^# .*$/m, "").split(/\n\s*\n/).map((x) => x.trim()).find((x) => x && !/^[#!|<*\-`]/.test(x)); if (start) return clean(start).slice(0, 300);
   }
   return "";
 }

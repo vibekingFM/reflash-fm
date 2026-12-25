@@ -81,10 +81,19 @@ Six that are all worth playing beat thirty.
 
 ## Room in the processor
 
-About 5400 cycles per sample at 240 MHz; keep the busiest moment under 3500 (`check` measures it). A saw takes 10, a sine
-24, the clean filter 25, an envelope 15, `soft` 20, the ladder 85, a string 55, `wall_t` 140, a drum 50 to 200, `chorus`
-100, `echo` 110, `hall` 400, a `band_t` voice 190 and its room 700, setting a filter 65. A voice of two saws, ladder and two envelopes is about 150: eight of
-them fit easily. Set filters and envelopes once per block or every 16 samples.
+About 5400 cycles per sample at 240 MHz; keep the busiest moment under 3500, which is 160 of the 240 MHz. This says how many
+it takes:
+
+```sh
+node tools/fm1/fm1.mjs load . "tap PLAY; keys C4 E4 G4 for 1500"
+```
+
+Above that the picture and the knobs get slow, long before the sound gives up. Too much? Fewer notes at once (`band.max = 4`
+for chords), one room for everything, filters set less often, instruments without a second half (`detune` 0).
+
+A saw takes 10, a sine 24, the clean filter 25, an envelope 15, `soft` 20, the ladder 85, a string 55, `wall_t` 140, a drum 50
+to 200, `chorus` 100, `echo` 110, `hall` 400, a `band_t` voice 250 (piano) to 380 (pad) and its room 700, setting a filter 65. A voice of two saws,
+ladder and two envelopes is about 150: eight of them fit easily. Set filters and envelopes once per block or every 16 samples.
 
 Fixed point habits: multiply two full-level samples with `q15`, never with `*`; shift after adding, not before; a signed
 value is divided by a constant, not shifted, when its rounding towards minus infinity would leave a DC offset.

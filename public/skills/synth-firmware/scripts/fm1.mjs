@@ -4,6 +4,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
+  load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps
   probe  FW                                  press and turn everything once: what answers, what is dead, which
                                              pages there are; writes start.png and pages.png
   tour   FW --by "turn PRESETS 1" --count 12 [--phrase "keys C4 E4 G4 for 900"]
@@ -95,6 +96,14 @@ async function doProbe(fwPath = rest[0], dir = opt.out ?? "preview", full = fals
   return { ...r, fw };
 }
 
+/** The same steps on a slower and slower processor: how much of it the sound needs. */
+async function doLoad() {
+  const fw = firmware(rest[0]), todo = rest.length > 1 || opt.script ? steps() : parse("tap PLAY; keys F3 A3 C4 E4 G4 B4 D5 G5 for 1500"); let lo = 40, hi = 260;      // hi has gaps or was never tried, in steps of 20
+  const clean = async (mhz) => { const m = await Machine.boot(fw.bytes, { mhz, chip: opt.chip }); m.run(2500); const was = m.starved; play(m, todo); return m.starved === was && !m.halted; };
+  while (hi - lo > 20) { const mid = Math.round((lo + hi) / 40) * 20; if (await clean(mid)) hi = mid; else lo = mid; }
+  say(hi > 240 ? "The sound has gaps even at 240 MHz: too much work for the processor." : `These steps need ${hi} of 240 MHz (${Math.round(hi / 2.4)} %). ${hi > 160 ? "Too much: what the sound takes is missing for the picture and the knobs. Stay under 160." : "Good: up to 160 the picture stays quick."}`);
+}
+
 async function doTour() {
   const fw = firmware(rest[0]), dir = opt.out ?? "preview", by = parse(opt.by ?? "turn PRESETS 1"), phrase = parse(opt.phrase ?? "keys C4 E4 G4 for 900; wait 500"), n = Number(opt.count ?? 8);
   const m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500);
@@ -164,6 +173,6 @@ async function doCheck() {
   if (bad.length) process.exitCode = 1;
 }
 
-const run = { play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

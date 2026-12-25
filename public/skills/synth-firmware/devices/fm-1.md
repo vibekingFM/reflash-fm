@@ -37,6 +37,9 @@ MONK-1 and X0X do. There is no `sinf` or `expf`: use tables or short polynomials
   full level is +-32767. No drawing, no saving, no waiting, no `platform_poll`.
 - **`app_main()`**, an endless loop: `platform_poll()` at least every few ms, knobs, buttons, pages, lights, picture, saving.
 
+The interrupt goes first: whatever the sound takes is missing for the picture and the buttons. Look now and then with
+`fm1.mjs load . "tap PLAY; keys C4 E4 G4 for 1500"`; over 160 of the 240 MHz the picture starts to stutter.
+
 They talk through `volatile` numbers with one writer each. Bigger things (a new pattern, a new set of drums) go through a
 flag: the loop prepares it, raises the flag, the interrupt takes it over at the right step.
 

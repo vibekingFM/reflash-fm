@@ -126,6 +126,10 @@ export function describe(st, from, off, to, hz) {
   }
   const lo = Math.round(300 * n / RATE), hi = Math.round(12000 * n / RATE); let g = 0, e = 0;
   for (let i = lo; i < hi; i++) { g += Math.log(sp[i] ** 2 + 1e-20); e += sp[i] ** 2; }
+  // A click: one jump all by itself, long after the start (a saw jumps too, but again and again; a drum brings noise with it).
+  let click = 0, where = 0; const jump = (i) => Math.abs(m[i + 1] - 2 * m[i] + m[i - 1]);
+  for (let i = s0 + 2600; i < to - 1; i++) if (jump(i) > click) { click = jump(i); where = i; }
+  if (click > 0.012 && click > top * 0.04) { let near = 0; for (let i = Math.max(s0 + 1, where - 2400); i < Math.min(to - 1, where + 2400); i++) if (Math.abs(i - where) > 40) near = Math.max(near, jump(i)); if (near < click * 0.25) parts.push(`CLICK ${ms((where - from) / step)} ms after the press`); }
   if (Math.exp(g / (hi - lo)) / (e / (hi - lo) + 1e-20) > 0.2) parts.push("HISS: mostly noise, no note");      // (0.56 = pure noise, a tone is far under 0.01)
   return parts.join(", ");
 }

@@ -5,10 +5,11 @@
  *   band_play(&band, note, vel);  band_stop(&band, note);              from note_on / note_off
  *   band_tick(&band, &l, &r);                 every sample, then band_room(&band, &l, &r) for chorus, echo and hall
  *   band_pair(&melody, &chords, &l, &r);     two instruments in one room, instead of the two lines above (there is only one echo and one hall)
+ *   Three or more: band_tick them all into the same l and r, then band_room ONCE, with the one whose room it is. Never band_room twice a sample.
  *   band.p = &PATCH[P_PIANO];                 the instrument. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
  * Start from the nearest line, copy it into your own table, change it until it belongs to your world, give it your own name.
  * Or change a few numbers of a copy: static patch_t MINE; and once at the start of app_main: MINE = PATCH[P_BELL]; MINE.hall = 900; MINE.cut = N8(90,0); band.p = &MINE;
- * A line used as it is sounds like everybody's. About 190 cycles a voice, 700 for the room. */
+ * A line used as it is sounds like everybody's. A voice takes 250 (piano) to 380 (pad) of the 5400 cycles, the room 700: with a beat and a bass beside it set band.max = 4 or 5. */
 #ifndef VOICES_H
 #define VOICES_H
 enum { W_SINE, W_TRI, W_SAW, W_PULSE };
@@ -45,18 +46,18 @@ static const patch_t PATCH[P_N] = {
     {"TOY",      W_PULSE, 0, 0,    0, 0, 0,              N8(12,0), 200, 130, 0, 0, 0,            N8(98,0), 100, 0, N8(12,0), 300,    2, 1100, 420, 120,     10, 240, 120, 200, 160, 545},
 };
 
-typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot; uint8_t note, open; } note_t;
+typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot, fm; uint8_t note, open; } note_t;
 #ifndef BAND
 #define BAND 8u                                                        /* notes at once; before the #include: #define BAND 6u saves time */
 #endif
-typedef struct { const patch_t *p; int16_t tone, touch, length, space; uint32_t beat; note_t v[BAND]; uint32_t ages, lfo, k; } band_t;      /* beat: the echo's time in samples, 0 = 370 ms */
+typedef struct { const patch_t *p; int16_t tone, touch, length, space; uint32_t beat; note_t v[BAND]; uint32_t ages, lfo, k; uint8_t max; } band_t;      /* max: how many notes this one may play at once, 0 = BAND. beat: the echo's time in samples, 0 = 370 ms */
 
 SKI int32_t band_knob(int32_t v) { return clip(v, -512, 511) + 512; }
 SKI int32_t band_time(const band_t *b, int32_t ms) { int32_t q = band_knob(b->length); return clip(ms * (q < 512 ? 256 + q * 3 / 2 : q * 6 - 2048) >> 10, 1, 20000); }   /* a quarter .. four times */
 SK void band_play(band_t *b, uint32_t note, uint32_t vel)
 {
     const patch_t *p = b->p ? b->p : PATCH; uint32_t i, pick = 0, best = 0xFFFFFFFFu; note_t *v; int32_t t;
-    for (i = 0; i < BAND; i++) { note_t *o = &b->v[i]; uint32_t s = env_done(&o->amp) ? 1u : o->note == note ? 0u : (o->amp.on ? 0x80000000u : 0x40000000u) + o->age; if (s < best) { best = s; pick = i; } }
+    for (i = 0; i < (b->max ? b->max : BAND); i++) { note_t *o = &b->v[i]; uint32_t s = env_done(&o->amp) ? 1u : o->note == note ? 0u : (o->amp.on ? 0x80000000u : 0x40000000u) + o->age; if (s < best) { best = s; pick = i; } }
     v = &b->v[pick]; v->note = (uint8_t)note; v->age = ++b->ages; v->hot = 320 + (int32_t)vel * 7;                 /* 1020 at vel 100 */
     v->base = ((int32_t)note << 8) + (int32_t)(rnd() % 7u) - 3;                                                     /* no two notes are quite alike */
     t = clip(1024 - ((int32_t)note - 60) * 16, 340, 1700);                                                             /* high notes are shorter */
@@ -72,10 +73,12 @@ SK void band_slow(const band_t *b, const patch_t *p, note_t *v, uint32_t i)   /*
 {
     int32_t tone = band_knob(b->tone) - 512, touch = band_knob(b->touch), n8 = v->base, cut;
     if (p->vib && v->live > 44u * (uint32_t)p->vib_at) n8 += (sine(b->lfo + i * 0x11000000u) * p->vib) >> 15;
-    osc_pitch(&v->a, note_inc(n8 - p->detune / 2)); osc_pitch(&v->b, note_inc(n8 + p->detune - p->detune / 2));
-    v->i_mod = note_inc(n8 + p->bend); v->i_top = note_inc(n8 + p->top); v->i_sub = note_inc(n8 - 3072);
+    osc_pitch(&v->a, note_inc(n8 - p->detune / 2)); if (p->detune) osc_pitch(&v->b, note_inc(n8 + p->detune - p->detune / 2));
+    if (p->wave == W_SINE) v->i_mod = note_inc(n8 + p->bend);
+    if (v->tp.v) v->i_top = note_inc(n8 + p->top);
+    if (p->sub) v->i_sub = note_inc(n8 - 3072);
     cut = p->cut + ((v->base - (60 << 8)) * p->follow >> 8) + tone * 14; v->open = cut > (112 << 8);                    /* wide open: no filter, saves time */
-    svf_set(&v->f, clip(cut + (int32_t)(((int64_t)(v->sw.v >> 15) * p->sweep >> 15) * touch >> 9), 24 << 8, 128 << 8), p->reso);
+    if (!v->open) svf_set(&v->f, clip(cut + (int32_t)(((int64_t)(v->sw.v >> 15) * p->sweep >> 15) * touch >> 9), 24 << 8, 128 << 8), p->reso);
     v->g.a1 = v->f.a1; v->g.a2 = v->f.a2; v->g.a3 = v->f.a3; v->g.k = v->f.k; v->g.in = v->f.in;
     if (p->air) svf_set(&v->n, clip(v->base + p->air_at + tone * 5, 40 << 8, 126 << 8), 400);
 }
@@ -86,10 +89,11 @@ SK void band_tick(band_t *b, int32_t *l, int32_t *r)                 /* adds to 
     for (i = 0; i < BAND; i++) {
         note_t *v = &b->v[i]; int32_t x, y, e, c = 0, w;
         if (env_done(&v->amp)) continue;
-        if (!((b->k + i * 2u) & 15u) || !v->live) band_slow(b, p, v, i);
-        v->live++; e = env_tick(&v->amp); dec_tick(&v->sw); v->a.ph += p->wave <= W_TRI ? v->a.inc : 0; v->b.ph += p->wave <= W_TRI ? v->b.inc : 0;
+        if (!((b->k + i * 5u) & 31u) || !v->live) band_slow(b, p, v, i);
+        v->live++; e = env_tick(&v->amp); if (p->sweep) dec_tick(&v->sw); v->a.ph += p->wave <= W_TRI ? v->a.inc : 0; v->b.ph += p->wave <= W_TRI ? v->b.inc : 0;
         switch (p->wave) {
-        case W_SINE: v->mod += v->i_mod; w = (int32_t)(((int64_t)(p->depth * touch >> 9) * (p->bend_ms ? dec_tick(&v->dep) : 32767)) >> 15) * (tone + 256) / 768;
+        case W_SINE: v->mod += v->i_mod; if (p->bend_ms) dec_tick(&v->dep); if (!((b->k + i) & 7u) || v->live < 8u) v->fm = (int32_t)(((int64_t)(p->depth * touch >> 9) * (p->bend_ms ? v->dep.v >> 15 : 32767)) >> 15) * (tone + 256) / 768;
+                     w = v->fm;
                      y = sine(v->mod); x = sine_fm(v->a.ph, y, w); y = p->detune ? sine_fm(v->b.ph, y, w) : x; break;
         case W_TRI: x = tri(v->a.ph); y = p->detune ? tri(v->b.ph) : x; break;
         case W_SAW: x = osc_saw(&v->a); y = p->detune ? osc_saw(&v->b) : x; break;
