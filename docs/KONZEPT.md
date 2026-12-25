@@ -446,6 +446,20 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   sehr leise, Tasten ändern kaum etwas. Kleine Stichprobe, steht deshalb nicht als Regel im Skill.
 - **[offen]** Neuer Test des umgebauten Skills, dazu drei Prompts für die Arten, die der Inhaber genannt hat. Nicht geprüft: echtes Gerät, Klang mit Ohren.
 
+**Messlatte sind die beliebtesten Firmwares (2026-12-25, Nachtrag)**
+
+- **[Wunsch]** 2026-12-25 Inhaber: Es reicht nicht, wenn es besser als vorher ist. Nach einem Satz soll fast immer die Qualität der
+  meistgenutzten Firmwares herauskommen, bei jeder Art von Wunsch, auch bei Musik, und ohne dass sich die Ergebnisse gleichen.
+- **[entschieden]** Aus der Schleife wird ein Vergleich mit dem Besten der Art: `others` nennt zwölf beliebte Firmwares verschiedener Art und
+  gibt Szenen mit, die zeigen, warum man sie mag (`scripts/lib/loved.json`, alle im Emulator nachgespielt). Vorher hat die KI wahllos
+  gedrückt, bei Groovebox und Drum-Maschine nur Stille gehört und nichts gelernt. `judge` legt die eigene Firmware ohne Namen neben eine
+  beliebte und schreibt die Aufgabe für einen fremden Prüfer. Aufhören darf die KI erst, wenn der die eigene behalten würde, oder sie
+  sagt ehrlich, was die andere noch besser macht.
+- **[wichtig]** Beobachtet beim Durchspielen: Die beliebten sind einfach zu bedienen, aber sehr aufwendig gemacht. In einem bis zwei Griffen klingt
+  etwas Gutes, der Bildschirm nennt, was man gerade getan hat, und eine Sache darin hat viel mehr Arbeit bekommen als nötig. Unsere Ergebnisse
+  waren einfach zu bedienen, aber auch einfach gemacht. Laut gespielt liegen die beliebten bei etwa -16 bis -21 dBFS.
+- **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
+
 ### Skill: Übergabe Premium-Tricks
 Stand 2026-12-25, von der nächsten Session übernommen und fertig verdrahtet (siehe „nächste Runde“). Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,

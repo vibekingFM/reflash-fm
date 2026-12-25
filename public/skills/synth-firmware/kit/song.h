@@ -17,8 +17,8 @@
  *   song_seek(&sp, -1);                                 a bar back or on
  * For the picture: sp.at of sp.n notes, sp.ev[] (at, len in ticks of 24 a quarter; note), sp.pos, sp.spq, sp.waits, sp.ends (counts up when a song is finished), sp.mine (when
  * the hand played every note of it: reward that). sp.quiet 0..127: the band under the tune, 0 = as designed, 127 = gone: a knob.
- * Room in the processor (measured, one hall for all): melody.max = 2, chords.max = 3, bass.max = 1 takes 160 MHz, a third melody and a fourth
- * chord voice 180, everything at 4 the whole 240. A MIDI keyboard plays its own notes: panel.h asks song_key only for the keys of the device. */
+ * Room in the processor (measured, one hall for all): melody.max = 2, chords.max = 3, bass.max = 1 takes 160 to 205 MHz, depending on the instruments: measure with
+ * fm1.mjs load while hands play along. Two chord voices or no hall bring it down. A MIDI keyboard plays its own notes: panel.h asks song_key only for the keys of the device. */
 #ifndef SONG_H
 #define SONG_H
 typedef struct { const char *name, *by; uint8_t bpm, bar, beat; const char *tune, *chords; } song_t;      /* bpm: quarters. bar and beat in sixteenths: 16, 4 = 4/4; 12, 4 = 3/4; 12, 6 = 6/8 */

@@ -143,7 +143,7 @@ export function faults(st) {
   // a jump all by itself, with nothing like it for 50 ms around: a click. (Drums bring noise with them, a saw jumps all the time.)
   const jump = (i) => Math.abs(m[i + 1] - 2 * m[i] + m[i - 1]), W = 512, tops = []; for (let i = 1; i + 1 < m.length; i += W) { let t = 0, w = i; for (let k = i; k < Math.min(i + W, m.length - 1); k++) if (jump(k) > t) { t = jump(k); w = k; } tops.push([t, w]); }
   const clicks = []; for (let i = 5; i < tops.length - 5; i++) { const [t, w] = tops[i]; if (t < 0.03) continue; let near = 0; for (let k = w - 2200; k < w + 2200; k++) if (Math.abs(k - w) > 60 && k > 0 && k + 1 < m.length) near = Math.max(near, jump(k)); if (near < t * 0.15) clicks.push(w); }
-  if (clicks.length) out.push(`${clicks.length === 1 ? "a click" : `${clicks.length} clicks`} at ${clicks.slice(0, 4).map(at).join(", ")}`);
+  if (clicks.length) out.push(`${clicks.length === 1 ? "a click" : `${clicks.length} clicks`} at ${clicks.slice(0, 4).map(at).join(", ")} (the beater of a kick is one too)`);
   // a sound that is cut off: loud, and 6 ms later nothing at all
   const step = 256, e = []; for (let i = 0; i + step <= m.length; i += step) e.push(rms(m, i, i + step));
   const cut = []; for (let i = 20; i + 20 < e.length; i++) if (e[i] > 0.03 && e[i + 2] < 0.0006 && e[i + 10] < 0.0006) cut.push(i * step);
@@ -221,11 +221,17 @@ function hits(m) {
   for (let i = 0; i < e.length; i++) { const was = Math.max(e[i - 1] ?? 0, e[i - 2] ?? 0, e[i - 3] ?? 0); if (e[i] > top * 0.08 && e[i] > was * 1.6 && (!out.length || i * w - out.at(-1) > 2200)) out.push(i * w); }
   return out;
 }
+/** Do these beginnings follow a beat? Six or more that all fall into one grid between 90 and 700 ms. */
+function beats(h) {
+  if (h.length < 6) return false; const t = h.map((x) => (x / RATE) * 1000);
+  for (let p = 90; p < 700; p += p / 200) { let c = 0, s = 0; for (const x of t) { c += Math.cos((2 * Math.PI * x) / p); s += Math.sin((2 * Math.PI * x) / p); } if (Math.hypot(c, s) > 0.93 * t.length) return true; }
+  return false;
+}
 /** Something was already sounding: `without` is how it would have gone on, `with_` what the hands made of it, `presses` when (samples). */
 export function added(without, with_, presses) {
   const a = mono(without), b = mono(with_), d = new Float32Array(Math.min(a.length, b.length)); for (let i = 0; i < d.length; i++) d[i] = b[i] - a[i];
   if (rms(d) < 3e-4) return { nothing: true };
-  const mine = hits(d), beat = hits(a), ms = (s) => Math.round((s / RATE) * 1000);
+  const mine = hits(d), all = hits(a), beat = beats(all) ? all : [], ms = (s) => Math.round((s / RATE) * 1000);
   const heard = presses.map((p) => { const h = mine.find((x) => x >= p - 220 && x < p + 2 * RATE); if (h === undefined) return { at: ms(p) }; const near = beat.reduce((q, x) => (Math.abs(x - h) < Math.abs(q - h) ? x : q), Infinity); return { at: ms(p), after: Math.max(0, ms(h - p)), off: Number.isFinite(near) ? ms(h - near) : undefined }; });
   return { level: db(rms(d)) - db(rms(a)), heard, running: notesIn(a), yours: notesIn(d) };
 }

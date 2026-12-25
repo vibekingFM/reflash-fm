@@ -98,7 +98,7 @@ SK int32_t glide(int32_t *v, int32_t to, uint32_t shift)          /* a value tha
     return *v;
 }
 
-/* ---- envelopes */
+/* ---- envelopes. The times are right only if the tick runs once for every sample: in a loop over 16 samples they get 16 times as long */
 SKI int32_t ms_rate(int32_t ms) { int32_t n = ms * 48 / 5; return n < 2 ? 0x3FFFFFFF : 0x7FFFFFFF / n; }   /* -40 dB after ms */
 typedef struct { int32_t v, a, d, s, r; uint8_t on, st; } env_t;
 SK void env_set(env_t *e, int32_t a, int32_t d, int32_t s, int32_t r)   /* ms, ms, 0..1023, ms */

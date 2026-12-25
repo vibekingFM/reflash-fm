@@ -1,0 +1,190 @@
+{
+ "sloop": {
+  "kind": "groovebox, play a loop live",
+  "scenes": [
+   {
+    "do": "wait 1000; turn ALGORITHM +8; tap REC; keys F3 C4 for 10; wait 140; keys C4 for 10; wait 140; keys A3 C4 for 10; wait 140; keys C4 for 10; wait 140; keys F3 C4 for 10; wait 140; keys F3 C4 for 10; wait 140; keys A3 C4 for 10; wait 140; keys C4 for 10; wait 140; tap REC; wait 3000",
+    "is": "On the drum track, one bar of kick, snare and hat is played with no click, and the second REC press turns it into a running loop at 98 BPM."
+   },
+   {
+    "do": "turn ALGORITHM -8; tap REC; keys C4 for 400; wait 60; keys C4 for 150; wait 6; keys D#4 for 400; wait 60; keys G3 for 400; wait 60; tap REC; wait 1500",
+    "is": "An 808 bass line is recorded on track 1 while the drums keep playing."
+   },
+   {
+    "do": "turn ALGORITHM +1; hold SEL; turn KNOB1 +2; wait 700; release SEL; tap REC; keys C4 for 1070; keys A3 for 1070; tap REC; wait 2500",
+    "is": "Track 2 is set to seventh chords, so one key per half bar records an electric piano chord into the loop."
+   },
+   {
+    "do": "hold FX; wait 500; keys A3 for 900; wait 300; keys F4 for 1200; turn KNOB3 +8; wait 1200; keys G3 for 700; turn KNOB1 -10; wait 1000; turn KNOB1 +10; release FX; wait 800",
+    "is": "With FX held, keys chop, half-speed and loop the whole mix while knobs add pumping and close and reopen a filter."
+   }
+  ],
+  "hands": "ALGORITHM picks track: 1 to 3 are synths, 4 is drums on white keys. PRESETS picks the sound. REC starts and ends a take. Tapping a button opens pages; holding it (FX, SEL, SEQ, ARP, GLO) gives keys and knobs a second job, shown on screen."
+ },
+ "x0x": {
+  "kind": "drum machine, beats",
+  "scenes": [
+   {
+    "do": "tap PLAY; wait 300; tap w1; tap w5; tap w9; tap w13; wait 1500; tap b7; wait 200; tap w5; tap w13; wait 300; tap b8; tap w3; tap w7; tap w11; tap w15; wait 4000",
+    "is": "A beat from nothing while it runs: white keys are the sixteen steps, a black key picks the drum."
+   },
+   {
+    "do": "tap b1; turn KNOB3 -20; wait 2000; turn KNOB1 +12; wait 2000; tap b8; turn KNOB1 -30; wait 3000",
+    "is": "The drums are shaped while they play."
+   }
+  ],
+  "hands": "PLAY, white keys the steps, black keys the drum in hand, KNOB1 to 4 its sound, ALGORITHM the machine (two drum machines, two basses, a break). Hold any button and it says what it does."
+ },
+ "choppah": {
+  "kind": "breakbeats, effects to perform with",
+  "scenes": [
+   {
+    "do": "wait 2500; tap PLAY; wait 3000; keys C4 for 700; keys G4 for 350; keys A3 for 350; wait 1500",
+    "is": "PLAY starts the Amen break, and white keys jump to and loop single slices of it in time."
+   },
+   {
+    "do": "keys b2 for 800; wait 600; keys b4 for 1000; wait 400; keys b7 for 900; wait 800; keys b6 for 1200; wait 300; keys b11 for 500; wait 1800",
+    "is": "Black keys held one after another roll, reverse, tape-stop, half-speed and dub-echo the running break."
+   },
+   {
+    "do": "tap EDIT; wait 500; keys F3 for 700; wait 300; keys F3 for 200; wait 100; keys A3 for 500; wait 200; keys C4 for 400; wait 300; keys F3 for 900; wait 500; tap HOME; wait 1500",
+    "is": "EDIT puts a bass on the white keys, a line is played over the break, and HOME goes back to the slices."
+   }
+  ],
+  "hands": "White keys are 16 slices. Black keys are effects that act only while held, and knobs then tune the held one. ALGORITHM changes the break. EDIT is the bass, HOME the slices; SELECT walks parts of a page. Holding SEL shows that page's combinations."
+ },
+ "h1": {
+  "kind": "sound toy, instrument",
+  "scenes": [
+   {
+    "do": "keys C4 for 600; keys E4 G4 for 900; turn KNOB1 +10; keys C4 E4 G4 for 900; turn PRESETS 1; wait 600; keys C4 E4 G4 for 900; turn PRESETS 1; wait 600; keys C4 for 300; keys E4 for 300; keys G4 for 900",
+    "is": "Three of its sixteen instruments, each in a place of its own; a knob changes sound and picture together."
+   },
+   {
+    "do": "turn PRESETS 4; wait 500; tap REC; keys C4 for 120; wait 280; keys D4 for 120; wait 280; keys C4 for 120; wait 280; keys D4 for 120; wait 270; tap REC; wait 1600; turn PRESETS -4; wait 400; keys C4 E4 G4 for 900; keys A3 C4 E4 for 900; turn KNOB4 +8; keys F3 A3 C4 for 900",
+    "is": "REC, a drum beat, REC again: it loops. Then another instrument is played over it."
+   }
+  ],
+  "hands": "PRESETS the instrument, ALGORITHM eight kinds of each, KNOB1 to 4 its four live values, REC opens and closes a loop and adds to it, PLAY stops and starts the loop, ARP, SEQ, FX, LFO, ENV open a page each."
+ },
+ "fmini-1": {
+  "kind": "classic synthesizer",
+  "scenes": [
+   {
+    "do": "wait 3000; keys C4 for 900; keys E4 for 300; keys G4 for 300; keys C5 for 1200; wait 600",
+    "is": "After the start picture, a short phrase is played on the first preset, a lead."
+   },
+   {
+    "do": "turn PRESETS +1; keys F3 for 600; keys F3 for 200; keys G#3 for 400; keys C4 for 800; turn PRESETS +2; keys C4 E4 G4 B4 for 2500; wait 2000",
+    "is": "The next preset is played as a bass, then two presets on a slow pad takes a four-note chord."
+   },
+   {
+    "do": "turn PRESETS -1; tap ARP; hold ARP; wait 800; release ARP; tap HOME; keys C4 E4 G4 for 1200; wait 1500; turn KNOB1 +6; wait 1500; turn KNOB2 +8; wait 1500; turn KNOB1 -10; wait 1500",
+    "is": "An arpeggio with hold keeps running after the chord is let go while the filter is opened, made resonant and closed."
+   }
+  ],
+  "hands": "PRESETS picks among 200 sounds. Knobs 1 to 4 turn the four controls on screen. FX, SEL, ENV, LFO, EDIT open synth pages. Tap ARP for the arpeggiator, hold ARP for latch. SEQ, REC and PLAY record and run steps. HOME returns to the filter."
+ },
+ "coralflower": {
+  "kind": "chords",
+  "scenes": [
+   {
+    "do": "wait 4500; keys F3 for 700; wait 300; keys A3 for 700; tap b7; wait 200; keys F3 for 900; wait 150; keys D4 for 900; wait 150; keys B3 for 900; wait 150; keys G3 for 900",
+    "is": "First single notes, then one black key turns every white key into a chord with a bass; a plant grows out of what is played."
+   },
+   {
+    "do": "tap ARP; wait 300; turn KNOB1 +1; wait 300; tap HOME; keys C4 for 1500; keys A3 for 1500; keys F3 for 1500; keys G3 for 1500",
+    "is": "The same chords, taken apart by the arpeggiator."
+   }
+  ],
+  "hands": "White keys: the notes of a scale. Black keys: what chord they become, two together combine, the last one switches chords off. PRESETS and ALGORITHM the sounds, KNOB1 to 4 what the bottom row says, HOME back."
+ },
+ "fomni": {
+  "kind": "play along with chords, anything sounds good",
+  "scenes": [
+   {
+    "do": "wait 1500; hold b1; keys F3 for 80; keys G3 for 80; keys A3 for 80; keys B3 for 80; keys C4 for 80; keys D4 for 80; keys E4 for 80; keys F4 for 80; keys G4 for 80; wait 1200; release b1; hold b4; keys F3 for 80; keys G3 for 80; keys A3 for 80; keys B3 for 80; keys C4 for 80; keys D4 for 80; keys E4 for 80; wait 1500; release b4",
+    "is": "One finger holds a chord, the other hand sweeps over the white keys like over strings: every string belongs to the chord."
+   },
+   {
+    "do": "tap PLAY; hold b2; wait 2500; release b2; hold b5; wait 2500; release b5; hold b1; wait 2500; release b1",
+    "is": "With the rhythm on, bass and chord follow the held button."
+   }
+  ],
+  "hands": "Black keys the chords, white keys the strings, PLAY the rhythm, ALGORITHM which one, SELECT the tempo, ARP keeps the chord after letting go, EDIT goes through the pages of KNOB1 to 4."
+ },
+ "amb-1": {
+  "kind": "ambient that plays itself",
+  "scenes": [
+   {
+    "do": "wait 11000",
+    "is": "Switched on and left alone, it already plays pad, bells, bass and a soft pulse in D Dorian."
+   },
+   {
+    "do": "turn PRESETS +4; wait 5000; keys E4 for 100; wait 300; tap EDIT; wait 4500",
+    "is": "Another piece is chosen, the note E is taken out of its scale, and the chord is told to move on at the next bar."
+   },
+   {
+    "do": "tap FX; turn KNOB1 +10; turn KNOB3 +8; wait 2000; tap REC; wait 5000; tap REC; wait 1000",
+    "is": "Echo and reverb are turned up, then the chord is frozen for five seconds while bells and pulse carry on, and released."
+   }
+  ],
+  "hands": "Keys add or remove scale notes. PRESETS picks among eight pieces, ALGORITHM the mode. HOME, ENV, ARP, LFO, SEQ, FX and GLO open one page each with four knobs. EDIT moves the chord, REC freezes it, PLAY rests or resumes."
+ },
+ "frasil": {
+  "kind": "drones, soundscapes",
+  "scenes": [
+   {
+    "do": "wait 2500; tap C4; wait 3500; tap G4; wait 4000",
+    "is": "A single tap lights a drone chord that swells in and stays, and a second tap replaces it with another."
+   },
+   {
+    "do": "hold SAVE; tap F3; release SAVE; wait 9000",
+    "is": "The first stored scene, North River, is loaded and plays its drone, arpeggio and bass sequence by itself."
+   },
+   {
+    "do": "turn SELECT +1; tap C5; wait 1200; tap G5; wait 2000; hold FX; wait 900; release FX; wait 3500; hold FX; wait 900; release FX; wait 800",
+    "is": "The keys are switched to the small bell track on top of the scene, the reverb is frozen, and then unfrozen."
+   }
+  ],
+  "hands": "Tap keys to latch notes. SELECT picks the track the keys play, PRESETS its sound, ALGORITHM its brightness, knobs 1 to 4 the page's values. SAVE plus a white key loads a scene. Holding FX toggles freeze. EDIT, ENV, ARP, SEQ follow the chosen track."
+ },
+ "perf-1": {
+  "kind": "music that plays itself, steered",
+  "scenes": [
+   {
+    "do": "wait 6000; keys A4 for 300; keys C5 for 300; keys E5 for 600; tap EDIT; wait 3000",
+    "is": "A piece starts by itself; keys always fit it; EDIT changes the chord for the whole band at the next bar."
+   },
+   {
+    "do": "tap SAVE; wait 4000; tap SAVE; wait 11000",
+    "is": "The drums go, then a build of four bars and everything comes back at once. The screen counts down to it."
+   }
+  ],
+  "hands": "PRESETS the next piece, GLO held and PRESETS another style, SAVE breakdown and drop, FX effects on the keys (tap to keep, hold for a moment), HOME twice the parts to mute, ALGORITHM there how wild it is."
+ },
+ "rainbow-mode": {
+  "kind": "toy for children",
+  "scenes": [
+   {
+    "do": "wait 3500; keys C4 for 500; keys D4 for 500; keys E4 for 500; tap PLAY; wait 4000; keys C4 for 400; keys E4 for 400; keys G4 for 800",
+    "is": "A friend sings what is pressed, the note is written down as it sounds; PLAY brings a beat with a bass that fits."
+   },
+   {
+    "do": "turn ALGORITHM 2; wait 500; tap b1; keys C4 for 90; keys D4 for 90; keys E4 for 90; keys F4 for 90; keys G4 for 90; keys A4 for 90; wait 500; tap b3; keys G4 for 90; keys F4 for 90; keys E4 for 90; keys D4 for 90; keys C4 for 90; wait 800; turn KNOB2 +12; keys C4 for 600",
+    "is": "Another way to play the same keys; then a knob turns day into night, for the ear too."
+   }
+  ],
+  "hands": "PRESETS the next friend, ALGORITHM how the keys play (ten ways, among them guessing and following a song), KNOB1 a second voice, KNOB2 day to night, KNOB3 echo, KNOB4 wobble, SEQ the next beat, SAVE write a song."
+ },
+ "no-man-sky-fm": {
+  "kind": "game with music",
+  "scenes": [
+   {
+    "do": "wait 1500; tap PLAY; wait 1500; turn KNOB1 +6; wait 800; turn KNOB2 +6; wait 800; keys C4 E4 G4 for 800; wait 2500",
+    "is": "A ship is flown with two knobs while the other hand plays the keys."
+   }
+  ],
+  "hands": "KNOB1 turns the ship, KNOB2 its speed, KNOB3 the zoom, keys play music meanwhile, PLAY starts the beat."
+ }
+}

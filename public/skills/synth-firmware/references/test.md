@@ -4,6 +4,9 @@
 A `hand` takes a few seconds; `check`, `let` and long `load` or `tour` calls one to three minutes: one per command, in the background if your shell has a time limit.
 `check` presses what every synth has; if your busiest moment is another one, give it with `--busy "steps"`.
 
+Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `release b1 b2`, `turn KNOB1 +12`, `wait 500`, `tempo 120` and `beat 4`, `master 600` (0 to 1023), `midi 90 3C 64`,
+`power`, `shot name`. Buttons and knobs go by the name on the case, keys by note (F3 to G5, F#3) or place: w1 to w16 the white ones, b1 to b11 the black ones.
+
 ```sh
 ./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; tap PLAY; wait 4000"
 ```
@@ -13,7 +16,8 @@ A `hand` takes a few seconds; `check`, `let` and long `load` or `tour` calls one
 | `hand . "steps"` | go on from where you are; `hand.png` (the whole device now), `hand-moments.png` (the screen on the way), `hand-sound.png`. `hand . back` takes the last move back, `hand . off` switches off |
 | `let . nobody masher mine.mjs --seconds 40` | real time, from where `hand` left it. `mine.mjs`: `export default ({ t, light, pixel, tap, memory }) => { ... }`, asked every 20 ms; `fm1.mjs` alone lists all it gets |
 | `versus . "steps"`, `versus . OTHER.fwsc "steps"` | the same hands on the build before, or on another firmware; ONE and TWO until `versus who` |
-| `others`, `others WORDS`, `others SLUG` | what others made, to play next to yours |
+| `others`, `others WORDS`, `others SLUG` | what others made; for the loved ones with scenes that show how they are played |
+| `judge . SLUG --wish "..."` | yours and another one as ONE and TWO in `preview/judge/`, with a task for another agent in `task.md`; `judge who` tells you |
 | `play . "steps"` | `sheet.png` (the screen after every step), `sound.png`, `sound.wav`, a line per note. `shot name` for the moments you want |
 | `look . --note "what changed"` | the moments in `look.txt` (put your own in), before and after side by side, each version kept so that you can go back |
 | `check .` | what crashes, hangs, clips or never ends. It also lists what stayed without an answer: that is information, not a task |

@@ -13,7 +13,10 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              pixel(x, y) [r, g, b]. What it sees is --late 200 ms old, as for a human
   versus FW [OTHER.fwsc] ["steps"]           the same hands on two firmwares, by default yours and the build before (all are kept in
                                              preview/builds/). It does not say which is which until you ask: versus who
-  others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one to play
+  others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
+                                             the loved ones, says how to play it so that you see why
+  judge  PROJECT SLUG --wish "..."            somebody else decides: writes a task for another agent, with yours and a loved one side by side,
+                                             without saying which is which. judge who tells you
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
   load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps, and when it is too much
@@ -44,6 +47,7 @@ import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, rmSync, wri
 import { mkdir, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { Machine, RATE } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
@@ -254,7 +258,8 @@ async function doHand() {
   const gaps = m.starved, before = m.screen(), frames = [], length = todo.reduce((a, s) => a + (s.v === "play" ? s.ms * s.names.length : s.v === "tap" ? 340 * s.times : s.v === "turn" ? Math.abs(s.n) * 14 + 160 : (s.ms ?? 120) + (s.v === "keys" ? 150 : 0)), 0), every = Math.max(80, length / 8); let t = 0, next = every, down = [];
   let alone; const could = todo.length && length < 30000 && !todo.some((x) => x.v === "power" || x.v === "master");      // was it already sounding? then play the same moment without hands first, to know what the hands did
   if (could) { const state = m.save(), first = m.run(300); if (measure(first).loudness > -50) { const more = m.run(length + 400); alone = new Float32Array(first.length + more.length); alone.set(first); alone.set(more, first.length); } m.restore(state); }
-  const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
+  const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ t, fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
+  for (const l of log) if (l.v === "shot") frames.push({ t: l.from / RATE * 1000, fb: l.screen, label: l.name ?? "shot" }); frames.sort((a, b) => a.t - b.t);
   hold(todo); const here = m.save(); m.lights(); m.run(40); const lights = m.lights(), p = m.panel([...held], lights); m.restore(here);
   mkdirSync(dir, { recursive: true }); const steps = [...(was?.steps ?? []), ...(todo.length ? [now] : [])]; writeFileSync(file, JSON.stringify({ build, steps }));
   if (todo.length && !m.halted) { writeFileSync(ice(steps.length), m.freeze()); rmSync(ice(steps.length - 40), { force: true }); }
@@ -309,6 +314,45 @@ async function doVersus() {
   await save(dir, "versus.json", JSON.stringify(two.map((f) => f.file))); say("\nWhich one would you rather have, and why? Decide, then: fm1.mjs versus who");
 }
 
+/** Well-loved firmwares of different kinds, and how to play them so that one sees why. */
+const loved = () => JSON.parse(readFileSync(new URL("./lib/loved.json", import.meta.url), "utf8"));
+
+/** Somebody else decides: yours and a loved one, without saying which is which. */
+async function doJudge() {
+  const dir = path.join(opt.out ?? "preview", "judge"), key = path.join(dir, "..", "judge.json");
+  if (/^who$/i.test(rest[0] ?? "")) { const k = JSON.parse(readFileSync(key, "utf8")); say(`ONE was ${k[0]}\nTWO was ${k[1]}`); return; }
+  const at = rest[0] ?? ".", mine = firmware(at), slug = rest[1], known = loved()[slug], file = slug && (existsSync(slug) ? slug : path.join(homedir(), ".cache", "synth-firmware", "others", `${slug}.fwsc`));
+  if (!slug || !existsSync(file)) throw new Error(`Beside which one? Fetch it first: fm1.mjs others ${slug ?? "SLUG"}`);
+  if (!opt.wish) throw new Error('What was the wish? --wish "the words of the person"');
+  const sheet = path.join(at, "controls.json"), row = (ids) => ids.length < 4 ? ids.join(" ") : `${ids[0]} to ${ids.at(-1)}`, how = (c) => [c.start, ...(c.pages ?? []).flatMap((p) => [`${p.name}:`, ...p.controls.map((x) => `  ${row(x.ids)}: ${x.does}`)])].filter(Boolean).join("\n");
+  const ours = { bytes: mine.bytes, name: `yours (${mine.file})`, how: existsSync(sheet) ? how(JSON.parse(readFileSync(sheet, "utf8"))) : "Nothing is known. Find out." };
+  const theirs = { bytes: readFileSync(file), name: slug, how: known ? [known.hands, ...known.scenes.map((x) => `To begin with: ${x.do}`)].join("\n") : "Nothing is known. Find out." };
+  const two = Math.random() < 0.5 ? [ours, theirs] : [theirs, ours]; await save(dir, "one.fwsc", two[0].bytes); await save(dir, "two.fwsc", two[1].bytes); await save(path.dirname(key), "judge.json", JSON.stringify(two.map((x) => x.name)));
+  const tool = fileURLToPath(import.meta.url), text = `Somebody wrote: "${opt.wish}"
+
+Two firmwares for a small synth (27 keys, 14 buttons, 7 knobs, a screen of 240 x 240, a small speaker) are in this folder, one.fwsc and two.fwsc. Play both for a while, as the
+person who wrote that would, and find out which of the two that person would keep, and why. Names, logos and version numbers do not count.
+
+  FM1=${tool}
+  node $FM1 hand one.fwsc "keys C4 for 800" --out one   the synth in front of you; it stays on between two calls. Look at one/hand.png, one/hand-moments.png and
+                                                     one/hand-sound.png every time, then press the next thing. node $FM1 explains the steps
+  node $FM1 let one.fwsc masher --out one            somebody hits everything without looking
+
+How ONE is played:
+${two[0].how}
+
+How TWO is played:
+${two[1].how}
+
+Do not guess from the descriptions and do not be kind. Answer:
+1. For each one: what you pressed, what you saw and measured, the best moment, and where you got stuck or bored.
+2. Which one that person keeps, and which one they still use in a month. Ear, eye and hand separately, if they differ.
+3. What the better one has in it that the other lacks. Be exact: which sound, which movement, which answer to which finger.
+4. For the weaker one: the one change that would matter most, and what should be thrown out.
+`;
+  await save(dir, "task.md", text); say(`${path.join(dir, "task.md")}: give another agent this file and nothing else. Then: fm1.mjs judge who`);
+}
+
 /** What others have made for this synth, from the open catalog of synthcoders.com: to play, not to copy. */
 async function doOthers() {
   const get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com", dir = path.join(homedir(), ".cache", "synth-firmware");
@@ -322,14 +366,19 @@ async function doOthers() {
       if (sum(bytes) !== one.install.sha256) throw new Error("The package is not the one in the catalog (another checksum). Take a different one.");
       await save(path.dirname(file), path.basename(file), bytes);
     }
-    say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}\n\nnode fm1.mjs hand ${file} "wait 500" --out preview/${one.slug}`); return;
+    say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}`);
+    const known = loved()[one.slug], go = (steps) => `node ${path.relative(".", fileURLToPath(import.meta.url))} hand ${file} "${steps}" --out preview/${one.slug}`;
+    if (known) { say(`\nPlay these one after the other, they show it at its best:`); for (const x of known.scenes) say(`\n${x.is}\n  ${go(x.do)}`); say(`\nThen go on by yourself. ${known.hands}`); }
+    else say(`\nLook up how it is played${one.links?.manual ? " (manual)" : " (its page)"} before you judge it: silence often only means that nothing has been written into it yet.\n  ${go("wait 1500; tap PLAY; wait 4000; keys C4 for 900")}`);
+    return;
   }
+  if (!words.length) { say("Loved ones, with scenes that show how they are played:"); for (const [slug, x] of Object.entries(loved())) { const f = all.find((y) => y.slug === slug); if (f) say(`  ${slug.padEnd(16)} ${x.kind.padEnd(44)} ${f.description}`); } say("\nEverything, the best known first:"); }
   const hit = all.filter((f) => words.every((w) => `${f.name} ${f.category} ${f.description}`.toLowerCase().includes(w))).sort((a, b) => stars(b) - stars(a));
   if (!hit.length) { say(`Nothing with "${rest.join(" ")}". Kinds: ${[...new Set(all.map((f) => f.category))].join(", ")}`); return; }
   for (const f of hit.slice(0, Number(opt.count ?? 25))) say(`${String(stars(f)).padStart(5)}  ${f.slug.padEnd(20)} ${f.category.padEnd(12)} ${f.description}`);
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, let: doLet, versus: doVersus, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }
