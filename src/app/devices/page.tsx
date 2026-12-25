@@ -18,14 +18,14 @@ export default function DevicesPage() {
   return (
     <>
       <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / Devices
+        <Link href="/">synthcoders.com</Link> / Synths
       </p>
       <section aria-labelledby="devices-h" className="pt-4">
-        <h1 id="devices-h" className="m-0 text-4xl font-semibold tracking-tight">
+        <h1 id="devices-h" className="m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.035em] max-sm:text-[26px]">
           Which synth do you have?
         </h1>
-        <p className="mt-3 max-w-[65ch] text-lg text-fg-2">
-          {choices.length} devices from {makers} makers. Pick the maker, then your device.
+        <p className="mt-2.5 max-w-[68ch] text-[17px] text-pretty text-fg-2 max-sm:text-[15px]">
+          {choices.length} synths, samplers and grooveboxes from {makers} makers. Pick the maker first.
         </p>
         <SynthPicker devices={devices} />
       </section>

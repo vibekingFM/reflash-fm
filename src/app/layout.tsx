@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { HeaderSearch } from "@/components/HeaderSearch";
 import { MobileMenu } from "@/components/MobileMenu";
 import { MyGear } from "@/components/MyGear";
 import { SourceCredit } from "@/components/SourceCredit";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly } from "@/lib/catalog";
+import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly, firmwares } from "@/lib/catalog";
 import { NAV } from "@/lib/nav";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
 const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
 
-/** Device names for the header's "My synths": the short name, the brand for catch-all entries. */
+/** Device names for the header (search and "My synths"): the short name, the brand for catch-all entries. */
 const gearNames = Object.fromEntries(
   brands.flatMap((b) => b.devices.map((d) => [`${b.slug}/${d.slug}`, d.name.startsWith("Various") ? b.name : d.name])),
 );
@@ -53,10 +54,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 </Link>
               ))}
             </nav>
+            <HeaderSearch total={firmwares.length} names={gearNames} />
             <MyGear names={gearNames} />
             <ThemeToggle />
             <MobileMenu />
-            <Link href="/submit" className="button">
+            <Link href="/submit" className="button header-submit">
               Submit firmware
             </Link>
           </div>

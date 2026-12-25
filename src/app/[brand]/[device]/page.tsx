@@ -72,12 +72,14 @@ export default async function DevicePage({ params }: { params: Params }) {
   const toolCount = list.length - fwCount;
   const playCount = list.filter((f) => f.install && EMULATOR.pages[`${b}/${d}`]).length;
   const installCount = installDevice ? list.filter((f) => f.install || f.installPage).length : 0;
-  // Pages without words of ours get one line from the catalog, so every device page says what it offers.
-  const summaryLine = [
-    `${fwCount} custom ${fwCount === 1 ? "firmware" : "firmwares"}${toolCount ? ` and ${toolCount} ${toolCount === 1 ? "tool" : "tools"}` : ""} for the ${title}`,
-    installCount ? `${installCount} install from the browser` : "",
-    playCount ? `${playCount} can be played in the [browser emulator](/play) first` : "",
-  ].filter(Boolean);
+  const s = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`;
+  const offer = [playCount ? `${playCount} play here in your browser` : "", installCount ? `${installCount} install over USB` : ""].filter(Boolean).join(", ");
+  const summary = `${s(fwCount, "firmware")}${toolCount ? ` and ${s(toolCount, "tool")}` : ""}.`;
+  const quick: [string, string][] = [
+    ...(guide?.start ?? []),
+    ...(installDevice && official ? ([["Back to the official firmware", "#official"]] as [string, string][]) : []),
+    ...(guide ? ([["Questions and answers", "#faq-h"]] as [string, string][]) : []),
+  ];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -115,32 +117,43 @@ export default async function DevicePage({ params }: { params: Params }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Devices</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
+        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Synths</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
         {device.name}
       </p>
-      <section className="device-head">
-        <DeviceArt form={device.form} device={`${b}/${d}`} height={96} label={layoutFor(`${b}/${d}`) ? `Drawing of the ${title}` : `Drawing of a ${title}-style device`} />
-        <div>
+      <section className="mt-4 flex items-center gap-6 max-sm:gap-4">
+        <span className="block w-[150px] shrink-0 text-fg-2 max-sm:w-[84px] [&_svg]:h-auto [&_svg]:w-full">
+          <DeviceArt form={device.form} device={`${b}/${d}`} height={96} label={layoutFor(`${b}/${d}`) ? `Drawing of the ${title}` : `Drawing of a ${title}-style device`} />
+        </span>
+        <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <h1 className="m-0">{title} custom firmware</h1>
+            <h1 className="m-0 text-[32px] leading-tight font-extrabold tracking-[-0.03em] max-sm:text-[23px]">{title} custom firmware</h1>
             <OwnToggle deviceKey={`${b}/${d}`} label={title} />
           </div>
-          <div className="device-intro">
-            {guide ? (
-              guide.intro.map((t, i) => (
-                <p key={i}>
-                  <RichText text={t} />
-                </p>
-              ))
-            ) : (
-              <p>
-                <RichText text={`${summaryLine.join(", ").replace(/, ([^,]*)$/, summaryLine.length > 2 ? ", and $1" : " and $1")}. Back up your device before you install anything.`} />
-              </p>
-            )}
-          </div>
+          <p className="m-0 mt-1.5 text-[16px] text-fg-2 max-sm:text-[14px]">{summary}{offer && <span className="max-sm:hidden"> {offer}.</span>}</p>
         </div>
       </section>
+      {quick.length > 0 && (
+        <nav aria-label="Help" className="relative mt-4 flex flex-wrap gap-x-6 gap-y-1 text-[15px] max-sm:-mx-4 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-4 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none]">
+          {quick.map(([label, href]) => (
+            <Link key={href} href={href} className="py-1 text-accent-ink underline decoration-1 underline-offset-4 hover:decoration-2">
+              {label}
+            </Link>
+          ))}
+        </nav>
+      )}
       <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} updatedAt={generatedAt} />
+      {guide && (
+        <section aria-labelledby="about-h" className="mt-14">
+          <h2 id="about-h">Custom firmware on the {device.name}</h2>
+          <div className="device-intro">
+            {guide.intro.map((t, i) => (
+              <p key={i}>
+                <RichText text={t} />
+              </p>
+            ))}
+          </div>
+        </section>
+      )}
       {installDevice && official && (
         <section id="official" aria-labelledby="official-h">
           <h2 id="official-h">Back to the official firmware</h2>

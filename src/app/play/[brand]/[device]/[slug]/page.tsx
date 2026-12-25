@@ -96,7 +96,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
               Details and screens
             </Link>
           </div>
-          <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
+          <FirmwareLinks name={f.name} set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
 
         </aside>
       </div>

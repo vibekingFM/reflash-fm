@@ -16,10 +16,10 @@ export default function NewPage() {
       <p className="crumbs">
         <Link href="/">synthcoders.com</Link> / New
       </p>
-      <section className="pt-4 pb-2">
-        <h1 className="m-0 text-4xl font-semibold tracking-tight">New and updated</h1>
-        <p className="mt-3 max-w-[65ch] text-lg text-fg-2">
-          Firmwares with the newest code changes, across all devices. Sort by newly added or new stars to see them another way.
+      <section className="pt-4">
+        <h1 className="m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.035em] max-sm:text-[26px]">New and updated</h1>
+        <p className="mt-2.5 max-w-[68ch] text-[17px] text-pretty text-fg-2 max-sm:text-[15px] mb-0">
+          The latest changes across all synths.
         </p>
       </section>
       <FirmwareBrowser cards={firmwareOnly.map(toCard)} showDevice initialSort="updated" updatedAt={generatedAt} />

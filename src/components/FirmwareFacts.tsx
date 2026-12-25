@@ -16,17 +16,15 @@ const ICON: Record<FactKind, ComponentType<{ size?: number; className?: string; 
   note: Warning,
 };
 
-/** A firmware's lead sentence and its facts, each under its fixed icon and label (src/lib/facts.ts). */
-export function FirmwareFacts({ lead, facts }: { lead: string; facts: Fact[] }) {
+/** What a firmware does, each fact under its fixed icon and label (src/lib/facts.ts). */
+export function FirmwareFacts({ facts }: { facts: Fact[] }) {
   return (
-    <div className="mt-4 max-w-[64ch]">
-      <p className="m-0 text-lg leading-relaxed text-fg">{lead}</p>
-      <ul className="m-0 mt-4 grid list-none gap-2.5 p-0">
+      <ul className="m-0 grid max-w-[64ch] list-none gap-3 p-0">
         {facts.map(([kind, text], i) => {
           const Icon = ICON[kind];
           const warn = kind === "note";
           return (
-            <li key={i} className="grid grid-cols-[22px_minmax(0,1fr)] gap-3 text-[15px] leading-snug text-fg-2">
+            <li key={i} className="grid grid-cols-[22px_minmax(0,1fr)] gap-3 text-[16px] leading-snug text-fg-2">
               <Icon size={20} className={warn ? "mt-px text-[#a86a12]" : "mt-px text-accent"} aria-hidden />
               <span>
                 <span className="font-semibold text-fg">{FACT_LABEL[kind]}</span> {text}
@@ -35,6 +33,5 @@ export function FirmwareFacts({ lead, facts }: { lead: string; facts: Fact[] }) 
           );
         })}
       </ul>
-    </div>
   );
 }

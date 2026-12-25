@@ -23,7 +23,8 @@ if (typeof window !== "undefined") {
 }
 const current = () => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
 
-export function ThemeToggle() {
+/** The colour switch: a round button in the header, a named line in the menu on a phone. */
+export function ThemeToggle({ row = false }: { row?: boolean }) {
   const theme = useSyncExternalStore(subscribe, current, () => "light");
   const next = theme === "light" ? "dark" : "light";
   return (
@@ -41,8 +42,13 @@ export function ThemeToggle() {
       }}
       aria-label={next === "light" ? "Switch to light colours" : "Switch to dark colours"}
       title={next === "light" ? "Light colours" : "Dark colours"}
-      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full! border-line! p-0! text-fg-2 hover:border-fg-3! hover:text-fg"
+      className={
+        row
+          ? "flex min-h-12 w-full items-center justify-between rounded-none! border-0! border-b! border-line! bg-transparent! px-0! text-[17px]! sm:hidden"
+          : "inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full! border-line! p-0! text-fg-2 hover:border-fg-3! hover:text-fg max-sm:hidden"
+      }
     >
+      {row && (next === "light" ? "Light colours" : "Dark colours")}
       {theme === "light" ? <Moon size={18} aria-hidden="true" /> : <Sun size={18} aria-hidden="true" />}
     </button>
   );

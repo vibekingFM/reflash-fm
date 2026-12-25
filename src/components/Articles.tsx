@@ -100,7 +100,7 @@ export function ArticleRow({ a }: { a: Article }) {
     <Link href={articleHref(a)} className="group grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4 py-3 text-fg no-underline">
       <span className="block overflow-hidden rounded-[8px] border border-line">{c && <CardPicture c={c} className="aspect-square w-full" />}</span>
       <span className="min-w-0">
-        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
         <span className="mt-0.5 block text-[16px] leading-snug font-bold tracking-[-0.015em] group-hover:text-accent-ink">{a.title}</span>
       </span>
     </Link>
@@ -115,15 +115,14 @@ export function ArticleRow({ a }: { a: Article }) {
 export function EditorialSection({ big, small }: { big: Article[]; small: Article[] }) {
   if (!big.length && !small.length) return null;
   return (
-    <section aria-labelledby="guides-h" className="mt-14">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-2">
-        <h2 id="guides-h" className="m-0 text-[26px] leading-tight font-bold tracking-[-0.03em]">
+    <section aria-labelledby="guides-h" className="mt-11 max-sm:mt-9">
+      <div className="flex items-baseline justify-between gap-x-5">
+        <h2 id="guides-h" className="m-0 text-[22px] leading-tight font-bold tracking-[-0.025em]">
           Guides and stories
-          <span className="ml-3 font-mono text-[13px] font-normal tracking-normal text-fg-3">from the editors</span>
         </h2>
-        <Link href="/guides" className="inline-flex items-center gap-1.5 text-[15px] text-fg-2 no-underline hover:text-fg">
+        <Link href="/guides" className="inline-flex shrink-0 items-center gap-1.5 text-[15px] font-semibold text-accent-ink no-underline hover:underline">
           All guides
-          <ArrowRight size={15} className="text-accent" aria-hidden="true" />
+          <ArrowRight size={14} weight="bold" aria-hidden="true" />
         </Link>
       </div>
       <div className="mt-4 grid gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
@@ -136,7 +135,7 @@ export function EditorialSection({ big, small }: { big: Article[]; small: Articl
         </ul>
         <ul className="m-0 flex list-none flex-col gap-4 p-0 max-lg:grid max-lg:sm:grid-cols-2">
           {small.map((a) => (
-            <li key={a.slug} className="flex flex-1 items-center rounded-[10px] border border-line bg-surface px-3 hover:border-fg-3">
+            <li key={a.slug} className="flex flex-1 items-center rounded-[10px] border border-line bg-raised px-3 hover:border-fg-3">
               <ArticleRow a={a} />
             </li>
           ))}
@@ -152,7 +151,7 @@ export function PickCard({ a, className = "self-start" }: { a: Article; classNam
   return (
     <Link
       href={articleHref(a)}
-      className={`group grid gap-4 ${className} rounded-[10px] border border-line bg-surface p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center`}
+      className={`group grid gap-4 ${className} rounded-[10px] border border-line bg-raised p-4 text-fg no-underline hover:border-fg-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:items-center`}
     >
       {c && (
         <span className="block w-full max-w-[180px] overflow-hidden rounded-[8px] border border-line">
@@ -160,10 +159,10 @@ export function PickCard({ a, className = "self-start" }: { a: Article; classNam
         </span>
       )}
       <span className="flex min-w-0 flex-col">
-        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
         <span className="mt-1 block text-[22px] leading-tight font-bold tracking-[-0.02em] group-hover:text-accent-ink">{a.title}</span>
         <span className="mt-2 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
-        <span className="mt-3 font-mono text-xs text-fg-3">{formatDate(a.date)}</span>
+        <span className="mt-3 text-[13px] text-fg-3">{formatDate(a.date)}</span>
       </span>
     </Link>
   );
@@ -173,13 +172,13 @@ export function PickCard({ a, className = "self-start" }: { a: Article; classNam
 export function ArticleTile({ a, large = false }: { a: Article; large?: boolean }) {
   const c = cardOf(a.cover);
   return (
-    <Link href={articleHref(a)} className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
+    <Link href={articleHref(a)} className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-line bg-raised text-fg no-underline hover:border-fg-3">
       {c && <CardPicture c={c} className={`w-full ${large ? "aspect-[16/10]" : "aspect-[16/9]"}`} />}
       <span className="flex flex-1 flex-col px-4 py-3.5">
-        <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</span>
+        <span className="text-[13px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</span>
         <span className={`mt-1 block font-bold tracking-[-0.02em] group-hover:text-accent-ink ${large ? "text-[24px] leading-tight" : "text-lg leading-snug"}`}>{a.title}</span>
         <span className="mt-1.5 block text-[15px] leading-relaxed text-fg-2">{a.summary}</span>
-        <span className="mt-auto pt-3 font-mono text-xs text-fg-3">{formatDate(a.date)}</span>
+        <span className="mt-auto pt-3 text-[13px] text-fg-3">{formatDate(a.date)}</span>
       </span>
     </Link>
   );

@@ -1,35 +1,29 @@
 "use client";
 
-/* eslint-disable @next/next/no-img-element -- screenshots are hotlinked from the makers' repositories */
-import { ArrowUp, Star } from "@phosphor-icons/react";
+import { ArrowRight, Star } from "@phosphor-icons/react";
 import Link from "next/link";
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
+import { groupName, groupNote } from "@/lib/categories";
 import type { CuratedFeature } from "@/lib/curation";
-import { imageClass } from "@/lib/imageClass";
 import { useMyDevices } from "@/lib/myDevices";
+import { FirmwareTile, TILE_GRID, TILE_ROW } from "./FirmwareTile";
 import type { DeviceOption } from "./SynthPicker";
-import { SynthRow } from "./SynthRow";
-
-export type { DeviceOption } from "./SynthPicker";
+import { SynthTiles } from "./SynthTiles";
 
 /** A firmware the owner picked on /admin. On the start page it leads "Best" with a badge. */
 export type Pick = { feature: CuratedFeature; card: FirmwareCard };
 
-/** The start page's claim: what this site is about, in one breath. */
-const CLAIM = ["The biggest custom firmware inventory", "for your music gear."];
-
-/** Cards per list: one row on wide screens. */
-const ROW = 6;
-/** At most this many cards from one device per list, so the FM-1 doesn't fill everything. */
-const PER_DEVICE = 2;
-/** The device Best and Newest show until the visitor picks synths of their own. */
+/** Tiles per row on a wide screen. */
+const ROW = 5;
+/** A synth with no more firmwares than this shows them all at once instead of rows by kind. */
+const FEW = 20;
+/** The device the page shows until the visitor picks one (owner's wish 2026-12-07, docs/KONZEPT.md). */
 const DEFAULT_DEVICE = "m-vave/fm-1";
 
 const DAY = 86_400_000;
 const deviceOf = (c: FirmwareCard) => c.id.split("/").slice(0, 2).join("/");
 const time = (c: FirmwareCard) => (c.pushedAt ? Date.parse(c.pushedAt) : 0);
-const byStars = (a: FirmwareCard, b: FirmwareCard) => (b.stars ?? 0) - (a.stars ?? 0);
 /** "Tessera" and "Tessera (Melodee Tess)" are the same project twice: show it once. */
 const stem = (c: FirmwareCard) => c.name.split(/[ (]/)[0].toLowerCase();
 
@@ -42,47 +36,21 @@ function relative(now: number, iso: string | null) {
   return `${Math.round(days / 30)} months ago`;
 }
 
-/** Up to n cards in the given order, skipping a project already shown and more than PER_DEVICE per device. */
-function take(list: FirmwareCard[], n: number, skip: Set<string>, perDevice = PER_DEVICE) {
+/** The first n cards in the given order, leaving out projects a row above already shows. */
+function take(list: FirmwareCard[], n: number, skip: Set<string>) {
   const out: FirmwareCard[] = [];
-  const count = new Map<string, number>();
   for (const c of list) {
     if (out.length >= n) break;
-    const d = deviceOf(c);
-    if (skip.has(stem(c)) || (count.get(d) ?? 0) >= perDevice) continue;
+    if (skip.has(stem(c))) continue;
     out.push(c);
     skip.add(stem(c));
-    count.set(d, (count.get(d) ?? 0) + 1);
   }
   return out;
 }
 
-function Picture({ c }: { c: FirmwareCard }) {
-  // A screenshot that has moved in its repository shows the name instead of a broken image.
-  const [broken, setBroken] = useState(false);
-  if (!c.image || broken) {
-    return (
-      <span className="flex aspect-[4/3] w-full items-center justify-center bg-[#0b0b0a] p-3 text-center font-mono text-xs leading-tight text-fg-3">
-        {c.name}
-      </span>
-    );
-  }
-  return (
-    <img
-      src={c.image}
-      alt={`${c.logo ? "Logo" : "Screenshot"} of ${c.name}`}
-      loading="lazy"
-      referrerPolicy="no-referrer"
-      onError={() => setBroken(true)}
-      className={`aspect-[4/3] w-full bg-black ${imageClass(c)}`}
-    />
-  );
-}
-
 /**
- * The start page: first the visitor picks a synth, which leads straight to that device's full list
- * (and can be added to "My synths"). Below, the best and newest firmwares: for the visitor's synths once
- * they picked one, otherwise for the FM-1.
+ * The start page: which synth, then what there is for it. "Best" and "Newest" first, then a row for each kind of
+ * firmware the synth has enough of; every row leads to the full list with that filter already set.
  */
 export function StartPage({
   cards,
@@ -95,123 +63,94 @@ export function StartPage({
   devices: DeviceOption[];
   picks: Pick[];
   generatedAt: string;
-  /** The guides block (rendered on the server), shown between the synth picker and the firmware lists. */
+  /** The guides block (rendered on the server), shown under the firmware rows. */
   editorial?: ReactNode;
 }) {
   const { devices: mine, ready } = useMyDevices();
-
   const now = Date.parse(generatedAt);
   const byKey = new Map(devices.map((d) => [d.key, d]));
-  const saved = ready ? mine.filter((k) => byKey.get(k)?.choice) : [];
-  const short = (c: FirmwareCard) => byKey.get(deviceOf(c))?.short ?? c.deviceLabel;
+  const current = (ready && mine.find((k) => byKey.get(k)?.choice)) || DEFAULT_DEVICE;
+  const synth = byKey.get(current);
+  const name = synth?.short ?? "";
+
+  const scope = cards.filter((c) => deviceOf(c) === current);
+  // Only finished work makes the start page (tiers from scripts/quality.mjs). "Recommended" first, then the editor's
+  // stars, then the GitHub stars of the last 14 days (owner, 2026-12-07: the oldest projects have the most stars only
+  // because they came first), then all stars and the better picture.
+  const byBest = (a: FirmwareCard, b: FirmwareCard) =>
+    Number(b.tier === "top") - Number(a.tier === "top") ||
+    (b.editor ?? 0) - (a.editor ?? 0) ||
+    (b.recentStars ?? 0) - (a.recentStars ?? 0) ||
+    (b.stars ?? 0) - (a.stars ?? 0) ||
+    Number(b.picture === "good") - Number(a.picture === "good");
+  const finished = scope.filter((c) => c.tier === "top" || c.tier === "normal").sort(byBest);
+  const few = scope.length <= FEW;
+  const presentable = finished.filter((c) => c.picture === "good");
 
   const pickIds = new Set(picks.map((p) => p.card.id));
   const seen = new Set<string>();
-  // Best and Newest show the FM-1 by default (owner's wish 2026-12-07, docs/KONZEPT.md); once the visitor
-  // has picked synths, only firmwares for those.
-  const scoped = saved.length > 0;
-  const keys = scoped ? saved : [DEFAULT_DEVICE];
-  const scope = cards.filter((c) => keys.includes(deviceOf(c)));
-  const names = keys.map((k) => byKey.get(k)?.short ?? k);
-  const what = keys.length === 1 ? `${names[0]} firmwares` : "firmwares for My synths";
-  const scopeNote = keys.length === 1 ? "" : ` · ${names.join(", ")}`;
-  const perDevice = ROW;
-  // Only finished work makes the start page (tiers from scripts/quality.mjs), good pictures first;
-  // the owner's picks always do. "Recommended" first, then the editor's stars, then the GitHub stars of the last
-  // 14 days (owner, 2026-12-07: the oldest projects have the most stars only because they came first).
-  const finished = scope.filter((c) => c.tier === "top" || c.tier === "normal");
-  const presentable = scoped ? finished : finished.filter((c) => c.picture === "good");
-  const byPicture = (a: FirmwareCard, b: FirmwareCard) => Number(b.picture === "good") - Number(a.picture === "good");
-  const byTier = (a: FirmwareCard, b: FirmwareCard) => Number(b.tier === "top") - Number(a.tier === "top");
-  const best = take(
-    [
-      // The owner's picks first, in the order set on /admin.
-      ...picks.map((p) => p.card).filter((c) => keys.includes(deviceOf(c))),
-      ...[...presentable].sort((a, b) => byTier(a, b) || (b.editor ?? 0) - (a.editor ?? 0) || (b.recentStars ?? 0) - (a.recentStars ?? 0) || byStars(a, b) || byPicture(a, b)),
-    ],
-    ROW,
-    seen,
-    perDevice,
-  );
-  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen, perDevice);
+  // The owner's picks first, in the order set on /admin.
+  const best = take([...picks.map((p) => p.card).filter((c) => deviceOf(c) === current), ...presentable], ROW, seen);
+  const newest = take([...presentable].sort((a, b) => time(b) - time(a)), ROW, seen);
+  const perKind = new Map<string, FirmwareCard[]>();
+  for (const c of finished) perKind.set(c.category, [...(perKind.get(c.category) ?? []), c]);
+  const kinds = [...perKind]
+    .filter(([category, list]) => list.length >= ROW && category !== "Other" && category !== "Effects")
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([category, list]) => ({ category, total: scope.filter((c) => c.category === category).length, items: take([...list.filter((c) => c.picture === "good"), ...list], ROW, seen) }))
+    .filter((k) => k.items.length >= ROW);
 
-  const card = (c: FirmwareCard, meta: ReactNode) => (
-    <li key={c.id} className="min-w-0 max-sm:w-[44%] max-sm:shrink-0 max-sm:snap-start">
-      <Link href={`/${c.id}`} className="group block overflow-hidden rounded-[10px] border border-line bg-surface text-fg no-underline hover:border-fg-3">
-        <span className="relative block">
-          <Picture c={c} />
-          {pickIds.has(c.id) && (
-            <span className="absolute top-2 left-2 rounded-[6px] bg-accent px-1.5 py-0.5 font-mono text-[11px] font-bold tracking-[0.04em] text-on-accent uppercase">
-              Editor&apos;s pick
-            </span>
-          )}
-        </span>
-        <span className="block px-3 py-2.5">
-          <span className="block truncate font-bold tracking-tight group-hover:text-accent-ink">{c.name}</span>
-          <span className="mt-0.5 flex justify-between gap-2 text-[13px] text-fg-3">
-            <span className="truncate">
-              <span className="text-fg-2">{short(c)}</span>
-              {c.owner ? ` · by ${c.owner}` : ""}
-            </span>
-            <span className="shrink-0 font-mono text-xs">{meta}</span>
-          </span>
-        </span>
-      </Link>
-    </li>
-  );
-
-  const toPicker = (
-    <a href="#synth-h" className="inline-flex items-center gap-1.5 text-[15px] text-fg-2 no-underline hover:text-fg">
-      Pick your synth for its full list
-      <ArrowUp size={15} className="text-accent" aria-hidden="true" />
-    </a>
-  );
-
-  const list = (id: string, title: string, note: string, items: FirmwareCard[], meta: (c: FirmwareCard) => ReactNode) =>
+  const stars = (c: FirmwareCard) =>
+    (c.recentStars ?? 0) > 0 && (
+      <span className="inline-flex items-center gap-1" title={`${c.recentStars} new GitHub stars in the last 14 days`}>
+        <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars}
+      </span>
+    );
+  const row = (id: string, title: string, note: string, href: string, link: string, items: FirmwareCard[], meta: (c: FirmwareCard) => ReactNode, className = TILE_ROW) =>
     items.length > 0 && (
-      <section aria-labelledby={id} className="mt-14">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-2">
-          <h2 id={id} className="m-0 text-[26px] leading-tight font-bold tracking-[-0.03em]">
+      <section key={id} aria-labelledby={id} className="mt-11 max-sm:mt-9">
+        <div className="mb-3.5 flex items-baseline justify-between gap-x-5">
+          <h2 id={id} className="m-0 text-[22px] leading-tight font-bold tracking-[-0.025em]">
             {title}
-            <span className="ml-3 font-mono text-[13px] font-normal tracking-normal text-fg-3">{note}</span>
+            {note && <span className="ml-2.5 text-[14px] font-normal tracking-normal text-fg-3 max-sm:hidden">{note}</span>}
           </h2>
-          {toPicker}
+          <Link href={href} className="inline-flex shrink-0 items-center gap-1.5 text-[15px] font-semibold text-accent-ink no-underline hover:underline">
+            {link}
+            <ArrowRight size={14} weight="bold" aria-hidden="true" />
+          </Link>
         </div>
-        <ul className="relative m-0 mt-4 grid list-none grid-cols-2 gap-3.5 p-0 max-sm:flex max-sm:snap-x max-sm:overflow-x-auto max-sm:pb-1 max-sm:[scrollbar-width:none] sm:grid-cols-3 xl:grid-cols-6">{items.map((c) => card(c, meta(c)))}</ul>
+        <ul className={className}>
+          {items.map((c) => (
+            <li key={c.id} className="min-w-0">
+              <FirmwareTile c={c} meta={meta(c)} badge={pickIds.has(c.id) ? "Editor's pick" : undefined} />
+            </li>
+          ))}
+        </ul>
       </section>
     );
 
   return (
     <>
-      {/* ------------------------------------------------------------ claim */}
-      <section aria-labelledby="claim-h" className="pt-10">
-        <h1 id="claim-h" className="m-0 text-[30px] leading-[1.05] font-extrabold tracking-[-0.035em] md:text-[40px]">
-          {CLAIM[0]}
-          <br />
-          <span className="text-accent-ink">{CLAIM[1]}</span>
+      <section aria-labelledby="claim-h" className="pt-9 max-sm:pt-6">
+        <h1 id="claim-h" className="m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.035em] text-balance max-sm:text-[26px]">
+          The biggest custom firmware inventory for your music gear.
         </h1>
+        <p className="mt-2.5 mb-0 text-[17px] text-pretty text-fg-2 max-sm:text-[15px]">Pick your synth and you only see what runs on it.</p>
+        <SynthTiles devices={devices} current={current} />
       </section>
 
-      {/* ------------------------------------------------------------ your synth: one slim row (owner, 2026-12-13) */}
-      <SynthRow devices={devices} />
-
-      {editorial}
-
-      {/* ------------------------------------------------------------ best and newest: FM-1, or the visitor's synths */}
-      {list(
-        "best-h",
-        `Best ${what}`,
-        `editor's picks, then most new GitHub stars in 14 days${scopeNote}`,
-        best,
-        // Entries without GitHub (own entries such as SHRUB) have no stars to show.
-        (c) => c.recentStars != null && (
-          <span className="inline-flex items-center gap-1" title="New GitHub stars in the last 14 days">
-            <Star size={12} weight="fill" aria-hidden="true" />+{c.recentStars ?? 0}
-            <span className="sr-only"> GitHub stars in the last 14 days</span>
-          </span>
-        ),
+      {few ? (
+        row("all-h", `${name} firmwares`, "", `/${current}`, `See all ${scope.length}`, [...scope].sort(byBest), stars, TILE_GRID)
+      ) : (
+        <>
+          {row("best-h", `Best for the ${name}`, "", `/${current}`, `See all ${scope.length}`, best, stars)}
+          {row("new-h", `New for the ${name}`, "", `/${current}?sort=updated`, "See the newest", newest, (c) => relative(now, c.pushedAt))}
+          {kinds.map((k) =>
+            row(`${k.category.replace(/\W+/g, "-").toLowerCase()}-h`, groupName(k.category), groupNote(k.category), `/${current}?type=${encodeURIComponent(k.category)}`, `See all ${k.total}`, k.items, stars),
+          )}
+        </>
       )}
-      {list("new-h", `Newest ${what}`, `latest updates${scopeNote}`, newest, (c) => relative(now, c.pushedAt))}
+      {editorial}
     </>
   );
 }

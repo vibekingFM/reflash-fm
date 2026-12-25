@@ -14,8 +14,8 @@ export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; s
   const activeEntry = active ? marks[active] : null;
 
   return (
-    <section aria-labelledby="controls-h" className="mt-10">
-      <h2 id="controls-h" className="m-0 text-2xl font-semibold tracking-tight">
+    <section aria-labelledby="controls-h" className="mt-12">
+      <h2 id="controls-h" className="m-0 text-[24px] font-bold tracking-[-0.02em]">
         Controls
       </h2>
       <p className="mt-2 max-w-[65ch] text-fg-2">
@@ -26,7 +26,7 @@ export function ControlsMap({ layout, sheet, name, device }: { layout: Layout; s
         </a>
       </p>
       <div className="mt-5 grid items-start gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-        <div className="rounded-2xl border border-line bg-surface p-4 text-fg-2 lg:sticky lg:top-6">
+        <div className="rounded-[10px] border border-line bg-raised p-4 text-fg-2 lg:sticky lg:top-21">
           <DeviceDrawing
             layout={layout}
             height="auto"

@@ -214,15 +214,21 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
 - **[verworfen]** 2026-12-25 Entwurf 5 (große farbige Bühne, der Synth als Hauptdarsteller). Inhaber: „unintuitiv“, es „soll
   übersichtlicher und einfacher zu bedienen sein und praktischer“.
-- **[Vorschau]** 2026-12-25 Neuer Aufbau als klickbarer Entwurf 6, wartet auf das Ja des Inhabers (privat für ihn:
-  https://claude.ai/artifact/4SZZfpC18YxVZTbsq9DkXG, der ganze Code liegt dort als `index.html`, `site.css`, `app.js`, `synth.js`,
-  `data.json`). Ruhiger, normaler Katalog; die Reihen nach Art gefielen ihm schon an der Spotify-Fassung.
-  Ablauf: „Which synth do you have?“, danach stehen der eigene Synth und die Suche immer oben, und es gibt nur Passendes.
-  Die Startseite hat Reihen („Good to start with“, „Make a beat“, „It plays by itself“ …), jede mit „Show all“; links dieselben
-  Namen. Der runde Knopf auf dem Bild spielt sofort. Jede Firmware hat eine Seite: links der spielbare Synth, rechts Installieren.
-  Geräte sind Strichzeichnungen. Die Suche versteht Alltagswörter wie „relaxing“. Am Handy bleibt der Tipp beim Spielen unten stehen.
-  Im Entwurf noch nicht drin: Kommentare, Bildergalerie, „What's new“, Durchschnitt der Bewertungen; das Installieren ist nur
-  vorgeführt, und nur 80 Firmwares sind spielbar (Platzgrenze des Entwurfs, die Karten ohne Knopf spielen erst auf der echten Seite).
+- **[verworfen]** 2026-12-25 Entwurf 6 (neu erfundener Katalog als Nachbau). Inhaber: „echt kacke“, er will „von der ursprünglichen
+  Website eine verbesserte Version, Design und intuitiver“, „anhand eines Beispiels“. Also keine neue Seite mehr erfinden.
+- **[Vorschau]** 2026-12-25 Die heutige Seite verbessert, im echten Code, nach dem Vorbild von Modrinth (dort sieht man nur Mods für
+  die eigene Spielversion, hier nur Firmware für den eigenen Synth). Logo, Farben, Schrift, Zeichnungen, Inhalte und alle Funktionen
+  bleiben. Branch `claude/clever-mccarthy-xg8xy2`, Vorschau:
+  https://claude-clever-mccarthy-xg8xy2-synthcoders.grassinger-moritz.workers.dev. Live erst nach dem Ja des Inhabers.
+  - Startseite: Synth antippen, darunter Reihen nach Art („Grooveboxes“, „Self-playing“ …) nur für diesen Synth. Der runde Knopf
+    auf dem Bild spielt sofort. Ein Tipp auf einen anderen Synth wechselt; wer mehrere gespeichert hat, bekommt ihn dazu.
+  - Eine einzige Suche, oben auf jeder Seite, eigene Synths zuerst. Sie versteht Alltagswörter („relaxing“, „drums“).
+  - Liste: Filter links (am Handy als Knopfreihe), je Firmware rechts „Play“ und „Install“. Die vielen kleinen Symbolknöpfe
+    sind weg; Anleitung, Video, Editor usw. stehen mit Namen auf der Seite der Firmware. Zurück behält Filter und Stelle.
+  - Firmware-Seite: Name, Play, Install und Herz oben, daneben Bild, Fakten, Details und Links ohne Scrollen.
+  - Play-Seite: erst der Synth, dann die Art, statt aller 288 auf einmal.
+  - Am Handy steckt der Hell-Dunkel-Schalter im Menü, damit Suche, eigener Synth und Menü immer in die Zeile passen.
+  - Sichtbar heißt es überall „Synths“ statt „Devices“; ein Wort je Art, einzeln wie als Gruppe („Self-playing“ statt „Generative“).
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

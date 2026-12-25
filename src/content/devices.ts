@@ -8,10 +8,16 @@ export type DeviceGuide = {
   /** One or two short paragraphs: what custom firmware does on this device, what is safe, where to start. */
   intro: string[];
   faq: { q: string; a: string }[];
+  /** Where newcomers go first, as links under the title. */
+  start?: [label: string, href: string][];
 };
 
 export const deviceGuides: Record<string, DeviceGuide> = {
   "m-vave/fm-1": {
+    start: [
+      ["Which one to start with", "/guides/which-fm-1-firmware-to-start-with"],
+      ["My FM-1 does not start any more", "/guides/fm-1-backup-bootloader-rescue"],
+    ],
     intro: [
       "The M-VAVE FM-1 is a pocket FM synth whose firmware anyone can replace, and more people do than on any other device: there are more custom firmwares for it than for all others on this site together. Grooveboxes, drum machines, samplers, generative players, chord harps and games.",
       "Most of them install from this page in Chrome or Edge over USB, and many can be [played in your browser](/play) first, on an emulated FM-1 with your computer keyboard. Not sure where to begin? Our guide picks [the best FM-1 firmware to start with](/guides/which-fm-1-firmware-to-start-with).",

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { NAV } from "@/lib/nav";
+import { ThemeToggle } from "./ThemeToggle";
 
 /**
  * The main menu on phones, where the header has no room for the links (owner's review 2026-12-07: without it,
@@ -39,6 +40,7 @@ export function MobileMenu() {
               {label}
             </Link>
           ))}
+          <ThemeToggle row />
           <Link href="/submit" className="button" onClick={() => setOpen(false)}>
             Submit firmware
           </Link>

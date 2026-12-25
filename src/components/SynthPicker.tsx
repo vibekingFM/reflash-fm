@@ -97,7 +97,7 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
 
       <div id="synth-devices" aria-live="polite">
         {current ? (
-          <div className="mt-3 rounded-[10px] border border-line bg-surface p-4">
+          <div className="mt-5">
             <p className="m-0 mb-3 text-sm leading-relaxed text-fg-2">
               <span className="mr-1.5 inline-flex size-6 items-center justify-center rounded-full border border-line-strong bg-bg align-middle">
                 <Plus size={13} weight="bold" aria-label="Plus" />
@@ -111,7 +111,7 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
                   <li key={d.key} className="relative min-w-0">
                     <Link
                       href={`/${d.key}`}
-                      className={`group flex h-full flex-col gap-3 rounded-[10px] border bg-bg p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
+                      className={`group flex h-full flex-col gap-3 rounded-[10px] border bg-raised p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
                         yours ? "border-accent" : "border-line"
                       }`}
                     >

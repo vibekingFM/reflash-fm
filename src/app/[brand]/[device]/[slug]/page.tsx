@@ -1,20 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import {
-  ArrowSquareOut,
-  CaretRight,
-  ClockCounterClockwise,
-  DownloadSimple,
-  GitFork,
-  GithubLogo,
-  Globe,
-  PlayCircle,
-  Scales,
-  ShieldCheck,
-  Star,
-  Tag,
-} from "@phosphor-icons/react/dist/ssr";
+import { ArrowSquareOut, DownloadSimple, GitFork, GithubLogo, Globe, Play, Star } from "@phosphor-icons/react/dist/ssr";
 import { AdminBar } from "@/components/AdminBar";
 import { ArticleTile } from "@/components/Articles";
 import { CopyBlock } from "@/components/CopyBlock";
@@ -25,8 +12,10 @@ import visitorRatings from "@/data/ratings.json";
 import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareFacts } from "@/components/FirmwareFacts";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
+import { FirmwareTile, TILE_ROW } from "@/components/FirmwareTile";
+import { HeartToggle } from "@/components/HeartToggle";
+import { kindName } from "@/lib/categories";
 import { controlsFor } from "@/data/controls";
-import { imageClass } from "@/lib/imageClass";
 import { layoutFor } from "@/lib/layouts";
 import { Gallery } from "@/components/Gallery";
 import { Installer } from "@/components/Installer";
@@ -51,6 +40,7 @@ import {
   fallbackHref,
   playerHref,
   relativeDays,
+  toCard,
 } from "@/lib/catalog";
 
 // Visitors' ratings as of the last daily import (scripts/ratings-snapshot.mjs). Search engines get them as an
@@ -113,7 +103,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const related = firmwaresFor(b, d)
     .filter((x) => x.id !== f.id && x.kind === f.kind)
     .sort((x, y) => Number(y.category === f.category) - Number(x.category === f.category) || (y.github?.stars ?? 0) - (x.github?.stars ?? 0))
-    .slice(0, 4);
+    .slice(0, 5);
 
   const rated = ratingsSnapshot[f.id];
   const jsonLd = {
@@ -164,302 +154,231 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const version = g?.release?.tag ?? f.install?.version ?? f.version?.tag;
 
   // Own entries (not on GitHub, src/data/own-entries.json) show the maker's version and license instead.
-  const stats: { icon: React.ReactNode; label: string; value: string }[] = !g && f.maker ? [
-    { icon: <Tag size={15} />, label: "Latest version", value: f.version ? `${f.version.tag}, ${relativeDays(f.version.date)}` : "See project page" },
-    { icon: <Scales size={15} />, label: "License", value: f.licenseNote ?? "See project page" },
-  ] : [
-    { icon: <Star size={15} />, label: "GitHub stars", value: g?.stars != null ? g.stars.toLocaleString("en-US") : "Not fetched" },
-    { icon: <Tag size={15} />, label: "Latest release", value: g?.release ? `${g.release.tag}, ${relativeDays(g.release.date)}` : "None yet" },
-    { icon: <ClockCounterClockwise size={15} />, label: "Last code change", value: relativeDays(g?.pushedAt) ?? "Not fetched" },
-    { icon: <Scales size={15} />, label: "License", value: g?.license ?? (isGitHub ? "Not stated" : "See project page") },
-  ];
+  const released = g ? (g.release ? relativeDays(g.release.date) : "No release yet") : f.version ? relativeDays(f.version.date) : null;
+  const details = ([
+    ["For", title],
+    ["Version", version],
+    ["Released", released],
+    ["Last change", relativeDays(g?.pushedAt)],
+    ["License", g ? (g.license ?? "Not stated") : f.licenseNote],
+    ["GitHub stars", g?.stars?.toLocaleString("en-US")],
+    ["Price", f.paid ? "Paid" : null],
+  ] as [string, string | null | undefined][]).filter((x): x is [string, string] => Boolean(x[1]));
+  const maker = g?.owner ?? f.maker?.name;
+  const canInstall = Boolean(installDevice && (makerInstall || installHere));
+  const main = "border-accent bg-accent text-on-accent hover:brightness-110";
+  const second = "border-line-strong bg-raised text-fg hover:border-fg-3";
+  const button = "inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border px-6 text-[16px] font-semibold whitespace-nowrap no-underline active:scale-[0.98] max-sm:flex-1 max-sm:px-4";
+  const panel = "rounded-[10px] border border-line bg-raised p-5";
+  const panelTitle = "m-0 mb-1.5 text-[16px] font-bold";
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <AdminBar id={f.id} />
-      <nav aria-label="Breadcrumb" className="mt-6 flex flex-wrap items-center gap-1.5 text-sm text-fg-3">
-        <Link href={`/${brand.slug}`} className="text-fg-2 no-underline hover:text-fg">
-          {brand.name}
-        </Link>
-        <CaretRight size={12} aria-hidden="true" />
-        <Link href={deviceHref(b, d)} className="text-fg-2 no-underline hover:text-fg">
-          {device.name}
-        </Link>
-        <CaretRight size={12} aria-hidden="true" />
-        <span aria-current="page">{f.name}</span>
-      </nav>
+      <p className="crumbs">
+        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Synths</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
+        <Link href={deviceHref(b, d)}>{device.name}</Link> / {f.name}
+      </p>
 
-      <div className="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] lg:gap-12">
-        <div className="mx-auto w-full max-w-[480px]">
-          {images.length ? (
-            <Gallery name={f.name} images={images} pixel={pixel} logo={screens.length ? null : (f.image?.logo ?? null)} />
-          ) : (
-            <div className="overflow-hidden rounded-2xl border border-line [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
-              <Thumb name={f.name} category={f.category} owner={g?.owner} form={device.form} height={480} />
-            </div>
-          )}
-          <p className="mt-3 text-sm text-fg-3">
-            {images.length && images.every((src) => src.startsWith("/screens/")) ? (
-              // Taken by scripts/capture-screens.mjs: this firmware running in the browser emulator.
-              <>
-                Screen capture of this firmware running in the{" "}
-                {player ? (
-                  <Link href={player} className="text-fg-2">
-                    browser emulator
-                  </Link>
-                ) : (
-                  "browser emulator"
-                )}
-                .
-              </>
-            ) : images.length ? (
-              <>
-                {pixel ? "Screen captures" :!screens.length && f.image?.logo ? "Logo" : "Image"} from{" "}
-                <a href={f.url} rel="noopener" className="text-fg-2">
-                  {isGitHub ? "the project's repository" : "the project's website"}
-                </a>
-                .
-              </>
-            ) : (
-              "Illustration. A screenshot in the project's README replaces it with the next daily update."
-            )}
-          </p>
-        </div>
-
-        <div className="flex max-w-[640px] flex-col gap-6">
-          <div>
-            <div className="flex flex-wrap items-center gap-2 text-sm">
-              <Link href={deviceHref(b, d)} className="rounded-full bg-accent-bg px-3 py-1 font-medium text-accent-ink no-underline">
-                {title}
-              </Link>
-              <span className="rounded-full border border-line px-3 py-1 text-fg-2">{f.category}</span>
-              {f.kind === "tool" && f.category !== "Tool" && <span className="rounded-full border border-line px-3 py-1 text-fg-2">Tool</span>}
-              {f.paid && <span className="rounded-full border border-line px-3 py-1 text-fg-2">Paid</span>}
-            </div>
-            <h1 className="mt-4 mb-0 flex flex-wrap items-baseline gap-x-3 text-4xl font-semibold tracking-tight md:text-5xl">
-              {f.name}
-              {version && <span className="font-mono text-lg font-normal text-fg-3">{version}</span>}
-            </h1>
-            {!g && f.maker && (
-              <p className="mt-3 mb-0 text-fg-2">
-                by <span className="font-medium text-fg">{f.maker.name}</span>
-                {f.maker.org && <span>, {f.maker.org}</span>}
-              </p>
-            )}
-            {g && (
-              <a href={`https://github.com/${g.owner}`} rel="noopener" className="mt-3 inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg">
+      <header className="mt-5 flex flex-wrap items-start justify-between gap-x-10 gap-y-5 max-sm:mt-3">
+        <div className="max-w-[760px] min-w-0">
+          <h1 className="m-0 text-[42px] leading-[1.05] font-extrabold tracking-[-0.035em] max-sm:text-[32px]">{f.name}</h1>
+          <p className="mt-2.5 mb-0 flex flex-wrap items-center gap-x-2 text-[15px] text-fg-3">
+            {g ? (
+              <a href={`https://github.com/${g.owner}`} rel="noopener" className="inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg hover:underline">
                 {/* eslint-disable-next-line @next/next/no-img-element -- the maker's GitHub avatar */}
-                <img src={`/api/avatar/${g.owner}`} alt="" width={24} height={24} className="rounded-full" referrerPolicy="no-referrer" />
-                <span>
-                  by <span className="font-medium text-fg">{g.owner}</span>
-                </span>
+                <img src={`/api/avatar/${g.owner}`} alt="" width={22} height={22} className="rounded-full" referrerPolicy="no-referrer" />
+                by {g.owner}
               </a>
-            )}
-            {f.lead && f.facts ? (
-              <FirmwareFacts lead={f.lead} facts={f.facts} />
             ) : (
-              <p className="mt-4 mb-0 max-w-[60ch] text-lg leading-relaxed text-fg-2">{f.about ?? f.description}</p>
+              f.maker && <span className="text-fg-2">by {f.maker.name}{f.maker.org && `, ${f.maker.org}`}</span>
             )}
-            {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
-            <RatingStars id={f.id} name={f.name} />
-          </div>
-
-          <div className="grid grid-cols-2 gap-3">
-            {installDevice && (makerInstall || installHere) && (
-              <a
-                href={makerInstall ?? "#install"}
-                {...(makerInstall ? { target: "_blank", rel: "noopener" } : {})}
-                className="col-span-2 inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-base font-semibold text-on-accent no-underline transition-transform hover:brightness-110 active:scale-[0.98]"
-              >
-                <DownloadSimple size={20} weight="bold" aria-hidden="true" />
-                Install on your {installDevice.label}
-                {makerInstall && <ArrowSquareOut size={18} aria-hidden="true" />}
-              </a>
-            )}
-            {player && (
-              <Link href={player} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-5 text-base font-medium no-underline transition-transform hover:border-fg-3 active:scale-[0.98]">
-                <PlayCircle size={20} weight="fill" className="text-accent" aria-hidden="true" />
-                <span className="sm:hidden">Try it</span>
-                <span className="hidden sm:inline">Try it in the browser</span>
-              </Link>
-            )}
-            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
-              {website ? <Globe size={20} aria-hidden="true" /> : isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
-              {website ? "Website" : isGitHub ? "Source on GitHub" : "Project page"}
-            </a>
-          </div>
-
-          <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
-
-          <dl className="m-0 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-fg-3">
-            {stats.map((s) => (
-              <div key={s.label} className="flex items-center gap-1.5">
-                <dt className="flex items-center gap-1.5">
-                  <span aria-hidden="true">{s.icon}</span>
-                  {s.label}
-                </dt>
-                <dd className="m-0 text-fg-2">{s.value}</dd>
-              </div>
-            ))}
-          </dl>
-
-          <p className="m-0 flex items-start gap-2 text-sm text-fg-2">
-            <ShieldCheck size={18} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
-            <span>
-              Custom firmware can erase your projects. <Link href="/about#safety">Back up first</Link>, and you can always{" "}
-              <Link href={`${deviceHref(b, d)}#official`}>go back to the official firmware</Link>.
-            </span>
+            <span aria-hidden="true">·</span>
+            <Link href={`${deviceHref(b, d)}?type=${encodeURIComponent(f.category)}`} className="text-fg-2 no-underline hover:text-fg hover:underline">
+              {kindName(f.category)}
+            </Link>
+            <span>for the</span>
+            <Link href={deviceHref(b, d)} className="text-fg-2 no-underline hover:text-fg hover:underline">
+              {title}
+            </Link>
           </p>
+          <p className="mt-3.5 mb-0 text-[19px] leading-normal text-pretty text-fg max-sm:text-[17px]">{f.lead ?? f.description}</p>
         </div>
-      </div>
+        <div className="flex flex-wrap gap-2.5 max-sm:w-full lg:pt-1">
+          {player && (
+            <Link href={player} className={`${button} ${main}`} title="Play it here in your browser">
+              <Play size={18} weight="fill" aria-hidden="true" />
+              Play
+            </Link>
+          )}
+          {canInstall && (
+            <a href={makerInstall ?? "#install"} {...(makerInstall ? { target: "_blank", rel: "noopener" } : {})} className={`${button} ${player ? second : main}`} title={makerInstall ? "Opens the maker's own installer" : undefined}>
+              <DownloadSimple size={19} weight="bold" aria-hidden="true" />
+              Install
+              {makerInstall && <ArrowSquareOut size={16} aria-hidden="true" />}
+            </a>
+          )}
+          {!canInstall && (
+            <a href={firmwareLink(f)} rel="noopener" className={`${button} ${player ? second : main}`}>
+              {website || !isGitHub ? <Globe size={19} aria-hidden="true" /> : <GithubLogo size={19} aria-hidden="true" />}
+              {website ? "Open the website" : isGitHub ? "Open on GitHub" : "Open the project page"}
+            </a>
+          )}
+          <HeartToggle id={f.id} name={f.name} />
+        </div>
+      </header>
 
-      <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
-        {installDevice && (makerInstall || installHere) ? (
-          <section id="install" aria-label={`Install ${f.name}`} className="scroll-mt-6 lg:col-span-7">
-            {makerInstall && (
-              <div className="mb-6 rounded-2xl border border-line bg-surface p-6">
-                <h2 className="m-0 mb-4 text-xl">Install {f.name}</h2>
-                {installDevice.model === "FM-1" && <FlashWarning />}
-                <p className="mt-2 mb-4 text-fg-2">
-                  {f.name} has its own installer, made by {g?.owner ?? f.maker?.name ?? "its maker"}. It can set up more than the firmware file,
-                  such as sounds and settings, and its maker knows it best. So the install happens there.
-                </p>
-                <a
-                  href={makerInstall}
-                  target="_blank"
-                  rel="noopener"
-                  className="inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-6 font-semibold text-on-accent no-underline hover:brightness-110 active:scale-[0.98]"
-                >
-                  <DownloadSimple size={20} weight="bold" aria-hidden="true" />
-                  Open the installer
-                  <ArrowSquareOut size={18} aria-hidden="true" />
-                </a>
-                <p className="mt-3 mb-0 text-sm text-fg-3">{new URL(makerInstall).host}</p>
-              </div>
-            )}
-            {installHere && makerInstall && <h3 className="mt-0 mb-3 text-lg">Or install it from here</h3>}
-            {installHere && !makerInstall && (
-              <p className="mt-0 mb-3 text-sm text-fg-2">
-                {f.name} has no installer of its own, so it installs from here. If installing goes wrong, tell us, not its
-                maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
+      <div className="mt-8 grid gap-x-10 gap-y-10 max-sm:mt-6 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0">
+          <div className="grid gap-x-9 gap-y-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+            <div>
+              {images.length ? (
+                <Gallery name={f.name} images={images} pixel={pixel} logo={screens.length ? null : (f.image?.logo ?? null)} />
+              ) : (
+                <div className="aspect-[4/3] overflow-hidden rounded-[10px] border border-line [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
+                  <Thumb name={f.name} category={f.category} owner={g?.owner} form={device.form} height="100%" />
+                </div>
+              )}
+              <p className="mt-2.5 mb-0 text-[13px] text-fg-3">
+                {images.length && images.every((src) => src.startsWith("/screens/")) ? (
+                  // Taken by scripts/capture-screens.mjs: this firmware running in the browser emulator.
+                  "Taken from this firmware running in the browser player."
+                ) : images.length ? (
+                  <>
+                    {pixel ? "Screens" : !screens.length && f.image?.logo ? "Logo" : "Picture"} from{" "}
+                    <a href={f.url} rel="noopener">
+                      {isGitHub ? "the maker's repository" : "the maker's website"}
+                    </a>
+                    .
+                  </>
+                ) : (
+                  "Drawn by us, until the maker shows a picture."
+                )}
               </p>
-            )}
-            {installHere && f.install && (
-              <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice} sourceHref={f.url} />
-            )}
-            {b === "m-vave" && d === "smk-37" && (
-              <p className="mt-2 text-sm text-fg-3">Going back to the official firmware works on the FM-1 only for now. For the SMK-37 use M-VAVE&apos;s update tool.</p>
-            )}
-          </section>
-        ) : (
-          <div className="lg:col-span-7" />
-        )}
+            </div>
+            <div>
+              {f.facts?.length ? <FirmwareFacts facts={f.facts} /> : f.about && <p className="m-0 max-w-[64ch] text-[16px] leading-relaxed text-fg-2">{f.about}</p>}
+              {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
+              <RatingStars id={f.id} name={f.name} />
+            </div>
+          </div>
 
-        <aside className="flex flex-col gap-6 lg:col-span-5">
-          {!g && f.maker && (
-            <section aria-labelledby="maker-h" className="rounded-2xl border border-line bg-surface p-6">
-              <h2 id="maker-h" className="m-0 text-lg">
-                Made by {f.maker.name}
+          {canInstall && (
+            <section id="install" aria-labelledby="install-h" className="mt-12">
+              <h2 id="install-h" className="m-0 mb-4 text-[24px] font-bold tracking-[-0.02em]">
+                Install it on your {installDevice!.label}
               </h2>
-              <p className="mt-2 mb-4 text-fg-2">
-                {f.name} is {f.maker.name}&apos;s work{f.maker.org ? ` at ${f.maker.org}` : ""}. It is not on GitHub; synthcoders.com only
-                links to its own website, where you get it, its updates and its support.
+              {makerInstall && (
+                <div className={`${panel} max-w-[760px]`}>
+                  {installDevice!.model === "FM-1" && <FlashWarning />}
+                  <p className="m-0 text-fg-2">
+                    {maker ?? "The maker"} has an installer just for {f.name}. It can also set up sounds and settings, so the install happens there. You need Chrome or Edge on a computer and a USB cable.
+                  </p>
+                  <a href={makerInstall} target="_blank" rel="noopener" className={`${button} ${main} mt-4`}>
+                    <DownloadSimple size={19} weight="bold" aria-hidden="true" />
+                    Open the installer
+                    <ArrowSquareOut size={16} aria-hidden="true" />
+                  </a>
+                  <p className="mt-2.5 mb-0 text-[14px] text-fg-3">Opens {new URL(makerInstall).host}</p>
+                </div>
+              )}
+              {installHere && makerInstall && <h3 className="mt-6 mb-3 text-lg">Or install it from here</h3>}
+              {installHere && f.install && (
+                <Installer pkg={f.install} pkgPath={`/api/package/${f.id}`} firmwareName={f.name} device={installDevice!} sourceHref={f.url} />
+              )}
+              <p className="mt-4 mb-0 max-w-[72ch] text-[15px] text-fg-2">
+                Custom firmware can erase your projects, so <Link href="/about#safety">back up first</Link>.{" "}
+                {b === "m-vave" && d === "fm-1" && (
+                  <>
+                    You can always <Link href={`${deviceHref(b, d)}#official`}>go back to the official firmware</Link>.{" "}
+                  </>
+                )}
+                {b === "m-vave" && d === "smk-37" && "To go back to the official firmware, use M-VAVE's update tool. "}
+                {isGitHub && (
+                  <>
+                    Other owners report problems in the <a href={`${f.url}/issues`} rel="noopener">project&apos;s issues on GitHub</a>.{" "}
+                  </>
+                )}
+                {installHere && !makerInstall && (
+                  <>
+                    If installing from here goes wrong, tell us, not the maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
+                  </>
+                )}
               </p>
-              <div className="flex flex-wrap gap-2">
-                <a href={firmwareLink(f)} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
-                  <Globe size={16} aria-hidden="true" />
+            </section>
+          )}
+
+          {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
+            <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
+          )}
+        </div>
+
+        <aside aria-label={`About ${f.name}`} className="grid content-start gap-4 sm:max-lg:grid-cols-2">
+          <section aria-labelledby="details-h" className={panel}>
+            <h2 id="details-h" className={panelTitle}>
+              Details
+            </h2>
+            <dl className="m-0">
+              {details.map(([label, value]) => (
+                <div key={label} className="flex justify-between gap-4 border-b border-line py-2 text-[15px] last:border-b-0 last:pb-0">
+                  <dt className="text-fg-3">{label}</dt>
+                  <dd className="m-0 min-w-0 text-right break-words text-fg">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <section aria-labelledby="links-h" className={panel}>
+            <h2 id="links-h" className={panelTitle}>
+              Links
+            </h2>
+            <FirmwareLinks name={f.name} set={{ links: f.links, website: website ?? (isGitHub ? null : f.url), source: isGitHub ? f.url : null, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
+          </section>
+          <section aria-labelledby="maker-h" className={panel}>
+            <h2 id="maker-h" className={panelTitle}>
+              Made by {maker}
+            </h2>
+            {g ? (
+              <>
+                <p className="m-0 text-[15px] text-fg-2">synthcoders.com only links to {f.name}. A star on GitHub helps its maker.</p>
+                <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[15px]">
+                  <a href={f.url} rel="noopener" className="inline-flex min-h-9 items-center gap-2">
+                    <Star size={17} aria-hidden="true" />
+                    Star it
+                  </a>
+                  <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="inline-flex min-h-9 items-center gap-2">
+                    <GitFork size={17} aria-hidden="true" />
+                    Make your own version
+                  </a>
+                </div>
+              </>
+            ) : (
+              <p className="m-0 text-[15px] text-fg-2">
+                {f.name} is {f.maker?.name}&apos;s work{f.maker?.org ? ` at ${f.maker.org}` : ""}. It is not on GitHub: you get it, its updates and its support on{" "}
+                <a href={firmwareLink(f)} rel="noopener">
                   {new URL(firmwareLink(f)).host}
                 </a>
-                {f.maker.url && (
-                  <a href={f.maker.url} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
-                    <ArrowSquareOut size={16} aria-hidden="true" />
-                    {f.maker.org ?? new URL(f.maker.url).host}
-                  </a>
-                )}
-              </div>
-            </section>
-          )}
-          {g && (
-            <section aria-labelledby="maker-h" className="rounded-2xl border border-line bg-surface p-6">
-              <h2 id="maker-h" className="m-0 text-lg">
-                Made by {g.owner}
-              </h2>
-              <p className="mt-2 mb-4 text-fg-2">
-                {f.name} is {g.owner}&apos;s work. synthcoders.com only links to it. Star it on GitHub, report bugs there, or start your own
-                version from their code.
+                .
               </p>
-              <div className="flex flex-wrap gap-2">
-                <a href={f.url} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
-                  <Star size={16} aria-hidden="true" />
-                  Star on GitHub
-                </a>
-                <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
-                  <GitFork size={16} aria-hidden="true" />
-                  Make your own version
-                </a>
-              </div>
-            </section>
-          )}
-
-          <section aria-labelledby="reports-h" className="rounded-2xl border border-line p-6">
-            <h2 id="reports-h" className="m-0 text-lg">
-              Does it work on your unit?
-            </h2>
-            <p className="mt-2 mb-0 text-fg-2">
-              Owners report problems and fixes in the{" "}
-              {isGitHub ? (
-                <a href={`${f.url}/issues`} rel="noopener">
-                  project&apos;s issues on GitHub
-                </a>
-              ) : (
-                "project page"
-              )}
-              . Read the newest ones before you flash.
-            </p>
+            )}
           </section>
         </aside>
       </div>
 
-      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
-      )}
-
       {related.length > 0 && (
-        <section aria-labelledby="rel-h" className="mt-20">
-          <div className="flex items-baseline justify-between gap-4">
-            <h2 id="rel-h" className="m-0 text-2xl">
-              More for the {title}
+        <section aria-labelledby="rel-h" className="mt-16">
+          <div className="mb-3.5 flex items-baseline justify-between gap-4">
+            <h2 id="rel-h" className="m-0 text-[24px] font-bold tracking-[-0.02em]">
+              More for the {device.name}
             </h2>
-            <Link href={deviceHref(b, d)} className="text-sm text-fg-2">
-              All {firmwaresFor(b, d).length} for this device
+            <Link href={deviceHref(b, d)} className="shrink-0 text-[15px] font-semibold text-accent-ink no-underline hover:underline">
+              See all {firmwaresFor(b, d).length}
             </Link>
           </div>
-          <ul className="mt-6 grid list-none grid-cols-1 gap-6 p-0 sm:grid-cols-2 xl:grid-cols-4">
+          <ul className={TILE_ROW}>
             {related.map((r) => (
-              <li key={r.id}>
-                <Link href={firmwareHref(r)} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface no-underline transition-colors hover:border-accent">
-                  <span className="block aspect-[4/3] w-full overflow-hidden bg-[#0b0b0a] [&_.thumb]:mb-0 [&_.thumb]:rounded-none">
-                    {r.image?.src ? (
-                      // eslint-disable-next-line @next/next/no-img-element -- hotlinked from the project's repo
-                      <img src={r.image.src} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-full w-full ${imageClass(r.image)}`} />
-                    ) : (
-                      <Thumb name={r.name} category={r.category} owner={r.github?.owner} form={device.form} height="100%" />
-                    )}
-                  </span>
-                  <span className="flex flex-1 flex-col gap-1 p-5">
-                    <span className="flex items-baseline justify-between gap-2">
-                      <span className="text-lg font-semibold">{r.name}</span>
-                      {r.github?.stars != null && (
-                        <span className="flex items-center gap-1 text-sm text-fg-3">
-                          <Star size={14} aria-hidden="true" />
-                          {r.github.stars}
-                        </span>
-                      )}
-                    </span>
-                    <span className="line-clamp-2 text-fg-2">{r.description}</span>
-                  </span>
-                </Link>
+              <li key={r.id} className="min-w-0">
+                <FirmwareTile c={toCard(r)} />
               </li>
             ))}
           </ul>
