@@ -2,6 +2,7 @@
 """Start a firmware for the M-VAVE FM-1: a complete project that builds, under its own name.
 
   new.py "Night Bus" ~/night-bus --colour "#FF7A3C"
+  new.py --kit ~/their-firmware          only the test tool and the kit, for a project that exists
 
 Fetches the base (Dinghy, GPL-3.0: updates, USB rescue, MIDI, audio, screen), renames every place that carries a name,
 adds the kit (sound, drums, music, drawing, knobs) and the test tool, and gets the chip's compiler if it is missing
@@ -56,7 +57,29 @@ def base(to):
             if m.name and ".." not in m.name.split("/"): t.extract(m, to, **({"filter": "tar"} if sys.version_info >= (3, 12) else {}))
 
 
+def names(text):
+    """what a C file defines at the top level: functions, macros, types, enum values (roughly)"""
+    text = re.sub(r"/\*.*?\*/|//[^\n]*", "", text, flags=re.S); found = set(re.findall(r"^#define\s+(\w+)", text, re.M)) | set(re.findall(r"^\}\s*(\w+)\s*;", text, re.M))
+    found |= set(re.findall(r"^(?:SK|SKI|PT|PTI|static|inline|void|u?int\d*_t|int|char|const)\b[^;={(\n]*?(\w+)\s*(?:\(|\[|=|;)", text, re.M))
+    for e in re.findall(r"^enum\s*\w*\s*\{([^}]*)\}", text, re.M): found |= set(re.findall(r"(\w+)\s*(?:=[^,]*)?(?:,|$)", e))
+    return found
+
+
+def kit_only(P):
+    """the test tool and the kit for a project that exists: nothing of theirs is changed"""
+    src = next((d for d in (P / "firmware/src", P / "src") if d.is_dir()), P); to = src / "kit"
+    if not P.is_dir(): sys.exit(f"new.py: there is no folder {P}")
+    theirs = {n: f.name for f in sorted(src.glob("*.[ch]")) for n in names(f.read_text(encoding="utf-8", errors="replace"))}
+    to.mkdir(exist_ok=True); (P / "tools/fm1").mkdir(parents=True, exist_ok=True); shutil.copytree(SKILL / "scripts/lib", P / "tools/fm1/lib", dirs_exist_ok=True)
+    for f in ("fm1.mjs", "font.py", "image.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
+    print(f"The test tool is in {P}/tools/fm1, the kit in {to}. Nothing of yours was changed.")
+    for f in sorted((SKILL / "kit").glob("*.h")):
+        shutil.copy(f, to / f.name); both = sorted(n for n in names(f.read_text(encoding="utf-8")) if n in theirs and not n.startswith("_"))
+        print(f"  {f.name:10} " + ("no names clash" if not both else "clashes: " + ", ".join(f"{n} ({theirs[n]})" for n in both[:12]) + (" ..." if len(both) > 12 else "")))
+
+
 def main():
+    if sys.argv[1:2] == ["--kit"] and len(sys.argv) == 3: return kit_only(Path(sys.argv[2]).expanduser())
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("name", help="up to 12 letters, digits, spaces, for example \"Night Bus\""); ap.add_argument("folder", type=Path)
     ap.add_argument("--colour", default="#C8C8D0", help="the firmware's main colour, shown while it is being updated"); ap.add_argument("--by", default="", help="who made it, for README and license notes")

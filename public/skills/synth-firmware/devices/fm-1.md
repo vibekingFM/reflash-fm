@@ -16,7 +16,7 @@ wheel, no microphone, no samples from outside at run time.
 
 | | |
 | --- | --- |
-| Processor | JieLi AC791N, 240 MHz, whole numbers only: no `float`, no 64-bit division |
+| Processor | JieLi AC791N, 240 MHz. The kit uses whole numbers. No `double`, no 64-bit division, no libm; `float` see below |
 | Sound | 44.1 kHz stereo; `app_audio` runs every 5.8 ms for 256 frames; about 5400 cycles per sample |
 | Memory | 96 KB for variables, 336 KB for big buffers (`POOL`), 568 KB for code and constants; stack 24 KB (big arrays `static`) |
 | Kept when off | settings up to 4 KB, 8 blobs of 4 KB, 8 slots of 16 KB |
@@ -24,6 +24,10 @@ wheel, no microphone, no samples from outside at run time.
 
 The picture's own buffer takes 113 KB of the pool, `echo` 96, `hall` 40, `chorus` 8, each string voice 2.8. The starter
 leaves about 190 KB, so all three effects fit together.
+
+**`float`** is there (single precision, fast) but switched off: without its flags the build ends in `undefined __mulsf3`. To
+bring over a sound engine written in `float`, add `-mcpu=r3 -mfprev1 -ffp-contract=off` to `CFLAGS` in `tools/build.py`, as
+MONK-1 and X0X do. There is no `sinf` or `expf`: use tables or short polynomials.
 
 ## How a program is built
 

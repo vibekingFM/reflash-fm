@@ -4,7 +4,7 @@
 //   keys C4 E4 G4 for 800    hold these keys for 800 ms
 //   play C4 D4 G4 every 250  one key after the other
 //   turn KNOB1 +12           twelve clicks to the right, as fast as a hand does it
-//   hold FX / release FX     for combinations
+//   hold FX / release FX     for combinations; keys too: hold C3; wait 1500; shot held; release C3
 //   wait 500 · master 600 (0..1023) · midi 90 3C 64
 //   tempo 120                from here on lengths may be in beats: keys C3 for 2b, play C4 E4 every 0.5b, wait 4b
 //   beat 16                  wait until the 16th beat after the last tap on PLAY: what follows lands in time

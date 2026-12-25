@@ -15,7 +15,8 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)
 Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +12; hold FX; release FX;
-         wait 500; master 600; shot name        Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
+         wait 500; master 600; shot name (then the sheet shows only the shots); tempo 120; beat 16
+         Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
          PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
 import { spawn } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";

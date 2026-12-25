@@ -227,7 +227,7 @@ SKI int32_t str_tick(str_t *s)
 
 /* ---- space. Each effect keeps its memory in the pool: only what you call is linked. */
 #ifndef ECHO_LEN
-#define ECHO_LEN 24000u                                 /* per side: 544 ms. 2 x 2 bytes each: 96 KB */
+#define ECHO_LEN 24000u                                 /* per side: 544 ms, three sixteenths down to 83 BPM; longer times are halved. 2 x 2 bytes each: 96 KB */
 #endif
 /* an echo that wanders from side to side, each turn a little darker. time in samples (beat_len() / 4 * 3 is the classic) */
 SK void echo(int32_t *l, int32_t *r, int32_t send, uint32_t time, int32_t feedback, int32_t dark)   /* send, feedback, dark 0..1023 */
@@ -236,7 +236,7 @@ SK void echo(int32_t *l, int32_t *r, int32_t send, uint32_t time, int32_t feedba
     static uint32_t w; static int32_t t8; static pole_t pl, pr;
     int32_t a, b, f, x = q15((*l + *r) >> 1, send << 5), k = 30000 - dark * 24;
     uint32_t i, j;
-    if (time > ECHO_LEN - 2u) time = ECHO_LEN - 2u;
+    while (time > ECHO_LEN - 2u) time >>= 1;             /* (still in time) */
     t8 += (((int32_t)time << 8) - t8) >> 12; if (!t8) t8 = (int32_t)time << 8;   /* (a new time glides, like tape) */
     i = w + ECHO_LEN - ((uint32_t)t8 >> 8); if (i >= ECHO_LEN) i -= ECHO_LEN; j = i ? i - 1u : ECHO_LEN - 1u; f = t8 & 255;
     a = bl[i] + (((bl[j] - bl[i]) * f) >> 8); b = br[i] + (((br[j] - br[i]) * f) >> 8);

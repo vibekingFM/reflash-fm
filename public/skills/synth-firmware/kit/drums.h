@@ -6,6 +6,7 @@
  *   drum_hit(&kit, DR_KICK, 110);            velocity 1..127; from the sequencer or a key, inside the audio interrupt
  *   kit_tick(&kit, &l, &r);                  every sample: adds the drums to l and r
  *   kit.d[DR_SNARE].tune / .decay / .tone / .level / .pan   0..1023 each, 512 = as designed (pan: middle); change them any time
+ *   kit.kick                                 the kick's share of the last sample: take it off before you send the drums into a room
  *   kit.duck                                 0..32767: how hard the kick is hitting now; multiply the rest of the music
  *                                            with (32767 - kit.duck * amount) and it breathes with the kick */
 #ifndef DRUMS_H
@@ -19,7 +20,7 @@ static const char *const DRUM_NAME[DR_N] = {"KICK", "SNARE", "CLAP", "HAT", "OPE
 static const char *const KIT_NAME[KIT_N] = {"ROUND", "TIGHT", "DUSTY", "HARD", "TINY"};
 
 typedef struct { int16_t tune, decay, tone, level, pan; dec_t amp, fast, slow; uint32_t p1, p2, p3; int32_t vel, age; } drum_t;
-typedef struct { drum_t d[DR_N]; svf_t sn, cl, hh, hh2, be, sh; lofi_t lo[2]; int32_t duck; uint32_t metal[6], wp; int16_t wide[512]; pole_t low; uint8_t kind, pend; } kit_t;
+typedef struct { drum_t d[DR_N]; svf_t sn, cl, hh, hh2, be, sh; lofi_t lo[2]; int32_t duck, kick; uint32_t metal[6], wp; int16_t wide[512]; pole_t low; uint8_t kind, pend; } kit_t;
 
 /* per kit: kick note, kick ms, kick sweep (semitones), kick drive, snare note, snare ms, noise ms, hat ms, open ms, crush */
 static const int16_t KIT_DEF[KIT_N][10] = {
@@ -80,7 +81,7 @@ SK void kit_tick(kit_t *k, int32_t *l, int32_t *r)
         k->duck = a > n ? n + ((a - n) >> 2) : a;
         dr_out(d, x * (640 - (K[3] >> 3)) >> 10, &L, &R);
     } else k->duck = 0;
-    l0 = L; r0 = R;
+    l0 = L; r0 = R; k->kick = L;
     d = &k->d[DR_SNARE];
     if (d->amp.v || d->slow.v) {
         a = dec_tick(&d->amp); n = dec_tick(&d->slow); x = dec_tick(&d->fast);

@@ -17,6 +17,12 @@ function sentence(dir) {
 }
 
 /** synths: [{ dir, bytes, name?, line?, prompt? }] -> the page as text. */
+/** Whose work it stands on, as LICENSING.md of a project made with new.py says. */
+function base(dir) {
+  const f = dir && path.join(dir, "LICENSING.md");
+  return f && existsSync(f) && readFileSync(f, "utf8").includes("github.com/zvenson/dinghy") ? "Dinghy (zvenson, GPL-3.0)" : "";
+}
+
 export async function page(synths, { title, lang, more = "" } = {}) {
   const blobs = [], list = [];
   for (const [i, s] of synths.entries()) {
@@ -24,7 +30,7 @@ export async function page(synths, { title, lang, more = "" } = {}) {
     const m = await Machine.boot(s.bytes); m.run(3500);
     const id = String(i + 1), screen = m.screen();
     blobs.push([`scr-${id}`, b64(Buffer.from(screen.buffer, screen.byteOffset, screen.byteLength))], [`fw-${id}`, b64(s.bytes)]);
-    list.push({ id, name: s.name ?? c.name ?? "My synth", line: s.line ?? (s.dir ? sentence(s.dir) : ""), prompt: s.prompt, start: c.start ?? "", pages: c.pages ?? [] });
+    list.push({ id, name: s.name ?? c.name ?? "My synth", line: s.line ?? (s.dir ? sentence(s.dir) : ""), prompt: s.prompt, by: s.by ?? base(s.dir), start: c.start ?? "", pages: c.pages ?? [] });
   }
   blobs.push(["emu", b64(await coreBytes())]);
   const name = title ?? list[0].name, put = {
