@@ -30,6 +30,9 @@ twenty.
    more than any setting. If they name an artist or a machine, take the quality they love in it, not the brand.
 4. **The one thing** it must have, or must not have. Often the most useful answer of all.
 
+Which device it is, you usually know from their words or from where they got this skill (synthcoders.com: the FM-1). Mention
+it in the pitch instead of asking; ask only if it could really be another one.
+
 Order them by what is still open. Someone who wrote "lofi beats for studying" has answered the first and the third.
 
 ## The pitch

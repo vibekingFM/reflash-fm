@@ -85,7 +85,9 @@ def main():
     # the name, everywhere it matters
     edit("tools/build.py", ('"src" / "dinghy.c"', '"src" / "app.c"'), ('"dinghy.', f'"{slug}.'), ("'dinghy.bin'", f"'{slug}.bin'"), ('f"dinghy{', f'f"{slug}{{'), ('f"dinghy-{', f'f"{slug}-{{'),
          ('"fm1": "FM-1_99"', f'"fm1": "{ident}"'), ('PRODUCT = "FM-1_990"', f'PRODUCT = "{ident}0"'), ('DATA_FAMILY = "DINGHY"', f'DATA_FAMILY = "{letters[:7]}"'),
-         ('SCREEN_NAME = "DINGHY"', f'SCREEN_NAME = "{big}"'), ("SCREEN_COLOUR = 0xB47F", f"SCREEN_COLOUR = 0x{rgb:04X}"), ("# lilac, #B48CFF", f"# {a.colour}"), ('"""Build Dinghy (on', f'"""Build {a.name} (on Dinghy, on'))
+         ('SCREEN_NAME = "DINGHY"', f'SCREEN_NAME = "{big}"'), ("SCREEN_COLOUR = 0xB47F", f"SCREEN_COLOUR = 0x{rgb:04X}"), ("# lilac, #B48CFF", f"# {a.colour}"), ('"""Build Dinghy (on', f'"""Build {a.name} (on Dinghy, on'),
+         ("        if not mm:\n            continue\n        for v in", "        if not mm:\n            if re.match(r\"\\w+:\", ln):\n                where = ln.split(\":\")[0]\n            continue\n        for v in"),
+         ('errors.append(f"reference to ROM address {val:#010x}")', 'errors.append(f"reference to ROM address {val:#010x} in {where}(): the compiler made the number {val - (1 << 32)} there; numbers from -4194304 to -3145729 are not allowed. Split the sum or clamp before shifting")'))
     edit("firmware/src/store.h", ("0x59474E44u", f"0x{magic:08X}u"), ('"DNGY"', "this firmware's own"))
     edit("firmware/loader/ldr_screen.c", ('uw.";', 'uw.JQZ-";'), ("0x00, 0x0C, 0x0C},   /* w . */", "0x00, 0x0C, 0x0C},   /* w . */\n    {0x07, 0x02, 0x02, 0x02, 0x02, 0x12, 0x0C}, {0x0E, 0x11, 0x11, 0x11, 0x15, 0x12, 0x0D},   /* J Q */\n    {0x1F, 0x01, 0x02, 0x04, 0x08, 0x10, 0x1F}, {0x00, 0x00, 0x00, 0x1F, 0x00, 0x00, 0x00},   /* Z - */"))
     edit("build.sh", ("# Build Dinghy (see README.md).", f"# Build {a.name}: build/{slug}.fwsc."))

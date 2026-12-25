@@ -42,6 +42,11 @@ function firmware(p) {
     if (!found.length) throw new Error(`No .fwsc in ${p}. Build it first.`);
     p = found.sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
   }
+  const src = path.join(path.dirname(p), "../firmware/src");                      // built from older sources? then the last build failed or was forgotten
+  if (existsSync(src)) {
+    const built = statSync(p).mtimeMs, newer = readdirSync(src).filter((f) => /\.[ch]$/.test(f) && statSync(path.join(src, f)).mtimeMs > built + 1500);
+    if (newer.length) say(`CAREFUL: ${newer.slice(0, 3).join(", ")} changed after ${path.basename(p)} was built. You are testing the old one: run ./build.sh and read what it says.`);
+  }
   return { file: p, bytes: readFileSync(p) };
 }
 const save = async (dir, name, data) => { await mkdir(dir, { recursive: true }); const f = path.join(dir, name); await writeFile(f, data); return f; };
@@ -57,7 +62,8 @@ async function doPlay() {
   const loud = log.filter((l) => ["keys", "play", "tap", "midi"].includes(l.v));
   for (const l of log) {
     const next = loud.find((x) => x.from > l.from), to = Math.min(sound.length / 2, next ? next.from : sound.length / 2, l.off + 4 * RATE);
-    const about = l.v === "keys" ? describe(sound, l.from, l.off, to, l.names.length === 1 ? hz(l.names[0]) : undefined) : l.v === "tap" && l.names.some((n) => /^([a-g]|[wb]\d)/i.test(n) && !/^edit$|^env$/i.test(n)) ? describe(sound, l.from, l.off, to) : "";
+    const before = sound.subarray(2 * Math.max(0, l.from - 4410), 2 * l.from), busy = l.from > 4410 && measure(before).loudness > -34 && log.some((x) => x.from < l.from && x.v === "tap");    // over a running beat a single note cannot be told apart
+    const about = busy ? "" : l.v === "keys" ? describe(sound, l.from, l.off, to, l.names.length === 1 ? hz(l.names[0]) : undefined) : l.v === "tap" && l.names.some((n) => /^([a-g]|[wb]\d)/i.test(n) && !/^edit$|^env$/i.test(n)) ? describe(sound, l.from, l.off, to) : "";
     say(`  ${seconds(l.from).padStart(6)}s  ${l.line}${about ? `\n           ${about}` : ""}`);
   }
   if (m.halted) say("THE FIRMWARE CRASHED at the last step.");

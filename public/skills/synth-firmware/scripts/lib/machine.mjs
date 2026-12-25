@@ -40,13 +40,13 @@ for (let k = 0; k < 27; k++) (NOTES[(53 + k) % 12].length === 1 ? WHITE : BLACK)
 export const KEYS = [...WHITE.map((k, i) => ({ id: `w${i + 1}`, k })), ...BLACK.map((k, i) => ({ id: `b${i + 1}`, k }))];
 export const ALL_CONTROLS = [...BUTTONS, ...Object.keys(ENCODERS), "master", ...KEYS.map((x) => x.id)];
 
-/** What a name means: { key: matrix id } for buttons and keys, { enc } for knobs, { pot }. Notes work too: C4, F#3. */
+/** What a name means: { key: matrix id } for buttons and keys, { enc } for knobs, { pot }. Notes work too: C4, F#3, B4 (b4 is the fourth black key). */
 export function control(name) {
   const n = name.toLowerCase().replace("oct-", "oct_down").replace("oct+", "oct_up").replace("algo", "algorithm").replace("algorithmrithm", "algorithm").replace(/^preset$/, "presets");
   if (BUTTONS.includes(n)) return { key: BUTTONS.indexOf(n) };
   if (n in ENCODERS) return { enc: ENCODERS[n] };
   if (n === "master") return { pot: true };
-  const key = KEYS.find((x) => x.id === n);
+  const key = KEYS.find((x) => x.id === (/^B[34]$/.test(name) ? "" : n));      // B3 and B4 are notes, b3 and b4 black keys
   if (key) return { key: 14 + key.k };
   const m = /^([a-g])(#|b)?(-?\d)$/.exec(n);
   if (m) {

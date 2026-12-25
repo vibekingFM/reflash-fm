@@ -219,5 +219,13 @@ PT void image_part(int32_t x, int32_t y, const image_t *m, int32_t sx, int32_t s
     for (j = 0; j < h; j++) { const uint8_t *d = m->data + (uint32_t)(sy + j) * row; if ((uint32_t)(y + j) >= 240u) continue;
         for (i = 0; i < w; i++) { uint32_t v = m->bits == 4u ? ((sx + i) & 1 ? d[(sx + i) >> 1] & 15u : d[(sx + i) >> 1] >> 4) : d[sx + i]; if (v != m->key) dot(x + i, y + j, m->pal[v], a); } }
 }
+/* a painted ground, instead of paint_begin: the whole picture at once (2 ms). light 0..256: dims it, for night, sleep, a flash that fades */
+PT void backdrop(const image_t *m, uint32_t light)
+{
+    static uint16_t pal[256]; static const image_t *was; static uint32_t lit; uint32_t i, n = m->bits == 4u ? 16u : 256u; const uint8_t *d = m->data;
+    if (was != m || lit != light) { was = m; lit = light; for (i = 0; i < n; i++) pal[i] = swap16(light >= 256u ? m->pal[i] : mixc(0, m->pal[i], light)); }
+    lcd_sync(); cv_oy = 0; cv_w = 240; cv_h = 240;
+    if (n == 256u) for (i = 0; i < 240u * 240u; i++) cv_px[i] = pal[d[i]]; else for (i = 0; i < 240u * 240u; i += 2u) { cv_px[i] = pal[d[i >> 1] >> 4]; cv_px[i + 1u] = pal[d[i >> 1] & 15u]; }
+}
 PT void image(int32_t x, int32_t y, const image_t *m) { image_part(x, y, m, 0, 0, m->w, m->h, 255); }
 #endif

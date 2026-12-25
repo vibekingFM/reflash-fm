@@ -63,8 +63,8 @@ decided anything.
 disc 4, a large arc 2.3, a triangle 1, a line 0.3, a word 0.2; more while the sound is busy, because it goes first).
 
 For a rich scene, paint the ground on the computer: draw it with Pillow or as an SVG at four times the size, look at it,
-then `python3 tools/fm1/image.py room.png ROOM --size 240x240 -o firmware/src/art.h` and `image(0, 0, &ROOM)`. Sprites
-with a transparent ground work the same way; several poses side by side on one sheet are shown with `image_part`. Keep the
+then `python3 tools/fm1/image.py room.png ROOM --size 240x240 -o firmware/src/art.h` and, in place of `paint_begin`,
+`backdrop(&ROOM, 256)`: fast, and a smaller number dims the whole room. Then draw what moves on top of it. Sprites with a transparent ground work the same way; several poses side by side on one sheet are shown with `image_part`. Keep the
 script that makes the art in the project (`art/`). Up to about 400 KB fit in total, 57 per full picture.
 
 Then **look**: `fm1.mjs play` writes `sheet.png`, `check` writes `start.png` three times enlarged. Open them and judge

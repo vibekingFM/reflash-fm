@@ -11,7 +11,10 @@
 #ifndef DRUMS_H
 #define DRUMS_H
 enum { DR_KICK, DR_SNARE, DR_CLAP, DR_HAT, DR_OPEN, DR_TOM, DR_RIM, DR_BELL, DR_SHAKER, DR_N };
+#ifndef KIT_KINDS
+#define KIT_KINDS
 enum { KIT_ROUND, KIT_TIGHT, KIT_DUSTY, KIT_HARD, KIT_TINY, KIT_N };   /* 808-like, 909-like, old sampler, industrial, toy */
+#endif
 static const char *const DRUM_NAME[DR_N] = {"KICK", "SNARE", "CLAP", "HAT", "OPEN", "TOM", "RIM", "BELL", "SHAKER"};
 static const char *const KIT_NAME[KIT_N] = {"ROUND", "TIGHT", "DUSTY", "HARD", "TINY"};
 

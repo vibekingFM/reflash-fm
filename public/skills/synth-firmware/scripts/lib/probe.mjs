@@ -139,7 +139,8 @@ const PARTS = {
   },
   /** The page behind a button, its knobs, and the way back. */
   async pages(pkg, ids) {
-    const m = await wake(pkg), idle = m.save(), before = moment(m, idle), home = before.screens.at(-1), sounds = heard(before.sound), away = (s) => pixels(s, home) > 2500;
+    const m = await wake(pkg), idle = m.save(), before = moment(m, idle), home = before.screens.at(-1), sounds = heard(before.sound); m.restore(idle); tapAll(m, "home"); const used = m.screen();
+    const away = (s) => pixels(s, home) > 2500 && pixels(s, used) > 2500;    // (a hint like "press PLAY" may be gone after the first touch)
     return ids.map((id) => {
       m.restore(idle); tapAll(m, id); m.lights(); const st = m.run(90);        // (lights are the average since they were last read)
       const screen = m.screen(), lamps = m.lights(), lit = BUTTONS.filter((_, i) => lamps[i] > 0.045), weak = BUTTONS.filter((_, i) => lamps[i] > 0.007 && lamps[i] <= 0.045), page = { id, screen, lit, weak };

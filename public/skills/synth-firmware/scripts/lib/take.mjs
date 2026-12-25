@@ -8,7 +8,8 @@
 //   wait 500 · master 600 (0..1023) · midi 90 3C 64
 //   tempo 120                from here on lengths may be in beats: keys C3 for 2b, play C4 E4 every 0.5b, wait 4b
 //   beat 16                  wait until the 16th beat after the last tap on PLAY: what follows lands in time
-//   shot name                keep the screen as it is now (every step keeps one anyway)
+//   shot name                keep the screen as it is now, or as it was while the keys of the step before were down.
+//                            Every step keeps one anyway; as soon as there is a shot, the sheet shows only those
 //
 // Lines end with a new line or ";". Everything after # is a note.
 import { ALL_CONTROLS, RATE, control } from "./machine.mjs";
@@ -62,7 +63,7 @@ export function play(machine, steps, { slice = Infinity, onSlice } = {}) {
     else if (s.v === "midi") { machine.midi(s.bytes); run(5); }
     else if (s.v === "wait") run(s.ms);
     else if (s.v === "beat") run(Math.max(0, s.at - (at - started) * 1000 / RATE));
-    log.push({ line: s.line, v: s.v, name: s.name, names: s.names, from, off: off ?? at, to: at, screen: screen ?? machine.screen(), lights: machine.lights() });
+    log.push({ line: s.line, v: s.v, name: s.name, names: s.names, from, off: off ?? at, to: at, screen: screen ?? (s.v === "shot" && log.at(-1)?.v === "keys" ? log.at(-1).screen : machine.screen()), lights: machine.lights() });
     if (machine.halted) break;
   }
   const sound = new Float32Array(at * 2); let p = 0;

@@ -11,6 +11,30 @@ import argparse, re, sys
 from pathlib import Path
 
 
+def match(rgb, pal, dither, reach):
+    """Nearest colour for each pixel; what is off goes on to the neighbours (Floyd-Steinberg), but only shades close to the
+    original are ever used: flat areas stay clean instead of getting specks in a foreign colour."""
+    w, h = rgb.size; src = rgb.tobytes(); out = bytearray(w * h); known = {}
+    def near(r, g, b):
+        k = (int(r) >> 1, int(g) >> 1, int(b) >> 1)
+        if k not in known: known[k] = min(range(len(pal)), key=lambda i: 3 * (pal[i][0] - r) ** 2 + 5 * (pal[i][1] - g) ** 2 + 2 * (pal[i][2] - b) ** 2)
+        return known[k]
+    row = [[0.0] * 3 for _ in range(w + 2)]
+    for y in range(h):
+        nxt = [[0.0] * 3 for _ in range(w + 2)]
+        for x in range(w):
+            o = src[3 * (y * w + x):3 * (y * w + x) + 3]; e = row[x + 1]
+            i = near(*(min(255, max(0, o[c] + e[c])) for c in range(3))) if dither else near(*o)
+            if dither and max(abs(pal[i][c] - o[c]) for c in range(3)) > reach: i = near(*o); e = (0, 0, 0)
+            out[y * w + x] = i
+            if dither:
+                for c in range(3):
+                    d = min(reach, max(-reach, o[c] + e[c] - pal[i][c])) / 16
+                    row[x + 2][c] += d * 7; nxt[x][c] += d * 3; nxt[x + 1][c] += d * 5; nxt[x + 2][c] += d
+        row = nxt
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("picture"); ap.add_argument("name"); ap.add_argument("--size", help="WxH; default: as it is")
@@ -30,13 +54,11 @@ def main():
     n = max(2, min(a.colours, 255)) - (1 if clear and a.colours <= 16 else 0)
     # Quantise in the screen's own colours (5, 6, 5 bits), so that dithering hides its steps and not others.
     rgb = im.convert("RGB")
-    pal = rgb.quantize(n, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    pal = rgb.quantize(n, method=Image.Quantize.MEDIANCUT if n > 40 else Image.Quantize.MAXCOVERAGE, dither=Image.Dither.NONE)
     p = pal.getpalette()[:n * 3]; p += [0] * (n * 3 - len(p))
     p = [(v >> 3) * 255 // 31 if i % 3 != 1 else (v >> 2) * 255 // 63 for i, v in enumerate(p)]
-    ref = Image.new("P", (1, 1)); ref.putpalette(p + p[:3] * (256 - n))
-    q = rgb.quantize(palette=ref, dither=Image.Dither.NONE if a.no_dither else Image.Dither.FLOYDSTEINBERG)
     key = 255
-    px = bytearray(min(v, n - 1) for v in q.tobytes())
+    px = match(rgb, [tuple(p[3 * i:3 * i + 3]) for i in range(n)], not a.no_dither, 14 if n > 40 else 44)
     if clear:
         key = 15 if a.colours <= 16 else 255
         for i, s in enumerate(see.tobytes()):

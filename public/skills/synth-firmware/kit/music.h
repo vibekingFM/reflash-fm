@@ -55,6 +55,10 @@ SK uint32_t euclid(uint32_t hits, uint32_t steps, uint32_t turn)
 }
 /* grooves that already work: per drum 16 steps, one hex digit each = how hard (0 = nothing), first step on the left.
  * order: kick, snare, clap, hat, open hat, tom, rim, bell, shaker. swing 0..50 (% of a step the off-steps come late) */
+#ifndef KIT_KINDS                                       /* (the same as in drums.h: this file also works without it) */
+#define KIT_KINDS
+enum { KIT_ROUND, KIT_TIGHT, KIT_DUSTY, KIT_HARD, KIT_TINY, KIT_N };
+#endif
 typedef struct { const char *name; uint8_t bpm, swing, kit; const char *t[9]; } groove_t;
 #define GROOVES 12
 static const groove_t GROOVE[GROOVES] = {

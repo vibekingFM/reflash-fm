@@ -30,6 +30,7 @@ static kit_t kit;
 static uint8_t groove[9][16];
 static volatile uint32_t step_now;
 
+static void clock_start(void); static void clock_stop(void); static uint32_t clock_bpm10(void);     /* (kit_clock.h, below: a key may start the beat) */
 #define KEY_NOTE(k) (53 + (k) + 12 * octave)            /* every key its own note. scale_note() here makes wrong notes impossible */
 #include "panel.h"
 
