@@ -5,7 +5,7 @@ A `hand` takes a few seconds; `check`, `let` and long `load` or `tour` calls one
 `check` presses what every synth has; if your busiest moment is another one, give it with `--busy "steps"`.
 
 Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `release b1 b2`, `turn KNOB1 +12`, `wait 500`, `tempo 120` and `beat 4`, `master 600` (0 to 1023), `midi 90 3C 64`,
-`power`, `shot name`. Buttons and knobs go by the name on the case, keys by note (F3 to G5, F#3) or place: w1 to w16 the white ones, b1 to b11 the black ones.
+`power`, `shot name`. Buttons and knobs go by the name on the case, keys by note (F3 to G5, F#3) or place: w1 to w16 the lower row, b1 to b11 the upper one.
 
 ```sh
 ./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; tap PLAY; wait 4000"

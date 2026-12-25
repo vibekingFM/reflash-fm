@@ -3,7 +3,7 @@
 ## The hand
 
 - **Start from what they know.** People have drummed on tables, turned radios, thrown balls. If the machine behaves like something from the world, nobody has to explain it.
-- **The body is the layout.** Sixteen white keys are a row, a bar, a street; the eleven black ones lie above them in groups of 3, 2, 3, 2, 1. The four knobs stand in a row right of the
+- **The body is the layout.** Sixteen lower keys are a row, a bar, a street; the eleven upper ones lie above them in groups of 3, 2, 3, 2, 1. The four knobs stand in a row right of the
   screen, so four things on the screen in the same order need no names. Left hand and right hand can do different work at the same time.
 - **The lights speak first.** They say where it is worth pressing now, before anybody reads. The picture can go on in them.
 - **The answer comes at once, and says what happened:** in the sound, in the light, in the picture, all three the same thing. If the sound has to wait for the beat, light and picture do not.

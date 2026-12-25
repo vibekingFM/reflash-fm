@@ -19,39 +19,39 @@
     "is": "With FX held, keys chop, half-speed and loop the whole mix while knobs add pumping and close and reopen a filter."
    }
   ],
-  "hands": "ALGORITHM picks track: 1 to 3 are synths, 4 is drums on white keys. PRESETS picks the sound. REC starts and ends a take. Tapping a button opens pages; holding it (FX, SEL, SEQ, ARP, GLO) gives keys and knobs a second job, shown on screen."
+  "hands": "ALGORITHM picks track: 1 to 3 are synths, 4 is drums on lower keys. PRESETS picks the sound. REC starts and ends a take. Tapping a button opens pages; holding it (FX, SEL, SEQ, ARP, GLO) gives keys and knobs a second job, shown on screen."
  },
  "x0x": {
   "kind": "drum machine, beats",
   "scenes": [
    {
     "do": "tap PLAY; wait 300; tap w1; tap w5; tap w9; tap w13; wait 1500; tap b7; wait 200; tap w5; tap w13; wait 300; tap b8; tap w3; tap w7; tap w11; tap w15; wait 4000",
-    "is": "A beat from nothing while it runs: white keys are the sixteen steps, a black key picks the drum."
+    "is": "A beat from nothing while it runs: lower keys are the sixteen steps, a upper key picks the drum."
    },
    {
     "do": "tap b1; turn KNOB3 -20; wait 2000; turn KNOB1 +12; wait 2000; tap b8; turn KNOB1 -30; wait 3000",
     "is": "The drums are shaped while they play."
    }
   ],
-  "hands": "PLAY, white keys the steps, black keys the drum in hand, KNOB1 to 4 its sound, ALGORITHM the machine (two drum machines, two basses, a break). Hold any button and it says what it does."
+  "hands": "PLAY, lower keys the steps, upper keys the drum in hand, KNOB1 to 4 its sound, ALGORITHM the machine (two drum machines, two basses, a break). Hold any button and it says what it does."
  },
  "choppah": {
   "kind": "breakbeats, effects to perform with",
   "scenes": [
    {
     "do": "wait 2500; tap PLAY; wait 3000; keys C4 for 700; keys G4 for 350; keys A3 for 350; wait 1500",
-    "is": "PLAY starts the Amen break, and white keys jump to and loop single slices of it in time."
+    "is": "PLAY starts the Amen break, and lower keys jump to and loop single slices of it in time."
    },
    {
     "do": "keys b2 for 800; wait 600; keys b4 for 1000; wait 400; keys b7 for 900; wait 800; keys b6 for 1200; wait 300; keys b11 for 500; wait 1800",
-    "is": "Black keys held one after another roll, reverse, tape-stop, half-speed and dub-echo the running break."
+    "is": "Upper keys held one after another roll, reverse, tape-stop, half-speed and dub-echo the running break."
    },
    {
     "do": "tap EDIT; wait 500; keys F3 for 700; wait 300; keys F3 for 200; wait 100; keys A3 for 500; wait 200; keys C4 for 400; wait 300; keys F3 for 900; wait 500; tap HOME; wait 1500",
-    "is": "EDIT puts a bass on the white keys, a line is played over the break, and HOME goes back to the slices."
+    "is": "EDIT puts a bass on the lower keys, a line is played over the break, and HOME goes back to the slices."
    }
   ],
-  "hands": "White keys are 16 slices. Black keys are effects that act only while held, and knobs then tune the held one. ALGORITHM changes the break. EDIT is the bass, HOME the slices; SELECT walks parts of a page. Holding SEL shows that page's combinations."
+  "hands": "Lower keys are 16 slices. Upper keys are effects that act only while held, and knobs then tune the held one. ALGORITHM changes the break. EDIT is the bass, HOME the slices; SELECT walks parts of a page. Holding SEL shows that page's combinations."
  },
  "h1": {
   "kind": "sound toy, instrument",
@@ -90,28 +90,28 @@
   "scenes": [
    {
     "do": "wait 4500; keys F3 for 700; wait 300; keys A3 for 700; tap b7; wait 200; keys F3 for 900; wait 150; keys D4 for 900; wait 150; keys B3 for 900; wait 150; keys G3 for 900",
-    "is": "First single notes, then one black key turns every white key into a chord with a bass; a plant grows out of what is played."
+    "is": "First single notes, then one upper key turns every lower key into a chord with a bass; a plant grows out of what is played."
    },
    {
     "do": "tap ARP; wait 300; turn KNOB1 +1; wait 300; tap HOME; keys C4 for 1500; keys A3 for 1500; keys F3 for 1500; keys G3 for 1500",
     "is": "The same chords, taken apart by the arpeggiator."
    }
   ],
-  "hands": "White keys: the notes of a scale. Black keys: what chord they become, two together combine, the last one switches chords off. PRESETS and ALGORITHM the sounds, KNOB1 to 4 what the bottom row says, HOME back."
+  "hands": "Lower keys: the notes of a scale. Upper keys: what chord they become, two together combine, the last one switches chords off. PRESETS and ALGORITHM the sounds, KNOB1 to 4 what the bottom row says, HOME back."
  },
  "fomni": {
   "kind": "play along with chords, anything sounds good",
   "scenes": [
    {
     "do": "wait 1500; hold b1; keys F3 for 80; keys G3 for 80; keys A3 for 80; keys B3 for 80; keys C4 for 80; keys D4 for 80; keys E4 for 80; keys F4 for 80; keys G4 for 80; wait 1200; release b1; hold b4; keys F3 for 80; keys G3 for 80; keys A3 for 80; keys B3 for 80; keys C4 for 80; keys D4 for 80; keys E4 for 80; wait 1500; release b4",
-    "is": "One finger holds a chord, the other hand sweeps over the white keys like over strings: every string belongs to the chord."
+    "is": "One finger holds a chord, the other hand sweeps over the lower keys like over strings: every string belongs to the chord."
    },
    {
     "do": "tap PLAY; hold b2; wait 2500; release b2; hold b5; wait 2500; release b5; hold b1; wait 2500; release b1",
     "is": "With the rhythm on, bass and chord follow the held button."
    }
   ],
-  "hands": "Black keys the chords, white keys the strings, PLAY the rhythm, ALGORITHM which one, SELECT the tempo, ARP keeps the chord after letting go, EDIT goes through the pages of KNOB1 to 4."
+  "hands": "Upper keys the chords, lower keys the strings, PLAY the rhythm, ALGORITHM which one, SELECT the tempo, ARP keeps the chord after letting go, EDIT goes through the pages of KNOB1 to 4."
  },
  "amb-1": {
   "kind": "ambient that plays itself",
@@ -147,7 +147,7 @@
     "is": "The keys are switched to the small bell track on top of the scene, the reverb is frozen, and then unfrozen."
    }
   ],
-  "hands": "Tap keys to latch notes. SELECT picks the track the keys play, PRESETS its sound, ALGORITHM its brightness, knobs 1 to 4 the page's values. SAVE plus a white key loads a scene. Holding FX toggles freeze. EDIT, ENV, ARP, SEQ follow the chosen track."
+  "hands": "Tap keys to latch notes. SELECT picks the track the keys play, PRESETS its sound, ALGORITHM its brightness, knobs 1 to 4 the page's values. SAVE plus a lower key loads a scene. Holding FX toggles freeze. EDIT, ENV, ARP, SEQ follow the chosen track."
  },
  "perf-1": {
   "kind": "music that plays itself, steered",

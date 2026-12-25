@@ -511,6 +511,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Sicherheit]** Firmware und Werkzeuge laufen in einem Rahmen ohne Herkunft (sandbox): kein Zugriff auf Cookies, Speicher, unsere Seite oder das Netz. Nur die äußere Seite darf an den Ordner und
   schreibt dort nur in `preview/`, `look/`, `share/` und `bench/`. Links (`/bench/#from=...`) laden nur von `raw.githubusercontent.com`, Texte daraus werden nie als HTML gezeigt.
 - **[Vorschau]** Beispiel zum Ausprobieren ohne eigenen Ordner: `/bench/#example` („Jump In“, vom Skill aus einem Satz gebaut, GPL-3.0, Quelltext liegt daneben).
+- **[Inhaber]** Die Tasten des FM-1 sind alle gleichfarbig und liegen in zwei Reihen: es heißt überall „lower keys“ und „upper keys“ (deutsch: untere und obere Tasten). Weiße und schwarze hat nur
+  der SMK-37. Die Kurznamen w1 bis w16 und b1 bis b11 in den Werkzeugen bleiben.
 - **[gelernt]** Fünf fremde Tester haben fünf Synths des neuen Skills gespielt und fast dasselbe bemängelt: Kick und Bass verschwinden auf dem kleinen Lautsprecher; wer viel drückt, bekommt eine
   Klangwand; wichtige Folgen eines Drucks werden nicht gesagt und nur zufällig gefunden; Hi-Hats klingen immer gleich; am Rand schleichen sich App-Banner ein. Steht jetzt als Grundsatz in `sound.md`,
   `play.md` und SKILL.md, den kleinen Lautsprecher misst das Werkzeug selbst (beliebte Firmwares: 1 bis 5 dB leiser, ab 8 dB fehlt der Boden).

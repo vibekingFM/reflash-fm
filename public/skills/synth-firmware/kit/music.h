@@ -28,7 +28,7 @@ SK int32_t scale_snap(int32_t root, uint32_t sc, int32_t note)
     return note;
 }
 SKI int is_black(int32_t note) { return (0x54Au >> (note % 12)) & 1u; }
-/* key 0..26 (F3..G5) -> which white key (0..15) or, for a black one, -1 - which black key (0..10) */
+/* key 0..26 (F3..G5) -> which key of the lower row (0..15) or, for the upper row, -1 - which one there (0..10) */
 SK int32_t key_place(uint32_t key) { uint32_t k; int32_t w = 0, b = 0; for (k = 0; k < key; k++) { if (is_black((int32_t)k + 53)) b++; else w++; } return is_black((int32_t)key + 53) ? -1 - b : w; }
 
 /* a chord built on a step of the scale: spread over two octaves so that it sounds like a pianist and not like a pile.

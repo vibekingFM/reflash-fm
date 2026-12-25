@@ -10,9 +10,11 @@ wheel, no microphone, no samples from outside at run time.
  PRESETS ALGORITHM    |  screen   |      FX   SEL  ENV LFO EDIT GLO
                       | 240 x 240 |      HOME SAVE ARP SEQ PLAY REC
  OCT-  OCT+           +-----------+
-   b1 b2 b3    b4 b5    b6 b7 b8    b9 b10    b11          black keys F#3 .. F#5
- w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16    white keys F3 .. G5
+   b1 b2 b3    b4 b5    b6 b7 b8    b9 b10    b11          upper row F#3 .. F#5
+ w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16    lower row F3 .. G5
 ```
+
+The two rows lie like the black and white keys of a piano, but all 27 look the same: say "lower keys" and "upper keys" to people, on the screen and in `controls.json`. Only the SMK-37 has white and black ones.
 
 | | |
 | --- | --- |
