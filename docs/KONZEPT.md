@@ -376,6 +376,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Für Profis: erklären, wie man Firmware für andere Hardware baut/portiert.
   Für Einsteiger: ganz einfach erklärt.
 - **[entschieden]** Ein Skill, mit dem die KI auch für andere Synthesizer Firmware bauen kann.
+- **[Wunsch]** 2026-12-25 Inhaber: ein mehrstufiger Skill nach dem Vorbild von Leon Lins Taste-Skill. Die KI kennt das Gerät,
+  denkt an Bedienung, Klang und Bild (in dieser Reihenfolge), prüft sich selbst in einer Schleife und macht auch aus dem
+  schlechtesten Prompt etwas Gutes. Er kann neu bauen, Bestehendes verbessern und fremde Firmwares remixen.
+- **[Vorschau]** 2026-12-25 Skill `synth-firmware` (`public/skills/synth-firmware/`, Branch
+  `claude/clever-mccarthy-xg8xy2`) löst `fm1-firmware` ab. Drin: Gesprächsleitfaden, Regeln für Bedienung, Klang und Bild,
+  ein getesteter C-Baukasten auf Dinghy (Stimmen, Drums, Effekte, Zeichnen, Bedienfeld), `new.py` (fertiges Projekt in
+  einer Minute) und `fm1.mjs`, das jede Taste und jeden Knopf im Emulator drückt, misst, Bilder macht und einen Film dreht.
+- **[entschieden]** 2026-12-25 Erst reden, dann bauen: Die KI fragt eine Sache nach der anderen, macht einen Vorschlag und
+  baut erst nach dem Ja. Bleibt der Mensch vage, entscheidet die KI und baut trotzdem etwas Gutes.
+- **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.
+  Die alten Adressen leitet `public/_redirects` um.
 
 ### Hörproben
 - **[zurückgestellt]** 2026-12-04 Hörproben pro Firmware (10 Sekunden zum Anhören). Ein Test mit
