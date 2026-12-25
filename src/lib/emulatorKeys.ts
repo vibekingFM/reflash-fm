@@ -35,15 +35,18 @@ async function keyNames(): Promise<(key: string) => string> {
 /**
  * Lays the letters over the panel in the player's frame, keeps them in place while it changes size, and lights the one
  * that is pressed. The boxes come from the emulator itself (window.synthcodersKeys in public/emu/main.js), so every synth it knows gets its letters. The 3D view
- * has none: `onSeen` says whether the letters can be seen.
+ * has none: `onSeen` says whether the letters can be seen, null when this player cannot name its keys at all.
  */
-export function showKeys(frame: HTMLIFrameElement, onSeen: (seen: boolean) => void): () => void {
+export function showKeys(frame: HTMLIFrameElement, onSeen: (seen: boolean | null) => void): () => void {
   const doc = frame.contentDocument;
   const panel = doc?.getElementById("panel");
   const stage = panel?.parentElement;
   const places = (frame.contentWindow as PlayerWindow | null)?.synthcodersKeys?.() ?? [];
   const win = frame.contentWindow;
-  if (!win || !doc || !panel || !stage || !places.length) return () => {};
+  if (!win || !doc || !panel || !stage || !places.length) {
+    onSeen(null);
+    return () => {};
+  }
   const layer = doc.createElement("div");
   layer.id = LAYER_ID;
   layer.setAttribute("aria-hidden", "true");

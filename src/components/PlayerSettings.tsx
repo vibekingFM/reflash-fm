@@ -42,7 +42,7 @@ function Row({ label, note, children }: { label: string; note?: string; children
  * The emulator's own settings in plain words, under the synth. They stay the emulator's: each one here works the control
  * of the same name in the frame (hidden there, src/lib/emulatorSkin.ts), so it also remembers them.
  */
-export function PlayerSettings({ frame, letters, onLetters, full }: { frame: RefObject<HTMLIFrameElement | null>; letters: boolean; onLetters: (on: boolean) => void; full: string }) {
+export function PlayerSettings({ frame, letters, onLetters, full }: { frame: RefObject<HTMLIFrameElement | null>; letters: boolean | null; onLetters: (on: boolean) => void; full: string }) {
   const [, look] = useReducer((n: number) => n + 1, 0);
   // the frame changes some by itself (a MIDI keyboard plugged in, a faster chip picked), so look again now and then
   useEffect(() => {
@@ -109,7 +109,7 @@ export function PlayerSettings({ frame, letters, onLetters, full }: { frame: Ref
           </Row>
         )}
         <Row label="Screen colours">{choice("colours", "Screen colours", (text, value) => (value === "" ? "Original" : text))}</Row>
-        <Row label="Letters on the keys">{flip("Letters on the keys", letters, () => onLetters(!letters))}</Row>
+        {letters !== null && <Row label="Letters on the keys">{flip("Letters on the keys", letters, () => onLetters(!letters))}</Row>}
         <Row label="Big screen">{flip("Big screen", button("bigscreen")?.getAttribute("aria-pressed") === "true", () => press("bigscreen"))}</Row>
         {has3d && (
           <Row label="View">

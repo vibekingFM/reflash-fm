@@ -14,6 +14,7 @@
 //      which is kept for that firmware only (scripts/emulator/sound.js and move.js, the page's switch in PlayerSettings).
 //   6. index.html loads no picture from another site (the release film's preview, hidden in the embed anyway).
 //   7. The embed's "full page" link goes to the author's own site, not to this copy.
+import { createHash } from "node:crypto";
 import { mkdir, readFile, rm, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -162,9 +163,9 @@ function patchPage(html, dir) {
   return html;
 }
 
-const stamp = (await (await fetch(SOURCE, { headers: { "User-Agent": "synthcoders-sync" } })).text()).match(/main\.js\?v=([\w-]+)/)?.[1] ?? "";
-const tmp = `${OUT}.new`;
-await rm(tmp, { recursive: true, force: true });
+const stamp = (await (await fetch(SOURCE, { headers: { "User-Agent": "synthcoders-sync" } })).text()).match(/main\.js\?v=([\w-]+)/)?.[1];
+if (!stamp) throw new Error("the emulator's page names no build (main.js?v=...)");
+const copies = new Map();
 for (const [dir, files] of Object.entries(PAGES)) {
   for (const name of files) {
     let body = await get(dir + name);
@@ -172,17 +173,27 @@ for (const [dir, files] of Object.entries(PAGES)) {
     if (name === "main.js") body = Buffer.from(patchMain(body.toString("utf8"), dir));
     if (name === "worklet.js") body = Buffer.from(patchWorklet(body.toString("utf8")));
     if (name === "index.html") body = Buffer.from(patchPage(body.toString("utf8"), dir));
-    const to = path.join(tmp, dir, name);
-    await mkdir(path.dirname(to), { recursive: true });
-    await writeFile(to, body);
+    copies.set(dir + name, body);
   }
+}
+// Browsers keep these files for a day by their address. fm1-emu's build number stays the same when only our changes do, so
+// the address also carries what is in the files: a changed player is loaded at once.
+const content = createHash("sha256");
+for (const body of copies.values()) content.update(body);
+const version = `${stamp}-${content.digest("hex").slice(0, 8)}`;
+const tmp = `${OUT}.new`;
+await rm(tmp, { recursive: true, force: true });
+for (const [name, body] of copies) {
+  const to = path.join(tmp, name);
+  await mkdir(path.dirname(to), { recursive: true });
+  await writeFile(to, /\.(js|html)$/.test(name) ? body.toString("utf8").replaceAll(`?v=${stamp}`, `?v=${version}`) : body);
 }
 const license = await (await fetch(`https://raw.githubusercontent.com/${REPO}/HEAD/LICENSE`)).text();
 await writeFile(path.join(tmp, "LICENSE"), license);
 await writeFile(
   path.join(tmp, "SOURCE.md"),
-  `# fm1-emu\n\nA copy of [fm1-emu](https://github.com/${REPO}) by Joakim Eriksson (MIT, see LICENSE), taken from\n${SOURCE} (build ${stamp || "unknown"}) by scripts/sync-emulator.mjs. Do not edit here: run the script.\n`,
+  `# fm1-emu\n\nA copy of [fm1-emu](https://github.com/${REPO}) by Joakim Eriksson (MIT, see LICENSE), taken from\n${SOURCE} (build ${stamp}) by scripts/sync-emulator.mjs. Do not edit here: run the script.\n`,
 );
 await rm(OUT, { recursive: true, force: true });
 await rename(tmp, OUT);
-console.log(`emulator ${stamp || "?"} copied to public/emu`);
+console.log(`emulator ${version} copied to public/emu`);

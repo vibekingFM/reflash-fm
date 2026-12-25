@@ -80,7 +80,7 @@ export function EmulatorFrame({
   // an iPhone has none for a page, so the player then simply covers the page and asks to turn the phone.
   const [big, setBig] = useState(false);
   const [settings, showSettings] = useState(false);
-  const [seen, setSeen] = useState(true);
+  const [seen, setSeen] = useState<boolean | null>(true);
   const letters = useSyncExternalStore(onLetters, lettersOn, () => true);
   const [state, setState] = useState<PlayerState>("loading");
   const started = state === "running";
@@ -245,17 +245,19 @@ export function EmulatorFrame({
           <Stop size={16} weight="fill" aria-hidden="true" />
           Stop
         </button>
-        <button type="button" className="btn max-md:hidden pointer-coarse:hidden" onClick={() => switchLetters(!(letters && seen))} title="Your computer's keys play the synth">
-          <Keyboard size={19} aria-hidden="true" />
-          {letters && seen ? "Hide letters" : "Show letters"}
-        </button>
+        {seen !== null && (
+          <button type="button" className="btn max-md:hidden pointer-coarse:hidden" disabled={!started} onClick={() => switchLetters(!(letters && seen))} title="Your computer's keys play the synth">
+            <Keyboard size={19} aria-hidden="true" />
+            {letters && seen ? "Hide letters" : "Show letters"}
+          </button>
+        )}
         <button type="button" className="btn max-md:hidden" aria-expanded={settings} disabled={!started} onClick={() => showSettings(!settings)}>
           <SlidersHorizontal size={18} aria-hidden="true" />
           Settings
         </button>
         {toolbar}
       </div>
-      {settings && started && !big && <PlayerSettings frame={frame} letters={letters && seen} onLetters={switchLetters} full={origin ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} />}
+      {settings && started && !big && <PlayerSettings frame={frame} letters={seen === null ? null : letters && seen} onLetters={switchLetters} full={origin ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} />}
     </div>
   );
 }
