@@ -4,6 +4,8 @@
  *   later_t      a change that waits for the bar and says how long it still takes
  *   latch_t      a button to hold or to tap: held it works until you let go, tapped it stays
  *   punch_t      stutter, backwards, tape stop, gate, falling and rising filter while a key is down; back in time by itself
+ *   rise_t       a build-up the hand holds for as long as it likes, and the drop that lands on the one
+ *   ride_t       one knob for the whole mix: down to the floor on the left, up to the air on the right
  *   motion_t     the turns of a knob, going round with the music
  *   snap_...     a handful of settings kept, brought back, or blended into another handful
  *   catch_t      it was listening all along: keeps what was just played, and finds its tempo
@@ -116,6 +118,49 @@ SK void punch_tick(punch_t *p, int32_t *l, int32_t *r)
         if (p->kind == PUNCH_FALL) { x += q15(p->a.lp - x, k); y += q15(p->b.lp - y, k); } else { x += q15(p->a.hp - x, k); y += q15(p->b.hp - y, k); }
     }
     *l = x; *r = y;
+}
+
+/* ---- a build-up that the hand holds, and the drop. Held, it climbs for so many bars and then stays up there; let go, and it lands on the next bar
+ * with a breath of nothing just before. Tapped, it is a short break. It says where it is; what that sounds and looks like is yours, and that is where the work is.
+ *   static rise_t rise = RISE(4, 96, 24);                climbs for 4 bars, lands on the bar (24: on the beat), the last 24 ticks before are the breath
+ *   rise.held = hold_ms(BTN_FX) > 0;                     main loop, or a key
+ *   in app_tick, first:      if (rise_tick(&rise, tick)) { the one: the floor is back, and something that was not there before }
+ *   rise.part                0 = nothing going on, 1..1023 = how high. While it is above 0 the kick and the bass are silent, and what is left gets thinner, closer, wider, brighter
+ *   rise.breath              1 = play nothing now, let the rooms ring out
+ *   rise.after               1023 at the drop, 0 two bars later: a little more of everything
+ *   if ((v = rise_roll(&rise, tick)) != 0) drum_hit(&kit, DR_SNARE, v);       a roll that gets closer: quarters, eighths, sixteenths, thirty-seconds */
+typedef struct { volatile uint8_t held; uint8_t bars, on, breath; uint16_t every, gap; volatile int16_t part, after; uint32_t from, land; } rise_t;
+#define RISE(bars, every, breath) {0, (bars), 0, 0, (every), (breath), 0, 0, 0, 0}
+SK int rise_tick(rise_t *r, uint32_t tick)              /* 1: this tick is the drop */
+{
+    if (r->after > 0) r->after = (int16_t)(r->after > 6 ? r->after - 6 : 0);
+    if (r->held && (!r->on || r->land)) { if (!r->on) r->from = tick; r->on = 1; r->land = 0; r->breath = 0; }             /* (held again on the way down: up it goes) */
+    if (!r->on) return 0;
+    if (!r->held && !r->land) r->land = (tick / r->every + 1u) * r->every;
+    if (r->land && tick >= r->land) { r->on = r->breath = 0; r->part = 0; r->after = 1023; return 1; }
+    r->breath = r->land && r->land - tick <= r->gap;
+    r->part = (int16_t)clip((int32_t)((tick - r->from) * 1023u / (r->bars * 96u)), 1, 1023); return 0;
+}
+SK int32_t rise_roll(const rise_t *r, uint32_t tick)
+{
+    uint32_t e = r->part < 300 ? 24u : r->part < 600 ? 12u : r->part < 880 ? 6u : 3u;
+    return !r->on || r->breath || tick % e ? 0 : 45 + r->part * 70 / 1023 + (tick % 24u ? 0 : 10);
+}
+
+/* ---- one knob for everything. In the middle nothing happens; to the left the top closes until only the floor is left, to the right the floor goes until only air is left.
+ *   static ride_t ride;   static int32_t s;   ride_set(&ride, smooth(&s, knob), 500);          once per app_audio; knob 0..1023, 512 = middle, bite 0..900: how much it sings on the way
+ *   ride_tick(&ride, &l, &r);                            every sample, on the whole mix */
+typedef struct { svf_t a, b; int32_t wet, to; uint8_t up; } ride_t;
+SK void ride_set(ride_t *q, int32_t knob, int32_t bite)
+{
+    int32_t k = knob - 512, w = k < 0 ? -k : k; uint8_t up = k > 0;
+    q->to = w < 12 ? 0 : clip((w - 12) * 512, 0, 32767); if (up != q->up) { if (q->wet > 200) { q->to = 0; return; } q->up = up; }          /* through the middle first */
+    svf_set(&q->a, up ? (24 << 8) + w * 40 : (126 << 8) - w * 41, bite * clip(w * 3, 0, 512) >> 9); q->b.a1 = q->a.a1; q->b.a2 = q->a.a2; q->b.a3 = q->a.a3; q->b.k = q->a.k; q->b.in = q->a.in;
+}
+SKI void ride_tick(ride_t *q, int32_t *l, int32_t *r)
+{
+    q->wet += (q->to - q->wet) >> 7; if (!q->to && q->wet < 128) { q->wet = 0; return; }
+    svf_tick(&q->a, *l); svf_tick(&q->b, *r); *l += q15((q->up ? q->a.hp : q->a.lp) - *l, q->wet); *r += q15((q->up ? q->b.hp : q->b.lp) - *r, q->wet);
 }
 
 /* ---- the turns of a knob go round. Hold REC and turn: that movement comes back every bar(s). Turn it without REC: it is yours again.

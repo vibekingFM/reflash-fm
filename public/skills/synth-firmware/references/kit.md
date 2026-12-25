@@ -11,7 +11,7 @@ no reason to use it, and nothing in here has to sound or look the way it comes.
 | `samples.h` | plays sounds that were made beforehand with `sound.py`: drums, choirs, strings, noises, anything (see [sound.md](sound.md)) |
 | `music.h` | scales, chords, progressions, rhythms, swing |
 | `song.h`, `songs.h` | tunes that wait for the hand, with a band that follows; nine free ones. `fm1.mjs songs` checks them and turns a MIDI file into one |
-| `perform.h` | things that happen on the beat, hold or tap, stutter and tape stop, recorded movement, going back to a kept state |
+| `perform.h` | things that happen on the beat, hold or tap, a build-up the hand holds and its drop, one knob for the whole mix, stutter and tape stop, recorded movement, going back to a kept state |
 | `panel.h` | keys, buttons, knobs, lights, pages |
 | `paint.h` | drawing with soft edges: shapes, lines, text, images. `words()` breaks long text into lines so that nothing is cut off |
 

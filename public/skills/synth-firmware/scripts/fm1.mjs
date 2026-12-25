@@ -26,6 +26,10 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              one side by side, without saying which is which; judge who tells you
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
+  knobs  FW ["steps"] [--turn "KNOB1 KNOB2"]  each knob turned slowly from one end to the other while the music goes on (steps: what gets it going,
+                                             "hold FX" or "hold C3" stay held), next to the same music without: knobs.png, and how far each one goes
+  arc    FW "steps" [--tempo 124]            where a longer stretch is going, bar by bar: loud, floor, bright, busy. Is there a build-up, does the drop land,
+                                             does it only go round? arc.png. With the tempo it also counts how many bars are different
   load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps, and when it is too much
   probe  FW                                  press and turn everything once: what answers, what is dead, which
                                              pages there are; writes start.png and pages.png
@@ -65,6 +69,7 @@ import { png, sheet } from "./lib/picture.mjs";
 import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
 import { all, lit } from "./lib/player.mjs";
 import { look } from "./lib/look.mjs";
+import { arc, arcWords, knobWords, knobs } from "./lib/groove.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
 import { about, build, page, twinPage } from "./lib/page.mjs";
 import { buildTwin, panelIn } from "./lib/twin.mjs";
@@ -118,6 +123,24 @@ async function doPlay() {
   say(`Sound:    ${await save(dir, "sound.png", soundPicture(sound, log.filter((l) => l.v !== "wait").map((l) => ({ at: l.from, label: l.line })), words(r)).png())}`);
   say(`Listen:   ${await save(dir, "sound.wav", wav(sound))}`);
   if (m.halted) process.exitCode = 1;
+}
+
+async function doKnobs() {
+  const fw = firmware(rest[0]), ids = (opt.turn ?? "KNOB1 KNOB2 KNOB3 KNOB4").split(/[\s,]+/).map((n) => control(n)?.id ?? n.toLowerCase()), dir = opt.out ?? "preview", own = steps();
+  let m; const wake = async (todo) => { m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500); play(m, todo); const s = m.save(), l = measure(m.run(1500)).loudness; m.restore(s); return l; };
+  if (own.length) { if (await wake(own) < -50) say("Nothing sounds after these steps, so there is nothing to turn. Hold a key (hold C3) or start the music."); }
+  else if (await wake(parse("tap PLAY; wait 2500")) < -50) { say("PLAY starts nothing here, so a chord is held instead."); await wake(parse("hold C4 E4 G4; wait 300")); }
+  const { rows, picture } = knobs(m, m.save(), ids); say("From left to right, 16 clicks each: how different it is from the same music with the knob left alone (1 = nothing, 3 = noticed, 10 = another world)");
+  for (const r of rows) say(`  ${knobWords(r)}`);
+  say("Loved beat machines have one or two that go beyond 10, and none that does nothing. Ends that are silent, and ways on which nothing happens, are for you to judge."); say(`Picture:  ${await save(dir, "knobs.png", picture.png())}`);
+}
+async function doArc() {
+  const fw = firmware(rest[0]), dir = opt.out ?? "preview", todo = steps(); if (!todo.length) throw new Error('What should happen? Example: fm1.mjs arc . "tap PLAY; wait 8000; hold FX; wait 6000; release FX; wait 8000" --tempo 124');
+  const m = await Machine.boot(fw.bytes, { chip: opt.chip }); m.run(2500); const { sound, log } = play(m, todo), bar = opt.tempo ? 240 / Number(opt.tempo) : 2;
+  const { rows, picture } = arc(sound, { bar, marks: log.filter((l) => l.v !== "wait").map((l) => ({ at: l.from, label: l.line })), title: `each column is ${opt.tempo ? "a bar" : "two seconds"}. floor = everything under 120 Hz, busy = hits` });
+  for (const x of rows) say(`  ${x.at.toFixed(1).padStart(6)}s ${x.r.loudness.toFixed(0).padStart(4)} dB   floor ${x.floor.toFixed(0).padStart(4)}   bright ${(x.r.brightness / 1000).toFixed(1).padStart(4)}k   wide ${x.r.width.toFixed(2)}   ${String(x.hits).padStart(2)} hits${opt.tempo && x.same >= 0 ? `   like ${rows[x.same].at.toFixed(1)}s` : ""}`);
+  for (const w of arcWords(rows, bar, !!opt.tempo)) say(`  Hear: ${w}.`); for (const f of faults(sound)) say(`  Hear: ${f}.`);
+  say(`Picture:  ${await save(dir, "arc.png", picture.png())}`); say(`Listen:   ${await save(dir, "arc.wav", wav(sound))}`);
 }
 
 function report(r) {
@@ -554,6 +577,6 @@ async function doOthers() {
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, hear: doHear, shelf: doShelf, ready: doReady, share: doShare, live: doLive, heard: doHeard, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, hear: doHear, shelf: doShelf, ready: doReady, share: doShare, live: doLive, heard: doHeard, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, knobs: doKnobs, arc: doArc, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

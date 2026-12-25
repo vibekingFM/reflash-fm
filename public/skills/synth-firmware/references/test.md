@@ -18,6 +18,8 @@ Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `releas
 | `versus . "steps"`, `versus . OTHER.fwsc "steps"` | the same hands on the build before, or on another firmware; ONE and TWO until `versus who` |
 | `others`, `others WORDS`, `others SLUG` | what others made; for the loved ones with scenes that show how they are played |
 | `shelf . "steps"` | your screen, playing, among the loved ones without names, and how loud and full each is. The first time it fetches and plays them: two minutes, in the background |
+| `knobs . "steps"` | each knob from one end to the other while the music goes on, next to the same music without: `knobs.png` |
+| `arc . "steps" --tempo 124` | a long stretch bar by bar: loud, floor, bright, busy; build-up, drop, and how many bars are different: `arc.png` |
 | `hear a.wav b.wav` | sound files measured and drawn |
 | `judge . --wish "..."`, `judge . SLUG --wish "..."` | a task for another agent in `preview/judge/task.md`: alone with yours, or yours and another one as ONE and TWO; `judge who` tells you |
 | `play . "steps"` | `sheet.png` (the screen after every step), `sound.png`, `sound.wav`, a line per note. `shot name` for the moments you want |

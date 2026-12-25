@@ -64,6 +64,7 @@ its real picture, and nothing else. Play it. If it is no pleasure bare, no featu
 - *Hand:* go through the moments as the person, not as the maker. Do they happen? What did you press that said nothing, or something unclear? [references/play.md](references/play.md)
 - *Ear:* each sound alone, then all together, soft and wild, on the small speaker. Which one is only there because it was easy?
 - *Eye:* `fm1.mjs shelf .` puts your screen among the loved ones without names. Which one do you want to press? What says that nobody decided it?
+- *Ride:* if music runs, `knobs .` turns every knob from end to end, `arc . "steps"` shows whether the music goes anywhere. Where would somebody call a friend over?
 - *Time:* ten minutes, not ten seconds. `let` a careless player, a careful one and nobody have it. Does it still give something, does it get tiring, does it remember them?
 - *Less:* take something away and play. If you do not miss it, it stays away.
 - *Stranger:* `fm1.mjs judge . --wish "their words"` writes a task for another agent that has never seen it, if you can start one; with a SLUG it lies next to a loved one, without names. Give it nothing
@@ -90,7 +91,7 @@ moment late. `versus . "steps"` plays the version before and the new one with th
 ## Where your judgement slips
 
 - **You take what comes to mind first,** and so does every other AI with the same wish: the same idea, the same name, the same dark blue with one warm colour.
-- **You make a synthesizer,** because the machine is called one. Read the wish again. Is that what it says?
+- **You make a synthesizer,** because the machine is called one. Read the wish again. Is that what it says? And if it is: then a real one, that somebody gets lost in for an evening ([references/beats.md](references/beats.md)).
 - **You make an interface.** You think in rows, labels and values, because most of what you know is made of them. Ask what it is, not what it shows. It creeps back in at the end: around a lovely world stand
   the same white banner, slider and pause sign as in any app.
 - **You put a picture over it** and call it an idea. Cover the screen: what is left in the hand?
@@ -129,6 +130,7 @@ see, `fm1.mjs share .` packs everything, you show them the picture and the lines
 | Pictures: light, material, movement, type | [references/picture.md](references/picture.md) |
 | Sounds and how they sit together | [references/sound.md](references/sound.md) |
 | Hands, music under them, what makes it last | [references/play.md](references/play.md) |
+| Drum machines, grooveboxes, basses, leads: knobs, grooves, build-up and drop | [references/beats.md](references/beats.md), always when they want to make music with it |
 | What the machine can do, and its traps | [devices/fm-1.md](devices/fm-1.md), before you write code. SMK-37 or any other device: [devices/other.md](devices/other.md) |
 | Ready parts and what they cost | [references/kit.md](references/kit.md) |
 | More ways to try and measure | [references/test.md](references/test.md) |

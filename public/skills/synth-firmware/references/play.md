@@ -24,6 +24,7 @@
   is the last half minute still going somewhere?
 - **Good is not enough, it has to go on being good:** let it run, press nothing, press everything, press the same thing a hundred times.
 - Tunes are your own or free of rights.
+- If the music itself is what they want to make, go on with [beats.md](beats.md).
 
 ## Coming back
 

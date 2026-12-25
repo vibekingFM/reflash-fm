@@ -25,7 +25,7 @@ function fft(re, im) {
   }
 }
 /** Magnitudes 0..n/2 of n samples of `mono` from `at` (zeros past the end), Hann window; a full-scale sine reads 1. */
-function spectrum(mono, at, n) {
+export function spectrum(mono, at, n) {
   const re = new Float64Array(n), im = new Float64Array(n), out = new Float64Array(n / 2);
   for (let i = 0; i < n; i++) re[i] = (mono[at + i] ?? 0) * (0.5 - 0.5 * Math.cos((2 * Math.PI * i) / n));
   fft(re, im);
@@ -70,7 +70,7 @@ export function loop(m) {
 /** The whole take in numbers. */
 export function measure(st) {
   const m = mono(st), win = 4410, loud = [];
-  for (let i = 0; i + win <= m.length; i += win) { const r = rms(m, i, i + win); if (r > 0.001) loud.push(r * r); }
+  for (let i = 0; i === 0 || i + win <= m.length; i += win) { const r = rms(m, i, Math.min(m.length, i + win)); if (r > 0.001) loud.push(r * r); }
   let dc = 0, clipped = 0, side = 0, mid = 0;
   for (let i = 0; i < m.length; i++) {
     dc += m[i];
