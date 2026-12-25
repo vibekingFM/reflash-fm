@@ -29,14 +29,13 @@ export default async function BrandPage({ params }: { params: Params }) {
   if (!brand) notFound();
   return (
     <>
-      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} text={"Pick your synth to see its firmwares, mods and tools."} />
+      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} />
       <div className="mt-10 max-sm:mt-7">
-      <DeviceGrid
+        <DeviceGrid
         choices={popularDevices()
           .filter((x) => x.brand.slug === brand.slug)
           .map(({ device }) => ({
             key: `${brand.slug}/${device.slug}`,
-            label: `${brand.name} ${device.name}`,
             name: device.name.startsWith("Various") ? "Other devices" : device.name,
             form: device.form,
             firmwareCount: device.firmwareCount,

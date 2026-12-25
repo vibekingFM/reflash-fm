@@ -13,7 +13,7 @@ export function Ways({ device, name, playable, total }: { device: string; name: 
     <nav aria-label="What you can do here" className="mt-5 max-sm:mt-4">
       <ul className={`m-0 grid list-none gap-3 p-0 max-lg:grid-cols-2 max-sm:gap-2.5 ${ways.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
         {ways.map(({ href, Icon, title, text }) => (
-          <li key={href}>
+          <li key={href} className={ways.length === 3 ? "max-lg:last:col-span-2" : ""}>
             <Link href={href} className="tile flex h-full items-center gap-4 px-5 py-4.5 text-fg no-underline max-sm:flex-col max-sm:items-start max-sm:gap-2.5 max-sm:p-4">
               <Icon size={24} aria-hidden="true" className="shrink-0 text-accent" />
               <span className="min-w-0">

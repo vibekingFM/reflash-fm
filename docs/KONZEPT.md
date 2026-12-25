@@ -41,7 +41,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Entwurf `magazin/m1-zeitung-ressorts.png`). Der Finder oben fällt weg (gefiel nicht). Oben keine
   Zeitungsüberschrift („The Weekly“ abgelehnt), sondern ein Claim, der Besucher ins Thema holt:
   „The biggest firmware inventory / for your music gear.“ (Konstante `CLAIM` in `StartPage.tsx`,
-  vom Inhaber am 2026-12-04 so vorgegeben). Davor: „Same hardware. / New instrument.“, gewählt
+  vom Inhaber am 2026-12-04 so vorgegeben; auf der Vorschau vom 2026-12-25 ersetzt, siehe dort). Davor: „Same hardware. / New instrument.“, gewählt
   aus vier Vorschlägen (verworfen: „Teach your synth new tricks.“, „Your gear can do more than the
   box says.“, „Flash it. Play something nobody sold you.“). Darunter Geräte-Ressorts als Leiste (Meine Geräte zuerst, dann beliebte), die die
   ganze Seite zur Ausgabe dieses Geräts machen; Titelgeschichte links, „This week“-Liste rechts;
@@ -269,6 +269,33 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
     den Reiter, damit die Warnung vor dem Flashen auch beim Installer des Makers zuerst zu sehen ist.
   - „Make your own“ ist eine Karte mit dem echten Text: Kopieren, einfügen, Idee dazuschreiben. Alles andere steht
     zugeklappt unter „Good to know“. Die Startseite zeigt dieselbe Karte.
+- **[wichtig]** 2026-12-25 Inhaber zur zweiten Runde: Die Auswahl weiterer Synths ist am Handy „ein bisschen unintuitiv, das checkt
+  man nicht“. Der Satz „Biggest custom firmware inventory for your music gear“ ist „noch nicht so geil“. „Most popular“ soll am
+  PC weniger Platz nehmen, lieber zwei Kategorien. „Du schreibst viel zu viel Text überall hin“: Texte sollen nur sagen, was nötig
+  ist. Die Settings unter dem Synth sind unintuitiv. Die Buchstaben der Tastatur sollen auf den Tasten des Emulators stehen, schön
+  und ein- und ausblendbar, in den Settings oder mit eigenem Knopf. „Du redest immer von White und Black“: Die Tasten des FM-1
+  sind nicht weiß und schwarz.
+- **[wichtig]** 2026-12-25 Inhaber: Wenn der Ton im Player bricht, soll er „automatisch, außer man schaltet das aus, das gleich
+  upgraden, damit das nicht buggt klingt“, statt eine Warnung mit Knopf zu zeigen.
+- **[Vorschau]** 2026-12-25 Dritte Runde dazu:
+  - Ein Synth wird an genau einer Stelle gewählt: Das Fenster „Which synth do you have?“ zeigt alle auf einmal, nach Hersteller, ein
+    Druck wählt und schließt. Am Handy kommt es von unten, die Startseite zeigt dort nur „Your synth“ mit „Change“. Mehrere eigene
+    Synths gehen über „I have more than one“. `/devices` zeigt dieselbe Liste als Seite.
+  - Startseite: „Turn your synth into a new instrument.“ Darunter am PC zwei Spalten, „Popular on the …“ und „New for the …“.
+  - Texte: höchstens das Nötige, einfache Wörter. Listenzeile bis 70 Zeichen, Satz auf der Seite bis 120 (`docs/BESCHREIBUNGEN.md`).
+    Beim FM-1 heißt es „lower keys“ und „upper keys“, nur der SMK-37 hat weiße und schwarze.
+  - Player: Die Buchstaben stehen auf den Tasten und leuchten beim Drücken. Sie richten sich nach der Tastatur (deutsch Z und Y, Ö
+    und Ä), dafür liest unsere Kopie des Emulators den Platz der Taste statt des Zeichens. Knopf „Hide letters“ unter dem Synth
+    und Schalter in den Settings. Die Settings sind eine Karte mit Farbpunkten und Schaltern; sie bedienen die versteckten
+    Knöpfe des Emulators, der sich alles selbst merkt.
+  - Bricht der Ton, zieht der laufende Synth nach einer Sekunde in einen größeren Audio-Puffer um, ohne Neustart und ohne dass
+    etwas verloren geht (`scripts/emulator/sound.js`, `move.js`; etwa 13 ms mehr Verzögerung, im Browser gemerkt). Safari
+    und iPhones erlauben das erst beim nächsten Druck auf den Synth. Reicht das nicht, kommt für diesen Besuch ein noch größerer.
+    Ist das Tempo des Chips schuld, startet der Synth in den ersten 25 Sekunden mit einem passenden neu; danach fragt eine kurze
+    Zeile. Ein gewähltes Tempo gilt nur für diese Firmware. Schalter in den Settings: „Fix crackling sound“.
+  - Ein Play-Knopf steht nur dort, wo etwas läuft. `scripts/player-check.mjs` startet jedes neue Paket täglich einmal im Kern des
+    Emulators; hält es an, fehlt der Knopf, bis eine neue Version läuft. Zeigt es nur eine Fehlermeldung oder nichts, steht es in
+    `corrections.json` unter `noPlay`.
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
@@ -609,7 +636,7 @@ Tasten schon 180 MHz.
 - **[entschieden, live]** 2026-12-07 Inhaber: „bitte petrol beibehalten aber weißes schema zum umschalten einbauen“. Dunkles
   Petrol bleibt Standard; ein Knopf (Sonne/Mond) in der Kopfzeile schaltet auf das helle Schema K (Papier hell), die
   Wahl merkt sich der Browser. Im dunklen Petrol sind Schrift und Symbole heller und weißer. Startseite: Überschrift
-  jetzt „The biggest custom firmware inventory for your music gear.“, der Satz „First the maker, then your device …“
+  jetzt „The biggest custom firmware inventory for your music gear.“ (auf der Vorschau vom 2026-12-25 ersetzt), der Satz „First the maker, then your device …“
   ist gelöscht, und M-VAVE ist beim ersten Besuch schon aufgeklappt (am häufigsten gesucht; wer schon ein Gerät
   gewählt hat, sieht weiter seinen Hersteller). Alles auf Branch `handy` zusammen mit den Handy-Änderungen.
   Der Branch `papier` ist damit überholt. Inhaber: „Ja, live schalten“ (2026-12-07).

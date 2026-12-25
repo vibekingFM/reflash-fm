@@ -21,7 +21,7 @@ export default function PlayIndex() {
       <PageHead
         title="Play in your browser"
         here="Play"
-        text={`${playable().length} firmwares run right here, on an emulated M-VAVE FM-1 or SMK-37. Pick one and play it with your computer keyboard or a MIDI keyboard.`}
+        text={`${playable().length} firmwares for the FM-1 and SMK-37 run right here. Pick one and play it on your keyboard.`}
       />
       <PlayGrid
         synths={[...synths].map(([key, cards]) => {

@@ -1,58 +1,80 @@
 "use client";
 
-import { CaretRight } from "@phosphor-icons/react";
-import Link from "next/link";
+import { CaretDown, DotsThree } from "@phosphor-icons/react";
+import type { DeviceOption } from "@/lib/deviceOptions";
 import { setMyDevices, useMyDevices } from "@/lib/myDevices";
+import { openSynths } from "@/lib/synthSheet";
+import { Segments } from "./Choose";
 import { DeviceArt } from "./DeviceArt";
-import type { DeviceOption } from "./SynthPicker";
 
-/** How many synths the shelf offers, the visitor's own first, then those with the most firmwares. */
+/** How many synths the shelf offers, those with the most firmwares. */
 const SHOWN = 6;
 
 /**
- * The start page's synth choice, a shelf of drawings: a tap makes it the visitor's synth and the page below shows only
- * what fits it. Whoever has one synth is switching, so the new one takes its place; whoever collected several adds one more.
+ * The start page's synth: what the page below is about, and the way to change it. On a phone the one synth with "Change",
+ * on a wide screen a shelf of the most wanted. Whoever has one synth is switching; whoever has several goes between them.
  */
 export function SynthTiles({ devices, current }: { devices: DeviceOption[]; current: string }) {
   const { devices: mine, ready } = useMyDevices();
-  const choices = devices.filter((d) => d.choice).sort((a, b) => b.firmwareCount - a.firmwareCount);
+  const own = mine.flatMap((k) => devices.find((d) => d.key === k) ?? []);
+  const now = devices.find((d) => d.key === current)!;
+  const choices = [...devices].sort((a, b) => b.firmwareCount - a.firmwareCount);
   const top = choices.slice(0, SHOWN);
   // One picked elsewhere takes the last place, so the shelf keeps its order and its length.
-  const extra = choices.filter((d) => ready && mine.includes(d.key) && !top.includes(d));
-  const shown = [...top.slice(0, Math.max(0, SHOWN - extra.length)), ...extra];
-  const pick = (key: string) => setMyDevices(mine.length > 1 || mine.includes(key) ? [key, ...mine.filter((k) => k !== key)] : [key]);
+  const extra = choices.filter((d) => own.includes(d) && !top.includes(d)).slice(0, SHOWN - 1);
+  const shown = [...top.slice(0, SHOWN - extra.length), ...extra];
+  const pick = (key: string) => setMyDevices(mine.length > 1 ? [key, ...mine.filter((k) => k !== key)] : [key]);
   const item = "flex h-full w-full flex-col items-center rounded-2xl px-2 pt-4 pb-3.5 text-center";
 
   return (
-    <ul
-      aria-label="Your synth"
-      className="relative m-0 grid list-none grid-cols-7 gap-1.5 p-0 max-lg:-mx-4 max-lg:flex max-lg:snap-x max-lg:scroll-px-4 max-lg:overflow-x-auto max-lg:px-4 max-lg:[scrollbar-width:none] max-lg:[&>li]:w-[132px] max-lg:[&>li]:shrink-0 max-lg:[&>li]:snap-start"
-    >
-      {shown.map((d) => {
-        const on = d.key === current;
-        return (
-          <li key={d.key}>
-            <button type="button" aria-pressed={on} onClick={() => pick(d.key)} className={`${item} ${on ? "bg-raised" : "bg-transparent hover:bg-fill"}`}>
-              <span className={`flex h-14 items-center transition-colors [&_svg]:h-13 [&_svg]:w-auto [&_svg]:max-w-full ${on ? "text-accent" : "text-fg-2"}`}>
-                <DeviceArt form={d.form} device={d.key} height={52} />
-              </span>
-              <span className={`mt-3 text-[15px] leading-tight ${on ? "font-bold text-fg" : "font-semibold text-fg-2"}`}>{d.short}</span>
-              <span className="mt-1 text-[13px] font-normal whitespace-nowrap text-fg-3">{d.firmwareCount} firmwares</span>
-            </button>
-          </li>
-        );
-      })}
-      <li>
-        <Link href="/devices" className={`${item} justify-end text-fg no-underline transition-colors hover:bg-fill`}>
-          <span className="flex h-14 items-center justify-center">
-            <span className="inline-flex size-11 items-center justify-center rounded-full bg-fill">
-              <CaretRight size={18} weight="bold" aria-hidden="true" />
-            </span>
+    <>
+      <div className="lg:hidden">
+        <button type="button" aria-haspopup="dialog" onClick={openSynths} className="flex w-full items-center gap-4 rounded-2xl bg-raised px-4 py-3.5 text-left sm:max-w-[460px]">
+          <span className="flex h-13 w-19 shrink-0 items-center text-accent [&_svg]:max-h-13 [&_svg]:w-full">
+            <DeviceArt form={now.form} device={now.key} height={52} />
           </span>
-          <span className="mt-3 text-[15px] leading-tight font-semibold">Another synth</span>
-          <span className="mt-1 text-[13px] text-fg-3">{choices.length} in all</span>
-        </Link>
-      </li>
-    </ul>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[13px] leading-tight font-normal text-fg-3">Your synth</span>
+            <span className="mt-0.5 block text-[18px] leading-tight font-bold tracking-[-0.02em] text-fg">{now.short}</span>
+          </span>
+          <span className="btn btn-sm pointer-events-none shrink-0">
+            Change
+            <CaretDown size={12} weight="bold" aria-hidden="true" />
+          </span>
+        </button>
+        {ready && own.length > 1 && (
+          <div className="mt-3 overflow-x-auto [scrollbar-width:none]">
+            <Segments label="Your synths" value={current} onChange={pick} items={[...own].sort((a, b) => a.label.localeCompare(b.label)).map((d) => ({ value: d.key, label: d.short }))} />
+          </div>
+        )}
+      </div>
+      <ul aria-label="Your synth" className="m-0 grid list-none grid-cols-7 gap-1.5 p-0 max-lg:hidden">
+        {shown.map((d) => {
+          const on = d === now;
+          return (
+            <li key={d.key}>
+              <button type="button" aria-pressed={on} onClick={() => pick(d.key)} className={`${item} ${on ? "bg-raised" : "bg-transparent hover:bg-fill"}`}>
+                <span className={`flex h-14 items-center transition-colors [&_svg]:h-13 [&_svg]:w-auto [&_svg]:max-w-full ${on ? "text-accent" : "text-fg-2"}`}>
+                  <DeviceArt form={d.form} device={d.key} height={52} />
+                </span>
+                <span className={`mt-3 text-[15px] leading-tight ${on ? "font-bold text-fg" : "font-semibold text-fg-2"}`}>{d.short}</span>
+                <span className="mt-1 text-[13px] font-normal whitespace-nowrap text-fg-3">{d.firmwareCount} firmwares</span>
+              </button>
+            </li>
+          );
+        })}
+        <li>
+          <button type="button" aria-haspopup="dialog" onClick={openSynths} className={`${item} bg-transparent text-fg hover:bg-fill`}>
+            <span className="flex h-14 items-center justify-center">
+              <span className="inline-flex size-11 items-center justify-center rounded-full bg-fill">
+                <DotsThree size={24} weight="bold" aria-hidden="true" />
+              </span>
+            </span>
+            <span className="mt-3 text-[15px] leading-tight font-semibold">All synths</span>
+            <span className="mt-1 text-[13px] font-normal text-fg-3">{devices.length} to pick from</span>
+          </button>
+        </li>
+      </ul>
+    </>
   );
 }

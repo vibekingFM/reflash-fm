@@ -296,6 +296,7 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
   /* as high as the synth gets in the frame (emulatorSkin.ts), so nothing moves when it arrives */
   --synth: calc(min(100cqw - 32px, max(480px, (100svh - 330px) * 1.56)) / 1.56 + 32px); }
 .emulator-stage { position: relative; min-height: var(--synth); border-radius: 24px; overflow: clip; }
+.emulator-stage[data-running] { min-height: 0; }
 .emulator-frame { display: block; width: 100%; height: var(--synth); border: 0; background: transparent; color-scheme: inherit; }
 .emulator-poster { position: absolute; inset: 0 0 auto; height: var(--synth); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
   border-radius: 28px; background: #18191b; color: #c9cecd; font-size: 15px; transition: opacity 320ms ease, visibility 0s 320ms; }
@@ -316,7 +317,7 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 .emulator-wrap.is-full { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; justify-content: center; background: #18191b; }
 .emulator-wrap.is-full .emulator-stage { flex: 1; border-radius: 0; }
 .emulator-wrap.is-full .emulator-frame { height: 100% !important; }
-.emulator-wrap.is-full .emulator-bar, .emulator-wrap.is-full .emulator-help { display: none; }
+.emulator-wrap.is-full .emulator-bar { display: none; }
 .emulator-close { position: absolute; top: max(10px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right)); z-index: 2;
   display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 999px; background: rgba(70, 72, 75, 0.7); color: #fff; cursor: pointer; }
 .emulator-close:hover { background: #2a2b2e; }
@@ -325,12 +326,6 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
   .emulator-turn { position: absolute; bottom: max(16px, env(safe-area-inset-bottom)); left: 0; right: 0; z-index: 2; display: flex;
     align-items: center; justify-content: center; gap: 8px; margin: 0; padding: 0 20px; color: #c9cacc; font-size: 14px; text-align: center; }
 }
-.emulator-help { display: grid; gap: 14px; margin-top: 24px; }
-.keymap { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; }
-.keymap > div { display: flex; align-items: center; gap: 8px; }
-.keymap dt { font-size: 13px; color: var(--text-3); }
-.keymap dd { display: flex; gap: 3px; margin: 0; }
-.keymap kbd { display: inline-grid; place-items: center; min-width: 24px; height: 26px; padding: 0 5px; border-radius: 7px; background: var(--fill); color: var(--text); font: 500 12px/1 var(--font-mono); }
 }
 
 /* Questions that open to their answer */
@@ -346,10 +341,8 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 .faq details p { margin: 0; padding: 0 40px 22px 0; color: var(--text-2); font-size: 16px; line-height: 1.6; max-width: 68ch; }
 @media (prefers-reduced-motion: reduce) { .faq details::details-content, .faq summary svg { transition: none; } }
 
-/* a phone: under the title only the synth and a big Fullscreen button below it; the keyboard keys, the long help and
-   the picture of the firmware stay on a computer (owner, 2026-12-13: "aufräumen, weniger Informationen") */
+/* a phone: only the synth and a big Fullscreen button below it (owner, 2026-12-13: "aufräumen, weniger Informationen") */
 @media (max-width: 720px) {
-  .emulator-help { display: none; }
   .emulator-wrap { --synth: calc((100cqw - 2px) / 1.56 + 2px); }
   .emulator-poster { border-radius: 20px; }
   .emulator-press { gap: 10px; font-size: 15px; }
@@ -421,6 +414,14 @@ a.tile:active { scale: 0.99; }
 .seg-slide { position: absolute; z-index: -1; top: var(--segmented-control-indicator-top); left: var(--segmented-control-indicator-left); width: var(--segmented-control-indicator-width);
   height: var(--segmented-control-indicator-height); border-radius: 999px; background: var(--seg-ground, var(--raised)); transition: top 260ms var(--ease-in-out), left 260ms var(--ease-in-out), width 260ms var(--ease-in-out), height 260ms var(--ease-in-out); }
 .seg-slide:not([data-visible]) { display: none; }
+/* on or off */
+.switch { position: relative; flex: none; width: 50px; height: 30px; padding: 0; border: 0; border-radius: 999px; background: var(--fill-2); cursor: pointer; transition: background-color 200ms ease; }
+.switch[data-checked] { background: var(--accent); }
+.switch-thumb { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 999px; background: #fff; transition: translate 220ms var(--ease-out); }
+.switch-thumb[data-checked] { translate: 20px 0; }
+.btn[aria-expanded="true"] { background: var(--accent-bg); color: var(--accent-ink); }
+.player-settings { transition: opacity 200ms ease, translate 240ms var(--ease-out); }
+@starting-style { .player-settings { opacity: 0; translate: 0 -6px; } }
 .seg-slide.is-tab { top: var(--active-tab-top); left: var(--active-tab-left); width: var(--active-tab-width); height: var(--active-tab-height); }
 .seg-item.seg-big { height: 42px; padding: 0 22px; font-size: 16px; }
 .info-panel { transition: opacity 200ms ease; }

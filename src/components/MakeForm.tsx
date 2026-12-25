@@ -19,12 +19,13 @@ const none = () => () => {};
 export function MakeForm({ synths, bases, siteUrl }: { synths: MakeSynth[]; bases: MakeBase[]; siteUrl: string }) {
   const url = new URLSearchParams(useSyncExternalStore(none, () => location.search, () => ""));
   const { devices } = useMyDevices();
-  const [synthPick, setSynth] = useState<string>();
+  // a synth picked in the header afterwards counts more than one picked here
+  const [synthPick, setSynth] = useState<{ key: string; mine?: string }>();
   const [basePick, setBase] = useState<string>();
 
   const asked = bases.find((b) => b.id === url.get("from"));
   const known = (key: string | null | undefined) => synths.find((s) => s.key === key);
-  const synth = known(synthPick) ?? known(asked?.id.split("/").slice(0, 2).join("/")) ?? known(url.get("synth")) ?? devices.map(known).find(Boolean) ?? synths[0];
+  const synth = known(synthPick?.mine === devices[0] ? synthPick?.key : undefined) ?? known(asked?.id.split("/").slice(0, 2).join("/")) ?? known(url.get("synth")) ?? devices.map(known).find(Boolean) ?? synths[0];
   const fits = bases.filter((b) => b.id.startsWith(`${synth.key}/`));
   const base = fits.find((b) => b.id === (basePick ?? asked?.id));
 
@@ -48,7 +49,7 @@ export function MakeForm({ synths, bases, siteUrl }: { synths: MakeSynth[]; base
           label="Your synth"
           value={synth.key}
           onChange={(key) => {
-            setSynth(key);
+            setSynth({ key, mine: devices[0] });
             setBase(NEW);
           }}
           groups={[{ items: synths.map((s) => ({ value: s.key, label: s.label })) }]}

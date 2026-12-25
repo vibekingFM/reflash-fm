@@ -4,7 +4,6 @@ import emulatorClocks from "@/data/emulator-clocks.json";
 import { kindName } from "@/lib/categories";
 import {
   EMULATOR,
-  INSTALL_DEVICES,
   deviceHref,
   deviceTitle,
   firmwareHref,
@@ -123,7 +122,7 @@ export function FirmwareView({ f, brand, device, running = false }: { f: Firmwar
           {canInstall(f) ? (
             <a href="#install" className="btn btn-main btn-lg min-w-[210px] max-w-[400px] flex-1">
               <DownloadSimple size={20} weight="bold" aria-hidden="true" />
-              Install on your {INSTALL_DEVICES[key]!.label}
+              Install on your {device.name}
             </a>
           ) : (
             <a href={firmwareLink(f)} rel="noopener" className="btn btn-main btn-lg min-w-[210px] max-w-[400px] flex-1">

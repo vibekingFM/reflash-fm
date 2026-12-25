@@ -10,7 +10,7 @@ import { layoutFor } from "@/lib/layouts";
 import { describe } from "@/lib/seo";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
 import { Installer } from "@/components/Installer";
-import { OwnToggle } from "@/components/DeviceTile";
+import { OwnToggle } from "@/components/OwnToggle";
 import { PageHead } from "@/components/PageHead";
 import { Section } from "@/components/Section";
 import {
@@ -25,6 +25,7 @@ import {
   firmwaresFor,
   generatedAt,
   getDevice,
+  playerHref,
   toCard,
 } from "@/lib/catalog";
 
@@ -73,7 +74,7 @@ export default async function DevicePage({ params }: { params: Params }) {
   const reading = articlesForDevice(`${b}/${d}`);
   const fwCount = list.filter((f) => f.kind === "firmware").length;
   const toolCount = list.length - fwCount;
-  const playCount = list.filter((f) => f.install && EMULATOR.pages[`${b}/${d}`]).length;
+  const playCount = list.filter((f) => playerHref(f)).length;
   const installCount = installDevice ? list.filter((f) => f.install || f.installPage).length : 0;
   const s = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`;
   const offer = [playCount ? `${playCount} play here in your browser` : "", installCount ? `${installCount} install over USB` : ""].filter(Boolean).join(", ");
@@ -147,7 +148,7 @@ export default async function DevicePage({ params }: { params: Params }) {
             <MagicWand size={18} aria-hidden="true" />
             Make your own
           </Link>
-          <OwnToggle deviceKey={`${b}/${d}`} label={title} />
+          <OwnToggle deviceKey={`${b}/${d}`} />
         </div>
         {quick.length > 0 && (
           <nav aria-label={`More for the ${device.name}`} className="relative mt-6 flex flex-wrap gap-x-7 gap-y-2 text-[15px] max-sm:-mx-4 max-sm:flex-nowrap max-sm:gap-x-6 max-sm:overflow-x-auto max-sm:px-4 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none]">
@@ -175,7 +176,7 @@ export default async function DevicePage({ params }: { params: Params }) {
         <Section
           id="official"
           title="Back to the official firmware"
-          note={`Changed your mind, or a firmware misbehaves? This puts M-VAVE's own firmware ${official.version} back: the file M-VAVE publishes, checked against its known checksum.`}
+          note={`This puts M-VAVE's own firmware ${official.version} back on your ${device.name}.`}
         >
           <Installer pkg={official} pkgPath={`/api/package/official/${b}/${d}`} firmwareName={`the official firmware ${official.version}`} device={installDevice} />
         </Section>

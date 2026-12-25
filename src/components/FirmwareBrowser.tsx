@@ -321,7 +321,7 @@ export function FirmwareBrowser({
                 <span className="text-[15px] font-semibold text-fg">
                   {showRest ? "Hide" : "Show"} {rest.length} experiments and outdated entries
                 </span>
-                <span className="mt-0.5 block text-[14px]">Unfinished, hardly used yet or abandoned. Some are worth a look, so they stay listed.</span>
+                <span className="mt-0.5 block text-[14px]">Unfinished, new or no longer updated.</span>
               </span>
               <CaretDown size={17} weight="bold" aria-hidden="true" className={`shrink-0 transition-transform duration-200 ease-out ${showRest ? "rotate-180" : ""}`} />
             </button>

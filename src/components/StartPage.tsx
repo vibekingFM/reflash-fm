@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 import { byBest, deviceOf, isFinished, popular, take } from "@/lib/best";
 import type { FirmwareCard } from "@/lib/catalog";
+import type { DeviceOption } from "@/lib/deviceOptions";
 import { useMyDevices } from "@/lib/myDevices";
 import { weighted, type Ratings } from "@/lib/rating";
 import { useRatings } from "@/lib/useRatings";
@@ -12,15 +13,13 @@ import { MakeBand } from "./MakeBand";
 import { Ranking } from "./Ranking";
 import { RatingBadge } from "./RatingBadge";
 import { Section } from "./Section";
-import { Spotlight } from "./Spotlight";
-import type { DeviceOption } from "./SynthPicker";
 import { SynthTiles } from "./SynthTiles";
 import { Ways } from "./Ways";
 
 /** Tiles in a row on a wide screen. */
 const ROW = 5;
-/** The one on the stage and the numbered list under it. */
-const POPULAR = 7;
+/** Firmwares under "Popular" and under "New", side by side on a wide screen (owner, 2026-12-25). */
+const LIST = 5;
 /** Coloured tiles for the kinds of firmware: two rows of four. */
 const KINDS = 8;
 /** The device the page shows until the visitor picks one (owner's wish 2026-12-07, docs/KONZEPT.md). */
@@ -39,14 +38,13 @@ function relative(now: number, iso: string | null) {
 }
 
 /**
- * The start page: which synth, what one can do here, and then for that synth only what is popular, the kinds, what is new,
- * what visitors rated best, making one's own, and the guides. Each part has its own shape, so the eye finds its way.
+ * The start page: which synth, what one can do here, and then for that synth only what is popular and what is new, the
+ * kinds, what visitors rated best, making one's own, and the guides. Each part has its own shape, so the eye finds its way.
  */
 export function StartPage({
   cards,
   devices,
   picks,
-  shots,
   generatedAt,
   initialRatings,
   siteUrl,
@@ -56,8 +54,6 @@ export function StartPage({
   devices: DeviceOption[];
   /** Firmware ids the owner picked on /admin; the first for a synth leads with a badge. */
   picks: string[];
-  /** Screens of the firmwares that lead a synth's chart. */
-  shots: Record<string, string[]>;
   generatedAt: string;
   initialRatings: Ratings;
   siteUrl: string;
@@ -68,15 +64,18 @@ export function StartPage({
   const { ratings, on: ratingsOn } = useRatings(initialRatings);
   const now = Date.parse(generatedAt);
   const byKey = new Map(devices.map((d) => [d.key, d]));
-  const current = (ready && mine.find((k) => byKey.get(k)?.choice)) || DEFAULT_DEVICE;
+  const current = (ready && mine.find((k) => byKey.has(k))) || DEFAULT_DEVICE;
   const synth = byKey.get(current);
   const name = synth?.short ?? "";
 
   const scope = cards.filter((c) => deviceOf(c) === current);
   const finished = scope.filter(isFinished).sort(byBest);
   const seen = new Set<string>();
-  const top = popular(scope, picks, POPULAR, seen);
-  const newest = take([...finished.filter((c) => c.picture === "good")].sort((a, b) => time(b.newAt) - time(a.newAt)), ROW, seen);
+  const top = popular(scope, picks, LIST, seen);
+  const newest = take([...finished.filter((c) => c.picture === "good")].sort((a, b) => time(b.newAt) - time(a.newAt)), LIST, seen);
+  // the best of the new ones leads; too few new ones, and "Popular" stands alone
+  const first = [...newest].sort(byBest)[0];
+  const fresh = newest.length >= 3 ? [first, ...newest.filter((c) => c !== first)] : [];
   const loved = scope
     .filter((c) => ratings[c.id]?.count)
     .sort((a, b) => weighted(ratings[b.id]) - weighted(ratings[a.id]) || byBest(a, b))
@@ -96,15 +95,14 @@ export function StartPage({
     });
 
   const playable = scope.filter((c) => c.player).length;
-  const [lead, ...rest] = top;
 
   return (
     <>
-      <h1 className="mt-12 mb-0 max-w-[20ch] text-[clamp(33px,4.6vw,60px)] leading-[1.03] font-bold tracking-[-0.042em] text-balance max-sm:mt-8">
-        The biggest custom firmware inventory <span className="text-accent">for your music gear.</span>
+      <h1 className="mt-12 mb-0 text-[clamp(35px,5vw,64px)] leading-[1.02] font-bold tracking-[-0.044em] text-balance max-sm:mt-8">
+        Turn your synth into <span className="text-accent">a new instrument.</span>
       </h1>
-      <p className="mt-4 mb-0 max-w-[62ch] text-[19px] leading-[1.45] text-pretty text-fg-2 max-sm:mt-3 max-sm:text-[17px]">
-        Turn your synth into a different instrument. Pick yours, and you only see what runs on it.
+      <p className="mt-4 mb-0 max-w-[58ch] text-[19px] leading-[1.45] text-pretty text-fg-2 max-sm:mt-3 max-sm:text-[17px]">
+        Find custom firmware for it, and play it right here in your browser first.
       </p>
 
       <div className="mt-8 max-sm:mt-6">
@@ -112,34 +110,27 @@ export function StartPage({
       </div>
       <Ways device={current} name={name} playable={playable} total={scope.length} />
 
-      {lead && <Spotlight c={lead} shots={shots[lead.id] ?? []} badge={picks.includes(lead.id) ? "Editor's pick" : `Most popular on the ${name}`} device={current} synth={name} ratings={ratings} />}
-
-      {rest.length > 0 && (
-        <Section id="popular" title={`Popular on the ${name}`} href={`/${current}`} link={`See all ${scope.length}`}>
-          <Ranking list={rest} ratings={ratings} />
-        </Section>
+      {top.length > 0 && (
+        <div className={`mt-18 grid gap-x-14 gap-y-13 max-sm:mt-13 ${fresh.length ? "lg:grid-cols-2" : ""}`}>
+          <Section id="popular" title={`Popular on the ${name}`} href={`/${current}`} link={`See all ${scope.length}`} className="mt-0! min-w-0">
+            <Ranking list={top} numbered note={picks.includes(top[0].id) ? "Editor's pick" : "Most popular"} wide={!fresh.length} />
+          </Section>
+          {fresh.length > 0 && (
+            <Section id="newest" title={`New for the ${name}`} href={`/${current}?sort=new`} link="See all" className="mt-0! min-w-0">
+              <Ranking list={fresh} note={relative(now, fresh[0].newAt)} rowNote={(c) => relative(now, c.newAt)} />
+            </Section>
+          )}
+        </div>
       )}
 
       {kinds.length >= 3 && (
-        <Section id="kinds" title="What do you feel like?" note={`Everything for the ${name}, by kind`}>
+        <Section id="kinds" title="Browse by kind">
           <KindTiles kinds={kinds} device={current} />
         </Section>
       )}
 
-      {newest.length >= 3 && (
-        <Section id="newest" title={`New for the ${name}`} href={`/${current}?sort=new`} link="See the newest">
-          <ul className={TILE_ROW}>
-            {newest.map((c) => (
-              <li key={c.id} className="min-w-0">
-                <FirmwareTile c={c} meta={relative(now, c.newAt)} />
-              </li>
-            ))}
-          </ul>
-        </Section>
-      )}
-
       {ratingsOn && loved.length >= 3 && (
-        <Section id="rated" title="Rated best by visitors" note="Played one? Give it stars on its page, no account needed." href={`/${current}?sort=rated`} link="See all">
+        <Section id="rated" title="Rated best" href={`/${current}?sort=rated`} link="See all">
           <ul className={TILE_ROW}>
             {loved.map((c) => (
               <li key={c.id} className="min-w-0">
