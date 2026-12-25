@@ -155,13 +155,15 @@ export function EmulatorFrame({
   useEffect(() => {
     const f = frame.current;
     if (!f || !file || !origin) return;
+    let given = false;
     const id = window.setInterval(() => {
       const doc = f.contentDocument;
       const input = doc?.getElementById("open") as HTMLInputElement | null;
-      const list = doc?.getElementById("fw") as HTMLSelectElement | null;
       const win = f.contentWindow as (Window & typeof globalThis) | null;
-      if (!doc || !win || !input || !list?.options.length) return;
-      if ([...list.options].some((o) => o.value === "local")) {
+      if (!doc || !win || !input) return;
+      if (given) {
+        // it has read the file; an older one the emulator remembers must not start in its place
+        if (!doc.getElementById("status")?.textContent?.includes(file.name)) return;
         window.clearInterval(id);
         const start = doc.getElementById("start") as HTMLButtonElement | null;
         if (start && !start.hidden && !start.disabled) start.click();
@@ -171,6 +173,7 @@ export function EmulatorFrame({
       dt.items.add(file);
       input.files = dt.files;
       input.dispatchEvent(new win.Event("change"));
+      given = input.files?.length === 0; // the emulator empties its picker once it listens
     }, 400);
     return () => window.clearInterval(id);
   }, [file, origin]);

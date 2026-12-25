@@ -11,6 +11,7 @@ import {
   Globe,
   PlayCircle,
   Scales,
+  Shuffle,
   ShieldCheck,
   Star,
   Tag,
@@ -284,7 +285,13 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 <span className="hidden sm:inline">Try it in the browser</span>
               </Link>
             )}
-            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
+            {g && f.kind === "firmware" && (
+              <Link href={`/build?remix=${f.id}`} prefetch={false} className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-surface px-5 text-base font-medium no-underline transition-transform hover:border-fg-3 active:scale-[0.98] ${player ? "" : "col-span-2"}`}>
+                <Shuffle size={20} className="text-accent" aria-hidden="true" />
+                Remix it
+              </Link>
+            )}
+            <a href={firmwareLink(f)} rel="noopener" className={`inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 ${player && !(g && f.kind === "firmware") ? "" : "col-span-2"} text-base font-medium no-underline transition-transform active:scale-[0.98] ${installDevice ? "border border-line-strong bg-surface hover:border-fg-3" : "bg-accent font-semibold text-on-accent"}`}>
               {website ? <Globe size={20} aria-hidden="true" /> : isGitHub ? <GithubLogo size={20} aria-hidden="true" /> : <ArrowSquareOut size={20} aria-hidden="true" />}
               {website ? "Website" : isGitHub ? "Source on GitHub" : "Project page"}
             </a>
@@ -396,7 +403,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                 </a>
                 <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="inline-flex h-10 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-medium no-underline hover:border-fg-3">
                   <GitFork size={16} aria-hidden="true" />
-                  Make your own version
+                  Fork on GitHub
                 </a>
               </div>
             </section>

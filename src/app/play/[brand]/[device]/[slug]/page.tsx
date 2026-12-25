@@ -1,3 +1,4 @@
+import { Shuffle } from "@phosphor-icons/react/dist/ssr";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -91,6 +92,11 @@ export default async function PlayerPage({ params }: { params: Params }) {
           <p style={{ margin: 0 }}>{f.description}</p>
           <div className="player-actions">
             <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
+            {f.github && (
+              <Link className="button" href={`/build?remix=${f.id}`} prefetch={false}>
+                <Shuffle size={18} aria-hidden="true" /> Remix it
+              </Link>
+            )}
             <Link className="button" href={firmwareHref(f)}>
               Details and screens
             </Link>

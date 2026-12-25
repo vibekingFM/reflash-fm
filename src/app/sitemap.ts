@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...articles.map((a) => ({ url: `${SITE_URL}${articleHref(a)}`, lastModified: a.updated ?? a.date, priority: 0.7 })),
     { url: `${SITE_URL}/submit`, priority: 0.4 },
     { url: `${SITE_URL}/build`, priority: 0.6 },
+    { url: `${SITE_URL}/build/bases`, priority: 0.4 },
+    { url: `${SITE_URL}/play/open`, priority: 0.3 },
     { url: `${SITE_URL}/about`, priority: 0.3 },
     { url: `${SITE_URL}/imprint`, priority: 0.1 },
     { url: `${SITE_URL}/privacy`, priority: 0.1 },

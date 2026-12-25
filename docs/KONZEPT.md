@@ -790,3 +790,21 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   nach `src/data/controls/makers.json`; unsere eigenen Abschriften aus Handbüchern stehen im selben Format in
   `own.json` (bisher Polly und LOOM-8). Die Datei des Makers gewinnt. Bei `lit` zählen nur Tasten, die irgendeine Seite
   der Datei nennt, weil PLAY, REC und SAVE oft nebenbei leuchten.
+- **[Vorschau]** 2026-12-25 Bau-Ablauf auf `/build` gebaut: vier Schritte (Start, Idee, Werkzeug, Los), drei Einstiege (neue
+  Idee, Firmware aus dem Katalog, eigene Firmware). Ein halber Satz reicht, nichts ist Pflicht, zu jedem Vorschlag gibt es
+  ein Beispiel zum Anhören. Am Ende stehen Skill-Zeile, kurzer Prompt und die Schritte danach. „Remix it“ auf jeder
+  Firmware-Seite und im Player öffnet `/build?remix=<id>` mit der Firmware schon gewählt. Texte und Skill-Adresse stehen in
+  `src/lib/buildPrompt.ts`. Die bisherigen Inhalte (Basen, Skills anderer, Portieren) liegen auf `/build/bases`.
+- **[Vorschau]** 2026-12-25 `/play/open`: eigene .fwsc-Datei im Player öffnen, auf Wunsch mit controls.json. Die Datei
+  bleibt auf dem Rechner.
+- **[wichtig]** Vor dem Merge muss der Skill `synth-firmware` auf `main` liegen (`public/skills/synth-firmware`, macht die
+  andere Sitzung). Der Bau-Ablauf verweist fest darauf.
+- **[offen]** 2026-12-25 Drei Design-Entwürfe zum Anklicken, der Inhaber wählt:
+  Werkbank (heutiger Look weitergeführt) https://claude.ai/artifact/Xy5qHNxfpsmSEnKEePb4WC,
+  Bildschirm-Wand https://claude.ai/artifact/MdVbLL2ZqWzXZmnZnt2PZP,
+  Ein Satz https://claude.ai/artifact/YPL9xGCBjXU6C2QH3zonuA.
+  Empfehlung von Claude: die Bildschirm-Wand, mit dem Satz aus dem dritten Entwurf als Einstieg ins Bauen.
+- **[Idee]** Alle drei Entwürfe ordnen den FM-1 am Handy hochkant neu an (großer Bildschirm, große Tasten, Bedeutung direkt
+  auf dem Knopf). Für den echten Player müsste man das Bedienfeld über dem Emulator neu zeichnen.
+- **[Fehler, live]** 2026-12-25 LOOM-8 0.43 startet im Browser-Player nicht („the emulated CPU halted“), auch auf der
+  Live-Seite, also nicht durch diesen Branch. Die Tastenhilfe von LOOM-8 ist deshalb noch nicht am laufenden Gerät geprüft.

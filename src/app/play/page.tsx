@@ -28,6 +28,9 @@ export default function PlayIndex() {
           real package on an emulated device, nothing installed. Play it with your computer keyboard or a MIDI keyboard,
           then install it in one click if you like it.
         </p>
+        <p>
+          <Link href="/play/open">Play a .fwsc file of your own</Link>
+        </p>
       </section>
 
       {[...groups].map(([key, list]) => {

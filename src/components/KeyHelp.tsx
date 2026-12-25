@@ -396,7 +396,7 @@ export function KeyHelpList({ help, layout }: { help: KeyHelpState; layout: Layo
           </li>
         ))}
       </ul>
-      {sourced && page.id !== KEYBOARD && (
+      {sourced?.source && page.id !== KEYBOARD && (
         <p className="small muted">
           {sourced.by === "maker" ? "Written by the maker of the firmware." : "From the maker's manual, in short words."}{" "}
           <a href={sourced.source} target="_blank" rel="noopener">{sourced.by === "maker" ? "Their file" : "Read the manual"}</a>
