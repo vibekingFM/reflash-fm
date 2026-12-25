@@ -413,15 +413,19 @@ async function doJudge() {
   const sheet = path.join(at, "controls.json"), row = (ids) => ids.length < 4 ? ids.join(" ") : `${ids[0]} to ${ids.at(-1)}`, line = (x) => `${row(x.ids)}: ${x.does.replace(/\.$/, "")}`;
   const how = (c) => [c.start, ...(c.pages ?? []).map((p, i) => (i ? `${p.name}: ` : "") + p.controls.map(line).join("; ") + ".")].filter(Boolean).join("\n");      // both told in the same way, or the judge knows whose is whose
   const ours = { bytes: mine.bytes, name: `yours (${mine.file})`, how: existsSync(sheet) ? how(JSON.parse(readFileSync(sheet, "utf8"))) : "Nothing is known. Find out." };
+  const it = mine.twin ? panelIn(mine.bytes) : null, ends = (l) => l.length < 4 ? l.map((c) => c.id).join(", ") : `${l[0].id} to ${l.at(-1).id}`, kinds = it ? [...new Set(it.controls.map((c) => c.kind))].map((k) => it.controls.filter((c) => c.kind === k)) : [];
+  const body = it ? `${it.device} (${kinds.map((l) => `${l.length} ${l[0].kind}${l.length > 1 ? "s" : ""}: ${ends(l)}`).join("; ")}; ${it.screen ? `a screen of ${it.screen.w} x ${it.screen.h}` : "no screen"})` : "small synth (27 keys, 14 buttons, 7 knobs, a screen of 240 x 240, a small speaker)";
+  const push = it?.controls.find((c) => c.kind === "key" || c.kind === "pad") ?? it?.controls.find((c) => c.kind === "button"), first = it ? (push ? `tap ${push.id}` : `turn ${it.controls[0].id} 1`) : "keys C4 for 800", its = it ? "it.twin" : "it.fwsc", an = /^[aeiou]/i.test(body) ? "an" : "a";
+  if (slug && it) throw new Error("A twin is judged alone: leave out the second name");
   if (!slug) {                                           // somebody alone with it, who has never seen it
-    await save(dir, "it.fwsc", mine.bytes); await save(dir, "task.md", `Somebody wrote: "${opt.wish}"
+    await save(dir, its, mine.bytes); await save(dir, "task.md", `Somebody wrote: "${opt.wish}"
 
-They got it.fwsc in this folder, a firmware for a small synth (27 keys, 14 buttons, 7 knobs, a screen of 240 x 240, a small speaker). Nobody explained anything to them. You are that person.
+They got ${its} in this folder, a firmware for ${an} ${body}. Nobody explained anything to them. You are that person.
 
   FM1=${fileURLToPath(import.meta.url)}
-  node $FM1 hand it.fwsc "keys C4 for 800" --out it     the synth in front of you; it stays on between two calls. Look at it/hand.png, it/hand-moments.png and it/hand-sound.png
+  node $FM1 hand ${its} "${first}" --out it     the synth in front of you; it stays on between two calls. Look at it/hand.png, it/hand-moments.png and it/hand-sound.png
                                                    every time, then press what you feel like pressing next. node $FM1 explains the steps
-  node $FM1 let it.fwsc masher --out it            somebody hits everything without looking
+  node $FM1 let ${its} masher --out it            somebody hits everything without looking
 
 Play at least fifteen moves, first without a plan, then trying to get something good out of it. Do not be kind and do not be polite. Answer:
 1. Before touching it: what do you think it is? After three presses: what is it? Were you right?
