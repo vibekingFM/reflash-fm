@@ -26,9 +26,10 @@ export class Picture {
     }
     return x;
   }
-  screen(x, y, fb, scale = 1) {                            // a 240 x 240 RGB565 screen
-    for (let j = 0; j < 240 * scale; j++) for (let i = 0; i < 240 * scale; i++) {
-      const v = fb[Math.floor(j / scale) * 240 + Math.floor(i / scale)];
+  screen(x, y, fb, scale = 1) {                            // an RGB565 screen: 240 x 240, or fb.w x fb.h
+    const w = fb.w ?? 240, h = fb.h ?? 240;
+    for (let j = 0; j < h * scale; j++) for (let i = 0; i < w * scale; i++) {
+      const v = fb[Math.floor(j / scale) * w + Math.floor(i / scale)];
       this.set(x + i, y + j, [((v >> 11) * 255) / 31, (((v >> 5) & 63) * 255) / 63, ((v & 31) * 255) / 31]);
     }
   }
@@ -53,13 +54,14 @@ export function png(w, h, data, channels) {
 
 /** Screens side by side, each with a line or two under it. items: { fb, label, note? } */
 export function sheet(items, { columns = 4, scale = 1 } = {}) {
-  const cw = 240 * scale + 12, ch = 240 * scale + 2 * LINE + 14, cols = Math.min(columns, items.length);
+  const W = Math.max(...items.map((it) => it.fb.w ?? 240)), H = Math.max(...items.map((it) => it.fb.h ?? 240)); if (W < 200) scale = Math.max(scale, Math.floor(256 / W)); else if (W > 400) columns = Math.min(columns, 2);
+  const cw = W * scale + 12, ch = H * scale + 2 * LINE + 14, cols = Math.min(columns, items.length);
   const p = new Picture(cols * cw + 12, Math.ceil(items.length / cols) * ch + 12);
   items.forEach((it, i) => {
-    const x = 12 + (i % cols) * cw, y = 12 + Math.floor(i / cols) * ch, fit = Math.floor((240 * scale) / CHAR);
+    const x = 12 + (i % cols) * cw, y = 12 + Math.floor(i / cols) * ch, fit = Math.floor((W * scale) / CHAR);
     p.screen(x, y, it.fb, scale);
-    p.text(x, y + 240 * scale + 3, it.label.slice(0, fit));
-    if (it.note) p.text(x, y + 240 * scale + 3 + LINE, it.note.slice(0, fit), it.colour ?? [150, 156, 164]);
+    p.text(x, y + H * scale + 3, it.label.slice(0, fit));
+    if (it.note) p.text(x, y + H * scale + 3 + LINE, it.note.slice(0, fit), it.colour ?? [150, 156, 164]);
   });
   return p;
 }

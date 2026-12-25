@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { Machine, coreBytes } from "./machine.mjs";
+import { panelIn } from "./twin.mjs";
 
 const b64 = (bytes) => gzipSync(bytes, { level: 9 }).toString("base64");
 const text = (s) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -25,6 +26,12 @@ function base(dir) {
   return f && existsSync(f) && readFileSync(f, "utf8").includes("github.com/zvenson/dinghy") ? "Dinghy (zvenson, GPL-3.0)" : "";
 }
 
+/** The same for a twin of another synth: its panel, its code, sound and lights, in one file. */
+export function twinPage(bytes, dir, { title, line } = {}) {
+  const p = panelIn(bytes), f = dir && path.join(dir, "controls.json"), c = f && existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : { pages: [] }, how = (c.pages ?? []).flatMap((x) => x.controls ?? []).map((x) => [x.label, x.does]);
+  const put = { TITLE: text(title ?? p.name), LINE: text(line ?? (dir ? sentence(dir) : "")), START: text(c.start ?? ""), CODE: b64(bytes), PANEL: JSON.stringify(p).replaceAll("<", "\\u003c"), HOW: JSON.stringify(how).replaceAll("<", "\\u003c") };
+  return readFileSync(new URL("./twin.html", import.meta.url), "utf8").replace(/%([A-Z]+)%/g, (all, k) => (k in put ? put[k] : all));
+}
 export async function page(synths, { title, lang, more = "" } = {}) {
   const blobs = [], list = [];
   for (const [i, s] of synths.entries()) {

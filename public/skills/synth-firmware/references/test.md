@@ -24,6 +24,10 @@ Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `releas
 | `look . --note "what changed"` | the moments in `look.txt` (put your own in), before and after side by side, each version kept so that you can go back |
 | `check .` | what crashes, hangs, clips or never ends. It also lists what stayed without an answer: that is information, not a task |
 | `load . "steps"`, `tour .`, `film .`, `songs FILE` | processor, sounds side by side, a video, tunes |
+| `ready` | what is missing on this computer, or closed in this cloud session, and what to do about it |
+| `share . --by NAME --line "..."` | one package for others, with the source; uploads nothing |
+| `others --device NAME` | what exists for another synth |
+| `hand twin` and all the others | the same with a twin of another synth: [devices/other.md](../devices/other.md) |
 | `page .` | `preview/play.html`: everything in one file, to give away |
 
 ## Reading the sound

@@ -483,6 +483,20 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - **Ablauf:** acht Grundsätze, dann Skizzen vor dem ersten Code (drei Ideen, die sich in der Art unterscheiden, mit Bild, Momenten und Klang), dann das
     Herzstück, dann Runden mit je einem Sinn (Hand, Ohr, Auge, Zeit, Weniger, Fremder). Der Vergleich ist nur noch ein Mittel davon.
   - **Entscheidung:** kein eigener Emulator. Der vorhandene führt genau die Datei aus, die aufs Gerät kommt; ein neuer wäre ungenauer.
+- **[Wunsch]** 2026-12-25 Inhaber, vier Punkte:
+  1. Der Skill soll für **jeden Synthesizer** gehen: Die KI findet selbst heraus, wie das Gerät funktioniert, passt alles an seine Bedienung an und prüft sich selbst.
+  2. Firmware machen soll auch **ohne PC** gehen, gleich auf unserer Webseite, und die KI soll trotzdem testen können.
+  3. Bei „Make your firmware“, Weg „Change an existing one“, nur Firmwares zeigen, die der Nutzer **geliked oder benutzt** hat. Sonst weiß man nicht mehr, was was war.
+  4. Ist die Firmware fertig und der Nutzer zufrieden, soll er gefragt werden, ob **andere sie nutzen dürfen**, und sie mega einfach auf die Seite hochladen können.
+  Punkt 3 und die Annahmestelle für Punkt 4 gehören zur Webseite (andere Session, Wünsche dorthin weitergegeben).
+- **[Vorschau]** Dafür im Skill: `devices/other.md` neu (was ist möglich, Rückweg zuerst, Körper des Geräts, Zwilling, Übertragen). **Zwilling** (`scripts/lib/twin/`): eigener Code
+  plus gezeichnetes Bedienfeld werden zu einem spielbaren Gerät im Rechner; `hand`, `let`, `check`, `page` und der Rest gehen damit wie beim FM-1. `ready` sagt, was am Rechner
+  oder in der Cloud fehlt und welche Adressen freizugeben sind. `others --device NAME` zeigt, was es im Katalog für ein anderes Gerät gibt. `share` packt Firmware, Quellcode, Bilder,
+  Klang und `controls.json` in eine Datei (`share.json`, Format `synthcoders-share/1`), sucht nach privaten Daten und lädt nichts hoch.
+- **[Grenze]** Der Zwilling sagt nicht, ob der echte Prozessor reicht. Geräte ohne offenen Weg hinein bekommen keine Firmware, das sagt der Skill ehrlich. Aufspielen braucht weiter
+  einen Computer mit Chrome oder Edge.
+- **[offen]** Firmware bauen direkt auf der Webseite, ohne eigene KI des Nutzers, hieße: wir zahlen KI und Server je Firmware. Entscheidung des Inhabers. Ohne Kosten für uns geht es über
+  die KI des Nutzers in der Cloud, vom Handy aus; die Webseite startet das und spielt das Ergebnis.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks

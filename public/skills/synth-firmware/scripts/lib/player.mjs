@@ -2,12 +2,11 @@
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import path from "node:path";
-import { ALL_CONTROLS, BUTTONS, KEYS, Machine, RATE, control } from "./machine.mjs";
+import { ALL_CONTROLS, KEYS, LIT, Machine, RATE, control } from "./machine.mjs";
 
-const NAMES = [...BUTTONS, ...KEYS.slice().sort((a, b) => a.k - b.k).map((x) => x.id)];
 const FULL = 0.09, bright = (v) => Math.min(1, v / FULL);                     // (the lights take turns: this much of the time is fully on)
 /** Which lights are on, and how bright (0..1). A light that blinks or has just gone out is in between. */
-export const lit = (lights) => NAMES.map((id, i) => ({ id, v: bright(lights[i]) })).filter((x) => x.v > 0.1);
+export const lit = (lights) => LIT.map((id, i) => ({ id, v: bright(lights[i]) })).filter((x) => x.v > 0.1);
 
 const dice = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; };
 /** Ready ones, to compare with: nothing at all, and all fingers without looking. */
@@ -33,7 +32,7 @@ function perform(m, see, { seconds = 45, late = 200, seed = 1, count = 12 } = {}
     see({
       t, memory, random, press, release, keys: KEYS.map((x) => x.id), controls: ALL_CONTROLS, held: [...up.keys()],
       light: (id) => { const c = control(id); return c.key === undefined ? 0 : bright(lights[c.key]); },
-      pixel: (x, y) => { const v = screen[(y | 0) * 240 + (x | 0)]; return [(v >> 11) << 3, ((v >> 5) & 63) << 2, (v & 31) << 3]; },
+      pixel: (x, y) => { const v = screen[(y | 0) * (screen.w ?? 240) + (x | 0)]; return [(v >> 11) << 3, ((v >> 5) & 63) << 2, (v & 31) << 3]; },
       tap: (id, ms = 90) => { if (up.has(id)) return; press(id); up.set(id, t + ms); }, turn: (id, clicks) => { m.turn(id, clicks); presses.push({ t, id: `${id} ${clicks > 0 ? "+" : ""}${clicks}` }); },
     });
     if (t >= (shots.length * total) / count) shots.push({ fb: m.screen(), label: `${(t / 1000).toFixed(0)} s` });

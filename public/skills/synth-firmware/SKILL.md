@@ -1,6 +1,6 @@
 ---
 name: synth-firmware
-description: Make firmware for a small hardware synth and try it by hand before anyone gets it, starting with the M-VAVE FM-1 (also SMK-37, and a path for other devices). Turns even a clumsy wish into a good game, instrument, toy or tool: a studio for its pictures and sounds, an emulated device to pick up, press, see and measure, other firmware to learn from, and rounds that keep improving it. Also improves and remixes existing firmware. Use it whenever someone wants to make, vibe-code, change, fix, improve, restyle, remix or port something for the FM-1, M-VAVE, Felucca, Dinghy, SLOOP, SMK-37, a .fwsc file or another hackable synth, groovebox or MIDI box, even if they only say "make my synth do something cool", and right after this skill has been installed.
+description: Make firmware for a hardware synth and try it by hand before anyone gets it: the M-VAVE FM-1 (also SMK-37) out of the box, any other synth, groovebox or MIDI box by finding out how it works and building a playable twin of it. Turns even a clumsy wish into a good game, instrument, toy or tool: a studio for its pictures and sounds, an emulated device to pick up, press, see and measure, other firmware to learn from, and rounds that keep improving it. Also improves and remixes existing firmware. Use it whenever someone wants to make, vibe-code, change, fix, improve, restyle, remix or port something for the FM-1, M-VAVE, Felucca, Dinghy, SLOOP, SMK-37, a .fwsc file or another hackable synth, groovebox or MIDI box, even if they only say "make my synth do something cool", and right after this skill has been installed.
 license: CC0-1.0
 ---
 
@@ -8,6 +8,9 @@ license: CC0-1.0
 
 Somebody owns a small machine with keys, knobs, lights, a screen and a speaker, and wants it to be something. Often they say it in five clumsy words. You
 work out what they mean and make the one they would not want to give back. If they want a game, it is a game; if they want a synth, it is one.
+
+**Which machine?** Everything below is written with the FM-1 in hand. For any other one read [devices/other.md](devices/other.md) first: how to find out what is possible, and how to get a twin of it
+into your hands. Then come back; the principles and the rounds are the same. If something is missing on this computer, or you work in the cloud without one: `node scripts/fm1.mjs ready` says what.
 
 There is no recipe in here, because it would make them all alike. There are a few principles, the tools of a studio, the machine in your hands, and
 rounds in which something ordinary becomes something good. The decisions are yours, and they should be decisions: whatever nobody decided looks and
@@ -35,7 +38,7 @@ answers and changes, so that good things keep coming out that nobody has heard i
 
 **It grows with them.** Clear in the first ten seconds, still opening up after four weeks. Something for a party needs little of that; something to make music with lives on it.
 
-**Made for this body.** Not an app on a small screen: 27 lit keys in two rows, knobs without an end, two hands, four centimetres of picture, a tiny speaker. What it
+**Made for this body.** Not an app on a small screen. On the FM-1: 27 lit keys in two rows, knobs without an end, two hands, four centimetres of picture, a tiny speaker. What a machine
 cannot do is a style, if you choose it.
 
 They pull against each other. When two do, the sentence decides.
@@ -102,6 +105,12 @@ A vague wish is enough. Ask only if the answer would change what you build: one 
 means choose. If they are there, show them the three sketches: a picture is easier to answer than a question. Give them something to play as soon as you like it yourself:
 `fm1.mjs page .` writes one file that is the whole machine, with sound. Say in one sentence what to press first. What they feel with it counts more than all of the above.
 
+**If they want to change one that exists,** start from one they know: the one on their synth, one they liked or played. A long list of names tells them nothing. If they cannot
+name it, show two or three pictures and ask which it was.
+
+**When they are happy with it,** ask once: "Do you want others to be able to play it too?" Not before, and a no is a no. If yes, it should take them one more word: you ask which name others should
+see, `fm1.mjs share .` packs everything, you show them the picture and the lines that will be public, and after their yes you do the rest: [references/publish.md](references/publish.md).
+
 ## When you need it
 
 | | |
@@ -109,12 +118,12 @@ means choose. If they are there, show them the three sketches: a picture is easi
 | Pictures: light, material, movement, type | [references/picture.md](references/picture.md) |
 | Sounds and how they sit together | [references/sound.md](references/sound.md) |
 | Hands, music under them, what makes it last | [references/play.md](references/play.md) |
-| What the machine can do, and its traps | [devices/fm-1.md](devices/fm-1.md), before you write code. SMK-37 or another device: [devices/other.md](devices/other.md) |
+| What the machine can do, and its traps | [devices/fm-1.md](devices/fm-1.md), before you write code. SMK-37 or any other device: [devices/other.md](devices/other.md) |
 | Ready parts and what they cost | [references/kit.md](references/kit.md) |
 | More ways to try and measure | [references/test.md](references/test.md) |
 | Changing a firmware that exists | [references/improve.md](references/improve.md) |
 | What the computer needs | [references/setup.md](references/setup.md) |
-| Installing, releasing | [references/publish.md](references/publish.md) |
+| Installing, sharing with others | [references/publish.md](references/publish.md) |
 
 ## What must never happen
 
@@ -122,6 +131,7 @@ means choose. If they are there, show them the three sketches: a picture is easi
   back and the rescue key: references/publish.md.
 - Never touch the bootloader, the flash layout or the update code, and never switch off a check of the build. That part is why every FM-1 can be
   brought back. If the build complains, change your code.
+- Nothing is uploaded or made public without their yes to exactly that.
 - Do not say it works because it compiles. Say what you played, saw and measured, and what only the real device can show.
 - Other people's work stays theirs: learn from it, but take no code, samples, songs, pictures, fonts, logos, names or characters you have no right to, and name the makers
   of what you may use.

@@ -15,6 +15,8 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
                                              the loved ones, says how to play it so that you see why
+  ready                                      is everything here that is needed? If not, exactly what to do about it
+  share  PROJECT --by NAME --line "..."      packs firmware, source, pictures and controls into one file for others. Uploads nothing
   shelf  FW ["steps"] | A.png B.png          your screen, playing, among the loved ones on one table, without names, and how loud and full each one is;
                                              or your sketches (240 x 240), before there is anything to build
   judge  PROJECT [SLUG] --wish "..."          somebody else plays: writes a task for another agent who has never seen it. With a slug: yours and that loved
@@ -44,7 +46,7 @@ Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +1
          "keys" takes 150 ms longer than it says, "tap" 340 ms. For exact timing: hold C4; wait 100; release C4; wait 400
          Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
          PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -52,7 +54,7 @@ import { homedir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { inflateSync } from "node:zlib";
-import { Machine, RATE, crowded } from "./lib/machine.mjs";
+import { ALL_CONTROLS, KEYS, LIT, Machine, RATE, control, crowded, usePanel } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
 import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { png, sheet } from "./lib/picture.mjs";
@@ -60,7 +62,8 @@ import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
 import { all, lit } from "./lib/player.mjs";
 import { look } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
-import { page } from "./lib/page.mjs";
+import { page, twinPage } from "./lib/page.mjs";
+import { buildTwin, panelIn } from "./lib/twin.mjs";
 
 const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
 for (let i = 0; i < args.length; i++) args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
@@ -71,6 +74,8 @@ const hz = (n) => { const m = /^([a-g])(#|b)?(\d)$/i.exec(n); return m ? 440 * 2
 
 function firmware(p) {
   if (!p) throw new Error("Which firmware? Give the .fwsc file.");
+  if (statSync(p).isDirectory() && existsSync(path.join(p, "twin.json"))) p = buildTwin(p);
+  if (p.endsWith(".twin")) { const bytes = readFileSync(p); usePanel(panelIn(bytes).controls); return { file: p, bytes, twin: true }; }
   if (statSync(p).isDirectory()) {
     const found = ["build", "firmware/build", "release", "."].flatMap((d) => existsSync(path.join(p, d)) ? readdirSync(path.join(p, d)).filter((f) => f.endsWith(".fwsc")).map((f) => path.join(p, d, f)) : []);
     if (!found.length) throw new Error(`No .fwsc in ${p}. Build it first.`);
@@ -131,7 +136,7 @@ async function doProbe(fwPath = rest[0], dir = opt.out ?? "preview", full = fals
 
 /** The same steps on a slower and slower processor: how much of it the sound needs. */
 async function doLoad() {
-  const fw = firmware(rest[0]), todo = rest.length > 1 || opt.script ? steps() : parse("tap PLAY; keys F3 A3 C4 E4 G4 B4 D5 G5 for 1500"); let lo = 40, hi = 260;      // hi has gaps or was never tried
+  const fw = firmware(rest[0]); if (fw.twin) throw new Error("A twin runs on this computer: how much of the real processor it takes, only the real one or its maker's simulator tells. Count it: see devices/other.md"); const todo = rest.length > 1 || opt.script ? steps() : parse("tap PLAY; keys F3 A3 C4 E4 G4 B4 D5 G5 for 1500"); let lo = 40, hi = 260;      // hi has gaps or was never tried
   const clean = async (mhz) => { const m = await Machine.boot(fw.bytes, { mhz, chip: opt.chip }); m.run(2500); const was = m.starved; play(m, todo); return m.starved === was && !m.halted; };
   if (!(await clean(240))) hi = 260; else { hi = 240; while (hi - lo > 5) { const mid = Math.round((lo + hi) / 10) * 5; if (await clean(mid)) hi = mid; else lo = mid; } }
   say(hi > 240 ? "The sound has gaps even at 240 MHz: too much work for the processor." : `These steps need ${hi} of 240 MHz (${Math.round(hi / 2.4)} %). ${hi > 160 ? "Too much: what the sound takes is missing for the picture and the knobs. Stay under 160." : "Good: up to 160 the picture stays quick."}`);
@@ -205,12 +210,32 @@ async function doPage() {
   if (!rest.length) rest.push(".");
   const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
   const synths = list.map((s) => ({ ...s, dir: statSync(s.dir).isDirectory() ? s.dir : undefined, bytes: firmware(s.firmware ?? s.dir).bytes }));
-  const html = await page(synths, { title: opt.title, lang: opt.lang, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
+  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
   const out = opt.out ?? "preview/play.html"; await save(path.dirname(out), path.basename(out), html);
   say(`Page: ${out} (${(html.length / 1e6).toFixed(1)} MB). Open it in a browser and play.`);
 }
 
+/** A twin of another synth: does every control answer, does it survive wild hands, does it keep what it should. */
+async function checkTwin(fw, dir) {
+  const m = await Machine.boot(fw.bytes), bad = [], hint = [], mute = [], phrase = LIT.filter((id) => KEYS.some((k) => k.id === id)).slice(0, 3); m.run(1500); const wake = m.run(1500), same = (a, b, eps) => a.length === b.length && a.every((v, i) => Math.abs(v - b[i]) <= eps);
+  say(`Awake: ${measure(wake).sounding ? "it plays by itself" : "silent"}. ${ALL_CONTROLS.length} controls.`);
+  for (const id of ALL_CONTROLS) {
+    const c = control(id), idle = m.save(), turn = c.enc !== undefined, see = [];
+    for (const busy of [false, true]) {
+      m.restore(idle); if (busy) { phrase.filter((k) => k !== id).forEach((k) => m.press(k)); m.run(60); } const from = m.save(), look = () => { const s = m.run(500); return { s, fb: m.screen(), l: m.lights() }; }, a = look();
+      m.restore(from); if (turn) for (let i = 0; i < 12; i++) { m.turn(id, m.at?.[c.enc] > 900 ? -4 : 4); m.run(0.1); } else m.press(id); const b = look();
+      if (!same(a.fb, b.fb, 0)) see.push("screen"); if (!same(a.l, b.l, 0.002)) see.push("light"); if (!same(a.s, b.s, 0.002)) see.push("sound");
+    }
+    m.restore(idle); if (!see.length) mute.push(id); say(`  ${id.padEnd(14)} ${[...new Set(see)].join(", ") || "nothing"}`); if (m.halted) break;
+  }
+  if (mute.length) hint.push(`No answer after half a second, idle and with keys held: ${mute.join(", ")}. Right for a stopped recorder, wrong for most others.`);
+  const [wild] = await all(["masher"], { bytes: fw.bytes, options: { seconds: 20, count: 6 } }), w = measure(wild.sound); say(`Everything at once: ${words(w)}`); if (wild.halted || m.halted) bad.push("It crashes."); if (w.clipped > 1) bad.push(`It clips when played hard (${w.clipped.toFixed(0)} ms).`);
+  for (const f of w.sounding ? faults(wild.sound) : []) if (!/clips/.test(f)) hint.push(`Everything at once: ${f}.`);
+  m.power(); m.run(1500); if (m.halted) bad.push("It crashes when it is switched off and on again."); if (!existsSync(path.join(dir, "controls.json"))) hint.push("There is no controls.json: page has nothing to explain.");
+  say(); for (const h of hint) say(`Measured: ${h}`); for (const b of bad) say(`FIX:      ${b}`); say(`\n${bad.length ? `Not ready: ${bad.length} to fix.` : "Nothing is broken here."} What only the real one can tell: whether its processor and memory are enough, how fast its screen is, how its knobs feel.`); if (bad.length) process.exitCode = 1;
+}
 async function doCheck() {
+  { const fw = firmware(rest[0] ?? "."); if (fw.twin) return checkTwin(fw, rest[0] ?? "."); }
   const dir = rest[0] ?? ".", has = (...f) => f.map((x) => path.join(dir, x)).find(existsSync);
   const r = await doProbe(dir, opt.out ?? path.join(dir, "preview"), true), bad = [...r.problems], hint = [...r.notes];
   if (r.rows.length) {
@@ -392,7 +417,7 @@ Do not guess from the descriptions and do not be kind. Answer:
 const CACHE = path.join(homedir(), ".cache", "synth-firmware"), get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com";
 async function catalog() {
   const list = path.join(CACHE, "catalog.json"); if (!existsSync(list) || Date.now() - statSync(list).mtimeMs > 864e5) await save(CACHE, "catalog.json", await (await get(`${site}/api/catalog`)).text());
-  return JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => f.device === (opt.device ?? "fm-1") && f.install);
+  return JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => opt.device && opt.device !== "fm-1" ? `${f.brand}/${f.device}`.includes(opt.device.toLowerCase()) : f.device === "fm-1" && f.install);
 }
 async function fetchOne(one) {
   const file = path.join(CACHE, "others", `${one.slug}.fwsc`), sum = (b) => createHash("sha256").update(b).digest("hex");
@@ -431,9 +456,42 @@ async function doShelf() {
   say(`\nLook first, as somebody who has a minute: which one do you want to press? Which look like somebody's evening project? Then find yours.\n\n   as loud as   on the small speaker   bass/low/mid/high %   bright   wide`);
   for (const [i, x] of items.entries()) if (!x.r.sounding) say(`${String.fromCharCode(65 + i)}  ${x.slug}`); else say(`${String.fromCharCode(65 + i)}  ${x.r.loudness.toFixed(1).padStart(6)} dB   ${(x.r.loudness + x.r.small).toFixed(1).padStart(8)} dB            ${x.r.bands.join("/").padEnd(18)} ${String(Math.round(x.r.brightness)).padStart(6)} Hz  ${x.r.width.toFixed(2)}   ${x.slug}`);
 }
+/** Is everything here that is needed? If not: exactly what, and what the person has to do for it. */
+async function doReady() {
+  const run = (c, a) => spawnSync(c, a, { encoding: "utf8" }), miss = [], good = [], py = run("python3", ["-c", "import PIL, numpy; print(PIL.__version__, numpy.__version__)"]);
+  Number(process.versions.node.split(".")[0]) >= 20 ? good.push(`Node ${process.versions.node}`) : miss.push("Node 20 or newer");
+  py.status === 0 ? good.push(`Python with Pillow and numpy`) : miss.push(run("python3", ["--version"]).status === 0 ? "pip3 install Pillow numpy" : "Python 3, then: pip3 install Pillow numpy");
+  const tool = process.env.JIELI_TOOLCHAIN ?? path.join(homedir(), ".jieli"), emu = process.env.FM1_EMU_WASM ?? path.join(CACHE, "fm1_web.wasm"), need = [];
+  if (existsSync(tool)) good.push("the chip's compiler"); else need.push(["pkgman.jieliapp.com", "https://pkgman.jieliapp.com/s/linux-toolchain", "the chip's compiler, 80 MB"], ["codeload.github.com", "https://codeload.github.com/zvenson/dinghy/tar.gz/refs/tags/v0.6.1", "the base every firmware stands on"], ["gitee.com", "https://gitee.com/Jieli-Tech/fw-AC79_AIoT_SDK", "three small files of the maker's SDK"]);
+  if (existsSync(emu)) good.push("the emulated FM-1"); else need.push(["synthcoders.com", "https://synthcoders.com/emu/fm1_web.wasm", "the emulated FM-1, 4 MB, and what others made"]);
+  need.push(["pypi.org", "https://pypi.org/simple/ziglang/", "only for other synths: the compiler for a twin"]);
+  const closed = (await Promise.all(need.map(async (n) => { try { const r = await fetch(n[1], { method: "HEAD", redirect: "follow", signal: AbortSignal.timeout(15000) }); return r.status === 403 || r.status === 407 ? n : null; } catch { return n; } }))).filter(Boolean);
+  if (process.platform === "win32") miss.push("Windows: work inside WSL (wsl --install)"); if (process.platform === "darwin" && !existsSync(tool)) miss.push("Mac: Docker has to be running, the compiler is a Linux program");
+  for (const g of good) say(`Here:     ${g}`); for (const m of miss) say(`MISSING:  ${m}`); for (const c of closed) say(`CLOSED:   ${c[0]} cannot be reached from here (${c[2]})`);
+  if (closed.length) say(`\nIn a cloud session the person opens the environment's settings, network access, and allows: ${closed.map((c) => c[0]).join(", ")}. If you have a tool that proposes this change, use it: then they only have to say yes. On a computer: a firewall or no network.`);
+  say(miss.length || closed.length ? "" : "\nEverything is here."); if (miss.length || closed.some((c) => c[0] !== "pypi.org")) process.exitCode = 1;
+}
+/** One package with everything others need: the firmware, its source, pictures, what to press. Nothing leaves this computer. */
+async function doShare() {
+  const dir = rest[0] ?? ".", fw = firmware(dir), out = opt.out ?? path.join(dir, "share"), bad = [], read = (f) => existsSync(path.join(dir, f)) ? readFileSync(path.join(dir, f), "utf8") : "", c = read("controls.json") ? JSON.parse(read("controls.json")) : {}, name = c.name ?? "";
+  const line = opt.line ?? "", by = opt.by ?? "", lic = ["LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING"].map(read).find(Boolean) ?? "";
+  if (!name) bad.push("controls.json needs a name."); if (!c.start) bad.push("controls.json needs \"start\": what to press first."); if (!line) bad.push("--line \"what it is, in one sentence\" is missing."); if (!by) bad.push("--by \"name\" is missing: ask the person which name others should see. It need not be the real one."); if (!lic) bad.push("There is no LICENSE file.");
+  if (bad.length) { for (const b of bad) say(`FIX:      ${b}`); process.exitCode = 1; return; }
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), at = path.join(out, slug); rmSync(at, { recursive: true, force: true }); mkdirSync(path.join(at, "source"), { recursive: true });
+  const m = await Machine.boot(fw.bytes); m.run(2500); const wake = m.screen(), { sound, log } = play(m, parse(rest.slice(1).join("\n") || (fw.twin ? "wait 1500" : "tap PLAY; wait 2000; keys C4 E4 G4 for 1200"))); if (m.halted) throw new Error("It crashes. Nothing to share yet.");
+  const pics = [wake, ...log.filter((l) => l.v !== "wait").map((l) => l.screen)].slice(0, 5); for (const [i, fb] of pics.entries()) { const w = fb.w ?? 240, h = fb.h ?? 240, rgb = new Uint8Array(w * h * 3); for (let k = 0; k < w * h; k++) { rgb[3 * k] = (fb[k] >> 11) * 255 / 31; rgb[3 * k + 1] = (fb[k] >> 5 & 63) * 255 / 63; rgb[3 * k + 2] = (fb[k] & 31) * 255 / 31; } writeFileSync(path.join(at, `screen-${i + 1}.png`), png(w, h, rgb, 3)); }
+  const p = m.panel([]); writeFileSync(path.join(at, "synth.png"), png(p.w, p.h, p.data, 4)); writeFileSync(path.join(at, "sound.wav"), wav(sound)); writeFileSync(path.join(at, `${slug}${path.extname(fw.file)}`), fw.bytes); writeFileSync(path.join(at, "controls.json"), JSON.stringify(c, null, 1));
+  const skip = /(^|\/)(\.git|build|preview|share|node_modules|__pycache__|\.env[^/]*|sketches)(\/|$)|\.(fwsc|twin|pem|key)$|\.DS_Store$/, files = []; const walk = (d) => { for (const f of readdirSync(path.join(dir, d), { withFileTypes: true })) { const q = d ? `${d}/${f.name}` : f.name; if (skip.test(q)) continue; if (f.isDirectory()) walk(q); else if (f.isFile()) { files.push(q); mkdirSync(path.dirname(path.join(at, "source", q)), { recursive: true }); writeFileSync(path.join(at, "source", q), readFileSync(path.join(dir, q))); } } }; walk("");
+  const secret = files.filter((f) => !/^(firmware\/(hal|src\/screen_mirror)|tools|assets)\/|^LICEN/.test(f)).filter((f) => statSync(path.join(dir, f)).size < 400000).flatMap((f) => { const t = readFileSync(path.join(dir, f), "utf8"), hit = /(ghp_|github_pat_|sk-[A-Za-z0-9]{16}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)/.exec(t) ?? /\/(?:Users|home)\/(?!user\b|runner\b)[A-Za-z][\w.-]+/.exec(t) ?? /[\w.+-]+@(?:gmail|outlook|hotmail|icloud|gmx|web|yahoo|proton)[\w.]*/.exec(t); return hit ? [`${f}: ${hit[0].slice(0, 28)}`] : []; });
+  writeFileSync(path.join(at, "share.json"), JSON.stringify({ format: "synthcoders-share/1", name, slug, device: fw.twin ? panelIn(fw.bytes).device : "m-vave/fm-1", line, start: c.start, by, license: /GNU GENERAL PUBLIC LICENSE\s+Version 3/.test(lic) ? "GPL-3.0" : lic.split("\n").find((l) => l.trim())?.trim().slice(0, 60), remixOf: opt.of, firmware: `${slug}${path.extname(fw.file)}`, sha256: createHash("sha256").update(fw.bytes).digest("hex"), screens: pics.map((_, i) => `screen-${i + 1}.png`) }, null, 1));
+  const zip = path.join(out, `${slug}.zip`); rmSync(zip, { force: true }); const z = spawnSync("python3", ["-m", "zipfile", "-c", path.resolve(zip), slug], { cwd: out, encoding: "utf8" }); if (z.status) throw new Error(z.stderr);
+  say(`Package:  ${zip} (${(statSync(zip).size / 1024).toFixed(0)} KB): the firmware, ${files.length} source files, ${pics.length} pictures, sound, controls.json, share.json`); say(`Public would be: "${name}" by ${by}. ${line} License ${JSON.parse(readFileSync(path.join(at, "share.json"), "utf8")).license}.`);
+  for (const x of secret) say(`LOOK:     this would become public, and looks private: ${x}`); say("Nothing has been uploaded. Show the person the picture and these lines, and ask."); if (secret.length) process.exitCode = 1;
+}
 async function doOthers() {
   const all = await catalog(), stars = (f) => f.github?.stars ?? 0, words = rest.map((w) => w.toLowerCase());
   const one = words.length === 1 && all.find((f) => f.slug === words[0]);
+  if (one && !one.install) { say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}\nIt cannot be played from here. Read how it gets onto the device and how it is built: the way in is what you need from it.`); return; }
   if (one) {
     const file = await fetchOne(one);
     say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}`);
@@ -442,13 +500,14 @@ async function doOthers() {
     else say(`\nLook up how it is played${one.links?.manual ? " (manual)" : " (its page)"} before you judge it: silence often only means that nothing has been written into it yet.\n  ${go("wait 1500; tap PLAY; wait 4000; keys C4 for 900")}`);
     return;
   }
-  if (!words.length) { say("Loved ones, with scenes that show how they are played:"); for (const [slug, x] of Object.entries(loved())) { const f = all.find((y) => y.slug === slug); if (f) say(`  ${slug.padEnd(16)} ${x.kind.padEnd(44)} ${f.description}`); } say("\nEverything, the best known first:"); }
+  const other = opt.device && opt.device !== "fm-1"; if (other && !all.length) { const every = JSON.parse(readFileSync(path.join(CACHE, "catalog.json"), "utf8")).firmwares, n = {}; for (const f of every) n[`${f.brand}/${f.device}`] = (n[`${f.brand}/${f.device}`] ?? 0) + 1; say(`Nothing known for "${opt.device}". These machines have something:\n${Object.entries(n).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} (${v})`).join(", ")}`); return; }
+  if (!words.length && !other) { say("Loved ones, with scenes that show how they are played:"); for (const [slug, x] of Object.entries(loved())) { const f = all.find((y) => y.slug === slug); if (f) say(`  ${slug.padEnd(16)} ${x.kind.padEnd(44)} ${f.description}`); } say("\nEverything, the best known first:"); }
   const hit = all.filter((f) => words.every((w) => `${f.name} ${f.category} ${f.description}`.toLowerCase().includes(w))).sort((a, b) => stars(b) - stars(a));
   if (!hit.length) { say(`Nothing with "${rest.join(" ")}". Kinds: ${[...new Set(all.map((f) => f.category))].join(", ")}`); return; }
   for (const f of hit.slice(0, Number(opt.count ?? 25))) say(`${String(stars(f)).padStart(5)}  ${f.slug.padEnd(20)} ${f.category.padEnd(12)} ${f.description}`);
   say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
 }
 
-const run = { hand: doHand, hear: doHear, shelf: doShelf, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { hand: doHand, hear: doHear, shelf: doShelf, ready: doReady, share: doShare, let: doLet, versus: doVersus, others: doOthers, judge: doJudge, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

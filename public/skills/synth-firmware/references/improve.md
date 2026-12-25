@@ -1,5 +1,7 @@
 # Changing a firmware that exists
 
+**Which one?** One they know: it is on their synth, they liked it, they played it. `others SLUG` for its picture and its source. Do not read them a list.
+
 **Pick it up first,** unchanged: `node scripts/fm1.mjs hand THEIR.fwsc "..."`. The person likes something about it, otherwise they would not ask. Find out what, ask
 what bothers them, and leave alone what they already have in their fingers.
 

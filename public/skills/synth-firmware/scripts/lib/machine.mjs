@@ -5,6 +5,7 @@ import { existsSync } from "node:fs";
 import { homedir } from "node:os";
 import path from "node:path";
 import { gunzipSync, gzipSync } from "node:zlib";
+import { Twin, find, isTwin } from "./twin.mjs";
 
 export const RATE = 44100;
 const SOURCES = ["https://synthcoders.com/emu/fm1_web.wasm", "https://joakimeriksson.github.io/fm1-emu/fm1_web.wasm"];
@@ -33,16 +34,25 @@ export async function coreBytes() {
 }
 
 // ---- the panel by name. Ids as on synthcoders.com's device drawing (controls.json uses the same ones).
-export const BUTTONS = ["oct_down", "oct_up", "fx", "sel", "env", "lfo", "edit", "glo", "home", "save", "arp", "seq", "play", "rec"];
-export const ENCODERS = { select: 0, algorithm: 1, knob1: 2, knob2: 3, knob3: 4, knob4: 5, presets: 6 };
+export let BUTTONS = ["oct_down", "oct_up", "fx", "sel", "env", "lfo", "edit", "glo", "home", "save", "arp", "seq", "play", "rec"];
+export let ENCODERS = { select: 0, algorithm: 1, knob1: 2, knob2: 3, knob3: 4, knob4: 5, presets: 6 };
 const NOTES = ["c", "c#", "d", "d#", "e", "f", "f#", "g", "g#", "a", "a#", "b"];
 const WHITE = [], BLACK = [];
 for (let k = 0; k < 27; k++) (NOTES[(53 + k) % 12].length === 1 ? WHITE : BLACK).push(k);
-export const KEYS = [...WHITE.map((k, i) => ({ id: `w${i + 1}`, k })), ...BLACK.map((k, i) => ({ id: `b${i + 1}`, k }))];
-export const ALL_CONTROLS = [...BUTTONS, ...Object.keys(ENCODERS), "master", ...KEYS.map((x) => x.id)];
+export let KEYS = [...WHITE.map((k, i) => ({ id: `w${i + 1}`, k })), ...BLACK.map((k, i) => ({ id: `b${i + 1}`, k }))];
+export let ALL_CONTROLS = [...BUTTONS, ...Object.keys(ENCODERS), "master", ...KEYS.map((x) => x.id)];
+/** The controls that have a light, in the order of lights(). */
+export let LIT = [...BUTTONS, ...KEYS.slice().sort((a, b) => a.k - b.k).map((x) => x.id)];
+let twin = null;
+/** From here on the names are those of another synth (twin.mjs). */
+export function usePanel(controls) {
+  twin = controls; const is = (...k) => controls.filter((c) => k.includes(c.kind)).map((c) => c.id);
+  BUTTONS = is("button"); KEYS = is("key", "pad").map((id, k) => ({ id, k })); ENCODERS = Object.fromEntries(is("dial", "knob", "fader").map((id, i) => [id, i])); ALL_CONTROLS = controls.map((c) => c.id); LIT = ALL_CONTROLS;
+}
 
 /** What a name means: { key: matrix id } for buttons and keys, { enc } for knobs, { pot }. Notes work too: C4, F#3, B4 (b4 is the fourth black key). */
 export function control(name) {
+  if (twin) { const c = find(twin, name), i = twin.indexOf(c); return c.kind === "dial" || c.kind === "knob" || c.kind === "fader" ? { enc: i } : { key: i }; }
   const n = name.toLowerCase().replace("oct-", "oct_down").replace("oct+", "oct_up").replace("algo", "algorithm").replace("algorithmrithm", "algorithm").replace(/^preset$/, "presets");
   if (BUTTONS.includes(n)) return { key: BUTTONS.indexOf(n) };
   if (n in ENCODERS) return { enc: ENCODERS[n] };
@@ -71,6 +81,7 @@ export function crowded(said) {
 export class Machine {
   /** mhz: the emulated clock. 240 is the FM-1's; less finds out how much room the sound has. */
   static async boot(pkg, { mhz = 240, chip = "p25q80" } = {}) {
+    if (isTwin(pkg)) return Twin.boot(pkg);
     const m = new Machine();
     Machine.module ??= await WebAssembly.compile(await coreBytes());
     m.mhz = mhz; m.chip = chip; m.pkg = pkg; m.samples = 0; m.missed = 0; m.pot = 1023; m.lit = new Float32Array(41);
@@ -182,6 +193,7 @@ export class Machine {
     const size = Buffer.alloc(4); size.writeUInt32LE(head.length); return gzipSync(Buffer.concat([size, head, ...this.compiled.map((c) => c[3]), memory]), { level: 1 });
   }
   static async thaw(pkg, file, options) {
+    if (isTwin(pkg)) return Twin.thaw(pkg, file);
     const m = await Machine.boot(pkg, options), all = gunzipSync(file), n = all.readUInt32LE(0), head = JSON.parse(all.subarray(4, 4 + n).toString()); let at = 4 + n;
     for (const [a, b, c, length] of head.code) { m.compile(a, b, c, all.subarray(at, at + length)); at += length; }
     const more = head.memory - m.x.memory.buffer.byteLength; if (more > 0) m.x.memory.grow(Math.ceil(more / 65536));

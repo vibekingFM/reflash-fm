@@ -5,6 +5,7 @@
 //   play C4 D4 G4 every 250  one key after the other
 //   turn KNOB1 +12           twelve clicks to the right, as fast as a hand does it
 //   hold FX / release FX     for combinations; keys too, several at once: hold C4 E4. In time: hold C3; wait 1500; shot held; release C3
+//   set CUTOFF 700           a knob or fader with an end, 0 to 1023 (only on a twin of another synth)
 //   wait 500 · master 600 (0..1023) · midi 90 3C 64
 //   tempo 120                from here on lengths may be in beats: keys C3 for 2b, play C4 E4 every 0.5b, wait 4b
 //   beat 16                  wait until the 16th beat after the last tap on PLAY: what follows lands in time
@@ -30,6 +31,7 @@ export function parse(text) {
     else if (v === "play") [s.names, s.ms = 250] = until("every");
     else if (v === "hold" || v === "release") s.names = rest;
     else if (v === "turn") { s.names = rest.slice(0, 1); s.n = number(rest[1], "the number of clicks"); }
+    else if (v === "set") { s.names = rest.slice(0, 1); s.n = number(rest[1], "the position (0..1023)"); }
     else if (v === "wait") s.ms = number(rest[0], "the time in ms");
     else if (v === "tempo") tempo = number(rest[0], "the beats per minute");
     else if (v === "beat") s.at = number(rest[0], "the beat") * 60000 / tempo;
@@ -61,6 +63,7 @@ export function play(machine, steps, { slice = Infinity, onSlice } = {}) {
     else if (s.v === "hold") { s.names.forEach(down); run(120); }
     else if (s.v === "release") { s.names.forEach(up); run(120); }
     else if (s.v === "turn") { for (let i = 0; i < Math.abs(s.n); i++) { machine.turn(s.names[0], Math.sign(s.n)); run(14); } run(160); }
+    else if (s.v === "set") { if (!machine.set) throw new Error(`"${s.line}": the knobs of the FM-1 have no end, use turn`); machine.set(s.names[0], s.n); run(60); }
     else if (s.v === "master") { machine.turn("master", s.n); run(60); }
     else if (s.v === "midi") { machine.midi(s.bytes); run(5); }
     else if (s.v === "wait") run(s.ms);
