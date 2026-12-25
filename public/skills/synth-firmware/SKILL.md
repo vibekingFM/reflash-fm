@@ -19,6 +19,8 @@ Three things decide whether it is good, in this order:
 
 A long list of features is none of these. When in doubt, build less and finish it.
 
+All paths here are relative to this skill's own folder. A project made with `new.py` carries its own copy of the test tool.
+
 ## The way
 
 **1. Talk.** You ask, they answer. If the skill was only just installed, or the wish is one sentence, start asking now,
