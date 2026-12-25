@@ -60,7 +60,7 @@ summary{cursor:pointer;padding:12px 6px;font-weight:600}.tabs{display:flex;gap:4
 <script type="module">
 {
 const $=(i)=>document.getElementById(i),esc=(s)=>String(s??'').replace(/[&<>"']/g,(c)=>`&#${c.charCodeAt(0)};`),D=JSON.parse($('data').textContent);
-const KIND={a:'Ohne Skill',b:'Skill davor',c:'Skill neu',d:'Skill davor',e:'Skill neu',f:'Skill neu'},ASP=[['klang','Klang'],['aussehen','Aussehen'],['bedienung','Bedienung'],['idee','Idee']];
+const KIND={a:'Ohne Skill',b:'Skill davor',c:'Skill neu',d:'Skill davor',e:'Skill neu',f:'Skill neu',g:'Skill neu'},ASP=[['klang','Klang'],['aussehen','Aussehen'],['bedienung','Bedienung'],['idee','Idee']];
 const of=(p)=>D.synths.filter((s)=>s.id.startsWith(p.id+'-')),R={},B={};
 $('nav').innerHTML=D.prompts.map((p)=>`<a href="#${p.id}">„${esc(p.text)}“<small id="n-${p.id}"></small></a>`).join('');
 $('main').innerHTML=D.prompts.map((p)=>`<section id="${p.id}"><h2>„${esc(p.text)}“</h2><p>${esc(p.note)}</p><div class="slot" id="slot-${p.id}"></div><div class="cards">${['Ohne Skill','Skill davor','Skill neu'].map((k)=>of(p).find((s)=>KIND[s.id.at(-1)]===k)??k).map((s)=>typeof s==='string'?`<article class="card"><div class="kind">${s}</div><p>Wird gerade gebaut und kommt hier dazu.</p></article>`:`
