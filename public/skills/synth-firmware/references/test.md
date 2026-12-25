@@ -28,7 +28,8 @@ Steps: `tap PLAY`, `keys C4 E4 for 800`, `hold b1 b2` (both at once) ... `releas
 | `share . --by NAME --line "..."` | one package for others, with the source; uploads nothing |
 | `others --device NAME` | what exists for another synth |
 | `hand twin` and all the others | the same with a twin of another synth: [devices/other.md](../devices/other.md) |
-| `live .`, `live . --to FOLDER` | the synth in the browser of the person, new with every build; or the same as files for a link |
+| [the bench](bench.md) | all of these on a web page instead of here: the person plays, you test, nothing installed |
+| `live . --to FOLDER` | the synth as two files, for a link that opens on the bench |
 | `heard`, `heard "..."` | what the person said on the page, and that very moment played again: `heard.png`, `heard-sound.png` |
 | `page .` | `preview/play.html`: everything in one file, to give away |
 

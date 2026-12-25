@@ -501,8 +501,16 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Stattdessen drei Blicke: Skizzen (Bild, Satz, Klang), dann das spielbare Herzstück, dann jede Runde „Good“ oder „Not good“.
 - **[Vorschau]** `live`: der Synth im Browser, während die KI baut; neue Fassungen erscheinen von selbst. „Good/Not good“ auf der Seite schickt den Moment samt allem, was gedrückt wurde, an die KI,
   `heard` spielt ihr genau diesen Moment noch einmal vor. In der Cloud: `page --ask`, dort kopiert der Knopf ein paar Zeilen für den Chat.
-- **[Format]** Link `https://synthcoders.com/play/open#from=ADRESSE/`. Unter der Adresse liegen `about.json` (Format `synthcoders-live/1`: build, firmware, name, line, start, pages, by) und die `.fwsc`.
-  Erlaubt nur `raw.githubusercontent.com` und `localhost`. Alles läuft im Browser des Nutzers, unser Server sieht und speichert nichts. **Die Seite dafür fehlt noch** (heute 404), gehört der Webseiten-Session.
+- **[Format]** Link `https://synthcoders.com/bench/#from=ADRESSE/`. Unter der Adresse liegen `about.json` (Format `synthcoders-live/1`: build, firmware, name, line, start, pages, by) und die `.fwsc`.
+  Erlaubt nur `raw.githubusercontent.com`. Alles läuft im Browser des Nutzers, unser Server sieht und speichert nichts. Geht live, sobald der Branch nach `main` kommt.
+- **[entschieden]** 2026-12-25 Inhaber: Die KI soll **unsere Webseite als Testgerät** benutzen. Man redet normal im Chat mit seiner KI, die Webseite ist nur das Hilfsmittel. Kein Testserver, kein
+  Next.js, kein Emulator auf dem eigenen Rechner, und nichts läuft über unseren Server.
+- **[Vorschau]** Testbank `/bench/` (`public/bench/`, gebaut aus `scripts/bench/` mit `node scripts/bench/build.mjs`, nach jeder Änderung an den Skill-Skripten neu bauen). Der Nutzer wählt einmal den
+  Projektordner (Chrome oder Edge am Computer). Danach erscheint jeder neue Bau von selbst, und die KI testet über Zettel im Ordner: Befehl in `bench/do.txt`, Antwort in `bench/did.txt`, Bilder in `preview/`.
+  Es sind dieselben Werkzeuge wie in `fm1.mjs`, nur im Browser; die Messwerte sind gleich. Safari und Firefox können keinem Ordner folgen, dort öffnet man die Datei von Hand.
+- **[Sicherheit]** Firmware und Werkzeuge laufen in einem Rahmen ohne Herkunft (sandbox): kein Zugriff auf Cookies, Speicher, unsere Seite oder das Netz. Nur die äußere Seite darf an den Ordner und
+  schreibt dort nur in `preview/`, `look/`, `share/` und `bench/`. Links (`/bench/#from=...`) laden nur von `raw.githubusercontent.com`, Texte daraus werden nie als HTML gezeigt.
+- **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks

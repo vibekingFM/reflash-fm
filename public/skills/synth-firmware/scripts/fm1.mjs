@@ -15,7 +15,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
                                              the loved ones, says how to play it so that you see why
-  live   PROJECT [--port 4173]               the synth in the browser while you make it (run it in the background): each new build appears by itself,
+  live   PROJECT [--port 4173]               the synth in the browser while you make it, for browsers that cannot follow a folder at synthcoders.com/bench: each new build appears by itself,
                                              and the person can say "good" or "not good" about a moment. --to FOLDER writes it as files instead
   heard  [FILE | "text they pasted"]         what they said, and the very moment they meant, played again: pictures, sound, what they had touched
   ready                                      is everything here that is needed? If not, exactly what to do about it
@@ -70,7 +70,7 @@ import { about, build, page, twinPage } from "./lib/page.mjs";
 import { buildTwin, panelIn } from "./lib/twin.mjs";
 
 const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
-for (let i = 0; i < args.length; i++) args[i] === "--ask" ? (opt.ask = true) : args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
+for (let i = 0; i < args.length; i++) ["--ask", "--frame"].includes(args[i]) ? (opt[args[i].slice(2)] = true) : args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
 process.stdout.on("error", () => {});                     // (the output was cut off, by "head" for example: go on)
 const say = (s = "") => console.log(s);
 const NOTE = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
@@ -214,9 +214,9 @@ async function doLook() {
 async function doLive() {
   const dir = rest[0] ?? ".", out = opt.out ?? path.join(dir, "preview"), at = Number(opt.port ?? 4173), said = path.join(out, "said"); let last, html = "", bytes = Buffer.alloc(0);
   if (opt.to) {                                              // the same as files, for a place on the web that hands them out
-    const fw = firmware(dir), a = about(fw.bytes, dir, "firmware.fwsc"); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); await save(opt.to, "firmware.fwsc", fw.bytes); await save(opt.to, "about.json", JSON.stringify(a, null, 1)); say(`${opt.to}: about.json and firmware.fwsc (build ${a.build}). Commit and push this folder, then the link is:`);
-    const git = (...x) => spawnSync("git", ["-C", dir, ...x], { encoding: "utf8" }).stdout?.trim() ?? "", repo = /[/:]([\w.-]+\/[\w.-]+?)(?:\.git)?$/.exec(git("remote", "get-url", "origin"))?.[1], top = git("rev-parse", "--show-toplevel"), rel = top ? path.relative(top, path.resolve(opt.to)).split(path.sep).join("/") : opt.to; let open = false; try { open = (await fetch("https://synthcoders.com/play/open", { method: "HEAD" })).ok; } catch { /* no network */ }
-    say(`https://synthcoders.com/play/open#from=https://raw.githubusercontent.com/${repo ?? "OWNER/REPO"}/COMMIT/${rel}/\n(COMMIT: what "git rev-parse HEAD" says after the commit. With the name of a branch the old build can stay for five minutes.)`); if (!open) say("CAREFUL: synthcoders.com does not open links like this yet. Use fm1.mjs page . --ask instead."); return;
+    const fw = firmware(dir), a = about(fw.bytes, dir, "firmware.fwsc"); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); await save(opt.to, "firmware.fwsc", fw.bytes); await save(opt.to, "about.json", JSON.stringify(a, null, 1)); if (process.platform === "browser") return; say(`${opt.to}: about.json and firmware.fwsc (build ${a.build}). Commit and push this folder, then the link is:`);
+    const git = (...x) => spawnSync("git", ["-C", dir, ...x], { encoding: "utf8" }).stdout?.trim() ?? "", repo = /[/:]([\w.-]+\/[\w.-]+?)(?:\.git)?$/.exec(git("remote", "get-url", "origin"))?.[1], top = git("rev-parse", "--show-toplevel"), rel = top ? path.relative(top, path.resolve(opt.to)).split(path.sep).join("/") : opt.to; let open = false; try { open = (await fetch("https://synthcoders.com/bench/", { method: "HEAD" })).ok; } catch { /* no network */ }
+    say(`https://synthcoders.com/bench/#from=https://raw.githubusercontent.com/${repo ?? "OWNER/REPO"}/COMMIT/${rel}/\n(COMMIT: what "git rev-parse HEAD" says after the commit. With the name of a branch the old build can stay for five minutes.)`); if (!open) say("CAREFUL: synthcoders.com does not open links like this yet. Use fm1.mjs page . --ask instead."); return;
   }
   const now = async () => { const fw = firmware(dir); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); const b = build(fw.bytes); if (b !== last) { bytes = fw.bytes; last = b; html = ""; keep(fw, out); say(`${new Date().toTimeString().slice(0, 8)}  build ${b}`); } return about(fw.bytes, dir, "firmware.fwsc"); };
   await now(); const here = [`localhost:${at}`, `127.0.0.1:${at}`], home = "https://synthcoders.com";
@@ -253,7 +253,7 @@ async function doPage() {
   if (!rest.length) rest.push(".");
   const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
   const synths = list.map((s) => ({ ...s, dir: statSync(s.dir).isDirectory() ? s.dir : undefined, bytes: firmware(s.firmware ?? s.dir).bytes }));
-  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, ask: "ask" in opt, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
+  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, ask: "ask" in opt || "frame" in opt, live: opt.frame ? "frame" : undefined, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
   const out = opt.out ?? "preview/play.html"; await save(path.dirname(out), path.basename(out), html);
   say(`Page: ${out} (${(html.length / 1e6).toFixed(1)} MB). Open it in a browser and play.`);
 }

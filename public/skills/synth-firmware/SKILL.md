@@ -82,7 +82,7 @@ Then again, from the sense that hurts most. Two or three times around is usual. 
 
 `hand` is the machine in front of you. You press something, you get back what it looks like now, what the screen did meanwhile and what it sounded like. Look at the pictures, then
 decide what your finger does next. Time stands still between two calls, so you can play even a fast game move by move. `hand . back` takes the last move back:
-play the same moment well, carelessly, or not at all, and see what difference it makes. If something is already running, it also tells you what your touch changed and how far from the beat.
+play the same moment well, carelessly, or not at all, and see what difference it makes. No Node on this computer? The same tools run on a web page: [references/bench.md](references/bench.md). If something is already running, it also tells you what your touch changed and how far from the beat.
 
 `let .` puts somebody else in front of it, in real time: `nobody`, `masher` who hits everything without looking, or a player you write in a few lines, who sees screen and lights a human
 moment late. `versus . "steps"` plays the version before and the new one with the same hands and does not say which is which: keep the better one, also when it is the old one.
@@ -107,9 +107,9 @@ means choose.
 If they are there, make it together, in three looks:
 
 1. **The three sketches,** each a picture, a sentence and a sound. "Which one, or none?" is easier to answer than any question, and a no costs minutes.
-2. **The heart, as soon as it can be played.** Not a mock-up in HTML: what they play in the browser is the real firmware already, and a mock-up promises what the machine cannot do. On their own computer run
-   `fm1.mjs live .` in the background and give them the address: every new build appears there by itself. From the cloud send them `fm1.mjs page . --ask`, one file with the whole machine in it, or a link:
-   [references/setup.md](references/setup.md). Say in one sentence what to press first.
+2. **The heart, as soon as it can be played.** Not a mock-up in HTML: what they play in the browser is the real firmware already, and a mock-up promises what the machine cannot do. They open
+   [synthcoders.com/bench](https://synthcoders.com/bench/) and choose your project folder once: every new build appears there by itself, and you can test on the same page, with nothing installed. From the cloud
+   you send a link or a file: [references/bench.md](references/bench.md). Say in one sentence what to press first.
 3. **Every round after that.** On the page they press "Good" or "Not good" at the moment they mean, with a few words if they like. `fm1.mjs heard` plays you that very moment again, with picture and sound and what they had touched. Take it
    seriously and not literally: "the hat hurts" may be about the level of everything else.
 
@@ -130,6 +130,7 @@ see, `fm1.mjs share .` packs everything, you show them the picture and the lines
 | Hands, music under them, what makes it last | [references/play.md](references/play.md) |
 | What the machine can do, and its traps | [devices/fm-1.md](devices/fm-1.md), before you write code. SMK-37 or any other device: [devices/other.md](devices/other.md) |
 | Ready parts and what they cost | [references/kit.md](references/kit.md) |
+| The synth in the browser, for the person and for you | [references/bench.md](references/bench.md) |
 | More ways to try and measure | [references/test.md](references/test.md) |
 | Changing a firmware that exists | [references/improve.md](references/improve.md) |
 | What the computer needs | [references/setup.md](references/setup.md) |
