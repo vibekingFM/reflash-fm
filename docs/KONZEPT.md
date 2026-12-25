@@ -394,6 +394,13 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.
   Die alten Adressen leitet `public/_redirects` um.
 
+### Skill: nächste Runde
+- **[Wunsch]** 2026-12-25 Inhaber: Der Skill soll noch besser werden und besser getestet. Von den bestbewerteten Firmwares auf
+  thefirmwarehub.com lernen und von anderen Skills (Taste-Skill von Leon Lin). Viele Richtungen anbieten, auch Instrumente, mit denen
+  man fertige Lieder live spielt. Die Bedienung zuerst zu Ende denken, dann bauen.
+- **[entschieden]** 2026-12-25 Jeder Test zeigt dasselbe dreimal nebeneinander: ohne Skill, mit dem Skill davor, mit dem neuen. Der
+  Inhaber spielt und bewertet sie, seine Bewertung verbessert den Skill. Vergleichsstand „davor“ ist der Commit `43b2712`.
+
 ### Skill: Übergabe Premium-Tricks
 Stand 2026-12-25, abgebrochen, damit eine eigene Session weitermacht. Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
@@ -412,7 +419,7 @@ Kein Text des Skills und auch nicht der Starter erwähnt sie.
 | `catch_t` | hört immer mit, behält auf Druck das eben Gespielte und findet das Tempo | Capture (Move), Skip-Back im [SP-404MKII](https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7907879578474123.html) (dort Ton, hier Noten) |
 | `rule`, `fill_vel`, `roll_t` | Schritte mit Bedingung oder Zufall, vier Fills, Wirbel in einem Schritt | Trig Conditions und Retrigs (Digitakt II) |
 
-**Getestet:** alle Funktionen in einem kleinen C-Programm auf dem Rechner (nicht im Repo). Dabei auch: Nach dem Loslassen ist jeder
+**Getestet:** alle Funktionen in einem kleinen C-Programm auf dem Rechner (`scripts/skill-tests/perform.c`). Dabei auch: Nach dem Loslassen ist jeder
 Effekt wieder gleich der laufenden Musik, kein Knacks, ein Stottern wiederholt sich genau. Das Tempo stimmt bei 72 bis 132 BPM in
 1040 von 1040 Versuchen mit bis zu 20 % einer Sechzehntel Wackeln (Abweichung höchstens 4 %); über 135 BPM wird es bei lauter
 gleichmäßigen Vierteln unzuverlässig (bei 147 nur 3 von 20). Die Datei lief außerdem, ganz verdrahtet, in einer Probe-Firmware im
