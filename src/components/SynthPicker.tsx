@@ -89,7 +89,7 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
               }`}
             >
               {m.name}
-              <span className={`font-mono text-xs ${on ? "text-on-accent/75" : "text-fg-3"}`}>{m.devices.length}</span>
+              <span className={`font-mono text-xs ${on ? "text-on-accent" : "text-fg-3"}`}>{m.devices.length}</span>
             </button>
           );
         })}
