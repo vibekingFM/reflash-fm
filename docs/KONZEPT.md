@@ -401,13 +401,19 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** 2026-12-25 Jeder Test zeigt dasselbe dreimal nebeneinander: ohne Skill, mit dem Skill davor, mit dem neuen. Der
   Inhaber spielt und bewertet sie, seine Bewertung verbessert den Skill. Vergleichsstand „davor“ ist der Commit `43b2712`.
 
+- **[Vorschau]** 2026-12-25 Neu im Skill (Branch `claude/synth-skill`): Erst vier verschiedene Richtungen mit ihrer ersten Minute, dann bauen
+  (`references/directions.md`). Lieder live spielen als eigener Baustein (`kit/song.h`, `kit/songs.h`: neun gemeinfreie Melodien, Tasten leuchten
+  vor, die Begleitung folgt der Hand). Tricks teurer Geräte (`references/tricks.md`). Schau-Befehl mit Runden, Vorher/Nachher und
+  Protokoll (`fm1.mjs look`), Polier-Regeln mit Stopp (`references/polish.md`). Hörprüfung ohne Lautsprecher (Übersteuern, Knackser, Matsch, Schärfe).
+- **[Quelle]** Grundsätze, keine Texte, aus [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT), impeccable (Apache-2.0),
+  emilkowalski/skill (MIT) und web-interface-guidelines (MIT): die naheliegende Antwort benennen und ausschließen; Richtungen
+  müssen sich darin unterscheiden, was die Hand tut; Startwerte auswürfeln; ein frischer Betrachter mit wenigen Funden; Korrekturen werden Regeln.
+- **[wichtig]** Test der Lieder: `scripts/skill-tests/song.c`. Regeln des Vergleichs: `scripts/skill-tests/dreifach-test.md`.
+
 ### Skill: Übergabe Premium-Tricks
-Stand 2026-12-25, abgebrochen, damit eine eigene Session weitermacht. Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
+Stand 2026-12-25, von der nächsten Session übernommen und fertig verdrahtet (siehe „nächste Runde“). Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
 bis sie wirklich zufrieden ist.
-
-**Fertig:** nur `kit/perform.h` (neue Projekte bekommen die Datei schon, `new.py` nennt sie in der Lizenzliste). **Noch nicht verdrahtet:**
-Kein Text des Skills und auch nicht der Starter erwähnt sie.
 
 | In `perform.h` | Was es tut | Vorbild |
 | --- | --- | --- |
@@ -430,30 +436,15 @@ Emulator: Tempo 100 erkannt, Wechsel wartet und landet, alle sechs Effekte im Kl
 (auf etwa 10 genau). Der Ringspeicher kostet 59 KB Pool, danach bleiben im Starter 33 KB. Alles zusammen 2,5 KB RAM und
 4,5 KB Code. Starter mit PLAY, Stottern, Filterfahrt und Dreiklang: 140 von 240 MHz.
 
-**Fehlt noch vom Plan:**
-- **Drei Umbauten außerhalb von `perform.h`:** (1) Jede Note behält ihren Klang bis zum Ende, auch wenn PRESETS weiterschaltet: `note_t` in
-  `voices.h` bekommt einen eigenen Zeiger auf den Patch, und `band_room` regelt den Hall am Eingang statt am Ausgang, sonst springt die Fahne.
-  Daran scheiterte sogar der Moog One ([Sound on Sound](https://www.soundonsound.com/reviews/moog-one?page=3)). (2) `band.drift`: langsame,
-  je Stimme andere Abweichung von Tonhöhe, Filter und Hüllkurve wie der Vintage-Knopf im
-  [Prophet-5](https://analoguehaven.com/sequential/prophet-5/manual.pdf). (3) Hall einfrieren (Eingang zu, kein Verlust; dafür in `hall` runden statt abschneiden).
-- **`references/tricks.md`:** je Trick Hand, Klang, warum es teuer wirkt, das entscheidende Detail, Bedienelement, Funktion. Hauptsatz: zwei
-  oder drei passende auswählen und fertig machen, nie abhaken. Dazu, welcher Trick zu welcher Art Instrument passt.
-- **Verdrahten:** SKILL.md (Schritt 2 nennt die Tricks in CONCEPT.md, Schritt 4), instrument.md, fm-1.md, Starter (PRESETS wechselt bei
-  laufendem PLAY auf der Eins mit sichtbarem Warten, FX halten = Fill).
-- **Schau-Schleife:** `fm1.mjs look PROJEKT`. Idee: Jede Zeile einer kleinen Textdatei ist ein Bild und startet frisch vom Aufwachen, so
-  bleiben Runden vergleichbar. Je Runde `look/NN/` mit `sheet.png`, Seiten, Bewegungsstreifen, vorher/nachher und einer Kopie der
-  Quellen (zurück ohne Git), dazu eine Zeile in `look/LOG.md`. Stopp frühestens nach sechs Runden, wenn ein frischer
-  Betrachter zweimal hintereinander nichts findet; `check` weist darauf hin, wenn das fehlt. Regeln fürs Polieren in `references/polish.md`,
-  `look/` in `kit/project/DOTgitignore`.
-- **Beweis-Instrument:** Vorschlag „Ringbahn“, eine Modelleisenbahn von oben. Eine Runde ist ein Takt, eine gestellte Weiche ist der
-  wartende Wechsel, der Tunnel der Filter, die Bremse der Tonband-Stopp, ein Schattenzug fährt währenddessen im Takt weiter, und was man
-  gespielt hat, hängt als Wagen am Zug.
+**Aus dem Plan umgesetzt (2026-12-25, Branch `claude/synth-skill`):** eigener Klang je Note bis zum Ende, Hall am Eingang geregelt, `band.drift`,
+`hall_hold`, `references/tricks.md`, `references/polish.md`, `fm1.mjs look`, verdrahteter Starter. **Offen:** das Beweis-Instrument „Ringbahn“, eine
+Modelleisenbahn von oben (eine Runde ist ein Takt, eine gestellte Weiche der wartende Wechsel, der Tunnel der Filter).
 
 **Verworfen:** Ton-Looper und Resampling (25 Sekunden Stereo brauchen über 4 MB, der Pool hat 336 KB).
 
 **Fallen:** `punch_clock` muss in `app_tick` stehen, bevor die Trommeln schlagen, sonst fehlt der Schleife der Anschlag. `later` muss an zwei Stellen gerufen
-werden (im Takt und, wenn PLAY aus ist, einmal je Block). `perform.h` gehört hinter `music.h` und vor `panel.h`. In fm-1.md
-stimmt „The starter leaves about 190 KB“ nicht: Mit Hall, Echo und Chorus bleiben 90 KB. Der Starter allein braucht mit PLAY und acht
+werden (im Takt und, wenn PLAY aus ist, einmal je Block). `perform.h` gehört hinter `music.h` und vor `panel.h`. Mit Hall, Echo und Chorus
+bleiben 90 KB Pool. Der Starter allein braucht mit PLAY und acht
 Tasten schon 180 MHz.
 
 ### Hörproben

@@ -17,7 +17,8 @@ Three things decide whether it is good, in this order:
 2. **How it sounds.** Full, balanced, alive, never harsh by accident. Every preset earns its place.
 3. **How it looks.** One picture with an idea of its own, readable from an arm's length, that shows what is being heard.
 
-A long list of features is none of these. When in doubt, build less and finish it.
+A long list of features is none of these. When in doubt, build less and finish it. And the first idea is everybody's first idea: yours
+should be recognisable from across the room and in the first two seconds of its sound.
 
 All paths here are relative to this skill's own folder. A project made with `new.py` carries its own copy of the test tool.
 
@@ -28,36 +29,33 @@ in their language: read [references/talk.md](references/talk.md) first. Two to f
 concrete instrument and build after their yes. If they say "just do something" or cannot be asked, decide yourself, say
 in three sentences what it will be, and build that.
 
-**2. Decide.** Before any code, write `CONCEPT.md` in the project, half a page:
-  - the one sentence that makes someone want to try it
-  - the first ten seconds: what they press, what they hear, what they see
-  - a job for every control (the table in [references/instrument.md](references/instrument.md))
-  - the world it lives in: place, light, material, typeface, three to five colours
-  - what you leave out
-
-  If the wish leaves much open, run `node scripts/spark.mjs` for a few unlikely starting points. Without that, the same
-  dark screen with neon lines and the same minor pentatonic pad come out every time, because they are the first idea of
-  every AI. Yours should be recognisable from across the room.
+**2. Think it through to the end, before any code and before the pitch.** Read [references/directions.md](references/directions.md):
+name the obvious answer, then find four directions that differ in what the hand does (`node scripts/spark.mjs` for grit), write the
+first minute of each, be hard on them, choose one. After their yes write it into `CONCEPT.md` in the project, one page: the sentence, the
+first minute, a job for every control ([references/instrument.md](references/instrument.md)), what changes over time, two or three
+tricks from expensive machines ([references/tricks.md](references/tricks.md)), the world it lives in, what you leave out.
 
 **3. Set up.** `python3 scripts/new.py "Name" FOLDER --colour "#RRGGBB"` makes a complete project under its own name that
 builds in two seconds. What it needs on which computer: [references/setup.md](references/setup.md). For an existing
 firmware or another device see the table below.
 
-**4. Build, in this order:** the sound and what the keys do, then all controls, then the picture. Read
-[devices/fm-1.md](devices/fm-1.md) (the machine and its limits), [references/sound.md](references/sound.md) before the
-sound and [references/screen.md](references/screen.md) before the picture. After each part, play it:
+**4. Build, in this order:** the first minute with plain sounds (is it fun in the hand? if not, back to 2), then the sound, then all
+controls and the tricks, then the picture. Read [devices/fm-1.md](devices/fm-1.md) (the machine and its limits) at the start,
+[references/sound.md](references/sound.md) before the sound and [references/screen.md](references/screen.md) before the picture. After each part, play it:
 
 ```sh
 ./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; keys C4 E4 G4 for 1500; tap PLAY; wait 4000"
 ```
 
-  It answers with numbers per note, `sheet.png` (the screen after every step; with `shot name` in it only those) and `sound.png` (the sound as a picture).
-  **Open both images.** You cannot hear, but you can see silence, clicks, mud and harshness once you know what to look for.
+It answers with numbers per note, what an ear would complain about ("Hear"), `sheet.png` (the screen after every step; with `shot name`
+in it only those) and `sound.png` (the sound as a picture). **Open both images.** You cannot hear, but you can see silence, clicks, mud
+and harshness once you know what to look for.
 
-**5. Loop until it is good.** `node tools/fm1/fm1.mjs check .` presses and turns everything the way a curious stranger
-would and says what is dead, silent, stuck, too loud or too slow. That is the floor, not the goal. Then go through
-[references/check.md](references/check.md), change what is weakest, and go round again. Expect at least three rounds;
-the first version that works is never the good one.
+**5. Polish in rounds until somebody else finds nothing more.** `node tools/fm1/fm1.mjs check .` presses and turns everything the way a
+curious stranger would and says what is dead, silent, stuck, too loud or too slow. That is the floor. Then `fm1.mjs look .`: the same views
+every round, before and after, three weakest points, fix, again. At least six rounds, and the end only when a fresh player who knows
+nothing about it says "clean" twice in a row: [references/polish.md](references/polish.md). What to ask, and the list for the end:
+[references/check.md](references/check.md). The first version that works is never the good one.
 
 **6. Hand over something they can play.** `node tools/fm1/fm1.mjs page .` writes `preview/play.html`: the whole synth in one
 file, with sound, on a computer or a phone, every control explained. That file is what you give them (open it for them, send

@@ -118,7 +118,7 @@ SK void punch_tick(punch_t *p, int32_t *l, int32_t *r)
 }
 
 /* ---- the turns of a knob go round. Hold REC and turn: that movement comes back every bar(s). Turn it without REC: it is yours again.
- *   static motion_t tone_goes = {.bars = 2};                                1, 2 or 4 bars
+ *   static motion_t tone_goes = {.bars = 2, .knob = 512};                   knob: what the setting is at the start. 1, 2 or 4 bars
  *   tone_goes.rec = hold_ms(BTN_REC) > 0;                                   main loop, before knobs_poll
  *   band.tone = smooth(&s, motion(&tone_goes, tone, clk_tick, clk_run)) - 512;                            app_audio, once; .now is what it plays: let the picture show it moving */
 typedef struct { int16_t v[128]; uint8_t bars; volatile uint8_t rec, used; volatile int16_t now; int16_t knob; uint8_t hot; } motion_t;

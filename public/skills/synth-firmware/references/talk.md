@@ -37,7 +37,7 @@ Order them by what is still open. Someone who wrote "lofi beats for studying" ha
 
 ## The pitch
 
-Then you say what you will build, as if you were telling a friend about it, in the present tense and in at most eight
+First think (directions.md): the pitch is the direction that survived, not the first one. Then you say what you will build, as if you were telling a friend about it, in the present tense and in at most eight
 lines: the name; what they press first and what happens; what the picture shows; what the four knobs do in plain words;
 what there is to discover later. One idea, not three variants. End with one question: shall I build it, or what would you
 change?
@@ -47,7 +47,7 @@ A good pitch can be disagreed with. "A versatile synth with many sounds" cannot:
 ## When it is difficult
 
 - **"No idea, you choose", "just do it", no answer:** do not ask again. Take what little they said seriously, use
-  `spark.mjs`, pitch in three sentences and build. They can react to something real much better than to questions.
+  `spark.mjs`, go through directions.md for yourself, pitch in three sentences and build. They can react to something real much better than to questions.
 - **Still vague after two questions:** same. Vague people are helped by a good suggestion, not by a third question.
 - **Too much** ("drum machine, sampler, eight tracks, a game and Bluetooth"): find the sentence behind it, propose the
   first version that is fun by itself, and say what comes after. On this small device one thing done well beats six
@@ -62,3 +62,6 @@ Show early: as soon as the first sound and a rough picture exist, send a film or
 When they react, look for the reason behind the words. "Too boring" may mean nothing moves by itself, "too complicated"
 usually means the first ten seconds, "sounds cheap" is mostly missing low end, missing room or everything in the middle.
 Change that, not only the thing they pointed at.
+
+What they correct is a rule for the rest: write their words, what you make of them and why under "Learned" in CONCEPT.md, and hold
+everything that follows against it.

@@ -16,6 +16,10 @@ Write a voice from the parts in `synth.h` when the idea needs something those li
 plucked strings with a hand on them, feedback, speech, noise with a will of its own. An unusual instrument should have at
 least one sound that no other firmware has.
 
+**What every AI plays first, so you do not:** minor pentatonic for everything; a detuned saw pad in a very long hall; four on the floor at 120;
+the same bell with more or less reverb as six presets; cutoff, resonance, decay and reverb on the four knobs. Right when the idea asks for
+it, otherwise nobody decided.
+
 **Mix like a record.** In a whole beat, look at the share of each range: 30 to 65 % under 120 Hz, at least 2 % above
 2 kHz (hats, claps, the top of the notes), stereo over 0.15. Bring the quietest part up before you take the loudest down.
 
@@ -43,12 +47,15 @@ the bottom).
 Brightness as a rough guide (centre of the energy): bass 100 to 400 Hz, warm pads 400 to 900, keys and plucks 800 to 2000,
 leads 1200 to 3000, whole beats 1500 to 5000.
 
+`play`, `look` and `check` also say in words what they find ("Hear: a click at 3.20 s"). Silence from them means nothing measurable is
+wrong; whether it is beautiful you judge from the picture, the shares and the recipe.
+
 ## What makes it rich
 
 1. **Two layers instead of one.** A body and something that gives it a start: a sine an octave up that dies in 80 ms, a
    breath of noise, a mallet click. That is most of the difference between "synth" and "instrument".
 2. **Small differences.** Detune 5 to 12 cents, a different one on every note. Start each phase where it happens to be.
-   Vary cutoff and level by a few percent per note (`rnd()`).
+   Vary cutoff and level by a few percent per note (`rnd()`). `band.drift` = 150 to 350 lets every voice wander by itself.
 3. **Movement in the tone, not just the level.** Every struck or plucked thing gets darker while it fades: a decay on the
    cutoff. Every held thing breathes.
 4. **Follow the keyboard.** Higher notes: shorter, a bit quieter, cutoff up by half the interval.

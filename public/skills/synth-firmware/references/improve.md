@@ -10,7 +10,8 @@ The person likes something about it, otherwise they would not ask. Keep that.
    harsh sound; everything in the middle and at the same level; a screen of tables; too many modes.
 3. **Ask what bothers them** and what must stay as it is. Their habits are worth more than your taste: do not move controls
    that people already know without asking.
-4. Fix the biggest thing completely before touching the next. Same takes again, then compare before and after side by side.
+4. Fix the biggest thing completely before touching the next. Same views again: `fm1.mjs look .` on the unchanged version is round 01, and from then on every
+   round shows before and after side by side (polish.md).
 5. Read the code before you change it, stay in its style, and keep changes small enough that its maker could take them.
    If it is someone else's project, a pull request to them is often better than one more copy.
 

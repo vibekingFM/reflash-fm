@@ -77,44 +77,5 @@ Ten seconds: key, PLAY, one knob. Ten minutes: pages, presets, recording. An hou
 habit, a sound that only comes from an odd combination. Put the first on the surface and leave the last to be found. But
 nothing that is needed may be hidden.
 
-## Common kinds, and where they usually fail
-
-**Beats.** All 27 keys make a sound: nine drums on neighbouring keys, others with variations, fills or a bass line in
-key. A working groove on PLAY, live recording that lands in time, white keys as 16 steps on SEQ, mute by hold. Knobs work
-on the drum that was hit last, and the screen says which. Fails by: silent keys, hats nobody hears, a kick that eats
-everything, mono.
-
-**Groove with bass and chords.** Three parts at most, each playable by itself. Roots and progressions come from one place
-(`PROG`), so that everything always fits. Let the player choose energy rather than notes. Fails by: parts in the same
-register, no drops and no silence.
-
-**Quiet, ambient, sleep.** Slow sounds still need an immediate answer: a soft pluck or a change in the light on top of a
-slow swell. Wide, warm, little above 5 kHz, long room. Everything fades, nothing stops. Fails by: too quiet, nothing
-moves for minutes, controls that do nothing "because it is minimal".
-
-**Playing melodies.** Velocity does not exist on these keys: get expression from how long a key is held, from legato, from
-repeated notes getting stronger, or a knob. Two or three sounds of real character beat twenty variations of a saw. Fails
-by: notes that all sound the same, no low end, no room.
-
-**One line, acid, bass.** Slides and accents make it, not the filter alone. Give it a new line on one touch and small
-changes on another. Cutoff, resonance, decay, accent on the four knobs. Fails by: a resonance that is flattened by too
-much drive in front, no movement over time.
-
-**Real songs**, for people who cannot play. Any key gives the next note of a tune they know, in their own time, with chords
-and bass that fit under it (`band_pair`). `KEY_NOTE` as a function that walks through the song does that, MIDI included.
-Only tunes whose composer died more than 70 years ago, and your own arrangement: Ode to Joy, Silent Night, Greensleeves,
-Brahms' lullaby, Amazing Grace, Bach's minuets. Store pitch and length, let a small script check that every bar is full,
-then play it with the accompaniment off and compare each pitch in the output of `play` with the tune: one wrong note in a
-song that everybody knows ruins all of it. Fails by: starting with the picker instead of the song, no reward at the end.
-
-**Plays by itself.** The player needs a clear influence: mood, density, brightness, key, "again". They must hear what
-they caused within a bar. Fails by: random notes. Choose from good material instead of rolling dice over all notes.
-
-**Noise, drones, experiments.** Strange is welcome, painful by accident is not. Keep a safe volume at every setting, let
-it always come back with one touch, and give the ear one thing to hold on to: a pulse, a tone, a memory.
-
-**Toys and games.** The game must make music by being played, and be fun without knowing its rules. Two or three buttons,
-no text to read, losing sounds good.
-
-**Tools** (controller, sequencer for other gear, tuner). Reliability and overview are the beauty here. Big values, no
-decoration in the way, every message tested with `midi` steps.
+What each kind of instrument is good at and where it usually fails: [directions.md](directions.md). What makes a hand feel safe and
+quick on expensive machines: [tricks.md](tricks.md).

@@ -1,8 +1,8 @@
 # Is it good?
 
-Run `node tools/fm1/fm1.mjs check .` after every larger change. When it says "nothing more", the real questions begin. Go
-through them with the images open. Write down the three weakest points, fix them, and do it again. Stop when a round finds
-nothing you would be ashamed of, not when you are tired of it.
+`node tools/fm1/fm1.mjs check .` after every larger change finds what is dead, silent, stuck, too loud or too slow. When it says
+"nothing more", the real questions begin. The rounds, the fresh player and the end are in [polish.md](polish.md); this is what to
+ask, and what has to be true before anyone gets it.
 
 ## The stranger
 
@@ -35,6 +35,7 @@ node tools/fm1/fm1.mjs play . "turn PRESETS +2; turn KNOB1 +30; wait 6000; shot 
 - [ ] `check` finds nothing more, and every "Look at" is on purpose
 - [ ] the same with everything on: `check . --busy "tap PLAY; tap b1 b2 b3; keys C4 E4 G4 B4 for 2000"` (your own busiest moment:
       all parts, a recorded loop, a fill, a chord)
+- [ ] the rounds are done: six or more, the last two clean (polish.md)
 - [ ] `sh tests/run_tests.sh` passes: the way to other firmwares stays open
 - [ ] all presets heard with `tour`, levels within 4 dB, each with a reason
 - [ ] `controls.json` is true for every page, in words a child understands; `start` names the best first touch
@@ -42,10 +43,9 @@ node tools/fm1/fm1.mjs play . "turn PRESETS +2; turn KNOB1 +30; wait 6000; shot 
 - [ ] with a MIDI clock and without; notes over MIDI (`midi 90 3C 64`) and a changed channel, if it takes notes
 - [ ] you said plainly what was only emulated
 
-If you can start another agent, let it play the stranger: give it only the `.fwsc`, `controls.json` and the test tool, not
-your thoughts, and ask what is confusing, boring or ugly. Its first impression is worth more than your tenth look.
+## controls.json
 
-`controls.json` is what synthcoders.com shows on the virtual synth and on the firmware's page:
+It is what synthcoders.com shows on the virtual synth and on the firmware's page:
 
 ```json
 { "format": "synthcoders-controls/1", "device": "m-vave/fm-1", "name": "Night Bus",

@@ -126,7 +126,7 @@ def main():
         shutil.rmtree(p) if p.is_dir() else p.unlink(missing_ok=True)
     lic = (P / "LICENSING.md").read_text(encoding="utf-8")
     lic = re.sub(r"## The logo\n.*?(?=\n## )", "", lic, flags=re.S).replace("# Licensing\n\nDinghy is free", f"# Licensing\n\n{a.name} is free", 1).replace("Dinghy is not made", f"{a.name} is not made")
-    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `voices.h`, `drums.h`, `music.h`, `perform.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
+    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `voices.h`, `drums.h`, `music.h`, `song.h`, `songs.h`, `perform.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
     (P / "LICENSING.md").write_text(lic, encoding="utf-8", newline="\n")
 
     # the kit, the starter, the tool
@@ -143,10 +143,10 @@ def main():
     if r.returncode: sys.exit("new.py: the fresh project does not build:\n" + (r.stdout + r.stderr)[-3000:])
     print(f"""{a.name} is ready in {P}  (identity {ident}0, builds in about 2 seconds)
   firmware/src/app.c      yours: the sound, the controls, the picture. Now a plain frame with a placeholder look.
-  firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, panel.h, paint.h.
+  firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, perform.h, song.h, panel.h, paint.h.
   controls.json           what every control does, for the player. Keep it true.
   ./build.sh              -> build/{slug}.fwsc
-  node tools/fm1/fm1.mjs  plays it on an emulated FM-1: play, tour, film, check""")
+  node tools/fm1/fm1.mjs  plays it on an emulated FM-1: play, look, tour, film, check""")
 
 
 main()
