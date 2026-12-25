@@ -7,7 +7,7 @@
  *   band_tick(&band, &l, &r);                 every sample, then band_room(&band, &l, &r) for chorus, echo and hall
  *   band_pair(&melody, &chords, &l, &r);     two instruments in one room, instead of the two lines above (there is only one echo and one hall)
  *   Three or more: band_tick them all into the same l and r, then band_room ONCE, with the one whose room it is. Never band_room twice a sample.
- *   band.p = &PATCH[P_PIANO];                 the instrument. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
+ *   band.p = &PATCH[P_PIANO];                 the instrument; what still sounds keeps the old one. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
  * Start from the nearest line, copy it into your own table, change it until it belongs to your world, give it your own name.
  * Or change a few numbers of a copy: static patch_t MINE; and once at the start of app_main: MINE = PATCH[P_BELL]; MINE.hall = 900; MINE.cut = N8(90,0); band.p = &MINE;
  * A line used as it is sounds like everybody's. A voice takes 250 (piano) to 380 (pad) of the 5400 cycles, the room 700: with a beat and a bass beside it set band.max = 4 or 5. */
@@ -47,11 +47,11 @@ static const patch_t PATCH[P_N] = {
     {"TOY",      W_PULSE, 0, 0,    0, 0, 0,              N8(12,0), 200, 130, 0, 0, 0,            N8(98,0), 100, 0, N8(12,0), 300,    2, 1100, 420, 120,     10, 240, 120, 200, 160, 545},
 };
 
-typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live, left; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot, fm; uint8_t note, open; } note_t;
+typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live, left; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot, fm, off; const patch_t *p; uint8_t note, open; } note_t;      /* p: a note keeps the instrument it began with, whatever PRESETS does meanwhile */
 #ifndef BAND
 #define BAND 8u                                                        /* notes at once; before the #include: #define BAND 6u saves time */
 #endif
-typedef struct { const patch_t *p; int16_t tone, touch, length, space; uint32_t beat; note_t v[BAND]; uint32_t ages, lfo, k; uint8_t max; } band_t;      /* max: how many notes this one may play at once, 0 = BAND. beat: the echo's time in samples, 0 = 370 ms */
+typedef struct { const patch_t *p; int16_t tone, touch, length, space; uint32_t beat; note_t v[BAND]; uint32_t ages, lfo, k; uint8_t max; int16_t drift; int32_t s_echo, s_hall, s_wide; uint32_t tail; } band_t;      /* max: how many notes this one may play at once, 0 = BAND. beat: the echo's time in samples, 0 = 370 ms. drift 0..1023: every voice wanders a little by itself in pitch, tone and length, as in an old machine; 250 is alive, 1000 is ill */
 
 SKI int32_t band_knob(int32_t v) { return clip(v, -512, 511) + 512; }
 SKI int32_t band_time(const band_t *b, int32_t ms) { int32_t q = band_knob(b->length); return clip(ms * (q < 512 ? 256 + q * 3 / 2 : q * 6 - 2048) >> 10, 1, 20000); }   /* a quarter .. four times */
@@ -59,9 +59,10 @@ SK void band_play(band_t *b, uint32_t note, uint32_t vel)
 {
     const patch_t *p = b->p ? b->p : PATCH; uint32_t i, pick = 0, best = 0xFFFFFFFFu; note_t *v; int32_t t;
     for (i = 0; i < (b->max ? b->max : BAND); i++) { note_t *o = &b->v[i]; uint32_t s = env_done(&o->amp) ? 1u : o->note == note ? 0u : (o->amp.on ? 0x80000000u : 0x40000000u) + o->age; if (s < best) { best = s; pick = i; } }
-    v = &b->v[pick]; v->note = (uint8_t)note; v->age = ++b->ages; v->hot = 320 + (int32_t)vel * 7;                 /* 1020 at vel 100 */
-    v->base = ((int32_t)note << 8) + (int32_t)(rnd() % 7u) - 3;                                                     /* no two notes are quite alike */
+    v = &b->v[pick]; v->p = p; v->note = (uint8_t)note; v->age = ++b->ages; v->hot = 320 + (int32_t)vel * 7;                 /* 1020 at vel 100 */
+    v->base = ((int32_t)note << 8) + (int32_t)(rnd() % 7u) - 3 + (((int32_t)(rnd() & 63u) - 32) * b->drift >> 10);                                                /* no two notes are quite alike */
     t = clip(1024 - ((int32_t)note - 60) * 16, 340, 1700);                                                             /* high notes are shorter */
+    if (b->drift) t += t * (((int32_t)(rnd() & 255u) - 128) * b->drift >> 10) >> 9;
     if (env_done(&v->amp)) { v->a.ph = v->b.ph = v->mod = v->sub = 0; if (p->wave > W_TRI) v->b.ph = rnd(); v->f.s1 = v->f.s2 = v->g.s1 = v->g.s2 = 0; }
     if (!v->tp.v) v->top = 0;
     v->live = v->left = 0; env_set(&v->amp, p->a, band_time(b, p->d) * t >> 10, p->s, clip(band_time(b, p->r), 12, 8000)); env_on(&v->amp);
@@ -72,27 +73,28 @@ SK void band_stop(band_t *b, uint32_t note) { uint32_t i; for (i = 0; i < BAND; 
 /* a note that lets go by itself after ms: for sequences, chords from one key, everything nobody holds. (An instrument with s = 0 ends by itself anyway) */
 SK void band_hit(band_t *b, uint32_t note, uint32_t vel, int32_t ms) { uint32_t i; band_play(b, note, vel); for (i = 0; i < BAND; i++) if (b->v[i].age == b->ages) b->v[i].left = (uint32_t)ms * 441u / 10u + 1u; }
 SK int band_quiet(const band_t *b) { uint32_t i; for (i = 0; i < BAND; i++) if (!env_done(&b->v[i].amp)) return 0; return 1; }
-SK void band_slow(const band_t *b, const patch_t *p, note_t *v, uint32_t i)   /* everything that may move slowly */
+SK void band_slow(const band_t *b, note_t *v, uint32_t i)   /* everything that may move slowly */
 {
-    int32_t tone = band_knob(b->tone) - 512, touch = band_knob(b->touch), n8 = v->base, cut;
+    const patch_t *p = v->p; int32_t tone = band_knob(b->tone) - 512, touch = band_knob(b->touch), n8 = v->base, cut, w = 0;
+    if (b->drift) { n8 += ((sine(b->k * (9000u + i * 3700u) + i * 0x35000000u) >> 5) * b->drift >> 10) / 28; w = ((sine(b->k * (14000u - i * 900u) + i * 0x51000000u) >> 5) * b->drift >> 10) / 2; }      /* +-14 cents, +-2 semitones of the filter, each voice at its own pace */
     if (p->vib && v->live > 44u * (uint32_t)p->vib_at) n8 += (sine(b->lfo + i * 0x11000000u) * p->vib) >> 15;
     osc_pitch(&v->a, note_inc(n8 - p->detune / 2)); if (p->detune) osc_pitch(&v->b, note_inc(n8 + p->detune - p->detune / 2));
     if (p->wave == W_SINE) v->i_mod = note_inc(n8 + p->bend);
     if (v->tp.v) v->i_top = note_inc(n8 + p->top);
     if (p->sub) v->i_sub = note_inc(n8 - 3072);
-    cut = p->cut + ((v->base - (60 << 8)) * p->follow >> 8) + tone * 14; v->open = cut > (112 << 8);                    /* wide open: no filter, saves time */
+    cut = p->cut + ((v->base - (60 << 8)) * p->follow >> 8) + tone * 14 + w; v->open = cut > (112 << 8);                    /* wide open: no filter, saves time */
     if (!v->open) svf_set(&v->f, clip(cut + (int32_t)(((int64_t)(v->sw.v >> 15) * p->sweep >> 15) * touch >> 9), 24 << 8, 128 << 8), p->reso);
     v->g.a1 = v->f.a1; v->g.a2 = v->f.a2; v->g.a3 = v->f.a3; v->g.k = v->f.k; v->g.in = v->f.in;
     if (p->air) svf_set(&v->n, clip(v->base + p->air_at + tone * 5, 40 << 8, 126 << 8), 400);
 }
 SK void band_tick(band_t *b, int32_t *l, int32_t *r)                 /* adds to l and r */
 {
-    const patch_t *p = b->p ? b->p : PATCH; uint32_t i; int32_t tone = band_knob(b->tone), touch = band_knob(b->touch);
+    uint32_t i; int32_t tone = band_knob(b->tone), touch = band_knob(b->touch);
     b->k++; b->lfo += 535000u;                                       /* 5.5 Hz */
     for (i = 0; i < BAND; i++) {
-        note_t *v = &b->v[i]; int32_t x, y, e, c = 0, w;
+        note_t *v = &b->v[i]; const patch_t *p = v->p; int32_t x, y, e, c = 0, w;
         if (env_done(&v->amp)) continue;
-        if (!((b->k + i * 5u) & 31u) || !v->live) band_slow(b, p, v, i);
+        if (!((b->k + i * 5u) & 31u) || !v->live) band_slow(b, v, i);
         v->live++; if (v->left && !--v->left) env_off(&v->amp);
         e = env_tick(&v->amp); if (p->sweep) dec_tick(&v->sw); v->a.ph += p->wave <= W_TRI ? v->a.inc : 0; v->b.ph += p->wave <= W_TRI ? v->b.inc : 0;
         switch (p->wave) {
@@ -116,10 +118,12 @@ SK void band_tick(band_t *b, int32_t *l, int32_t *r)                 /* adds to 
 }
 SK void band_room(band_t *b, int32_t *l, int32_t *r)                 /* chorus, echo, hall, as the instrument wants them */
 {
-    const patch_t *p = b->p ? b->p : PATCH; int32_t sp = band_knob(b->space), a, c;
-    if (p->chorus) chorus(l, r, p->chorus);
-    if (p->echo) echo(l, r, clip(p->echo * sp >> 9, 0, 1000), b->beat ? b->beat : 16300u, 380, 420);
-    hall((*l + *r) >> 1, &a, &c, 300 + (sp >> 1), 420); sp = clip(p->hall * sp >> 9, 0, 1400); *l += a * sp >> 10; *r += c * sp >> 10;
+    const patch_t *p = b->p ? b->p : PATCH; int32_t sp = band_knob(b->space), a, c, x = *l, y = *r;        /* another instrument changes what goes into the room, never what is already ringing in it */
+    b->s_wide += ((p->chorus ? 32767 : 0) - b->s_wide) / 128 + (p->chorus ? b->s_wide < 32767 : -(b->s_wide > 0)); b->s_echo += ((clip(p->echo * sp >> 9, 0, 1000) << 8) - b->s_echo) >> 8; b->s_hall += ((clip(p->hall * sp >> 9, 0, 1400) << 8) - b->s_hall) >> 8;
+    if (b->s_wide) { chorus(&x, &y, p->chorus ? p->chorus : 300); *l += q15(x - *l, b->s_wide); *r += q15(y - *r, b->s_wide); }
+    if (p->echo) b->tail = 200000u; else if (b->tail) b->tail--;
+    if (b->tail) echo(l, r, b->s_echo >> 8, b->beat ? b->beat : 16300u, 380, 420);
+    hall(((*l + *r) >> 1) * (b->s_hall >> 8) >> 10, &a, &c, 300 + (sp >> 1), 420); *l += a; *r += c;
 }
 SK void band_pair(band_t *a, band_t *b, int32_t *l, int32_t *r)      /* both, each as far back as it wants to be */
 {

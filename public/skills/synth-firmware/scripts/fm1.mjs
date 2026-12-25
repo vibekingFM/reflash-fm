@@ -12,6 +12,12 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
   film   FW "steps" [--out film.mp4]         the whole synth playing, with sound (needs ffmpeg)
   page   PROJECT [PROJECT..] [--out x.html]  one file to play it in the browser, on a computer or a phone: give it to
                                              the person. --title, --line "what it is", --lang de
+  look   PROJECT                             one round of polishing: plays the views in look.txt, each from the moment of waking up,
+                                             and writes look/NN/: views.png, motion.png, change.png (before and after), sound.png,
+                                             the sources as they are now, and a line in look/LOG.md. --note "what I changed",
+                                             --fresh "clean" or --fresh "what a fresh player found" (goes to the last round)
+  songs  FILE.h                              tunes written like kit/songs.h: is every bar full, has every note a key, what rubs;
+                                             writes a WAV of each
   check  PROJECT                             everything that must be right before anyone gets it
 
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)   --busy "steps" (check: your busiest moment, with everything on)
@@ -25,8 +31,10 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Machine, RATE } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
-import { describe, measure, soundPicture, wav, words } from "./lib/sound.mjs";
+import { describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { sheet } from "./lib/picture.mjs";
+import { noteName, readSongs, sing } from "./lib/songs.mjs";
+import { look, rounds, verdict } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
 import { page } from "./lib/page.mjs";
 
@@ -70,6 +78,7 @@ async function doPlay() {
   }
   if (m.halted) say("THE FIRMWARE CRASHED at the last step.");
   if (m.starved) say(`THE SOUND HAD GAPS (${m.starved} blocks missed): too much work for the processor.`);
+  for (const f of faults(sound)) say(`  Hear: ${f}.`);
   const shots = log.some((l) => l.v === "shot") ? log.filter((l) => l.v === "shot") : log;
   const items = [{ fb: start, label: "switched on" }, ...shots.map((l) => ({ fb: l.screen, label: l.name || l.line, note: `${seconds(l.to)}s` }))].slice(0, 24);
   say(`Screens:  ${await save(dir, "sheet.png", sheet(items, { columns: items.length < 4 ? items.length : 4 }).png())}`);
@@ -140,6 +149,25 @@ async function doFilm() {
   say(`Film: ${out} (${time.toFixed(1)} s)`);
 }
 
+async function doSongs() {
+  const f = rest[0]; if (!f) throw new Error("Which file? For example firmware/src/songs.h");
+  const list = readSongs(readFileSync(f, "utf8")), dir = opt.out ?? "preview"; let bad = 0;
+  if (!list.length) throw new Error(`No song in ${f}. A song: {"NAME", "who, when", 100, 16, 4, "C4:4 D E F | G:16 |", "C G7"}`);
+  for (const s of list) {
+    say(`${s.name}: ${s.notes.length} notes, ${Math.round(s.length * 15 / s.bpm)} s, from ${noteName(Math.min(...s.notes.map((n) => n.note)))} to ${noteName(Math.max(...s.notes.map((n) => n.note)))}`);
+    say(`  ${s.notes.slice(0, 40).map((n) => noteName(n.note)).join(" ")}${s.notes.length > 40 ? " ..." : ""}`);
+    for (const p of s.problems) { bad++; say(`  FIX:     ${p}`); }
+    for (const h of s.hints) say(`  Look at: ${h}`);
+    if (!s.problems.length) say(`  Listen:  ${await save(dir, `song-${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.wav`, wav(sing(s)))}`);
+  }
+  if (bad) process.exitCode = 1; else say("\nEvery bar is full. Now sing each tune in your head, note by note, against the names above: that a bar is full does not make it the right tune.");
+}
+async function doLook() {
+  const dir = rest[0] ?? ".";
+  if (opt.fresh !== undefined) { say(verdict(dir, opt.fresh)); return; }
+  await look(dir, firmware(dir), { note: opt.note, chip: opt.chip, say });
+}
+
 async function doPage() {
   if (!rest.length) rest.push(".");
   const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
@@ -155,9 +183,10 @@ async function doCheck() {
   if (r.rows.length) {
     if (r.mhz <= 240) say(`Processor: the busiest moment (${opt.busy ? "your steps" : "PLAY running, 8 keys held"}) still plays without gaps at ${r.mhz} of 240 MHz.`);
     const m = await Machine.boot(r.fw.bytes); m.run(2500);
-    const s = measure(play(m, parse("tap PLAY; wait 1500; keys C4 E4 G4 for 1500; keys F3 A3 C4 E4 G4 B4 D5 for 1500; wait 500")).sound);
+    const st = play(m, parse("tap PLAY; wait 1500; keys C4 E4 G4 for 1500; keys F3 A3 C4 E4 G4 B4 D5 for 1500; wait 500")).sound, s = measure(st);
     say(`Played hard: ${words(s)}`);
     if (s.clipped > 1) bad.push(`It clips when played hard (${s.clipped.toFixed(0)} ms). Lower the voices or limit the mix.`);
+    for (const f of s.sounding ? faults(st) : []) if (!/clips|quiet/.test(f)) hint.push(`Played hard: ${f}.`);
     if (s.sounding && s.loudness < -32) hint.push(`It is very quiet even when played hard (${s.loudness.toFixed(0)} dBFS). Around -18 to -12 is normal.`);
   }
   const c = has("controls.json");
@@ -166,6 +195,9 @@ async function doCheck() {
   const readme = has("README.md", "readme.md");
   if (!readme) bad.push("README.md is missing."); else if (!/licen[cs]e/i.test(readFileSync(readme, "utf8"))) bad.push("The README names no license.");
   if (!has("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING")) bad.push("There is no LICENSE file.");
+  const done = rounds(dir);
+  if (done.count < 6 || done.clean < 2) hint.push(`Polishing: ${done.count} rounds of "look" so far, and ${done.clean ? "one fresh player" : "no fresh player"} in a row found nothing more. It takes at least six rounds, and two clean ones at the end (references/polish.md).`);
+  const own = has("firmware/src/songs.h"); if (own && /song\.h"/.test(readFileSync(path.join(dir, "firmware/src/app.c"), "utf8"))) for (const s of readSongs(readFileSync(own, "utf8"))) bad.push(...s.problems.map((p) => `songs.h, ${s.name}: ${p}`));
   say();
   for (const h of hint) say(`Look at:  ${h}`);
   for (const b of bad) say(`FIX:      ${b}`);
@@ -173,6 +205,6 @@ async function doCheck() {
   if (bad.length) process.exitCode = 1;
 }
 
-const run = { load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

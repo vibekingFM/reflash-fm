@@ -134,6 +134,30 @@ export function describe(st, from, off, to, hz) {
   return parts.join(", ");
 }
 
+/** What an ear would complain about, in plain sentences. Empty = nothing found, which is not the same as beautiful. */
+export function faults(st) {
+  const r = measure(st), m = mono(st), out = [], at = (i) => `${(i / RATE).toFixed(2)} s`;
+  if (!r.sounding) return out;
+  if (r.clipped > 0.5) out.push(`it clips for ${r.clipped.toFixed(0)} ms: lower the voices before bus_glue`);
+  if (r.dc > 0.02) out.push(`DC offset ${r.dc.toFixed(3)}: dc_block, or a lopsided shaper`);
+  // a jump all by itself, with nothing like it for 50 ms around: a click. (Drums bring noise with them, a saw jumps all the time.)
+  const jump = (i) => Math.abs(m[i + 1] - 2 * m[i] + m[i - 1]), W = 512, tops = []; for (let i = 1; i + 1 < m.length; i += W) { let t = 0, w = i; for (let k = i; k < Math.min(i + W, m.length - 1); k++) if (jump(k) > t) { t = jump(k); w = k; } tops.push([t, w]); }
+  const clicks = []; for (let i = 5; i < tops.length - 5; i++) { const [t, w] = tops[i]; if (t < 0.03) continue; let near = 0; for (let k = w - 2200; k < w + 2200; k++) if (Math.abs(k - w) > 60 && k > 0 && k + 1 < m.length) near = Math.max(near, jump(k)); if (near < t * 0.15) clicks.push(w); }
+  if (clicks.length) out.push(`${clicks.length === 1 ? "a click" : `${clicks.length} clicks`} at ${clicks.slice(0, 4).map(at).join(", ")}`);
+  // a sound that is cut off: loud, and 6 ms later nothing at all
+  const step = 256, e = []; for (let i = 0; i + step <= m.length; i += step) e.push(rms(m, i, i + step));
+  const cut = []; for (let i = 20; i + 20 < e.length; i++) if (e[i] > 0.03 && e[i + 2] < 0.0006 && e[i + 10] < 0.0006) cut.push(i * step);
+  if (cut.length) out.push(`the sound is cut off at ${cut.slice(0, 3).map(at).join(", ")}: a release, or a room, lets it end`);
+  let hard = 0, mud = 0, all = 0, n = 0, wall = 0; for (let i = 0; i + 4096 <= m.length; i += 4096) { const s = spectrum(m, i, 4096); let h = 0, u = 0, a = 0; for (let k = 2; k < s.length; k++) { const f = k * RATE / 4096, p = s[k] * s[k]; a += p; if (f > 2800 && f < 9000) h += p; if (f > 180 && f < 480) u += p; } if (a > 1e-4) { hard += h; mud += u; all += a; n++; if (h > a * 0.3) wall++; } }
+  if (n && wall > n * 0.5 && n > 8) out.push(`harsh: more than half of the time a third of it lies between 3 and 9 kHz. Fine for a moment, tiring for a minute`);
+  if (all && mud / all > 0.72 && n > 8) out.push(`mud: ${Math.round(100 * mud / all)} % between 180 and 480 Hz. Thinner chords, one part an octave higher, less room on the low ones`);
+  if (r.bands[0] > 72) out.push(`${r.bands[0]} % under 120 Hz: nothing of that comes out of a small speaker`);
+  if (r.width > 1.3) out.push("left and right work against each other: on one speaker much of it disappears");
+  if (r.loudness < -30) out.push(`very quiet (${r.loudness.toFixed(0)} dBFS)`);
+  if (r.peak - r.loudness < 5.5) out.push("pressed flat: no peaks left. Less drive in bus_glue, or fewer things at once");
+  return out;
+}
+
 /** Waveform over spectrogram, with the steps of the take marked. marks: [{ at (samples), label }] */
 export function soundPicture(st, marks, title) {
   const m = mono(st), W = 1200, L = 46, plot = W - L - 10, wave = 110, spec = 330, top = 40, p = new Picture(W, top + wave + spec + 34);

@@ -247,6 +247,7 @@ SK void echo(int32_t *l, int32_t *r, int32_t send, uint32_t time, int32_t feedba
 }
 /* a room to a cathedral: 8 crossed delay lines, two of them breathing, at half the sample rate (it is dark back there
  * anyway). 40 KB. Returns only the reverb (wet). size 0..1023 = how long, dark 0..1023 */
+static volatile uint8_t hall_hold;                      /* 1: the room stands still. What rings in it goes on, nothing new comes in, and you can play over it dry. 0: it lives and fades again */
 SK void hall(int32_t in, int32_t *l, int32_t *r, int32_t size, int32_t dark)
 {
     static const uint16_t L[8] = {863, 1021, 1193, 1361, 1549, 1733, 1913, 2111}, A[4] = {113, 173, 263, 389};
@@ -257,16 +258,17 @@ SK void hall(int32_t in, int32_t *l, int32_t *r, int32_t size, int32_t dark)
     in = pole_lp(&pre, (in + was) >> 1, 26000) * (1500 - size) >> 11;                    /* (a long hall gathers more) */
     g = (2560 + ((size * 1400) >> 10)) * 1448 >> 12; k = 250 - (dark * 200 >> 10);       /* loss per turn times 1 / sqrt(8), 20.12 */
     for (i = 0; i < 4; i++) { int16_t *q = &ap[i][aw[i]]; d = *q; s = clip(in - d * 5 / 8, -32767, 32767); *q = (int16_t)s; in = d + s * 5 / 8; if (++aw[i] >= A[i]) aw[i] = 0; }
+    if (hall_hold) { in = 0; g = 1448; k = 256; }       /* (rounded below, or it would creep away) */
     lfo += 120000u;
     for (i = 0; i < 8; i++) {
         d = m[i][w[i]];                                 /* the oldest sample: written over below */
-        if (i == 3 || i == 6) { uint32_t o = (uint32_t)(sine(lfo + (uint32_t)i * 0x30000000u) + 32768) >> 5, q = w[i] + (o >> 8), e; if (q >= L[i]) q -= L[i]; e = q + 1u; if (e >= L[i]) e = 0; d = m[i][q] + (((m[i][e] - m[i][q]) * (int32_t)(o & 255u)) >> 8); }
+        if (i == 3 || i == 6) { uint32_t o = (uint32_t)(sine(lfo + (uint32_t)i * 0x30000000u) + 32768) >> 5, q = w[i] + (o >> 8), e; if (q >= L[i]) q -= L[i]; e = q + 1u; if (e >= L[i]) e = 0; d = m[i][q] + (((m[i][e] - m[i][q]) * (int32_t)(o & 255u) + 128) >> 8); }
         lp[i] += ((d * 16 - lp[i]) * k) >> 8; y[i] = lp[i] / 16;
     }
     for (d = 4; d; d >>= 1) for (i = 0; i < 8; i++) if (!(i & d)) { int32_t p = y[i], q = y[i + d]; y[i] = p + q; y[i + d] = p - q; }
     l1 = l0; r1 = r0;
     l0 = lp[0] + lp[2] - lp[5] + lp[7]; r0 = lp[1] - lp[3] + lp[4] + lp[6]; l0 >>= 4; r0 >>= 4;
-    for (i = 0; i < 8; i++) { s = in + (y[i] >> 2) * g / 1024; m[i][w[i]] = (int16_t)clip(s, -32767, 32767); if (++w[i] >= L[i]) w[i] = 0; }
+    for (i = 0; i < 8; i++) { s = hall_hold ? (y[i] * 1448 + (y[i] < 0 ? -2047 : 2047)) / 4096 : in + (y[i] >> 2) * g / 1024; m[i][w[i]] = (int16_t)clip(s, -32767, 32767); if (++w[i] >= L[i]) w[i] = 0; }
     *l = (l0 + l1) >> 1; *r = (r0 + r1) >> 1;
 }
 /* wide and slightly moving: pads, strings, organs. depth 0..1023. 8 KB */
