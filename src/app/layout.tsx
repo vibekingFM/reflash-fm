@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Mono, Sora } from "next/font/google";
+import { Barlow_Condensed, DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { MobileMenu } from "@/components/MobileMenu";
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
 };
 
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
+// labels laid on the synth in the player: up to 10 characters over a small button
+const barlow = Barlow_Condensed({ subsets: ["latin"], weight: ["600"], display: "swap", variable: "--font-label" });
 const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
 
 /** Device names for the header's "My synths": the short name, the brand for catch-all entries. */
@@ -31,7 +33,7 @@ const gearNames = Object.fromEntries(
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="light" className={`${sora.variable} ${dmMono.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${sora.variable} ${dmMono.variable} ${barlow.variable}`} suppressHydrationWarning>
       <head>
         {/* Light is the default (owner, 2026-12-10); dark only when the visitor chose it (ThemeToggle), before the first paint */}
         <script

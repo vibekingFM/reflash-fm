@@ -3,11 +3,9 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { EmulatorFrame } from "@/components/EmulatorFrame";
 import { PlayAnother } from "@/components/PlayAnother";
-import { ControlsMap } from "@/components/ControlsMap";
 import { FirmwareLinks } from "@/components/FirmwareLinks";
 import { controlsFor } from "@/data/controls";
 import emulatorClocks from "@/data/emulator-clocks.json";
-import { layoutFor } from "@/lib/layouts";
 import { PlayerInstall } from "@/components/PlayerInstall";
 import {
   EMULATOR,
@@ -82,6 +80,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
 
       <div className="player">
         <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
+          device={`${b}/${d}`} controls={controlsFor(f.id)} playing={f.facts?.find(([k]) => k === "play")?.[1]} manual={f.links?.cheatsheet ?? f.links?.manual}
           toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
         />
 
@@ -100,10 +99,6 @@ export default async function PlayerPage({ params }: { params: Params }) {
 
         </aside>
       </div>
-
-      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
-      )}
 
       <p className="small muted" style={{ marginTop: 18 }}>
         Emulation by{" "}

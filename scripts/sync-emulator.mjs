@@ -10,6 +10,7 @@
 //   4. The embed's "full page" link goes to the author's own site, not to this copy.
 import { mkdir, rm, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { writePanel } from "./emulator-panel.mjs";
 
 const SOURCE = "https://joakimeriksson.github.io/fm1-emu/";
 const REPO = "joakimeriksson/fm1-emu";
@@ -87,3 +88,5 @@ await writeFile(
 await rm(OUT, { recursive: true, force: true });
 await rename(tmp, OUT);
 console.log(`emulator ${stamp || "?"} copied to public/emu`);
+// where the controls sit on its panel, for the player's key help
+await writePanel();

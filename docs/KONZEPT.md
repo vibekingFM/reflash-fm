@@ -769,3 +769,24 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Firmware-Bild und ohne die lange, eigens scrollende Liste. Hilfetext auf einen Satz gekürzt.
   Dazu „der install knopf mobil und desktop besser hervorheben“: „Install on your FM-1“ ist jetzt ein gefüllter
   Knopf in Akzentfarbe, volle Breite, 48 px hoch, mit Download-Zeichen; „Details and screens“ darunter in voller Breite.
+
+### Großer Umbau: Tastenhilfe, Bau-Ablauf, neues Design (Branch `claude/webseite-bauablauf`, noch nicht live)
+- **[Wunsch]** 2026-12-25 Inhaber: Die Seite soll „The Home for Vibe Coding“ für diese Geräte werden, der ganze Ablauf
+  State of the Art, einen Synth zu bauen „mega intuitiv“, für alle nutzbar. Dazu später: „die ganze Website entslopen
+  und das Design stark verbessern“, besser aussehen, intuitiver, bessere Bedienung, am Handy gut.
+- **[entschieden]** 2026-12-25 Am Ende des Bau-Ablaufs steht ein fertiger Prompt plus Skill für Claude Code, Codex und
+  andere. Auf unserem Server wird nichts gebaut (Gratis-Tarif bleibt).
+- **[entschieden]** 2026-12-25 Overlay heißt: Tastenhilfe direkt auf dem Synth im Player. Bau-Ablauf und
+  Firmware-Details bleiben normale Seiten.
+- **[offen]** 2026-12-25 Neues Aussehen: mehrere Richtungen als anklickbare Artifacts, der Inhaber wählt, erst dann wird
+  die ganze Seite umgebaut.
+- **[Vorschau]** 2026-12-25 Tastenhilfe gebaut: Knopf „What do the buttons do?“ im Player legt die Beschriftung auf das
+  Gerät (`src/components/KeyHelp.tsx`). Sie wechselt von selbst mit der Seite der Firmware, weil der Player liest, welche
+  Taste leuchtet (nur FM-1; beim SMK-37 schaltet man von Hand). Was man zuletzt berührt hat, steht als Satz über dem
+  Synth. Am Handy hochkant steht der Text als Liste darunter, im Vollbild quer daneben. Ohne Belegung zeigt sie nur die
+  Computertasten und sagt das offen, nie erfundene Funktionen.
+- **[entschieden]** 2026-12-25 Ein Format für Belegungen: `controls.json` im Wurzelordner des Firmware-Repos
+  (`synthcoders-controls/1`, beschrieben in `src/lib/controls.ts`). Der tägliche Import liest es (`scripts/controls.mjs`)
+  nach `src/data/controls/makers.json`; unsere eigenen Abschriften aus Handbüchern stehen im selben Format in
+  `own.json` (bisher Polly und LOOM-8). Die Datei des Makers gewinnt. Bei `lit` zählen nur Tasten, die irgendeine Seite
+  der Datei nennt, weil PLAY, REC und SAVE oft nebenbei leuchten.

@@ -422,7 +422,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
       </div>
 
       {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
+        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sourced={controlsFor(f.id)!} name={f.name} device={title} />
       )}
 
       {related.length > 0 && (

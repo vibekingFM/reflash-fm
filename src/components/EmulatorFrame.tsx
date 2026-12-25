@@ -1,8 +1,11 @@
 "use client";
 
-import { ArrowSquareOut, ArrowsOut, DeviceRotate, X } from "@phosphor-icons/react";
+import { ArrowSquareOut, ArrowsOut, DeviceRotate, Question, X } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import type { SourcedSheet } from "@/lib/controls";
 import { applySkin, setFullView } from "@/lib/emulatorSkin";
+import { layoutFor } from "@/lib/layouts";
+import { KeyHelpCoach, KeyHelpLayer, KeyHelpList, useKeyHelp } from "./KeyHelp";
 
 const noSubscribe = () => () => {};
 
@@ -37,12 +40,27 @@ export function EmulatorFrame({
   name,
   mhz,
   toolbar,
+  device,
+  controls,
+  playing,
+  manual,
+  file,
 }: {
   base: string;
   full: string;
-  packagePath: string;
+  /** Our address of the package; not needed with `file`. */
+  packagePath?: string;
   name: string;
   mhz?: number;
+  /** "m-vave/fm-1": whose panel this is, for the key help. */
+  device: string;
+  /** What the controls do in this firmware, when someone wrote it down. */
+  controls?: SourcedSheet;
+  /** How it is played, from its description: the one line shown when there is no sheet. */
+  playing?: string;
+  manual?: string;
+  /** A package from the visitor's computer (their own build). It stays in the browser. */
+  file?: File;
   /** Shown in the bar over the player, before Fullscreen (the page's "Play another" dropdown). */
   toolbar?: ReactNode;
 }) {
@@ -54,6 +72,8 @@ export function EmulatorFrame({
   // screen allows. Where the browser has a fullscreen mode it is used and the phone is turned to landscape (Android);
   // an iPhone has none for a page, so the player then simply covers the page and asks to turn the phone.
   const [big, setBig] = useState(false);
+  const help = useKeyHelp(frame, wrap, device, controls, !!origin);
+  const layout = layoutFor(device);
   const enter = () => {
     setBig(true);
     const el = wrap.current as (HTMLDivElement & { webkitRequestFullscreen?: () => void }) | null;
@@ -131,17 +151,48 @@ export function EmulatorFrame({
     };
   }, [origin]);
 
+  // The visitor's own file goes into the emulator's own file picker, as if they had chosen it there, then Start.
+  useEffect(() => {
+    const f = frame.current;
+    if (!f || !file || !origin) return;
+    const id = window.setInterval(() => {
+      const doc = f.contentDocument;
+      const input = doc?.getElementById("open") as HTMLInputElement | null;
+      const list = doc?.getElementById("fw") as HTMLSelectElement | null;
+      const win = f.contentWindow as (Window & typeof globalThis) | null;
+      if (!doc || !win || !input || !list?.options.length) return;
+      if ([...list.options].some((o) => o.value === "local")) {
+        window.clearInterval(id);
+        const start = doc.getElementById("start") as HTMLButtonElement | null;
+        if (start && !start.hidden && !start.disabled) start.click();
+        return;
+      }
+      const dt = new win.DataTransfer();
+      dt.items.add(file);
+      input.files = dt.files;
+      input.dispatchEvent(new win.Event("change"));
+    }, 400);
+    return () => window.clearInterval(id);
+  }, [file, origin]);
+
   if (!origin) return <div className="emulator-frame emulator-loading" aria-hidden="true" />;
-  const src = emulatorUrl(base, packagePath, name, origin, mhz, true);
+  const src = packagePath ? emulatorUrl(base, packagePath, name, origin, mhz, true) : `${base}?embed=1`;
   return (
-    <div ref={wrap} className={big ? "emulator-wrap is-full" : "emulator-wrap"}>
+    <div ref={wrap} className={`emulator-wrap${big ? " is-full" : ""}${help.on ? " has-help" : ""}`}>
       <div className="emulator-bar">
         {toolbar}
+        {help.available && (
+          <button type="button" className="button keyhelp-toggle" aria-pressed={help.on} onClick={() => help.setOn(!help.on)}>
+            <Question size={18} weight="bold" aria-hidden="true" />
+            {help.on ? "Hide controls" : "What do the buttons do?"}
+          </button>
+        )}
         <button type="button" className="button emulator-fs" onClick={enter}>
           <ArrowsOut size={18} weight="bold" aria-hidden="true" />
           Fullscreen
         </button>
       </div>
+      {layout && <KeyHelpCoach help={help} layout={layout} name={name} playing={playing} manual={manual} />}
       <iframe
         ref={frame}
         className="emulator-frame"
@@ -149,8 +200,15 @@ export function EmulatorFrame({
         title={`${name} running in the FM-1 emulator`}
         allow="midi; autoplay; fullscreen; clipboard-write; gamepad"
       />
+      {layout && <KeyHelpLayer help={help} layout={layout} />}
+      {layout && <KeyHelpList help={help} layout={layout} />}
       {big && (
         <>
+          {help.available && (
+            <button type="button" className="emulator-close emulator-ask" aria-pressed={help.on} onClick={() => help.setOn(!help.on)} aria-label={help.on ? "Hide controls" : "What do the buttons do?"} title={help.on ? "Hide controls" : "What do the buttons do?"}>
+              <Question size={22} weight="bold" aria-hidden="true" />
+            </button>
+          )}
           <button type="button" className="emulator-close" onClick={leave} aria-label="Leave fullscreen" title="Leave fullscreen">
             <X size={22} weight="bold" aria-hidden="true" />
           </button>
@@ -177,7 +235,7 @@ export function EmulatorFrame({
         </dl>
         <p className="small muted m-0">
           Press <strong>Start</strong> if your browser asks for a click. Sound stutters? Pick another clock under the synth.{" "}
-          <a href={emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "")} target="_blank" rel="noopener" className="inline-flex items-center gap-1">
+          <a href={packagePath ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} target="_blank" rel="noopener" className="inline-flex items-center gap-1">
             Full emulator <ArrowSquareOut size={14} aria-hidden="true" />
           </a>
         </p>

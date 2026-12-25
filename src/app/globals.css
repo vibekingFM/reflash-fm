@@ -351,6 +351,55 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
   .device-intro p + p { display: none; }
 }
 
+/* Key help (src/components/KeyHelp.tsx): labels on the synth, a line above it, the list below. The labels sit on the
+   emulator's dark panel in both colour schemes, so their colours are fixed. */
+.keyhelp-toggle { gap: 8px; }
+.keyhelp-toggle[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-ink); }
+.keyhelp-layer { position: absolute; z-index: 1; pointer-events: none; overflow: visible; font-family: var(--font-label), "Arial Narrow", sans-serif; font-weight: 600; }
+.keyhelp-tag rect:not(.keyhelp-ring) { fill: #f3f0e6; }
+.keyhelp-tag text { fill: #17191a; }
+.keyhelp-tag path { fill: none; stroke: #f3f0e6; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.keyhelp-tag.is-on rect:not(.keyhelp-ring) { fill: #ffc56e; }
+.keyhelp-tag.is-on path { stroke: #ffc56e; }
+.keyhelp-ring { fill: none; stroke: #f3f0e6; stroke-opacity: 0.55; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.keyhelp-ring.is-on { stroke: #ffc56e; stroke-opacity: 1; stroke-width: 2.5; }
+.keyhelp-coach { display: grid; gap: 10px; margin-bottom: 12px; }
+.keyhelp-coach p { margin: 0; font-size: 16px; line-height: 1.45; min-height: 1.45em; }
+.keyhelp-coach .keyhelp-none { font-size: 14px; color: var(--text-2); max-width: 75ch; }
+.keyhelp-pages { display: flex; flex-wrap: wrap; gap: 6px; }
+.keyhelp-pages button { height: 34px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 8px; background: transparent; color: var(--text-2); font-size: 13px; white-space: nowrap; cursor: pointer; }
+.keyhelp-pages button[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
+.keyhelp-list { margin-top: 14px; }
+.keyhelp-list ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); column-gap: 24px; margin: 0; padding: 0; list-style: none; }
+.keyhelp-list button { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; width: 100%; padding: 8px 6px; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; color: inherit; font: inherit; font-size: 14px; line-height: 1.4; text-align: left; cursor: pointer; }
+.keyhelp-list button[aria-pressed="true"] { background: var(--accent-bg); }
+.keyhelp-name { color: var(--text-3); font-size: 13px; }
+.keyhelp-does { color: var(--text-2); }
+.keyhelp-does b { color: var(--text); }
+.emulator-ask { top: calc(max(10px, env(safe-area-inset-top)) + 54px); }
+.emulator-ask[aria-pressed="true"] { background: #f3f0e6; color: #17191a; }
+/* fullscreen: without the help only the synth; with it, the words stand beside the synth (held sideways) or under it */
+.emulator-wrap.is-full .keyhelp-coach, .emulator-wrap.is-full .keyhelp-list { display: none; }
+.emulator-wrap.is-full.has-help { display: grid; justify-content: stretch; grid-template-columns: minmax(0, 1fr) clamp(190px, 24vw, 340px); grid-template-rows: auto minmax(0, 1fr); color: #f3f0e6;
+  --text: #f3f0e6; --text-2: #cfccc3; --text-3: #a3a19a; --border: #34363a; --border-strong: #4a4c51; --accent-bg: #3a3222; --bg: #18191b; }
+.emulator-wrap.is-full.has-help .emulator-frame { grid-column: 1; grid-row: 1 / 3; }
+.emulator-wrap.is-full.has-help .keyhelp-coach { display: grid; grid-column: 2; grid-row: 1; margin: 0; padding: max(12px, env(safe-area-inset-top)) 66px 10px 12px; }
+.emulator-wrap.is-full.has-help .keyhelp-coach p { font-size: 14px; min-height: 5.8em; }
+.emulator-wrap.is-full.has-help .keyhelp-pages { flex-wrap: nowrap; overflow-x: auto; margin-right: -54px; }
+.emulator-wrap.is-full.has-help .keyhelp-list { display: block; grid-column: 2; grid-row: 2; margin: 0; padding: 0 12px 12px; overflow-y: auto; }
+.emulator-wrap.is-full.has-help .keyhelp-list ul { grid-template-columns: 1fr; }
+.emulator-wrap.is-full.has-help .keyhelp-list button { grid-template-columns: 1fr; gap: 1px; padding: 7px 4px; font-size: 13px; }
+.emulator-wrap.is-full.has-help .emulator-turn { display: none; }
+@media (orientation: portrait) {
+  .emulator-wrap.is-full.has-help { grid-template-columns: 1fr; grid-template-rows: calc(100vw / 1.56) auto minmax(0, 1fr); padding-top: max(60px, calc(env(safe-area-inset-top) + 54px)); }
+  .emulator-wrap.is-full.has-help .emulator-frame { grid-row: 1; }
+  .emulator-wrap.is-full.has-help .keyhelp-coach { grid-column: 1; grid-row: 2; padding: 12px; }
+  .emulator-wrap.is-full.has-help .keyhelp-coach p { min-height: 2.9em; }
+  .emulator-wrap.is-full.has-help .keyhelp-pages { margin-right: 0; }
+  .emulator-wrap.is-full.has-help .keyhelp-list { grid-column: 1; grid-row: 3; }
+  .is-full .emulator-ask { top: max(10px, env(safe-area-inset-top)); right: calc(max(10px, env(safe-area-inset-right)) + 54px); }
+}
+
 /* the other firmwares of this device as one dropdown in the bar over the player (under Fullscreen on a phone) */
 .play-another { position: relative; display: block; min-width: 0; flex: 0 1 320px; }
 .play-another select { width: 100%; height: 40px; padding: 0 38px 0 14px; appearance: none; border-radius: 10px; font-size: 14px; }
@@ -364,4 +413,9 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
   .emulator-bar .emulator-fs { order: -1; width: 100%; margin: 0; justify-content: center; border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
   .play-another { flex: none; }
   .play-another select { height: 48px; border-radius: 12px; font-size: 15px; }
+  .keyhelp-toggle { order: -1; width: 100%; height: 48px; justify-content: center; border-radius: 12px; }
+  .emulator-wrap:not(.is-full) .keyhelp-list { order: 1; margin-top: 8px; }
+  .emulator-wrap:not(.is-full) .keyhelp-pages { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .keyhelp-list ul { grid-template-columns: 1fr; }
+  .keyhelp-coach p { font-size: 15px; }
 }

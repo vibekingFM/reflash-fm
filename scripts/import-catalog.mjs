@@ -17,6 +17,7 @@ import { findInstallPages } from "./install-pages.mjs";
 import { applyCaptures } from "./captures.mjs";
 import { dropSharedImages } from "./shared-images.mjs";
 import { rateQuality } from "./quality.mjs";
+import { findControls } from "./controls.mjs";
 import { discover } from "./discover.mjs";
 import { FM1_HINTS, FM1_LIST, GAME, mergeFm1, parseAroum, parseAwesomeFm1 } from "./sources-fm1.mjs";
 
@@ -397,6 +398,8 @@ async function main() {
   const addedBefore = new Map(before.firmwares.map((f) => [f.id, f.added]));
   const today = new Date().toISOString().slice(0, 10);
   for (const f of catalog.firmwares) f.added = addedBefore.get(f.id) ?? today;
+
+  await findControls(catalog.firmwares);
 
   await mkdir(path.dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(catalog, null, 1));

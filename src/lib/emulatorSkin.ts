@@ -51,7 +51,7 @@ header.site { display: none; }
    as pictures and screens do on this site */
 .stage { border: 0; border-radius: 10px; background: #18191b; box-shadow: none; }
 /* the whole synth in view in the page's window (the frame grows with its content, so its own height says nothing) */
-canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--aspect, 1.56))); }
+canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px - var(--site-help, 0px)) * var(--aspect, 1.56))); }
 .view button { border-radius: 10px; font-size: 14px; }
 .view button[aria-pressed="true"] { background: ${v("--accent")}; border-color: ${v("--accent")}; color: ${v("--on-accent")}; }
 select { border-radius: 8px; }

@@ -1,0 +1,3238 @@
+{
+ "m-vave/fm-1/polly": {
+  "source": "https://github.com/charlesvestal/fm1-polly/blob/HEAD/MANUAL.md#page-by-page",
+  "by": "us",
+  "sheet": {
+   "format": "synthcoders-controls/1",
+   "device": "m-vave/fm-1",
+   "name": "Polly",
+   "start": "Press PLAY and hold three keys: the band follows your chord.",
+   "pages": [
+    {
+     "id": "home",
+     "name": "HOME",
+     "lit": [
+      "home"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "STYLE",
+       "does": "The style the band plays, such as Pop or Funk."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "TEMPO",
+       "does": "The song's speed."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "TRANSPOSE",
+       "does": "Moves everything up or down in pitch."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "PROG",
+       "does": "The chord progression that loops. On follow, the band follows your keys."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "NEXT PROG",
+       "does": "Steps to the next progression."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "CHORDS",
+       "does": "Hold three keys for a chord. The band follows it."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Moves up and down in lists. Hold HOME and turn it for the tempo."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "song",
+     "name": "SONG",
+     "lit": [
+      "home"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "SECTION",
+       "does": "Moves to a section of the song."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "PROG",
+       "does": "The progression this section plays."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "GROOVE",
+       "does": "Groove A or B for this section."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "REPEAT",
+       "does": "How many times the section plays."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "SECTION",
+       "does": "Steps to the next section."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY SONG",
+       "does": "Plays the song from section 1."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+       ],
+       "label": "ADD PART",
+       "does": "Adds a section that plays this key's progression."
+      },
+      {
+       "ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8"
+       ],
+       "label": "MUTES",
+       "does": "Mute an instrument in this section, D1 to C4 from the left."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "chords",
+     "name": "PROGRESSION",
+     "lit": [
+      "arp"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "BAR",
+       "does": "Moves the cursor to a bar."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "BEAT",
+       "does": "Moves the cursor to a beat."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "ROOT",
+       "does": "The chord's root note."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "TYPE",
+       "does": "The chord's type, such as minor."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "NEXT PROG",
+       "does": "Steps to the next progression."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "CHORDS",
+       "does": "Hold three keys for a chord. The band follows it."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "BEAT -",
+       "does": "Moves the cursor one beat back."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "BEAT +",
+       "does": "Moves the cursor one beat forward."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "band",
+     "name": "BAND",
+     "lit": [
+      "seq"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "GRID",
+       "does": "The grid for the notes."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "BAR",
+       "does": "Moves the cursor to a bar."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "BEAT",
+       "does": "Moves the cursor to a beat."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "MUTED",
+       "does": "Mutes or unmutes the instrument."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "GROOVE",
+       "does": "What the groove plays."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Play the selected instrument."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "notes",
+     "name": "NOTES",
+     "lit": [
+      "seq"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "PLACE",
+       "does": "Moves the note in time."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "PITCH",
+       "does": "Changes the note's pitch."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "LENGTH",
+       "does": "How long the note lasts."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "VELOCITY",
+       "does": "How hard the note is played."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "NOTE",
+       "does": "Picks a note."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "ZOOM",
+       "does": "Zooms the notes in and out."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "DELETE",
+       "does": "Deletes the selected note."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Play the selected instrument."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "sound",
+     "name": "SOUND",
+     "lit": [
+      "edit"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "SOUND",
+       "does": "The instrument's sound."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "TYPE",
+       "does": "The instrument's type. For a melody, its channel."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "LOW",
+       "does": "The lowest note. Not for drums or a melody."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "HIGH",
+       "does": "The highest note. For a melody, the velocity."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "FAMILY",
+       "does": "Steps through the sound families."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Play the selected instrument."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "mixer",
+     "name": "MIXER",
+     "lit": [
+      "lfo"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "VOLUME",
+       "does": "The instrument's volume."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "PAN",
+       "does": "Left or right."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "REVERB",
+       "does": "How much reverb."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "CHORUS",
+       "does": "How much chorus."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "PICK STRIP",
+       "does": "The keys pick an instrument's strip."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "effects",
+     "name": "EFFECTS",
+     "lit": [
+      "fx"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "REVERB",
+       "does": "The kind of reverb."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "LEVEL",
+       "does": "The reverb's level."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "CHORUS",
+       "does": "The kind of chorus."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "LEVEL",
+       "does": "The chorus's level."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "style",
+     "name": "STYLE",
+     "lit": [
+      "env"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "INTRO",
+       "does": "Which style plays the intro."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "GROOVE A",
+       "does": "Which style plays Groove A."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "GROOVE B",
+       "does": "Which style plays Groove B."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "STYLE",
+       "does": "The style for the whole band."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "STYLE",
+       "does": "Steps through the styles."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    },
+    {
+     "id": "setup",
+     "name": "SETUP",
+     "lit": [
+      "glo"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "CLOCK",
+       "does": "Where the tempo comes from."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "MIDI OUT",
+       "does": "What Polly sends over MIDI."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "LIGHTS",
+       "does": "Which buttons and keys glow."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "CLICK",
+       "does": "The click while you record."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops the band."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Records what the keys play on this page."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "HOME",
+       "does": "Home. On Home, the Song page. Hold it for shortcuts. Means no when Polly asks."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when Polly asks."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "CHORDS",
+       "does": "Opens the Progression page, to edit chords."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "BAND",
+       "does": "Opens the Band page. Press again to fix single notes."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the Sound page: the instrument's sound and range."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "STYLE",
+       "does": "Opens the Style page: which style plays each groove."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "MIXER",
+       "does": "Opens the Mixer."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens Effects: reverb and chorus."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "SETUP",
+       "does": "Opens Setup. Its second page is Status."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to make a copy."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. Moves up and down in lists."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "INSTRUMENT",
+       "does": "Picks the instrument the keys play, or a melody."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "m-vave/fm-1/loom-8": {
+  "source": "https://github.com/charlesvestal/fm1-loom/blob/HEAD/docs/MANUAL.md#every-page",
+  "by": "us",
+  "sheet": {
+   "format": "synthcoders-controls/1",
+   "device": "m-vave/fm-1",
+   "name": "LOOM-8",
+   "start": "Press black key 1 for the kick, white keys 1, 5, 9 and 13 for the steps, then PLAY.",
+   "pages": [
+    {
+     "id": "steps",
+     "name": "STEPS",
+     "lit": [
+      "seq"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "PATTERN",
+       "does": "The track's pattern."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "LENGTH",
+       "does": "How long the pattern is."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "SCALE",
+       "does": "The pattern's scale."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "DIRECTION",
+       "does": "The direction the steps play in."
+      },
+      {
+       "ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+       ],
+       "label": "DRUM SOUND",
+       "does": "On a drum track: pick the sound to write."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+       ],
+       "label": "STEPS",
+       "does": "Each white key is one step of the bar. Press it to write or clear."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "BAR -",
+       "does": "Shows the bar before."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "BAR +",
+       "does": "Shows the next bar."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "arrange",
+     "name": "ARRANGE",
+     "lit": [
+      "home"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "TEMPO",
+       "does": "The project's speed."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "GROOVE",
+       "does": "The kind of groove."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "GROOVE AMT",
+       "does": "How strong the groove is."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "PATTERN",
+       "does": "The pattern the track plays in this scene."
+      },
+      {
+       "ids": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16"
+       ],
+       "label": "SCENES",
+       "does": "Pick a scene. An empty key makes a new one."
+      },
+      {
+       "ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8"
+       ],
+       "label": "MUTE TRACK",
+       "does": "Mutes a track in this scene."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "song",
+     "name": "SONG",
+     "lit": [
+      "home"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "SLOT",
+       "does": "A place in the song."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "SCENE",
+       "does": "The scene that plays there."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "BARS",
+       "does": "How many bars it plays."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "AT END",
+       "does": "What happens at the end."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "engine",
+     "name": "ENGINE",
+     "lit": [
+      "edit"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1",
+        "knob2",
+        "knob3",
+        "knob4"
+       ],
+       "label": "THE SOUND",
+       "does": "The engine's own values, named on the screen. SELECT turns to more."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "SOUNDS",
+       "does": "Steps through the sounds."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      }
+     ]
+    },
+    {
+     "id": "env",
+     "name": "AMP ENV",
+     "lit": [
+      "env"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "ATTACK",
+       "does": "How fast the sound comes in. On the acid engine and kits this page differs: see the screen."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "DECAY",
+       "does": "How fast it falls."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "SUSTAIN",
+       "does": "The level it holds."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "RELEASE",
+       "does": "How long it rings after you let go."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "lfo",
+     "name": "LFO",
+     "lit": [
+      "lfo"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "TYPE",
+       "does": "The kind of LFO."
+      },
+      {
+       "ids": [
+        "knob2",
+        "knob3",
+        "knob4"
+       ],
+       "label": "ITS VALUES",
+       "does": "What this kind of LFO needs, named on the screen."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "fx",
+     "name": "INSERT",
+     "lit": [
+      "fx"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1",
+        "knob2",
+        "knob3"
+       ],
+       "label": "THE EFFECT",
+       "does": "The effect's three values, named on the screen."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "MIX",
+       "does": "How much of the effect you hear."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "EFFECT",
+       "does": "Steps through the effects."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      }
+     ]
+    },
+    {
+     "id": "players",
+     "name": "PLAYERS",
+     "lit": [
+      "arp"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "PLAYER",
+       "does": "Which player works on your notes, such as the arp."
+      },
+      {
+       "ids": [
+        "knob2",
+        "knob3",
+        "knob4"
+       ],
+       "label": "ITS VALUES",
+       "does": "What this player needs, named on the screen."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    },
+    {
+     "id": "mix",
+     "name": "MIX",
+     "lit": [
+      "glo"
+     ],
+     "controls": [
+      {
+       "ids": [
+        "knob1"
+       ],
+       "label": "TO FX 1",
+       "does": "How much of the track goes to the first send effect."
+      },
+      {
+       "ids": [
+        "knob2"
+       ],
+       "label": "TO FX 2",
+       "does": "How much goes to the second send effect."
+      },
+      {
+       "ids": [
+        "knob3"
+       ],
+       "label": "PAN",
+       "does": "Left or right."
+      },
+      {
+       "ids": [
+        "knob4"
+       ],
+       "label": "LEVEL",
+       "does": "The track's volume."
+      },
+      {
+       "ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8"
+       ],
+       "label": "HOLD: MUTE",
+       "does": "Hold GLO and press a track's black key to mute it."
+      },
+      {
+       "ids": [
+        "play"
+       ],
+       "label": "PLAY",
+       "does": "Starts and stops. Hold REC and press PLAY to record live."
+      },
+      {
+       "ids": [
+        "rec"
+       ],
+       "label": "RECORD",
+       "does": "Hold it with PLAY to record. Hold HOME and press it to undo."
+      },
+      {
+       "ids": [
+        "home"
+       ],
+       "label": "SCENES",
+       "does": "Opens Arrange, where your scenes are. Again for Song. Hold it as a shift key."
+      },
+      {
+       "ids": [
+        "sel"
+       ],
+       "label": "LIST",
+       "does": "This page's settings and actions. Means yes when LOOM-8 asks."
+      },
+      {
+       "ids": [
+        "seq"
+       ],
+       "label": "STEPS",
+       "does": "Opens Steps. Hold it to play notes on the keys."
+      },
+      {
+       "ids": [
+        "edit"
+       ],
+       "label": "SOUND",
+       "does": "Opens the track's sound. Hold it and turn ALGORITHM for another engine."
+      },
+      {
+       "ids": [
+        "env"
+       ],
+       "label": "ENVELOPE",
+       "does": "Opens the envelopes and the filter."
+      },
+      {
+       "ids": [
+        "fx"
+       ],
+       "label": "EFFECTS",
+       "does": "Opens the track's two effects, its sends and the throws."
+      },
+      {
+       "ids": [
+        "lfo"
+       ],
+       "label": "LFO",
+       "does": "Opens the track's LFO."
+      },
+      {
+       "ids": [
+        "arp"
+       ],
+       "label": "PLAYERS",
+       "does": "Opens the arpeggiator and the other players, then Weave."
+      },
+      {
+       "ids": [
+        "glo"
+       ],
+       "label": "MIX",
+       "does": "Opens the mixer, the send effects and the master."
+      },
+      {
+       "ids": [
+        "save"
+       ],
+       "label": "SAVE",
+       "does": "Saves. Hold it and press a white key to save to a slot."
+      },
+      {
+       "ids": [
+        "oct_down"
+       ],
+       "label": "OCTAVE -",
+       "does": "Moves the keys down an octave."
+      },
+      {
+       "ids": [
+        "oct_up"
+       ],
+       "label": "OCTAVE +",
+       "does": "Moves the keys up an octave."
+      },
+      {
+       "ids": [
+        "select"
+       ],
+       "label": "PAGE",
+       "does": "Turns to the button's next page. With HOME held, the tempo."
+      },
+      {
+       "ids": [
+        "algorithm"
+       ],
+       "label": "TRACK",
+       "does": "Chooses the track."
+      },
+      {
+       "ids": [
+        "presets"
+       ],
+       "label": "PRESETS",
+       "does": "Steps through what the page is about, such as sounds or patterns."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
