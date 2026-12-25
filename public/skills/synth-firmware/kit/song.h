@@ -15,7 +15,10 @@
  *   sp.want ^= PART_BASS;                               a part in or out, on the next bar (sp.want != sp.parts: it is waiting, show it)
  *   light(KEY_LED(k), song_lit(&sp, k));                which key is next. light_glow the others while sp.way == SONG_ANY
  *   song_seek(&sp, -1);                                 a bar back or on
- * For the picture: sp.at of sp.n notes, sp.ev[] (at, len in ticks of 24 a quarter; note), sp.pos, sp.spq, sp.waits, sp.ends (counts up when a song is finished: reward it) */
+ * For the picture: sp.at of sp.n notes, sp.ev[] (at, len in ticks of 24 a quarter; note), sp.pos, sp.spq, sp.waits, sp.ends (counts up when a song is finished), sp.mine (when
+ * the hand played every note of it: reward that). sp.quiet 0..127: the band under the tune, 0 = as designed, 127 = gone: a knob.
+ * Room in the processor (measured, one hall for all): melody.max = 2, chords.max = 3, bass.max = 1 takes 160 MHz, a third melody and a fourth
+ * chord voice 180, everything at 4 the whole 240. A MIDI keyboard plays its own notes: panel.h asks song_key only for the keys of the device. */
 #ifndef SONG_H
 #define SONG_H
 typedef struct { const char *name, *by; uint8_t bpm, bar, beat; const char *tune, *chords; } song_t;      /* bpm: quarters. bar and beat in sixteenths: 16, 4 = 4/4; 12, 4 = 3/4; 12, 6 = 6/8 */
@@ -30,7 +33,7 @@ typedef struct { uint16_t at, len; uint8_t note; } tune_t;
 typedef struct { uint16_t at; uint8_t root, bass; int8_t tone[4]; } harm_t;     /* root 0..11, bass 0..11, tones above the root, -1 = none. root 255 = nobody plays */
 typedef struct {
     const song_t *s; tune_t ev[SONG_MAX]; harm_t ch[SONG_MAX / 2u]; uint32_t frac, since, idle; volatile uint32_t spq; int32_t bar_was, ch_was;
-    volatile uint16_t n, at, nch, end; volatile int32_t pos; volatile uint8_t run, lead, land, waits, way, want, parts, ends; uint8_t over, wrong;
+    volatile uint16_t n, at, nch, end; volatile int32_t pos; volatile uint8_t run, lead, land, waits, way, want, parts, ends, mine, quiet; uint8_t over, wrong; uint16_t hand;
 } song_play_t;
 
 SK uint32_t song_letter(const char **q)                 /* C, F#, Bb -> 0..11 */
@@ -39,7 +42,7 @@ SK uint32_t song_letter(const char **q)                 /* C, F#, Bb -> 0..11 */
     if (**q == '#') { v++; (*q)++; } else if (**q == 'b') { v += 11u; (*q)++; }
     return v % 12u;
 }
-SK void song_start(song_play_t *p) { p->at = 0; p->pos = p->n ? (int32_t)p->ev[0].at - 1 : 0; p->frac = p->since = p->idle = 0; p->lead = p->land = p->waits = p->over = 0; p->bar_was = p->ch_was = -1; }
+SK void song_start(song_play_t *p) { p->at = 0; p->pos = p->n ? (int32_t)p->ev[0].at - 1 : 0; p->frac = p->since = p->idle = 0; p->lead = p->land = p->waits = p->over = 0; p->hand = 0; p->bar_was = p->ch_was = -1; }
 SK void song_load(song_play_t *p, const song_t *s)
 {
     const char *q; uint32_t t = 0, len = 4, oct = 4, bars = 0, n = 0, first = 0, bar = s->bar * 6u, k, c = 0;
@@ -94,7 +97,7 @@ SK int32_t song_key(song_play_t *p, int32_t k)          /* KEY_NOTE: what this k
         len = e->at - p->ev[p->at - 1u].at; was = (int32_t)p->spq;
         if (len > 0 && p->since < 400000u) { int32_t m = (int32_t)(p->since * 24u / (uint32_t)len); if (m > was / 2 && m < was * 9 / 5) p->spq = (uint32_t)clip(was + (m - was) / 3, 9500, 66000); }
     }
-    p->lead = 1; p->since = p->idle = 0; p->pos = e->at; p->land = 1; p->waits = 0; p->at++;
+    p->lead = 1; p->since = p->idle = 0; p->pos = e->at; p->land = 1; p->waits = 0; p->at++; p->hand++;
     return e->note;
 }
 SK int song_step(song_play_t *p, uint32_t n)            /* once per app_audio: 1 = one tick of 24 has come, p->pos is the one */
@@ -113,7 +116,7 @@ SK int song_step(song_play_t *p, uint32_t n)            /* once per app_audio: 1
             p->lead = p->waits = 0;                     /* two bars without a touch: it goes on alone */
         }
         p->pos++;
-        if (p->pos >= (int32_t)p->end) { p->over = 1; p->ends++; if (p->run) { uint8_t w = p->way == SONG_FREE ? p->lead : 0; song_start(p); p->lead = w; p->pos++; } else { p->lead = 0; p->pos = p->end; return 0; } }
+        if (p->pos >= (int32_t)p->end) { p->over = 1; p->ends++; if (p->hand >= p->n) p->mine++; if (p->run) { uint8_t w = p->way == SONG_FREE ? p->lead : 0; song_start(p); p->lead = w; p->pos++; } else { p->lead = 0; p->pos = p->end; return 0; } }
     }
     bar = p->pos / (p->s->bar * 6); if (bar != p->bar_was) { p->bar_was = bar; p->parts = p->want; }
     return 1;
@@ -133,6 +136,9 @@ SK void song_seek(song_play_t *p, int32_t bars)         /* from the main loop */
     while (i + 1u < p->n && (int32_t)p->ev[i].at < to) i++;
     p->at = (uint16_t)i; p->pos = (int32_t)p->ev[i].at - 1; p->since = 0x7FFFFFFFu; p->idle = 0; p->ch_was = -1;
 }
+SKI uint32_t song_soft(const song_play_t *p, uint32_t v) { v = v * (128u - (p->quiet & 127u)) / 128u; return v; }
+SK void song_hit(const song_play_t *p, band_t *b, uint32_t note, uint32_t vel, int32_t ms) { if (p->quiet < 127u && (vel = song_soft(p, vel)) != 0) band_hit(b, note, vel, ms); }
+SK void song_drum(const song_play_t *p, kit_t *k, uint32_t d, uint32_t vel) { if (p->quiet < 127u && (vel = song_soft(p, vel)) != 0) drum_hit(k, d, vel); }
 /* the band for one tick. chords, bass, kit: 0 leaves one out. Write your own from song_harm() when it should sound like nobody else's. */
 SK void song_band(song_play_t *p, uint32_t style, band_t *chords, band_t *bass, kit_t *kit)
 {
@@ -140,26 +146,26 @@ SK void song_band(song_play_t *p, uint32_t style, band_t *chords, band_t *bass, 
     if (p->pos < 0) return;
     if (kit && (p->parts & PART_DRUMS) && p->pos >= (int32_t)(p->nch ? p->ch[0].at : 0)) {
         uint32_t half = p->s->beat == 6u ? 12u : 24u, k = t / beat;
-        if (style == STYLE_DRIVE) { if (t % beat == 0) drum_hit(kit, three ? (k ? DR_CLAP : DR_KICK) : (k & 1u ? DR_SNARE : DR_KICK), three && k ? 70 : 105); if (t % 12u == 0) drum_hit(kit, DR_HAT, t % beat ? 40 : 62); }
-        else if (style == STYLE_OOMPAH) { if (t % beat == 0) drum_hit(kit, k && (three || (k & 1u)) ? DR_RIM : DR_KICK, k ? 55 : 88); if (t % half == 0) drum_hit(kit, DR_SHAKER, 34); }
-        else if (t % half == 0) drum_hit(kit, t ? DR_SHAKER : DR_KICK, t ? 30 : 62);
+        if (style == STYLE_DRIVE) { if (t % beat == 0) song_drum(p, kit, three ? (k ? DR_CLAP : DR_KICK) : (k & 1u ? DR_SNARE : DR_KICK), three && k ? 70 : 105); if (t % 12u == 0) song_drum(p, kit, DR_HAT, t % beat ? 40 : 62); }
+        else if (style == STYLE_OOMPAH) { if (t % beat == 0) song_drum(p, kit, k && (three || (k & 1u)) ? DR_RIM : DR_KICK, k ? 55 : 88); if (t % half == 0) song_drum(p, kit, DR_SHAKER, 34); }
+        else if (t % half == 0) song_drum(p, kit, t ? DR_SHAKER : DR_KICK, t ? 30 : 62);
     }
     if (!h) { p->ch_was = -1; return; }
     i = (uint32_t)(h - p->ch); fresh = (int32_t)i != p->ch_was; left = (i + 1u < p->nch ? p->ch[i + 1u].at : p->end) - p->pos; p->ch_was = (int32_t)i;
     b = 36 + h->bass; if (b < 40) b += 12;              /* E2 .. D#3 */
     for (i = 0; i < 4u; i++) if (h->tone[i] >= 0) v[n++] = 52 + (h->root + h->tone[i] + 144 - 52) % 12;      /* E3 .. D#4: under the tune, close together */
     if (bass && (p->parts & PART_BASS)) {
-        if (fresh) band_hit(bass, (uint32_t)b, 60, song_ms(p, (uint32_t)(style == STYLE_HOLD || style == STYLE_ROLL ? left : style == STYLE_DRIVE ? 10 : (int32_t)beat)));
-        else if (style == STYLE_DRIVE && t % 12u == 0) band_hit(bass, (uint32_t)(b + (t % 48u == 36u ? 12 : 0)), t % 24u ? 44 : 58, song_ms(p, 10));
-        else if (style == STYLE_OOMPAH && t % beat == 0 && (!t || (!three && t == bar / 2u))) band_hit(bass, (uint32_t)(t && h->bass == h->root && h->tone[2] == 7 ? b - (b > 44 ? 5 : -7) : b), 52, song_ms(p, beat));
+        if (fresh) song_hit(p, bass, (uint32_t)b, 60, song_ms(p, (uint32_t)(style == STYLE_HOLD || style == STYLE_ROLL ? left : style == STYLE_DRIVE ? 10 : (int32_t)beat)));
+        else if (style == STYLE_DRIVE && t % 12u == 0) song_hit(p, bass, (uint32_t)(b + (t % 48u == 36u ? 12 : 0)), t % 24u ? 44 : 58, song_ms(p, 10));
+        else if (style == STYLE_OOMPAH && t % beat == 0 && (!t || (!three && t == bar / 2u))) song_hit(p, bass, (uint32_t)(t && h->bass == h->root && h->tone[2] == 7 ? b - (b > 44 ? 5 : -7) : b), 52, song_ms(p, beat));
     }
     if (chords && (p->parts & PART_CHORDS)) {
-        if (style == STYLE_HOLD) { if (fresh) for (i = 0; i < n; i++) band_hit(chords, (uint32_t)v[i], 72, song_ms(p, (uint32_t)left)); }
+        if (style == STYLE_HOLD) { if (fresh) for (i = 0; i < n; i++) song_hit(p, chords, (uint32_t)v[i], 72, song_ms(p, (uint32_t)left)); }
         else if (style == STYLE_ROLL) {                 /* up and down through the chord, an octave over its lowest note on top */
             uint32_t k = t / 12u, m = p->s->beat == 6u || three ? 6u : 8u, x; static const uint8_t U[2][8] = {{0, 1, 2, 3, 2, 1, 0, 0}, {0, 1, 2, 3, 2, 1, 2, 1}};
-            if (t % 12u == 0 || fresh) { x = U[m == 8u][k % m]; band_hit(chords, (uint32_t)(x < n ? v[x] : v[x % n] + 12), t ? 62 + rnd() % 8u : 76, song_ms(p, 30)); }
-        } else if (style == STYLE_OOMPAH) { if (t % beat == 0 && (three ? t != 0 : (t / beat & 1u))) for (i = 0; i < n; i++) band_hit(chords, (uint32_t)v[i], 66, song_ms(p, beat * 2u / 5u)); }
-        else if (t % beat == beat / 2u || fresh) for (i = 0; i < n; i++) band_hit(chords, (uint32_t)v[i], 70, song_ms(p, 9));
+            if (t % 12u == 0 || fresh) { x = U[m == 8u][k % m]; song_hit(p, chords, (uint32_t)(x < n ? v[x] : v[x % n] + 12), t ? 62 + rnd() % 8u : 76, song_ms(p, 30)); }
+        } else if (style == STYLE_OOMPAH) { if (t % beat == 0 && (three ? t != 0 : (t / beat & 1u))) for (i = 0; i < n; i++) song_hit(p, chords, (uint32_t)v[i], 66, song_ms(p, beat * 2u / 5u)); }
+        else if (t % beat == beat / 2u || fresh) for (i = 0; i < n; i++) song_hit(p, chords, (uint32_t)v[i], 70, song_ms(p, 9));
     }
 }
 #endif
