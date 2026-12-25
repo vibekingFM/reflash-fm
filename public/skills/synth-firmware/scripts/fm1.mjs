@@ -4,7 +4,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
-  load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps
+  load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps, and when it is too much
   probe  FW                                  press and turn everything once: what answers, what is dead, which
                                              pages there are; writes start.png and pages.png
   tour   FW --by "turn PRESETS 1" --count 12 [--phrase "keys C4 E4 G4 for 900"]
@@ -24,6 +24,7 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)   --busy "steps" (check: your busiest moment, with everything on)
 Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +12; hold FX; release FX;
          wait 500; master 600; shot name (then the sheet shows only the shots); tempo 120; beat 16
+         "keys" takes 150 ms longer than it says, "tap" 340 ms. For exact timing: hold C4; wait 100; release C4; wait 400
          Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
          PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
 import { spawn } from "node:child_process";
@@ -108,10 +109,15 @@ async function doProbe(fwPath = rest[0], dir = opt.out ?? "preview", full = fals
 
 /** The same steps on a slower and slower processor: how much of it the sound needs. */
 async function doLoad() {
-  const fw = firmware(rest[0]), todo = rest.length > 1 || opt.script ? steps() : parse("tap PLAY; keys F3 A3 C4 E4 G4 B4 D5 G5 for 1500"); let lo = 40, hi = 260;      // hi has gaps or was never tried, in steps of 20
+  const fw = firmware(rest[0]), todo = rest.length > 1 || opt.script ? steps() : parse("tap PLAY; keys F3 A3 C4 E4 G4 B4 D5 G5 for 1500"); let lo = 40, hi = 260;      // hi has gaps or was never tried
   const clean = async (mhz) => { const m = await Machine.boot(fw.bytes, { mhz, chip: opt.chip }); m.run(2500); const was = m.starved; play(m, todo); return m.starved === was && !m.halted; };
-  while (hi - lo > 20) { const mid = Math.round((lo + hi) / 40) * 20; if (await clean(mid)) hi = mid; else lo = mid; }
+  if (!(await clean(240))) hi = 260; else { hi = 240; while (hi - lo > 5) { const mid = Math.round((lo + hi) / 10) * 5; if (await clean(mid)) hi = mid; else lo = mid; } }
   say(hi > 240 ? "The sound has gaps even at 240 MHz: too much work for the processor." : `These steps need ${hi} of 240 MHz (${Math.round(hi / 2.4)} %). ${hi > 160 ? "Too much: what the sound takes is missing for the picture and the knobs. Stay under 160." : "Good: up to 160 the picture stays quick."}`);
+  if (hi > 160) {      // where it is too much: the same steps on a clock of 160
+    const m = await Machine.boot(fw.bytes, { mhz: 160, chip: opt.chip }); m.run(2500); let was = m.starved, t = 0; const gaps = [];
+    play(m, todo, { slice: 100, onSlice: (_, keys, a) => { const at = t; t += a.length / 2 / RATE; if (m.starved > was) { const g = gaps.at(-1); if (g && at - g.to < 0.25) g.to = t; else gaps.push({ from: at, to: t, keys: keys.join(" ") }); was = m.starved; } } });
+    if (gaps.length) say(`Over 160 in these moments: ${gaps.slice(0, 8).map((g) => `${g.from.toFixed(1)} to ${g.to.toFixed(1)} s${g.keys ? ` (${g.keys} down)` : ""}`).join(", ")}${gaps.length > 8 ? ` and ${gaps.length - 8} more` : ""}.`);
+  }
 }
 
 async function doTour() {

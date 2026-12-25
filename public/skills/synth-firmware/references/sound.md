@@ -100,7 +100,8 @@ for chords), one room for everything, filters set less often, instruments withou
 
 A saw takes 10, a sine 24, the clean filter 25, an envelope 15, `soft` 20, the ladder 85, a string 55, `wall_t` 140, a drum 50
 to 200, `chorus` 100, `echo` 110, `hall` 400, a `band_t` voice 250 (piano) to 380 (pad) and its room 700, setting a filter 65. A voice of two saws,
-ladder and two envelopes is about 150: eight of them fit easily. Set filters and envelopes once per block or every 16 samples.
+ladder and two envelopes is about 150: eight of them fit, but not next to a hall, an echo, drums and a band: a whole instrument has room for four to six played notes and two or three accompanying
+ones. Run `fm1.mjs load` as soon as all parts sound together, not at the end. Set filters and envelopes once per block or every 16 samples.
 
 Fixed point habits: multiply two full-level samples with `q15`, never with `*`; shift after adding, not before; a signed
 value is divided by a constant, not shifted, when its rounding towards minus infinity would leave a DC offset.

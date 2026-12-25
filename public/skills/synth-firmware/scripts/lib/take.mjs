@@ -1,7 +1,7 @@
 // A take: a few lines that play the synth the way hands do, one step after the other.
 //
 //   tap PLAY                 press and let go (add "x3" to do it three times)
-//   keys C4 E4 G4 for 800    hold these keys for 800 ms
+//   keys C4 E4 G4 for 800    hold these keys for 800 ms, then 150 ms nothing (tap: 80 down, 260 nothing). Exact: hold C4; wait 100; release C4
 //   play C4 D4 G4 every 250  one key after the other
 //   turn KNOB1 +12           twelve clicks to the right, as fast as a hand does it
 //   hold FX / release FX     for combinations; keys too: hold C3; wait 1500; shot held; release C3
