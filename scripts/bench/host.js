@@ -1,7 +1,7 @@
 // The only part with access to anything: reads the folder the visitor chose, writes results into preview/, look/, share/ and bench/ there.
 const $ = (i) => document.getElementById(i), enc = new TextEncoder(), P = "/project/";
 const state = (s) => ($("state").textContent = s), complain = (s) => { $("bad").textContent = s; $("bad").hidden = !s; };
-let root = null, known = new Map(), kernel, player, build = "", busy = 0, calls = new Map(), n = 0, isTwin = false, link = "";
+let root = null, known = new Map(), kernel, player, build = "", busy = 0, calls = new Map(), n = 0, isTwin = false, link = "", where = ".";
 
 // ---- the closed room for everything that is not ours
 const frame = (html, title) => { const f = document.createElement("iframe"); f.setAttribute("sandbox", "allow-scripts allow-forms"); f.allow = "autoplay; midi; clipboard-write"; f.title = title; f.srcdoc = html; return f; };
@@ -25,7 +25,7 @@ const words = (s) => [...s.trim().replace(/^(node\s+)?\S*fm1\.mjs\s+/, "").match
 
 // ---- the folder
 const SKIP = /^(\.git|node_modules|__pycache__|bench|\.next|\.venv)$/, MAY = /^(preview|look|share|bench)\/|^look\.txt$/, LIMIT = 6e6;
-const want = (p) => (p.startsWith("build/") || p.startsWith("firmware/build/") ? /^(firmware\/)?build\/[^/]+\.(fwsc|twin)$/.test(p) : p.startsWith("preview/") ? /^preview\/(hand\.json|hand\/|builds\/|said\/)/.test(p) : p.startsWith("look/") ? /\/(round\.json|LOG\.md)$|^look\/LOG\.md$/.test(p) : !/^(firmware\/(hal|loader)|assets|sounds|share)\/|\.(wav|mp3|mp4|zip|elf|o|bin|dis)$/.test(p));
+const want = (p) => (p.startsWith("build/") || p.startsWith("firmware/build/") ? /^(firmware\/)?build\/[^/]+\.(fwsc|twin)$/.test(p) : p.startsWith("twin/build/") ? p.endsWith(".twin") : p.startsWith("preview/") ? /^preview\/(hand\.json|hand\/|builds\/|said\/)/.test(p) : p.startsWith("look/") ? /\/(round\.json|LOG\.md)$|^look\/LOG\.md$/.test(p) : !/^(firmware\/(hal|loader)|assets|sounds|share)\/|\.(wav|mp3|mp4|zip|elf|o|bin|dis)$/.test(p));
 async function* walk(dir, at = "") { for await (const [name, h] of dir.entries()) { if (h.kind === "directory") { if (!SKIP.test(name) && at.split("/").length < 8) yield* walk(h, `${at}${name}/`); } else if (want(at + name)) yield [at + name, h]; } }
 async function sync() {
   if (!root) return; const put = [], seen = new Set();
@@ -39,12 +39,12 @@ async function erase(path) { try { const [d, name] = await into(path, false); aw
 async function keep(r) { if (!root) return; for (const [k, v] of r.wrote) { const p = k.slice(P.length); if (k.startsWith(P) && MAY.test(p)) await write(p, v.d); } for (const k of r.gone) if (k.startsWith(P) && MAY.test(k.slice(P.length))) await erase(k.slice(P.length)); }
 
 // ---- playing
-const newest = async () => { let best = null; for (const at of ["build", "firmware/build", "release", "."]) { let d = root; try { if (at !== ".") for (const x of at.split("/")) d = await d.getDirectoryHandle(x); for await (const [name, h] of d.entries()) if (/\.(fwsc|twin)$/.test(name)) { const f = await h.getFile(); if (f.size > 1000 && (!best || f.lastModified > best.f.lastModified)) best = { f, name }; } } catch { /* no such folder */ } if (best) return best; } return null; };
+const newest = async () => { let best = null; for (const at of ["build", "firmware/build", "release", "twin/build", "."]) { let d = root; try { if (at !== ".") for (const x of at.split("/")) d = await d.getDirectoryHandle(x); for await (const [name, h] of d.entries()) if (/\.(fwsc|twin)$/.test(name)) { const f = await h.getFile(); if (f.size > 1000 && (!best || f.lastModified > best.f.lastModified)) best = { f, name, dir: at.startsWith("twin") ? "twin" : "." }; } } catch { /* no such folder */ } if (best) return best; } return null; };
 /** The player with our own type: nothing is fetched from other servers. */
 const ours = async (html) => { const b = new Uint8Array(await (await fetch("sora.woff2")).arrayBuffer()); let s = ""; for (const c of b) s += String.fromCharCode(c); return html.replace(/<link href="https:\/\/fonts[^>]*>/, "").replace("</style>", `@font-face{font-family:Sora;src:url(data:font/woff2;base64,${btoa(s)}) format("woff2");font-weight:100 800}html,body{font-family:Sora,system-ui,sans-serif}</style>`); };
 /** The newest build on the stage: a page of its own the first time, after that only the new firmware goes in. */
 async function show(first) {
-  const r = first || isTwin || !player ? await tool(["page", ".", "--frame", "--lang", "en", "--out", "/out/page.html"]) : await tool(["live", ".", "--to", "/out"]), got = (f) => r.wrote.find(([k]) => k === `/out/${f}`)?.[1].d;
+  const r = first || isTwin || !player ? await tool(["page", where, "--frame", "--lang", "en", "--out", "/out/page.html"]) : await tool(["live", where, "--to", "/out"]), got = (f) => r.wrote.find(([k]) => k === `/out/${f}`)?.[1].d;
   if (r.code) { $("wait").textContent = r.text.replace(/^fm1: /, ""); $("wait").hidden = false; return false; }
   if (got("page.html")) { player?.remove(); player = frame(await ours(new TextDecoder().decode(got("page.html"))), "Your synth"); $("wait").hidden = true; $("stage").append(player); }
   else player.contentWindow.postMessage({ about: JSON.parse(new TextDecoder().decode(got("about.json"))), pkg: got("firmware.fwsc") }, "*");
@@ -77,7 +77,7 @@ async function tick() {
   if (ticking || !root) return; ticking = true;
   try {
     const b = await newest(), sig = b ? `${b.name} ${b.f.size} ${b.f.lastModified}` : "";
-    if (b && sig !== build && Date.now() - b.f.lastModified > 400) { const first = !build; build = sig; isTwin = b.name.endsWith(".twin"); await sync(); if (await show(first)) state(`${root.name}: ${b.name}, built ${new Date(b.f.lastModified).toTimeString().slice(0, 5)}`); }
+    if (b && sig !== build && Date.now() - b.f.lastModified > 400) { const first = !build; build = sig; isTwin = b.name.endsWith(".twin"); where = b.dir; await sync(); if (await show(first)) state(`${root.name}: ${b.name}, built ${new Date(b.f.lastModified).toTimeString().slice(0, 5)}`); }
     else if (!b && !player) $("wait").textContent = "Your AI has not built anything yet. The synth appears here as soon as it has.";
     let ask = null; try { const d = await root.getDirectoryHandle("bench"); ask = await (await d.getFileHandle("do.txt")).getFile(); } catch { /* nothing asked */ }
     if (ask?.size && Date.now() - ask.lastModified > 150) { const lines = (await text(ask)).split(/\r?\n/).filter((l) => l.trim()); await erase("bench/do.txt"); const out = []; for (const l of lines) { const r = await attempt(l); out.push(lines.length > 1 ? `> ${l}\n${r.text}` : r.text, r.code ? `(exit ${r.code})` : ""); } await write("bench/did.txt", `${out.filter(Boolean).join("\n")}\n`); }

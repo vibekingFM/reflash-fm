@@ -78,6 +78,8 @@ const hz = (n) => { const m = /^([a-g])(#|b)?(\d)$/i.exec(n); return m ? 440 * 2
 
 function firmware(p) {
   if (!p) throw new Error("Which firmware? Give the .fwsc file.");
+  const web = process.platform === "browser";                                      // (there a twin cannot be built, only the one that is there played)
+  if (web && statSync(p).isDirectory()) p = ["build", "."].flatMap((d) => existsSync(path.join(p, d)) ? readdirSync(path.join(p, d)).filter((f) => f.endsWith(".twin")).map((f) => path.join(p, d, f)) : [])[0] ?? p;
   if (statSync(p).isDirectory() && existsSync(path.join(p, "twin.json"))) p = buildTwin(p);
   if (p.endsWith(".twin")) { const bytes = readFileSync(p); usePanel(panelIn(bytes).controls); return { file: p, bytes, twin: true }; }
   if (statSync(p).isDirectory()) {
