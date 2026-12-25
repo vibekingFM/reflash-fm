@@ -461,6 +461,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Ergebnis]** Erste Blindurteile gegen beliebte Firmwares, mit Ergebnissen aus dem Skill noch ohne Schleife (je ein Prüfer, nach Bildern und
   Messwerten): „press anything“ schlägt FoMni. „Real groovebox“ verliert gegen X0X: die ersten zehn Minuten gewinnt unsere, nach einem Monat
   bleibt X0X, weil sie mehr als einen Takt, Muster, Song und benannte Regler hat. Folge im Skill: Wie tief etwas gehen muss, steht im Wunsch.
+- **[Fehler behoben]** Neue Projekte waren ab Werk 5 dB leiser als die lautesten beliebten Firmwares: Die Grundlage begrenzt den Ausgang auf
+  -6 dBFS. `new.py` hebt das auf -1 dBFS, das ist der Wert, den mehrere viel genutzte Firmwares auf echten Geräten nutzen. Auf dem eigenen Gerät noch nicht angehört.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks

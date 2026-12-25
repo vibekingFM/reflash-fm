@@ -52,7 +52,8 @@ you that the weak one does not? Most are open source: find the place that does i
 
 **5. Let somebody else judge.** You are too kind to your own work. `fm1.mjs judge . SLUG --wish "their words"` puts yours and the bar side by side as ONE and TWO and writes the
 task for another agent, if you can start one: which would the person keep, and what does the better one have that the other lacks? Give it nothing else, above all not your
-reasons. Believe the answer, take the one thing that matters most, and go round again. If you cannot start one, do the task yourself after a break, as a stranger.
+reasons. Believe the answer, take the one thing that matters most, and go round again. If you cannot start one, do the task yourself after a break, as a stranger, and write the
+answers down before you look at your own notes; you will be too kind, so lean towards the other one.
 
 **6. Stop** when the judge would keep yours, or when going round no longer brings it closer: then say honestly what the other one still does better. If the same thing still hurts
 after three tries, the idea is wrong: back to 3. If only the last polish is missing, that is what the last rounds are for: every state, every page, all fingers at once.

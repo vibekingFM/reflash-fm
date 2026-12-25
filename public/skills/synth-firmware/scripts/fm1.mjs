@@ -320,13 +320,14 @@ const loved = () => JSON.parse(readFileSync(new URL("./lib/loved.json", import.m
 /** Somebody else decides: yours and a loved one, without saying which is which. */
 async function doJudge() {
   const dir = path.join(opt.out ?? "preview", "judge"), key = path.join(dir, "..", "judge.json");
-  if (/^who$/i.test(rest[0] ?? "")) { const k = JSON.parse(readFileSync(key, "utf8")); say(`ONE was ${k[0]}\nTWO was ${k[1]}`); return; }
+  if (/^who$/i.test(rest[0] ?? "")) { const k = JSON.parse(readFileSync([key, "../judge.json", "judge.json"].find(existsSync) ?? key, "utf8")); say(`ONE was ${k[0]}\nTWO was ${k[1]}`); return; }
   const at = rest[0] ?? ".", mine = firmware(at), slug = rest[1], known = loved()[slug], file = slug && (existsSync(slug) ? slug : path.join(homedir(), ".cache", "synth-firmware", "others", `${slug}.fwsc`));
   if (!slug || !existsSync(file)) throw new Error(`Beside which one? Fetch it first: fm1.mjs others ${slug ?? "SLUG"}`);
   if (!opt.wish) throw new Error('What was the wish? --wish "the words of the person"');
-  const sheet = path.join(at, "controls.json"), row = (ids) => ids.length < 4 ? ids.join(" ") : `${ids[0]} to ${ids.at(-1)}`, how = (c) => [c.start, ...(c.pages ?? []).flatMap((p) => [`${p.name}:`, ...p.controls.map((x) => `  ${row(x.ids)}: ${x.does}`)])].filter(Boolean).join("\n");
+  const sheet = path.join(at, "controls.json"), row = (ids) => ids.length < 4 ? ids.join(" ") : `${ids[0]} to ${ids.at(-1)}`, line = (x) => `${row(x.ids)}: ${x.does.replace(/\.$/, "")}`;
+  const how = (c) => [c.start, ...(c.pages ?? []).map((p, i) => (i ? `${p.name}: ` : "") + p.controls.map(line).join("; ") + ".")].filter(Boolean).join("\n");      // both told in the same way, or the judge knows whose is whose
   const ours = { bytes: mine.bytes, name: `yours (${mine.file})`, how: existsSync(sheet) ? how(JSON.parse(readFileSync(sheet, "utf8"))) : "Nothing is known. Find out." };
-  const theirs = { bytes: readFileSync(file), name: slug, how: known ? [known.hands, ...known.scenes.map((x) => `To begin with: ${x.do}`)].join("\n") : "Nothing is known. Find out." };
+  const theirs = { bytes: readFileSync(file), name: slug, how: known ? [...known.scenes.map((x) => `${x.is} (${x.do})`), known.hands].join("\n") : "Nothing is known. Find out." };
   const two = Math.random() < 0.5 ? [ours, theirs] : [theirs, ours]; await save(dir, "one.fwsc", two[0].bytes); await save(dir, "two.fwsc", two[1].bytes); await save(path.dirname(key), "judge.json", JSON.stringify(two.map((x) => x.name)));
   const tool = fileURLToPath(import.meta.url), text = `Somebody wrote: "${opt.wish}"
 

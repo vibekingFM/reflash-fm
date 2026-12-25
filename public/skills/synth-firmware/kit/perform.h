@@ -12,6 +12,7 @@
  * Ticks are the clock's: 6 a sixteenth, 24 a quarter, 96 a bar. "Interrupt" means app_audio and what it calls. */
 #ifndef PERFORM_H
 #define PERFORM_H
+#include "music.h"
 
 /* ---- a change that lands on the bar. The main loop asks, the interrupt lets it happen, the picture shows both.
  *   static later_t next = LATER(0, 96);                                     value 0, lands on the bar (24 = on the beat)
