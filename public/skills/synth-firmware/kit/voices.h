@@ -10,7 +10,8 @@
  *   band.p = &PATCH[P_PIANO];                 the instrument; what still sounds keeps the old one. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
  * Start from the nearest line, copy it into your own table, change it until it belongs to your world, give it your own name.
  * Or change a few numbers of a copy: static patch_t MINE; and once at the start of app_main: MINE = PATCH[P_BELL]; MINE.hall = 900; MINE.cut = N8(90,0); band.p = &MINE;
- * A line used as it is sounds like everybody's. A voice takes 250 (piano) to 380 (pad) of the 5400 cycles, the room 700: with a beat and a bass beside it set band.max = 4 or 5. */
+ * A line used as it is sounds like everybody's. A voice takes 10 (piano) to 15 (pad) of the 160 MHz there are, the room 35, an empty project 35, the drum kit up to 45:
+ * with a beat beside it that leaves three or four voices in all. Set band.max accordingly. */
 #ifndef VOICES_H
 #define VOICES_H
 enum { W_SINE, W_TRI, W_SAW, W_PULSE };

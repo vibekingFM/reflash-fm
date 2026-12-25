@@ -245,7 +245,7 @@ export async function probe(pkg, { full = false, busy } = {}) {
   const dead = out.rows.filter((r) => r.dead && r.id !== "master").map((r) => LABEL(r.id));
   if (dead.length) note(`Without an answer: ${dead.join(", ")}.`);
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
-  const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak).map((e) => LABEL(e.weak));
+  const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak && !out.rows.find((r) => r.id === e.weak)?.dead).map((e) => LABEL(e.weak));
   for (const e of extremes) if (e.problem) problem(e.problem); else if (e.note) note(e.note);
   if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY.`);
 

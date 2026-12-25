@@ -15,7 +15,7 @@ no reason to use it, and nothing in here has to sound or look the way it comes.
 | `paint.h` | drawing with soft edges: shapes, lines, text, images. `words()` breaks long text into lines so that nothing is cut off |
 
 `python3 tools/fm1/font.py --list` offers typefaces; `font.py "Face" 30 F_BIG --chars "..." -o firmware/src/fonts.h` makes one usable, umlauts included if
-you name them. `caps(x, y, F_BIG, "TEXT", colour, 1, 255)` draws it, y is the top of the capitals. The built-in font is for debugging.
+you name them. `caps(x, y, F_BIG, "TEXT", colour, 1, 255)` draws it, y is the top of the capitals. Read each drawing function's comment for its units: some take sixteenths of a pixel (`card`, `disc`), others whole ones (`box`, `fade`). The built-in font is for debugging.
 `python3 tools/fm1/image.py file.png NAME --size 240x240 -o firmware/src/art.h` brings in a picture (`--no-dither` for flat colours): `backdrop(&NAME, 256)` as a ground,
 `image`, `image_part` for sprites. About 400 KB fit, 57 for a full screen.
 
@@ -25,9 +25,10 @@ you name them. `caps(x, y, F_BIG, "TEXT", colour, 1, 255)` draws it, y is the to
 smoothly. Drawing: a full fade 4.5 ms, a big disc 4, a large arc 2.3, a line 0.3, a word 0.2. The four knobs sit in a row to the right of the screen.
 Colours have 16 bits: gradients show steps unless dithered (`fade` does it).
 
-**Processor:** about 5400 cycles a sample. Keep the busiest moment under 3500, which is 160 of the 240 MHz: above that, picture and knobs get slow.
-A saw takes 10, a sine 24, a filter 25, the ladder 85, a string 55, a drum 50 to 200 (a whole `kit_t` with everything ringing 700), `chorus` 100, `echo` 110, `hall` 400, a `band_t` voice 250 to 380
-and its room 700. `fm1.mjs load . "steps"` measures it.
+**Processor:** 240 MHz, and above 160 in the busiest moment picture and knobs get slow. Measured, in MHz: an empty project already takes 35. Then, all at once: a
+`band_t` voice 10 (piano) to 15 (pad), its room 35, the drum kit with everything ringing 45. So a beat, the room and four voices are the limit, and three bands of
+five voices are far beyond it: set `band.max` low, share one room, or write a small voice of your own with only what it needs. Single parts: a saw 0.5, a sine or
+filter 1, the ladder 4, a string 2.5, a drum 2 to 9, `chorus` 4.5, `echo` 5, `hall` 18. `fm1.mjs load . "your busiest steps"` tells you the sum.
 
 **Numbers:** whole ones. Multiply two samples with `q15`, not with `*`; shift after adding. `knob_cut` and `ms_rate` make knobs move the way ears hear.
 The keys have no velocity.
