@@ -212,6 +212,16 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `src/lib/layouts.ts` bei jedem Gerät. Branch `geraete-zeichnungen`.
 - **[entschieden]** „All devices“ sortiert nach Beliebtheit (Anzahl Firmwares und Nutzer), die
   wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
+- **[Vorschau]** 2026-12-25 Neuer Aufbau als klickbarer Entwurf 5, wartet auf das Ja des Inhabers (privat für ihn:
+  https://claude.ai/artifact/4SZZfpC18YxVZTbsq9DkXG, der ganze Code liegt dort als `index.html`, `site.css`, `app.js`, `synth.js`,
+  `data.json`). Sein Wunsch: Die Seite muss wissen, welchen Synth man hat, und nur dafür Passendes zeigen; sie darf groß
+  anders werden, soll schön, praktisch und ohne Erklärung bedienbar sein.
+  Ablauf: „Which synth do you have?“, dann steht der eigene Synth groß da, und eine kurze Liste sagt, was er sein kann („a chord
+  harp“, „a drum machine“). Ein Klick wechselt die echte Firmware, läuft der Synth schon, spielt er mit der nächsten weiter.
+  Darunter alle für dieses Gerät mit Suche. Die Farbe der Seite kommt aus dem Bildschirm der gezeigten Firmware.
+  Im Entwurf noch nicht drin: Kommentare, Bildergalerie, „What's new“, Durchschnitt der Bewertungen; das Installieren ist nur vorgeführt.
+- **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
+  die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
   als Vorher/Nachher, dann der Rest.
 - **[entschieden]** Vercels UI SDK nutzen: https://github.com/vercel-labs/ui (`@ui-sdk/react`,
