@@ -269,15 +269,16 @@ SK void hall(int32_t in, int32_t *l, int32_t *r, int32_t size, int32_t dark)
     *l = (l0 + l1) >> 1; *r = (r0 + r1) >> 1;
 }
 /* wide and slightly moving: pads, strings, organs. depth 0..1023. 8 KB */
-SK void chorus(int32_t *l, int32_t *r, int32_t depth)
+typedef struct { int16_t *b; uint32_t w, lfo; } chorus_t;               /* one more: static int16_t mine[2048] POOL; static chorus_t c = {mine}; chorus_in(&c, &l, &r, 400); */
+SK void chorus_in(chorus_t *c, int32_t *l, int32_t *r, int32_t depth)
 {
-    static int16_t b[2048] POOL; static uint32_t w, lfo; int32_t i, y[2];
-    b[w & 2047u] = (int16_t)clip((*l + *r) >> 1, -32767, 32767); lfo += 62000u;   /* 0.64 Hz */
-    for (i = 0; i < 2; i++) { uint32_t t = 90000u + (uint32_t)(((sine(lfo + (uint32_t)i * 0x60000000u) + 32768) * (depth + 100)) >> 9), p = w - (t >> 8), f = t & 255u;
+    int32_t i, y[2]; int16_t *b = c->b; uint32_t w = c->w++;
+    b[w & 2047u] = (int16_t)clip((*l + *r) >> 1, -32767, 32767); c->lfo += 62000u;   /* 0.64 Hz */
+    for (i = 0; i < 2; i++) { uint32_t t = 90000u + (uint32_t)(((sine(c->lfo + (uint32_t)i * 0x60000000u) + 32768) * (depth + 100)) >> 9), p = w - (t >> 8), f = t & 255u;
         y[i] = b[p & 2047u] + (((b[(p - 1u) & 2047u] - b[p & 2047u]) * (int32_t)f) >> 8); }
-    w++;
     *l = ((*l * 3) >> 2) + ((y[0] * 5) >> 3); *r = ((*r * 3) >> 2) + ((y[1] * 5) >> 3);
 }
+SK void chorus(int32_t *l, int32_t *r, int32_t depth) { static int16_t b[2048] POOL; static chorus_t c = {b}; chorus_in(&c, l, r, depth); }
 /* old and worn: fewer steps, fewer samples. crush 0..1023 */
 typedef struct { int32_t h, c; } lofi_t;
 SKI int32_t lofi(lofi_t *q, int32_t x, int32_t crush) { q->c += 1024 - ((crush * 15) >> 4); if (q->c >= 1024) { q->c -= 1024; q->h = x & -(1 << (crush >> 7)); } return q->h; }

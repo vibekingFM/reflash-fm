@@ -1,5 +1,5 @@
 /* panel.h: the hands' side of the synth without any look of its own. Public domain (CC0-1.0).
- * Include after platform.c and synth.h.
+ * Include after platform.c and synth.h; what KEY_NOTE and KEY_SPECIAL call has to be declared before this line.
  *
  * Two worlds that must not wait for each other:
  *   the audio interrupt   everything you hear: keys, sequencer, voices, drums. 172 times a second, always on time.
@@ -11,7 +11,7 @@
 
 /* ---- notes: one queue for keys and MIDI, played in the interrupt */
 #ifndef KEY_NOTE
-#define KEY_NOTE(k) (53 + (k))                          /* what key 0..26 plays: replace it with a scale, chords, drums */
+#define KEY_NOTE(k) (53 + (k))                          /* what key 0..26 plays, asked at every press: replace it with a scale, drums, or a function with a memory (the next note of a song) */
 #endif
 #ifndef KEY_SPECIAL
 #define KEY_SPECIAL(k, down) 0                          /* keys that are no notes (fills, mutes, effects while held): do it and return 1; 0 = an ordinary note */

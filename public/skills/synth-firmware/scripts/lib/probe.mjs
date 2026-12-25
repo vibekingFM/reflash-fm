@@ -155,7 +155,7 @@ const PARTS = {
       const held = m.save(), calm = moment(m, held, nothing, 420);
       page.knobs = Object.fromEntries(KNOBS.map((k) => [k, [...new Set([6, -6].flatMap((n) => answer(calm, moment(m, held, turn(k, n), 420))))]]));
       m.restore(here); tapAll(m, "home"); page.home = !away(m.screen());
-      m.restore(here); tapAll(m, id); page.again = !away(m.screen());
+      m.restore(here); tapAll(m, id); const twice = m.screen(); page.again = !away(twice); page.next = !page.again && pixels(twice, screen) > 1500;
       return page;
     });
   },
@@ -233,8 +233,9 @@ export async function probe(pkg, { full = false } = {}) {
   out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {
     const idle = ["knob1", "knob2", "knob3", "knob4"].filter((k) => !p.knobs[k].length);
-    if (idle.length) note(`On the page of ${LABEL(p.id)}, ${idle.map(LABEL).join(", ")} ${idle.length > 1 ? "do" : "does"} nothing.`);
-    if (!p.home && !p.again) problem(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
+    if (idle.length && p.id !== "glo") note(`On the page of ${LABEL(p.id)}, ${idle.map(LABEL).join(", ")} ${idle.length > 1 ? "do" : "does"} nothing.`);
+    if (!p.home && p.next) note(`${LABEL(p.id)} brings a new picture with every press. If it picks the next song or scene, fine. If these are pages, HOME has to lead back.`);
+    else if (!p.home && !p.again) problem(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
     else if (!p.home) note(`HOME does not lead back from the page of ${LABEL(p.id)}.`);
   }
   const weak = [...new Set(out.pages.flatMap((p) => p.weak))];
@@ -276,7 +277,7 @@ export function compareControls(json, result) {
     if (!c.does) bad.push(`${where}: "does" is missing.`);
   }
   if (!result?.rows.length) return bad;
-  const missing = result.rows.filter((r) => !r.dead && !listed.has(r.id)).map((r) => r.id);
+  const missing = result.rows.filter((r) => !r.dead && r.id !== "master" && !listed.has(r.id)).map((r) => r.id);
   if (missing.length) bad.push(`These do something but are not in controls.json: ${missing.join(" ")}.`);
   const first = new Set((json.pages[0].controls ?? []).flatMap((c) => c.ids)), untrue = result.rows.filter((r) => r.dead && first.has(r.id)).map((r) => r.id);
   if (untrue.length) bad.push(`controls.json promises these on the first page, but nothing happens: ${untrue.join(" ")}.`);

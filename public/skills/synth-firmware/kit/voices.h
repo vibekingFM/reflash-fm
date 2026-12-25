@@ -4,6 +4,7 @@
  *   static band_t band;                       eight notes, the oldest gives way
  *   band_play(&band, note, vel);  band_stop(&band, note);              from note_on / note_off
  *   band_tick(&band, &l, &r);                 every sample, then band_room(&band, &l, &r) for chorus, echo and hall
+ *   band_pair(&melody, &chords, &l, &r);     two instruments in one room, instead of the two lines above (there is only one echo and one hall)
  *   band.p = &PATCH[P_PIANO];                 the instrument. band.tone / .touch / .length / .space: -512..511, 0 = as made (a knob of 0..1023 minus 512)
  * Start from the nearest line, copy it into your own table, change it until it belongs to your world, give it your own name.
  * A line used as it is sounds like everybody's. About 190 cycles a voice, 700 for the room. */
@@ -108,5 +109,17 @@ SK void band_room(band_t *b, int32_t *l, int32_t *r)                 /* chorus, 
     if (p->chorus) chorus(l, r, p->chorus);
     if (p->echo) echo(l, r, clip(p->echo * sp >> 9, 0, 1000), b->beat ? b->beat : 16300u, 380, 420);
     hall((*l + *r) >> 1, &a, &c, 300 + (sp >> 1), 420); sp = clip(p->hall * sp >> 9, 0, 1400); *l += a * sp >> 10; *r += c * sp >> 10;
+}
+SK void band_pair(band_t *a, band_t *b, int32_t *l, int32_t *r)      /* both, each as far back as it wants to be */
+{
+    static int16_t cb[2048] POOL; static chorus_t ch = {cb}; const patch_t *p = a->p ? a->p : PATCH, *q = b->p ? b->p : PATCH; int32_t al = 0, ar = 0, bl = 0, br = 0, sa = band_knob(a->space), sb = band_knob(b->space), ea, eb, x, y, el, er;
+    band_tick(a, &al, &ar); band_tick(b, &bl, &br);
+    if (p->chorus) chorus(&al, &ar, p->chorus);
+    if (q->chorus) chorus_in(&ch, &bl, &br, q->chorus);
+    ea = clip(p->echo * sa >> 9, 0, 1000); eb = clip(q->echo * sb >> 9, 0, 1000); el = x = (al * ea + bl * eb) >> 10; er = y = (ar * ea + br * eb) >> 10;
+    echo(&el, &er, 1000, a->beat ? a->beat : 16300u, 380, 420); el -= x; er -= y;
+    ea = clip(p->hall * sa >> 9, 0, 1400); eb = clip(q->hall * sb >> 9, 0, 1400);
+    hall((((al + ar) >> 1) * ea + ((bl + br) >> 1) * eb + ((el + er) >> 1) * 300) >> 10, &x, &y, 300 + ((sa > sb ? sa : sb) >> 1), 420);
+    *l += al + bl + el + x; *r += ar + br + er + y;
 }
 #endif

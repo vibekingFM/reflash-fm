@@ -100,6 +100,13 @@ by: notes that all sound the same, no low end, no room.
 changes on another. Cutoff, resonance, decay, accent on the four knobs. Fails by: a resonance that is flattened by too
 much drive in front, no movement over time.
 
+**Real songs**, for people who cannot play. Any key gives the next note of a tune they know, in their own time, with chords
+and bass that fit under it (`band_pair`). `KEY_NOTE` as a function that walks through the song does that, MIDI included.
+Only tunes whose composer died more than 70 years ago, and your own arrangement: Ode to Joy, Silent Night, Greensleeves,
+Brahms' lullaby, Amazing Grace, Bach's minuets. Store pitch and length, let a small script check that every bar is full,
+then play it with the accompaniment off and compare each pitch in the output of `play` with the tune: one wrong note in a
+song that everybody knows ruins all of it. Fails by: starting with the picker instead of the song, no reward at the end.
+
 **Plays by itself.** The player needs a clear influence: mood, density, brightness, key, "again". They must hear what
 they caused within a bar. Fails by: random notes. Choose from good material instead of rolling dice over all notes.
 
