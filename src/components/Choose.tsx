@@ -31,7 +31,7 @@ export function Choose({
   return (
     <Select items={groups.flatMap((g) => g.items.map(({ value, label }) => ({ value, label })))} value={value} onValueChange={(v) => typeof v === "string" && onChange(v)} placeholder={placeholder}>
       <SelectTrigger aria-label={label} className={`${className} min-w-0 justify-between`}>
-        <span className="truncate">
+        <span className="truncate leading-[1.4]">
           <SelectValue />
         </span>
         <CaretDown size={14} weight="bold" aria-hidden="true" className="shrink-0 opacity-70" />

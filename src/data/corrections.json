@@ -1,5 +1,5 @@
 {
- "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware.",
+ "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware. noPlay: id -> sha256 of a package that starts in the emulator but shows only an error or nothing (no Play button, none of our captures); packages that halt are found by scripts/player-check.mjs.",
  "categories": {
   "1010music/various-1010music-devices/blackbox-mod": "OS mod",
   "1010music/various-1010music-devices/bluelex": "OS mod",
@@ -223,5 +223,12 @@
  "noOnSiteInstall": [],
  "mainScreens": {
   "m-vave/fm-1/fm1-dock": "https://raw.githubusercontent.com/joakimeriksson/fm1-dock/main/docs/media/screen_picker.png"
+ },
+ "noPlay": {
+  "m-vave/fm-1/fm1-doom-deadlock": "39bba1ece560e6091f70879172bb11cd8e2e554cd5e9539c8e70b15cc7b7fd2a",
+  "m-vave/fm-1/jamesos": "16291a150a48cafc5c3ded0aaaf507d719ecb3ac71b55697b36806837a5878b3",
+  "m-vave/fm-1/local": "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
+  "m-vave/fm-1/mucke-fm": "097ff9165debadb076979f66b4dac9dc966ec57f7037c8b0e9d8e227ae223024",
+  "m-vave/fm-1/picovave": "936e6924cf802366f54dc2fa3062d079094d39698f4ef9ccb2287fee6c41dff3"
  }
 }

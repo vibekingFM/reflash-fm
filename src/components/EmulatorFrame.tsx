@@ -1,12 +1,28 @@
 "use client";
 
-import { ArrowSquareOut, ArrowsOut, DeviceRotate, Play, SlidersHorizontal, Stop, X } from "@phosphor-icons/react";
+import { ArrowsOut, DeviceRotate, Keyboard, Play, SlidersHorizontal, Stop, X } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, useSyncExternalStore, ViewTransition, type ReactNode } from "react";
-import { applySkin, playerState, pressStart, setFullView, setSettings, type PlayerState } from "@/lib/emulatorSkin";
+import { showKeys } from "@/lib/emulatorKeys";
+import { applySkin, playerState, pressStart, setFullView, type PlayerState } from "@/lib/emulatorSkin";
 import { holdSound } from "@/lib/player";
 import { picName } from "@/lib/picName";
+import { PlayerSettings } from "./PlayerSettings";
 
 const noSubscribe = () => () => {};
+
+/** Whether the letters of the computer's keyboard stand on the keys: on until switched off, kept in this browser. */
+const LETTERS = "synthcoders:key-letters";
+const lettersOn = () => {
+  try {
+    return localStorage.getItem(LETTERS) !== "0";
+  } catch {
+    return true;
+  }
+};
+const onLetters = (changed: () => void) => {
+  window.addEventListener(LETTERS, changed);
+  return () => window.removeEventListener(LETTERS, changed);
+};
 
 /**
  * The emulator (our copy in public/emu) fetches the package from /api/package and takes it only over https. A local
@@ -64,6 +80,8 @@ export function EmulatorFrame({
   // an iPhone has none for a page, so the player then simply covers the page and asks to turn the phone.
   const [big, setBig] = useState(false);
   const [settings, showSettings] = useState(false);
+  const [seen, setSeen] = useState(true);
+  const letters = useSyncExternalStore(onLetters, lettersOn, () => true);
   const [state, setState] = useState<PlayerState>("loading");
   const started = state === "running";
   const enter = () => {
@@ -166,13 +184,23 @@ export function EmulatorFrame({
     return () => window.removeEventListener("keydown", key);
   }, [asks]);
   useEffect(() => {
-    if (frame.current) setSettings(frame.current, settings);
-  }, [settings, started]);
+    // (a phone or tablet has no keys to name)
+    if (started && letters && frame.current && matchMedia("(any-pointer: fine)").matches) return showKeys(frame.current, setSeen);
+  }, [started, letters]);
+  const switchLetters = (on: boolean) => {
+    // the 3D view cannot show them: back to the flat one
+    if (on && letters && !seen) frame.current?.contentDocument?.getElementById("view3d")?.click();
+    try {
+      localStorage.setItem(LETTERS, on ? "1" : "0");
+    } catch {}
+    window.dispatchEvent(new Event(LETTERS));
+    if (!settings) frame.current?.focus({ preventScroll: true });
+  };
 
   return (
     <div ref={wrap} className={big ? "emulator-wrap is-full" : "emulator-wrap"}>
       <ViewTransition name={picName(id)} share="pic" default="none">
-        <div className="emulator-stage">
+        <div className="emulator-stage" data-running={started || undefined}>
           {origin && (
             <iframe
               ref={frame}
@@ -204,7 +232,7 @@ export function EmulatorFrame({
           </button>
           <p className="emulator-turn">
             <DeviceRotate size={20} aria-hidden="true" />
-            Turn your phone sideways for the biggest synth.
+            Turn your phone sideways
           </p>
         </>
       )}
@@ -217,34 +245,17 @@ export function EmulatorFrame({
           <Stop size={16} weight="fill" aria-hidden="true" />
           Stop
         </button>
-        <button type="button" className="btn max-md:hidden" aria-pressed={settings} onClick={() => showSettings(!settings)}>
+        <button type="button" className="btn max-md:hidden pointer-coarse:hidden" onClick={() => switchLetters(!(letters && seen))} title="Your computer's keys play the synth">
+          <Keyboard size={19} aria-hidden="true" />
+          {letters && seen ? "Hide letters" : "Show letters"}
+        </button>
+        <button type="button" className="btn max-md:hidden" aria-expanded={settings} disabled={!started} onClick={() => showSettings(!settings)}>
           <SlidersHorizontal size={18} aria-hidden="true" />
           Settings
         </button>
         {toolbar}
       </div>
-      <div className="emulator-help">
-        <dl className="keymap">
-          <div>
-            <dt>White keys</dt>
-            <dd>{"ASDFGHJKL".split("").map((k) => <kbd key={k}>{k}</kbd>)}</dd>
-          </div>
-          <div>
-            <dt>Black keys</dt>
-            <dd>{"WERYUOP".split("").map((k) => <kbd key={k}>{k}</kbd>)}</dd>
-          </div>
-          <div>
-            <dt>Octave</dt>
-            <dd><kbd>Z</kbd><kbd>X</kbd></dd>
-          </div>
-        </dl>
-        <p className="m-0 text-[14px] text-fg-3">
-          The sound stutters? Pick another clock under Settings, or try the{" "}
-          <a href={origin ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-fg-2">
-            full emulator <ArrowSquareOut size={14} aria-hidden="true" />
-          </a>
-        </p>
-      </div>
+      {settings && started && !big && <PlayerSettings frame={frame} letters={letters && seen} onLetters={switchLetters} full={origin ? emulatorUrl(full, packagePath, name, origin, mhz).replace("&embed=1", "") : full} />}
     </div>
   );
 }

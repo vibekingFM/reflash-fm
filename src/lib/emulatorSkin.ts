@@ -45,7 +45,6 @@ code, kbd, #status { font-family: ${v("--font-mono")}; }
 /* the page has its own link to the full emulator */
 header.site { display: none; }
 [data-embed] main, main { padding: 0; max-width: none; }
-[data-embed] .box { padding: 10px 14px; }
 .player { gap: 14px; }
 .deck { gap: 10px; }
 /* the panel art has its own dark ground (#18191b): the stage is that colour, so the synth sits on one dark mat,
@@ -54,11 +53,10 @@ header.site { display: none; }
 html[data-sc-compact] .stage { border-radius: 20px; }
 /* the whole synth in view in the page's window (the frame grows with its content, so its own height says nothing) */
 canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--aspect, 1.56))); }
-.view button, .view select, .box select, #perfwarn button { border: 0 !important; border-radius: 999px; background: ${v("--fill")}; color: ${v("--text")}; font-weight: 500; }
-.view button[aria-pressed="true"] { background: ${v("--accent")}; border-color: ${v("--accent")}; color: ${v("--on-accent")}; }
-.box { border-radius: 14px; }
+#perfwarn button { border: 0 !important; border-radius: 999px; background: ${v("--fill")}; color: ${v("--text")}; font-weight: 500; }
 #perfwarn { border: 0; border-radius: 16px; background: ${v("--fill")}; color: ${v("--text-2")}; font-size: 14px; }
 #perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
+#perfwarn :is(#perfwarn-copy, a) { display: none; }
 /* the whole synth is the button (EmulatorFrame) */
 #start { display: none !important; }
 ::selection { background: ${v("--accent-bg")}; }
@@ -69,30 +67,20 @@ canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--asp
   html:not([data-sc-full]) main { padding-block: 0; }
   html:not([data-sc-full]) canvas { width: 100%; height: auto; }
 }
-/* a phone (the page is narrow, data-sc-compact): only the synth (owner, 2026-12-13: "aufräumen, weniger Informationen").
-   Big screen, 3D, colours, the status line, clock, theme and MIDI stay on a computer; when the sound stutters, the
-   emulator's own warning (#perfwarn, in the deck) still offers the faster clock. */
-html[data-sc-compact] #status, html[data-sc-compact] .view, html[data-sc-compact] #big, html[data-sc-compact] .rotate,
-html[data-sc-compact] .hint, html[data-sc-compact] .side { display: none !important; }
+/* only the synth (owner, 2026-12-13: "entschlacken", "weniger Informationen"): the page works the emulator's settings from
+   its own panel (PlayerSettings). Its warning when the sound breaks up (#perfwarn) stays, for what the player cannot mend by itself. */
+html:not([data-sc-full]) :is(#status, .deck-head, .view, .rotate, .hint, .side) { display: none !important; }
+html[data-sc-compact] #big { display: none !important; }
 html[data-sc-compact] .deck { gap: 0; }
 html[data-sc-compact] .player { gap: 10px; }
-/* a computer (owner, 2026-12-13: "entschlacken und schöner anordnen"): the synth, and under it every setting in one slim
-   row (Big screen, 3D, colours, clock, theme, MIDI) while the page's Settings button is on (setSettings), no status line. The emulator's own boxes are dissolved
-   (display: contents) so their controls line up as one row. */
-html:not([data-sc-compact]):not([data-sc-full]) #status, html:not([data-sc-compact]):not([data-sc-full]) .deck-head,
-html:not([data-sc-compact]):not([data-sc-full]) .box .row,
-html:not([data-sc-compact]):not([data-sc-full]) .save-box { display: none !important; }
-html:not([data-sc-compact]):not([data-sc-full]) .player { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
-html:not([data-sc-compact]):not([data-sc-full]) :is(.deck, .side, .box) { display: contents; }
-html:not([data-sc-compact]):not([data-sc-full]) #perfwarn { order: 3; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) #big { order: 1; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) .stage { order: 2; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) .view { order: 4; gap: 8px 18px; }
-html:not([data-sc-compact]):not([data-sc-full]) .box > label { order: 5; gap: 8px; font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]):not([data-sc-settings]) :is(.view, .box > label) { display: none; }
-html:not([data-sc-compact]):not([data-sc-full]) .view label { font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]) :is(.view button, .view select, .box select) { min-height: 34px; font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]) .view button { padding: 0 12px; }
+/* the letters of the computer's keyboard on the keys (src/lib/emulatorKeys.ts) */
+#synthcoders-keys { position: absolute; pointer-events: none; container-type: size; }
+#synthcoders-keys kbd { position: absolute; translate: -50% -50%; display: grid; place-items: center; min-width: 2.9cqw; height: 2.9cqw; padding: 0 0.6cqw; border: 0; border-radius: 0.85cqw;
+  background: rgba(17, 20, 22, 0.78); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); color: #fff; font: 600 1.55cqw/1 ${v("--font-sans")}; transition: background-color 90ms ease, color 90ms ease; animation: sc-key 180ms ease-out; }
+#synthcoders-keys .on-button { min-width: 1.95cqw; height: 1.95cqw; padding: 0 0.5cqw; border-radius: 0.6cqw; background: rgba(17, 20, 22, 0.92); font-size: 1.1cqw; }
+#synthcoders-keys kbd[data-on] { background: #7fd6cc; box-shadow: none; color: #06211e; transition: none; }
+@keyframes sc-key { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #synthcoders-keys kbd { animation: none; } }
 /* fullscreen (EmulatorFrame): only the synth, as large as the screen allows, centred on its dark mat */
 html[data-sc-full], html[data-sc-full] body { height: 100%; overflow: hidden; background: #18191b; }
 html[data-sc-full] body { display: flex; align-items: center; justify-content: center; }
@@ -137,11 +125,6 @@ export function setFullView(frame: HTMLIFrameElement, on: boolean) {
   else root.removeAttribute("data-sc-full");
   // fm1-emu measures what sits above the panel on resize; tell it the layout changed
   frame.contentWindow?.dispatchEvent(new Event("resize"));
-}
-
-/** Shows the emulator's own settings under the synth, or puts them away. */
-export function setSettings(frame: HTMLIFrameElement, on: boolean) {
-  frame.contentDocument?.documentElement?.toggleAttribute("data-sc-settings", on);
 }
 
 /** Where the synth is: still loading, waiting for a press (the browser wants one before it plays sound), or running. */

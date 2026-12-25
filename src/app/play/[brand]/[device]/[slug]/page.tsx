@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { FirmwareView } from "@/components/FirmwareView";
 import {
   EMULATOR,
@@ -54,6 +54,7 @@ export default async function PlayerPage({ params }: { params: Params }) {
     if (to) permanentRedirect(to);
     notFound();
   }
+  if (!playerHref(f)) redirect(firmwareHref(f));
   const title = deviceTitle(hit.brand, hit.device);
 
   return (
@@ -61,15 +62,14 @@ export default async function PlayerPage({ params }: { params: Params }) {
       <FirmwareView key={f.id} f={f} brand={hit.brand} device={hit.device} running />
 
       <p className="mt-16 mb-0 max-w-[90ch] text-[14px] leading-relaxed text-fg-3">
-        This is the real {f.install.version ? `${f.install.version} ` : ""}firmware on an emulated {title}, and nothing gets installed.{" "}
-        Emulation by{" "}
+        This runs the real firmware{f.install.version ? ` (${f.install.version})` : ""} on an emulated {title}. Nothing gets installed. Timing and sound can
+        differ a little from the real synth. Emulation by{" "}
         <a href={EMULATOR.repo} rel="noopener">
           {EMULATOR.name}
         </a>{" "}
-        by {EMULATOR.author} ({EMULATOR.license}), run from our own copy of it. It runs the device&apos;s own chip code, so what you hear is the
-        firmware itself; timing and sound can still differ a little from the hardware. Firmware by its developer:{" "}
+        by {EMULATOR.author} ({EMULATOR.license}), firmware from its maker&apos;s{" "}
         <a href={firmwareLink(f)} rel="noopener">
-          {websiteOf(f) ? "website" : "source"}
+          {websiteOf(f) ? "website" : "GitHub"}
         </a>
         . <Link href={deviceHref(b, d)}>All {title} firmware</Link>.
       </p>

@@ -16,6 +16,8 @@ import { CAPTURES_FILE, SCREENS_DIR, applyCaptures, loadCaptures } from "./captu
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG = path.join(ROOT, "src", "data", "catalog.json");
+const CORRECTIONS = path.join(ROOT, "src", "data", "corrections.json");
+const PLAYER_CHECK = path.join(ROOT, "src", "data", "player-check.json");
 const ORIGIN = process.env.PACKAGE_ORIGIN ?? "https://synthcoders.com";
 // Same pages as EMULATOR.pages in src/lib/catalog.ts.
 const EMULATOR = {
@@ -89,9 +91,14 @@ async function capture(page, f) {
 async function main() {
   const catalog = JSON.parse(await readFile(CATALOG, "utf8"));
   const captures = await loadCaptures();
+  // what does not work in the emulator gives no picture of the firmware
+  const { noPlay } = JSON.parse(await readFile(CORRECTIONS, "utf8"));
+  const checked = JSON.parse(await readFile(PLAYER_CHECK, "utf8"));
+  const dead = (f) => [noPlay[f.id], checked[f.id]?.runs === false && checked[f.id].sha256].includes(f.install.sha256);
   const todo = catalog.firmwares.filter(
     (f) =>
       f.install &&
+      !dead(f) &&
       EMULATOR[`${f.brand}/${f.device}`] &&
       (only.length || force || !(f.screens ?? []).some((s) => !s.startsWith("/screens/"))) &&
       (only.length ? only.includes(f.id) : force || captures[f.id]?.sha256 !== f.install.sha256),
