@@ -59,9 +59,11 @@ would and says what is dead, silent, stuck, too loud or too slow. That is the fl
 [references/check.md](references/check.md), change what is weakest, and go round again. Expect at least three rounds;
 the first version that works is never the good one.
 
-**6. Hand over.** Film it (`fm1.mjs film`), show it, say what to press first, and ask what feels wrong. They can play it themselves
-before anything is installed: open the `.fwsc` at [synthcoders.com/play/open](https://synthcoders.com/play/open). Installing,
-releasing and publishing: [references/publish.md](references/publish.md).
+**6. Hand over something they can play.** `node tools/fm1/fm1.mjs page .` writes `preview/play.html`: the whole synth in one
+file, with sound, on a computer or a phone, every control explained. That file is what you give them (open it for them, send
+it, or publish it as a page if you can), with one sentence on what to press first. Then ask what feels wrong and go on from
+there. Do the same after every later change: they judge by playing, not by reading. Installing, releasing and publishing:
+[references/publish.md](references/publish.md).
 
 | They want | Read |
 | --- | --- |

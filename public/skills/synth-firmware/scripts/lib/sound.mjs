@@ -46,6 +46,27 @@ export function difference(a, b) {
   return Math.sqrt(d / n) < 2e-4 ? 0 : Math.sqrt(d / Math.max(s, 1e-12));
 }
 
+const EDGES = Array.from({ length: 21 }, (_, i) => 40 * (14000 / 40) ** (i / 20));
+/** The colour of a stretch: 20 bands in dB under the strongest one, down to -50. */
+export function colour(m, at = 0, to = m.length, n = 4096) {
+  const e = new Float64Array(20);
+  for (let i = at; i === at || i + n <= to; i += n / 2) {
+    const s = spectrum(m, i, n);
+    for (let b = 0; b < 20; b++) { const k0 = Math.floor((EDGES[b] * n) / RATE), k1 = Math.max(k0 + 1, Math.floor((EDGES[b + 1] * n) / RATE)); for (let k = k0; k < k1; k++) e[b] += s[k] * s[k]; }
+  }
+  const top = Math.max(...e, 1e-12);
+  return [...e].map((v) => Math.max(-50, 10 * Math.log10(Math.max(v, 1e-15) / top)));
+}
+/** How far apart two colours are, in dB per band: under 1.5 nobody notices, over 4 it is another sound. */
+export const apart = (a, b) => a.reduce((s, v, i) => s + Math.abs(v - b[i]), 0) / a.length;
+/** Does it only go round in a circle? The length of the loop in seconds and how much each round differs (0 = not at all). */
+export function loop(m) {
+  const step = 2205, f = []; for (let i = 0; i + 2048 <= m.length; i += step) { const r = rms(m, i, i + step), c = colour(m, i, i + 2048, 2048); f.push(c.map((v) => Math.max(-60, v + db(r) + 20))); }
+  let best = { seconds: 0, change: Infinity };
+  for (let lag = 16; lag <= f.length / 2; lag++) { let d = 0, n = 0; for (let i = 0; i + lag < f.length; i++) { d += Math.min(apart(f[i], f[i + lag]), apart(f[i], f[i + lag + 1] ?? f[i + lag]), apart(f[i], f[i + lag - 1])); n++; } if (d / n < best.change - 0.15) best = { seconds: (lag * step) / RATE, change: d / n }; }
+  return best;
+}
+
 /** The whole take in numbers. */
 export function measure(st) {
   const m = mono(st), win = 4410, loud = [];

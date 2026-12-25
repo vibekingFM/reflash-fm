@@ -9,6 +9,8 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
   tour   FW --by "turn PRESETS 1" --count 12 [--phrase "keys C4 E4 G4 for 900"]
                                              the same phrase on every preset: loudness and colour side by side
   film   FW "steps" [--out film.mp4]         the whole synth playing, with sound (needs ffmpeg)
+  page   PROJECT [PROJECT..] [--out x.html]  one file to play it in the browser, on a computer or a phone: give it to
+                                             the person. --title, --line "what it is", --lang de
   check  PROJECT                             everything that must be right before anyone gets it
 
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)
@@ -24,6 +26,7 @@ import { parse, play, seconds } from "./lib/take.mjs";
 import { describe, measure, soundPicture, wav, words } from "./lib/sound.mjs";
 import { sheet } from "./lib/picture.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
+import { page } from "./lib/page.mjs";
 
 const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
 for (let i = 0; i < args.length; i++) args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
@@ -121,6 +124,15 @@ async function doFilm() {
   say(`Film: ${out} (${time.toFixed(1)} s)`);
 }
 
+async function doPage() {
+  if (!rest.length) rest.push(".");
+  const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
+  const synths = list.map((s) => ({ ...s, dir: statSync(s.dir).isDirectory() ? s.dir : undefined, bytes: firmware(s.firmware ?? s.dir).bytes }));
+  const html = await page(synths, { title: opt.title, lang: opt.lang, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
+  const out = opt.out ?? "preview/play.html"; await save(path.dirname(out), path.basename(out), html);
+  say(`Page: ${out} (${(html.length / 1e6).toFixed(1)} MB). Open it in a browser and play.`);
+}
+
 async function doCheck() {
   const dir = rest[0] ?? ".", has = (...f) => f.map((x) => path.join(dir, x)).find(existsSync);
   const r = await doProbe(dir, opt.out ?? path.join(dir, "preview"), true), bad = [...r.problems], hint = [...r.notes];
@@ -145,6 +157,6 @@ async function doCheck() {
   if (bad.length) process.exitCode = 1;
 }
 
-const run = { play: doPlay, tour: doTour, film: doFilm, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+const run = { play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

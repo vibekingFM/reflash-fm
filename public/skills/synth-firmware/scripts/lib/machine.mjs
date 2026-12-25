@@ -8,7 +8,7 @@ import path from "node:path";
 export const RATE = 44100;
 const SOURCES = ["https://synthcoders.com/emu/fm1_web.wasm", "https://joakimeriksson.github.io/fm1-emu/fm1_web.wasm"];
 
-async function core() {
+export async function coreBytes() {
   const own = process.env.FM1_EMU_WASM;
   if (own) return readFile(own);
   const file = path.join(homedir(), ".cache", "synth-firmware", "fm1_web.wasm");
@@ -61,7 +61,7 @@ export class Machine {
   /** mhz: the emulated clock. 240 is the FM-1's; less finds out how much room the sound has. */
   static async boot(pkg, { mhz = 240, chip = "p25q80" } = {}) {
     const m = new Machine();
-    Machine.module ??= await WebAssembly.compile(await core());
+    Machine.module ??= await WebAssembly.compile(await coreBytes());
     let x, next;
     const env = {
       fm1_jit_compile(ptr, len, hRead, hWrite, hOp) {

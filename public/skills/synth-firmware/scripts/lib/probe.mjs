@@ -5,7 +5,7 @@ import os from "node:os";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import { fileURLToPath } from "node:url";
 import { ALL_CONTROLS, BUTTONS, ENCODERS, KEYS, Machine, RATE } from "./machine.mjs";
-import { difference, measure, mono, rms } from "./sound.mjs";
+import { apart, colour, difference, loop, measure, mono, rms } from "./sound.mjs";
 
 const KNOBS = Object.keys(ENCODERS), CHORD = ["c4", "e4", "g4"], WAKE = 2600;
 export const LABEL = (id) => ({ oct_down: "OCT-", oct_up: "OCT+" })[id] ?? id.toUpperCase();
@@ -105,13 +105,36 @@ const PARTS = {
     const base = heard(moment(m, all.notes).sound) ? all.notes : all.playing;
     if (!base) return out;
     const a = measure(moment(m, base, nothing, 900).sound);
-    for (const id of ids) for (const n of [60, -60]) {
-      const b = measure(moment(m, base, turn(id, n), 900).sound), where = `${LABEL(id)} all the way ${n > 0 ? "right" : "left"}`;
+    for (const id of ids) { const ends = []; for (const n of [60, -60]) {
+      const take = moment(m, base, turn(id, n), 900).sound, b = measure(take), where = `${LABEL(id)} all the way ${n > 0 ? "right" : "left"}`;
       if (!b.sounding) out.push({ note: `${where} leaves silence.` });
       else if (b.loudness - a.loudness > 9) out.push({ note: `${where} is ${(b.loudness - a.loudness).toFixed(0)} dB louder.` });
       if (b.clipped > 1) out.push({ problem: `${where} makes the sound clip.` });
+      ends.push({ ...b, colour: colour(mono(take)) });
+    }
+      const [hi, lo] = ends, d = apart(hi.colour, lo.colour);
+      if (/^knob/.test(id) && hi.sounding && lo.sounding && d < 1.5 && Math.abs(hi.loudness - lo.loudness) < 2 && Math.abs(hi.width - lo.width) < 0.1) out.push({ weak: id });
     }
     return out;
+  },
+  /** Is it music? Sixteen seconds after PLAY: does anything ever change, and does the picture take part? */
+  async music(pkg) {
+    const m = await wake(pkg), first = m.screen(); let black = 0;
+    for (const p of first) if ((p >> 11) * 2 + ((p >> 5) & 63) * 2.3 + (p & 31) < 16) black++;
+    const out = { black: black / first.length }; tapAll(m, "play"); m.run(1000);
+    const parts = []; let last = m.screen(), moved = 0;
+    for (let i = 0; i < 16; i++) { parts.push(m.run(1000)); const s = m.screen(); moved += pixels(s, last); last = s; }
+    const sound = join(parts); if (!heard(sound)) return out;
+    return { ...out, moved: moved / 16, ...loop(mono(sound)) };
+  },
+  /** The first eight sounds of PRESETS with the same chord. */
+  async presets(pkg) {
+    const m = await wake(pkg), list = [];
+    for (let i = 0; i < 8; i++) {
+      const here = m.save(); for (const n of CHORD) m.press(n); const st = join([m.run(900), (CHORD.forEach((n) => m.release(n)), m.run(500))]), r = measure(st);
+      list.push({ loudness: r.loudness, sounding: r.sounding, colour: colour(mono(st)), sound: st }); m.restore(here); m.turn("presets", 1); m.run(700);
+    }
+    return list.map((p, i) => ({ loudness: p.loudness, sounding: p.sounding, step: i && p.sounding && list[i - 1].sounding ? { apart: apart(p.colour, list[i - 1].colour), level: Math.abs(p.loudness - list[i - 1].loudness), same: difference(p.sound, list[i - 1].sound) < 0.02 } : null }));
   },
   /** The page behind a button, its knobs, and the way back. */
   async pages(pkg, ids) {
@@ -178,7 +201,7 @@ const split = (list, n) => Array.from({ length: n }, (_, i) => list.filter((_, k
 export async function probe(pkg, { full = false } = {}) {
   const speeds = full ? [80, 120, 160, 200, 240] : [], ids = [...BUTTONS, ...KNOBS, "master"];
   const jobs = [["start"], ["wild", 7], ["wild", 99], ...split(KEYS.map((k) => k.id), 2).map((l) => ["keys", l]), ...split(ids, 4).map((l) => ["controls", l]),
-    ...split(KNOBS, 2).map((l) => ["extremes", l]), ...split(BUTTONS, 5).map((l) => ["pages", l]), ...speeds.map((s) => ["clean", s]), ...(full ? [["otherChip"]] : [])];
+    ...split(KNOBS, 2).map((l) => ["extremes", l]), ...split(BUTTONS, 5).map((l) => ["pages", l]), ...speeds.map((s) => ["clean", s]), ...(full ? [["otherChip"], ["music"], ["presets"]] : [])];
   const done = await together(pkg, jobs), get = (part) => done.filter((_, i) => jobs[i][0] === part), start = get("start")[0];
   const out = { ...start, problems: [], notes: [], rows: [], pages: [] }, problem = (s) => out.problems.push(s), note = (s) => out.notes.push(s);
   if (start.fatal) { problem(start.fatal); return out; }
@@ -196,7 +219,9 @@ export async function probe(pkg, { full = false } = {}) {
   const dead = out.rows.filter((r) => r.dead && r.id !== "master").map((r) => LABEL(r.id));
   if (dead.length) problem(`Dead controls (no answer on the screen, in the lights or in the sound): ${dead.join(", ")}.`);
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
-  for (const e of get("extremes").flat()) e.problem ? problem(e.problem) : note(e.note);
+  const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak).map((e) => LABEL(e.weak));
+  for (const e of extremes) if (e.problem) problem(e.problem); else if (e.note) note(e.note);
+  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound of a held chord. Four knobs lie under the hand; each of them should be heard at once.`);
 
   out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {
@@ -212,6 +237,14 @@ export async function probe(pkg, { full = false } = {}) {
   if (full) {
     const clean = get("clean"), ok = speeds.filter((_, i) => clean.slice(i).every(Boolean));
     out.mhz = ok[0] ?? Infinity;
+    const [music] = get("music"), [sounds] = get("presets"), levels = sounds.filter((p) => p.sounding).map((p) => p.loudness).sort((a, b) => a - b);
+    if (music.change < 0.9) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens. Let something change after 4 and 8 bars: a fill, another note, a part that drops out.`);
+    if (music.moved !== undefined && music.moved < 60) note("The picture hardly moves while the music plays. Let it show what is heard.");
+    if (music.black > 0.7) note(`${Math.round(music.black * 100)} % of the first picture is black. Is that the idea, or did nobody decide?`);
+    const twins = sounds.flatMap((p, i) => (p.step && !p.step.same && p.step.apart < 1.5 && p.step.level < 3 ? [`${i} and ${i + 1}`] : []));
+    if (twins.length > 1) note(`Neighbouring PRESETS that sound almost alike with a held chord: ${twins.join(", ")}.`);
+    if (levels.length > 2 && levels.at(-1) - levels[0] > 7) note(`PRESETS differ by ${(levels.at(-1) - levels[0]).toFixed(0)} dB in loudness. Within 4 nobody reaches for the volume.`);
+    out.music = music; out.sounds = sounds;
     if (get("otherChip")[0]) problem("It crashes on FM-1s with the other flash chip (UC25HQ80).");
     if (out.mhz > 200) problem("The sound breaks up in the busiest moment (PLAY running, 8 keys held): too much work for the processor. Fewer voices or cheaper effects.");
     else if (out.mhz > 160) note("Little room: in the busiest moment more than two thirds of the processor are in use.");

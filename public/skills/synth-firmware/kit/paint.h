@@ -189,11 +189,14 @@ PT void curve(int32_t x, int32_t y, int32_t W, int32_t H, const int16_t *v, uint
 }
 
 /* ---- words. Make fonts with scripts/font.py; FONT_S and FONT_L are the base's own (everybody's: pick yours) */
+PT uint32_t letter(const char **s) { uint32_t c = (uint8_t)*(*s)++; if ((c & 0xFEu) == 0xC2u && **s) c = (c & 3u) << 6 | ((uint8_t)*(*s)++ & 63u); return c; }     /* umlauts and accents: the font needs them, see font.py */
+PT int32_t text_wide(const felucca_font_t *f, const char *s) { int32_t w = 0; while (*s) w += f->adv[glyph(f, (uint8_t)letter(&s))]; return w; }
+#define text_w text_wide
 PT int32_t text(int32_t x, int32_t y, const felucca_font_t *f, const char *s, uint32_t c, uint32_t align, uint32_t a)   /* align 0 left, 1 middle, 2 right of x. Returns the end */
 {
     if (align) x -= align == 1u ? text_w(f, s) / 2 : text_w(f, s);
-    for (; *s; s++) {
-        uint32_t g = glyph(f, (uint8_t)*s), w = f->bw[g], row = (w + 1u) / 2u, i, j; const uint8_t *d = f->data + f->off[g];
+    while (*s) {
+        uint32_t g = glyph(f, (uint8_t)letter(&s)), w = f->bw[g], row = (w + 1u) / 2u, i, j; const uint8_t *d = f->data + f->off[g];
         for (j = 0; j < f->h; j++) for (i = 0; i < w; i++) { uint32_t v = d[j * row + i / 2u]; v = i & 1u ? v & 15u : v >> 4; if (v) dot(x - f->pad + (int32_t)i, y + (int32_t)j, c, v * 17u * a >> 8); }
         x += f->adv[g];
     }

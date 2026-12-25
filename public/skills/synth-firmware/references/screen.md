@@ -25,6 +25,8 @@ decided anything.
 - Two sizes with a clear distance: one big (24 to 90 px capitals) for the thing that matters now, one small (8 to 11 px)
   for labels. Nothing under 7 px capitals. A script or decorative face only big.
 - Few words. A name, a value, a state. Never sentences, never abbreviations you have to guess ("RVB SZ").
+- Write in their language, with its real letters: umlauts and accents work in fonts made with `font.py` (name them in
+  `--chars`). "FUER" and "GRUEN" look broken.
 - Numbers people understand: a tempo, a note name, or a picture of the amount. "573" means nothing to anyone.
 
 ## Colour

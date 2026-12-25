@@ -7,7 +7,8 @@
 
 Family names are looked up on Google Fonts (all free to embed; the license goes into the header). Size = height of a
 capital letter in pixels: 7 is the smallest that reads, 9 to 11 for labels, 24 to 90 for the one thing that matters.
-A weight: "Space Grotesk:700". Needs Pillow. Letters above 126 (ä, °, arrows) do not work: draw those as shapes."""
+A weight: "Space Grotesk:700". Needs Pillow. Umlauts and accents work (write them as they are: "Größe"), arrows and symbols do
+not: draw those as shapes."""
 import argparse, hashlib, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -49,15 +50,15 @@ def main():
         return print(MOODS.strip())
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("family"); ap.add_argument("cap", type=int, help="height of a capital letter in pixels")
-    ap.add_argument("name", help="C name, e.g. F_BIG"); ap.add_argument("--chars", help="only these (saves flash); default ASCII 32..126")
+    ap.add_argument("name", help="C name, e.g. F_BIG"); ap.add_argument("--chars", help="only these (saves flash); default ASCII and the German umlauts")
     ap.add_argument("--spacing", type=int, default=0, help="extra pixels between letters"); ap.add_argument("--crisp", action="store_true", help="no soft edges (pixel fonts)")
     ap.add_argument("-o", "--out", required=True)
     a = ap.parse_args()
     if not re.fullmatch(r"[A-Za-z_]\w*", a.name): sys.exit("font.py: the name has to be a C name, e.g. F_BIG")
     from PIL import Image, ImageDraw, ImageFont
     path, origin = fetch(a.family)
-    chars = sorted(set(a.chars)) if a.chars else [chr(c) for c in range(32, 127)]
-    if any(not 32 <= ord(c) <= 126 for c in chars): sys.exit("font.py: only the characters 32..126 (plain ASCII) work")
+    chars = sorted(set(a.chars)) if a.chars else sorted([chr(c) for c in range(32, 127)] + list("ÄÖÜäöüß"))
+    if any(not (32 <= ord(c) <= 126 or 161 <= ord(c) <= 255) for c in chars): sys.exit("font.py: only plain ASCII and the accented letters of western Europe work")
     size = next(s for s in range(4, 400) if -ImageFont.truetype(str(path), s).getbbox("H", anchor="ls")[1] >= a.cap)
     font = ImageFont.truetype(str(path), size)
     boxes = {c: font.getbbox(c, anchor="ls") for c in chars}
