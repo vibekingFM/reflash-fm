@@ -111,7 +111,7 @@ SKI int32_t env_tick(env_t *e)                          /* 0..32767 */
 {
     if (e->on) {
         if (!e->st) { e->v += (int32_t)(((int64_t)(0x50000000 - e->v) * e->a) >> 31); if (e->v >= 0x3FFFFFFF) { e->v = 0x3FFFFFFF; e->st = 1; } }
-        else e->v += (int32_t)(((int64_t)(e->s - e->v) * e->d) >> 31);
+        else { e->v += (int32_t)(((int64_t)(e->s - e->v) * e->d) >> 31); if (e->s < 262144 && e->v < 262144) { e->v = 0; e->on = 0; } }   /* held level 0: it ends by itself */
     } else if (e->v) { e->v += (int32_t)(((int64_t)(-4096 - e->v) * e->r) >> 31); if (e->v < 8192) e->v = 0; }
     return e->v >> 15;
 }

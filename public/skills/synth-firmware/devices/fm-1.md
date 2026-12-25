@@ -55,7 +55,8 @@ fit**; an instrument that is the starter with new colours has failed.
 - MIDI: notes arrive through `note_on`/`note_off`. `MIDI_CC(n, v)`, `MIDI_PROGRAM(n)` can be defined before `kit_midi.h`;
   `bend_q12()` in the interrupt gives the bend in semitones (4096 = 1), `midi_mod` the mod wheel, `midi_vol_q15()` the volume.
 - Save: `settings_save`, `blob_save(0..7)`, `slot_save(0..7)`, never while something sounds: it stops everything for
-  50 ms per 4 KB. Read back carefully: old or foreign data must never crash it.
+  50 ms per 4 KB. An instrument that plays for ever is never quiet: save when PLAY stops it, and at once when SAVE is
+  pressed. Read back carefully: old or foreign data must never crash it.
 - Panel: `fm1_in.notes`, `buttons_poll`, `knobs_poll`, `hold_ms`, `lights_show` (panel.h).
 
 ## Traps

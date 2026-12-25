@@ -5,7 +5,8 @@
  *
  * Why it matters: the screen takes 77 ms for a full picture. paint_show() finds the 16 x 16 squares that differ from
  * what is on the screen and sends those. A meter, a needle and a few numbers cost 5 to 10 ms (smooth). A background
- * that moves everywhere costs 77 (13 pictures a second): let things move on a still ground.
+ * that moves everywhere costs 77 (13 pictures a second): let things move on a still ground. Something big and fast can be
+ * seen half drawn for a moment: move small things, and big ones slowly.
  *
  * Shapes have soft edges and take sixteenths of a pixel, so slow movement glides: P(120) is pixel 120.
  * Colours: RGB(r, g, b). Angles: 0..65535 is a full turn, 0 points up, clockwise. a = opacity 0..255. */
@@ -105,6 +106,21 @@ PT void ring(int32_t cx, int32_t cy, int32_t r, int32_t w, uint32_t c, uint32_t 
     }
 }
 PT void disc(int32_t cx, int32_t cy, int32_t r, uint32_t c, uint32_t a) { ring(cx, cy, r, r + 16, c, a); }
+/* an ellipse, rx and ry at least P(3): a ball that squashes when it lands, a shadow, an eye */
+PT void oval(int32_t cx, int32_t cy, int32_t rx, int32_t ry, uint32_t c, uint32_t a)
+{
+    int32_t x, y, su, u, v, edge; rx = clip(rx, 48, 4000); ry = clip(ry, 48, 4000); su = (16 << 16) / rx; edge = 25165824 / (rx < ry ? rx : ry);
+    for (y = (cy - ry - 8) >> 4; y <= (cy + ry + 8) >> 4; y++) {
+        if ((uint32_t)y >= 240u) continue;
+        v = (y * 16 + 8 - cy) * 1024 / ry; x = (cx - rx - 8) >> 4; u = (x * 16 + 8 - cx) * 4096 / rx * 16;                       /* the edge is where (u, v) is 1024 long */
+        for (; x <= (cx + rx + 8) >> 4; x++, u += su) {
+            int32_t p = u >> 6, f = p * p + v * v - 1048576, k = 256;
+            if (f > edge) continue;
+            if (f > -edge) { int32_t gu = p * 1024 / rx, gv = v * 1024 / ry; k = clip(8 - f / (int32_t)(root32((uint32_t)(gu * gu) + (uint32_t)(gv * gv)) * 2u + 1u), 0, 16) * 16; }
+            dot(x, y, c, (uint32_t)(k * (int32_t)a) >> 8);
+        }
+    }
+}
 /* light around a point, fading out at r */
 PT void glow(int32_t cx, int32_t cy, int32_t r, uint32_t c, uint32_t a)
 {

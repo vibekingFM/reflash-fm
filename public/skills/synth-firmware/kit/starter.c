@@ -30,7 +30,13 @@ static kit_t kit;
 static uint8_t groove[9][16];
 static volatile uint32_t step_now;
 
-static void clock_start(void); static void clock_stop(void); static uint32_t clock_bpm10(void);     /* (kit_clock.h, below: a key may start the beat) */
+/* the clock comes first: keys, pages and the sequencer may all use clk_run, clock_start(), clock_bpm10() */
+static void app_tick(uint32_t tick, uint32_t ofs);      /* below: 24 times a quarter */
+#define CLOCK_TICK(tick, ofs) app_tick(tick, ofs)
+#include "kit_clock.h"
+
+static int32_t key_special(uint32_t k, uint32_t down) { (void)k; (void)down; return 0; }   /* keys that are no notes (a fill, a mute, a scene): do it here and return 1 */
+#define KEY_SPECIAL(k, down) key_special(k, down)
 #define KEY_NOTE(k) (53 + (k) + 12 * octave)            /* every key its own note. scale_note() here makes wrong notes impossible */
 #include "panel.h"
 
@@ -45,8 +51,6 @@ static void app_tick(uint32_t tick, uint32_t ofs)
     step_now = s;
     for (d = 0; d < 9u; d++) if (groove[d][s]) drum_hit(&kit, d, groove[d][s]);
 }
-#define CLOCK_TICK(tick, ofs) app_tick(tick, ofs)
-#include "kit_clock.h"
 #define MIDI_NOTE(on, note, vel) note_push((on) ? 1u : 0u, note, vel)
 #define MIDI_PANIC() do { uint32_t q; for (q = 0; q < 128u; q++) note_off(q); } while (0)
 #include "kit_midi.h"

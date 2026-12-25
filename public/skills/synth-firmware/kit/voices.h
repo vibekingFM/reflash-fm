@@ -3,6 +3,7 @@
  * (noise), a filter that follows key, touch and time, and a place in the room. All are about equally loud.
  *   static band_t band;                       eight notes, the oldest gives way
  *   band_play(&band, note, vel);  band_stop(&band, note);              from note_on / note_off
+ *   band_hit(&band, note, vel, ms);           the same for a sequencer: lets go by itself after ms
  *   band_tick(&band, &l, &r);                 every sample, then band_room(&band, &l, &r) for chorus, echo and hall
  *   band_pair(&melody, &chords, &l, &r);     two instruments in one room, instead of the two lines above (there is only one echo and one hall)
  *   Three or more: band_tick them all into the same l and r, then band_room ONCE, with the one whose room it is. Never band_room twice a sample.
@@ -46,7 +47,7 @@ static const patch_t PATCH[P_N] = {
     {"TOY",      W_PULSE, 0, 0,    0, 0, 0,              N8(12,0), 200, 130, 0, 0, 0,            N8(98,0), 100, 0, N8(12,0), 300,    2, 1100, 420, 120,     10, 240, 120, 200, 160, 545},
 };
 
-typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot, fm; uint8_t note, open; } note_t;
+typedef struct { osc_t a, b; uint32_t mod, top, sub, i_mod, i_top, i_sub, age, live, left; env_t amp; dec_t dep, tp, air, sw; svf_t f, g, n; int32_t base, hot, fm; uint8_t note, open; } note_t;
 #ifndef BAND
 #define BAND 8u                                                        /* notes at once; before the #include: #define BAND 6u saves time */
 #endif
@@ -63,11 +64,13 @@ SK void band_play(band_t *b, uint32_t note, uint32_t vel)
     t = clip(1024 - ((int32_t)note - 60) * 16, 340, 1700);                                                             /* high notes are shorter */
     if (env_done(&v->amp)) { v->a.ph = v->b.ph = v->mod = v->sub = 0; if (p->wave > W_TRI) v->b.ph = rnd(); v->f.s1 = v->f.s2 = v->g.s1 = v->g.s2 = 0; }
     if (!v->tp.v) v->top = 0;
-    v->live = 0; env_set(&v->amp, p->a, band_time(b, p->d) * t >> 10, p->s, clip(band_time(b, p->r), 12, 8000)); env_on(&v->amp);
+    v->live = v->left = 0; env_set(&v->amp, p->a, band_time(b, p->d) * t >> 10, p->s, clip(band_time(b, p->r), 12, 8000)); env_on(&v->amp);
     dec_hit(&v->dep, 32767, (p->bend_ms ? p->bend_ms : 9999) * t >> 10); dec_hit(&v->tp, 32767, (p->top_ms * t >> 10) + 5);
     dec_hit(&v->air, 32767, p->air_ms + 5); dec_hit(&v->sw, 32767, band_time(b, p->sweep_ms) + 5);
 }
 SK void band_stop(band_t *b, uint32_t note) { uint32_t i; for (i = 0; i < BAND; i++) if (b->v[i].note == note) env_off(&b->v[i].amp); }
+/* a note that lets go by itself after ms: for sequences, chords from one key, everything nobody holds. (An instrument with s = 0 ends by itself anyway) */
+SK void band_hit(band_t *b, uint32_t note, uint32_t vel, int32_t ms) { uint32_t i; band_play(b, note, vel); for (i = 0; i < BAND; i++) if (b->v[i].age == b->ages) b->v[i].left = (uint32_t)ms * 441u / 10u + 1u; }
 SK int band_quiet(const band_t *b) { uint32_t i; for (i = 0; i < BAND; i++) if (!env_done(&b->v[i].amp)) return 0; return 1; }
 SK void band_slow(const band_t *b, const patch_t *p, note_t *v, uint32_t i)   /* everything that may move slowly */
 {
@@ -90,7 +93,8 @@ SK void band_tick(band_t *b, int32_t *l, int32_t *r)                 /* adds to 
         note_t *v = &b->v[i]; int32_t x, y, e, c = 0, w;
         if (env_done(&v->amp)) continue;
         if (!((b->k + i * 5u) & 31u) || !v->live) band_slow(b, p, v, i);
-        v->live++; e = env_tick(&v->amp); if (p->sweep) dec_tick(&v->sw); v->a.ph += p->wave <= W_TRI ? v->a.inc : 0; v->b.ph += p->wave <= W_TRI ? v->b.inc : 0;
+        v->live++; if (v->left && !--v->left) env_off(&v->amp);
+        e = env_tick(&v->amp); if (p->sweep) dec_tick(&v->sw); v->a.ph += p->wave <= W_TRI ? v->a.inc : 0; v->b.ph += p->wave <= W_TRI ? v->b.inc : 0;
         switch (p->wave) {
         case W_SINE: v->mod += v->i_mod; if (p->bend_ms) dec_tick(&v->dep); if (!((b->k + i) & 7u) || v->live < 8u) v->fm = (int32_t)(((int64_t)(p->depth * touch >> 9) * (p->bend_ms ? v->dep.v >> 15 : 32767)) >> 15) * (tone + 256) / 768;
                      w = v->fm;

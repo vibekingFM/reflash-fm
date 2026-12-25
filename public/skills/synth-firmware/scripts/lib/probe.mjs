@@ -157,7 +157,9 @@ const PARTS = {
     const away = (s) => near(s, homes) > Math.max(2500, lives * 1.4);                                                // (a picture that is always moving is no other page)
     return ids.map((id) => {
       m.restore(idle); tapAll(m, id); m.lights(); const st = m.run(90);        // (lights are the average since they were last read)
-      const screen = m.screen(), lamps = m.lights(), lit = BUTTONS.filter((_, i) => lamps[i] > 0.045), weak = BUTTONS.filter((_, i) => lamps[i] > 0.007 && lamps[i] <= 0.045), page = { id, screen, lit, weak };
+      const screen = m.screen(), lamps = m.lights(), lit = BUTTONS.filter((_, i) => lamps[i] > 0.045); let weak = BUTTONS.filter((_, i) => lamps[i] > 0.007 && lamps[i] <= 0.045);
+      for (let i = 0; i < 4 && weak.length; i++) { m.run(60); const l = m.lights(); weak = weak.filter((b) => { const v = l[BUTTONS.indexOf(b)]; return v > 0.007 && v <= 0.045; }); }     // (a light that blinks with the beat is on or off for longer than that)
+      const page = { id, screen, lit, weak };
       if (!away(screen) || id === "play" || id === "home" || (!sounds && (heard(st) || heard(m.run(600))))) return page;    // what starts the music is no page
       const here = m.save(); m.run(2600); if (!away(m.screen())) return page;                    // a note on the screen that goes away again is no page either
       m.restore(here);
