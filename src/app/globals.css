@@ -440,8 +440,8 @@ a.tile:active { scale: 0.99; }
 }
 }
 
-/* Going to a firmware: its picture grows from the list into the page, and into the synth when it starts to play. The rest
-   of the page comes in under it, the header stays where it is. */
+/* Going to another page (PageMotion): the old one goes quickly, the new one rises a little. The header stays.
+   Going to a firmware: its picture grows from the list into the page, and into the synth when it starts to play. */
 ::view-transition { pointer-events: none; }
 ::view-transition-group(root) { animation-duration: 200ms; }
 ::view-transition-group(*) { animation-duration: 420ms; animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1); }
@@ -451,6 +451,8 @@ a.tile:active { scale: 0.99; }
 ::view-transition-old(.beside), ::view-transition-new(.beside) { width: auto; height: auto; }
 ::view-transition-old(.beside) { animation-duration: 90ms; }
 ::view-transition-new(.beside) { animation-duration: 240ms; animation-delay: 80ms; }
+::view-transition-old(.page) { animation: 110ms ease-out both fade-out; }
+::view-transition-new(.page) { animation: 280ms var(--ease-out) 70ms both rise; }
 ::view-transition-new(.rise) { animation: 360ms var(--ease-out) both rise; }
 @keyframes rise { from { opacity: 0; translate: 0 10px; } }
 ::view-transition-group(site-header) { z-index: 100; animation: none; }
@@ -459,6 +461,7 @@ a.tile:active { scale: 0.99; }
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*) { animation-duration: 0s; }
   ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 160ms; }
-  ::view-transition-new(.rise) { animation: 160ms ease both fade-in; }
+  ::view-transition-new(.page), ::view-transition-new(.rise) { animation: 160ms ease both fade-in; }
 }
 @keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }

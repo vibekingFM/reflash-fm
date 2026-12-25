@@ -296,6 +296,15 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Ein Play-Knopf steht nur dort, wo etwas läuft. `scripts/player-check.mjs` startet jedes neue Paket täglich einmal im Kern des
     Emulators; hält es an, fehlt der Knopf, bis eine neue Version läuft. Zeigt es nur eine Fehlermeldung oder nichts, steht es in
     `corrections.json` unter `noPlay`.
+- **[wichtig]** 2026-12-25 Inhaber: „Hide and Show Letters ändert irgendwie nichts, mir werden da nie Letters angezeigt.“ Und beim
+  Seitenwechsel sollen „so kleine Übergangsanimationen“ kommen.
+- **[Vorschau]** 2026-12-25 Vierte Runde dazu:
+  - Browser behalten die Player-Dateien einen Tag. Ihre Adresse trug nur die Build-Nummer von fm1-emu, unsere Änderungen kamen bei
+    Besuchern der Vortage also nicht an. Jetzt steht auch der Inhalt der Dateien in der Adresse (`scripts/sync-emulator.mjs`). Der
+    Knopf für die Buchstaben fehlt, wenn ein Player sie nicht zeigen kann, und wartet, bis der Synth läuft.
+  - Seitenwechsel (`PageMotion.tsx`): Die alte Seite geht in 0,1 Sekunden, die neue kommt in 0,3 Sekunden mit kleinem Anheben, die
+    Kopfzeile steht still. Zurück im Browser blendet auch ein. React führt normale Effekte erst nach der Animation aus; was schon
+    beim Einblenden stimmen muss, etwa der Filter einer Liste, gehört in `useLayoutEffect`.
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

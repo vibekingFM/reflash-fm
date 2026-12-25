@@ -1,7 +1,7 @@
 "use client";
 
 import { CaretDown, X } from "@phosphor-icons/react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { groupName } from "@/lib/categories";
 import { useHearts } from "@/lib/hearts";
@@ -108,7 +108,8 @@ export function FirmwareBrowser({
 
   const change = (v: View) => setView((old) => ({ ...old, all: false, ...v }));
 
-  useEffect(() => {
+  // (a layout effect: the others wait until the page has faded in, and the list would show its filter only then)
+  useLayoutEffect(() => {
     let live = true;
     Promise.resolve(readView()).then((v) => {
       if (!live) return;

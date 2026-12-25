@@ -6,6 +6,7 @@ import { HeaderSearch } from "@/components/HeaderSearch";
 import { MainNav } from "@/components/MainNav";
 import { MobileMenu } from "@/components/MobileMenu";
 import { MyGear } from "@/components/MyGear";
+import { PageMotion } from "@/components/PageMotion";
 import { SourceCredit } from "@/components/SourceCredit";
 import { SynthSheet } from "@/components/SynthSheet";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -62,7 +63,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </div>
         </header>
         <SynthSheet devices={synths} />
-        <main className="wrap">{children}</main>
+        <main className="wrap">
+          <PageMotion>{children}</PageMotion>
+        </main>
         <footer className="site-footer">
           <div className="wrap">
             <p>
