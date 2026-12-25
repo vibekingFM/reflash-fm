@@ -33,7 +33,7 @@ export default function GuidesPage() {
 
   return (
     <>
-      <PageHead title="Guides and stories" here="Guides" text="Where to start, what is worth installing on your synth, and the people who write the firmware. Written by the synthcoders editors from the projects' own documentation." />
+      <PageHead title="Guides and stories" here="Guides" text="Where to start, what to install, and who makes it." />
 
       {pick && (
         <section aria-label="Pick of the week" className="mt-10 max-w-[820px] max-sm:mt-7">

@@ -6,8 +6,7 @@ export const fm1Dock: Article = {
   kind: "guide",
   title: "fm1-dock: thirty synths on one FM-1, without reinstalling",
   seoTitle: "fm1-dock for the M-VAVE FM-1: many synths, one install",
-  summary:
-    "fm1-dock is installed once. After that, synths from different makers are modules you add from a web page and pick from the HOME screen. How it works, how to install it and what to try first.",
+  summary: "Install fm1-dock once. After that you add synths from a web page and pick one on the HOME screen.",
   date: "2026-12-12",
   cover: "m-vave/fm-1/fm1-dock",
   body: [

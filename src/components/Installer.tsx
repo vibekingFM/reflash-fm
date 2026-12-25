@@ -18,8 +18,8 @@ import {
 type Phase = "idle" | "connecting" | "ready" | "installing" | "done" | "error";
 
 const STEPS = [
-  "Download and check the package",
-  "The device checks the package (nothing written yet)",
+  "Download and check the file",
+  "Your synth checks it (nothing written yet)",
   "Switch to update mode",
   "Write the firmware",
   "Restart and confirm",
@@ -181,8 +181,7 @@ export function Installer({
       <div className="installer panel">
         <h2 className="installer-title">Install on your {device.label}</h2>
         <p className="small">
-          Installing from the browser needs Web MIDI: use <strong>Chrome or Edge on a computer</strong>. Or download the
-          package and use the developer&apos;s own installer.
+          This needs <strong>Chrome or Edge on a computer</strong>. Or download the file and use the maker&apos;s own installer.
         </p>
         <a className="btn" href={pkgPath} download={pkg.file}>
           Download {pkg.file}
@@ -236,15 +235,15 @@ export function Installer({
             <legend className="small muted">Before you start</legend>
             <label>
               <input type="checkbox" checked={checks.backup} onChange={(e) => setChecks({ ...checks, backup: e.target.checked })} />
-              I backed up my projects, sounds and samples. Firmwares do not share project formats.
+              I backed up my projects and sounds. Another firmware cannot open them.
             </label>
             <label>
               <input type="checkbox" checked={checks.cable} onChange={(e) => setChecks({ ...checks, cable: e.target.checked })} />
-              My {device.label} is connected with a USB data cable, and no other app or tab uses its MIDI port.
+              My {device.label} is connected with a USB data cable, and no other app or tab is using it.
             </label>
             <label>
               <input type="checkbox" checked={checks.power} onChange={(e) => setChecks({ ...checks, power: e.target.checked })} />
-              It stays powered and connected for the next minutes.
+              It stays on and connected for the next few minutes.
             </label>
           </fieldset>
 
@@ -308,14 +307,13 @@ export function Installer({
       )}
 
       <p className="small muted" style={{ marginTop: 10, marginBottom: 0 }}>
-        Uses the {device.label}&apos;s own update over USB MIDI (Chrome or Edge). The firmware on the device must support it:
-        M-VAVE&apos;s firmware and most community firmwares do.
+        This uses the update built into the firmware that is on your {device.label} now. M-VAVE&apos;s has it, and so do most others.
         {sourceHref && (
           <>
             {" "}
-            Problems with this firmware? Ask its{" "}
+            Questions about this firmware? Ask its{" "}
             <a href={sourceHref} rel="noopener">
-              developer
+              maker
             </a>
             .
           </>

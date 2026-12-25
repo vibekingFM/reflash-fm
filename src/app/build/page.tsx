@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 /** What happens after pasting the text. */
 const COURSE = [
-  { Icon: ChatsCircle, title: "It asks you", text: "A few short questions: what should it sound like, how do you want to play it, what goes on the screen." },
+  { Icon: ChatsCircle, title: "It asks you", text: "A few short questions about the sound, how you want to play it and the screen." },
   { Icon: Hammer, title: "It builds and checks", text: "The AI knows every key, knob and light of the FM-1. It listens to its own sounds and looks at its own screens until they are good." },
   { Icon: Play, title: "You play it", text: "First in your browser, without risk. Say what you want changed, as often as you like." },
   { Icon: Usb, title: "It goes onto your synth", text: "Only when you say so, over USB, with a backup and a way back." },
@@ -27,27 +27,27 @@ const COURSE = [
 const STEPS = [
   {
     title: "Know the hardware",
-    body: "Find the main chip, memory, display and how keys and knobs are wired. Teardown photos, the internal photos in the device's FCC filing and service manuals are the usual sources.",
+    body: "Find the main chip, the memory, the display and how the keys and knobs are wired. Look at teardown photos, FCC filings and service manuals.",
   },
   {
     title: "Find the way in",
-    body: "An official SDK, the vendor's updater and its file format, or an open firmware for the same chip. Read how existing mods for the device load their code before writing any of your own.",
+    body: "Look for an official SDK, the maker's updater or an open firmware for the same chip. Read how other mods load their code first.",
   },
   {
     title: "Secure a way back",
-    body: "Before anything touches the device: back up the stock firmware, confirm a rescue mode exists, and never overwrite the bootloader. Without a way back, stop here.",
+    body: "Back up the official firmware, make sure there is a rescue mode and never overwrite the bootloader. Without a way back, stop here.",
   },
   {
     title: "Start from something that boots",
-    body: "Keep a working base's platform layer (startup, USB, updater, watchdog) and change only the app on top. New hardware bring-up is a separate, much bigger project.",
+    body: "Keep the startup, USB and updater code of a working base and change only the app on top.",
   },
   {
     title: "Emulate first",
-    body: "A host build or an emulator catches most mistakes without risk. Hardware comes last, with the rescue path at hand.",
+    body: "An emulator catches most mistakes without risk. The real synth comes last.",
   },
   {
     title: "Publish it",
-    body: "Public repository, a licence, a GitHub release with the firmware file, and the topic synthcoders-firmware so it shows up here.",
+    body: "You need a public repository, a licence, a GitHub release with the firmware file, and the topic synthcoders-firmware to show up here.",
   },
 ];
 
@@ -96,9 +96,7 @@ export default function BuildPage() {
     const f = firmwares.find((x) => x.id === b.id);
     return f ? [{ ...b, f }] : [];
   });
-  const synths = deviceOptions()
-    .filter((d) => d.choice)
-    .map(({ key, label }) => ({ key, label }));
+  const synths = deviceOptions().map(({ key, label }) => ({ key, label }));
   const changeable: MakeBase[] = firmwareOnly
     .filter((f) => f.github && !f.paid)
     .map((f) => ({ id: f.id, name: f.name, repo: `${f.github!.owner}/${f.github!.repo}` }))
@@ -148,7 +146,7 @@ export default function BuildPage() {
           </Fold>
           <Fold title="Get the skill by hand">
             <p>
-              A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself: from an idea to a playable firmware, with sound, screens, controls, tests and a safe way onto the synth.
+              The skill teaches your AI how to build and test a firmware. The text above fetches it by itself, so you only need this if your AI cannot open links.
             </p>
             <div className="flex flex-wrap gap-2.5 pb-7">
               <a href="/skills/synth-firmware.zip" download className="btn">

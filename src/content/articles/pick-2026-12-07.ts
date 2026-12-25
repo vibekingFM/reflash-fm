@@ -4,8 +4,7 @@ export const pick20261207: Article = {
   slug: "pick-of-the-week-obervave",
   kind: "pick",
   title: "OberVave: an eight-voice poly synth from 1980 in your pocket",
-  summary:
-    "This week's pick turns the FM-1 into an analog-style polysynth after the American classics of 1979 to 1984, with four tracks, a mixer and real send effects.",
+  summary: "An analog-style synth after the American classics of 1979 to 1984, with four tracks, a mixer and effects.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/obervave",
   body: [

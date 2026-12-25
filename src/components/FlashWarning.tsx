@@ -11,27 +11,26 @@ export function FlashWarning({ className = "" }: { className?: string }) {
       <div>
         <strong className="flex items-center gap-2 text-[15px]">
           <Warning size={18} weight="bold" aria-hidden="true" className="shrink-0" />
-          Before flashing or recovery
+          Before you install
         </strong>
         <ul className={list}>
           <li>Make a full backup first.</li>
-          <li>Install m-bootloader if you have not already.</li>
-          <li>Use only FM-1-compatible firmware with its matching installer.</li>
-          <li>Do not interrupt the update: keep the installer tab in the foreground, do not unplug the FM-1 or let the computer sleep.</li>
+          <li>Install m-bootloader. It adds a recovery menu.</li>
+          <li>Use only firmware made for the FM-1, with its own installer.</li>
+          <li>Until it is done, stay on the installer&apos;s tab, leave the FM-1 plugged in and keep the computer awake.</li>
         </ul>
       </div>
       <div>
         <strong className="flex items-center gap-2 text-[15px]">
           <Lifebuoy size={18} weight="bold" aria-hidden="true" className="shrink-0" />
-          If it will not boot
+          If it no longer starts
         </strong>
         <ul className={list}>
-          <li>Hold PLAY while powering on for the m-bootloader recovery menu.</li>
-          <li>Hold REC while powering on for Download Mode.</li>
+          <li>Hold PLAY while switching on: m-bootloader&apos;s recovery menu.</li>
+          <li>Hold REC while switching on: Download Mode.</li>
           <li>
-            Full guide and recovery options:{" "}
             <a href="https://www.reddit.com/r/MVaveFM1/comments/1xzt2xq/read_this_before_flashing_custom_firmware_or_if/" target="_blank" rel="noopener">
-              Before you flash / if your FM-1 won&apos;t boot
+              Full guide on Reddit
             </a>
           </li>
         </ul>

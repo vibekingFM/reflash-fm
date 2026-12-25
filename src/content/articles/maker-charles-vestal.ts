@@ -4,8 +4,7 @@ export const makerCharlesVestal: Article = {
   slug: "maker-charles-vestal",
   kind: "maker",
   title: "Charles Vestal: one idea per firmware",
-  summary:
-    "Charles Vestal builds for two very different boxes, the Ableton Move and the M-VAVE FM-1. Each of his firmwares does one thing, and many other makers build on his work.",
+  summary: "Firmware for the Ableton Move and the FM-1. Each one does one thing, and many other makers build on them.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/loom-8",
   maker: { github: "charlesvestal", name: "Charles Vestal" },

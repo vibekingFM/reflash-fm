@@ -4,8 +4,7 @@ export const pick20261210Shrub: Article = {
   slug: "shrub-serum-on-the-fm-1",
   kind: "pick",
   title: "SHRUB: the maker of Serum shrinks his synth for the FM-1",
-  summary:
-    "Steve Duda, who created the Serum wavetable synth at Xfer Records, has put a small Serum on M-VAVE's pocket synth. SHRUB is free, installs from the browser and has grown a drum machine within weeks.",
+  summary: "Steve Duda, who made Serum, has put a small one on the FM-1. SHRUB is free and installs from the browser.",
   date: "2026-12-10",
   cover: "m-vave/fm-1/shrub",
   body: [

@@ -5,8 +5,7 @@ export const reportVibeCoding: Article = {
   kind: "report",
   title: "Vibe-coded firmware: how AI turned synth owners into firmware makers, and what comes next",
   seoTitle: "Vibe-coded synth firmware: how AI made owners into makers",
-  summary:
-    "In a few months, musicians with AI coding agents have written hundreds of firmwares for synths, samplers and grooveboxes, and manufacturers have started to open their instruments in response. What happened, what it means, and what hardware is coming.",
+  summary: "Musicians with AI coding agents have written hundreds of firmwares in a few months. What happened, and what comes next.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/loom-8",
   body: [
@@ -17,7 +16,7 @@ export const reportVibeCoding: Article = {
     { type: "h", text: "What vibe coding means here" },
     {
       type: "p",
-      text: "Vibe coding describes a way of making software in which you mainly describe what you want, and an AI coding agent writes, builds and fixes the code. You test the result, say what is wrong, and repeat. The term was coined in early 2025 and was meant half as a joke. For music hardware, it means that a musician with an idea, say a drum machine with eight sounds on the white keys, or a chord instrument after an old Omnichord, can now get a working firmware without being a firmware developer. Our [build page](/build) shows how such a request can look.",
+      text: "Vibe coding describes a way of making software in which you mainly describe what you want, and an AI coding agent writes, builds and fixes the code. You test the result, say what is wrong, and repeat. The term was coined in early 2025 and was meant half as a joke. For music hardware, it means that a musician with an idea, say a drum machine with eight sounds on the lower keys, or a chord instrument after an old Omnichord, can now get a working firmware without being a firmware developer. Our [build page](/build) shows how such a request can look.",
     },
     {
       type: "p",

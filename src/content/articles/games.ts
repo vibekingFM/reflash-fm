@@ -4,8 +4,7 @@ export const games: Article = {
   slug: "games-on-your-synth",
   kind: "guide",
   title: "Games on your synth: Doom, Game Boy, rhythm games and toys",
-  summary:
-    "Custom firmware is not only about sound. Makers have put Doom on the FM-1 and the Polyend Tracker, written Game Boy and NES players, rhythm games and music toys for small children.",
+  summary: "Doom on the FM-1 and the Polyend Tracker, Game Boy and NES players, rhythm games and toys for small children.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/doom-fm-1-smk",
   body: [

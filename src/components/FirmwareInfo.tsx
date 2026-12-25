@@ -74,7 +74,7 @@ function Install({ f }: { f: Firmware }) {
         {f.installPage && (
           <div className="tile p-7 max-sm:p-5">
             <p className="m-0 mb-5 text-[17px] leading-normal text-pretty">
-              {maker} has an installer just for {f.name}. It can also set up sounds and settings, so the install happens there. You need Chrome or Edge on a computer and a USB cable.
+              You install {f.name} on {maker}&apos;s own page. Use Chrome or Edge on a computer and a USB cable.
             </p>
             {device.model === "FM-1" && <FlashWarning />}
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -95,26 +95,25 @@ function Install({ f }: { f: Firmware }) {
           <strong className="block text-fg">Going back</strong>
           {key === "m-vave/fm-1" ? (
             <>
-              You can always <Link href={`${deviceHref(f.brand, f.device)}#official`}>return to the official firmware</Link>.
+              You can <Link href={`${deviceHref(f.brand, f.device)}#official`}>put the official firmware back</Link>.
             </>
           ) : (
-            "To go back to the official firmware, use M-VAVE's update tool."
+            "M-VAVE's update tool puts the official firmware back."
           )}
         </li>
         <li>
           <strong className="block text-fg">Something wrong?</strong>
           {f.github && (
             <>
-              Other owners report problems in the{" "}
               <a href={`${f.url}/issues`} rel="noopener">
-                project&apos;s issues on GitHub
+                Ask the maker on GitHub
               </a>
               .{" "}
             </>
           )}
           {own && !f.installPage && (
             <>
-              If installing from here goes wrong, tell us, not the maker: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
+              If the install itself fails, tell us: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.
             </>
           )}
         </li>
