@@ -142,12 +142,11 @@ def main():
     r = subprocess.run(["sh", "build.sh"], cwd=P, capture_output=True, text=True)
     if r.returncode: sys.exit("new.py: the fresh project does not build:\n" + (r.stdout + r.stderr)[-3000:])
     print(f"""{a.name} is ready in {P}  (identity {ident}0, builds in about 2 seconds)
-  firmware/src/app.c      yours: the sound, the controls, the picture. Now a plain frame with a placeholder look.
+  firmware/src/app.c      yours. Now: one plain tone per key and a blank screen.
   firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, perform.h, song.h, panel.h, paint.h.
-  CONCEPT.md              fill this in first: the idea, its first minute, a job for every control.
   controls.json           what every control does, for the player. Keep it true.
   ./build.sh              -> build/{slug}.fwsc
-  node tools/fm1/fm1.mjs  plays it on an emulated FM-1: play, look, tour, film, check""")
+  node tools/fm1/fm1.mjs  an emulated FM-1. Pick it up: hand . \"keys C4 for 800\"""")
 
 
 main()

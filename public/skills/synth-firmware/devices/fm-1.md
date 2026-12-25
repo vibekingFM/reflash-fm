@@ -22,8 +22,7 @@ wheel, no microphone, no samples from outside at run time.
 | Kept when off | settings up to 4 KB, 8 blobs of 4 KB, 8 slots of 16 KB |
 | Screen | 77 ms for a full picture, 5 ms for a tenth of it |
 
-The picture's own buffer takes 113 KB of the pool, `echo` 96, `hall` 40, `chorus` 8, each string voice 2.8. With all
-three, the starter leaves about 90 KB: enough for the punch-in effects (59) or for ten string voices, not for both.
+The picture's own buffer takes 113 KB of the pool, `echo` 96, `hall` 40, `chorus` 8, each string voice 2.8. The punch-in effects take 59.
 
 **`float`** is there (single precision, fast) but switched off: without its flags the build ends in `undefined __mulsf3`. To
 bring over a sound engine written in `float`, add `-mcpu=r3 -mfprev1 -ffp-contract=off` to `CFLAGS` in `tools/build.py`, as
@@ -43,10 +42,8 @@ The interrupt goes first: whatever the sound takes is missing for the picture an
 They talk through `volatile` numbers with one writer each. Bigger things (a new pattern, a new set of drums) go through a
 flag: the loop prepares it, raises the flag, the interrupt takes it over at the right step.
 
-The starter already has: polyphonic voices, drums, a clock that follows MIDI, sounds on PRESETS, beats on ALGORITHM that
-change on the one, a fill while FX is held, pages, a settings page
-on GLO, saving when silent, MIDI in and out, backup and screen mirroring. It has no character. **Replace what does not
-fit**; an instrument that is the starter with new colours has failed.
+The starter plays one plain tone per key and shows a blank screen. Behind that it already has what is tedious: MIDI in and out, a clock that is ready
+but stands still, keeping values when off, backup and screen mirroring. Knobs, buttons and pages do nothing.
 
 ## From the base (details in `firmware/API.md`, rules in `firmware/RULES.md`)
 

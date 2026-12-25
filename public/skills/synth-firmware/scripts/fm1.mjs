@@ -2,6 +2,11 @@
 // Play, look at, listen to and check an FM-1 or SMK-37 firmware without the device. Node 20 or newer, nothing to install.
 const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
 
+  hand   FW "steps"                          the synth in front of you: it stays on between two calls, so press, look at hand.png,
+                                             hand-moments.png, hand-sound.png, and press what you want to press next.
+                                             "hand FW off" switches it off. Is something already running, it also plays the same moment
+                                             without your hands and says what they changed, and when it was heard
+  others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one to play
   play   FW "steps" | FW --script take.txt   play it; writes sheet.png (screen after every step), sound.png
                                              (what it sounds like as a picture), sound.wav, and a line per note
   load   PROJECT ["steps"]                   how much of the processor the sound needs in these steps, and when it is too much
@@ -12,14 +17,13 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
   film   FW "steps" [--out film.mp4]         the whole synth playing, with sound (needs ffmpeg)
   page   PROJECT [PROJECT..] [--out x.html]  one file to play it in the browser, on a computer or a phone: give it to
                                              the person. --title, --line "what it is", --lang de
-  look   PROJECT                             one round of polishing: plays the views in look.txt, each from the moment of waking up,
-                                             and writes look/NN/: views.png, motion.png, change.png (before and after), sound.png,
-                                             the sources as they are now, and a line in look/LOG.md. --note "what I changed",
-                                             --fresh "clean" or --fresh "what a fresh player found" (goes to the last round)
+  look   PROJECT                             the views in look.txt, each from the moment of waking up, before and after your change:
+                                             look/NN/ with views.png, motion.png, change.png, sound.png and the sources as they are
+                                             now. --note "what I changed"
   songs  FILE.h                              tunes written like kit/songs.h: is every bar full, has every note a key, what rubs;
                                              writes a WAV of each
   songs  TUNE.mid [--part N] [--bars N]      a MIDI file somebody brings along -> an entry for songs.h, tune and chords
-  check  PROJECT                             everything that must be right before anyone gets it
+  check  PROJECT                             what is broken (FIX), and what was measured
 
 Options: --out DIR (default: preview/)   --chip uc25hq80 (the other flash chip)   --busy "steps" (check: your busiest moment, with everything on)
 Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +12; hold FX; release FX;
@@ -28,15 +32,17 @@ Steps:   tap PLAY; keys C4 E4 G4 for 800; play C4 D4 G4 every 250; turn KNOB1 +1
          Controls: OCT- OCT+ FX SEL ENV LFO EDIT GLO HOME SAVE ARP SEQ
          PLAY REC, SELECT ALGORITHM KNOB1..4 PRESETS MASTER, keys F3..G5 or w1..w16, b1..b11`;
 import { spawn } from "node:child_process";
-import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync, statSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
+import { homedir } from "node:os";
 import path from "node:path";
 import { Machine, RATE } from "./lib/machine.mjs";
 import { parse, play, seconds } from "./lib/take.mjs";
-import { describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
-import { sheet } from "./lib/picture.mjs";
+import { added, describe, faults, measure, soundPicture, wav, words } from "./lib/sound.mjs";
+import { png, sheet } from "./lib/picture.mjs";
 import { fromMidi, noteName, readSongs, sing } from "./lib/songs.mjs";
-import { look, rounds, verdict } from "./lib/look.mjs";
+import { look } from "./lib/look.mjs";
 import { LABEL, compareControls, probe } from "./lib/probe.mjs";
 import { page } from "./lib/page.mjs";
 
@@ -176,7 +182,6 @@ async function doSongs() {
 }
 async function doLook() {
   const dir = rest[0] ?? ".";
-  if (opt.fresh !== undefined) { say(verdict(dir, opt.fresh)); return; }
   await look(dir, firmware(dir), { note: opt.note, chip: opt.chip, say });
 }
 
@@ -204,21 +209,70 @@ async function doCheck() {
   const c = has("controls.json");
   if (!c) bad.push("controls.json is missing.");
   else try { bad.push(...compareControls(JSON.parse(readFileSync(c, "utf8")), r)); } catch (e) { bad.push(`controls.json cannot be read: ${e.message}`); }
-  const idea = has("CONCEPT.md"), open = idea ? (readFileSync(idea, "utf8").match(/<!--/g) ?? []).length : 0;
-  if (open) bad.push(`CONCEPT.md still has ${open} empty places. It is written before the code, not after: if the first minute was never thought through, do it now and see whether this is still the right instrument (references/directions.md).`);
   const readme = has("README.md", "readme.md");
   if (!readme) bad.push("README.md is missing."); else if (!/licen[cs]e/i.test(readFileSync(readme, "utf8"))) bad.push("The README names no license.");
   if (!has("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING")) bad.push("There is no LICENSE file.");
-  const done = rounds(dir);
-  if (done.count < 6 || done.clean < 2) hint.push(`Polishing: ${done.count} rounds of "look" so far, and ${done.clean ? "one fresh player" : "no fresh player"} in a row found nothing more. It takes at least six rounds, and two clean ones at the end (references/polish.md).`);
   const own = has("firmware/src/songs.h"); if (own && /song\.h"/.test(readFileSync(path.join(dir, "firmware/src/app.c"), "utf8"))) for (const s of readSongs(readFileSync(own, "utf8"))) bad.push(...s.problems.map((p) => `songs.h, ${s.name}: ${p}`));
   say();
-  for (const h of hint) say(`Look at:  ${h}`);
+  for (const h of hint) say(`Measured: ${h}`);
   for (const b of bad) say(`FIX:      ${b}`);
-  say(bad.length ? `\nNot ready: ${bad.length} to fix.` : "\nThe machine finds nothing more. Now look at pages.png and listen with your own judgement.");
+  say(bad.length ? `\nNot ready: ${bad.length} to fix.` : "\nNothing is broken. Whether it is good, only playing it tells.");
   if (bad.length) process.exitCode = 1;
 }
 
-const run = { look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Look at:  ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
+/** The synth in the hand. Everything done since it was switched on is played again quickly, so it is exactly where you left it. */
+async function doHand() {
+  const fw = firmware(rest[0]), dir = opt.out ?? "preview", file = path.join(dir, "hand.json"), build = createHash("sha256").update(fw.bytes).digest("hex"), now = rest.slice(1).join("\n").trim();
+  if (/^off$/i.test(now)) { rmSync(file, { force: true }); say("Switched off."); return; }
+  let was = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null;
+  if (was && was.build !== build) { say("Another build: switched off and on again."); was = null; }
+  const todo = parse(now), m = await Machine.boot(fw.bytes, { chip: opt.chip }), held = new Set(), hold = (steps) => steps.forEach((s) => s.v === "hold" ? s.names.forEach((n) => held.add(n)) : s.v === "release" ? s.names.forEach((n) => held.delete(n)) : s.v === "power" ? held.clear() : 0);
+  m.run(2500); if (was) { const old = parse(was.steps.join("\n")); play(m, old); hold(old); }
+  const gaps = m.starved, before = m.screen(), frames = [], length = todo.reduce((a, s) => a + (s.v === "play" ? s.ms * s.names.length : s.v === "tap" ? 340 * s.times : s.v === "turn" ? Math.abs(s.n) * 14 + 160 : (s.ms ?? 120) + (s.v === "keys" ? 150 : 0)), 0), every = Math.max(80, length / 8); let t = 0, next = every, down = [];
+  let alone; const could = todo.length && length < 30000 && !todo.some((x) => x.v === "power" || x.v === "master");      // was it already sounding? then play the same moment without hands first, to know what the hands did
+  if (could) { const state = m.save(), first = m.run(300); if (measure(first).loudness > -50) { const more = m.run(length + 400); alone = new Float32Array(first.length + more.length); alone.set(first); alone.set(more, first.length); } m.restore(state); }
+  const { sound, log } = play(m, todo, { slice: 20, onSlice: (x, keys, a) => { t += a.length / 2 / RATE * 1000; if (t >= next - 10) { frames.push({ fb: x.screen(), label: `${(t / 1000).toFixed(1)} s`, note: keys.join(" ") }); next += every; } down = keys; } });
+  hold(todo); const p = m.panel([...held]);
+  mkdirSync(dir, { recursive: true }); writeFileSync(file, JSON.stringify({ build, steps: [...(was?.steps ?? []), ...(now ? [now] : [])] }));
+  say(`Now:      ${await save(dir, "hand.png", png(p.w, p.h, p.data, 4))}${held.size ? `  (still held: ${[...held].join(" ")})` : ""}`);
+  if (todo.length) {
+    say(`On the way: ${await save(dir, "hand-moments.png", sheet([{ fb: before, label: "before" }, ...frames]).png())}`);
+    const r = measure(sound); say(`Sound:    ${words(r)}`);
+    if (r.sounding) { for (const f of faults(sound)) say(`  Hear: ${f}.`); say(`          ${await save(dir, "hand-sound.png", soundPicture(sound, [], now.replace(/\n/g, "; ")).png())}`); }
+  }
+  if (alone) {
+    const at = log.flatMap((l) => l.v === "play" ? l.names.map((_, i) => l.from + Math.round(i * todo[log.indexOf(l)].ms * RATE / 1000)) : ["keys", "tap", "hold", "turn"].includes(l.v) ? [l.from] : []), d = added(alone, sound, at);
+    if (d.nothing) say("Your part: it was already sounding, and what you did changed nothing in it.");
+    else {
+      say(`Your part: compared with the same moment without your hands, ${d.level > 3 ? "louder than" : d.level < -12 ? "faint against" : "about as strong as"} what was running (${d.level.toFixed(0)} dB). Notes, roughly: running ${d.running.join(" ") || "none"}; yours ${d.yours.join(" ") || "none"}.`);
+      for (const h of d.heard.slice(0, 12)) say(`          touched at ${h.at} ms: ${h.after === undefined ? "no new beginning to be heard" : `heard ${h.after} ms later${h.off === undefined ? "" : `, ${Math.abs(h.off)} ms ${h.off < 0 ? "before" : "after"} the nearest hit of what was running`}`}`);
+    }
+  }
+  if (m.starved > gaps) say("The sound had gaps: too much work for the processor.");
+  if (m.halted) { say("IT CRASHED."); process.exitCode = 1; }
+}
+
+/** What others have made for this synth, from the open catalog of synthcoders.com: to play, not to copy. */
+async function doOthers() {
+  const get = async (u) => { const x = await fetch(u); if (!x.ok) throw new Error(`${u}: HTTP ${x.status}`); return x; }, site = "https://synthcoders.com", dir = path.join(homedir(), ".cache", "synth-firmware");
+  const list = path.join(dir, "catalog.json"); if (!existsSync(list) || Date.now() - statSync(list).mtimeMs > 864e5) await save(dir, "catalog.json", await (await get(`${site}/api/catalog`)).text());
+  const all = JSON.parse(readFileSync(list, "utf8")).firmwares.filter((f) => f.device === (opt.device ?? "fm-1") && f.install), stars = (f) => f.github?.stars ?? 0, words = rest.map((w) => w.toLowerCase());
+  const one = words.length === 1 && all.find((f) => f.slug === words[0]);
+  if (one) {
+    const file = path.join(dir, "others", `${one.slug}.fwsc`), sum = (b) => createHash("sha256").update(b).digest("hex");
+    if (!existsSync(file) || sum(readFileSync(file)) !== one.install.sha256) {
+      const bytes = Buffer.from(await (await get(`${site}/api/package/${one.id}`)).arrayBuffer());
+      if (sum(bytes) !== one.install.sha256) throw new Error("The package is not the one in the catalog (another checksum). Take a different one.");
+      await save(path.dirname(file), path.basename(file), bytes);
+    }
+    say(`${one.name}: ${one.description}\n${one.url}  license ${one.github?.license ?? "not stated"}${one.links?.manual ? `\nManual: ${one.links.manual}` : ""}\n\nnode fm1.mjs hand ${file} "wait 500" --out preview/${one.slug}`); return;
+  }
+  const hit = all.filter((f) => words.every((w) => `${f.name} ${f.category} ${f.description}`.toLowerCase().includes(w))).sort((a, b) => stars(b) - stars(a));
+  if (!hit.length) { say(`Nothing with "${rest.join(" ")}". Kinds: ${[...new Set(all.map((f) => f.category))].join(", ")}`); return; }
+  for (const f of hit.slice(0, Number(opt.count ?? 25))) say(`${String(stars(f)).padStart(5)}  ${f.slug.padEnd(20)} ${f.category.padEnd(12)} ${f.description}`);
+  say(`\n${hit.length} of ${all.length}. Stars say how known something is, not how good. One of them: fm1.mjs others SLUG`);
+}
+
+const run = { hand: doHand, others: doOthers, look: doLook, songs: doSongs, load: doLoad, play: doPlay, tour: doTour, film: doFilm, page: doPage, check: doCheck, probe: async () => { const r = await doProbe(); say(); r.notes.forEach((n) => say(`Measured: ${n}`)); r.problems.forEach((n) => say(`FIX:      ${n}`)); } }[command];
 if (!run) { say(HELP); process.exit(command && command !== "help" && command !== "--help" ? 1 : 0); }
 try { await run(); } catch (e) { console.error(`fm1: ${e.message}`); if (process.env.DEBUG) console.error(e); process.exit(1); }

@@ -1,4 +1,4 @@
-// One round of polishing: the same views every time, each from exactly the moment of waking up, so that two rounds can be compared.
+// The same views every time, each from exactly the moment of waking up, so that two rounds can be compared.
 import { appendFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import os from "node:os";
@@ -10,8 +10,8 @@ import { parse, play } from "./take.mjs";
 import { faults, measure, soundPicture, words } from "./sound.mjs";
 import { sheet } from "./picture.mjs";
 
-const VIEWS = `# The views of every round, one per line: name: steps. Each one starts at the moment of waking up. Make them yours: the moments of
-# CONCEPT.md, every page, the busiest moment, the reward. What the screen shows last is kept (or while the last keys were held, or at a shot).
+const VIEWS = `# The views of every round, one per line: name: steps. Each one starts at the moment of waking up. Make them yours: the moments
+# that matter in this one. What the screen shows last is kept (or while the last keys were held, or at a shot).
 wake: wait 400
 first key: keys C4 for 1200
 chord: keys C4 E4 G4 for 1500
@@ -24,19 +24,6 @@ later: tap PLAY; wait 24000
 `;
 const pad = (n) => String(n).padStart(2, "0"), LOG = (dir) => path.join(dir, "look", "LOG.md");
 const folders = (dir) => (existsSync(path.join(dir, "look")) ? readdirSync(path.join(dir, "look")).filter((f) => /^\d\d+$/.test(f)).sort((a, b) => a - b) : []);
-
-/** How many rounds there were, and how many fresh players in a row found nothing at the end. */
-export function rounds(dir) {
-  if (!existsSync(LOG(dir))) return { count: 0, clean: 0 };
-  const rows = readFileSync(LOG(dir), "utf8").split(/^## /m).slice(1), fresh = rows.flatMap((r) => [...r.matchAll(/^- fresh player: (.*)$/gm)].map((m) => m[1]));
-  let clean = 0; for (const f of fresh.reverse()) { if (!/^clean\b/i.test(f)) break; clean++; }
-  return { count: rows.length, clean };
-}
-export function verdict(dir, text) {
-  if (!folders(dir).length) throw new Error("There is no round yet: fm1.mjs look .");
-  appendFileSync(LOG(dir), `- fresh player: ${text.replace(/\s+/g, " ").trim()}\n`);
-  const r = rounds(dir); return r.count >= 6 && r.clean >= 2 ? `Written down. ${r.count} rounds, ${r.clean} clean ones in a row: finished, unless you yourself still see something.` : `Written down. ${r.count} rounds, ${r.clean} clean in a row. Go on until there are six rounds and two clean ones.`;
-}
 
 const pixels = (a, b) => { let n = 0; for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) n++; return n; };
 /** The screen at a quarter of its size, averaged: what is left from across the room. */
@@ -101,5 +88,5 @@ export async function look(dir, fw, { note, chip, say }) {
   if (existsSync(path.join(dir, "controls.json"))) cpSync(path.join(dir, "controls.json"), path.join(to, "controls.json"));
   if (!existsSync(LOG(dir))) writeFileSync(LOG(dir), "# Rounds\n\nThe sources of each round lie in its folder: copying look/NN/src back to firmware/src undoes everything after it.\n\n");
   if (!same) appendFileSync(LOG(dir), `## ${name}\n- changed: ${note ?? (was ? "(say it with --note)" : "the first round")}\n`); else if (note) appendFileSync(LOG(dir), `- note: ${note}\n`);
-  say(same ? `\nThe firmware is the same as in round ${name}: no new round.` : `\nRound ${name}. Open every picture. Name the three weakest points, hands first, then sound, then picture; fix them; look again.`);
+  say(same ? `\nThe firmware is the same as in round ${name}: no new round.` : `\nRound ${name}. Open the pictures.`);
 }

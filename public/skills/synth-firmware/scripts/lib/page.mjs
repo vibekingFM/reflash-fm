@@ -7,9 +7,9 @@ import { Machine, coreBytes } from "./machine.mjs";
 const b64 = (bytes) => gzipSync(bytes, { level: 9 }).toString("base64");
 const text = (s) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
-/** What the instrument is, in one sentence: the first bold one in CONCEPT.md or the README, else how the text begins. */
+/** What the instrument is, in one sentence: the first bold one in the README, else how the text begins. */
 function sentence(dir) {
-  for (const f of ["CONCEPT.md", "README.md"]) {
+  for (const f of ["README.md"]) {
     const p = path.join(dir, f); if (!existsSync(p)) continue;
     const t = readFileSync(p, "utf8"), clean = (x) => x.replace(/\s+/g, " ").replace(/(Film|Video|Movie): \S+/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/ ?A firmware for the M-VAVE FM-1\.?/, "").trim();
     const bold = [...t.slice(0, 1200).matchAll(/\*\*([^*]+)\*\*/g)].map((m) => clean(m[1])).find((x) => x.length > 24 && !x.startsWith("<") && !/[:`]$|^`/.test(x)); if (bold) return bold;

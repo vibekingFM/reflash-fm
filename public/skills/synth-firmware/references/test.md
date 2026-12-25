@@ -1,0 +1,54 @@
+# Play it without the device
+
+`node tools/fm1/fm1.mjs` explains itself. The emulated FM-1 runs the real file. `hand` is for finding out, the rest is for looking closely.
+
+```sh
+./build.sh && node tools/fm1/fm1.mjs play . "keys C4 for 900; wait 800; tap PLAY; wait 4000"
+```
+
+| | |
+| --- | --- |
+| `hand . "steps"` | go on from where you are; `hand.png` (the whole device now), `hand-moments.png` (the screen on the way), `hand-sound.png`. `hand . off` switches off |
+| `others`, `others WORDS`, `others SLUG` | what others made, to play next to yours |
+| `play . "steps"` | `sheet.png` (the screen after every step), `sound.png`, `sound.wav`, a line per note. `shot name` for the moments you want |
+| `look . --note "what changed"` | the moments in `look.txt` (put your own in), before and after side by side, each version kept so that you can go back |
+| `check .` | what crashes, hangs, clips or never ends. It also lists what stayed without an answer: that is information, not a task |
+| `load . "steps"`, `tour .`, `film .`, `songs FILE` | processor, sounds side by side, a video, tunes |
+| `page .` | `preview/play.html`: everything in one file, to give away |
+
+## Reading the sound
+
+You cannot hear it. `sound.png` shows loudness above and frequencies below, bright = strong, low notes at the bottom.
+
+| You see | It means |
+| --- | --- |
+| under -28 dBFS with a chord held | too quiet. -20 to -14 played hard is usual, a beat with a big kick -23 to -17 |
+| "on a small speaker" 10 dB or more below the loudness | nearly gone on the built-in speaker: nothing between 250 and 800 Hz |
+| flat tops, "clipping" | broken sound: lower the voices before `bus_glue` |
+| a line through all frequencies at a start or end | a click: attack under 2 ms, release under 5, a jump |
+| nothing above 1 kHz | dull |
+| a solid block from 3 to 12 kHz that stays | tiring |
+| everything between 200 and 500 Hz | mud |
+| the same straight lines from start to end | static, a test tone |
+| over 10 % outside the note's harmonics | out of tune, aliasing or ring modulation |
+
+These describe, they do not judge. Whether it should be so, you decide.
+
+## controls.json
+
+What a player sees printed on the virtual synth, at synthcoders.com and in `play.html`. Only what does something is in it.
+
+```json
+{ "format": "synthcoders-controls/1", "device": "m-vave/fm-1", "name": "Name",
+  "start": "What to press first, in one sentence.",
+  "pages": [ { "id": "main", "name": "MAIN", "controls": [
+      { "ids": ["knob1"], "label": "RAIN", "does": "More rain." } ] } ] }
+```
+
+Labels have at most ten characters. Another page needs `"lit": ["fx"]`, the page button whose light is on while it is open. Names: `master select presets
+algorithm knob1..knob4 oct_down oct_up fx sel env lfo edit glo home save arp seq play rec w1..w16 b1..b11`.
+
+## Before it goes to anyone
+
+`check` finds nothing to fix, `sh tests/run_tests.sh` passes (the way to other firmwares stays open), settings survive `power`, `controls.json` and the README are true, and
+you say plainly what was only emulated.

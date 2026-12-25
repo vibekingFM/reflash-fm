@@ -203,3 +203,29 @@ export function wav(st) {
   st.forEach((v, i) => b.writeInt16LE(Math.max(-32768, Math.min(32767, Math.round(v * 32767))), 44 + 2 * i));
   return b;
 }
+
+const NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
+/** The note names that stand out, strongest first. Roughly: a strong overtone can look like a note. */
+export function notesIn(m) {
+  const n = 16384, c = new Float64Array(12);
+  for (let at = 0; at === 0 || at + n <= m.length; at += n) {
+    const s = spectrum(m, at, n);
+    for (let k = 30; k < 750; k++) if (s[k] > s[k - 1] && s[k] >= s[k + 1]) { const f = 69 + 12 * Math.log2((k * RATE) / n / 440), i = Math.round(f); if (Math.abs(f - i) < 0.35) c[((i % 12) + 12) % 12] += s[k]; }
+  }
+  const top = Math.max(...c); return top < 1e-4 ? [] : [...c.keys()].filter((i) => c[i] > top * 0.3).sort((a, b) => c[b] - c[a]).slice(0, 6).map((i) => NAMES[i]);
+}
+/** Where something new begins, in samples: the level of a short stretch jumps against the one before. */
+function hits(m) {
+  const w = 220, e = []; for (let i = 0; i + w <= m.length; i += w) e.push(rms(m, i, i + w));
+  const top = Math.max(...e, 0), out = [];
+  for (let i = 0; i < e.length; i++) { const was = Math.max(e[i - 1] ?? 0, e[i - 2] ?? 0, e[i - 3] ?? 0); if (e[i] > top * 0.08 && e[i] > was * 1.6 && (!out.length || i * w - out.at(-1) > 2200)) out.push(i * w); }
+  return out;
+}
+/** Something was already sounding: `without` is how it would have gone on, `with_` what the hands made of it, `presses` when (samples). */
+export function added(without, with_, presses) {
+  const a = mono(without), b = mono(with_), d = new Float32Array(Math.min(a.length, b.length)); for (let i = 0; i < d.length; i++) d[i] = b[i] - a[i];
+  if (rms(d) < 3e-4) return { nothing: true };
+  const mine = hits(d), beat = hits(a), ms = (s) => Math.round((s / RATE) * 1000);
+  const heard = presses.map((p) => { const h = mine.find((x) => x >= p - 220 && x < p + 2 * RATE); if (h === undefined) return { at: ms(p) }; const near = beat.reduce((q, x) => (Math.abs(x - h) < Math.abs(q - h) ? x : q), Infinity); return { at: ms(p), after: Math.max(0, ms(h - p)), off: Number.isFinite(near) ? ms(h - near) : undefined }; });
+  return { level: db(rms(d)) - db(rms(a)), heard, running: notesIn(a), yours: notesIn(d) };
+}

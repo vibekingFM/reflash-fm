@@ -414,6 +414,24 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   einsperren (einziger klarer Grund für 1 Stern). Steht in `references/instrument.md`. Die meistgeladene (sloop) ist nicht die bestbewertete.
 - **[wichtig]** Test der Lieder: `scripts/skill-tests/song.c`. Regeln des Vergleichs: `scripts/skill-tests/dreifach-test.md`.
 
+### Skill: Umbau vom Rezept zum Ausprobieren (2026-12-25)
+- **[Wunsch]** 2026-12-25 Inhaber nach den ersten Ergebnissen: „irgendwie low-key nicht so zufrieden“, „immer noch so ein Synthesizer“,
+  „overcooked“, „manchmal simpler sogar besser“. Aufbau wie der Taste-Skill von Leon Lin, nie vorschreiben, was gebaut wird.
+- **[entschieden]** Danach schärfer: Der Skill sagt der KI auch nicht, was gut ist. Er gibt ihr Wege, das Gerät intuitiv in die Hand zu nehmen und
+  selbst zu prüfen, ob es gut ist („dadurch halt selber die Stärke der KI genutzt wird“).
+- **[entschieden]** Die KI darf sich andere Firmwares auf unserer Webseite ansehen und daraus lernen. Ergebnisse sollen nicht alle gleich sein, dafür
+  poliert, durchdacht und im Klang so gut wie möglich. Es muss auch gehen, was die beliebten Firmwares können: alles drücken und es klingt immer
+  gut; richtige Beats bauen; ein Loop läuft, und was man drückt, kommt im Takt passend dazu.
+- **[Vorschau]** Umgesetzt: rund 12.000 Wörter Anleitung auf rund 4.000 gekürzt. Weg sind Richtungslisten, Trickliste, Aufgabe für jeden Knopf,
+  Pflichtformular, Pflichtrunden und Losverfahren. Neu: `fm1.mjs hand` (der Synth bleibt zwischen zwei Handgriffen an; bei laufender Musik wird
+  derselbe Moment auch ohne Hände gespielt, daraus steht da, was der Druck geändert hat und wann er zu hören war) und `fm1.mjs others`
+  (holt spielbare Firmwares aus unserem offenen Katalog, prüft die Prüfsumme). `check` nennt stumme Knöpfe nur noch als Beobachtung. Das Gerüst
+  spielt nur noch einen schlichten Ton vor leerem Bildschirm, damit es keine Idee vorgibt.
+- **[Ergebnis]** Dreifach-Test vor dem Umbau (12 Firmwares, sechs Blindvergleiche): mit Skill sechsmal klar besser als ohne;
+  der neue Skill gewann fünfmal gegen den davor, aber nur knapp, einmal verlor er. Grundlage der Kritik oben. Vergleichsseite (privat):
+  https://claude.ai/artifact/34A1i2tVmpEz5PDaGPPtMt
+- **[offen]** Neuer Test des umgebauten Skills, dazu drei Prompts für die Arten, die der Inhaber genannt hat. Nicht geprüft: echtes Gerät, Klang mit Ohren.
+
 ### Skill: Übergabe Premium-Tricks
 Stand 2026-12-25, von der nächsten Session übernommen und fertig verdrahtet (siehe „nächste Runde“). Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,

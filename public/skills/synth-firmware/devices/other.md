@@ -11,8 +11,7 @@ the other. The test tool runs its `.fwsc` too, but `check` is made for the FM-1'
 
 ## Another synth, groovebox or MIDI box
 
-What makes an instrument good (talk.md, instrument.md, sound.md, screen.md, check.md) does not depend on the device. The
-machine does. Find out in this order, and write it down as `devices/<name>.md` in the same form as fm-1.md:
+Trying it by hand and judging for yourself works the same everywhere. The machine is different. Find out in this order, and write it down as `devices/<name>.md` in the same form as fm-1.md:
 
 1. **Is there a way back?** How is the original firmware restored when yours does not start? Without a tested answer from
    somebody who did it, stop here and tell the owner. A dead synth is worse than no firmware.
@@ -29,7 +28,7 @@ machine does. Find out in this order, and write it down as `devices/<name>.md` i
    sample rate: `note_inc`, `hz_inc`, `ms_rate`, `tan_note` and the lengths of the delays change). `paint.h` draws into a 16-bit
    picture: give it one in the new size and your own function that sends it. `panel.h` is a pattern to copy, not code to keep.
 
-Then the way in SKILL.md is the same: talk, concept, sound, controls, picture, loop.
+Then SKILL.md holds as it is.
 
 When you bring an **existing firmware** to another device, do not copy its panel. List what the player can do in the
 original, decide what this device's hands can do well, and design the controls anew. Fewer functions that feel at home

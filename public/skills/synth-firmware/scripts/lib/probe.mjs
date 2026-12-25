@@ -229,46 +229,46 @@ export async function probe(pkg, { full = false, busy } = {}) {
 
   const keys = get("keys").flat(), silent = keys.filter((k) => k.silent), quick = keys.filter((k) => !k.silent).map((k) => k.ms).sort((a, b) => a - b);
   out.latency = quick[quick.length >> 1];
-  if (silent.length === 27) problem("Right after switching it on, no key makes a sound. The first touch has to be rewarded.");
-  else if (silent.length) problem(`Right after switching it on these keys are silent: ${silent.map((k) => k.id).join(" ")}.`);
-  if (out.latency > 35) note(`A key needs ${out.latency.toFixed(0)} ms to sound. Under 25 feels immediate.`);
+  if (silent.length === 27) note("Right after switching it on, no key makes a sound.");
+  else if (silent.length) note(`Right after switching it on these keys are silent: ${silent.map((k) => k.id).join(" ")}.`);
+  if (out.latency > 35) note(`A key needs ${out.latency.toFixed(0)} ms to sound.`);
 
   const rows = get("controls").flat(); out.rows = ids.map((id) => rows.find((r) => r.id === id));
   const pages = get("pages").flat(), leads = pages.some((p) => p.home);            // HOME on the first screen may do nothing, if it leads back there
   if (leads) for (const r of out.rows) if (r.id === "home" && r.dead) { r.dead = false; r.how = "leads back to the first screen"; }
   const dead = out.rows.filter((r) => r.dead && r.id !== "master").map((r) => LABEL(r.id));
-  if (dead.length) problem(`Dead controls (no answer on the screen, in the lights or in the sound): ${dead.join(", ")}.`);
+  if (dead.length) note(`Without an answer: ${dead.join(", ")}.`);
   if (out.rows.at(-1).dead) problem("The MASTER volume knob does nothing.");
   const extremes = get("extremes").flat(), faint = extremes.filter((e) => e.weak).map((e) => LABEL(e.weak));
   for (const e of extremes) if (e.problem) problem(e.problem); else if (e.note) note(e.note);
-  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY. Four knobs lie under the hand; each of them should be heard at once.`);
+  if (faint.length) note(`${faint.join(", ")}: from one end to the other hardly any difference in the sound, neither with a held chord nor after PLAY.`);
 
   out.pages = BUTTONS.map((id) => pages.find((p) => p.id === id));
   for (const p of out.pages.filter((x) => x.knobs)) {
     const idle = ["knob1", "knob2", "knob3", "knob4"].filter((k) => !p.knobs[k].length);
     if (idle.length && p.id !== "glo") note(`On the page of ${LABEL(p.id)}, ${idle.map(LABEL).join(", ")} ${idle.length > 1 ? "do" : "does"} nothing.`);
-    if (!p.home && p.next) note(`${LABEL(p.id)} brings a new picture with every press. If it picks the next song or scene, fine. If these are pages, HOME has to lead back.`);
-    else if (!p.home && !p.again) problem(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
+    if (!p.home && p.next) note(`${LABEL(p.id)} brings a new picture with every press.`);
+    else if (!p.home && !p.again) note(`After ${LABEL(p.id)}, neither HOME nor ${LABEL(p.id)} again leads back to the first screen.`);
     else if (!p.home) note(`HOME does not lead back from the page of ${LABEL(p.id)}.`);
   }
   const weak = [...new Set(out.pages.flatMap((p) => p.weak))];
-  if (weak.length) note(`The lights of ${weak.map(LABEL).join(", ")} are on only part of the time, so they look dim or flicker. Decide what is lit first, then set each light once per loop.`);
+  if (weak.length) note(`The lights of ${weak.map(LABEL).join(", ")} are on only part of the time, so they look dim or flicker. (Set each light once per loop.)`);
   const wild = get("wild"); out.wild = wild.map((w) => w.screen).filter(Boolean);
   for (const w of new Set(wild.map((x) => x.problem).filter(Boolean))) problem(w);
   if (full) {
     const clean = get("clean"), ok = speeds.filter((_, i) => clean.slice(i).every(Boolean));
     out.mhz = ok[0] ?? Infinity;
     const [music] = get("music"), [sounds] = get("presets"), levels = sounds.filter((p) => p.sounding).map((p) => p.loudness).sort((a, b) => a - b);
-    if (music.change < 1.45) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens. Let something change after 4 and 8 bars: a fill, another note, a part that drops out.`);
-    if (music.small < -10) note(`On a small speaker (the FM-1's own, a phone) the music loses ${Math.round(-music.small)} dB and sounds thin: ${music.bass} % of its energy lies under 120 Hz. Shorten the kick, give kick and bass harmonics (soft, an octave above), more body between 250 and 800 Hz.`);
-    if (music.air < 1.2 && music.bass > 30) note(`Only ${music.air.toFixed(1)} % of the music's energy lies above 2 kHz: dull, as if through a wall. Louder hats and claps, a brighter top on the notes.`);
-    if (music.width < 0.12) note("The music sits almost entirely in the middle. Spread hats, chords and effects to the sides, leave kick and bass where they are.");
+    if (music.change < 1.45) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens.`);
+    if (music.small < -10) note(`On a small speaker (the FM-1's own, a phone) the music loses ${Math.round(-music.small)} dB and sounds thin: ${music.bass} % of its energy lies under 120 Hz.`);
+    if (music.air < 1.2 && music.bass > 30) note(`Only ${music.air.toFixed(1)} % of the music's energy lies above 2 kHz.`);
+    if (music.width < 0.12) note("The music sits almost entirely in the middle.");
     if (music.loudness < -27) note(`The music is quiet (${music.loudness.toFixed(0)} dB). -20 to -14 is what other instruments do.`);
-    if (music.moved !== undefined && music.moved < 60) note("The picture hardly moves while the music plays. Let it show what is heard.");
-    if (music.black > 0.7) note(`${Math.round(music.black * 100)} % of the first picture is black. Is that the idea, or did nobody decide?`);
+    if (music.moved !== undefined && music.moved < 60) note("The picture hardly moves while the music plays.");
+    if (music.black > 0.7) note(`${Math.round(music.black * 100)} % of the first picture is black.`);
     const twins = sounds.flatMap((p, i) => (p.step && !p.step.same && p.step.apart < 1.5 && p.step.level < 3 ? [`${i} and ${i + 1}`] : []));
     if (twins.length > 1) note(`Neighbouring PRESETS that sound almost alike with a held chord: ${twins.join(", ")}.`);
-    if (levels.length > 2 && levels.at(-1) - levels[0] > 7) note(`PRESETS differ by ${(levels.at(-1) - levels[0]).toFixed(0)} dB in loudness. Within 4 nobody reaches for the volume.`);
+    if (levels.length > 2 && levels.at(-1) - levels[0] > 7) note(`PRESETS differ by ${(levels.at(-1) - levels[0]).toFixed(0)} dB in loudness.`);
     out.music = music; out.sounds = sounds;
     const [again] = get("again");
     if (again.halted) problem("With other settings saved, switched off and on again, it crashes. Check every saved value before using it.");
