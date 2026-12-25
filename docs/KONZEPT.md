@@ -522,6 +522,10 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   (Aufbau, solange man hält; loslassen landet auf der Eins) und `ride_t` (ein Knopf für den ganzen Mix). Gemessen: Beliebte Beat-Maschinen haben ein oder zwei Knöpfe mit einem Ausschlag
   von 10 bis 30, die aus dem Skill bisher höchstens 8.
 
+- **[entschieden]** 2026-12-25 Inhaber: Arbeit am Skill **gestoppt**. Sein Urteil über die Ergebnisse des neuen Skills: „nur Slop“. Es sieht vielleicht gut aus, aber darum geht es nicht. **Wichtig ist der
+  Klang, und der ist schlecht.** Das gilt vor den Einträgen oben, die den neuen Skill als klar besser beschreiben: Dort wurden Bilder und Messwerte verglichen, gehört hat es niemand. Vier Tests
+  (Chill, House, Techno, fetter Synth) und das Zirkus-Spiel sind abgebrochen, ohne Ergebnis. Nicht live stellen und nicht weiterbauen ohne sein OK.
+
 ### Skill: Übergabe Premium-Tricks
 Stand 2026-12-25, von der nächsten Session übernommen und fertig verdrahtet (siehe „nächste Runde“). Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
