@@ -514,6 +514,14 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei, sonst holt ihn `setup.sh`.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
+- **[Ergebnis]** 2026-12-25, gleiche Handgriffe auf allen Fassungen (ohne Skill, alter Skill, neuer Skill, sieben Sätze): Beim Aussehen und bei der Idee ist der neue Skill klar besser.
+  Ohne Skill und mit dem alten sehen sich fast alle ähnlich (dunkler Grund, Raster, Balken), mit dem neuen ist jedes eine eigene Welt. Auch auf dem kleinen Lautsprecher bleibt meist mehr
+  übrig. Schwach waren die Beat-Maschinen: Der Beat wiederholt sich unverändert (sieben Takte, einer verschieden), kein Knopf geht wirklich weit, kein Aufbau, kein Drop.
+- **[Vorschau]** Darum neu im Skill: `references/beats.md` (Grundsätze für Beats, Knöpfe, Aufbau und Drop, echte Synths; Chill, House, Techno als Beispiele, woraus ein Gefühl besteht), `fm1.mjs knobs`
+  (jeder Knopf einmal ganz durch, während die Musik läuft, neben derselben Musik ohne) und `fm1.mjs arc` (Takt für Takt: laut, Boden, hell, dicht; landet der Drop, wiederholt es sich nur). Im Kit `rise_t`
+  (Aufbau, solange man hält; loslassen landet auf der Eins) und `ride_t` (ein Knopf für den ganzen Mix). Gemessen: Beliebte Beat-Maschinen haben ein oder zwei Knöpfe mit einem Ausschlag
+  von 10 bis 30, die aus dem Skill bisher höchstens 8.
+
 ### Skill: Übergabe Premium-Tricks
 Stand 2026-12-25, von der nächsten Session übernommen und fertig verdrahtet (siehe „nächste Runde“). Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
 (zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
