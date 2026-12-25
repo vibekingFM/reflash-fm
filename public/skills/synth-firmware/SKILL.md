@@ -30,8 +30,8 @@ when it is left alone, whether paying attention is worth it, and how hard it is.
 
 ## The loop
 
-**1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment. When two readings are possible, take the one a
-friend of theirs would take.
+**1. Whose wish is it?** Say in one sentence what kind of thing they mean, who uses it and in which moment, and what they still do with it after a month: "press anything" wants
+no depth, "a real one" does. When two readings are possible, take the one a friend of theirs would take.
 
 **2. Find out what makes this kind good, and hang the bar there.** You know the kind from the world outside this machine. Now meet it here. `node scripts/fm1.mjs others`
 lists loved firmwares of different kinds, `others WORD` everything that exists, `others SLUG` fetches one and tells you how to play it. Play it that way: pressed at random, the
@@ -63,7 +63,8 @@ Others are there to learn quality from, not to copy: take over no code, sounds, 
 
 You are good at this, except in a few places where you cannot feel it by yourself:
 
-- **You add.** It costs you nothing, it costs the player something. An empty button beats a filler. After each round try what happens without a thing.
+- **You add.** It costs you nothing, it costs the player something. An empty button beats a filler. After each round try what happens without a thing. But if the wish asks for
+  depth, leaving out is no answer either: let what is already there go further, instead of putting something beside it.
 - **You make a synthesizer,** because the machine is called one and the shelf is full of parts for it. Read the wish again. Is that what it says?
 - **You put a picture over it** and call it an idea. Cover the screen: what is left in the hand?
 - **You take the first thing that comes to mind,** and so does every other AI with the same wish. Write down the first three ideas and the first three names. Those are the

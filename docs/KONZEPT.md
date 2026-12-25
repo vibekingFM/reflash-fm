@@ -458,6 +458,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[wichtig]** Beobachtet beim Durchspielen: Die beliebten sind einfach zu bedienen, aber sehr aufwendig gemacht. In einem bis zwei Griffen klingt
   etwas Gutes, der Bildschirm nennt, was man gerade getan hat, und eine Sache darin hat viel mehr Arbeit bekommen als nötig. Unsere Ergebnisse
   waren einfach zu bedienen, aber auch einfach gemacht. Laut gespielt liegen die beliebten bei etwa -16 bis -21 dBFS.
+- **[Ergebnis]** Erste Blindurteile gegen beliebte Firmwares, mit Ergebnissen aus dem Skill noch ohne Schleife (je ein Prüfer, nach Bildern und
+  Messwerten): „press anything“ schlägt FoMni. „Real groovebox“ verliert gegen X0X: die ersten zehn Minuten gewinnt unsere, nach einem Monat
+  bleibt X0X, weil sie mehr als einen Takt, Muster, Song und benannte Regler hat. Folge im Skill: Wie tief etwas gehen muss, steht im Wunsch.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks
