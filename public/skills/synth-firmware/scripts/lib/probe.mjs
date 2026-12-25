@@ -125,7 +125,8 @@ const PARTS = {
     const parts = []; let last = m.screen(), moved = 0;
     for (let i = 0; i < 16; i++) { parts.push(m.run(1000)); const s = m.screen(); moved += pixels(s, last); last = s; }
     const sound = join(parts); if (!heard(sound)) return out;
-    return { ...out, moved: moved / 16, ...loop(mono(sound)) };
+    const { bands, air, width, loudness } = measure(sound);
+    return { ...out, moved: moved / 16, bass: bands[0], air, width, loudness, ...loop(mono(sound)) };
   },
   /** The first eight sounds of PRESETS with the same chord. */
   async presets(pkg) {
@@ -138,12 +139,13 @@ const PARTS = {
   },
   /** The page behind a button, its knobs, and the way back. */
   async pages(pkg, ids) {
-    const m = await wake(pkg), idle = m.save(), home = moment(m, idle).screens.at(-1), away = (s) => pixels(s, home) > 2500;
+    const m = await wake(pkg), idle = m.save(), before = moment(m, idle), home = before.screens.at(-1), sounds = heard(before.sound), away = (s) => pixels(s, home) > 2500;
     return ids.map((id) => {
-      m.restore(idle); tapAll(m, id);
-      const screen = m.screen(), lit = BUTTONS.filter((_, i) => m.lights()[i] > 0.045), weak = BUTTONS.filter((_, i) => m.lights()[i] > 0.007 && m.lights()[i] <= 0.045), page = { id, screen, lit, weak };
-      if (!away(screen) || id === "play" || id === "home") return page;
-      const here = m.save();
+      m.restore(idle); tapAll(m, id); m.lights(); const st = m.run(90);        // (lights are the average since they were last read)
+      const screen = m.screen(), lamps = m.lights(), lit = BUTTONS.filter((_, i) => lamps[i] > 0.045), weak = BUTTONS.filter((_, i) => lamps[i] > 0.007 && lamps[i] <= 0.045), page = { id, screen, lit, weak };
+      if (!away(screen) || id === "play" || id === "home" || (!sounds && (heard(st) || heard(m.run(600))))) return page;    // what starts the music is no page
+      const here = m.save(); m.run(2600); if (!away(m.screen())) return page;                    // a note on the screen that goes away again is no page either
+      m.restore(here);
       for (const n of CHORD) m.press(n); m.run(300);
       const held = m.save(), calm = moment(m, held, nothing, 420);
       page.knobs = Object.fromEntries(KNOBS.map((k) => [k, [...new Set([6, -6].flatMap((n) => answer(calm, moment(m, held, turn(k, n), 420))))]]));
@@ -238,7 +240,11 @@ export async function probe(pkg, { full = false } = {}) {
     const clean = get("clean"), ok = speeds.filter((_, i) => clean.slice(i).every(Boolean));
     out.mhz = ok[0] ?? Infinity;
     const [music] = get("music"), [sounds] = get("presets"), levels = sounds.filter((p) => p.sounding).map((p) => p.loudness).sort((a, b) => a - b);
-    if (music.change < 0.9) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens. Let something change after 4 and 8 bars: a fill, another note, a part that drops out.`);
+    if (music.change < 1.45) note(`After PLAY the same ${music.seconds.toFixed(1)} seconds go round and round; in sixteen seconds nothing new happens. Let something change after 4 and 8 bars: a fill, another note, a part that drops out.`);
+    if (music.bass > 75) note(`${music.bass} % of the music's energy lies under 120 Hz. On small speakers only a rumble is left: shorten the kick, take the bass down, give both some harmonics (soft).`);
+    if (music.air < 1.2 && music.bass > 30) note(`Only ${music.air.toFixed(1)} % of the music's energy lies above 2 kHz: dull, as if through a wall. Louder hats and claps, a brighter top on the notes.`);
+    if (music.width < 0.12) note("The music sits almost entirely in the middle. Spread hats, chords and effects to the sides, leave kick and bass where they are.");
+    if (music.loudness < -27) note(`The music is quiet (${music.loudness.toFixed(0)} dB). -20 to -14 is what other instruments do.`);
     if (music.moved !== undefined && music.moved < 60) note("The picture hardly moves while the music plays. Let it show what is heard.");
     if (music.black > 0.7) note(`${Math.round(music.black * 100)} % of the first picture is black. Is that the idea, or did nobody decide?`);
     const twins = sounds.flatMap((p, i) => (p.step && !p.step.same && p.step.apart < 1.5 && p.step.level < 3 ? [`${i} and ${i + 1}`] : []));

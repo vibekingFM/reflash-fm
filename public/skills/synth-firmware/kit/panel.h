@@ -13,11 +13,14 @@
 #ifndef KEY_NOTE
 #define KEY_NOTE(k) (53 + (k))                          /* what key 0..26 plays: replace it with a scale, chords, drums */
 #endif
+#ifndef KEY_SPECIAL
+#define KEY_SPECIAL(k, down) 0                          /* keys that are no notes (fills, mutes, effects while held): do it and return 1; 0 = an ordinary note */
+#endif
 static void note_on(uint32_t note, uint32_t vel);       /* yours; called in the interrupt */
 static void note_off(uint32_t note);
 static volatile uint32_t in_ev[32], in_w; static uint32_t in_r;     /* main loop -> interrupt (MIDI) */
 static volatile uint32_t out_ev[32], out_w; static uint32_t out_r;  /* interrupt -> main loop (MIDI out) */
-static uint32_t keys_was; static uint8_t key_plays[27];             /* the note each held key started */
+static uint32_t keys_was, keys_special; static uint8_t key_plays[27];             /* the note each held key started */
 static volatile uint32_t keys_block;                                /* bit k: key k is used for something else now, stays silent */
 
 SK void note_push(uint32_t on, uint32_t note, uint32_t vel) { in_ev[in_w & 31u] = on << 16 | note << 8 | vel; in_w++; }   /* from the main loop */
@@ -28,6 +31,8 @@ SK void keys_in_audio(uint32_t key_vel)
     uint32_t keys = fm1_in.notes, down = keys & ~keys_was & ~keys_block, up = keys_was & ~keys, k;
     keys_was = keys;
     for (k = 0; k < 27u; k++) {
+        if (up & keys_special & 1u << k) { keys_special &= ~(1u << k); (void)KEY_SPECIAL(k, 0); }
+        if (down >> k & 1u && KEY_SPECIAL(k, 1)) { keys_special |= 1u << k; continue; }
         if (up >> k & 1u && key_plays[k]) { note_off(key_plays[k]); note_tell(0, key_plays[k], 0); key_plays[k] = 0; }
         if (down >> k & 1u) { uint32_t n = (uint32_t)KEY_NOTE((int32_t)k); if (n - 1u < 127u) { key_plays[k] = (uint8_t)n; note_on(n, key_vel); note_tell(1, n, key_vel); } }
     }

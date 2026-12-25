@@ -77,19 +77,19 @@ export function measure(st) {
     if (Math.abs(st[2 * i]) > 0.985 || Math.abs(st[2 * i + 1]) > 0.985) clipped++;
     side += ((st[2 * i] - st[2 * i + 1]) / 2) ** 2; mid += m[i] ** 2;
   }
-  const band = [0, 0, 0, 0], n = 4096; let num = 0, den = 0;
+  const band = [0, 0, 0, 0], n = 4096; let num = 0, den = 0, air = 0;
   for (let i = 0; i + n <= m.length; i += n) {
     const s = spectrum(m, i, n);
     for (let k = 1; k < s.length; k++) {
       const f = (k * RATE) / n, e = s[k] * s[k];
-      band[f < 120 ? 0 : f < 600 ? 1 : f < 4000 ? 2 : 3] += e; num += f * s[k]; den += s[k];
+      band[f < 120 ? 0 : f < 600 ? 1 : f < 4000 ? 2 : 3] += e; if (f > 2000) air += e; num += f * s[k]; den += s[k];
     }
   }
   const all = band.reduce((a, b) => a + b, 0) || 1;
   return {
     seconds: m.length / RATE, peak: db(peak(st)), loudness: loud.length ? db(Math.sqrt(loud.reduce((a, b) => a + b, 0) / loud.length)) : -140,
     sounding: loud.length / Math.max(1, Math.floor(m.length / win)), clipped: clipped / RATE * 1000, dc: Math.abs(dc / m.length),
-    bands: band.map((b) => Math.round((100 * b) / all)), brightness: den ? num / den : 0, width: Math.sqrt(side / Math.max(mid, 1e-12)),
+    bands: band.map((b) => Math.round((100 * b) / all)), air: (100 * air) / all, brightness: den ? num / den : 0, width: Math.sqrt(side / Math.max(mid, 1e-12)),
   };
 }
 export const words = (r) => r.sounding === 0 ? "silent the whole time" :

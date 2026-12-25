@@ -25,7 +25,7 @@ machine does. Find out in this order, and write it down as `devices/<name>.md` i
 4. **How do you test without it?** An emulator, a simulator, or a host build: compile the sound code for your computer with a
    thin layer that feeds keys and writes WAV and images. `scripts/lib/sound.mjs` and `picture.mjs` turn those into the same
    numbers and pictures. Build this first; without eyes and ears you are guessing.
-5. **Move the kit.** `synth.h`, `drums.h`, `music.h` are plain C for 44.1 kHz with whole numbers and run anywhere (at another
+5. **Move the kit.** `synth.h`, `voices.h`, `drums.h`, `music.h` are plain C for 44.1 kHz with whole numbers and run anywhere (at another
    sample rate: `note_inc`, `hz_inc`, `ms_rate`, `tan_note` and the lengths of the delays change). `paint.h` draws into a 16-bit
    picture: give it one in the new size and your own function that sends it. `panel.h` is a pattern to copy, not code to keep.
 

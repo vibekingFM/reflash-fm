@@ -32,7 +32,7 @@ adjust. That is a round of the loop, and the best one.
 
 - A public repository with the source, `LICENSE`, `LICENSING.md`, README and `controls.json`. GPL-3.0 asks for the source with
   every `.fwsc` you give away.
-- README: the one sentence, a film or picture (`fm1.mjs film . "tap PLAY; wait 6000" --out docs/film.mp4`), what to press first,
+- README: the one sentence, a film or picture (`fm1.mjs film . "tempo 120; tap PLAY; beat 16; turn KNOB1 +20; beat 32" --out docs/film.mp4`; `beat` keeps the hands in time), what to press first,
   controls, install and way back, who made what.
 - Push a tag `v0.1`: the project's GitHub workflow builds, tests and publishes the release with a proof that the file came from
   this source. Or `./build.sh --release 0.1` and attach the `.fwsc` to a release by hand.

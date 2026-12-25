@@ -1,7 +1,8 @@
 /* drums.h: nine drums made of nothing but arithmetic, balanced against each other. Public domain (CC0-1.0).
  * Include after synth.h.
  *
- *   static kit_t kit;                        kit_load(&kit, KIT_ROUND);           (once, or when the kit changes)
+ *   static kit_t kit;                        kit_load(&kit, KIT_ROUND);           (once: it also resets every drum's settings)
+ *   kit.kind = KIT_HARD;                     another kit, the settings stay
  *   drum_hit(&kit, DR_KICK, 110);            velocity 1..127; from the sequencer or a key, inside the audio interrupt
  *   kit_tick(&kit, &l, &r);                  every sample: adds the drums to l and r
  *   kit.d[DR_SNARE].tune / .decay / .tone / .level / .pan   0..1023 each, 512 = as designed (pan: middle); change them any time
@@ -15,7 +16,7 @@ static const char *const DRUM_NAME[DR_N] = {"KICK", "SNARE", "CLAP", "HAT", "OPE
 static const char *const KIT_NAME[KIT_N] = {"ROUND", "TIGHT", "DUSTY", "HARD", "TINY"};
 
 typedef struct { int16_t tune, decay, tone, level, pan; dec_t amp, fast, slow; uint32_t p1, p2, p3; int32_t vel, age; } drum_t;
-typedef struct { drum_t d[DR_N]; svf_t sn, cl, hh, hh2, be, sh; lofi_t lo[2]; int32_t duck; uint32_t metal[6]; uint8_t kind, pend; } kit_t;
+typedef struct { drum_t d[DR_N]; svf_t sn, cl, hh, hh2, be, sh; lofi_t lo[2]; int32_t duck; uint32_t metal[6], wp; int16_t wide[512]; pole_t low; uint8_t kind, pend; } kit_t;
 
 /* per kit: kick note, kick ms, kick sweep (semitones), kick drive, snare note, snare ms, noise ms, hat ms, open ms, crush */
 static const int16_t KIT_DEF[KIT_N][10] = {
@@ -27,7 +28,7 @@ static const int16_t KIT_DEF[KIT_N][10] = {
 };
 SK void kit_load(kit_t *k, uint32_t kind)
 {
-    static const int16_t PAN[DR_N] = {512, 512, 440, 640, 640, 360, 300, 720, 760};
+    static const int16_t PAN[DR_N] = {512, 512, 470, 660, 400, 360, 300, 700, 740};
     uint32_t i;
     k->kind = (uint8_t)(kind % KIT_N);
     for (i = 0; i < DR_N; i++) { k->d[i].tune = k->d[i].decay = k->d[i].tone = k->d[i].level = 512; k->d[i].pan = PAN[i]; }
@@ -65,17 +66,18 @@ SKI int32_t dr_metal(kit_t *k, int32_t tune)            /* six squares that do n
 }
 SK void kit_tick(kit_t *k, int32_t *l, int32_t *r)
 {
-    const int16_t *K = KIT_DEF[k->kind]; int32_t L = 0, R = 0, x, a, n; drum_t *d;
+    const int16_t *K = KIT_DEF[k->kind]; int32_t L = 0, R = 0, l0, r0, x, a, n; drum_t *d;
     d = &k->d[DR_KICK];
     if (d->amp.v) {
         a = dec_tick(&d->amp); x = dec_tick(&d->fast); n = dec_tick(&d->slow);
         if (!(d->age++ & 7)) d->p2 = note_inc(dr_note(d, K[0]) + ((x * K[2]) >> 7) + ((n * 14) >> 7));   /* a click, then a fall */
         d->p1 += d->p2;
-        x = q15(sine(d->p1), a) + ((q15(noise(), x) * d->tone) >> 12);
+        x = q15(sine(d->p1), a) + (q15(sine(d->p1 * 2u), n) >> 2) + ((q15(noise(), x) * d->tone) >> 11);   /* an octave above at the start: that is the part small speakers can play */
         x = soft((int32_t)(((int64_t)x * (1100 + K[3] * 2 + (d->tone > 512 ? (d->tone - 512) * 3 : 0))) >> 10));
         k->duck = a > n ? n + ((a - n) >> 2) : a;
-        dr_out(d, (x * 27) >> 5, &L, &R);
+        dr_out(d, x * (640 - (K[3] >> 3)) >> 10, &L, &R);
     } else k->duck = 0;
+    l0 = L; r0 = R;
     d = &k->d[DR_SNARE];
     if (d->amp.v || d->slow.v) {
         a = dec_tick(&d->amp); n = dec_tick(&d->slow); x = dec_tick(&d->fast);
@@ -83,19 +85,19 @@ SK void kit_tick(kit_t *k, int32_t *l, int32_t *r)
         d->p1 += d->p2; d->p3 += (d->p2 >> 2) * 7u;      /* two tones of the skin */
         x = (q15(sine(d->p1) + (sine(d->p3) >> 1), a) * 9) >> 5;
         svf_tick(&k->sn, q15(noise(), n)); x += (k->sn.bp * 3 + k->sn.hp) >> 2;
-        dr_out(d, (soft(x) * 26) >> 5, &L, &R);
+        dr_out(d, soft((x * 9) >> 3), &L, &R);
     }
     d = &k->d[DR_CLAP];
     if (d->amp.v) {
         a = dec_tick(&d->amp); x = dec_tick(&d->fast);
         if (++d->age == 440 || d->age == 900 || d->age == 1420) dec_hit(&d->fast, 32767, d->age == 1420 ? 60 : 22);   /* several hands */
-        svf_tick(&k->cl, noise()); dr_out(d, q15((k->cl.bp * 5) >> 2, x > (a >> 2) ? x : a >> 2) * 3 >> 1, &L, &R);
+        svf_tick(&k->cl, noise()); dr_out(d, q15((k->cl.bp * 5) >> 2, x > (a >> 2) ? x : a >> 2) * 9 >> 2, &L, &R);
     }
     if (k->d[DR_HAT].amp.v || k->d[DR_OPEN].amp.v) {
         d = k->d[DR_HAT].amp.v ? &k->d[DR_HAT] : &k->d[DR_OPEN];
         if (!(d->age++ & 63)) { svf_set(&k->hh, (116 << 8) + (d->tone - 512) * 4, 300); svf_set(&k->hh2, (112 << 8) + (d->tone - 512) * 4, 0); }
         a = dec_tick(&d->amp); x = dr_metal(k, d->tune - 512) + (noise() >> 2);
-        svf_tick(&k->hh, x); svf_tick(&k->hh2, k->hh.hp); dr_out(d, q15(k->hh2.hp * 3, a), &L, &R);
+        svf_tick(&k->hh, x); svf_tick(&k->hh2, k->hh.hp); dr_out(d, q15(k->hh2.hp * 4, a), &L, &R);
     }
     d = &k->d[DR_TOM];
     if (d->amp.v) { a = dec_tick(&d->amp); x = dec_tick(&d->fast); if (!(d->age++ & 7)) d->p2 = note_inc(dr_note(d, 47) + ((x * 7) >> 7)); d->p1 += d->p2; dr_out(d, soft(q15(sine(d->p1), a) + ((q15(noise(), x) * d->tone) >> 13)) * 3 >> 2, &L, &R); }
@@ -104,7 +106,9 @@ SK void kit_tick(kit_t *k, int32_t *l, int32_t *r)
     d = &k->d[DR_BELL];
     if (d->amp.v) { a = dec_tick(&d->amp); x = dec_tick(&d->fast); d->p1 += 52600000u + (uint32_t)((d->tune - 512) * 60000); d->p2 += 77900000u + (uint32_t)((d->tune - 512) * 89000); svf_tick(&k->be, ((int32_t)d->p1 < 0 ? -12000 : 12000) + ((int32_t)d->p2 < 0 ? -12000 : 12000)); dr_out(d, q15(k->be.bp, (a >> 1) + (x >> 1)), &L, &R); }
     d = &k->d[DR_SHAKER];
-    if (d->amp.v) { a = dec_tick(&d->amp); d->age++; if (d->age < 500) a = a * d->age / 500; svf_tick(&k->sh, noise()); dr_out(d, q15(k->sh.bp * 3 >> 1, a), &L, &R); }
+    if (d->amp.v) { a = dec_tick(&d->amp); d->age++; if (d->age < 500) a = a * d->age / 500; svf_tick(&k->sh, noise()); dr_out(d, q15(k->sh.bp * 5 >> 1, a), &L, &R); }
+    a = (L - l0 + R - r0) >> 1; x = k->wide[(k->wp - 331u) & 511u] * 13 >> 5; k->wide[k->wp++ & 511u] = (int16_t)clip(a - pole_lp(&k->low, a, 1800), -32767, 32767);
+    L += x; R -= x;                                      /* everything but the kick gets a width that vanishes again in mono */
     if (K[9]) { L = lofi(&k->lo[0], L, K[9]); R = lofi(&k->lo[1], R, K[9]); }
     *l += L; *r += R;
 }

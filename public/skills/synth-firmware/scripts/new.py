@@ -94,11 +94,14 @@ def main():
     for f in ("assets/logo.svg", "assets/logo.png", "docs", "firmware/src/dinghy.c", "tests/scripts", "tests/run_host.sh", "tests/run_tests.sh", "tests/clock_sync_test.py", "tests/install_test.py",
               "tests/smk_flash_test.c", "tests/smk_pkg_test.py", "tests/smk_wheel_test.c", "README.md", "CHANGELOG.md", ".github/workflows/release.yml"):
         p = P / f
-        if f == "docs": (P / "firmware/RULES.md").write_text((p / "RULES.md").read_text(encoding="utf-8"), encoding="utf-8"); (P / "firmware/API.md").write_text((p / "API.md").read_text(encoding="utf-8"), encoding="utf-8")
+        if f == "docs":
+            for d in ("RULES.md", "API.md"):            # (they show how Dinghy does it: say where that is here)
+                t = (p / d).read_text(encoding="utf-8").replace("dinghy.dis", f"{slug}.dis").split("\n", 1)
+                (P / "firmware" / d).write_text(f"{t[0]}\n\n> From the base, [Dinghy](https://github.com/zvenson/dinghy). Where it says `dinghy.c`, your file is `src/app.c`; examples from there are in Dinghy's own source.\n{t[1]}", encoding="utf-8", newline="\n")
         shutil.rmtree(p) if p.is_dir() else p.unlink(missing_ok=True)
     lic = (P / "LICENSING.md").read_text(encoding="utf-8")
     lic = re.sub(r"## The logo\n.*?(?=\n## )", "", lic, flags=re.S).replace("# Licensing\n\nDinghy is free", f"# Licensing\n\n{a.name} is free", 1).replace("Dinghy is not made", f"{a.name} is not made")
-    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `drums.h`, `music.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
+    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `voices.h`, `drums.h`, `music.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
     (P / "LICENSING.md").write_text(lic, encoding="utf-8", newline="\n")
 
     # the kit, the starter, the tool
@@ -115,7 +118,7 @@ def main():
     if r.returncode: sys.exit("new.py: the fresh project does not build:\n" + (r.stdout + r.stderr)[-3000:])
     print(f"""{a.name} is ready in {P}  (identity {ident}0, builds in about 2 seconds)
   firmware/src/app.c      yours: the sound, the controls, the picture. Now a plain frame with a placeholder look.
-  firmware/src/*.h        the kit. Read the comments at the top of synth.h, drums.h, music.h, panel.h, paint.h.
+  firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, panel.h, paint.h.
   controls.json           what every control does, for the player. Keep it true.
   ./build.sh              -> build/{slug}.fwsc
   node tools/fm1/fm1.mjs  plays it on an emulated FM-1: play, tour, film, check""")

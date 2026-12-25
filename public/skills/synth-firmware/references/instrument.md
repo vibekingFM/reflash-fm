@@ -21,7 +21,7 @@ a small job: the hand presses it, nothing happens, and trust is gone.
 
 | Control | What the hand expects | Good jobs |
 | --- | --- | --- |
-| 27 keys F3..G5 | sound, now | notes, chords, drums, characters, scenes. 16 white keys = 16 steps or 16 places in a scale; the 11 black ones can be something else (accents, fills, mutes, variations) |
+| 27 keys F3..G5 | sound, now | notes, chords, drums, characters, scenes. 16 white keys = 16 steps or 16 places in a scale; the 11 black ones can be something else (accents, fills, mutes, variations: `KEY_SPECIAL` in panel.h). Even those answer with a sound of their own while nothing plays |
 | KNOB 1 to 4 | the four things you hear most | the same four roles on every page, for example colour, movement, length, space. Left = less, right = more, always |
 | PRESETS | another sound | sounds, kits, scenes, songs: each one a complete, good state |
 | ALGORITHM | the same music by another hand | the engine, the pattern, the behaviour, the scale |

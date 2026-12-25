@@ -1,7 +1,23 @@
 # How it sounds
 
-You cannot hear it. You can measure it, look at it, and use what is known to sound good. `kit/synth.h`, `drums.h` and
-`music.h` are tested parts (in tune, no aliasing to speak of, no clicks). Read their comments once from top to bottom.
+You cannot hear it. You can measure it, look at it, and use what is known to sound good. `kit/synth.h`, `voices.h`,
+`drums.h` and `music.h` are tested parts (in tune, no aliasing to speak of, no clicks, evenly loud). Read their comments
+once from top to bottom.
+
+## Start from something finished
+
+`voices.h` holds sixteen instruments, one line of numbers each: piano, bell, music box, kalimba, marimba, pluck, pad,
+strings, choir, organ, flute, brass, lead, two basses, a toy. Pick the lines nearest to your world, copy them into your
+own table and change them there: other detune, another top, more breath, a slower filter, its own room. That way every
+sound begins full and in balance, and your time goes into what makes it yours. Two of them at once (a second `band_t`)
+is already an arrangement: a pad under a kalimba, a bass under strings.
+
+Write a voice from the parts in `synth.h` when the idea needs something those lines cannot do: acid slides, seven saws,
+plucked strings with a hand on them, feedback, speech, noise with a will of its own. An unusual instrument should have at
+least one sound that no other firmware has.
+
+**Mix like a record.** In a whole beat, look at the share of each range: 30 to 65 % under 120 Hz, at least 2 % above
+2 kHz (hats, claps, the top of the notes), stereo over 0.15. Bring the quietest part up before you take the loudest down.
 
 ## Look at what you made
 
@@ -17,7 +33,7 @@ the bottom).
 | a vertical line through all frequencies at a start or end | a click | attack at least 2 ms, release at least 5 ms, no jump of a phase or a filter |
 | nothing above 1 kHz | dull, far away | open the filter, add a second layer an octave up, a bit of noise in the attack |
 | a solid block from 3 to 12 kHz that stays | harsh, tiring | lower cutoff, shorter noise; only short hits belong there |
-| more than 60 % of the energy under 120 Hz | booms on headphones, vanishes on small speakers | shorter kick, add harmonics (`soft`, a click), let the rest be heard |
+| more than 70 % of the energy under 120 Hz | booms on headphones, vanishes on small speakers | shorter kick, add harmonics (`soft`, a click), let the rest be heard |
 | everything between 200 and 500 Hz | mud | one part gives way: thinner chord, higher register, less reverb on the bass |
 | "stereo 0.0" | small, everything in the middle | keep bass and kick in the middle; spread the rest: two detuned voices left and right, `chorus`, `hall`, `echo`, drums with `.pan` |
 | the same straight lines from start to end | static, "a test tone" | movement: slow detune, filter envelope, vibrato that comes after 300 ms |
@@ -40,7 +56,7 @@ leads 1200 to 3000, whole beats 1500 to 5000.
 6. **Space between things.** Bass under 200, chords 200 to 800, melody above, sparkle on top. Lower the music with
    `kit.duck` while the kick hits.
 
-## Recipes (starting points, in the kit's numbers)
+## Recipes for voices of your own (starting points, in the kit's numbers)
 
 - **Warm pad:** `wall_t` detune 300, `lad_t` at `knob_cut(380)`, reso 80, attack 350 ms, release 1800, plus a soft sine
   an octave up with attack 40 so that the key answers at once; `chorus` 500, `hall` 750.
@@ -66,7 +82,7 @@ Six that are all worth playing beat thirty.
 
 About 5400 cycles per sample at 240 MHz; keep the busiest moment under 3500 (`check` measures it). A saw takes 10, a sine
 24, the clean filter 25, an envelope 15, `soft` 20, the ladder 85, a string 55, `wall_t` 140, a drum 50 to 200, `chorus`
-100, `echo` 110, `hall` 400, setting a filter 65. A voice of two saws, ladder and two envelopes is about 150: eight of
+100, `echo` 110, `hall` 400, a `band_t` voice 190 and its room 700, setting a filter 65. A voice of two saws, ladder and two envelopes is about 150: eight of
 them fit easily. Set filters and envelopes once per block or every 16 samples.
 
 Fixed point habits: multiply two full-level samples with `q15`, never with `*`; shift after adding, not before; a signed
