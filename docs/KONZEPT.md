@@ -795,7 +795,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   kein Auswahl-Assistent auf der Seite. Einzige Abwandlung: „Remix this“ kopiert denselben Satz mit der Repo-Adresse der
   Firmware. Der zuvor gebaute Vier-Schritte-Ablauf ist deshalb wieder entfernt.
 - **[Vorschau]** 2026-12-25 `/build` zeigt den Einzeiler, ein als Beispiel gekennzeichnetes Gespräch und was danach kommt.
-  Wortlaut und Adresse (vorläufig) stehen nur in `src/lib/buildLine.ts`. Basen, Skills anderer und Portieren liegen auf
+  Wortlaut und Adresse (endgültig) stehen nur in `src/lib/buildLine.ts`. Basen, Skills anderer und Portieren liegen auf
   `/build/bases`.
 - **[Vorschau]** 2026-12-25 `/play/open`: eigene .fwsc-Datei im Player öffnen, auf Wunsch mit controls.json. Die Datei
   bleibt auf dem Rechner.
@@ -806,7 +806,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   beschädigte Datei und Bootloader-Pakete werden abgelehnt. Getestet mit 66 echten Paketen und einem nachgebauten FM-1,
   **nicht mit einem echten Gerät**: Vor dem Merge muss der Inhaber einmal eine eigene Datei auf seinen Synth installieren.
 - **[wichtig]** Vor dem Merge muss der Skill `synth-firmware` auf `main` liegen (als `synth-firmware.zip`, macht die
-  andere Sitzung). Der Einzeiler verweist fest darauf.
+  andere Sitzung). Reihenfolge: erst der Skill, dann dieser Branch, beides erst nach OK des Inhabers. Der Einzeiler verweist fest darauf.
 - **[offen]** 2026-12-25 Drei Design-Entwürfe zum Anklicken, der Inhaber wählt:
   Werkbank (heutiger Look weitergeführt) https://claude.ai/artifact/Xy5qHNxfpsmSEnKEePb4WC,
   Bildschirm-Wand https://claude.ai/artifact/MdVbLL2ZqWzXZmnZnt2PZP,

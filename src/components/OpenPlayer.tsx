@@ -132,8 +132,9 @@ export function OpenPlayer({
             <li>{name} replaces the firmware that is on your {target.label} now. Its songs and sounds can be lost.</li>
             <li>Use a USB data cable, straight into the computer. Many cables only charge.</li>
             <li>
-              We checked that the file is whole, not that the firmware works. Built with the synthcoders skill, it has a rescue: if the
-              screen stays dark, switch off, hold OCT-, switch on and install again.
+              We checked that the file is whole, not that the firmware works. If you built it from scratch with the synthcoders skill, it
+              has a rescue: if the screen stays dark, switch off, hold OCT-, switch on and install again. If it is a remix, look up the
+              rescue in the original&apos;s README first.
             </li>
             <li>
               {device === "m-vave/fm-1" ? (
