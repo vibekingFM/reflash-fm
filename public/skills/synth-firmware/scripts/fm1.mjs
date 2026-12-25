@@ -15,8 +15,8 @@ const HELP = `node fm1.mjs <command> <firmware.fwsc> [...]
                                              preview/builds/). It does not say which is which until you ask: versus who
   others [WORDS | SLUG]                      what others made for it (catalog of synthcoders.com); with a slug it fetches that one and, for
                                              the loved ones, says how to play it so that you see why
-  live   PROJECT [--port 4173]               the synth in the browser while you make it, for browsers that cannot follow a folder at synthcoders.com/bench: each new build appears by itself,
-                                             and the person can say "good" or "not good" about a moment. --to FOLDER writes it as files instead
+  live   PROJECT [--port 4173]               the synth in the person's browser while you make it, on this computer only: opens by itself, each new build
+                                             appears there, and they can say "good" or "not good" about a moment
   heard  [FILE | "text they pasted"]         what they said, and the very moment they meant, played again: pictures, sound, what they had touched
   ready                                      is everything here that is needed? If not, exactly what to do about it
   share  PROJECT --by NAME --line "..."      packs firmware, source, pictures and controls into one file for others. Uploads nothing
@@ -70,7 +70,7 @@ import { about, build, page, twinPage } from "./lib/page.mjs";
 import { buildTwin, panelIn } from "./lib/twin.mjs";
 
 const [command, ...args] = process.argv.slice(2), opt = {}, rest = [];
-for (let i = 0; i < args.length; i++) ["--ask", "--frame"].includes(args[i]) ? (opt[args[i].slice(2)] = true) : args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
+for (let i = 0; i < args.length; i++) args[i] === "--ask" ? (opt[args[i].slice(2)] = true) : args[i].startsWith("--") ? (opt[args[i].slice(2)] = args[++i]) : rest.push(args[i]);
 process.stdout.on("error", () => {});                     // (the output was cut off, by "head" for example: go on)
 const say = (s = "") => console.log(s);
 const NOTE = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
@@ -78,8 +78,6 @@ const hz = (n) => { const m = /^([a-g])(#|b)?(\d)$/i.exec(n); return m ? 440 * 2
 
 function firmware(p) {
   if (!p) throw new Error("Which firmware? Give the .fwsc file.");
-  const web = process.platform === "browser";                                      // (there a twin cannot be built, only the one that is there played)
-  if (web && statSync(p).isDirectory()) p = ["build", "."].flatMap((d) => existsSync(path.join(p, d)) ? readdirSync(path.join(p, d)).filter((f) => f.endsWith(".twin")).map((f) => path.join(p, d, f)) : [])[0] ?? p;
   if (statSync(p).isDirectory() && existsSync(path.join(p, "twin.json"))) p = buildTwin(p);
   if (p.endsWith(".twin")) { const bytes = readFileSync(p); usePanel(panelIn(bytes).controls); return { file: p, bytes, twin: true }; }
   if (statSync(p).isDirectory()) {
@@ -212,21 +210,20 @@ async function doLook() {
   await look(dir, fw, { note: opt.note, chip: opt.chip, say });
 }
 
+/** Opens a page in the person's browser, if there is a screen here. */
+function openPage(url) {
+  const wsl = process.platform === "linux" && /microsoft/i.test(existsSync("/proc/version") ? readFileSync("/proc/version", "utf8") : ""), how = process.platform === "darwin" ? ["open", [url]] : process.platform === "win32" || wsl ? ["cmd.exe", ["/c", "start", url]] : process.env.DISPLAY || process.env.WAYLAND_DISPLAY ? ["xdg-open", [url]] : null;
+  if (how && !("quiet" in opt)) spawn(how[0], how[1], { stdio: "ignore", detached: true }).on("error", () => {}).unref();
+}
 /** The machine in the browser while it is being made: every new build is there by itself, and what the person says about a moment comes back here. */
 async function doLive() {
   const dir = rest[0] ?? ".", out = opt.out ?? path.join(dir, "preview"), at = Number(opt.port ?? 4173), said = path.join(out, "said"); let last, html = "", bytes = Buffer.alloc(0);
-  if (opt.to) {                                              // the same as files, for a place on the web that hands them out
-    const fw = firmware(dir), a = about(fw.bytes, dir, "firmware.fwsc"); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); await save(opt.to, "firmware.fwsc", fw.bytes); await save(opt.to, "about.json", JSON.stringify(a, null, 1)); if (process.platform === "browser") return; say(`${opt.to}: about.json and firmware.fwsc (build ${a.build}). Commit and push this folder, then the link is:`);
-    const git = (...x) => spawnSync("git", ["-C", dir, ...x], { encoding: "utf8" }).stdout?.trim() ?? "", repo = /[/:]([\w.-]+\/[\w.-]+?)(?:\.git)?$/.exec(git("remote", "get-url", "origin"))?.[1], top = git("rev-parse", "--show-toplevel"), rel = top ? path.relative(top, path.resolve(opt.to)).split(path.sep).join("/") : opt.to; let open = false; try { open = (await fetch("https://synthcoders.com/bench/", { method: "HEAD" })).ok; } catch { /* no network */ }
-    say(`https://synthcoders.com/bench/#from=https://raw.githubusercontent.com/${repo ?? "OWNER/REPO"}/COMMIT/${rel}/\n(COMMIT: what "git rev-parse HEAD" says after the commit. With the name of a branch the old build can stay for five minutes.)`); if (!open) say("CAREFUL: synthcoders.com does not open links like this yet. Use fm1.mjs page . --ask instead."); return;
-  }
   const now = async () => { const fw = firmware(dir); if (fw.twin) throw new Error("A twin has its own page: fm1.mjs page"); const b = build(fw.bytes); if (b !== last) { bytes = fw.bytes; last = b; html = ""; keep(fw, out); say(`${new Date().toTimeString().slice(0, 8)}  build ${b}`); } return about(fw.bytes, dir, "firmware.fwsc"); };
-  await now(); const here = [`localhost:${at}`, `127.0.0.1:${at}`], home = "https://synthcoders.com";
+  await now(); const here = [`localhost:${at}`, `127.0.0.1:${at}`];
   const server = createServer(async (q, r) => {
-    const from = q.headers.origin, mine = !from || here.some((h) => from === `http://${h}`) || from === home, give = (code, type, body) => { r.writeHead(code, { "content-type": type, "cache-control": "no-store", ...(from === home ? { "access-control-allow-origin": home, "access-control-allow-private-network": "true", vary: "origin" } : {}) }); r.end(body); };
-    if (!here.includes(q.headers.host) || !mine) return give(403, "text/plain", "no");                          // only this computer, and only our own page
+    const from = q.headers.origin, mine = !from || here.some((h) => from === `http://${h}`), give = (code, type, body) => { r.writeHead(code, { "content-type": type, "cache-control": "no-store" }); r.end(body); };
+    if (!here.includes(q.headers.host) || !mine) return give(403, "text/plain", "no");                          // only this computer, only this page
     try {
-      if (q.method === "OPTIONS") return give(204, "text/plain", "");
       if (q.method === "POST" && q.url === "/note") { const parts = []; let n = 0; for await (const c of q) { n += c.length; if (n > 2e6) return give(413, "text/plain", "too long"); parts.push(c); } mkdirSync(said, { recursive: true }); const name = `${String(readdirSync(said).filter((f) => /^\d+\.txt$/.test(f)).length + 1).padStart(2, "0")}.txt`, t = Buffer.concat(parts).toString("utf8"); writeFileSync(path.join(said, name), t); say(`SAID:     ${t.split("\n")[0]}   (fm1.mjs heard ${path.join(said, name)})`); return give(200, "text/plain", "ok"); }
       if (q.url === "/about.json") return give(200, "application/json", JSON.stringify(await now()));
       if (q.url === "/firmware.fwsc") return give(200, "application/octet-stream", bytes);
@@ -235,7 +232,7 @@ async function doLive() {
     } catch (e) { give(500, "text/plain", e.message); }
   });
   server.on("error", (e) => { say(e.code === "EADDRINUSE" ? `Port ${at} is taken: --port ${at + 1}` : e.message); process.exit(1); });
-  server.listen(at, "127.0.0.1", () => say(`Open:     http://localhost:${at}/\nIt stays open while you build: each new build appears there by itself. What the person says about a moment is written into ${said}/ .`));
+  server.listen(at, "127.0.0.1", () => { openPage(`http://localhost:${at}/`); say(`Open:     http://localhost:${at}/\nIt stays open while you build: each new build appears there by itself. What the person says about a moment is written into ${said}/ .`); });
 }
 /** What the person said on the page, and the moment they meant: the same touches, played again up to there. */
 async function doHeard() {
@@ -255,7 +252,7 @@ async function doPage() {
   if (!rest.length) rest.push(".");
   const list = opt.list ? JSON.parse(readFileSync(opt.list, "utf8")) : rest.map((dir) => ({ dir, line: opt.line }));
   const synths = list.map((s) => ({ ...s, dir: statSync(s.dir).isDirectory() ? s.dir : undefined, bytes: firmware(s.firmware ?? s.dir).bytes }));
-  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, ask: "ask" in opt || "frame" in opt, live: opt.frame ? "frame" : undefined, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
+  const tw = firmware(list[0].firmware ?? list[0].dir), html = tw.twin ? twinPage(tw.bytes, synths[0].dir, { title: opt.title, line: opt.line }) : await page(synths, { title: opt.title, lang: opt.lang, ask: "ask" in opt, more: opt.more ? readFileSync(opt.more, "utf8") : "" });
   const out = opt.out ?? "preview/play.html"; await save(path.dirname(out), path.basename(out), html);
   say(`Page: ${out} (${(html.length / 1e6).toFixed(1)} MB). Open it in a browser and play.`);
 }

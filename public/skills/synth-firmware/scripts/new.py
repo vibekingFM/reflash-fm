@@ -2,7 +2,6 @@
 """Start a firmware for the M-VAVE FM-1: a complete project that builds, under its own name.
 
   new.py "Night Bus" ~/night-bus --colour "#FF7A3C"
-  new.py "Night Bus" ~/night-bus --github      without the compiler: GitHub builds it (references/setup.md)
   new.py --kit ~/their-firmware          only the test tool and the kit, for a project that exists
 
 Fetches the base (Dinghy, GPL-3.0: updates, USB rescue, MIDI, audio, screen), renames every place that carries a name,
@@ -72,7 +71,7 @@ def kit_only(P):
     if not P.is_dir(): sys.exit(f"new.py: there is no folder {P}")
     theirs = {n: f.name for f in sorted(src.glob("*.[ch]")) for n in names(f.read_text(encoding="utf-8", errors="replace"))}
     to.mkdir(exist_ok=True); (P / "tools/fm1").mkdir(parents=True, exist_ok=True); shutil.copytree(SKILL / "scripts/lib", P / "tools/fm1/lib", dirs_exist_ok=True)
-    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py", "github_build.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
+    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
     print(f"The test tool is in {P}/tools/fm1, the kit in {to}. Nothing of yours was changed.")
     for f in sorted((SKILL / "kit").glob("*.h")):
         shutil.copy(f, to / f.name); both = sorted(n for n in names(f.read_text(encoding="utf-8")) if n in theirs and not n.startswith("_"))
@@ -83,7 +82,7 @@ def main():
     if sys.argv[1:2] == ["--kit"] and len(sys.argv) == 3: return kit_only(Path(sys.argv[2]).expanduser())
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("name", help="up to 12 letters, digits, spaces, for example \"Night Bus\""); ap.add_argument("folder", type=Path)
-    ap.add_argument("--colour", default="#C8C8D0", help="the firmware's main colour, shown while it is being updated"); ap.add_argument("--github", action="store_true", help="no compiler here: GitHub builds (references/setup.md)"); ap.add_argument("--by", default="", help="who made it, for README and license notes")
+    ap.add_argument("--colour", default="#C8C8D0", help="the firmware's main colour, shown while it is being updated"); ap.add_argument("--by", default="", help="who made it, for README and license notes")
     a = ap.parse_args()
     a.folder = a.folder.expanduser()
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9 -]{0,11}", a.name): sys.exit("new.py: the name needs 1 to 12 plain letters, digits, spaces or dashes, and starts with a letter.")
@@ -91,8 +90,7 @@ def main():
     if a.folder.exists() and any(a.folder.iterdir()): sys.exit(f"new.py: {a.folder} is not empty.")
     try: import PIL, numpy  # noqa: F401
     except ImportError: sys.exit("new.py: Python needs Pillow and numpy: pip3 install Pillow numpy")
-    if not a.github: tools()
-    a.folder.rmdir() if a.folder.exists() else None; base(a.folder)
+    tools(); a.folder.rmdir() if a.folder.exists() else None; base(a.folder)
 
     P, big = a.folder, a.name.upper()
     slug = re.sub(r"[^a-z0-9]+", "-", a.name.lower()).strip("-"); letters = re.sub(r"[^A-Z0-9]", "", big)
@@ -139,17 +137,17 @@ def main():
     for f in sorted((SKILL / "kit/project").rglob("*")):
         if f.is_file(): t = P / str(f.relative_to(SKILL / "kit/project")).replace("DOT", "."); t.parent.mkdir(parents=True, exist_ok=True); t.write_text(fill(f.read_text(encoding="utf-8")), encoding="utf-8", newline="\n")
     (P / "tools/fm1").mkdir(exist_ok=True); shutil.copytree(SKILL / "scripts/lib", P / "tools/fm1/lib")
-    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py", "github_build.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
+    for f in ("fm1.mjs", "font.py", "image.py", "art.py", "sound.py"): shutil.copy(SKILL / "scripts" / f, P / "tools/fm1" / f)
     for f in ("build.sh", "tools/get_toolchain.sh", "tests/run_tests.sh"): (P / f).chmod(0o755)
 
-    r = None if a.github else subprocess.run(["sh", "build.sh"], cwd=P, capture_output=True, text=True)
-    if r and r.returncode: sys.exit("new.py: the fresh project does not build:\n" + (r.stdout + r.stderr)[-3000:])
-    print(f"""{a.name} is ready in {P}  (identity {ident}0, {'not built yet' if a.github else 'builds in about 2 seconds'})
+    r = subprocess.run(["sh", "build.sh"], cwd=P, capture_output=True, text=True)
+    if r.returncode: sys.exit("new.py: the fresh project does not build:\n" + (r.stdout + r.stderr)[-3000:])
+    print(f"""{a.name} is ready in {P}  (identity {ident}0, builds in about 2 seconds)
   firmware/src/app.c      yours. Now: one plain tone per key and a blank screen.
   firmware/src/*.h        the kit. Read the comments at the top of synth.h, voices.h, drums.h, music.h, perform.h, song.h, panel.h, paint.h.
   controls.json           what every control does, for the player. Keep it true.
-  {"python3 tools/fm1/github_build.py" if a.github else "./build.sh             "} -> build/{slug}.fwsc{"   (first: git init, and a repository on GitHub as origin)" if a.github else ""}
-  node tools/fm1/fm1.mjs  an emulated FM-1. Pick it up: hand . \"keys C4 for 800\"""")
+  ./build.sh              -> build/{slug}.fwsc
+  node tools/fm1/fm1.mjs  an emulated FM-1. Pick it up: hand . \"keys C4 for 800\"   For the person, in their browser: live .""")
 
 
 main()

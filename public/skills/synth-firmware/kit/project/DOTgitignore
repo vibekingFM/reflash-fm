@@ -1,6 +1,5 @@
 build/
 preview/
-bench/
 out/
 __pycache__/
 .DS_Store

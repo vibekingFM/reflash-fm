@@ -501,25 +501,17 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Stattdessen drei Blicke: Skizzen (Bild, Satz, Klang), dann das spielbare Herzstück, dann jede Runde „Good“ oder „Not good“.
 - **[Vorschau]** `live`: der Synth im Browser, während die KI baut; neue Fassungen erscheinen von selbst. „Good/Not good“ auf der Seite schickt den Moment samt allem, was gedrückt wurde, an die KI,
   `heard` spielt ihr genau diesen Moment noch einmal vor. In der Cloud: `page --ask`, dort kopiert der Knopf ein paar Zeilen für den Chat.
-- **[Format]** Link `https://synthcoders.com/bench/#from=ADRESSE/`. Unter der Adresse liegen `about.json` (Format `synthcoders-live/1`: build, firmware, name, line, start, pages, by) und die `.fwsc`.
-  Erlaubt nur `raw.githubusercontent.com`. Alles läuft im Browser des Nutzers, unser Server sieht und speichert nichts. Geht live, sobald der Branch nach `main` kommt.
-- **[entschieden]** 2026-12-25 Inhaber: Die KI soll **unsere Webseite als Testgerät** benutzen. Man redet normal im Chat mit seiner KI, die Webseite ist nur das Hilfsmittel. Kein Testserver, kein
-  Next.js, kein Emulator auf dem eigenen Rechner, und nichts läuft über unseren Server.
-- **[Vorschau]** Testbank `/bench/` (`public/bench/`, gebaut aus `scripts/bench/` mit `node scripts/bench/build.mjs`, nach jeder Änderung an den Skill-Skripten neu bauen). Der Nutzer wählt einmal den
-  Projektordner (Chrome oder Edge am Computer). Danach erscheint jeder neue Bau von selbst, und die KI testet über Zettel im Ordner: Befehl in `bench/do.txt`, Antwort in `bench/did.txt`, Bilder in `preview/`.
-  Es sind dieselben Werkzeuge wie in `fm1.mjs`, nur im Browser; die Messwerte sind gleich. Safari und Firefox können keinem Ordner folgen, dort öffnet man die Datei von Hand.
-- **[Sicherheit]** Firmware und Werkzeuge laufen in einem Rahmen ohne Herkunft (sandbox): kein Zugriff auf Cookies, Speicher, unsere Seite oder das Netz. Nur die äußere Seite darf an den Ordner und
-  schreibt dort nur in `preview/`, `look/`, `share/` und `bench/`. Links (`/bench/#from=...`) laden nur von `raw.githubusercontent.com`, Texte daraus werden nie als HTML gezeigt.
-- **[gebaut]** Bauen ohne Compiler auf dem eigenen Rechner: `new.py NAME ORDNER --github` und `tools/fm1/github_build.py`. Das GitHub-Projekt des Nutzers baut (Workflow `try.yml`, Zweige `try` und
-  `play`), die fertige Firmware kommt von selbst in den Ordner zurück, die Testbank zeigt sie. Nötig sind nur noch git, Python und ein GitHub-Konto. In einer Nachstellung mit eigenem git-Server geprüft
-  (Erfolg und Baufehler), **auf GitHub selbst noch nicht**: das braucht ein eigenes Testprojekt.
-- **[Vorschau]** Beispiel zum Ausprobieren ohne eigenen Ordner: `/bench/#example` („Jump In“, vom Skill aus einem Satz gebaut, GPL-3.0, Quelltext liegt daneben).
+- **[entschieden]** 2026-12-25 Inhaber, ersetzt alles Frühere zum Testen über die Webseite: Es läuft **nur lokal** auf dem Rechner des Nutzers, mit einer Vorschau als Webseite im eigenen Browser
+  (`live`), und die KI richtet alles mit einem Befehl ein (`scripts/setup.sh`). **Keine Links, die Firmware von fremden Adressen laden** (Viren-Gefahr), **kein Bauen über GitHub**, kein Testprojekt in
+  seinem Konto. Die Testbank `/bench/` und das GitHub-Bauen waren gebaut und sind wieder entfernt (nie live gewesen; in der Geschichte bis Commit 8bbdfd6).
+- **[entschieden]** 2026-12-25 Inhaber: Wichtig ist jetzt nur der Skill selbst: bei jedem Satz etwas richtig Gutes. **Die Hälfte aller Tests sind echte Synthesizer und Beat-Maschinen**: Chill, House,
+  Techno; man dreht, und es kommt etwas Cooles; Filter auf, Aufbau, Höhepunkt, Drop.
 - **[Inhaber]** Die Tasten des FM-1 sind alle gleichfarbig und liegen in zwei Reihen: es heißt überall „lower keys“ und „upper keys“ (deutsch: untere und obere Tasten). Weiße und schwarze hat nur
   der SMK-37. Die Kurznamen w1 bis w16 und b1 bis b11 in den Werkzeugen bleiben.
 - **[gelernt]** Fünf fremde Tester haben fünf Synths des neuen Skills gespielt und fast dasselbe bemängelt: Kick und Bass verschwinden auf dem kleinen Lautsprecher; wer viel drückt, bekommt eine
   Klangwand; wichtige Folgen eines Drucks werden nicht gesagt und nur zufällig gefunden; Hi-Hats klingen immer gleich; am Rand schleichen sich App-Banner ein. Steht jetzt als Grundsatz in `sound.md`,
   `play.md` und SKILL.md, den kleinen Lautsprecher misst das Werkzeug selbst (beliebte Firmwares: 1 bis 5 dB leiser, ab 8 dB fehlt der Boden).
-- **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei, sonst baut GitHub (siehe oben).
+- **[Grenze]** Zum Bauen der Firmware braucht die KI weiter den Compiler des Chip-Herstellers (Linux, am PC WSL oder Docker). Das geht nicht im Browser. In einer Cloud-Session ist er dabei, sonst holt ihn `setup.sh`.
 - **[wichtig]** Fremde Firmwares werden nur gespielt. In manchen stecken Musik oder Figuren, die den Machern nicht gehören; davon wird nichts übernommen.
 
 ### Skill: Übergabe Premium-Tricks

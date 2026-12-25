@@ -31,7 +31,7 @@ function zig() {
 }
 /** DIR/twin.json and the files it names -> DIR/build/NAME.twin (built again only if something is newer). */
 export function buildTwin(dir) {
-  const file = path.join(dir, "twin.json"), j = JSON.parse(readFileSync(file, "utf8")), p = panelOf(j), files = (j.files ?? []).map((f) => path.resolve(dir, f)), into = path.join(dir, "build"), out = path.join(into, `${p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.twin`);
+  dir = path.resolve(dir); const file = path.join(dir, "twin.json"), j = JSON.parse(readFileSync(file, "utf8")), p = panelOf(j), files = (j.files ?? []).map((f) => path.resolve(dir, f)), into = path.join(dir, "build"), out = path.join(into, `${p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.twin`);
   if (!files.length) throw new Error("twin.json: \"files\" names no source"); for (const f of files) if (!existsSync(f)) throw new Error(`twin.json: ${f} does not exist`);
   const places = [...new Set([dir, ...files.map((f) => path.dirname(f)), ...(j.flags ?? []).filter((f) => f.startsWith("-I")).map((f) => path.resolve(dir, f.slice(2)))])], newest = Math.max(statSync(file).mtimeMs, ...places.flatMap((d) => existsSync(d) ? readdirSync(d).filter((f) => /\.(c|cc|cpp|h|hpp|inc)$/.test(f)).map((f) => statSync(path.join(d, f)).mtimeMs) : []));
   if (existsSync(out) && statSync(out).mtimeMs > newest) return out;
