@@ -36,8 +36,8 @@
   "count": 1
  },
  "m-vave/fm-1/fm1-dock": {
-  "average": 3.5,
-  "count": 2
+  "average": 4,
+  "count": 3
  },
  "m-vave/fm-1/fm1-doom-deadlock": {
   "average": 1,
@@ -64,6 +64,10 @@
   "count": 2
  },
  "m-vave/fm-1/offworld": {
+  "average": 5,
+  "count": 1
+ },
+ "m-vave/fm-1/s1vave": {
   "average": 5,
   "count": 1
  },
