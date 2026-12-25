@@ -44,9 +44,9 @@ function perform(m, see, { seconds = 45, late = 200, seed = 1, count = 12 } = {}
 }
 
 /** All players at the same time, each with a synth of its own. */
-export const all = (names, job) => Promise.all(names.map((name) => new Promise((ok, no) => { const w = new Worker(fileURLToPath(import.meta.url), { workerData: { let: true, name, ...job } }); w.on("message", ok); w.on("error", no); })));
+export const all = (names, job) => Promise.all(names.map((name) => new Promise((ok, no) => { const w = new Worker(fileURLToPath(import.meta.url), { workerData: { let: true, name, ...job } }); w.on("message", (d) => { for (const x of d.shots) if (x.size) Object.assign(x.fb, x.size); ok(d); }); w.on("error", no); })));
 if (!isMainThread && workerData?.let) {
   const { name, bytes, ice, chip, options } = workerData, { name: title, see } = await player(name); let m;
   if (ice) m = await Machine.thaw(Buffer.from(bytes), ice, { chip }); else { m = await Machine.boot(Buffer.from(bytes), { chip }); m.run(2500); }
-  const gaps = m.starved, d = perform(m, see, options); parentPort.postMessage({ ...d, title: title.replace(/\.\w+$/, ""), halted: m.halted, gaps: m.starved > gaps });
+  const gaps = m.starved, d = perform(m, see, options); parentPort.postMessage({ ...d, shots: d.shots.map((x) => ({ ...x, size: x.fb.w && { w: x.fb.w, h: x.fb.h } })), title: title.replace(/\.\w+$/, ""), halted: m.halted, gaps: m.starved > gaps });
 }
