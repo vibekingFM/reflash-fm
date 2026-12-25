@@ -13,12 +13,12 @@ static const song_t SONG[] = {
      "A:4 A B G | A B:2 C5 B4:4 G | A B:2 C5 B4:4 A | G A D:8 | B:4 B C5 D | D C B4 A | G G A B | A:6 G:2 G:8 |",
      "G D7 G G,D G D7 G D7,G D,G D,G D,G Em,D G D7 G D7,G"},
     {"AMAZING GRACE", "traditional, 1829", 84, 12, 4,
-     "D4:4 | G:8 B:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | D5:12 | D:8 B4:4 |"
-     "D5:8 B4:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | G:12 | G:12 |",
+     "D4:4 | G:8 B:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | D5:12 | -:8 B4:4 |"
+     "D5:8 B4:2 G | B:8 A:4 | G:8 E:4 | D:8 D:4 | G:8 B:2 G | B:8 A:4 | G:12 | -:12 |",
      "G G C G G Em D D7 G G C G G D7 G G"},
     {"GREENSLEEVES", "traditional, 1580", 96, 12, 6,
      "A4:2 | C5:4 D:2 E:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:4 A4:2 A:3 G#:1 A:2 | B:4 G#:2 E:4 A:2 |"
-     "C5:4 D:2 E:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:3 B4:1 A:2 G#:3 F#:1 G#:2 | A:6 A:6 |"
+     "C5:4 D:2 E:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:3 B4:1 A:2 G#:3 F#:1 G#:2 | A:6 -:6 |"
      "G5:6 G:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:4 A4:2 A:3 G#:1 A:2 | B:4 G#:2 E:6 |"
      "G5:6 G:3 F#:1 E:2 | D:4 B4:2 G:3 A:1 B:2 | C5:3 B4:1 A:2 G#:3 F#:1 G#:2 | A:12 |",
      "Am G Am E Am G Am,E Am C G Am E C G Am,E Am"},
