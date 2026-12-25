@@ -394,6 +394,61 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.
   Die alten Adressen leitet `public/_redirects` um.
 
+### Skill: Übergabe Premium-Tricks
+Stand 2026-12-25, abgebrochen, damit eine eigene Session weitermacht. Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
+(zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
+bis sie wirklich zufrieden ist.
+
+**Fertig:** nur `kit/perform.h` (neue Projekte bekommen die Datei schon, `new.py` nennt sie in der Lizenzliste). **Noch nicht verdrahtet:**
+Kein Text des Skills und auch nicht der Starter erwähnt sie.
+
+| In `perform.h` | Was es tut | Vorbild |
+| --- | --- | --- |
+| `later_t` | Wechsel wartet auf den Takt und zählt herunter; dasselbe noch einmal heißt „auf die nächste Sechzehntel“, das alte noch einmal heißt „doch nicht“ | Digitakt II: Das neue Pattern blinkt, bis der letzte Schritt gespielt ist ([Handbuch](https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf)). Ableton Move startet Clips beim nächsten Takt ([Handbuch](https://www.ableton.com/en/move/manual/)) |
+| `latch_t` | Taste halten = nur so lange, antippen = bleibt an | Fill beim Digitakt II (halten, für eine Runde oder einrasten) |
+| `punch_t` | Stottern, rückwärts, Tonband-Stopp, Gate, zwei Filterfahrten; die Musik läuft darunter weiter, Loslassen landet im Takt | [OP-Z](https://teenage.engineering/guides/op-z/punch-in-effects), [EP-133](https://teenage.engineering/guides/ep-133/effects), DJFX Looper im [SP-404MKII](https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7976359578551691.html) (0,012 bis 0,230 s). „BREAK“ im [OP-1](https://teenage.engineering/guides/op-1/original/tape-mode): Der Loop läuft im Hintergrund weiter, damit die Pause im Takt bleibt |
+| `motion_t` | REC halten und drehen: Die Bewegung kehrt jeden Takt wieder; ohne REC drehen gibt den Knopf zurück | Motion Sequence bei [Korg](https://www.korg.com/us/products/dj/volca_sample/features.php) |
+| `snap_take/put/blend` | Einstellungen merken, zurückholen, zwei Zustände überblenden | Temporary Save/Reload (Digitakt II), Szenen und Crossfader im [Octatrack](https://www.manualsdir.com/manuals/657165/elektron-octatrack.html?page=74) |
+| `catch_t` | hört immer mit, behält auf Druck das eben Gespielte und findet das Tempo | Capture (Move), Skip-Back im [SP-404MKII](https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7907879578474123.html) (dort Ton, hier Noten) |
+| `rule`, `fill_vel`, `roll_t` | Schritte mit Bedingung oder Zufall, vier Fills, Wirbel in einem Schritt | Trig Conditions und Retrigs (Digitakt II) |
+
+**Getestet:** alle Funktionen in einem kleinen C-Programm auf dem Rechner (nicht im Repo). Dabei auch: Nach dem Loslassen ist jeder
+Effekt wieder gleich der laufenden Musik, kein Knacks, ein Stottern wiederholt sich genau. Das Tempo stimmt bei 72 bis 132 BPM in
+1040 von 1040 Versuchen mit bis zu 20 % einer Sechzehntel Wackeln (Abweichung höchstens 4 %); über 135 BPM wird es bei lauter
+gleichmäßigen Vierteln unzuverlässig (bei 147 nur 3 von 20). Die Datei lief außerdem, ganz verdrahtet, in einer Probe-Firmware im
+Emulator: Tempo 100 erkannt, Wechsel wartet und landet, alle sechs Effekte im Klangbild gesehen, `run_tests.sh` bestanden.
+**Nicht geprüft:** Fills, Wirbel, Bedingungen und Knopfbewegungen im Klang, `check` und `check --busy`, echtes Gerät.
+
+**Gemessen:** `punch_tick` braucht je Sample etwa 70 Zyklen im Leerlauf, 90 bis 125 mit Schleife, 200 mit Filter, 250 mit allem
+(auf etwa 10 genau). Der Ringspeicher kostet 59 KB Pool, danach bleiben im Starter 33 KB. Alles zusammen 2,5 KB RAM und
+4,5 KB Code. Starter mit PLAY, Stottern, Filterfahrt und Dreiklang: 140 von 240 MHz.
+
+**Fehlt noch vom Plan:**
+- **Drei Umbauten außerhalb von `perform.h`:** (1) Jede Note behält ihren Klang bis zum Ende, auch wenn PRESETS weiterschaltet: `note_t` in
+  `voices.h` bekommt einen eigenen Zeiger auf den Patch, und `band_room` regelt den Hall am Eingang statt am Ausgang, sonst springt die Fahne.
+  Daran scheiterte sogar der Moog One ([Sound on Sound](https://www.soundonsound.com/reviews/moog-one?page=3)). (2) `band.drift`: langsame,
+  je Stimme andere Abweichung von Tonhöhe, Filter und Hüllkurve wie der Vintage-Knopf im
+  [Prophet-5](https://analoguehaven.com/sequential/prophet-5/manual.pdf). (3) Hall einfrieren (Eingang zu, kein Verlust; dafür in `hall` runden statt abschneiden).
+- **`references/tricks.md`:** je Trick Hand, Klang, warum es teuer wirkt, das entscheidende Detail, Bedienelement, Funktion. Hauptsatz: zwei
+  oder drei passende auswählen und fertig machen, nie abhaken. Dazu, welcher Trick zu welcher Art Instrument passt.
+- **Verdrahten:** SKILL.md (Schritt 2 nennt die Tricks in CONCEPT.md, Schritt 4), instrument.md, fm-1.md, Starter (PRESETS wechselt bei
+  laufendem PLAY auf der Eins mit sichtbarem Warten, FX halten = Fill).
+- **Schau-Schleife:** `fm1.mjs look PROJEKT`. Idee: Jede Zeile einer kleinen Textdatei ist ein Bild und startet frisch vom Aufwachen, so
+  bleiben Runden vergleichbar. Je Runde `look/NN/` mit `sheet.png`, Seiten, Bewegungsstreifen, vorher/nachher und einer Kopie der
+  Quellen (zurück ohne Git), dazu eine Zeile in `look/LOG.md`. Stopp frühestens nach sechs Runden, wenn ein frischer
+  Betrachter zweimal hintereinander nichts findet; `check` weist darauf hin, wenn das fehlt. Regeln fürs Polieren in `references/polish.md`,
+  `look/` in `kit/project/DOTgitignore`.
+- **Beweis-Instrument:** Vorschlag „Ringbahn“, eine Modelleisenbahn von oben. Eine Runde ist ein Takt, eine gestellte Weiche ist der
+  wartende Wechsel, der Tunnel der Filter, die Bremse der Tonband-Stopp, ein Schattenzug fährt währenddessen im Takt weiter, und was man
+  gespielt hat, hängt als Wagen am Zug.
+
+**Verworfen:** Ton-Looper und Resampling (25 Sekunden Stereo brauchen über 4 MB, der Pool hat 336 KB).
+
+**Fallen:** `punch_clock` muss in `app_tick` stehen, bevor die Trommeln schlagen, sonst fehlt der Schleife der Anschlag. `later` muss an zwei Stellen gerufen
+werden (im Takt und, wenn PLAY aus ist, einmal je Block). `perform.h` gehört hinter `music.h` und vor `panel.h`. In fm-1.md
+stimmt „The starter leaves about 190 KB“ nicht: Mit Hall, Echo und Chorus bleiben 90 KB. Der Starter allein braucht mit PLAY und acht
+Tasten schon 180 MHz.
+
 ### Hörproben
 - **[zurückgestellt]** 2026-12-04 Hörproben pro Firmware (10 Sekunden zum Anhören). Ein Test mit
   Felucca hat funktioniert: Das Skript startet die Firmware im Emulator fm1-emu, spielt eine kurze

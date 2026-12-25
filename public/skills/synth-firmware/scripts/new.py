@@ -126,7 +126,7 @@ def main():
         shutil.rmtree(p) if p.is_dir() else p.unlink(missing_ok=True)
     lic = (P / "LICENSING.md").read_text(encoding="utf-8")
     lic = re.sub(r"## The logo\n.*?(?=\n## )", "", lic, flags=re.S).replace("# Licensing\n\nDinghy is free", f"# Licensing\n\n{a.name} is free", 1).replace("Dinghy is not made", f"{a.name} is not made")
-    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `voices.h`, `drums.h`, `music.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
+    lic = re.sub(r"\| The app `firmware/src/dinghy\.c`, the wiring", f"| The app: `firmware/src/app.c` and everything it draws and plays | {a.by or 'the makers of ' + a.name} |\n| The kit: `firmware/src/synth.h`, `voices.h`, `drums.h`, `music.h`, `perform.h`, `panel.h`, `paint.h`, `tools/fm1/` | synthcoders.com, public domain (CC0-1.0) |\n| The base [Dinghy](https://github.com/zvenson/dinghy): the wiring", lic)
     (P / "LICENSING.md").write_text(lic, encoding="utf-8", newline="\n")
 
     # the kit, the starter, the tool
