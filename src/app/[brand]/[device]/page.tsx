@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MagicWand, Play } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ArticleTile, RichText } from "@/components/Articles";
@@ -10,6 +11,7 @@ import { describe } from "@/lib/seo";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
 import { Installer } from "@/components/Installer";
 import { OwnToggle } from "@/components/MyDevices";
+import { PageHead } from "@/components/PageHead";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -78,8 +80,11 @@ export default async function DevicePage({ params }: { params: Params }) {
   const quick: [string, string][] = [
     ...(guide?.start ?? []),
     ...(installDevice && official ? ([["Back to the official firmware", "#official"]] as [string, string][]) : []),
-    ...(guide ? ([["Questions and answers", "#faq-h"]] as [string, string][]) : []),
+    ...(guide ? ([["Questions", "#faq-h"]] as [string, string][]) : []),
+    ...(reading.length ? ([["Guides", "#reading-h"]] as [string, string][]) : []),
   ];
+
+  const way = "inline-flex h-11 shrink-0 items-center gap-2 rounded-[10px] border px-4.5 font-semibold no-underline active:scale-[0.98]";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -116,31 +121,41 @@ export default async function DevicePage({ params }: { params: Params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Synths</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
-        {device.name}
-      </p>
-      <section className="mt-4 flex items-center gap-6 max-sm:gap-4">
-        <span className="block w-[150px] shrink-0 text-fg-2 max-sm:w-[84px] [&_svg]:h-auto [&_svg]:w-full">
-          <DeviceArt form={device.form} device={`${b}/${d}`} height={96} label={layoutFor(`${b}/${d}`) ? `Drawing of the ${title}` : `Drawing of a ${title}-style device`} />
-        </span>
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <h1 className="m-0 text-[32px] leading-tight font-extrabold tracking-[-0.03em] max-sm:text-[23px]">{title} custom firmware</h1>
-            <OwnToggle deviceKey={`${b}/${d}`} label={title} />
-          </div>
-          <p className="m-0 mt-1.5 text-[16px] text-fg-2 max-sm:text-[14px]">{summary}{offer && <span className="max-sm:hidden"> {offer}.</span>}</p>
-        </div>
-      </section>
-      {quick.length > 0 && (
-        <nav aria-label="Help" className="relative mt-4 flex flex-wrap gap-x-6 gap-y-1 text-[15px] max-sm:-mx-4 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-4 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none]">
+      <PageHead
+        crumbs={[["/devices", "Synths"], [`/${brand.slug}`, brand.name]]}
+        title={`${title} custom firmware`}
+        here={device.name}
+        text={
+          <>
+            {summary}
+            {offer && <span className="max-sm:hidden"> {offer}.</span>}
+          </>
+        }
+        art={
+          <span className="block w-[190px] shrink-0 text-fg-2 max-sm:w-[84px] [&_svg]:h-auto [&_svg]:w-full">
+            <DeviceArt form={device.form} device={`${b}/${d}`} height={96} label={layoutFor(`${b}/${d}`) ? `Drawing of the ${title}` : `Drawing of a ${title}-style device`} />
+          </span>
+        }
+        aside={<OwnToggle deviceKey={`${b}/${d}`} label={title} />}
+      >
+        <nav aria-label={`More for the ${device.name}`} className="relative mt-6 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-[15px] max-sm:mt-5 max-sm:-mx-4 max-sm:flex-nowrap max-sm:gap-x-2.5 max-sm:overflow-x-auto max-sm:px-4 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none]">
+          {playCount > 0 && (
+            <Link href={`/play#${b}-${d}`} className={`${way} border-accent bg-accent text-on-accent hover:brightness-110`}>
+              <Play size={17} weight="fill" aria-hidden="true" />
+              Play in your browser
+            </Link>
+          )}
+          <Link href={`/build?synth=${b}/${d}`} className={`${way} border-line-strong text-fg hover:border-accent sm:-ml-3`}>
+            <MagicWand size={18} aria-hidden="true" />
+            Make your own
+          </Link>
           {quick.map(([label, href]) => (
-            <Link key={href} href={href} className="py-1 text-accent-ink underline decoration-1 underline-offset-4 hover:decoration-2">
+            <Link key={href} href={href} className="py-1 text-fg-2 underline decoration-1 underline-offset-4 hover:text-fg max-sm:px-1.5">
               {label}
             </Link>
           ))}
         </nav>
-      )}
+      </PageHead>
       <FirmwareBrowser cards={list.map(toCard)} installDevice={installDevice} updatedAt={generatedAt} />
       {guide && (
         <section aria-labelledby="about-h" className="mt-14">

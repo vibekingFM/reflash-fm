@@ -64,9 +64,9 @@ export default async function ArticlePage({ params }: { params: Params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className="prose">
         <p className="crumbs">
-          <Link href="/">synthcoders.com</Link> / <Link href="/guides">Guides</Link>
+          <Link href="/">Home</Link> / <Link href="/guides">Guides</Link>
         </p>
-        <p className="m-0 mt-6 font-mono text-[13px] font-semibold tracking-[0.08em] text-accent-ink uppercase">{KIND_LABEL[a.kind]}</p>
+        <p className="m-0 mt-6 text-[15px] font-semibold text-accent-ink">{KIND_LABEL[a.kind]}</p>
         <h1 className="m-0 mt-1.5 text-[30px] leading-[1.08] font-extrabold tracking-[-0.035em] md:text-[40px]">{a.title}</h1>
         <p className="m-0 mt-4 text-lg leading-relaxed text-fg-2">{a.summary}</p>
         <p className="m-0 mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-fg-3">

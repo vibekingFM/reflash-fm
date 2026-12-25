@@ -21,7 +21,7 @@ export default function PrivacyPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / Privacy
+        <Link href="/">Home</Link> / Privacy
       </p>
       <h1>Privacy policy</h1>
       <p className="muted">Last updated {LEGAL_UPDATED}.</p>

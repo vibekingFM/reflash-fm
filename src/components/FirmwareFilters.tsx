@@ -22,7 +22,7 @@ export function FilterPanel({ groups, toggles }: { groups: { title: string; opti
     </div>
   );
   return (
-    <div className="rounded-[10px] border border-line bg-raised">
+    <div className="rounded-xl bg-raised shadow-card">
       {groups.map((g) =>
         block(
           g.title,

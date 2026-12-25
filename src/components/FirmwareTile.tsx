@@ -15,7 +15,7 @@ export const TILE_GRID = "relative m-0 grid list-none grid-cols-2 gap-3 p-0 sm:g
  */
 export function FirmwareTile({ c, meta, badge, plays = false }: { c: FirmwareCard; meta?: ReactNode; badge?: string; plays?: boolean }) {
   return (
-    <div className="group relative flex h-full flex-col overflow-hidden rounded-[10px] border border-line bg-raised hover:border-fg-3">
+    <div className="group relative flex h-full flex-col overflow-hidden rounded-xl bg-raised shadow-card transition-[box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:shadow-lift motion-reduce:transform-none">
       <div className="relative">
         <FirmwarePicture c={c} className="aspect-[4/3] w-full" />
         {badge && <span className="absolute top-2 left-2 rounded-[6px] bg-accent px-2 py-0.5 text-[12px] font-semibold text-on-accent">{badge}</span>}

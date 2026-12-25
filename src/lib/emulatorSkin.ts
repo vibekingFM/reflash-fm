@@ -26,10 +26,11 @@ function fontFaces(): string {
   return out.join("\n");
 }
 
-function skin(): string {
-  const cs = getComputedStyle(document.documentElement);
+/** The colours are those of the place the frame stands in: on the stage they are dark in both schemes. */
+function skin(place: Element): string {
+  const cs = getComputedStyle(place);
   const v = (name: string) => cs.getPropertyValue(name).trim();
-  const dark = document.documentElement.dataset.theme !== "light";
+  const dark = cs.colorScheme.includes("dark");
   return `${fontFaces()}
 :root {
   --room: transparent; --bar: transparent; --ink: ${v("--text")}; --text: ${v("--text-2")}; --dim: ${v("--text-3")};
@@ -112,7 +113,7 @@ export function applySkin(frame: HTMLIFrameElement): boolean {
     style.id = STYLE_ID;
     doc.head.append(style);
   }
-  style.textContent = skin();
+  style.textContent = skin(frame.parentElement ?? document.documentElement);
   if (window.innerWidth <= 720) doc.documentElement.setAttribute("data-sc-compact", "");
   else doc.documentElement.removeAttribute("data-sc-compact");
   // The page's height, kept while only the height changes: a phone's address bar comes and goes while scrolling,

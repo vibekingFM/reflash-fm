@@ -6,11 +6,6 @@ import { keep, recall } from "@/lib/remembered";
 
 type State = { average: number; count: number; mine: number | null };
 
-/**
- * Visitors rate a firmware with 1 to 5 stars, no account needed (see src/app/api/rating). The stars
- * are there at once, with the last numbers this browser saw; they hide only if ratings are off, so
- * the page never offers a broken button.
- */
 /** Keeps this firmware's numbers and this browser's own stars for the next visit. */
 function remember(id: string, s: State) {
   keep("ratings", { ...recall<Record<string, unknown>>("ratings"), [id]: { average: s.average, count: s.count } });
@@ -20,6 +15,11 @@ function remember(id: string, s: State) {
   keep("my-ratings", mine);
 }
 
+/**
+ * Visitors rate a firmware with 1 to 5 stars, no account needed (see src/app/api/rating). The stars
+ * are there at once, with the last numbers this browser saw; they hide only if ratings are off, so
+ * the page never offers a broken button.
+ */
 export function RatingStars({ id, name }: { id: string; name: string }) {
   const [state, setState] = useState<State | null>({ average: 0, count: 0, mine: null });
   const [loaded, setLoaded] = useState(false);
@@ -69,37 +69,41 @@ export function RatingStars({ id, name }: { id: string; name: string }) {
 
   const shown = hover || state.mine || 0;
   return (
-    <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
-      <div role="radiogroup" aria-label={`Rate ${name}`} className="flex" onMouseLeave={() => setHover(0)}>
-        {[1, 2, 3, 4, 5].map((n) => (
-          <button
-            key={n}
-            type="button"
-            role="radio"
-            aria-checked={state.mine === n}
-            aria-label={`${n} star${n === 1 ? "" : "s"}`}
-            disabled={busy}
-            onMouseEnter={() => setHover(n)}
-            onFocus={() => setHover(n)}
-            onBlur={() => setHover(0)}
-            onClick={() => send(n)}
-            className="inline-flex size-9 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-0 text-accent transition-transform hover:scale-110 disabled:opacity-50"
-          >
-            <Star size={26} weight={n <= shown ? "fill" : "regular"} className={n <= shown ? "" : "text-fg-3"} aria-hidden="true" />
-          </button>
-        ))}
+    <div id="rating" className="mt-4 flex min-h-9 flex-wrap items-center gap-x-5 gap-y-1 text-[15px] text-fg-2">
+      {state.count > 0 && (
+        <p className="m-0 inline-flex items-center gap-1.5">
+          <Star size={20} weight="fill" aria-hidden="true" className="text-star" />
+          <span className="text-[19px] font-bold text-fg">{state.average.toFixed(1)}</span> from {state.count} visitor{state.count === 1 ? "" : "s"}
+        </p>
+      )}
+      <div className="flex flex-wrap items-center gap-x-2">
+        <span aria-live="polite">{state.mine ? (thanks ? "Thanks! Your stars:" : "Your stars:") : loaded && !state.count ? `Played ${name}? Be the first to rate it:` : "Rate it:"}</span>
+        <span role="radiogroup" aria-label={`Rate ${name}`} className="-ml-0.5 flex" onMouseLeave={() => setHover(0)}>
+          {[1, 2, 3, 4, 5].map((n) => (
+            <button
+              key={n}
+              type="button"
+              role="radio"
+              aria-checked={state.mine === n}
+              aria-label={`${n} star${n === 1 ? "" : "s"}`}
+              title={state.mine ? `You gave ${state.mine}. Click to change.` : `${n} of 5`}
+              disabled={busy}
+              onMouseEnter={() => setHover(n)}
+              onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(n)}
+              onBlur={() => setHover(0)}
+              onClick={() => send(n)}
+              className={`inline-flex h-9 w-8 cursor-pointer items-center justify-center rounded-md! border-0! bg-transparent! p-0! transition-transform hover:scale-110 disabled:opacity-50 ${n <= shown ? "text-star!" : "text-fg-3!"}`}
+            >
+              <Star size={23} weight={n <= shown ? "fill" : "regular"} aria-hidden="true" />
+            </button>
+          ))}
+        </span>
       </div>
-      <p className="m-0 text-sm text-fg-2" aria-live="polite">
-        {state.count > 0 ? (
-          <>
-            <span className="font-semibold text-fg">{state.average.toFixed(1)}</span> from {state.count} rating{state.count === 1 ? "" : "s"}
-          </>
-        ) : loaded ? (
-          "No ratings yet. Be the first."
-        ) : null}
-        {state.mine && (thanks ? ` · Thanks, you gave ${state.mine}. You can change it anytime.` : ` · You gave ${state.mine}.`)}
-      </p>
-      {error && <p className="m-0 w-full text-sm text-danger">{error}</p>}
+      {error && (
+        <p role="alert" className="m-0 w-full text-sm text-danger">
+          {error}
+        </p>
+      )}
     </div>
   );
 }

@@ -229,6 +229,21 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   - Play-Seite: erst der Synth, dann die Art, statt aller 288 auf einmal.
   - Am Handy steckt der Hell-Dunkel-Schalter im Menü, damit Suche, eigener Synth und Menü immer in die Zeile passen.
   - Sichtbar heißt es überall „Synths“ statt „Devices“; ein Wort je Art, einzeln wie als Gruppe („Self-playing“ statt „Generative“).
+- **[wichtig]** 2026-12-25 Inhaber zur aufgeräumten Seite: „ganz cool“, aber „unübersichtlich, weil es gibt da keine Tiefen“. Er will eine
+  Plattform („wie löst es zum Beispiel Smithery?“): wissen, was man machen will, schnell zu allem kommen, Guides, selbst erstellen
+  mit unserem Skill, bewerten und die Bewertungen sehen.
+- **[Vorschau]** 2026-12-25 Umbau dazu, auf demselben Branch und derselben Adresse. Was von wem gelernt ist:
+  - Drei Ebenen auf jeder Seite (Patchstorage, Modrinth): dunkles Petrol-Band oben, heller Grund, weiße Karten mit Schatten. Im Code
+    `.stage`, `.on-stage`, `shadow-card`, `shadow-lift`; Seitenköpfe kommen aus `PageHead`.
+  - Startseite: Synth wählen, darunter vier Wege (im Browser spielen, eine finden, selbst machen, Guide lesen), eine nummerierte
+    Bestenliste mit einer großen Firmware (Patchstorage), die Arten als farbige Kacheln (Spotify, vom Inhaber gemocht), Neues, am besten
+    Bewertete, „Make your own“, Guides. Die zehn gleich aussehenden Reihen sind weg.
+  - „Make your own“ (`/build`, früher „Build“): Synth, Ausgangspunkt und Idee wählen, daneben entsteht der Text für die KI
+    (Hugging Face: erst fragen, was man will). Er installiert nur den Skill `synth-firmware`, dann fragt die KI. Von jeder
+    Firmware-Seite führt „Want it different?“ mit dieser Firmware dorthin.
+  - Bewertungen: ein Stern heißt überall nur noch „von Besuchern bewertet“, in eigener Farbe; GitHub-Zahlen tragen das GitHub-Zeichen.
+    Abstimmen im Kopf der Firmware-Seite, in der Liste und neu neben dem Player. Reihe „Rated best by visitors“ und Sortierung „Top
+    rated“, gewichtet, damit eine einzelne Fünf nicht gewinnt.
 - **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
   die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite

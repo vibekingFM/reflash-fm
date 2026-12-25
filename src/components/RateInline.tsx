@@ -2,8 +2,7 @@
 
 import { Star } from "@phosphor-icons/react";
 import { useState } from "react";
-
-export type Rating = { average: number; count: number };
+import type { Rating } from "@/lib/rating";
 
 /**
  * The visitors' rating in a firmware list, and a vote right there (owner's wish, docs/KONZEPT.md): one star with the
@@ -69,7 +68,7 @@ export function RateInline({
               onMouseEnter={() => setHover(n)}
               onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(n)}
               onClick={() => send(n)}
-              className={`${button} size-7 justify-center text-accent!`}
+              className={`${button} size-7 justify-center text-star!`}
             >
               <Star size={17} weight={n <= (hover || mine || 0) ? "fill" : "regular"} aria-hidden="true" />
             </button>
@@ -77,7 +76,7 @@ export function RateInline({
         </span>
       ) : (
         <button type="button" onClick={() => setOpen(true)} aria-label={rating?.count ? `Rated ${rating.average.toFixed(1)} of 5. Rate ${name}` : `Rate ${name}`} className={`${button} h-7 gap-1.5 text-fg-2!`}>
-          <Star size={16} weight={rating?.count ? "fill" : "regular"} aria-hidden="true" className={rating?.count ? "text-accent" : "text-fg-3"} />
+          <Star size={16} weight={rating?.count ? "fill" : "regular"} aria-hidden="true" className={rating?.count ? "text-star" : "text-fg-3"} />
           {rating?.count ? (
             <span>
               <span className="font-semibold text-fg">{rating.average.toFixed(1)}</span> ({rating.count})

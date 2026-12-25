@@ -1,35 +1,25 @@
-import { DownloadSimple, FileText, GithubLogo, Star } from "@phosphor-icons/react/dist/ssr";
+import { ChatsCircle, DownloadSimple, FileText, GithubLogo, Hammer, Play, Star, Usb } from "@phosphor-icons/react/dist/ssr";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CopyBlock } from "@/components/CopyBlock";
-import { deviceTitle, firmwareHref, firmwares, getDevice } from "@/lib/catalog";
+import { MakeForm, type MakeBase } from "@/components/MakeForm";
+import { PageHead } from "@/components/PageHead";
+import { SITE_URL, deviceTitle, firmwareHref, firmwareOnly, firmwares, getDevice } from "@/lib/catalog";
+import { deviceOptions } from "@/lib/deviceOptions";
 
 export const metadata: Metadata = {
-  title: "Build your own firmware",
+  title: "Make your own synth firmware with AI",
   description:
-    "Build custom firmware for the M-VAVE FM-1 with a coding agent: the open bases to start from, prompts to copy, a short safety skill, and a guide to porting firmware to other synths.",
+    "Tell an AI your idea and it builds a firmware for your M-VAVE FM-1 or another synth: a free skill and a text to copy, played in your browser first, and the open bases to start from.",
   alternates: { canonical: "/build" },
 };
 
-const PROMPT_NEW = `I own an M-VAVE FM-1. Build me a firmware that: [describe it in a few sentences, e.g. "a drum machine with 8 sounds on the white keys and a 16-step pattern"].
-
-Start from zvenson/dinghy (or from charlesvestal/fm1-base if it needs Bluetooth, WiFi or a licence of my own). Read the base's README and docs first and follow them. If you have the fm1-firmware skill from synthcoders.com, use it too.
-
-Before you write any code, propose how every key, knob and button should work and wait for my OK. It must work on both FM-1 flash chips. Build it, test it on the computer, show me a screenshot of the screen, and give me the .fwsc file and a short manual. Do not flash anything without asking me.`;
-
-const PROMPT_CHANGE = `Clone [GitHub address of a firmware you like] into a new folder. Read its README, build notes and any CLAUDE.md or AGENTS.md first. If you have the fm1-firmware skill from synthcoders.com, use it too.
-
-I want to change this: [describe the change].
-
-Keep the licence and credit the original author in the README. Give the firmware its own identity so it doesn't share settings with the original. Build it and give me the .fwsc file. Do not flash anything without asking me.`;
-
-const PROMPT_RESEARCH = `I own a [brand and model]. Find out whether it can run custom firmware.
-
-Tell me: which chip it uses, whether there is an official SDK or open source firmware, how firmware updates get onto it, and how to get back to the original firmware if something breaks. Link a source for every claim and say clearly when you are not sure. Check GitHub, not just the web. Do not download or flash anything.`;
-
-const PROMPT_SMK = `Port [GitHub address of an FM-1 firmware] to the M-VAVE SMK-37 Pro.
-
-Read genkigenki/fm1-to-smk37 and zvenson/dinghy's docs/SMK37.md first and follow their approach. Build with --board smk37 and keep the FM-1 build working too. Do not flash anything without asking me.`;
+/** What happens after pasting the text. */
+const COURSE = [
+  { Icon: ChatsCircle, title: "It asks you", text: "A few short questions: what should it sound like, how do you want to play it, what goes on the screen." },
+  { Icon: Hammer, title: "It builds and checks", text: "The AI knows every key, knob and light of the FM-1. It listens to its own sounds and looks at its own screens until they are good." },
+  { Icon: Play, title: "You play it", text: "First in your browser, without risk. Say what you want changed, as often as you like." },
+  { Icon: Usb, title: "It goes onto your synth", text: "Only when you say so, over USB, with a backup and a way back." },
+];
 
 const STEPS = [
   {
@@ -93,7 +83,8 @@ const OTHER_SKILLS = [
 export default function BuildPage() {
   const starts = firmwares
     .filter((f) => f.kind === "tool" && /\b(sdk|framework|template|toolchain|bsp|starter|boilerplate)\b/i.test(f.description))
-    .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0));
+    .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
+    .slice(0, 9);
   const aiKits = firmwares
     .filter((f) => f.id !== "m-vave/fm-1/mvave-fm1" && /\b(skill|coding agent|claude code|codex|ai agent)\b/i.test(`${f.name} ${f.description}`))
     .sort((a, b) => (b.github?.stars ?? 0) - (a.github?.stars ?? 0))
@@ -102,6 +93,16 @@ export default function BuildPage() {
     const f = firmwares.find((x) => x.id === b.id);
     return f ? [{ ...b, f }] : [];
   });
+  const synths = deviceOptions()
+    .filter((d) => d.choice)
+    .map(({ key, label }) => ({ key, label }));
+  const changeable: MakeBase[] = firmwareOnly
+    .filter((f) => f.github && !f.paid)
+    .map((f) => ({ id: f.id, name: f.name, repo: `${f.github!.owner}/${f.github!.repo}` }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  const h2 = "m-0 text-[25px] leading-tight font-bold tracking-[-0.03em] max-sm:text-[21px]";
+  const lead = "m-0 mt-1.5 max-w-[72ch] text-[16px] text-fg-2";
+  const card = "rounded-xl bg-raised shadow-card transition-shadow duration-200";
   const label = (f: (typeof firmwares)[number]) => {
     const d = getDevice(f.brand, f.device);
     return d ? deviceTitle(d.brand, d.device) : "";
@@ -109,153 +110,107 @@ export default function BuildPage() {
 
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / Build
-      </p>
-      <section className="pt-4">
-        <h1 className="m-0 max-w-[22ch] text-4xl leading-[1.1] font-semibold tracking-tight md:text-5xl">Build your own firmware</h1>
-        <p className="mt-4 max-w-[62ch] text-lg text-fg-2">
-          With a coding agent such as Claude Code you can build a firmware for the M-VAVE FM-1 without writing code
-          yourself. You do not start from scratch: the community keeps open bases that explain themselves to your agent.
-          Pick one, copy a prompt, keep the safety rules.
+      <div className="[&_.stage]:pb-22 max-sm:[&_.stage]:pb-15">
+        <PageHead title="Make your own firmware" here="Make your own" text="Say what your synth should become. An AI builds it with our free skill, you play it in your browser, and only then does it go onto your synth. You need no code of your own." />
+      </div>
+      <MakeForm synths={synths} bases={changeable} siteUrl={SITE_URL} />
+
+      <section aria-labelledby="course-h" className="mt-14">
+        <h2 id="course-h" className={h2}>
+          What happens then
+        </h2>
+        <ol className="m-0 mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
+          {COURSE.map(({ Icon, title, text }, i) => (
+            <li key={title} className={`${card} p-5`}>
+              <Icon size={30} weight="duotone" aria-hidden="true" className="text-accent" />
+              <h3 className="m-0 mt-3 text-[17px] font-bold">
+                {i + 1}. {title}
+              </h3>
+              <p className="m-0 mt-1.5 text-[15px] leading-normal text-fg-2">{text}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 mb-0 max-w-[80ch] text-[15px] text-fg-3">
+          The skill knows the FM-1 best. For other synths the AI first finds out whether they can run your own firmware, and tells you if not. When yours is done, <Link href="/submit">get it listed here</Link>.
         </p>
       </section>
 
-      <section aria-labelledby="base-h" className="mt-12">
-        <h2 id="base-h" className="m-0 text-2xl font-semibold tracking-tight">
-          1. Pick a base
+      <section aria-labelledby="skill-h" className="mt-14">
+        <h2 id="skill-h" className={h2}>
+          The skill, and more to build on
         </h2>
-        <p className="mt-3 max-w-[65ch] text-fg-2">
-          Each base carries the chip&apos;s rules, a build that stops on the usual mistakes, and the update and rescue
-          path. Your agent reads its documentation and follows it. Or fork a firmware you like and change it.
-        </p>
-        <ul className="mt-5 grid list-none gap-4 p-0 md:grid-cols-2">
+        <p className={lead}>A skill is a set of instructions and tools your AI reads. The text above fetches ours by itself; here it is by hand.</p>
+        <div className="mt-4 grid gap-4 lg:grid-cols-3">
+          <div className={`${card} flex flex-col p-5`}>
+            <h3 className="m-0 text-[18px] font-bold">synth-firmware</h3>
+            <span className="text-[14px] text-fg-3">by synthcoders.com</span>
+            <p className="m-0 mt-2 mb-4 text-[15px] text-fg-2">From an idea to a playable firmware: sound, screens, controls, tests and a safe way onto the synth.</p>
+            <div className="mt-auto flex flex-wrap gap-2.5">
+              <a href="/skills/synth-firmware.zip" download className="inline-flex h-11 items-center gap-2 rounded-[10px] bg-accent px-4.5 text-[15px] font-semibold text-on-accent no-underline hover:brightness-110 active:scale-[0.98]">
+                <DownloadSimple size={18} weight="bold" aria-hidden="true" />
+                Download
+              </a>
+              <a href="/skills/synth-firmware/SKILL.md" className="inline-flex h-11 items-center gap-2 rounded-[10px] border border-line-strong px-4.5 text-[15px] font-semibold text-fg no-underline hover:border-fg-3">
+                <FileText size={18} aria-hidden="true" />
+                Read it
+              </a>
+            </div>
+          </div>
           {bases.map(({ f, who, pick, licence }) => (
-            <li key={f.id} className="relative flex flex-col rounded-2xl border border-line bg-surface p-5 hover:border-accent">
-              <span className="flex items-baseline justify-between gap-3">
-                <a href={f.url} rel="noopener" className="text-xl font-semibold text-fg no-underline after:absolute after:inset-0 hover:text-accent-ink">
-                  {f.name}
-                </a>
-                {f.github?.stars != null && (
-                  <span className="flex items-center gap-1 text-sm text-fg-3">
-                    <Star size={14} aria-hidden="true" />
-                    {f.github.stars}
-                  </span>
-                )}
+            <a key={f.id} href={f.url} rel="noopener" className={`${card} group flex flex-col p-5 text-fg no-underline hover:shadow-lift`}>
+              <span className="text-[18px] font-bold group-hover:text-accent-ink">{f.name}</span>
+              <span className="text-[14px] text-fg-3">
+                Open base by {who}, {licence}
               </span>
-              <span className="text-sm text-fg-3">
-                by {who} · {licence}
-              </span>
-              <p className="m-0 mt-3 text-fg-2">{pick}</p>
-              <span className="mt-4 inline-flex items-center gap-2 self-start text-sm font-medium text-accent-ink">
-                <GithubLogo size={16} aria-hidden="true" />
-                {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"} on GitHub
-              </span>
+              <span className="mt-2 mb-4 text-[15px] text-fg-2">{pick}</span>
+              <GitHubLine f={f} />
+            </a>
+          ))}
+        </div>
+        <ul className="m-0 mt-4 grid list-none gap-4 p-0 lg:grid-cols-2">
+          {OTHER_SKILLS.map((k) => (
+            <li key={k.name}>
+              <a href={k.href} rel="noopener" className={`${card} group flex h-full items-start gap-3.5 p-5 text-fg no-underline hover:shadow-lift`}>
+                <GithubLogo size={22} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
+                <span>
+                  <span className="text-[16px] font-bold group-hover:text-accent-ink">{k.name}</span> <span className="text-[14px] text-fg-3">by {k.by}</span>
+                  <span className="mt-1 block text-[15px] text-fg-2">{k.text}</span>
+                </span>
+              </a>
             </li>
           ))}
         </ul>
       </section>
 
-      <section aria-labelledby="prompt-h" className="mt-14">
-        <h2 id="prompt-h" className="m-0 text-2xl font-semibold tracking-tight">
-          2. Copy a prompt
+      <section aria-labelledby="port-h" className="mt-14">
+        <h2 id="port-h" className={h2}>
+          Bringing a firmware to another synth
         </h2>
-        <p className="mt-3 max-w-[65ch] text-fg-2">Paste it into your coding agent and fill in the brackets.</p>
-        <div className="mt-5 grid gap-4 lg:grid-cols-2">
-          <CopyBlock label="New firmware from an idea" text={PROMPT_NEW} />
-          <CopyBlock label="Change a firmware you like" text={PROMPT_CHANGE} />
-        </div>
-      </section>
-
-      <section aria-labelledby="skill-h" className="mt-14 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <div>
-          <h2 id="skill-h" className="m-0 text-2xl font-semibold tracking-tight">
-            3. Add the safety skill (optional)
-          </h2>
-          <p className="mt-3 max-w-[60ch] text-fg-2">
-            A short skill with the rules that hold for every FM-1 firmware: both flash chips, a backup and a way back,
-            no flashing without your OK, test on the computer first, its own identity, licence and credits. It points
-            the agent to the base&apos;s own docs for everything else, so it does not go stale. Free to use (CC0).
-          </p>
-          <div className="mt-5 flex flex-wrap gap-3">
-            <a
-              href="/skills/fm1-firmware.zip"
-              download
-              className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-5 font-semibold text-on-accent no-underline active:scale-[0.98]"
-            >
-              <DownloadSimple size={20} weight="bold" aria-hidden="true" />
-              Download skill (.zip)
-            </a>
-            <a
-              href="/skills/fm1-firmware/SKILL.md"
-              className="inline-flex h-11 items-center gap-2 rounded-xl border border-line-strong bg-surface px-5 font-medium no-underline hover:border-fg-3"
-            >
-              <FileText size={20} aria-hidden="true" />
-              Read SKILL.md
-            </a>
-          </div>
-          <ul className="mt-5 grid list-none gap-2 p-0 text-sm text-fg-2">
-            <li>
-              <span className="font-semibold text-fg">Claude Code:</span> unzip into <code>~/.claude/skills/</code>.
-            </li>
-            <li>
-              <span className="font-semibold text-fg">Claude.ai:</span> upload the zip in the settings under Skills.
-            </li>
-            <li>
-              <span className="font-semibold text-fg">Other agents:</span> add SKILL.md to the project or the chat.
-            </li>
-          </ul>
-        </div>
-        <div>
-          <h3 className="m-0 text-lg font-semibold">Skills by others</h3>
-          <ul className="mt-3 grid list-none gap-3 p-0">
-            {OTHER_SKILLS.map((k) => (
-              <li key={k.name}>
-                <a href={k.href} rel="noopener" className="flex items-start gap-3 rounded-2xl border border-line bg-surface p-4 text-fg no-underline hover:border-accent">
-                  <GithubLogo size={20} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
-                  <span>
-                    <span className="font-semibold">{k.name}</span> <span className="text-sm text-fg-3">by {k.by}</span>
-                    <span className="mt-1 block text-sm text-fg-2">{k.text}</span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section aria-labelledby="port-h" className="mt-16">
-        <h2 id="port-h" className="m-0 text-2xl font-semibold tracking-tight">
-          Porting to other devices
-        </h2>
-        <p className="mt-3 max-w-[65ch] text-fg-2">
-          Every device is different, but the path is always the same. Most of the work is in the first three steps.
+        <p className={lead}>
+          Every synth is different, but the path is always the same. Most of the work is in the first three steps.
         </p>
-        <ol className="mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="mt-4 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {STEPS.map((s, i) => (
-            <li key={s.title} className="rounded-2xl border border-line bg-surface p-5">
-              <span className="text-sm font-semibold text-accent">{i + 1}</span>
-              <h3 className="m-0 mt-1 text-lg font-semibold">{s.title}</h3>
-              <p className="m-0 mt-2 text-fg-2">{s.body}</p>
+            <li key={s.title} className={`${card} p-5`}>
+              <h3 className="m-0 text-[17px] font-bold">
+                {i + 1}. {s.title}
+              </h3>
+              <p className="m-0 mt-1.5 text-[15px] leading-normal text-fg-2">{s.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-6 grid gap-4 lg:grid-cols-2">
-          <CopyBlock label="Can my device run custom firmware?" text={PROMPT_RESEARCH} />
-          <CopyBlock label="FM-1 firmware to the SMK-37" text={PROMPT_SMK} />
-        </div>
       </section>
 
       {starts.length > 0 && (
-        <section aria-labelledby="sdk-h" className="mt-16">
-          <h2 id="sdk-h" className="m-0 text-2xl font-semibold tracking-tight">
-            Starting points by device
+        <section aria-labelledby="sdk-h" className="mt-14">
+          <h2 id="sdk-h" className={h2}>
+            Starting points by synth
           </h2>
-          <p className="mt-3 max-w-[65ch] text-fg-2">SDKs, frameworks and templates from the catalog, most starred first.</p>
-          <ul className="mt-5 grid list-none gap-3 p-0 md:grid-cols-2 xl:grid-cols-3">
+          <p className={lead}>SDKs, frameworks and templates, the most starred first.</p>
+          <ul className="mt-4 grid list-none gap-3 p-0 md:grid-cols-2 xl:grid-cols-3">
             {starts.map((f) => (
               <li key={f.id}>
-                <Link href={firmwareHref(f)} className="flex h-full flex-col rounded-2xl border border-line bg-surface p-4 text-fg no-underline hover:border-accent">
+                <Link href={firmwareHref(f)} className={`${card} flex h-full flex-col p-4 text-fg no-underline hover:shadow-lift`}>
                   <span className="flex items-baseline justify-between gap-3">
                     <span className="font-semibold">{f.name}</span>
                     {f.github?.stars != null && (
@@ -275,14 +230,14 @@ export default function BuildPage() {
       )}
 
       {aiKits.length > 0 && (
-        <section aria-labelledby="kits-h" className="mt-16">
-          <h2 id="kits-h" className="m-0 text-2xl font-semibold tracking-tight">
+        <section aria-labelledby="kits-h" className="mt-14">
+          <h2 id="kits-h" className={h2}>
             AI kits from the community
           </h2>
-          <ul className="mt-5 grid list-none gap-3 p-0 md:grid-cols-2">
+          <ul className="mt-4 grid list-none gap-3 p-0 md:grid-cols-2">
             {aiKits.map((f) => (
               <li key={f.id}>
-                <Link href={firmwareHref(f)} className="flex h-full items-start gap-3 rounded-2xl border border-line bg-surface p-4 text-fg no-underline hover:border-accent">
+                <Link href={firmwareHref(f)} className={`${card} flex h-full items-start gap-3 p-4 text-fg no-underline hover:shadow-lift`}>
                   <GithubLogo size={20} className="mt-0.5 shrink-0 text-fg-3" aria-hidden="true" />
                   <span>
                     <span className="font-semibold">{f.name}</span> <span className="text-sm text-fg-3">{label(f)}</span>
@@ -295,5 +250,15 @@ export default function BuildPage() {
         </section>
       )}
     </>
+  );
+}
+
+function GitHubLine({ f }: { f: (typeof firmwares)[number] }) {
+  return (
+    <span className="mt-auto inline-flex items-center gap-2 text-[14px] font-semibold text-accent-ink">
+      <GithubLogo size={17} aria-hidden="true" />
+      {f.github ? `${f.github.owner}/${f.github.repo}` : "Repository"}
+      {f.github?.stars != null && <span className="font-normal text-fg-3">{f.github.stars} stars</span>}
+    </span>
   );
 }

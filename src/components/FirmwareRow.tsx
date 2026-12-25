@@ -70,7 +70,7 @@ export function FirmwareRow({
   const demo = c.player ? null : c.links?.play;
   const second = c.player || demo ? SECOND : MAIN;
   return (
-    <li className="group relative grid grid-cols-[104px_minmax(0,1fr)] items-start gap-x-4 gap-y-3 rounded-[10px] border border-line bg-raised p-3 hover:border-fg-3 sm:grid-cols-[132px_minmax(0,1fr)] sm:p-4 md:grid-cols-[132px_minmax(0,1fr)_148px] md:gap-x-5">
+    <li className="group relative grid grid-cols-[104px_minmax(0,1fr)] items-start gap-x-4 gap-y-3 rounded-xl bg-raised p-3 shadow-card transition-shadow duration-200 hover:shadow-lift sm:grid-cols-[132px_minmax(0,1fr)] sm:p-4 md:grid-cols-[132px_minmax(0,1fr)_148px] md:gap-x-5">
       <div className="relative">
         <FirmwarePicture c={c} className="aspect-square w-full rounded-lg" />
         {c.player && (

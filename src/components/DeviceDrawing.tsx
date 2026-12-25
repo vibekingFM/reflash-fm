@@ -10,12 +10,14 @@ type Props = {
   marks?: Record<string, number>;
   active?: string | null;
   onPick?: (id: string | null) => void;
+  /** A picture to show on the device's display. */
+  screen?: string;
 };
 
 const ACCENT = "var(--accent)";
 
 /** Line drawing of a measured front panel (see src/lib/layouts.ts). */
-export function DeviceDrawing({ layout, height = 96, label, labels = false, marks, active, onPick }: Props) {
+export function DeviceDrawing({ layout, height = 96, label, labels = false, marks, active, onPick, screen }: Props) {
   const unit = layout.width / 1000;
   const fs = 13 * unit * (layout.width < 1000 ? 0.62 : 1);
   const line = { fill: "none", stroke: "currentColor", strokeWidth: 1.3, vectorEffect: "non-scaling-stroke" } as const;
@@ -51,6 +53,13 @@ export function DeviceDrawing({ layout, height = 96, label, labels = false, mark
       case "frame":
         return <rect key={i} x={p.x} y={p.y} width={p.w} height={p.h} rx={p.rx} {...line} fill={p.fill ? "currentColor" : "none"} fillOpacity={p.fill ? 0.08 : 0} />;
       case "screen":
+        if (screen)
+          return (
+            <g key={i}>
+              <rect x={p.x} y={p.y} width={p.w} height={p.h} fill="#0b0b0a" />
+              <image href={screen} x={p.x} y={p.y} width={p.w} height={p.h} preserveAspectRatio="xMidYMid meet" style={{ imageRendering: "pixelated" }} />
+            </g>
+          );
         return <rect key={i} x={p.x} y={p.y} width={p.w} height={p.h} rx={p.rx} fill="currentColor" fillOpacity={0.1} stroke="currentColor" strokeWidth={1.3} vectorEffect="non-scaling-stroke" />;
       case "knob":
         return (

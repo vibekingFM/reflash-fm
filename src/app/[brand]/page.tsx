@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DeviceGrid } from "@/components/MyDevices";
+import { PageHead } from "@/components/PageHead";
 import { brands, getBrand, popularDevices } from "@/lib/catalog";
 
 // Only the pages built ahead exist, so unknown slugs return a real 404.
@@ -29,13 +29,7 @@ export default async function BrandPage({ params }: { params: Params }) {
   if (!brand) notFound();
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Synths</Link> / {brand.name}
-      </p>
-      <section className="pt-4">
-        <h1 className="m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.035em] max-sm:text-[26px]">{brand.name} custom firmware</h1>
-        <p className="mt-2.5 max-w-[68ch] text-[17px] text-pretty text-fg-2 max-sm:text-[15px]">Pick a {brand.name} device to see its firmwares, mods and tools.</p>
-      </section>
+      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} text={`Pick a ${brand.name} device to see its firmwares, mods and tools.`} />
       <DeviceGrid
         choices={popularDevices()
           .filter((x) => x.brand.slug === brand.slug)

@@ -6,28 +6,28 @@ import type { FirmwareCard } from "@/lib/catalog";
 import { groupName } from "@/lib/categories";
 import { useHearts } from "@/lib/hearts";
 import { useMyDevices } from "@/lib/myDevices";
-import { keep, recall } from "@/lib/remembered";
+import { weighted, type Rating, type Ratings } from "@/lib/rating";
 import { QUERY_EVENT, searchScore } from "@/lib/search";
+import { useRatings } from "@/lib/useRatings";
 import { FilterChips, FilterPanel, type Option, type Toggle } from "./FirmwareFilters";
 import { FirmwareRow } from "./FirmwareRow";
 import { InstallDialog, type InstallTarget } from "./InstallDialog";
 import { PlayDialog } from "./PlayDialog";
-import { RateInline, type Rating } from "./RateInline";
+import { RateInline } from "./RateInline";
 
-type Sort = "stars" | "new" | "updated" | "az";
+type Sort = "stars" | "rated" | "new" | "updated" | "az";
 type Kind = "firmware" | "tool";
 
 const SORTS: [Sort, string][] = [
   // GitHub stars of the last 14 days, then all of them (owner, 2026-12-07: the first projects have the most
   // stars only because they came first, and the new good ones went under).
   ["stars", "Popular now"],
+  ["rated", "Top rated"],
   ["new", "Newly added"],
   ["updated", "Recently updated"],
   ["az", "A to Z"],
 ];
 const isSort = (s: unknown): s is Sort => SORTS.some(([k]) => k === s);
-
-type Ratings = Record<string, Rating>;
 
 /** Categories without their own filter (owner: "Effects" says too little); they stay under All. */
 const NO_FILTER = new Set(["Effects"]);
@@ -101,9 +101,7 @@ export function FirmwareBrowser({
   const [installing, setInstalling] = useState<InstallTarget | null>(null);
   const [playing, setPlaying] = useState<{ url: string; name: string } | null>(null);
   const [showRest, setShowRest] = useState(false);
-  const [ratings, setRatings] = useState<Ratings>({});
-  const [myRatings, setMyRatings] = useState<Record<string, number>>({});
-  const [ratingsOn, setRatingsOn] = useState(true);
+  const { ratings, mine: myRatings, on: ratingsOn, rated } = useRatings();
   const { hearts, ready: heartsRead } = useHearts();
   const { devices: mine } = useMyDevices();
 
@@ -126,34 +124,6 @@ export function FirmwareBrowser({
   useEffect(() => {
     if (restored) writeView(view);
   }, [restored, view]);
-
-  // Visitors' star ratings (src/app/api/rating). The last ones seen show at once, the fresh ones
-  // replace them. Without the database the list simply shows none.
-  useEffect(() => {
-    let live = true;
-    Promise.resolve(recall<Ratings>("ratings")).then((old) => live && old && setRatings(old));
-    Promise.resolve(recall<Record<string, number>>("my-ratings")).then((own) => live && own && setMyRatings(own));
-    fetch("/api/rating?all=1")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((r: Ratings | null) => {
-        if (live && !r) setRatingsOn(false);
-        if (!live || !r) return;
-        setRatings(r);
-        keep("ratings", r);
-      })
-      .catch(() => {});
-    return () => {
-      live = false;
-    };
-  }, []);
-  const rated = (id: string, r: Rating, stars: number) => {
-    const all = { ...ratings, [id]: r };
-    const own = { ...myRatings, [id]: stars };
-    setRatings(all);
-    setMyRatings(own);
-    keep("ratings", all);
-    keep("my-ratings", own);
-  };
 
   const sort = view.sort ?? initialSort;
   const q = view.q?.trim() ?? "";
@@ -223,6 +193,11 @@ export function FirmwareBrowser({
         const d = score(b) - score(a);
         if (d) return d;
       }
+      if (sort === "rated") {
+        const stars = (c: FirmwareCard) => (ratings[c.id]?.count ? weighted(ratings[c.id]) : 0);
+        const d = stars(b) - stars(a);
+        if (d) return d;
+      }
       if (sort === "az") return a.name.localeCompare(b.name);
       if (sort === "updated") return time(b.pushedAt) - time(a.pushedAt);
       if (sort === "new") return time(b.newAt) - time(a.newAt);
@@ -280,9 +255,9 @@ export function FirmwareBrowser({
   );
 
   return (
-    <section aria-label="Firmware list" className="mt-6 grid gap-x-7 gap-y-4 lg:grid-cols-[256px_minmax(0,1fr)]">
+    <section aria-label="Firmware list" className="mt-7 grid gap-x-7 gap-y-4 lg:grid-cols-[256px_minmax(0,1fr)]">
       <aside aria-label="Filter" className="max-lg:hidden">
-        <div className="sticky top-21 max-h-[calc(100dvh-100px)] overflow-y-auto [scrollbar-width:thin]">
+        <div className="sticky top-21 -m-3 max-h-[calc(100dvh-88px)] overflow-y-auto p-3 [scrollbar-width:thin]">
           <FilterPanel
             groups={[
               ...(kinds.length > 1 ? [{ title: "Show", options: kindOptions, value: kind as string, onPick: (k: string) => change({ kind: k as Kind, category: "" }) }] : []),
@@ -298,7 +273,7 @@ export function FirmwareBrowser({
       <div className="min-w-0">
         <div className="flex items-center justify-between gap-2">
           {kinds.length > 1 && (
-            <div role="group" aria-label="Firmwares or tools" className="inline-flex rounded-[10px] border border-line bg-raised p-1 lg:hidden">
+            <div role="group" aria-label="Firmwares or tools" className="inline-flex rounded-[10px] bg-raised p-1 shadow-card lg:hidden">
               {kindOptions.map((o) => (
                 <button
                   key={o.key}
@@ -317,7 +292,7 @@ export function FirmwareBrowser({
           <label className="relative inline-flex min-w-0 items-center">
             <span className="sr-only">Order</span>
             <select value={sort} onChange={(e) => change({ sort: e.target.value as Sort })} className="h-11 min-w-0 max-w-full appearance-none text-ellipsis rounded-[10px]! border-line-strong! bg-raised! py-0! pr-9! pl-3.5! text-[15px]! max-sm:pr-7! max-sm:pl-2.5! max-sm:text-[14px]!">
-              {SORTS.map(([s, label]) => (
+              {SORTS.filter(([s]) => s !== "rated" || ratingsOn).map(([s, label]) => (
                 <option key={s} value={s}>
                   {label}
                 </option>
@@ -334,7 +309,7 @@ export function FirmwareBrowser({
         {kinds.length > 1 && set.length > 0 && <div className="mt-3 flex flex-wrap items-center gap-2 lg:hidden">{status}</div>}
 
         {shown.length === 0 ? (
-          <div className="mt-4 rounded-[10px] border border-line bg-raised p-6">
+          <div className="mt-4 rounded-xl bg-raised p-6 shadow-card">
             <p className="m-0 text-[17px] font-semibold">Nothing fits.</p>
             <p className="m-0 mt-1 text-fg-2">Take a filter away, or start over.</p>
             <button type="button" onClick={() => setView({ kind })} className="mt-4 h-11 rounded-[10px]! border-accent! bg-accent! px-5! text-[15px]! font-semibold text-on-accent!">

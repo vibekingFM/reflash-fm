@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { FirmwareBrowser } from "@/components/FirmwareBrowser";
+import { PageHead } from "@/components/PageHead";
 import { firmwareOnly, generatedAt, toCard } from "@/lib/catalog";
 
 export const metadata: Metadata = {
@@ -13,15 +13,7 @@ export const metadata: Metadata = {
 export default function NewPage() {
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / New
-      </p>
-      <section className="pt-4">
-        <h1 className="m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.035em] max-sm:text-[26px]">New and updated</h1>
-        <p className="mt-2.5 max-w-[68ch] text-[17px] text-pretty text-fg-2 max-sm:text-[15px] mb-0">
-          The latest changes across all synths.
-        </p>
-      </section>
+      <PageHead title="New and updated" here="New" text="The latest changes across all synths." />
       <FirmwareBrowser cards={firmwareOnly.map(toCard)} showDevice initialSort="updated" updatedAt={generatedAt} />
     </>
   );

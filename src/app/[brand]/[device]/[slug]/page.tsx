@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { ArrowSquareOut, DownloadSimple, GitFork, GithubLogo, Globe, Play, Star } from "@phosphor-icons/react/dist/ssr";
+import { ArrowSquareOut, DownloadSimple, GitFork, GithubLogo, Globe, MagicWand, Play, Star } from "@phosphor-icons/react/dist/ssr";
 import { AdminBar } from "@/components/AdminBar";
 import { ArticleTile } from "@/components/Articles";
 import { CopyBlock } from "@/components/CopyBlock";
@@ -167,71 +167,74 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   const maker = g?.owner ?? f.maker?.name;
   const canInstall = Boolean(installDevice && (makerInstall || installHere));
   const main = "border-accent bg-accent text-on-accent hover:brightness-110";
-  const second = "border-line-strong bg-raised text-fg hover:border-fg-3";
+  const second = "border-line-strong bg-transparent text-fg hover:border-fg-3";
   const button = "inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border px-6 text-[16px] font-semibold whitespace-nowrap no-underline active:scale-[0.98] max-sm:flex-1 max-sm:px-4 max-[360px]:px-2.5";
-  const panel = "rounded-[10px] border border-line bg-raised p-5";
+  const panel = "rounded-xl bg-raised p-5 shadow-card";
   const panelTitle = "m-0 mb-1.5 text-[16px] font-bold";
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <AdminBar id={f.id} />
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Synths</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
-        <Link href={deviceHref(b, d)}>{device.name}</Link> / {f.name}
-      </p>
+      <div className="stage on-stage pb-9 max-sm:pb-7">
+        <p className="crumbs">
+          <Link href="/">Home</Link> / <Link href="/devices">Synths</Link> / <Link href={`/${brand.slug}`}>{brand.name}</Link> /{" "}
+          <Link href={deviceHref(b, d)}>{device.name}</Link> / {f.name}
+        </p>
 
-      <header className="mt-5 flex flex-wrap items-start justify-between gap-x-10 gap-y-5 max-sm:mt-3">
-        <div className="max-w-[760px] min-w-0">
-          <h1 className="m-0 text-[42px] leading-[1.05] font-extrabold tracking-[-0.035em] max-sm:text-[32px]">{f.name}</h1>
-          <p className="mt-2.5 mb-0 flex flex-wrap items-center gap-x-2 text-[15px] text-fg-3">
-            {g ? (
-              <a href={`https://github.com/${g.owner}`} rel="noopener" className="inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg hover:underline">
-                {/* eslint-disable-next-line @next/next/no-img-element -- the maker's GitHub avatar */}
-                <img src={`/api/avatar/${g.owner}`} alt="" width={22} height={22} className="rounded-full" referrerPolicy="no-referrer" />
-                by {g.owner}
-              </a>
-            ) : (
-              f.maker && <span className="text-fg-2">by {f.maker.name}{f.maker.org && `, ${f.maker.org}`}</span>
+        <header className="mt-5 flex flex-wrap items-start justify-between gap-x-10 gap-y-5 max-sm:mt-3">
+          <div className="max-w-[760px] min-w-0">
+            <h1 className="m-0 text-[42px] leading-[1.05] font-extrabold tracking-[-0.035em] max-sm:text-[32px]">{f.name}</h1>
+            <p className="mt-2.5 mb-0 flex flex-wrap items-center gap-x-2 text-[15px] text-fg-3">
+              {g ? (
+                <a href={`https://github.com/${g.owner}`} rel="noopener" className="inline-flex items-center gap-2 text-fg-2 no-underline hover:text-fg hover:underline">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- the maker's GitHub avatar */}
+                  <img src={`/api/avatar/${g.owner}`} alt="" width={22} height={22} className="rounded-full" referrerPolicy="no-referrer" />
+                  by {g.owner}
+                </a>
+              ) : (
+                f.maker && <span className="text-fg-2">by {f.maker.name}{f.maker.org && `, ${f.maker.org}`}</span>
+              )}
+              <span aria-hidden="true">·</span>
+              <Link href={`${deviceHref(b, d)}?type=${encodeURIComponent(f.category)}`} className="text-fg-2 no-underline hover:text-fg hover:underline">
+                {kindName(f.category)}
+              </Link>
+              <span>for the</span>
+              <Link href={deviceHref(b, d)} className="text-fg-2 no-underline hover:text-fg hover:underline">
+                {title}
+              </Link>
+            </p>
+            <p className="mt-3.5 mb-0 text-[19px] leading-normal text-pretty text-fg max-sm:text-[17px]">{f.lead ?? f.description}</p>
+            <RatingStars id={f.id} name={f.name} />
+          </div>
+          <div className="flex flex-wrap gap-2.5 max-sm:w-full lg:pt-1">
+            {player && (
+              <Link href={player} className={`${button} ${main}`} title="Play it here in your browser">
+                <Play size={18} weight="fill" aria-hidden="true" />
+                Play
+              </Link>
             )}
-            <span aria-hidden="true">·</span>
-            <Link href={`${deviceHref(b, d)}?type=${encodeURIComponent(f.category)}`} className="text-fg-2 no-underline hover:text-fg hover:underline">
-              {kindName(f.category)}
-            </Link>
-            <span>for the</span>
-            <Link href={deviceHref(b, d)} className="text-fg-2 no-underline hover:text-fg hover:underline">
-              {title}
-            </Link>
-          </p>
-          <p className="mt-3.5 mb-0 text-[19px] leading-normal text-pretty text-fg max-sm:text-[17px]">{f.lead ?? f.description}</p>
-        </div>
-        <div className="flex flex-wrap gap-2.5 max-sm:w-full lg:pt-1">
-          {player && (
-            <Link href={player} className={`${button} ${main}`} title="Play it here in your browser">
-              <Play size={18} weight="fill" aria-hidden="true" />
-              Play
-            </Link>
-          )}
-          {canInstall && (
-            <a href={makerInstall ?? "#install"} {...(makerInstall ? { target: "_blank", rel: "noopener" } : {})} className={`${button} ${player ? second : main}`} title={makerInstall ? "Opens the maker's own installer" : undefined}>
-              <DownloadSimple size={19} weight="bold" aria-hidden="true" />
-              Install
-              {makerInstall && <ArrowSquareOut size={16} aria-hidden="true" />}
-            </a>
-          )}
-          {!canInstall && (
-            <a href={firmwareLink(f)} rel="noopener" className={`${button} ${player ? second : main}`}>
-              {website || !isGitHub ? <Globe size={19} aria-hidden="true" /> : <GithubLogo size={19} aria-hidden="true" />}
-              {website ? "Open the website" : isGitHub ? "Open on GitHub" : "Open the project page"}
-            </a>
-          )}
-          <HeartToggle id={f.id} name={f.name} />
-        </div>
-      </header>
+            {canInstall && (
+              <a href={makerInstall ?? "#install"} {...(makerInstall ? { target: "_blank", rel: "noopener" } : {})} className={`${button} ${player ? second : main}`} title={makerInstall ? "Opens the maker's own installer" : undefined}>
+                <DownloadSimple size={19} weight="bold" aria-hidden="true" />
+                Install
+                {makerInstall && <ArrowSquareOut size={16} aria-hidden="true" />}
+              </a>
+            )}
+            {!canInstall && (
+              <a href={firmwareLink(f)} rel="noopener" className={`${button} ${player ? second : main}`}>
+                {website || !isGitHub ? <Globe size={19} aria-hidden="true" /> : <GithubLogo size={19} aria-hidden="true" />}
+                {website ? "Open the website" : isGitHub ? "Open on GitHub" : "Open the project page"}
+              </a>
+            )}
+            <HeartToggle id={f.id} name={f.name} />
+          </div>
+        </header>
+      </div>
 
       <div className="mt-8 grid gap-x-10 gap-y-10 max-sm:mt-6 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">
-          <div className="grid gap-x-9 gap-y-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-x-9 gap-y-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
             <div>
               {images.length ? (
                 <Gallery name={f.name} images={images} pixel={pixel} logo={screens.length ? null : (f.image?.logo ?? null)} />
@@ -260,7 +263,6 @@ export default async function FirmwarePage({ params }: { params: Params }) {
             <div>
               {f.facts?.length ? <FirmwareFacts facts={f.facts} /> : f.about && <p className="m-0 max-w-[64ch] text-[16px] leading-relaxed text-fg-2">{f.about}</p>}
               {editorRatings.has(f.id) && <EditorRating stars={editorRatings.get(f.id)!} />}
-              <RatingStars id={f.id} name={f.name} />
             </div>
           </div>
 
@@ -315,6 +317,15 @@ export default async function FirmwarePage({ params }: { params: Params }) {
         </div>
 
         <aside aria-label={`About ${f.name}`} className="grid content-start gap-4 sm:max-lg:grid-cols-2">
+          {isGitHub && f.kind === "firmware" && (
+            <Link href={`/build?from=${f.id}`} className="group flex items-center gap-3.5 rounded-xl bg-accent-bg p-5 text-accent-ink no-underline transition-shadow duration-200 hover:shadow-lift">
+              <MagicWand size={28} weight="duotone" aria-hidden="true" className="shrink-0" />
+              <span>
+                <span className="block text-[16px] font-bold">Want it different?</span>
+                <span className="mt-0.5 block text-[15px] leading-snug">Let an AI build your own version of {f.name}.</span>
+              </span>
+            </Link>
+          )}
           <section aria-labelledby="details-h" className={panel}>
             <h2 id="details-h" className={panelTitle}>
               Details
@@ -348,7 +359,7 @@ export default async function FirmwarePage({ params }: { params: Params }) {
                   </a>
                   <a href={`https://github.com/${g.owner}/${g.repo}/fork`} rel="noopener" className="inline-flex min-h-9 items-center gap-2">
                     <GitFork size={17} aria-hidden="true" />
-                    Make your own version
+                    Fork it
                   </a>
                 </div>
               </>
@@ -412,7 +423,6 @@ export default async function FirmwarePage({ params }: { params: Params }) {
   );
 }
 
-/** The owner's own verdict, labelled as such so it is never mistaken for visitors' votes. */
 /** "A groovebox" reads on after a colon as "a groovebox"; a sentence that starts with a name keeps its capital. */
 function lowerFirst(s: string) {
   return /^(A|An|The|One|Two|Three|Four|Six|Eight|Sixteen)\s/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
@@ -425,11 +435,12 @@ function badgeMarkdown(id: string, name: string, player: string | null) {
   return player ? `[![Play ${name} in your browser](${shield("play_in_browser")})](${SITE_URL}${player})\n${listed}` : listed;
 }
 
+/** The owner's own verdict, labelled as such so it is never mistaken for visitors' votes. */
 function EditorRating({ stars }: { stars: number }) {
   return (
     <p className="mt-5 mb-0 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-fg-2">
-      <span className="font-mono text-[12px] font-semibold tracking-[0.08em] text-fg uppercase">Editor&apos;s rating</span>
-      <span className="flex text-accent" role="img" aria-label={`${stars} of 5 stars`}>
+      <span className="font-semibold text-fg">Editor&apos;s rating</span>
+      <span className="flex text-star" role="img" aria-label={`${stars} of 5 stars`}>
         {[1, 2, 3, 4, 5].map((n) => (
           <Star key={n} size={18} weight={n <= stars ? "fill" : "regular"} className={n <= stars ? "" : "text-fg-3"} aria-hidden="true" />
         ))}

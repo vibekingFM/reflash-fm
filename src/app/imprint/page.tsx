@@ -12,7 +12,7 @@ export default function ImprintPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / Imprint
+        <Link href="/">Home</Link> / Imprint
       </p>
       <h1>Imprint</h1>
       <p className="muted">Legal notice (Impressum) under German law, § 5 DDG.</p>

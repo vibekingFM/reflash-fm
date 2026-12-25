@@ -13,7 +13,7 @@ export default function AboutPage() {
   return (
     <div className="prose">
       <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / About
+        <Link href="/">Home</Link> / About
       </p>
       <h1>About synthcoders.com</h1>
       <p>

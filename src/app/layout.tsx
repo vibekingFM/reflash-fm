@@ -3,12 +3,12 @@ import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { HeaderSearch } from "@/components/HeaderSearch";
+import { MainNav } from "@/components/MainNav";
 import { MobileMenu } from "@/components/MobileMenu";
 import { MyGear } from "@/components/MyGear";
 import { SourceCredit } from "@/components/SourceCredit";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly, firmwares } from "@/lib/catalog";
-import { NAV } from "@/lib/nav";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -42,18 +42,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
       </head>
       <body>
-        <header className="site-header">
+        <header className="site-header on-stage">
           <div className="wrap header-row">
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
               synth<span className="text-accent">coders</span><span className="logo-tld text-fg-3">.com</span>
             </Link>
-            <nav aria-label="Main" className="desktop-nav">
-              {NAV.map(([href, label]) => (
-                <Link key={href} href={href}>
-                  {label}
-                </Link>
-              ))}
-            </nav>
+            <MainNav />
             <HeaderSearch total={firmwares.length} names={gearNames} />
             <MyGear names={gearNames} />
             <ThemeToggle />

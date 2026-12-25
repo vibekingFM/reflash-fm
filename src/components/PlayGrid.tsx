@@ -4,8 +4,10 @@ import { useState, useSyncExternalStore } from "react";
 import type { FirmwareCard } from "@/lib/catalog";
 import { groupName } from "@/lib/categories";
 import { useMyDevices } from "@/lib/myDevices";
+import { useRatings } from "@/lib/useRatings";
 import { FilterChips } from "./FirmwareFilters";
 import { FirmwareTile, TILE_GRID } from "./FirmwareTile";
+import { RatingBadge } from "./RatingBadge";
 
 /** Tiles shown before "Show all". */
 const PAGE = 40;
@@ -20,6 +22,7 @@ const anchor = (key: string) => key.replace("/", "-");
 /** Everything the browser player can run, one synth at a time (the visitor's own first), by kind. A tile starts it. */
 export function PlayGrid({ synths }: { synths: { key: string; name: string; cards: FirmwareCard[] }[] }) {
   const { devices } = useMyDevices();
+  const { ratings } = useRatings();
   const hash = useSyncExternalStore(onHash, () => location.hash.slice(1), () => "");
   const [kind, setKind] = useState("");
   const [all, setAll] = useState(false);
@@ -35,7 +38,7 @@ export function PlayGrid({ synths }: { synths: { key: string; name: string; card
   const shown = all ? list : list.slice(0, PAGE);
   return (
     <section aria-label="Firmwares to play" className="mt-6">
-      <div role="group" aria-label="Synth" className="mb-3.5 inline-flex rounded-[10px] border border-line bg-raised p-1">
+      <div role="group" aria-label="Synth" className="mb-3.5 inline-flex rounded-[10px] bg-raised p-1 shadow-card">
         {synths.map((s) => (
           <button
             key={s.key}
@@ -63,7 +66,7 @@ export function PlayGrid({ synths }: { synths: { key: string; name: string; card
       <ul className={`${TILE_GRID} mt-4!`}>
         {shown.map((c) => (
           <li key={c.id} className="min-w-0">
-            <FirmwareTile c={c} plays />
+            <FirmwareTile c={c} plays meta={<RatingBadge r={ratings[c.id]} />} />
           </li>
         ))}
       </ul>

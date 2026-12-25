@@ -106,11 +106,3 @@ export async function rate(id: string, voter: string, ipHash: string, stars: num
     .run();
   return true;
 }
-
-/**
- * For ranking: a weighted average that starts from the site-wide average and only moves away from
- * it as ratings come in, so a single 5-star rating doesn't top the list.
- */
-export function weighted(s: Summary, siteAverage = 3.5, weight = 5) {
-  return (s.average * s.count + siteAverage * weight) / (s.count + weight);
-}

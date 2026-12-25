@@ -111,7 +111,7 @@ export function SynthPicker({ devices }: { devices: DeviceOption[] }) {
                   <li key={d.key} className="relative min-w-0">
                     <Link
                       href={`/${d.key}`}
-                      className={`group flex h-full flex-col gap-3 rounded-[10px] border bg-raised p-4 text-fg no-underline transition-colors hover:border-accent active:scale-[0.99] ${
+                      className={`group flex h-full flex-col gap-3 rounded-xl border bg-raised p-4 text-fg no-underline shadow-card transition-shadow duration-200 hover:shadow-lift active:scale-[0.99] ${
                         yours ? "border-accent" : "border-line"
                       }`}
                     >

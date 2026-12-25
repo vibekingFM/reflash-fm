@@ -9,6 +9,8 @@ import { controlsFor } from "@/data/controls";
 import emulatorClocks from "@/data/emulator-clocks.json";
 import { layoutFor } from "@/lib/layouts";
 import { PlayerInstall } from "@/components/PlayerInstall";
+import { RatingStars } from "@/components/RatingStars";
+import { kindName } from "@/lib/categories";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -70,35 +72,36 @@ export default async function PlayerPage({ params }: { params: Params }) {
 
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
-        / {f.name}
-      </p>
-      <h1 style={{ marginBottom: 4 }}>Play {f.name}</h1>
-      <p className="muted play-lead" style={{ marginTop: 0 }}>
-        The real {f.install.version ? `${f.install.version} ` : ""}package, running on an emulated {title}. Nothing is
-        installed; try it, then flash it if you like it.
-      </p>
+      <div className="stage on-stage pb-10 max-sm:pb-7">
+        <p className="crumbs">
+          <Link href="/">Home</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
+          / {f.name}
+        </p>
+        <h1 className="mt-3 mb-1 text-[32px] leading-tight font-extrabold tracking-[-0.035em] max-sm:text-[25px]">Play {f.name}</h1>
+        <p className="play-lead m-0 text-[16px] text-fg-2">
+          The real {f.install.version ? `${f.install.version} ` : ""}firmware on an emulated {title}. Try it here first, nothing gets installed.
+        </p>
 
-      <div className="player">
-        <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
-          toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
-        />
+        <div className="player">
+          <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
+            toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
+          />
 
-        <aside className="player-side" aria-label={`About ${f.name}`}>
-          <p className="small muted" style={{ margin: "0 0 2px" }}>
-            {title} · {f.category}
-          </p>
-          <p style={{ margin: 0 }}>{f.description}</p>
-          <div className="player-actions">
-            <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
-            <Link className="button" href={firmwareHref(f)}>
-              Details and screens
-            </Link>
-          </div>
-          <FirmwareLinks name={f.name} set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
-
-        </aside>
+          <aside className="player-side rounded-xl bg-raised p-5" aria-label={`About ${f.name}`}>
+            <p className="m-0 mb-1 text-[14px] text-fg-3">
+              {title} · {kindName(f.category)}
+            </p>
+            <p className="m-0 text-[16px] leading-snug">{f.description}</p>
+            <RatingStars id={f.id} name={f.name} />
+            <div className="player-actions">
+              <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
+              <Link className="button" href={firmwareHref(f)}>
+                Details and screens
+              </Link>
+            </div>
+            <FirmwareLinks name={f.name} set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
+          </aside>
+        </div>
       </div>
 
       {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
