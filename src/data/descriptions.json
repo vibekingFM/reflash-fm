@@ -1262,6 +1262,29 @@
    ]
   ]
  },
+ "alesis/various-alesis-devices/sr-18-v2-07": {
+  "short": "A patch for your own V1.02 image that adds a SysEx monitor, so the SR-18 can be read and reflashed over MIDI",
+  "long": "This is a patch for the Alesis SR-18, not a ready-made firmware: you apply it to your own copy of the V1.02 image. It adds a SysEx monitor, which lets the whole unit be read and reflashed over MIDI. The project notes say it may also work on the Akai XR20, but that is untested. It comes from a collection of notes on what studio hardware does over MIDI beyond its documentation.",
+  "lead": "A SysEx monitor patch that lets you read and reflash the whole Alesis SR-18 over MIDI.",
+  "facts": [
+   [
+    "features",
+    "SysEx monitor, so the whole unit can be read and reflashed over MIDI"
+   ],
+   [
+    "connect",
+    "MIDI SysEx"
+   ],
+   [
+    "runs",
+    "patch applied to your own V1.02 image"
+   ],
+   [
+    "note",
+    "maybe also the Akai XR20, untested"
+   ]
+  ]
+ },
  "arturia/microfreak-and-minifreak/freakswap": {
   "short": "Browser tool that rebuilds MicroFreak firmware with replacement engines you choose, like Raster slicing or 6-op FM with DX7 banks.",
   "long": "FreakSwap is a free browser tool for building your own MicroFreak engine lineup: you pick which original engines to replace, listen to examples, and it prepares a modified firmware file on your own computer. Replacements include Raster, which swaps the Sample engine for rhythmic slicing and repeats of your loaded samples, and six-operator FM engines that can load Yamaha DX7 banks. An optional control lets a double-tapped Shift and ARP Hold lock the arpeggio and free the keyboard. You supply a specific official MicroFreak firmware file and install the result with Arturia MIDI Control Center. It is experimental, can brick the instrument, and is not affiliated with Arturia.",
@@ -1286,6 +1309,52 @@
    [
     "note",
     "experimental, can brick the instrument, not affiliated with Arturia"
+   ]
+  ]
+ },
+ "arturia/minilab-3/openlab": {
+  "short": "Open firmware for the MiniLab 3 with velocity curves, per-pad colours and SysEx control, written from scratch",
+  "long": "OpenLab is a community firmware for the Arturia MiniLab 3, written from scratch and not affiliated with Arturia. It keeps the keys with velocity, eight pads on channel 10 that flash in their own colours, eight knobs, four faders, the pitch and mod touch strips, the OLED and the RGB LEDs, and adds three selectable velocity curves and a page for LED brightness and diagnostics. USB MIDI keeps the stock ports, and the DIN output follows what you play. It only replaces the application area, so Arturia's bootloader stays and the official firmware can always be put back. Only hardware revision A is supported so far; revision B is not.",
+  "lead": "An open, from-scratch firmware for the Arturia MiniLab 3 that keeps every control working and lets you return to stock.",
+  "facts": [
+   [
+    "play",
+    "keys with 3 velocity curves, 8 pads with own colours, 8 knobs, 4 faders, pitch and mod touch strips"
+   ],
+   [
+    "screen",
+    "OLED pages for MIDI channel, velocity curve, LED brightness and diagnostics"
+   ],
+   [
+    "connect",
+    "USB MIDI with the stock 4 ports, DIN MIDI out, SysEx for identity, name, diagnostics and LEDs"
+   ],
+   [
+    "runs",
+    "hardware revision A only, installed through Arturia's own USB driver"
+   ],
+   [
+    "note",
+    "unofficial, DIN MIDI out and sustain pedal untested, revision B not supported"
+   ]
+  ]
+ },
+ "behringer/various-behringer-devices/dsp1000p-2-0": {
+  "short": "New sync features for the DSP1000P: MIDI clock, synced delays and LFOs, freeze, tap tempo and a SysEx monitor",
+  "long": "DSP1000P 2.0 adds MIDI clock sync, delays and LFOs that follow it, a freeze function, tap tempo and a SysEx monitor to the Behringer DSP1000P. It is not a download you flash directly: you apply a patch to a dump of your own chip and burn the result to a new EPROM. It comes from a collection of notes on what studio hardware does over MIDI beyond its documentation.",
+  "lead": "A patched ROM for the Behringer DSP1000P that adds MIDI clock sync, tap tempo and freeze.",
+  "facts": [
+   [
+    "features",
+    "synced delays and LFOs, freeze, tap tempo, SysEx monitor"
+   ],
+   [
+    "connect",
+    "MIDI clock sync"
+   ],
+   [
+    "runs",
+    "patch applied to a dump of your own chip, burned to a new EPROM"
    ]
   ]
  },
@@ -1370,6 +1439,29 @@
    [
     "runs",
     "EYESY on OS v3.1 on WiFi, changes only the SD card; Shift and Persist switch back to the stock engine"
+   ]
+  ]
+ },
+ "e-mu/various-e-mu-devices/eos-4-63": {
+  "short": "A patch for your own EOS 4.62 that adds a SysEx monitor, command hooks and room for your own routines",
+  "long": "EOS 4.63 is a patch for the operating system of the classic E-mu EOS samplers, applied to your own copy of EOS 4.62. It adds a SysEx monitor with peek, poke and call, plus RAM hooks where your own routines can run. It has been tested on the E6400 only. The source and a patcher come with it, and it belongs to a collection of notes on what studio hardware does over MIDI beyond its documentation.",
+  "lead": "A patch for the E-mu E6400 and other classic EOS samplers that adds a SysEx monitor and hooks for your own code.",
+  "facts": [
+   [
+    "features",
+    "SysEx monitor with peek, poke and call, RAM hooks for your own routines"
+   ],
+   [
+    "connect",
+    "MIDI SysEx"
+   ],
+   [
+    "runs",
+    "classic EOS samplers, patched from your own EOS 4.62 image, source and patcher included"
+   ],
+   [
+    "note",
+    "tested on the E6400 only"
    ]
   ]
  },
@@ -3059,6 +3151,25 @@
    ]
   ]
  },
+ "elektron/various-elektron-devices/modwerk-web-builder": {
+  "short": "A browser builder that adds community modules to your own stock firmware for seven Elektron machines",
+  "long": "Modwerk Web Builder is a browser tool that adds community modules to your own stock Elektron firmware. It covers the Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles. The README was not available, so this text rests on the one-line description only.",
+  "lead": "A browser tool that adds community modules to your own stock firmware on seven Elektron machines.",
+  "facts": [
+   [
+    "features",
+    "community modules added to your stock firmware"
+   ],
+   [
+    "screen",
+    "builder runs in the browser"
+   ],
+   [
+    "runs",
+    "Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles, from your own stock firmware"
+   ]
+  ]
+ },
  "erica-synths/lxr-02/assimilxr": {
   "short": "Turns the Rossum Assimil8or into an eight-voice drum synth running the LXR-02 engine, with CV over every sound parameter",
   "long": "AssimiLXR is unofficial firmware for the Rossum Electro-Music Assimil8or that turns it into an eight-voice drum synthesizer running the Erica Synths LXR-02 sound engine. Each channel is its own LXR voice (drum, snare, cymbal, hi-hat or open hi-hat) on its own output, LXR-02 kits load straight from the card, and you can morph between two kits per channel. It adds a mixer, the LXR's FX bus with a reverb, external audio through the FX bus, your own waveforms and transients, bipolar CV control of any parameter from the 24 CV inputs, and the LXR-02's MIDI implementation. Rossum's own software is kept and can be put back from the Utilities menu. By Brandon Tallent.",
@@ -3506,6 +3617,37 @@
    [
     "note",
     "never play the update WAV through speakers or headphones"
+   ]
+  ]
+ },
+ "m-vave/black-box/compute": {
+  "short": "Modular low-latency effects for the M-VAVE Black Box: install only the effects you need, with scenes and a browser editor",
+  "long": "COMPUTE is free, open-source firmware for the M-VAVE Black Box guitar and bass pedal. Effects install and update one by one from a library, so you keep only what you need, and a chain holds up to 16 effects in series or 14 with split and merge. The sound ranges from experimental effects such as a chord-shifting sequencer, a grain freezer and a 32-partial spectral rebuilder to models of a hand-built fuzz, a bucket-brigade chorus and Mesa/Boogie and Peavey amps. A preliminary test with three effects at 48 kHz measured 0.792 ms from input to output. The Sound Editor in the browser connects over USB or Bluetooth to drag effects between paths and switch scenes.",
+  "lead": "A modular, low-latency effects firmware for the M-VAVE Black Box pedal that installs effects one at a time.",
+  "facts": [
+   [
+    "sound",
+    "experimental effects, circuit models of a fuzz and a chorus, and amp models of clean, crunch and high-gain tones"
+   ],
+   [
+    "effects",
+    "chains of up to 16 effects, or 14 with split and merge, installed individually from a library"
+   ],
+   [
+    "play",
+    "scenes and performance controls on the pedal"
+   ],
+   [
+    "screen",
+    "Sound Editor in the browser over USB or Bluetooth"
+   ],
+   [
+    "features",
+    "0.792 ms input to output with three effects at 48 kHz in a preliminary test"
+   ],
+   [
+    "connect",
+    "USB and Bluetooth to the editor"
    ]
   ]
  },
@@ -4644,6 +4786,45 @@
    ]
   ]
  },
+ "m-vave/fm-1/chopbox-os-fm1-lofi-sampler": {
+  "short": "A lo-fi 2-bit sampler for the FM-1 with a browser editor that builds and uploads sample packs",
+  "long": "CHOPBOX OS is a lo-fi sampler that runs on the M-VAVE FM-1 itself, made by Epinero for boom-bap beats. Samples are stored as 16 kHz mono 2-bit audio, about 100 seconds in the 520 KB the firmware has for a pack. The panel has ten screens of four parameters each, keyboard zones with scales, envelope, LFO, start, end and reverse, four send effects with punch-ins, an arpeggiator and a live loop sequencer. A one-file web editor for Chrome or Edge imports audio, slices it, maps it to zones, previews the 2-bit sound and sends the pack over Bluetooth or USB. It is a fork of the GPLv3 FM-1 open firmware. Experimental: flashing replaces your firmware, and stock V15 is embedded for rollback.",
+  "lead": "A lo-fi 2-bit sampler for the M-VAVE FM-1 with a web editor that builds sample packs.",
+  "facts": [
+   [
+    "sound",
+    "16 kHz mono 2-bit samples, about 100 seconds per pack, zones with scales, envelope, LFO and reverse"
+   ],
+   [
+    "tracks",
+    "live loop sequencer"
+   ],
+   [
+    "play",
+    "10 panel screens of 4 parameters, arpeggiator, 27 keys per zone"
+   ],
+   [
+    "effects",
+    "4 send effects with punch-ins"
+   ],
+   [
+    "screen",
+    "web editor in Chrome or Edge imports, slices and previews samples"
+   ],
+   [
+    "connect",
+    "packs sent over Bluetooth MIDI or USB"
+   ],
+   [
+    "base",
+    "fork of the GPLv3 FM-1 open firmware, made by Epinero"
+   ],
+   [
+    "note",
+    "experimental, flashing replaces the stock firmware, rollback to V15 is on the flash page"
+   ]
+  ]
+ },
  "m-vave/fm-1/choppah": {
   "short": "Breakbeat chopper: a classic break in 16 slices on the white keys, effect pads on the black keys and a pattern sequencer",
   "long": "CHOPPAH turns the FM-1 into a breakbeat chopper built on classic breaks such as Amen, Think, Cold Sweat and Apache. The break is cut into sixteen slices on the white keys, the black keys hold momentary pads like rolls, reverse, glitch, tape stop and gate, and a generator can rearrange the break as it plays. A master chain of up to six effects in any order, effects per slice, a DJ filter, a mixer and 16 patterns with kick, snare and hat lanes taken from the break itself complete it. Every sound comes from the break; nothing is synthesised. Built on fm1-base; the current release is a development snapshot that still awaits full testing on hardware.",
@@ -5028,6 +5209,41 @@
    ]
   ]
  },
+ "m-vave/fm-1/deaf": {
+  "short": "Hip-hop firmware for the FM-1 with automatic chords, 808 sounds, hip-hop drum kits and a retro zombie-shooter interface",
+  "long": "DEAF is custom firmware for the M-VAVE FM-1, made for hip-hop production. It plays chords the way CoralFlower does: the top keys choose the chord type and the bottom keys are the 16 roots of your key, with strum, bass under the chord, quantize and a chord loop recorder. All of Felucca's synths, sequencer, effects, projects, USB audio and MIDI stay, and it adds hip-hop drum kits and patterns, 27 more 808 and hip-hop sounds and drum repeat. The BUNKER interface is a retro war-game look in which zombies drop on the beat. Built on Felucca by Leo Kuroshita and Hügelton Instruments, with the chord engine from CoralFlower and ChoralRoot. It is a beta tested on one FM-1, so back up first.",
+  "lead": "A hip-hop firmware for the M-VAVE FM-1 with automatic chords, 808 sounds and drum kits.",
+  "facts": [
+   [
+    "sound",
+    "all Felucca engines plus 27 new 808 and hip-hop sounds"
+   ],
+   [
+    "tracks",
+    "hip-hop drum kits and patterns, chord loops of up to 4 bars"
+   ],
+   [
+    "play",
+    "chord mode with chord type on the top keys, 16 roots on the bottom keys, strum, drum repeat"
+   ],
+   [
+    "screen",
+    "retro war-game BUNKER interface with zombies that drop on the beat"
+   ],
+   [
+    "connect",
+    "USB audio and MIDI, as in Felucca"
+   ],
+   [
+    "base",
+    "Felucca by Leo Kuroshita and Hügelton Instruments, chord engine from CoralFlower and ChoralRoot"
+   ],
+   [
+    "note",
+    "beta, tested on one FM-1, back up first"
+   ]
+  ]
+ },
  "m-vave/fm-1/delrio": {
   "short": "Hand-percussion rhythm box for singing circles: djembe, cajon, udu, clapsticks, maracas and triangle, a berimbau page and two drones.",
   "long": "DelRio turns the FM-1 into a small rhythm box of hand percussion for accompanying songs in a circle: djembe, cajon, udu, clapsticks, maracas and triangle, each with its real strokes. Pick one of 32 rhythms, set the tempo and press PLAY, or play the instruments on the black keys, record them into the loop and edit them step by step on the white keys; changes land on the bar, and the tempo can rise slowly as in a djembe piece. A berimbau page plays the capoeira bateria with three berimbaus, pandeiro, atabaque, agogô and reco-reco, with their toques and variations, and a tanpura and a shruti box sound alone or under the rhythm. By Jess Del Rio, built on fm1-base and felucca-bsp.",
@@ -5335,6 +5551,41 @@
    [
     "base",
     "rebuilt from a granular sampler for the R36S handheld, on fm1-base and felucca-bsp"
+   ]
+  ]
+ },
+ "m-vave/fm-1/elements": {
+  "short": "A live looper with 12 instruments, eight recorded layers, wireless DUO and stereo USB recording",
+  "long": "Elements turns the M-VAVE FM-1 into a live looper with 12 instruments, eight recorded layers and a keyboard you can still play over the mix. Each instrument has its own effects and its own animated scene, and you can edit steps, mix layers and punch in effects across the whole track. A second FM-1 can join the same loop wirelessly in DUO mode. Notes and MIDI clock come in over the TRS MIDI jack or USB, and the whole mix records as one stereo USB input. It stores one loop at a time, so back up your work before installing.",
+  "lead": "A live looper for the M-VAVE FM-1 with 12 instruments and 8 recorded layers.",
+  "facts": [
+   [
+    "sound",
+    "12 instruments, each with its own effects and animated scene"
+   ],
+   [
+    "tracks",
+    "8 recorded layers, each looping 4, 8, 16, 32 or 64 beats, one loop stored"
+   ],
+   [
+    "play",
+    "step editing on the 16 white keys, layer mixing, punch-in effects, parameter locks per step"
+   ],
+   [
+    "effects",
+    "effect pads you can record into the loop"
+   ],
+   [
+    "connect",
+    "wireless DUO between two FM-1s, TRS MIDI in and USB MIDI with clock, stereo USB recording"
+   ],
+   [
+    "runs",
+    "M-VAVE FM-1 only, also playable in an online emulator"
+   ],
+   [
+    "note",
+    "saving replaces the stored loop, back up first"
    ]
   ]
  },
@@ -7414,6 +7665,37 @@
    ]
   ]
  },
+ "m-vave/fm-1/hellraiser": {
+  "short": "A virtual vacuum tube synth: 12 modelled tubes in a two-socket rack, 34 factory instruments, 16 voices",
+  "long": "PEELER HELLRAISER is an independent, standalone synthesizer for the M-VAVE FM-1 from Potato Studios, built around virtual vacuum tubes. It models twelve tubes, eleven historical types and the original A12S, in a rack of two independent sockets with 169 possible configurations, including bypass. All 34 factory instruments are generated mathematically without samples, with up to 16 voices and full stereo output. Four bipolar knobs including ABYSS, WARP and FRACTURE, reach from subtle warmth to unstable, destructive textures. Four slots store your own instruments. It is a beta.",
+  "lead": "A standalone virtual vacuum tube synthesizer for the M-VAVE FM-1 from Potato Studios.",
+  "facts": [
+   [
+    "sound",
+    "12 modelled tubes in a rack of 2 sockets, 34 factory instruments generated without samples, up to 16 voices"
+   ],
+   [
+    "play",
+    "4 bipolar performance controls, including ABYSS, WARP and FRACTURE"
+   ],
+   [
+    "features",
+    "4 slots for your own instruments, virtual transformer modelling"
+   ],
+   [
+    "connect",
+    "USB MIDI in and out, TRS MIDI in, stereo USB recording"
+   ],
+   [
+    "runs",
+    "M-VAVE FM-1, independent standalone firmware"
+   ],
+   [
+    "note",
+    "beta"
+   ]
+  ]
+ },
  "m-vave/fm-1/hera": {
   "short": "Chord groovebox rebuilding the Roland J-6 workflow: 100 chord sets, 9 phrase styles with 12 variations, 64 patterns, a Juno-style synth.",
   "long": "HERA turns the FM-1 into a chord machine with the workflow of the Roland AIRA Compact J-6. It has the same 100 chord sets mapping a chord to every key, nine phrase styles with twelve variations each, and a sequencer of 64 patterns of 64 steps with ties, per-step phrases, shuffle and live recording. The colour screen adds what the J-6 cannot show: a map of which chord sits on which key, a piano roll preview of each phrase and all 64 patterns on one page. Sound comes from a four-voice Juno-style synth with 64 presets, a ladder filter, chorus, delay and reverb. Built on Dinghy; an independent project, not connected with Roland.",
@@ -7946,6 +8228,37 @@
    [
     "note",
     "not yet run on a real FM-1"
+   ]
+  ]
+ },
+ "m-vave/fm-1/local": {
+  "short": "A generative band for the FM-1: play a phrase, leave a gap and the band answers, in four locales",
+  "long": "LOCAL turns the M-VAVE FM-1 into a band you can play with. You start a phrase and leave a gap, and the band picks up your rhythm and plays a reply. Each locale has nine instruments, five animated views and a Small Music Model that runs on the FM-1, and Drift lets the music mutate or tightens it back to what you played. Stopping the band lets you play any of the 36 instruments on its own. It is an independent instrument by Aaron Grando, descended from JamesOS, which builds on Dinghy by zvenson and Felucca by Leo Kuroshita and Hügelton Instruments, and it uses the Plaits engines by Emilie Gillet. You install it from a browser.",
+  "lead": "A generative synth for the M-VAVE FM-1 where a band answers the phrases you play.",
+  "facts": [
+   [
+    "sound",
+    "36 instruments in four locales, Plaits engines"
+   ],
+   [
+    "play",
+    "play a phrase and leave a gap, the band replies, Drift sets how much the music mutates"
+   ],
+   [
+    "screen",
+    "five animated views per locale"
+   ],
+   [
+    "features",
+    "a Small Music Model that runs on the FM-1"
+   ],
+   [
+    "runs",
+    "M-VAVE FM-1, installed from Chrome or Edge, bootloader untouched"
+   ],
+   [
+    "base",
+    "descended from JamesOS, which builds on Dinghy by zvenson and Felucca by Leo Kuroshita and Hügelton Instruments"
    ]
   ]
  },
@@ -9512,6 +9825,37 @@
    ]
   ]
  },
+ "m-vave/fm-1/oxide-fm1-oxide": {
+  "short": "Two tape loops that slowly forget what you play, with 14 instruments, an auto player and a Journey mode",
+  "long": "OXIDE is standalone firmware for the M-VAVE FM-1, inspired by the Disintegration Loops and Tim Hecker. It gives you two tape loops of up to 16 seconds each that wear out with every pass: the sound gets softer and darker, the pitch drifts, clicks return in the same place and holes open in chords. You play one of 14 instruments, let AUTO write a phrase or load a recording, freeze one tape while the other decays, and bounce both together. Journey does the playing, slowing and bouncing for you. A HOME menu, the studio knobs and USB export of a tape are included, and an emulator lets you try it in the browser.",
+  "lead": "A self-playing piano and tape loop firmware for the M-VAVE FM-1 where two tapes slowly wear away.",
+  "facts": [
+   [
+    "sound",
+    "14 instruments on two tape loops of up to 16 seconds that grow softer and darker and drift in pitch"
+   ],
+   [
+    "tracks",
+    "two tapes that can be frozen, reversed and bounced together"
+   ],
+   [
+    "play",
+    "AUTO writes a phrase, Journey plays and bounces for you, Endless keeps returning to an opening phrase"
+   ],
+   [
+    "screen",
+    "HOME menu, notes light up on the keys"
+   ],
+   [
+    "connect",
+    "USB export of a tape"
+   ],
+   [
+    "runs",
+    "standalone firmware for the M-VAVE FM-1, also playable in an emulator"
+   ]
+  ]
+ },
  "m-vave/fm-1/paleotone": {
   "short": "A prehistoric six-track groovebox with creature-call and drone engines, 200+ dinosaur-named sounds and a stone-slab look",
   "long": "PALEOTONE turns the FM-1 into a six-track groovebox with a prehistoric sound: three synth tracks, an SFX track, a CALLS track and drums. SAURUS plays creature calls, one note per call with twenty creatures to choose from, and ROAR adds drones, war drums and rituals. More than 200 presets sit in ten kinds, each with a dinosaur or western name, and twelve ready-made six-track songs can be loaded as sets. Everything SLOOP does is still there, from the sequencer and song mode to parameter locks. It builds on SLOOP 2.8.4 by isod89, which is itself built on Felucca, and it has a browser emulator you can try first. Back up your projects with the editor before installing.",
@@ -10539,6 +10883,33 @@
    [
     "note",
     "still an early project"
+   ]
+  ]
+ },
+ "m-vave/fm-1/simurgh": {
+  "short": "A bird-call instrument: recorded calls over slowly turning drones, or up to six birds answering each other",
+  "long": "Simurgh turns the M-VAVE FM-1 into an instrument for thirty birds, inspired by Attar's The Conference of the Birds. Each valley holds a long, slowly turning chord, and you tap the last black key to move between Drone, Song, Harp, Bells and Roam. A Journey mode steps through the valleys, each lasting one day and night. The bird calls are public domain or CC0 recordings, and the drones, train and jet sounds are synthesized in code. It plays only its built-in sounds and cannot load projects or samples from other firmware. The author asks you not to use it outdoors, to leave wild birds undisturbed.",
+  "lead": "A bird-call instrument for the M-VAVE FM-1 with thirty birds playing over slowly turning drones.",
+  "facts": [
+   [
+    "sound",
+    "30 bird calls from public domain and CC0 recordings over synthesized drones, train and jet sounds"
+   ],
+   [
+    "play",
+    "modes Drone, Song, Harp, Bells and Roam, picked with the last black key, and a Journey sequence"
+   ],
+   [
+    "features",
+    "each bird moves its head and bill with its own recording"
+   ],
+   [
+    "runs",
+    "M-VAVE FM-1, plays only its built-in sounds"
+   ],
+   [
+    "note",
+    "do not use it outdoors, to keep wild birds undisturbed"
    ]
   ]
  },
