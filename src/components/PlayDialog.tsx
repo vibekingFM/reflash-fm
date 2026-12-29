@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowSquareOut, X } from "@phosphor-icons/react";
 import { useEffect, useRef } from "react";
 
 /** The developer's own browser demo or emulator, embedded in a dialog. */
@@ -28,11 +29,12 @@ export function PlayDialog({ url, name, onClose }: { url: string | null; name: s
           <div className="play-head">
             <strong>Play {name}</strong>
             <span className="small muted">the developer&apos;s own browser demo, from {new URL(url).host}</span>
-            <a className="button" href={url} target="_blank" rel="noopener" style={{ marginLeft: "auto" }}>
-              Open in new tab ↗
+            <a className="btn btn-sm ml-auto" href={url} target="_blank" rel="noopener">
+              Open in new tab
+              <ArrowSquareOut size={15} aria-hidden="true" />
             </a>
-            <button type="button" className="button" onClick={onClose}>
-              Close
+            <button type="button" className="btn btn-sm btn-icon" onClick={onClose} aria-label="Close" title="Close">
+              <X size={15} weight="bold" aria-hidden="true" />
             </button>
           </div>
           <iframe

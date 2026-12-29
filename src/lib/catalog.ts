@@ -1,5 +1,6 @@
 import data from "@/data/catalog.json";
 import corrections from "@/data/corrections.json";
+import playerCheck from "@/data/player-check.json";
 import descriptions from "@/data/descriptions.json";
 import { sortedFacts, type Fact } from "@/lib/facts";
 import recent from "@/data/recent-stars.json";
@@ -152,7 +153,17 @@ const fixes = corrections as {
   onSiteInstall: string[];
   noOnSiteInstall: string[];
   mainScreens?: Record<string, string>;
+  noPlay?: Record<string, string>;
   removed?: { owners?: string[]; ids?: string[] };
+};
+/**
+ * A package that does not work in the emulator: it halts there (scripts/player-check.mjs, daily) or shows only an error or nothing
+ * (noPlay, by hand). Both hold for exactly this package, so a new version gets its Play button back by itself.
+ */
+const cannotPlay = (f: { id: string; install?: { sha256: string } | null }) => {
+  const sha = f.install?.sha256;
+  const checked = (playerCheck as Record<string, { sha256: string; runs: boolean } | undefined>)[f.id];
+  return Boolean(sha) && (fixes.noPlay?.[f.id] === sha || (checked !== undefined && checked.sha256 === sha && !checked.runs));
 };
 /** Makers who asked us to take their projects off the site: never listed, whatever the import brought. */
 const removedOwners = new Set((fixes.removed?.owners ?? []).map((o) => o.toLowerCase()));
@@ -172,8 +183,11 @@ export const allFirmwares: Firmware[] = catalog.firmwares
   const text = texts[f.id];
   // A picture set by hand leads (owner, 2026-12-12: fm1-dock showed its AMB-1 screen, the same as AMB-1's own page).
   const main = fixes.mainScreens?.[f.id];
-  const screens = main ? [main, ...(f.screens ?? []).filter((s) => s !== main)] : f.screens;
-  const image = main ? { src: main, alt: f.image?.alt ?? `${f.name} on the display`, display: true } : f.image;
+  // Our own pictures come from the emulator (public/screens): where a firmware does not start there, they show no more than an error.
+  const pictures = cannotPlay(f) ? f.screens?.filter((s) => !s.startsWith("/screens/")) : f.screens;
+  const picture = cannotPlay(f) && f.image?.src.startsWith("/screens/") ? null : f.image;
+  const screens = main ? [main, ...(pictures ?? []).filter((s) => s !== main)] : pictures;
+  const image = main ? { src: main, alt: f.image?.alt ?? `${f.name} on the display`, display: true } : picture;
   return {
     ...f,
     description: text?.short ?? f.description,
@@ -231,8 +245,8 @@ export const INSTALL_DEVICES: Record<string, { model: string; label: string }> =
 /**
  * The web player's engine: fm1-emu by Joakim Eriksson (MIT), which emulates the FM-1's chip and
  * runs the same .fwsc package the installer writes. One page per hardware. `pages` is the author's own
- * site (linked as "the full emulator"); the player runs our copy of it, `local` (public/emu, made by
- * scripts/sync-emulator.mjs), so nothing loads from another site and it starts with one click or none.
+ * site (linked as "the full emulator"); the player runs our copy of it (emulatorPages.ts, public/emu,
+ * made by scripts/sync-emulator.mjs), so nothing loads from another site and one press is enough to start it.
  */
 export const EMULATOR = {
   name: "fm1-emu",
@@ -242,10 +256,6 @@ export const EMULATOR = {
   pages: {
     "m-vave/fm-1": "https://joakimeriksson.github.io/fm1-emu/",
     "m-vave/smk-37": "https://joakimeriksson.github.io/fm1-emu/smk37/",
-  } as Record<string, string>,
-  local: {
-    "m-vave/fm-1": "/emu/index.html",
-    "m-vave/smk-37": "/emu/smk37/index.html",
   } as Record<string, string>,
 };
 
@@ -412,8 +422,9 @@ export function firmwareLink(f: Pick<Firmware, "homepage" | "url">) {
   return websiteOf(f) ?? f.url;
 }
 
+/** The player's address, or null: no package, no emulator for the synth, or it does not start there (corrections.json, noPlay). */
 export function playerHref(f: Pick<Firmware, "id" | "brand" | "device" | "install">) {
-  return f.install && EMULATOR.pages[`${f.brand}/${f.device}`] ? `/play/${f.id}` : null;
+  return f.install && !cannotPlay(f) && EMULATOR.pages[`${f.brand}/${f.device}`] ? `/play/${f.id}` : null;
 }
 
 export function playable() {

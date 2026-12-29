@@ -1,14 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
-import { EmulatorFrame } from "@/components/EmulatorFrame";
-import { PlayAnother } from "@/components/PlayAnother";
-import { ControlsMap } from "@/components/ControlsMap";
-import { FirmwareLinks } from "@/components/FirmwareLinks";
-import { controlsFor } from "@/data/controls";
-import emulatorClocks from "@/data/emulator-clocks.json";
-import { layoutFor } from "@/lib/layouts";
-import { PlayerInstall } from "@/components/PlayerInstall";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
+import { FirmwareView } from "@/components/FirmwareView";
 import {
   EMULATOR,
   INSTALL_DEVICES,
@@ -16,13 +9,11 @@ import {
   deviceHref,
   deviceTitle,
   fallbackHref,
-  feedbackUrl,
   firmwareHref,
   firmwareLink,
   websiteOf,
   getDevice,
   getFirmware,
-  notesUrl,
   playable,
   playerHref,
 } from "@/lib/catalog";
@@ -63,57 +54,22 @@ export default async function PlayerPage({ params }: { params: Params }) {
     if (to) permanentRedirect(to);
     notFound();
   }
+  if (!playerHref(f)) redirect(firmwareHref(f));
   const title = deviceTitle(hit.brand, hit.device);
-  const others = playable()
-    .filter((x) => x.brand === b && x.device === d && x.id !== f.id)
-    .sort((x, y) => (y.github?.stars ?? 0) - (x.github?.stars ?? 0));
 
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/play">Play</Link> / <Link href={`/play#${b}-${d}`}>{hit.device.name}</Link>{" "}
-        / {f.name}
-      </p>
-      <h1 style={{ marginBottom: 4 }}>Play {f.name}</h1>
-      <p className="muted play-lead" style={{ marginTop: 0 }}>
-        The real {f.install.version ? `${f.install.version} ` : ""}package, running on an emulated {title}. Nothing is
-        installed; try it, then flash it if you like it.
-      </p>
+      <FirmwareView key={f.id} f={f} brand={hit.brand} device={hit.device} running />
 
-      <div className="player">
-        <EmulatorFrame base={EMULATOR.local[`${b}/${d}`] ?? base} full={base} packagePath={`/api/package/${f.id}`} name={f.name} mhz={(emulatorClocks as Record<string, number>)[f.id]}
-          toolbar={<PlayAnother device={hit.device.name} options={others.map((o) => ({ href: playerHref(o)!, name: o.name, category: o.category }))} />}
-        />
-
-        <aside className="player-side" aria-label={`About ${f.name}`}>
-          <p className="small muted" style={{ margin: "0 0 2px" }}>
-            {title} · {f.category}
-          </p>
-          <p style={{ margin: 0 }}>{f.description}</p>
-          <div className="player-actions">
-            <PlayerInstall id={f.id} name={f.name} pkg={f.install} sourceHref={f.url} device={installDevice} installPage={f.installPage} installHere={f.installHere} />
-            <Link className="button" href={firmwareHref(f)}>
-              Details and screens
-            </Link>
-          </div>
-          <FirmwareLinks name={f.name} variant="labels" set={{ links: f.links, notes: notesUrl(f), feedback: feedbackUrl(f) }} />
-
-        </aside>
-      </div>
-
-      {controlsFor(f.id) && layoutFor(`${b}/${d}`) && (
-        <ControlsMap layout={layoutFor(`${b}/${d}`)!} sheet={controlsFor(f.id)!} name={f.name} device={title} />
-      )}
-
-      <p className="small muted" style={{ marginTop: 18 }}>
-        Emulation by{" "}
+      <p className="mt-16 mb-0 max-w-[90ch] text-[14px] leading-relaxed text-fg-3">
+        This runs the real firmware{f.install.version ? ` (${f.install.version})` : ""} on an emulated {title}. Nothing gets installed. Timing and sound can
+        differ a little from the real synth. Emulation by{" "}
         <a href={EMULATOR.repo} rel="noopener">
           {EMULATOR.name}
         </a>{" "}
-        by {EMULATOR.author} ({EMULATOR.license}), run from our own copy of it. It runs the device&apos;s own chip code, so what you hear is the
-        firmware itself; timing and sound can still differ a little from the hardware. Firmware by its developer:{" "}
+        by {EMULATOR.author} ({EMULATOR.license}), firmware from its maker&apos;s{" "}
         <a href={firmwareLink(f)} rel="noopener">
-          {websiteOf(f) ? "website" : "source"}
+          {websiteOf(f) ? "website" : "GitHub"}
         </a>
         . <Link href={deviceHref(b, d)}>All {title} firmware</Link>.
       </p>

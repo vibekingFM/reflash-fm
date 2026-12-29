@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { NAV } from "@/lib/nav";
+import { ThemeToggle } from "./ThemeToggle";
 
 /**
  * The main menu on phones, where the header has no room for the links (owner's review 2026-12-07: without it,
@@ -28,7 +29,7 @@ export function MobileMenu() {
         aria-controls="mobile-nav"
         aria-label={open ? "Close menu" : "Open menu"}
         onClick={() => setOpen(!open)}
-        className="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full! border-line! p-0! text-fg-2 hover:text-fg"
+        className="btn btn-icon btn-sm shrink-0"
       >
         {open ? <X size={20} aria-hidden="true" /> : <List size={20} aria-hidden="true" />}
       </button>
@@ -39,6 +40,7 @@ export function MobileMenu() {
               {label}
             </Link>
           ))}
+          <ThemeToggle row />
           <Link href="/submit" className="button" onClick={() => setOpen(false)}>
             Submit firmware
           </Link>

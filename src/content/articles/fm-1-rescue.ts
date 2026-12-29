@@ -6,8 +6,7 @@ export const fm1Rescue: Article = {
   kind: "guide",
   title: "Back up, recover and unbrick the M-VAVE FM-1",
   seoTitle: "FM-1 bootloader, backup and unbrick: rescue an M-VAVE FM-1",
-  summary:
-    "Before you try custom firmware, make a backup and install m-bootloader. If an FM-1 no longer starts, here is what to do, from the recovery menu to a full restore over USB.",
+  summary: "Make a backup and install m-bootloader before you try custom firmware. And what to do if your FM-1 no longer starts.",
   date: "2026-12-12",
   cover: "m-vave/fm-1/m-bootloader",
   body: [

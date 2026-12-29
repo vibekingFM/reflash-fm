@@ -5,8 +5,7 @@ export const fm1Update: Article = {
   kind: "guide",
   title: "How to update the M-VAVE FM-1, or go back to its official firmware",
   seoTitle: "M-VAVE FM-1 firmware update: M-UPGRADE, browser, way back",
-  summary:
-    "Three ways to put M-VAVE's own firmware on an FM-1: from a browser in one click, with M-VAVE's browser tool, or with the M-UPGRADE app. Which one to use, and what to know first.",
+  summary: "Three ways to put M-VAVE's own firmware on your FM-1, and which one to use.",
   date: "2026-12-12",
   cover: "m-vave/fm-1/fm1-workbench",
   body: [

@@ -2,12 +2,16 @@ import type { Metadata } from "next";
 import { DM_Mono, Sora } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { HeaderSearch } from "@/components/HeaderSearch";
+import { MainNav } from "@/components/MainNav";
 import { MobileMenu } from "@/components/MobileMenu";
 import { MyGear } from "@/components/MyGear";
+import { PageMotion } from "@/components/PageMotion";
 import { SourceCredit } from "@/components/SourceCredit";
+import { SynthSheet } from "@/components/SynthSheet";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly } from "@/lib/catalog";
-import { NAV } from "@/lib/nav";
+import { SITE_NAME, SITE_URL, brands, deviceTotal, firmwareOnly, firmwares } from "@/lib/catalog";
+import { deviceOptions } from "@/lib/deviceOptions";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,10 +28,12 @@ export const metadata: Metadata = {
 const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
 const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-dm-mono" });
 
-/** Device names for the header's "My synths": the short name, the brand for catch-all entries. */
+/** Device names for the search: the short name, the brand for catch-all entries. */
 const gearNames = Object.fromEntries(
   brands.flatMap((b) => b.devices.map((d) => [`${b.slug}/${d.slug}`, d.name.startsWith("Various") ? b.name : d.name])),
 );
+
+const synths = deviceOptions();
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
@@ -46,31 +52,29 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
               synth<span className="text-accent">coders</span><span className="logo-tld text-fg-3">.com</span>
             </Link>
-            <nav aria-label="Main" className="desktop-nav">
-              {NAV.map(([href, label]) => (
-                <Link key={href} href={href}>
-                  {label}
-                </Link>
-              ))}
-            </nav>
-            <MyGear names={gearNames} />
+            <MainNav />
+            <HeaderSearch total={firmwares.length} names={gearNames} />
+            <MyGear devices={synths} />
             <ThemeToggle />
             <MobileMenu />
-            <Link href="/submit" className="button">
+            <Link href="/submit" className="btn btn-sm btn-plain max-lg:hidden px-3 font-medium">
               Submit firmware
             </Link>
           </div>
         </header>
-        <main className="wrap">{children}</main>
+        <SynthSheet devices={synths} />
+        <main className="wrap">
+          <PageMotion>{children}</PageMotion>
+        </main>
         <footer className="site-footer">
           <div className="wrap">
             <p>
-              Catalog data starts from <SourceCredit /> and GitHub. synthcoders.com links to firmware; it does not host it. Custom firmware can void
-              your warranty or brick your device. Back up first.
+              Custom firmware can void your warranty or brick your device. Back up first. We link to firmware and host none. Data from{" "}
+              <SourceCredit /> and GitHub.
             </p>
             <p>
-              <Link href="/submit">Submit</Link> · <Link href="/about">About and takedown</Link> ·{" "}
-              <Link href="/api/catalog" prefetch={false}>Open data (JSON)</Link> ·{" "}
+              <Link href="/submit">Submit</Link> · <Link href="/about">About</Link> · <Link href="/about#report">Report a listing</Link> ·{" "}
+              <Link href="/api/catalog" prefetch={false}>Open data</Link> ·{" "}
               <Link href="/llms.txt" prefetch={false}>llms.txt</Link> · <Link href="/imprint">Imprint</Link> ·{" "}
               <Link href="/privacy">Privacy</Link>
             </p>

@@ -1,0 +1,1146 @@
+{
+ "m-vave/fm-1/386dx": {
+  "sha256": "2ba90c24c0586c7519bc524113a9727e43fec60dd3314ddc245179833871e059",
+  "runs": true
+ },
+ "m-vave/fm-1/acid-fm1": {
+  "sha256": "589c49353a5d42f3f09355f6f1bfe0c2f4e8a27f5497ec794842b47c744e91b5",
+  "runs": true
+ },
+ "m-vave/fm-1/acultur8-x0x": {
+  "sha256": "1d166b2db82f5013e621dd2e08c5833d7ddf30ec28bd32420da7405ed39bec9e",
+  "runs": true
+ },
+ "m-vave/fm-1/adrift": {
+  "sha256": "6135ebfb1a2dd33ca5f4a142571378dc9c084b0e7bc67c5d81685566fe2a7360",
+  "runs": true
+ },
+ "m-vave/fm-1/agent-deck": {
+  "sha256": "c0d0b43e688ca0f7f9911dce9ee0bdffb00b1127a66bc4629a934e087a97eacf",
+  "runs": true
+ },
+ "m-vave/fm-1/aisling": {
+  "sha256": "dc195a1dd07c732ad9ae92396d99d16caaf9e9aee0f823f6320943dd5aa2b595",
+  "runs": true
+ },
+ "m-vave/fm-1/amb-1": {
+  "sha256": "e914a867ca9a817830cfb364d375ec5870a0edb68b542570840e8a327fe022c9",
+  "runs": true
+ },
+ "m-vave/fm-1/amb-1-evolved": {
+  "sha256": "61755b43e6dad1080b0db84aad36972116be703fdf4ff910c5b2c8c1b4546e5b",
+  "runs": true
+ },
+ "m-vave/fm-1/ambwave": {
+  "sha256": "4605411cfa91ba5143c79523837db7b09a19abf2bf4bf3f2a40e95c1b81a2933",
+  "runs": true
+ },
+ "m-vave/fm-1/amenity": {
+  "sha256": "698cdcf3748190c93d4420f9492eb74d705c90233d69dd2e241dcefc971cb62b",
+  "runs": true
+ },
+ "m-vave/fm-1/araminta": {
+  "sha256": "300219a8cad3f84c376269346cba37f3d849853d6660410109eda71dc6db4c97",
+  "runs": true
+ },
+ "m-vave/fm-1/arcade-rat": {
+  "sha256": "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
+  "runs": true
+ },
+ "m-vave/fm-1/arctic-scream": {
+  "sha256": "4a58d56c6aac1c374110ddf4bf926a548b89afc2017987d442c1a2386a3dcf18",
+  "runs": true
+ },
+ "m-vave/fm-1/arphony": {
+  "sha256": "7b7b8ff8e88efac0f8ee3e4e8a15f7dbbf3a84460b71d471f4d5566cc5074237",
+  "runs": true
+ },
+ "m-vave/fm-1/b1-drawbar-organ": {
+  "sha256": "a7634e1b1764b037dc9609da4e0803f261e31d8bbaa2fcf8ab9663a28b7ce492",
+  "runs": true
+ },
+ "m-vave/fm-1/b3-organ": {
+  "sha256": "ded6d898875af6f3f357ffa2b40e641f79b2a169c5286dfe16e6e03c254a2d4c",
+  "runs": true
+ },
+ "m-vave/fm-1/baile": {
+  "sha256": "813390703a715913188b486d157d0f81b2d697b12559ac29c25eace5dae9b763",
+  "runs": true
+ },
+ "m-vave/fm-1/bb-bob-firmware": {
+  "sha256": "f6a693e63a9d8a4ccff9d7b0d7a9a968ef377ea0a199c373fd40021f1579d027",
+  "runs": true
+ },
+ "m-vave/fm-1/bbl-jam-box": {
+  "sha256": "aa4182a2494d30491932caa55326718383e884f7675f6411500f77cc9afe709f",
+  "runs": true
+ },
+ "m-vave/fm-1/beetle": {
+  "sha256": "7cfc368c914df0aa5ae21803d7f5c87fa2457d9470b2c8a6cb516d99392f02f7",
+  "runs": true
+ },
+ "m-vave/fm-1/beetle-blue": {
+  "sha256": "59399977c4a2d21771d1940820004c9010fa0c4d19005759e821e2965d453d74",
+  "runs": true
+ },
+ "m-vave/fm-1/berlinan": {
+  "sha256": "660b2a0059ec1d002d59dd1fb1ff86f93510a6468ddd385073db22d59cf478d1",
+  "runs": true
+ },
+ "m-vave/fm-1/big-beat-studio-bb1": {
+  "sha256": "411d9d8398653ee0ff3c46fdf2829fb85d31517ae02495b2b407d64f04cbd006",
+  "runs": true
+ },
+ "m-vave/fm-1/big-beat-studio-telegram-101": {
+  "sha256": "e159f733921070f0539aefbcd716266503ca359c6ec8cb131b068f6764a5fa09",
+  "runs": true
+ },
+ "m-vave/fm-1/bigorna": {
+  "sha256": "aaa7a424cb7ae6c8f1cd37b446bae80df1d9ef22caccaa78be905e2b591f5d3c",
+  "runs": true
+ },
+ "m-vave/fm-1/bongo-cat-s-tiny-studio": {
+  "sha256": "6796ac71b56b2bffbd35a18ee6df5a0e8010ee9a16714c9c64a716b10c6c3a39",
+  "runs": true
+ },
+ "m-vave/fm-1/bop-1": {
+  "sha256": "e53987be60abe2b54c536f1d14b7993bde4641b437fcb4f66af960c38749bc98",
+  "runs": true
+ },
+ "m-vave/fm-1/break-174": {
+  "sha256": "a5b18e95c637bbe94d94674b00ada7cbf275fab38b292f2b931b98faee189a7b",
+  "runs": true
+ },
+ "m-vave/fm-1/brutal-fm": {
+  "sha256": "6fcf5c16f3221a87581641935c4b373053cc746760d9d911e4ec94f3510c9661",
+  "runs": true
+ },
+ "m-vave/fm-1/bubba-machine": {
+  "sha256": "fc3af41b02f0f1cd2a0fbc1acc41715ae0f97976737ac0782ee0ca864d21d157",
+  "runs": true
+ },
+ "m-vave/fm-1/bunker-evolved": {
+  "sha256": "db0b50d0ae9c3bfccee76e3b93de09fffa55389169278a0c5899dad9c79e6bb8",
+  "runs": true
+ },
+ "m-vave/fm-1/bytemania": {
+  "sha256": "65c2b0cc88e685ae6911ba503a74c528485740d827a38a717373dbcba656ec81",
+  "runs": true
+ },
+ "m-vave/fm-1/camel-groove": {
+  "sha256": "04963e3b9ae585935112fd352643b748ccb9937cd57206f41eb797ecbac9f8a2",
+  "runs": true
+ },
+ "m-vave/fm-1/caravel": {
+  "sha256": "71fcd29ca6938d08656538b67baec70fa8ec8979d64c41800ae045e13b78c929",
+  "runs": true
+ },
+ "m-vave/fm-1/cardbox": {
+  "sha256": "ddde4f9aea4fa698090a73d26e06b826b07228b394c6ce1acb9866a0e60bbec5",
+  "runs": true
+ },
+ "m-vave/fm-1/carnac-os": {
+  "sha256": "6d81a8d1186fecc8c4e8be082c163f5cc3d2a3286b70f66e42b4b941e604f1b2",
+  "runs": true
+ },
+ "m-vave/fm-1/chipbox": {
+  "sha256": "9221f8331d0c6e10fa1645579936211337b2f467310002048152e4fc54cc771b",
+  "runs": true
+ },
+ "m-vave/fm-1/chopbox-os-fm1-lofi-sampler": {
+  "sha256": "801073baf77be2e29f077aa4bb0d13581f75d69576e9b76201fc814b7f101242",
+  "runs": true
+ },
+ "m-vave/fm-1/choppah": {
+  "sha256": "3cf26852f444832ae81d5231cee3c31c5579a4cd8227ffc8148e9c9e82dfd128",
+  "runs": true
+ },
+ "m-vave/fm-1/choralroot": {
+  "sha256": "1f3e003c5e7a28a957961a14c16b05b611954041aa031169071e51fdb9da71ad",
+  "runs": true
+ },
+ "m-vave/fm-1/choralroot-j-6": {
+  "sha256": "ec84b99aac5b00e6a4d43bdaaf48ec804fe8930050a1581217683feb10bddb2b",
+  "runs": true
+ },
+ "m-vave/fm-1/clipper": {
+  "sha256": "b29d53498a7bc40eb6d8409270b15b53576a6d116c2839217ac6210bf96e752a",
+  "runs": true
+ },
+ "m-vave/fm-1/compas-2": {
+  "sha256": "5ca015bd68a27df3de38e98b81e80b470c7efbfecc460a5a99226705d2770dad",
+  "runs": true
+ },
+ "m-vave/fm-1/coralflower": {
+  "sha256": "d0cf0fbe9e24f441f55ba29fdeb1cc9e33f1ca399816b94e9a00e1d919b10cec",
+  "runs": true
+ },
+ "m-vave/fm-1/cord": {
+  "sha256": "249d4d1802725b245bad395156360c0c8c42d261c89c83b98eee8d2f6a2a8643",
+  "runs": true
+ },
+ "m-vave/fm-1/crepuscular-homunculus": {
+  "sha256": "985c1000dc58dd0afeafb18185a5de980795908166e9356d4c72fd07e656708f",
+  "runs": true
+ },
+ "m-vave/fm-1/crt-4": {
+  "sha256": "f9e7ab5575fdf212f03a9c147909754c736fd6515589fef44d8e2317d2056ba8",
+  "runs": true
+ },
+ "m-vave/fm-1/cs-1": {
+  "sha256": "abde7ad1503e39c92d5d476f0a30799491f0e459307e67e4be8cb73e86f94c68",
+  "runs": true
+ },
+ "m-vave/fm-1/cut-a-dor": {
+  "sha256": "5d4be92061cc5bf1396d3ff599ac3a1ef9ec1261afe003b74e32f4298307f614",
+  "runs": true
+ },
+ "m-vave/fm-1/cyma-1": {
+  "sha256": "1c61abd4d1754a5c181cd60ed8895cf98b6d7970b1e42f3c84ddc480f0f413d3",
+  "runs": true
+ },
+ "m-vave/fm-1/deaf": {
+  "sha256": "840bcada310c5cff13c62ece27d1a878e0bea4a4a3075cd78f80af05ecf476a0",
+  "runs": true
+ },
+ "m-vave/fm-1/delrio": {
+  "sha256": "147cc72c6b071d73bf588a02fc57339239d6fa545791f731ce368c29c68a286f",
+  "runs": true
+ },
+ "m-vave/fm-1/demake-synth": {
+  "sha256": "30596a2c4ea92f966a1d6f69edd967cabf6b9f5cda12f8f7e416ba8d675fc6d8",
+  "runs": true
+ },
+ "m-vave/fm-1/doom-fm-1-smk": {
+  "sha256": "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a",
+  "runs": true
+ },
+ "m-vave/fm-1/dreadnought": {
+  "sha256": "65b8ca7cee753e9b1c94625d8f83050ed71d6f630965f568723cc24cce56618a",
+  "runs": true
+ },
+ "m-vave/fm-1/drift-fabian-freitag": {
+  "sha256": "e13fa93d168fd1be008ba963f4c4113780313a45eaff012252001bcc3d39114f",
+  "runs": true
+ },
+ "m-vave/fm-1/dub-1": {
+  "sha256": "1745bbdb604654cf201bb772d71bf0903902e1c1491a442f9ea6d1849d70623f",
+  "runs": true
+ },
+ "m-vave/fm-1/duodrone": {
+  "sha256": "cbce017d5fcb5f922d5ef91adeb491c2320080ec3d9148b61782e5c9bfa2de6d",
+  "runs": true
+ },
+ "m-vave/fm-1/dx747": {
+  "sha256": "91f9acd06e37cea10d2af519d74a50343507709f5edd69b635d7711b69520934",
+  "runs": true
+ },
+ "m-vave/fm-1/echofield": {
+  "sha256": "d536bce30b1fd5726002497e17637f810373651c6e49157e17beac736498120e",
+  "runs": true
+ },
+ "m-vave/fm-1/elements": {
+  "sha256": "5b16a1cd10369c956bd07c10a956fe4f6ab358300d84c1056767ff2585e835a2",
+  "runs": true
+ },
+ "m-vave/fm-1/elixir": {
+  "sha256": "c7d131d888ad86e9e172122846fd98ea1948f399240782a0ee36b6e4bbf13807",
+  "runs": true
+ },
+ "m-vave/fm-1/erik37": {
+  "sha256": "b89245ff8eac57ee0a86162995b3a45f196a348678988acd25a0bda241c2221b",
+  "runs": true
+ },
+ "m-vave/fm-1/estampie": {
+  "sha256": "025663c65b269b845f2c59abf6e04fcdf42cdcc9e010abbe8c0a26cdaa2dcceb",
+  "runs": true
+ },
+ "m-vave/fm-1/etch": {
+  "sha256": "65bcb51012d81c9c8206c4843ce04b5c03177b8f09ed74313799ebec0798330f",
+  "runs": true
+ },
+ "m-vave/fm-1/evander-s-music-box": {
+  "sha256": "4316a6e114912952ed70e1b230b0fc199b353f1fa0bc5c8c04ebb4bcd4801b57",
+  "runs": true
+ },
+ "m-vave/fm-1/evil-genius": {
+  "sha256": "58399e80af1860ff142b1c45e578f910f195e84da1e0886fb8e8eff35d704a59",
+  "runs": true
+ },
+ "m-vave/fm-1/fantasma": {
+  "sha256": "4bbd4416e25d9717ff166cfc7093a3ee716c5f41350be8543bc6aa37786ddffe",
+  "runs": true
+ },
+ "m-vave/fm-1/fart-machine-one": {
+  "sha256": "b9e380061ddc086d5c45cfa4d4e583249a9bfb45869e1fcd6fdaf5249c7ee7e2",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca": {
+  "sha256": "65e71cbb4c46e25f49673ab093e4f774cecce0b7f864b77b6a7f3f3f9765afd7",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca-8-patterns": {
+  "sha256": "cc8e08d8deb174d67af7818e0d23b9cd76c1d94ed1faac1c556faa10786d9447",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca-mpe-2": {
+  "sha256": "cb9ca992036fa6f190f78b09f83e5ab138e6e82091d2d347f2789a306fa18bfe",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca-opx": {
+  "sha256": "a4a917bfaeaf9d77ff4221979af5ca017075a47e9504f1c28fe6ce163a1a37bc",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca-salt": {
+  "sha256": "efb516a7131d12eb5c008ff9af5a380d07e82eb1040bd03990f28d1233417e28",
+  "runs": true
+ },
+ "m-vave/fm-1/felucca-wavetable-odeath-mod": {
+  "sha256": "0a17a97e8603df570539b35f8d0a9cf12d1cb538db5bbe357c3f0e3f9b9a1dad",
+  "runs": true
+ },
+ "m-vave/fm-1/field": {
+  "sha256": "4ead6ebca23430268f22be0ede2b4569c0a6013830ec24d628d01dec4308fc49",
+  "runs": true
+ },
+ "m-vave/fm-1/fiendbox": {
+  "sha256": "7453f909151be88d4e6c7bf5b583696d96138ae4a669d1286f7243e1905b3762",
+  "runs": true
+ },
+ "m-vave/fm-1/finton": {
+  "sha256": "1f52ec1ddb8d303072445476ea236e8c7b2aa14d778983694148b543f7512bb7",
+  "runs": true
+ },
+ "m-vave/fm-1/fizz": {
+  "sha256": "f695bf2256f948caa4782fdc0554df17bca83d4b61f23453a5414dec7c614da2",
+  "runs": true
+ },
+ "m-vave/fm-1/flyfish": {
+  "sha256": "ba0908bce9dfa317e7364a8e6371b32f13d014d3c41562186d8476a8579b36db",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-b-boy-edition": {
+  "sha256": "cf224c899a60fd878f75840dc501f8750844787c4b53cd9ed59ea4214fd8137e",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-chimera-vocal": {
+  "sha256": "40b5e7f16ccfa9346d73624271a99491c4bd1569885b9eb226b29aabb4f1198d",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-midi-mania": {
+  "sha256": "4f6b67925ece35a9bf0fb561b89c426935d02db06f47cbd9631c760d8cb83384",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-pocket-guitar": {
+  "sha256": "40f2be98daff68c4788deb0bf9ca624c02fe2224bd9876931105f4f801c12552",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-sid": {
+  "sha256": "9d0ea20d3ec463ece5d74feb06fa4129d84fab52159b1f83936b5263f444ebe1",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-1-studio-tess": {
+  "sha256": "cbdb622e701e662c3afce0b5ebe4375d792f3c1fdff40444f74edf5caf10fbff",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-106": {
+  "sha256": "f3a1229b4176de901191a6ce1da2985daa7de925bedda78bae20325e47190034",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-dub": {
+  "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
+  "runs": true
+ },
+ "m-vave/fm-1/fm-lab": {
+  "sha256": "450c2e05440af4843af9b51cd1defc49eacce05bc5bd78b8b0367141effebd5d",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-amy": {
+  "sha256": "6aeeddcc5737c8d92192943ffc3d42b4b4cffbc0a7b50b3cf0b09826eb77162d",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-chord": {
+  "sha256": "e2d06d0bfd4cd93bb0913494496a526775cb4661a3f2973818c4dd696807d145",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-cofrade": {
+  "sha256": "fe82d8be77ea27a6dd2d48c8ea7b811b5728cc6135ab3a6ff8480abce652037d",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-dock": {
+  "sha256": "3536243370a62f0889dd8a4351952e9d0508eb564485598521d1dcb84f78dbea",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-doom-deadlock": {
+  "sha256": "39bba1ece560e6091f70879172bb11cd8e2e554cd5e9539c8e70b15cc7b7fd2a",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-gm": {
+  "sha256": "42187d51166f2850005aa1235ca440f40e94ec41911f71e8e75d06ce8e45f75e",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-keyboard-academy": {
+  "sha256": "c65d04439f57011d43483d336c501472a3e38ac51ebed327093225b5b30bff7c",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-move": {
+  "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-quest": {
+  "sha256": "08a9d725bdb3f00aef7703e0a00f27a9f3e2e63794d47bfc1f152507a3c0f483",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-radio": {
+  "sha256": "edac18cbb889dfd31729afba47b879e34d2e31c093edf6a422c783e6e6742247",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-trax": {
+  "sha256": "113fc0f8eafe6f75c3ae033491a7951fad56078f9c65facd658073746c87ad05",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-wheel": {
+  "sha256": "140ea116fc2622512ec9db5499a586d7462bb546e6d7f39c2790c631c568741c",
+  "runs": true
+ },
+ "m-vave/fm-1/fm1-xchord": {
+  "sha256": "e4b61cf6c7283db6f6fffd03cf9041704e5063d86418297715ba6f140b5eb565",
+  "runs": true
+ },
+ "m-vave/fm-1/fm80s": {
+  "sha256": "b23f95c40ab9ba9e3f3a1dbfc30f7f693d7ebe323b613c0f87d7b433048c741f",
+  "runs": true
+ },
+ "m-vave/fm-1/fmel-1": {
+  "sha256": "7145b58e4ff071aff43df2178e7ed63ecd6c53dff145e2648a982c99a88d1d70",
+  "runs": true
+ },
+ "m-vave/fm-1/fmer": {
+  "sha256": "fe4fbc63f3b93f7e349e55e2cc10e0782945a2d982da68c3448a8e8cf23cab79",
+  "runs": true
+ },
+ "m-vave/fm-1/fmini-1": {
+  "sha256": "625f315af1dcc78ee4251c1626a31b967667c4f396f1bcca454c570930979cf4",
+  "runs": true
+ },
+ "m-vave/fm-1/fmlarynx": {
+  "sha256": "845dbf1c6f6cbbf1406de49d304e9838f9e04390c953619ece1f94e70c0077bf",
+  "runs": true
+ },
+ "m-vave/fm-1/fn-acid": {
+  "sha256": "b976bfa367b7e4625489ada0503008610314846d296a89f7baa2f3350d1a88bd",
+  "runs": true
+ },
+ "m-vave/fm-1/fomajam": {
+  "sha256": "b18d747f4e005f392a4071a00847268fe244d5e4e7d8bd7a359c25bd9dc3ac88",
+  "runs": true
+ },
+ "m-vave/fm-1/fomni": {
+  "sha256": "88c020ea48a77c771372e55f64ef104f1fe092f7bf6006207ab6bc0e2f9bc332",
+  "runs": true
+ },
+ "m-vave/fm-1/frasil": {
+  "sha256": "957e9ee83e6293a7b2f85809350ab625db9e69e7602c0eb921c5436a18f05703",
+  "runs": true
+ },
+ "m-vave/fm-1/frodhes": {
+  "sha256": "3e8974912527490992ae8c434f77a1b19e5e0175054fb0ea85e3f811b366a6f3",
+  "runs": true
+ },
+ "m-vave/fm-1/fumi-1": {
+  "sha256": "03979d6592791f3547e0a1992147434dfdcc0e6df3e9eee8dd6ca588dd21cac7",
+  "runs": true
+ },
+ "m-vave/fm-1/gamedude": {
+  "sha256": "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a",
+  "runs": true
+ },
+ "m-vave/fm-1/gammawave-gw-1": {
+  "sha256": "f8fae2b0191662713225608cd0191e60a18f0347748f60fad0f6327d6f81dc4b",
+  "runs": true
+ },
+ "m-vave/fm-1/gator": {
+  "sha256": "52bcd2428c098b373f237622a392424069219b83d87f7a5606ca91cf28430bfb",
+  "runs": true
+ },
+ "m-vave/fm-1/genamb": {
+  "sha256": "596cd429d40df4471730142d06141355164b724a6552ae5f68fd5ae5fcbbf504",
+  "runs": true
+ },
+ "m-vave/fm-1/ghoulbox": {
+  "sha256": "306b95a341a49f90d17fb4b555d91c10fef8de04ef5d18a4ff8a7ab41c205886",
+  "runs": true
+ },
+ "m-vave/fm-1/glider": {
+  "sha256": "ffddad082da13cad5dfaa32efbf211865fe32db0fbb59a7fcdab5ebee118946d",
+  "runs": true
+ },
+ "m-vave/fm-1/glitch": {
+  "sha256": "173f7792a6f737a5c46c0328a2347be613b9b8bd875a82d738c5437cf3457e06",
+  "runs": true
+ },
+ "m-vave/fm-1/gnomad": {
+  "sha256": "8bab81bb3cf3a197a7f9c7a4b07ae962a45a2ae90b85bd88ae267fc2a707d052",
+  "runs": true
+ },
+ "m-vave/fm-1/golana": {
+  "sha256": "49806d009e140d1e90a1396d0f8caf54870d9d633d3ade2718ec0461b9501745",
+  "runs": true
+ },
+ "m-vave/fm-1/golana-dz-edition": {
+  "sha256": "12515f4f33ac2f323b1c6b998117ab7aa5a0cde30bf7caa2a64cc68a114e67ed",
+  "runs": true
+ },
+ "m-vave/fm-1/gr-mm": {
+  "sha256": "0730994764986566214bc2053512f06a88b955c1fc46412d5f4a300a9f9a8112",
+  "runs": true
+ },
+ "m-vave/fm-1/guru-600": {
+  "sha256": "0d002b618d0fc19c88e2d3e121ed1b1171907d49b1b3c0a49c6c0583dcbac217",
+  "runs": true
+ },
+ "m-vave/fm-1/h1": {
+  "sha256": "e4c76478e8093d89a108d0f11e8ad3cae299a239ae950eb1cd2a1abafa8045a1",
+  "runs": true
+ },
+ "m-vave/fm-1/haunted-fm-1": {
+  "sha256": "8edf914f63306b12cdcddd0d82a5c06f8d2fcbdac6ecb0fdc692ab665f9b8d58",
+  "runs": true
+ },
+ "m-vave/fm-1/hellraiser": {
+  "sha256": "6dc58171dcf2342a1af0a1e50ad3ad5f84ca809ec6d42dce20c34bbb7b22048d",
+  "runs": true
+ },
+ "m-vave/fm-1/hera": {
+  "sha256": "dc0153ecba3daecfe289cb59124509117701311d15717db9a326d192928a9c45",
+  "runs": true
+ },
+ "m-vave/fm-1/hortator": {
+  "sha256": "3d5fc15367945576cc590dac20269b108658fd592200b9e4c3626f9b7c8aab61",
+  "runs": true
+ },
+ "m-vave/fm-1/hungry-travis": {
+  "sha256": "de460db393835644f013540ba5620396eb23c72e4373cdcbac889466bd7ef32c",
+  "runs": true
+ },
+ "m-vave/fm-1/ind-1": {
+  "sha256": "16f4e8d0c0c8d4f157be573aff408b6ce7c8b1628b2526e3784871963c795d70",
+  "runs": true
+ },
+ "m-vave/fm-1/j6": {
+  "sha256": "0bf0a53e4213e070917650294acf92c8bf83f12b2539f78aee29de9330f3de8f",
+  "runs": true
+ },
+ "m-vave/fm-1/jamesos": {
+  "sha256": "16291a150a48cafc5c3ded0aaaf507d719ecb3ac71b55697b36806837a5878b3",
+  "runs": true
+ },
+ "m-vave/fm-1/jangada": {
+  "sha256": "c382e334057bd107294940e456e5c1140754917ba152a1958af3aa1696333588",
+  "runs": true
+ },
+ "m-vave/fm-1/jiant-fm": {
+  "sha256": "037595ba1c9dee08a513d61614f7a5e92248e1dec89ee590279cd7ac86f41017",
+  "runs": true
+ },
+ "m-vave/fm-1/k-wasub": {
+  "sha256": "859236fa2362814510994b656e43acc82c16f6d9d9d0acafaf5778164a2b1f72",
+  "runs": true
+ },
+ "m-vave/fm-1/karma": {
+  "sha256": "e9620b28b2d29f816036dbf40f824b9339da6b68ab0a0cead8c65135152c41e1",
+  "runs": true
+ },
+ "m-vave/fm-1/kawa": {
+  "sha256": "05bd45948f591159780c025d637aa04629501ceb93b4d00e86a56ad3cc6dc1b4",
+  "runs": true
+ },
+ "m-vave/fm-1/kidboy": {
+  "sha256": "d4c4fe43f2970b45a5be8a67c45a8206590da59b29ef6e96454cbdce836d959e",
+  "runs": true
+ },
+ "m-vave/fm-1/kist": {
+  "sha256": "6aa095ba393e6c8dfff5926d4d9b2ac9f72de3a6d484af64f128334716e338ec",
+  "runs": true
+ },
+ "m-vave/fm-1/launchparty": {
+  "sha256": "83b4a2ee4aa539c8946e8b9660a51b0bc6eff5abd1677fab0f3b55712429873e",
+  "runs": true
+ },
+ "m-vave/fm-1/lax-32": {
+  "sha256": "41018b3ca71e1c11712c0a38bc0c6cee8dcb4e91f6819d23b06c1caf6c66bbc4",
+  "runs": true
+ },
+ "m-vave/fm-1/lcd-4": {
+  "sha256": "a6b075028ed6241f97ee2ba83d981d5444bad76e88f7819fbbba5b467be44915",
+  "runs": true
+ },
+ "m-vave/fm-1/lila": {
+  "sha256": "ae9c5cb320336fd74fbe5617b8c114c6603b0af8f15797c887ccfb5776c0c2f6",
+  "runs": true
+ },
+ "m-vave/fm-1/local": {
+  "sha256": "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
+  "runs": true
+ },
+ "m-vave/fm-1/loom-8": {
+  "sha256": "4a5097646e0e6e902aef961c9fe91e83f0d71b92a73169a48b12a32f99ec0956",
+  "runs": false
+ },
+ "m-vave/fm-1/loom-fm-1": {
+  "sha256": "a27264e816a9768f0956fc0dda8b06ba6d29172157dc1517c8a0689fd2931731",
+  "runs": true
+ },
+ "m-vave/fm-1/luogu": {
+  "sha256": "82edd0e38f5234bdb1b58fca3b03d27d3ab8efdfc45da530ca68b1914d9afa46",
+  "runs": true
+ },
+ "m-vave/fm-1/m-pyre": {
+  "sha256": "aa6ed19b0cc13b703cfefb5fb972cb8e4f881a93894eba2d72944447e7430728",
+  "runs": true
+ },
+ "m-vave/fm-1/makohai": {
+  "sha256": "406ba0ea21db08093d218ed4f41db8d7ea5177be6808ca71a44f0c81f1eaac52",
+  "runs": true
+ },
+ "m-vave/fm-1/maku": {
+  "sha256": "b55d471fd179008511dfea032530750f0692d5be8eab263970f5c3c2162b53ea",
+  "runs": true
+ },
+ "m-vave/fm-1/mashine-4-mpe": {
+  "sha256": "0276a42e4fdd4280370e2f07470eaf220cc8336b08e1d0a03c5f1fa3f5a1ac9e",
+  "runs": true
+ },
+ "m-vave/fm-1/masif": {
+  "sha256": "64c8d8dd1a48189ad370e8e149107f69c44311659bac6bf88116634b61bd46ab",
+  "runs": true
+ },
+ "m-vave/fm-1/matryoshka": {
+  "sha256": "2cbcdc5e61a622ffa753e1c1af8f3ed24921317e8a19b1cfc2a72fd705b90b50",
+  "runs": true
+ },
+ "m-vave/fm-1/mc-1": {
+  "sha256": "cb0b5454d3e459da11489f73818d4537093907aa13adee0230f3404227a701e4",
+  "runs": true
+ },
+ "m-vave/fm-1/melisma": {
+  "sha256": "90beab995802d26149c21ada5fb154d5cee7c1010adbf1af9f8c6ea3b663bf05",
+  "runs": true
+ },
+ "m-vave/fm-1/mellodron": {
+  "sha256": "f10aebc1c9a72f95b320b6b02ee83e0216cc27f038c553f316bd9cf5b6b6da8b",
+  "runs": true
+ },
+ "m-vave/fm-1/melodee": {
+  "sha256": "8555dc54670a9e39b352e228cf5fb5ecc877fc2b702f19631f155dd85e58ba66",
+  "runs": true
+ },
+ "m-vave/fm-1/merthsloop": {
+  "sha256": "5444afd3c69c409352e1aed35a56205f13f11e60790de146593c4618a43f3528",
+  "runs": true
+ },
+ "m-vave/fm-1/miaou": {
+  "sha256": "99c8b16fe1b08fa1c470ba4307d55379c3027ccdd22f3f8cc3f3e4d2817d1217",
+  "runs": true
+ },
+ "m-vave/fm-1/midimon": {
+  "sha256": "8d13651e14a84a68107832de5d5fa569fa1b645a051745d8f6aed9356c254159",
+  "runs": true
+ },
+ "m-vave/fm-1/miku-fm": {
+  "sha256": "0c926d72262424c9a51ee3de7172882c28ede8af82ff14630a5dec94ef6d2c18",
+  "runs": true
+ },
+ "m-vave/fm-1/min-1": {
+  "sha256": "8d1a6f23708f92ac8146f4b8cd68f1e1ec9f542e8fcd2d8267834454159f3858",
+  "runs": true
+ },
+ "m-vave/fm-1/mini-tone": {
+  "sha256": "6e188e18052c67d3b2684781a35af3b0cf8a54ed7645e8c55e313fa143f0b9ca",
+  "runs": true
+ },
+ "m-vave/fm-1/mini-vision": {
+  "sha256": "a53432d8fa30b7e78337053ff7536a0488a74bdc915521513bb95260ef0c8e9f",
+  "runs": true
+ },
+ "m-vave/fm-1/mnm-1-galfaroth": {
+  "sha256": "d44011bf035314c037e16ab36a8e7895d9274732329e1d60e0bd94bd512eabf9",
+  "runs": true
+ },
+ "m-vave/fm-1/mocky": {
+  "sha256": "dbff5923cefe511aa11e138f190b15a1647aeb317e93bae7443b84506164a228",
+  "runs": true
+ },
+ "m-vave/fm-1/modelar": {
+  "sha256": "14de4b6efdc5550149fe745158b22929d13fcfa6268bc751ace7eb27f21ffeac",
+  "runs": true
+ },
+ "m-vave/fm-1/modular-1": {
+  "sha256": "8197e3e5acefb40f0d334ddd21ec216372cfe1c38cac31d9e922246d7d1fea53",
+  "runs": true
+ },
+ "m-vave/fm-1/modular-one": {
+  "sha256": "00e478b5e6001ce77fc6cdccf4dbf99406ad70868801a06f21a651936c30305a",
+  "runs": true
+ },
+ "m-vave/fm-1/monk-1": {
+  "sha256": "ccfcf945c129742af097a56e111fa6b49090f9753e0cd0b4c9e81f2e26e2fb77",
+  "runs": true
+ },
+ "m-vave/fm-1/mono2k": {
+  "sha256": "d04b5b1d9e00a5173ee92e30c41c10d309a8409feb895713a888e326139bdf4d",
+  "runs": true
+ },
+ "m-vave/fm-1/monohull": {
+  "sha256": "6ed6e01d76066f1e7cefae7b528822de89d62b77ca2e7470d7ce81ee0570a83c",
+  "runs": true
+ },
+ "m-vave/fm-1/moondaw": {
+  "sha256": "47b9e58ac3a6b3b4796c9aa3fffecd1b3375cb5c53ceebc119ffc1d34c55cc13",
+  "runs": true
+ },
+ "m-vave/fm-1/mope-1": {
+  "sha256": "fe51bcf00364b86b4fea8f23f602b7213f16df1a079d6e5de3b09ae25670520e",
+  "runs": true
+ },
+ "m-vave/fm-1/more-chords": {
+  "sha256": "94860e05c005b5d41a314c265d882d8fd3b6a32c438b02a1c2c3c9eb2b918ff2",
+  "runs": true
+ },
+ "m-vave/fm-1/morse": {
+  "sha256": "76b0c2a02927fb88cec2f51a557a4e392b23210e4bbd93e5ba29c48a26bd92d5",
+  "runs": true
+ },
+ "m-vave/fm-1/mucke-fm": {
+  "sha256": "097ff9165debadb076979f66b4dac9dc966ec57f7037c8b0e9d8e227ae223024",
+  "runs": true
+ },
+ "m-vave/fm-1/mutable-dreams": {
+  "sha256": "732081bd3a85aa4b631b1706f66cb60832e943bfd8c305108fc7dee1d077dab2",
+  "runs": true
+ },
+ "m-vave/fm-1/mycelium": {
+  "sha256": "9aa2802a0ac07f412e36c079c8034820b7405e3477468d0b3cfc7fd3f93e0da8",
+  "runs": true
+ },
+ "m-vave/fm-1/ncc-novation-circuit-companion": {
+  "sha256": "d71b14e9dc066033b0646a2e8fff3722d98e1185cc40cf4a262183ffab04c3ca",
+  "runs": true
+ },
+ "m-vave/fm-1/nesynth": {
+  "sha256": "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a",
+  "runs": true
+ },
+ "m-vave/fm-1/niagara-drift": {
+  "sha256": "45810215988134220278a0dcd8ef397ad580c28d1a84e925cd5d391f1b421f59",
+  "runs": true
+ },
+ "m-vave/fm-1/nightfall": {
+  "sha256": "8e72edc5d894b99efc556d20e64dfe4ea2bb59877920c5314d9befbf3f612be8",
+  "runs": true
+ },
+ "m-vave/fm-1/no-man-sky-fm": {
+  "sha256": "3633c4ff4955ab107df2bec30919017ab40c02469d8e922f64f8b9963db623f0",
+  "runs": true
+ },
+ "m-vave/fm-1/noiz-demons": {
+  "sha256": "c5607f06ff33288c92be1ba24a226d9c7b4ab1643aa82ecc994462ff036cc35a",
+  "runs": true
+ },
+ "m-vave/fm-1/norilsk": {
+  "sha256": "a354ab1552fb28545feff52a4085d57d3d6c769137000402c8be86c6224b6797",
+  "runs": true
+ },
+ "m-vave/fm-1/notesorcery": {
+  "sha256": "2a47080c14038709f396447dfaf55b32686d818b0d0f348f212c2a7312431e57",
+  "runs": true
+ },
+ "m-vave/fm-1/nu-metal-skratchmaster-pro": {
+  "sha256": "ab42db973da1ddbfd23e14362a760ce79c1f4270e28dd16430c2b49dd2478b08",
+  "runs": true
+ },
+ "m-vave/fm-1/obervave": {
+  "sha256": "17724f28fec093f7a21a126a535b46126c6e090ed98a0b8bc83751493201f6a3",
+  "runs": true
+ },
+ "m-vave/fm-1/obssynth": {
+  "sha256": "8af5e97d10e766172601bae9e12f0fcc014db200ccd36ef1cc696fb75cf0b4da",
+  "runs": true
+ },
+ "m-vave/fm-1/offworld": {
+  "sha256": "706fa581bef65e3fe346c5bfdb3f62aea2e1d71d86d0df22cf3fbc1e5a4bb0d9",
+  "runs": true
+ },
+ "m-vave/fm-1/openifw-fm1": {
+  "sha256": "eee0eb4f134389919779fcea5c2779d35f938359df3e297fb48b0810a68e0f8f",
+  "runs": true
+ },
+ "m-vave/fm-1/oplbox": {
+  "sha256": "2b1576873d3eb2e5d0929169e1a3c6618e98e28afb1aa9a9ddba4c5e4db49500",
+  "runs": true
+ },
+ "m-vave/fm-1/opn-1": {
+  "sha256": "629394e97c3878eb9a7ffec2338a7191c452e6c2337d04669902e6f863f75739",
+  "runs": true
+ },
+ "m-vave/fm-1/optimist": {
+  "sha256": "90f027ba91e2604ed937f5b241545963802738598e1f54df7dcb4497dc57e449",
+  "runs": true
+ },
+ "m-vave/fm-1/orbit": {
+  "sha256": "6f6c73e86807f2b9c96402c5cc9aac2f1024417d4ebd4763568e098fbb30d791",
+  "runs": true
+ },
+ "m-vave/fm-1/organvave-1": {
+  "sha256": "9f5596b511a5c1dcd202348cf10668f8957a5e300183558aee220ec8c84b221d",
+  "runs": true
+ },
+ "m-vave/fm-1/oxide-fm1-oxide": {
+  "sha256": "dfe29057589bda1f0beda074c8a2956d6af0202766a521b74d4567e5ab299fb2",
+  "runs": true
+ },
+ "m-vave/fm-1/paleotone": {
+  "sha256": "3bc66cb6d1d1b7ebb1bc4c4ec47b0ed0d20625fef4cb258eb521a07beff0edbe",
+  "runs": true
+ },
+ "m-vave/fm-1/patchwerk": {
+  "sha256": "c8d0f861dc7104f59106a3bd80c32b7b7e3e859790d5cbe1a360cb9845d575d1",
+  "runs": true
+ },
+ "m-vave/fm-1/penumbra": {
+  "sha256": "e61ce0d515ce7de1e507b2b745bb6e0343f0b1a21992c283783126500843091c",
+  "runs": true
+ },
+ "m-vave/fm-1/perf-1": {
+  "sha256": "3e15407ffdbc12b323cb9a81d77672aa57e0622f4f88157c795231e63c38ba47",
+  "runs": true
+ },
+ "m-vave/fm-1/perilcrosser": {
+  "sha256": "5c5796b27c833b221cf20573719462eae725c22c4036dbbfc0cf265483e0bfef",
+  "runs": true
+ },
+ "m-vave/fm-1/picovave": {
+  "sha256": "936e6924cf802366f54dc2fa3062d079094d39698f4ef9ccb2287fee6c41dff3",
+  "runs": true
+ },
+ "m-vave/fm-1/pigeon": {
+  "sha256": "a6cbb4fbd80baa38eb99400bb4bef5ddd5d4167024a8342189a07bc6b8861bed",
+  "runs": true
+ },
+ "m-vave/fm-1/pocket-band": {
+  "sha256": "9d81e724daac58cf5885c9d43305b49593461798137092bf69ad90771a41176d",
+  "runs": true
+ },
+ "m-vave/fm-1/polly": {
+  "sha256": "10bdeb9fdb7800397167fd55d068b3e1b2ddbef6c6f4378628c1ea42b039a15b",
+  "runs": true
+ },
+ "m-vave/fm-1/prysm": {
+  "sha256": "465c575c540b777c2f3e323e800fef5e6aa18d9d4d29cb84ea0cb3664a6d959d",
+  "runs": true
+ },
+ "m-vave/fm-1/quadro": {
+  "sha256": "b728b64dfca66baf4a00f64b1fb92f9e406e0432a34a0f4bba8ecfa8ce86258e",
+  "runs": true
+ },
+ "m-vave/fm-1/rainbow-mode": {
+  "sha256": "287cd8e472e790f63ab7dad486047565d434d7cfdaa45d3e0cb1eb3bde85f9e2",
+  "runs": true
+ },
+ "m-vave/fm-1/rambeaver": {
+  "sha256": "045f7386e5a33efbb1b544d5a3e34aafa4d3a4b33a133312080cbaec4126c79f",
+  "runs": true
+ },
+ "m-vave/fm-1/rave-fm-2": {
+  "sha256": "b43f7b4bdcae43d4eb9fc51f3870c2d7b32f3db642012384bcffb796020e38e8",
+  "runs": true
+ },
+ "m-vave/fm-1/ravel": {
+  "sha256": "19a6d336a5bb3a1ff75cd4a539c9143ab3880ef5c852ad3c3194d0b26692216f",
+  "runs": true
+ },
+ "m-vave/fm-1/rdpno": {
+  "sha256": "027b012336afd35d65aeb1dc6f8acaf4e8aba17e08f66d6cb9d0e8aea1e576a4",
+  "runs": true
+ },
+ "m-vave/fm-1/red-mass-vampire-os": {
+  "sha256": "3ed689e102facb29db4f6aa742dfffd17982326bc63e5edc0135e8d26a40645b",
+  "runs": true
+ },
+ "m-vave/fm-1/retrodash": {
+  "sha256": "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
+  "runs": true
+ },
+ "m-vave/fm-1/revo": {
+  "sha256": "73308ff8f1bab7c6d9c36a0eb6a74e16c2b69a757ddcca559bf12411daab5736",
+  "runs": true
+ },
+ "m-vave/fm-1/rom-1": {
+  "sha256": "8f16624b4a07d72aad41ba85322173c143d0c5dbf11c9b13020c7378407aadca",
+  "runs": true
+ },
+ "m-vave/fm-1/s1vave": {
+  "sha256": "2139328149f91b877e87d8ba701899fa74e6548034f6156d94fc9098ef56c5e8",
+  "runs": true
+ },
+ "m-vave/fm-1/saadet": {
+  "sha256": "593632e0699163fef3df6d498b65a1f869c7daa726f149f6c503d383e73f5052",
+  "runs": true
+ },
+ "m-vave/fm-1/sardab": {
+  "sha256": "f8eaf0b27c35ecc9ded8e319d7a977a3f8615275ec2c3cb4d44b9ed1e939620d",
+  "runs": true
+ },
+ "m-vave/fm-1/satie-1": {
+  "sha256": "1714f65080b5f3adef44afa84b3287b2a06f2e3299d8f709b0d5fff0f6cc1d46",
+  "runs": true
+ },
+ "m-vave/fm-1/scintilla": {
+  "sha256": "43454d6763e3f1726a76d157ab962014f7d1a13c494aa194b3c159b671d32aa9",
+  "runs": true
+ },
+ "m-vave/fm-1/selva1": {
+  "sha256": "cd4b8f82764beb3c71d065805c43cbba6c4217ab7b2607cceaf88cf0d0cf2461",
+  "runs": true
+ },
+ "m-vave/fm-1/seq-1": {
+  "sha256": "f72627203223a4b99bd1fa5a5e09ecf933f11701f05d75f41183f3c6f87c54a7",
+  "runs": true
+ },
+ "m-vave/fm-1/seq-4": {
+  "sha256": "c6b9d7c485aca697527dc6dfac508397a191ab76af178f76b668b37b64d42107",
+  "runs": true
+ },
+ "m-vave/fm-1/shifl": {
+  "sha256": "44b02850e54ec2b0279a257f6a1af432b7fe6071a4af33418cdb60be1190ac07",
+  "runs": true
+ },
+ "m-vave/fm-1/shine-on": {
+  "sha256": "456cb84a65db94db3ecdc3a6295fce9e6d25bf08c24e10721c3b973456cf21a2",
+  "runs": true
+ },
+ "m-vave/fm-1/sid-1": {
+  "sha256": "22b9e3d7f517da612926534f322504c82dda61c8f7af571dfa91f099283d1629",
+  "runs": true
+ },
+ "m-vave/fm-1/sidou": {
+  "sha256": "d6fab082c8f8da12338f4d819e49ebfadc966e0d555d32cf954dcba92fcf6570",
+  "runs": true
+ },
+ "m-vave/fm-1/simurgh": {
+  "sha256": "aa91ba8128ef724aee68f6415800d3862856b7b34afac7364e1da6b8dee022d5",
+  "runs": true
+ },
+ "m-vave/fm-1/sizhu": {
+  "sha256": "f449b88e10ae97944ef5362a1a80df6fef5f7b8bb2473b2258eaf9e48cfb1bcb",
+  "runs": true
+ },
+ "m-vave/fm-1/skiff": {
+  "sha256": "a1823a4dc42b130fb7b29272fc093610a21dca7dead790c1bfa387c8852a1d8e",
+  "runs": true
+ },
+ "m-vave/fm-1/sloop": {
+  "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
+  "runs": true
+ },
+ "m-vave/fm-1/sloop-alg": {
+  "sha256": "3017149d3de8e4b324b5bb1629bf30fc1b0b7745627e23927fa543b4626e8ee9",
+  "runs": true
+ },
+ "m-vave/fm-1/sloop-dx7-banks": {
+  "sha256": "a54e9d815db8502565023b11977f83da2fa9bcbdf824ee64ec67d81d601e4cd3",
+  "runs": true
+ },
+ "m-vave/fm-1/sloop-floyd-fm": {
+  "sha256": "7eb5f44a150fcf5ff08f278c8658a47d88e829f50b7a1df82cf8f8c604fff9b3",
+  "runs": true
+ },
+ "m-vave/fm-1/sloopdx": {
+  "sha256": "286ef5db0b3c683b6a4994cce921d467a338b904b82fe34a94a200eadf48fc16",
+  "runs": true
+ },
+ "m-vave/fm-1/spampy": {
+  "sha256": "8a3ffcd65934e89c0c29d32f3a39a1b4f5c6336c93ac1140234a498e81a36dac",
+  "runs": true
+ },
+ "m-vave/fm-1/speak37": {
+  "sha256": "3441ba1d65a3be72adcd89e144571eb483beb0a310ea992841100e26c163c476",
+  "runs": true
+ },
+ "m-vave/fm-1/spellbox": {
+  "sha256": "b4b3f5ca96c4f7f5971586e9ada95cc343d789a8d4b3761b832c39f0920a4c05",
+  "runs": true
+ },
+ "m-vave/fm-1/splitmilk": {
+  "sha256": "e8a02e0c174f466e8ad8f987a764d0caa2836f8a97c9ccb465e6c5054a68a22c",
+  "runs": true
+ },
+ "m-vave/fm-1/sq-80-for-fm-1": {
+  "sha256": "3ecaaf82c9f7fc477ee09eec38c58ee0988df7ccec0aebe6b66a04c48f124768",
+  "runs": true
+ },
+ "m-vave/fm-1/switch-blade": {
+  "sha256": "ac019cb5b67ba4ef3f5bf9e25854be1c18c8b82fc765256901e01805460edd91",
+  "runs": true
+ },
+ "m-vave/fm-1/sy1": {
+  "sha256": "8a067ea3fb728775ec1e18c12132962fe4629c8f195e2243992852ff3c791a1f",
+  "runs": true
+ },
+ "m-vave/fm-1/synthesthetic": {
+  "sha256": "993e4e45f660db226d5e2703cf5ee1928b09893184a68b73397b459ea0be0bda",
+  "runs": true
+ },
+ "m-vave/fm-1/tastywaves": {
+  "sha256": "b94d8e4b118ced2aa78c31a19119f5e538f58165aa8d9146a473c57e58d9dcad",
+  "runs": true
+ },
+ "m-vave/fm-1/tater-for-coralflower-8-0-1": {
+  "sha256": "c29cc61ff30b17644d7a3682da9b57ea73654ed958a0da32567a2eae26004ab8",
+  "runs": true
+ },
+ "m-vave/fm-1/tater-for-sloop-2-8-5": {
+  "sha256": "f290b1121f042825d2777762942ffc08c6d4326989db5f0da5ca714e01cf4963",
+  "runs": true
+ },
+ "m-vave/fm-1/tessera": {
+  "sha256": "8c4f3b60269fe2ecda36115f2b905e74da9f439cb4a9f4a8e978f60cef56fb42",
+  "runs": true
+ },
+ "m-vave/fm-1/therefmb1rth": {
+  "sha256": "5f9182ee31762088ab01dc6bc00913e6705b896c97182c09221cd3bd29fcb031",
+  "runs": true
+ },
+ "m-vave/fm-1/tonic": {
+  "sha256": "7480de7f5cdbd47bd6dbbcc039d06639ca87ab611795942b15ff88781c579034",
+  "runs": true
+ },
+ "m-vave/fm-1/transitfm1": {
+  "sha256": "3ba8541031b2973c6aec07dc91ff4d9499ae8c51658c6093c5e334e77979f668",
+  "runs": true
+ },
+ "m-vave/fm-1/tribe": {
+  "sha256": "daa953ea5c37a5612d6db6f508a86879a79214768acc79d6ae04f2e0b93b6f6b",
+  "runs": true
+ },
+ "m-vave/fm-1/trio": {
+  "sha256": "b72d6f81095e86e9aad0622c4466619aba77bbe2885373cfac0cf9e381b72764",
+  "runs": true
+ },
+ "m-vave/fm-1/trireme-fm-1": {
+  "sha256": "9e7028d1d65398aa6d7f2c883a95b6dbe7ded4f0cbaaf88197c81684d347fded",
+  "runs": true
+ },
+ "m-vave/fm-1/trumpagotchi": {
+  "sha256": "bc4b2be1ec2646ca0f0de081642d0e6ad583c6ec5967cf3ad198dbdadab29cdc",
+  "runs": true
+ },
+ "m-vave/fm-1/tuna": {
+  "sha256": "a1da7d8d19d9a9c9b7d5e81df05fbb6b7355406e3e03d333e7d5c2ae89d44c09",
+  "runs": true
+ },
+ "m-vave/fm-1/unholyunion": {
+  "sha256": "025bec05d71da1b106ecb05d52e165ea6592812e92209cfe2626278047f7abba",
+  "runs": true
+ },
+ "m-vave/fm-1/uta-box": {
+  "sha256": "4a5d90c0b142bdcd5fffd0ba03d5d8370411ccab7fd8739e4fe989b57d817296",
+  "runs": true
+ },
+ "m-vave/fm-1/veffbox": {
+  "sha256": "ef6fab94b8988ee3ef7b14d78c2b3af289758d76b0ff1850bb56f3ca50d40cf9",
+  "runs": true
+ },
+ "m-vave/fm-1/videodrome": {
+  "sha256": "fb69b4311790eb7ec09498be16ae2b71bd681840e221c0d8cfdb26fb5f9a2928",
+  "runs": true
+ },
+ "m-vave/fm-1/vnl-1": {
+  "sha256": "1f065557fe696da781606e3428d535b7dcd37fdf02ce5577713534c3360f0232",
+  "runs": true
+ },
+ "m-vave/fm-1/volna": {
+  "sha256": "39c342dae27d3fcefcf1f2bff3035d1ae1b22a04d6ae980b9bf9506fe5ebfc04",
+  "runs": true
+ },
+ "m-vave/fm-1/waveloop-fm-1": {
+  "sha256": "e9529deb7ff626ee64b08fe06a550e39cd2a99c3cc1697bfcb65828f030cf22d",
+  "runs": true
+ },
+ "m-vave/fm-1/winampfm": {
+  "sha256": "32a78b18132be64b83557886f9fc1c8c4419adb8932a2b8bc83bb5fb7e681b0b",
+  "runs": true
+ },
+ "m-vave/fm-1/x0x": {
+  "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
+  "runs": true
+ },
+ "m-vave/fm-1/x0x-rmx": {
+  "sha256": "b343c135779c1de933d655236b14628103816036e170d65faed706aba620dcaa",
+  "runs": true
+ },
+ "m-vave/fm-1/zen-1": {
+  "sha256": "e3c51c045b1a763b6d16d2a7e783289ee874b25790e9010c0a5a084ddb65a125",
+  "runs": true
+ },
+ "m-vave/fm-1/zp12": {
+  "sha256": "3e37b14b43566baf3e0bf18e31266a504b63ec3b1e4d127e1138c5ec9ed4a386",
+  "runs": true
+ },
+ "m-vave/smk-37/amb-1-for-the-smk-37": {
+  "sha256": "9710aebf5f4090dc6b8915a99672174f77aba46d95ef830635a23d834192ef12",
+  "runs": true
+ },
+ "m-vave/smk-37/big-beat-studio-bb-37-telegram-101": {
+  "sha256": "af757a80085752ffc7735ac5f954aa13735935f938abcc5d65c0846d1dc04e87",
+  "runs": true
+ },
+ "m-vave/smk-37/choralroot-for-the-smk-37": {
+  "sha256": "6491c6eec00a8dd9ba59bffc61d42dc2e7cfc35453a2b4a38e810ede88686a5f",
+  "runs": true
+ },
+ "m-vave/smk-37/fomni-for-the-smk-37": {
+  "sha256": "d99cabd903362d6c5bd05065a63f1cd052eac68f59503d8c7505d630e5ddf7eb",
+  "runs": true
+ },
+ "m-vave/smk-37/ghoulbox-for-the-smk-37": {
+  "sha256": "a8a84a4577841653d02e35566db52dd8c97c54e38dda5746bbe5ba3b5061d409",
+  "runs": true
+ },
+ "m-vave/smk-37/makkuro37": {
+  "sha256": "3d5889aa42e510e87d30909b4f225307a9a98309afe62ecc538a247e8fe9f946",
+  "runs": true
+ },
+ "m-vave/smk-37/maku37": {
+  "sha256": "568e10bfba8beb2cb1223f29586d2d2b370141dd770efe3ff28d75bae162a944",
+  "runs": true
+ },
+ "m-vave/smk-37/orbit-for-the-smk-37": {
+  "sha256": "112fb18529eafc727be86a88d254d566eef892f4ff1a87cbd660375b68b87065",
+  "runs": true
+ },
+ "m-vave/smk-37/polly-for-the-smk-37": {
+  "sha256": "b56d1940efbc7977de849da595665d13b3a6002ee1107ead9906a1a254b38fbe",
+  "runs": true
+ },
+ "m-vave/smk-37/rainbow37": {
+  "sha256": "f38e0973ed79be1030a5fcda3aa6b950a456f0e11cd4c5a51b1602912ace7ff7",
+  "runs": true
+ },
+ "m-vave/smk-37/sloop-pro": {
+  "sha256": "be1af47399b351a3c8e1147d9afe091199b5bc9c951db4515a2459f6ff7de61d",
+  "runs": true
+ },
+ "m-vave/smk-37/snoop37": {
+  "sha256": "54d133d8f2b2a8e66b832e65e6be597a10e6be58fc83c7332f2c2743b3b84b9c",
+  "runs": true
+ },
+ "m-vave/smk-37/winampfm-for-the-smk-37": {
+  "sha256": "73e4ad86d141d10102e665ea95776ddbd4a1c66e661fa5be31fa05b2fa7820e9",
+  "runs": true
+ },
+ "m-vave/smk-37/x0x-for-the-smk-37": {
+  "sha256": "1cd132eb5db3b70f7b5fcde7175a262569d3ee087460a1acd0fb425f0905b53b",
+  "runs": true
+ }
+}

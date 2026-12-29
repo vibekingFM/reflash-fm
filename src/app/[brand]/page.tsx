@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DeviceGrid } from "@/components/MyDevices";
+import { DeviceGrid } from "@/components/DeviceTile";
+import { PageHead } from "@/components/PageHead";
 import { brands, getBrand, popularDevices } from "@/lib/catalog";
 
 // Only the pages built ahead exist, so unknown slugs return a real 404.
@@ -29,25 +29,20 @@ export default async function BrandPage({ params }: { params: Params }) {
   if (!brand) notFound();
   return (
     <>
-      <p className="crumbs">
-        <Link href="/">synthcoders.com</Link> / <Link href="/devices">Devices</Link> / {brand.name}
-      </p>
-      <section className="pt-4">
-        <h1 className="m-0 text-4xl font-semibold tracking-tight">{brand.name} custom firmware</h1>
-        <p className="mt-3 max-w-[65ch] text-lg text-fg-2">Pick a {brand.name} device to see its firmwares, mods and tools.</p>
-      </section>
-      <DeviceGrid
+      <PageHead crumbs={[["/devices", "Synths"]]} title={`${brand.name} custom firmware`} here={brand.name} />
+      <div className="mt-10 max-sm:mt-7">
+        <DeviceGrid
         choices={popularDevices()
           .filter((x) => x.brand.slug === brand.slug)
           .map(({ device }) => ({
             key: `${brand.slug}/${device.slug}`,
-            brand: brand.name,
             name: device.name.startsWith("Various") ? "Other devices" : device.name,
             form: device.form,
             firmwareCount: device.firmwareCount,
             toolCount: device.count - device.firmwareCount,
           }))}
       />
+      </div>
     </>
   );
 }

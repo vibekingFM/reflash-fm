@@ -16,6 +16,8 @@ const eslintConfig = defineConfig([
     ".open-next/**",
     // fm1-emu, copied as built (scripts/sync-emulator.mjs):
     "public/emu/**",
+    // parts of files, put into that copy by the same script:
+    "scripts/emulator/**",
     ".wrangler/**",
     "cloudflare-env.d.ts",
   ]),

@@ -41,7 +41,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Entwurf `magazin/m1-zeitung-ressorts.png`). Der Finder oben fällt weg (gefiel nicht). Oben keine
   Zeitungsüberschrift („The Weekly“ abgelehnt), sondern ein Claim, der Besucher ins Thema holt:
   „The biggest firmware inventory / for your music gear.“ (Konstante `CLAIM` in `StartPage.tsx`,
-  vom Inhaber am 2026-12-04 so vorgegeben). Davor: „Same hardware. / New instrument.“, gewählt
+  vom Inhaber am 2026-12-04 so vorgegeben; auf der Vorschau vom 2026-12-25 ersetzt, siehe dort). Davor: „Same hardware. / New instrument.“, gewählt
   aus vier Vorschlägen (verworfen: „Teach your synth new tricks.“, „Your gear can do more than the
   box says.“, „Flash it. Play something nobody sold you.“). Darunter Geräte-Ressorts als Leiste (Meine Geräte zuerst, dann beliebte), die die
   ganze Seite zur Ausgabe dieses Geräts machen; Titelgeschichte links, „This week“-Liste rechts;
@@ -212,6 +212,103 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   `src/lib/layouts.ts` bei jedem Gerät. Branch `geraete-zeichnungen`.
 - **[entschieden]** „All devices“ sortiert nach Beliebtheit (Anzahl Firmwares und Nutzer), die
   wichtigsten oben; die Seite soll nicht wie ein Fremdkörper wirken.
+- **[verworfen]** 2026-12-25 Entwurf 5 (große farbige Bühne, der Synth als Hauptdarsteller). Inhaber: „unintuitiv“, es „soll
+  übersichtlicher und einfacher zu bedienen sein und praktischer“.
+- **[verworfen]** 2026-12-25 Entwurf 6 (neu erfundener Katalog als Nachbau). Inhaber: „echt kacke“, er will „von der ursprünglichen
+  Website eine verbesserte Version, Design und intuitiver“, „anhand eines Beispiels“. Also keine neue Seite mehr erfinden.
+- **[Vorschau]** 2026-12-25 Die heutige Seite verbessert, im echten Code, nach dem Vorbild von Modrinth (dort sieht man nur Mods für
+  die eigene Spielversion, hier nur Firmware für den eigenen Synth). Logo, Farben, Schrift, Zeichnungen, Inhalte und alle Funktionen
+  bleiben. Branch `claude/clever-mccarthy-xg8xy2`, Vorschau:
+  https://claude-clever-mccarthy-xg8xy2-synthcoders.grassinger-moritz.workers.dev. Live erst nach dem Ja des Inhabers.
+  - Startseite: Synth antippen, darunter Reihen nach Art („Grooveboxes“, „Self-playing“ …) nur für diesen Synth. Der runde Knopf
+    auf dem Bild spielt sofort. Ein Tipp auf einen anderen Synth wechselt; wer mehrere gespeichert hat, bekommt ihn dazu.
+  - Eine einzige Suche, oben auf jeder Seite, eigene Synths zuerst. Sie versteht Alltagswörter („relaxing“, „drums“).
+  - Liste: Filter links (am Handy als Knopfreihe), je Firmware rechts „Play“ und „Install“. Die vielen kleinen Symbolknöpfe
+    sind weg; Anleitung, Video, Editor usw. stehen mit Namen auf der Seite der Firmware. Zurück behält Filter und Stelle.
+  - Firmware-Seite: Name, Play, Install und Herz oben, daneben Bild, Fakten, Details und Links ohne Scrollen.
+  - Play-Seite: erst der Synth, dann die Art, statt aller 288 auf einmal.
+  - Am Handy steckt der Hell-Dunkel-Schalter im Menü, damit Suche, eigener Synth und Menü immer in die Zeile passen.
+  - Sichtbar heißt es überall „Synths“ statt „Devices“; ein Wort je Art, einzeln wie als Gruppe („Self-playing“ statt „Generative“).
+- **[wichtig]** 2026-12-25 Inhaber zur aufgeräumten Seite: „ganz cool“, aber „unübersichtlich, weil es gibt da keine Tiefen“. Er will eine
+  Plattform („wie löst es zum Beispiel Smithery?“): wissen, was man machen will, schnell zu allem kommen, Guides, selbst erstellen
+  mit unserem Skill, bewerten und die Bewertungen sehen.
+- **[Vorschau]** 2026-12-25 Umbau dazu, auf demselben Branch und derselben Adresse. Was von wem gelernt ist:
+  - Drei Ebenen auf jeder Seite (Patchstorage, Modrinth): dunkles Petrol-Band oben, heller Grund, weiße Karten mit Schatten. Im Code
+    `.stage`, `.on-stage`, `shadow-card`, `shadow-lift`; Seitenköpfe kommen aus `PageHead`.
+  - Startseite: Synth wählen, darunter vier Wege (im Browser spielen, eine finden, selbst machen, Guide lesen), eine nummerierte
+    Bestenliste mit einer großen Firmware (Patchstorage), die Arten als farbige Kacheln (Spotify, vom Inhaber gemocht), Neues, am besten
+    Bewertete, „Make your own“, Guides. Die zehn gleich aussehenden Reihen sind weg.
+  - „Make your own“ (`/build`, früher „Build“): Synth, Ausgangspunkt und Idee wählen, daneben entsteht der Text für die KI
+    (Hugging Face: erst fragen, was man will). Er installiert nur den Skill `synth-firmware`, dann fragt die KI. Von jeder
+    Firmware-Seite führt „Want it different?“ mit dieser Firmware dorthin.
+  - Bewertungen: ein Stern heißt überall nur noch „von Besuchern bewertet“, in eigener Farbe; GitHub-Zahlen tragen das GitHub-Zeichen.
+    Abstimmen im Kopf der Firmware-Seite, in der Liste und neu neben dem Player. Reihe „Rated best by visitors“ und Sortierung „Top
+    rated“, gewichtet, damit eine einzelne Fünf nicht gewinnt.
+- **[wichtig]** 2026-12-25 Inhaber zum Umbau: „die Richtung ist auf jeden Fall sehr gut“, aber „sloppig, von den Schatten und dem
+  Hover-Effekt“. Er will es „viel cleaner“, „Apple-Style“, minimalistisch und modern, auch auf den Unterseiten. In der
+  Detailansicht war „das auf der Originalseite viel besser“: „da kann man es auch gleich testen“. Animationen „clean, subtil“.
+- **[Vorschau]** 2026-12-25 Überarbeitung dazu, Aufbau und Wege bleiben. Was seitdem gilt:
+  - Schatten nur an dem, was über der Seite schwebt (Menüs, Dialoge). Karten sind Flächen, Listen haben Linien. Beim Zeigen ändert
+    sich nur Farbe oder das Bild rückt leicht näher, nichts hebt ab.
+  - Dunkel ist nur, wo Musik läuft: die Bildschirme, der Player und eine Bühne auf der Startseite. Unterseiten sind hell.
+  - Detailseite wieder wie im Original: Bildschirm groß links, Fakten und „Install“ rechts. „Play it here“ startet den Synth genau
+    dort, wo das Bild war, ohne neue Seite. Takt, Farben und MIDI stehen hinter „Settings“.
+  - Ein Satz Bausteine für alle Seiten: Knopf, Auswahlmenü, Umschalter, Kachel, Seitenkopf (`globals.css`, `src/components`).
+  - Bewegung: unter 300 ms, nur nach einem Klick. Das Bild einer Firmware wandert von der Liste in ihre Seite. Wer im
+    System weniger Bewegung eingestellt hat, sieht keine.
+- **[wichtig]** 2026-12-25 Inhaber dazu: „die Richtung ist auf jeden Fall gut. Viel besser.“ Er will: beim Spielen „gar nicht
+  drücken muss oder nur einmal“, die Infos übersichtlicher, „dass keine Information verloren geht“, „Make your own“ viel
+  kürzer („einfach kopieren, danach seinen Prompt einschreiben“), alles fürs Handy optimiert.
+- **[Vorschau]** 2026-12-25 Zweite Runde dazu:
+  - Einmal drücken und der Synth läuft, mit Ton: Der Druck auf „Play“ öffnet den Ton schon auf unserer Seite, der Emulator
+    übernimmt ihn (`src/lib/player.ts`, `scripts/sync-emulator.mjs`). Safari und iPhones erlauben Ton nur in diesem Moment.
+    Wer eine Spielseite direkt öffnet, drückt irgendwo auf den Synth oder eine Buchstabentaste. Danach spielt die
+    Computertastatur sofort. Beim Zeigen auf „Play“ lädt der Player schon vor.
+  - Detailseite: Ein Druck aufs große Bild spielt, die Ecke vergrößert. Rechts nur Name, Satz, Sterne, Install und die
+    Eckdaten. Darunter Reiter: „What it does“ (Fakten als Karten, alle Links), „Buttons“, „Install“. Der Install-Knopf öffnet
+    den Reiter, damit die Warnung vor dem Flashen auch beim Installer des Makers zuerst zu sehen ist.
+  - „Make your own“ ist eine Karte mit dem echten Text: Kopieren, einfügen, Idee dazuschreiben. Alles andere steht
+    zugeklappt unter „Good to know“. Die Startseite zeigt dieselbe Karte.
+- **[wichtig]** 2026-12-25 Inhaber zur zweiten Runde: Die Auswahl weiterer Synths ist am Handy „ein bisschen unintuitiv, das checkt
+  man nicht“. Der Satz „Biggest custom firmware inventory for your music gear“ ist „noch nicht so geil“. „Most popular“ soll am
+  PC weniger Platz nehmen, lieber zwei Kategorien. „Du schreibst viel zu viel Text überall hin“: Texte sollen nur sagen, was nötig
+  ist. Die Settings unter dem Synth sind unintuitiv. Die Buchstaben der Tastatur sollen auf den Tasten des Emulators stehen, schön
+  und ein- und ausblendbar, in den Settings oder mit eigenem Knopf. „Du redest immer von White und Black“: Die Tasten des FM-1
+  sind nicht weiß und schwarz.
+- **[wichtig]** 2026-12-25 Inhaber: Wenn der Ton im Player bricht, soll er „automatisch, außer man schaltet das aus, das gleich
+  upgraden, damit das nicht buggt klingt“, statt eine Warnung mit Knopf zu zeigen.
+- **[Vorschau]** 2026-12-25 Dritte Runde dazu:
+  - Ein Synth wird an genau einer Stelle gewählt: Das Fenster „Which synth do you have?“ zeigt alle auf einmal, nach Hersteller, ein
+    Druck wählt und schließt. Am Handy kommt es von unten, die Startseite zeigt dort nur „Your synth“ mit „Change“. Mehrere eigene
+    Synths gehen über „I have more than one“. `/devices` zeigt dieselbe Liste als Seite.
+  - Startseite: „Turn your synth into a new instrument.“ Darunter am PC zwei Spalten, „Popular on the …“ und „New for the …“.
+  - Texte: höchstens das Nötige, einfache Wörter. Listenzeile bis 70 Zeichen, Satz auf der Seite bis 120 (`docs/BESCHREIBUNGEN.md`).
+    Beim FM-1 heißt es „lower keys“ und „upper keys“, nur der SMK-37 hat weiße und schwarze.
+  - Player: Die Buchstaben stehen auf den Tasten und leuchten beim Drücken. Sie richten sich nach der Tastatur (deutsch Z und Y, Ö
+    und Ä), dafür liest unsere Kopie des Emulators den Platz der Taste statt des Zeichens. Knopf „Hide letters“ unter dem Synth
+    und Schalter in den Settings. Die Settings sind eine Karte mit Farbpunkten und Schaltern; sie bedienen die versteckten
+    Knöpfe des Emulators, der sich alles selbst merkt.
+  - Bricht der Ton, zieht der laufende Synth nach einer Sekunde in einen größeren Audio-Puffer um, ohne Neustart und ohne dass
+    etwas verloren geht (`scripts/emulator/sound.js`, `move.js`; etwa 13 ms mehr Verzögerung, im Browser gemerkt). Safari
+    und iPhones erlauben das erst beim nächsten Druck auf den Synth. Reicht das nicht, kommt für diesen Besuch ein noch größerer.
+    Ist das Tempo des Chips schuld, startet der Synth in den ersten 25 Sekunden mit einem passenden neu; danach fragt eine kurze
+    Zeile. Ein gewähltes Tempo gilt nur für diese Firmware. Schalter in den Settings: „Fix crackling sound“.
+  - Ein Play-Knopf steht nur dort, wo etwas läuft. `scripts/player-check.mjs` startet jedes neue Paket täglich einmal im Kern des
+    Emulators; hält es an, fehlt der Knopf, bis eine neue Version läuft. Zeigt es nur eine Fehlermeldung oder nichts, steht es in
+    `corrections.json` unter `noPlay`.
+- **[wichtig]** 2026-12-25 Inhaber: „Hide and Show Letters ändert irgendwie nichts, mir werden da nie Letters angezeigt.“ Und beim
+  Seitenwechsel sollen „so kleine Übergangsanimationen“ kommen.
+- **[Vorschau]** 2026-12-25 Vierte Runde dazu:
+  - Browser behalten die Player-Dateien einen Tag. Ihre Adresse trug nur die Build-Nummer von fm1-emu, unsere Änderungen kamen bei
+    Besuchern der Vortage also nicht an. Jetzt steht auch der Inhalt der Dateien in der Adresse (`scripts/sync-emulator.mjs`). Der
+    Knopf für die Buchstaben fehlt, wenn ein Player sie nicht zeigen kann, und wartet, bis der Synth läuft.
+  - Seitenwechsel (`PageMotion.tsx`): Die alte Seite geht in 0,1 Sekunden, die neue kommt in 0,3 Sekunden mit kleinem Anheben, die
+    Kopfzeile steht still. Zurück im Browser blendet auch ein. React führt normale Effekte erst nach der Animation aus; was schon
+    beim Einblenden stimmen muss, etwa der Filter einer Liste, gehört in `useLayoutEffect`.
+  - Unsere Kopie des Emulators nahm mit `?package=` jede https-Adresse an. Jetzt nur noch die eigene Seite, also nur Pakete aus dem
+    Katalog (`/api/package`).
+- **[wichtig]** 2026-12-25 Tracker, Tracker Mini und Tracker+ sowie Digitakt und Digitakt II teilen keine Firmware. Nach „Tracker“ muss
+  die Seite deshalb nach dem genauen Modell fragen.
 - **[vorgeschlagen]** Grundlage: Tailwind + shadcn/ui, an die Marke angepasst. Erst eine Seite
   als Vorher/Nachher, dann der Rest.
 - **[entschieden]** Vercels UI SDK nutzen: https://github.com/vercel-labs/ui (`@ui-sdk/react`,
@@ -376,6 +473,85 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden]** Für Profis: erklären, wie man Firmware für andere Hardware baut/portiert.
   Für Einsteiger: ganz einfach erklärt.
 - **[entschieden]** Ein Skill, mit dem die KI auch für andere Synthesizer Firmware bauen kann.
+- **[Wunsch]** 2026-12-25 Inhaber: ein mehrstufiger Skill nach dem Vorbild von Leon Lins Taste-Skill. Die KI kennt das Gerät,
+  denkt an Bedienung, Klang und Bild (in dieser Reihenfolge), prüft sich selbst in einer Schleife und macht auch aus dem
+  schlechtesten Prompt etwas Gutes. Er kann neu bauen, Bestehendes verbessern und fremde Firmwares remixen.
+- **[Vorschau]** 2026-12-25 Skill `synth-firmware` (`public/skills/synth-firmware/`, Branch
+  `claude/clever-mccarthy-xg8xy2`) löst `fm1-firmware` ab. Drin: Gesprächsleitfaden, Regeln für Bedienung, Klang und Bild,
+  ein getesteter C-Baukasten auf Dinghy (Stimmen, Drums, Effekte, Zeichnen, Bedienfeld), `new.py` (fertiges Projekt in
+  einer Minute) und `fm1.mjs`, das jede Taste und jeden Knopf im Emulator drückt, misst, Bilder macht und einen Film dreht.
+- **[Vorschau]** 2026-12-25 Der Skill wird mit absichtlich schlechten Prompts getestet („mach was cooles mit drums“): frische
+  Agenten bauen damit, die Ergebnisse werden im Emulator angesehen und gemessen, und was sie aufhält, wird im Skill behoben.
+  `fm1.mjs page` baut daraus eine Seite, auf der man jeden Synth im Browser spielt, auch am Handy.
+- **[entschieden]** 2026-12-25 Erst reden, dann bauen: Die KI fragt eine Sache nach der anderen, macht einen Vorschlag und
+  baut erst nach dem Ja. Bleibt der Mensch vage, entscheidet die KI und baut trotzdem etwas Gutes.
+- **[Vorschau]** 2026-12-25 Dritte Testrunde: Derselbe Prompt („mach mir was cooles für den fm1“) ergab zweimal ganz
+  Verschiedenes (Hinterhof und Murmelei). Davor waren zwei Agenten bei derselben Waschmaschine gelandet; geholfen haben
+  fünfmal so viele Startideen in `spark.mjs`. Insgesamt sind es jetzt zwölf spielbare Synths.
+- **[wichtig]** Nach jeder Änderung am Skill `python3 scripts/pack-skill.py` laufen lassen, sonst ist das Zip veraltet.
+  Die alten Adressen leitet `public/_redirects` um.
+
+### Skill: nächste Runde
+- **[Wunsch]** 2026-12-25 Inhaber: Der Skill soll noch besser werden und besser getestet. Von den bestbewerteten Firmwares auf
+  thefirmwarehub.com lernen und von anderen Skills (Taste-Skill von Leon Lin). Viele Richtungen anbieten, auch Instrumente, mit denen
+  man fertige Lieder live spielt. Die Bedienung zuerst zu Ende denken, dann bauen.
+- **[entschieden]** 2026-12-25 Jeder Test zeigt dasselbe dreimal nebeneinander: ohne Skill, mit dem Skill davor, mit dem neuen. Der
+  Inhaber spielt und bewertet sie, seine Bewertung verbessert den Skill. Vergleichsstand „davor“ ist der Commit `43b2712`.
+
+### Skill: Übergabe Premium-Tricks
+Stand 2026-12-25, abgebrochen, damit eine eigene Session weitermacht. Wunsch des Inhabers: Tricks, die teure Synthesizer nutzen
+(zum Beispiel: ein Druck wechselt den Takt genau auf der Eins), und eine KI, die ihr Ergebnis ansieht und so lange poliert,
+bis sie wirklich zufrieden ist.
+
+**Fertig:** nur `kit/perform.h` (neue Projekte bekommen die Datei schon, `new.py` nennt sie in der Lizenzliste). **Noch nicht verdrahtet:**
+Kein Text des Skills und auch nicht der Starter erwähnt sie.
+
+| In `perform.h` | Was es tut | Vorbild |
+| --- | --- | --- |
+| `later_t` | Wechsel wartet auf den Takt und zählt herunter; dasselbe noch einmal heißt „auf die nächste Sechzehntel“, das alte noch einmal heißt „doch nicht“ | Digitakt II: Das neue Pattern blinkt, bis der letzte Schritt gespielt ist ([Handbuch](https://www.analoguehaven.com/elektron/digitakt-ii/manual.pdf)). Ableton Move startet Clips beim nächsten Takt ([Handbuch](https://www.ableton.com/en/move/manual/)) |
+| `latch_t` | Taste halten = nur so lange, antippen = bleibt an | Fill beim Digitakt II (halten, für eine Runde oder einrasten) |
+| `punch_t` | Stottern, rückwärts, Tonband-Stopp, Gate, zwei Filterfahrten; die Musik läuft darunter weiter, Loslassen landet im Takt | [OP-Z](https://teenage.engineering/guides/op-z/punch-in-effects), [EP-133](https://teenage.engineering/guides/ep-133/effects), DJFX Looper im [SP-404MKII](https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7976359578551691.html) (0,012 bis 0,230 s). „BREAK“ im [OP-1](https://teenage.engineering/guides/op-1/original/tape-mode): Der Loop läuft im Hintergrund weiter, damit die Pause im Takt bleibt |
+| `motion_t` | REC halten und drehen: Die Bewegung kehrt jeden Takt wieder; ohne REC drehen gibt den Knopf zurück | Motion Sequence bei [Korg](https://www.korg.com/us/products/dj/volca_sample/features.php) |
+| `snap_take/put/blend` | Einstellungen merken, zurückholen, zwei Zustände überblenden | Temporary Save/Reload (Digitakt II), Szenen und Crossfader im [Octatrack](https://www.manualsdir.com/manuals/657165/elektron-octatrack.html?page=74) |
+| `catch_t` | hört immer mit, behält auf Druck das eben Gespielte und findet das Tempo | Capture (Move), Skip-Back im [SP-404MKII](https://static.roland.com/manuals/sp-404mk2_reference_v550/en-US/7907879578474123.html) (dort Ton, hier Noten) |
+| `rule`, `fill_vel`, `roll_t` | Schritte mit Bedingung oder Zufall, vier Fills, Wirbel in einem Schritt | Trig Conditions und Retrigs (Digitakt II) |
+
+**Getestet:** alle Funktionen in einem kleinen C-Programm auf dem Rechner (`scripts/skill-tests/perform.c`). Dabei auch: Nach dem Loslassen ist jeder
+Effekt wieder gleich der laufenden Musik, kein Knacks, ein Stottern wiederholt sich genau. Das Tempo stimmt bei 72 bis 132 BPM in
+1040 von 1040 Versuchen mit bis zu 20 % einer Sechzehntel Wackeln (Abweichung höchstens 4 %); über 135 BPM wird es bei lauter
+gleichmäßigen Vierteln unzuverlässig (bei 147 nur 3 von 20). Die Datei lief außerdem, ganz verdrahtet, in einer Probe-Firmware im
+Emulator: Tempo 100 erkannt, Wechsel wartet und landet, alle sechs Effekte im Klangbild gesehen, `run_tests.sh` bestanden.
+**Nicht geprüft:** Fills, Wirbel, Bedingungen und Knopfbewegungen im Klang, `check` und `check --busy`, echtes Gerät.
+
+**Gemessen:** `punch_tick` braucht je Sample etwa 70 Zyklen im Leerlauf, 90 bis 125 mit Schleife, 200 mit Filter, 250 mit allem
+(auf etwa 10 genau). Der Ringspeicher kostet 59 KB Pool, danach bleiben im Starter 33 KB. Alles zusammen 2,5 KB RAM und
+4,5 KB Code. Starter mit PLAY, Stottern, Filterfahrt und Dreiklang: 140 von 240 MHz.
+
+**Fehlt noch vom Plan:**
+- **Drei Umbauten außerhalb von `perform.h`:** (1) Jede Note behält ihren Klang bis zum Ende, auch wenn PRESETS weiterschaltet: `note_t` in
+  `voices.h` bekommt einen eigenen Zeiger auf den Patch, und `band_room` regelt den Hall am Eingang statt am Ausgang, sonst springt die Fahne.
+  Daran scheiterte sogar der Moog One ([Sound on Sound](https://www.soundonsound.com/reviews/moog-one?page=3)). (2) `band.drift`: langsame,
+  je Stimme andere Abweichung von Tonhöhe, Filter und Hüllkurve wie der Vintage-Knopf im
+  [Prophet-5](https://analoguehaven.com/sequential/prophet-5/manual.pdf). (3) Hall einfrieren (Eingang zu, kein Verlust; dafür in `hall` runden statt abschneiden).
+- **`references/tricks.md`:** je Trick Hand, Klang, warum es teuer wirkt, das entscheidende Detail, Bedienelement, Funktion. Hauptsatz: zwei
+  oder drei passende auswählen und fertig machen, nie abhaken. Dazu, welcher Trick zu welcher Art Instrument passt.
+- **Verdrahten:** SKILL.md (Schritt 2 nennt die Tricks in CONCEPT.md, Schritt 4), instrument.md, fm-1.md, Starter (PRESETS wechselt bei
+  laufendem PLAY auf der Eins mit sichtbarem Warten, FX halten = Fill).
+- **Schau-Schleife:** `fm1.mjs look PROJEKT`. Idee: Jede Zeile einer kleinen Textdatei ist ein Bild und startet frisch vom Aufwachen, so
+  bleiben Runden vergleichbar. Je Runde `look/NN/` mit `sheet.png`, Seiten, Bewegungsstreifen, vorher/nachher und einer Kopie der
+  Quellen (zurück ohne Git), dazu eine Zeile in `look/LOG.md`. Stopp frühestens nach sechs Runden, wenn ein frischer
+  Betrachter zweimal hintereinander nichts findet; `check` weist darauf hin, wenn das fehlt. Regeln fürs Polieren in `references/polish.md`,
+  `look/` in `kit/project/DOTgitignore`.
+- **Beweis-Instrument:** Vorschlag „Ringbahn“, eine Modelleisenbahn von oben. Eine Runde ist ein Takt, eine gestellte Weiche ist der
+  wartende Wechsel, der Tunnel der Filter, die Bremse der Tonband-Stopp, ein Schattenzug fährt währenddessen im Takt weiter, und was man
+  gespielt hat, hängt als Wagen am Zug.
+
+**Verworfen:** Ton-Looper und Resampling (25 Sekunden Stereo brauchen über 4 MB, der Pool hat 336 KB).
+
+**Fallen:** `punch_clock` muss in `app_tick` stehen, bevor die Trommeln schlagen, sonst fehlt der Schleife der Anschlag. `later` muss an zwei Stellen gerufen
+werden (im Takt und, wenn PLAY aus ist, einmal je Block). `perform.h` gehört hinter `music.h` und vor `panel.h`. In fm-1.md
+stimmt „The starter leaves about 190 KB“ nicht: Mit Hall, Echo und Chorus bleiben 90 KB. Der Starter allein braucht mit PLAY und acht
+Tasten schon 180 MHz.
 
 ### Hörproben
 - **[zurückgestellt]** 2026-12-04 Hörproben pro Firmware (10 Sekunden zum Anhören). Ein Test mit
@@ -471,7 +647,7 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
 - **[entschieden, live]** 2026-12-07 Inhaber: „bitte petrol beibehalten aber weißes schema zum umschalten einbauen“. Dunkles
   Petrol bleibt Standard; ein Knopf (Sonne/Mond) in der Kopfzeile schaltet auf das helle Schema K (Papier hell), die
   Wahl merkt sich der Browser. Im dunklen Petrol sind Schrift und Symbole heller und weißer. Startseite: Überschrift
-  jetzt „The biggest custom firmware inventory for your music gear.“, der Satz „First the maker, then your device …“
+  jetzt „The biggest custom firmware inventory for your music gear.“ (auf der Vorschau vom 2026-12-25 ersetzt), der Satz „First the maker, then your device …“
   ist gelöscht, und M-VAVE ist beim ersten Besuch schon aufgeklappt (am häufigsten gesucht; wer schon ein Gerät
   gewählt hat, sieht weiter seinen Hersteller). Alles auf Branch `handy` zusammen mit den Handy-Änderungen.
   Der Branch `papier` ist damit überholt. Inhaber: „Ja, live schalten“ (2026-12-07).
@@ -781,3 +957,8 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   mit „Paid“-Schild in der Liste und mit Preis unter „License“ auf ihrer Seite. Install führt zum Installer des
   Entwicklers, der Demo-Knopf zu seiner Browser-Demo. Kein Editor's Pick; Stufe „Normal“ von Hand (die Automatik hätte
   ohne GitHub-Sterne „Experiment“ gewählt). Eintrag in `src/data/own-entries.json`, Version dort nachziehen.
+- [Vorschau] 2026-12-29 Inhaber: „es gibt auf github noch eine überarbeitete variante der ganzen seite. diese bitte auch
+  einbauen.“ Gemeint ist Branch `claude/clever-mccarthy-xg8xy2` (Umbau vom 2026-12-25). Den heutigen Stand von `main`
+  hineingeführt (Löschung auf Wunsch des Entwicklers, Groove OS, neue Texte); Groove OS bekam Texte im kurzen Stil der
+  überarbeiteten Seite. Vorschau: https://claude-clever-mccarthy-xg8xy2-synthcoders.grassinger-moritz.workers.dev.
+  Live erst nach dem Ja des Inhabers. Der Branch `claude/webseite-bauablauf` (Bau-Ablauf, Remix-Knöpfe) ist nicht darin.

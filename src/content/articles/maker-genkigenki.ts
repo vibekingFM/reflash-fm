@@ -4,8 +4,7 @@ export const makerGenkigenki: Article = {
   slug: "maker-genkigenki",
   kind: "maker",
   title: "GenkiGenki: bringing the FM-1's firmware to the SMK-37",
-  summary:
-    "GenkiGenki ported a dozen FM-1 firmwares to M-VAVE's SMK-37 keyboard, wrote the guide that lets others do the same, and made new instruments of their own, from a drone synth to a grand piano.",
+  summary: "GenkiGenki ported a dozen FM-1 firmwares to the SMK-37 keyboard, wrote a guide for others and built instruments from scratch.",
   date: "2026-12-07",
   cover: "m-vave/smk-37/makkuro37",
   maker: { github: "genkigenki", name: "GenkiGenki" },

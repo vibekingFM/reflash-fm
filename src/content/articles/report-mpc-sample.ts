@@ -5,8 +5,7 @@ export const reportMpcSample: Article = {
   kind: "report",
   title: "The MPC Sample opens up: the first custom firmware for Akai's portable sampler",
   seoTitle: "Akai MPC Sample custom firmware: SampQOL, Melodee and more",
-  summary:
-    "Seven months after its launch, Akai's battery-powered MPC Sample has become the newest playground for custom firmware. How the first mods appeared in October, what Akai opened with firmware 1.4 on 24 November 2026, and which projects are worth a look.",
+  summary: "The first mods appeared in October. What Akai opened with firmware 1.4 in November 2026, and which projects are worth a look.",
   date: "2026-12-07",
   cover: "akai/mpc-sample/melodee-for-the-mpc-sample",
   body: [

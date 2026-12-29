@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { Thumb } from "@/components/Thumb";
-import { EMULATOR, deviceTitle, getDevice, playable, playerHref } from "@/lib/catalog";
+import { PageHead } from "@/components/PageHead";
+import { PlayGrid } from "@/components/PlayGrid";
+import { EMULATOR, getDevice, playable, toCard, type FirmwareCard } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "M-VAVE FM-1 and SMK-37 emulator online: play firmware in your browser",
@@ -11,53 +11,24 @@ export const metadata: Metadata = {
 };
 
 export default function PlayIndex() {
-  const groups = new Map<string, ReturnType<typeof playable>>();
-  for (const f of playable().sort((x, y) => (y.github?.stars ?? 0) - (x.github?.stars ?? 0))) {
+  const synths = new Map<string, FirmwareCard[]>();
+  for (const f of playable()) {
     const key = `${f.brand}/${f.device}`;
-    groups.set(key, [...(groups.get(key) ?? []), f]);
+    synths.set(key, [...(synths.get(key) ?? []), toCard(f)]);
   }
-
   return (
     <>
-      <section className="hero" style={{ paddingBottom: 8 }}>
-        <h1>
-          Play before you <span className="accent">flash</span>.
-        </h1>
-        <p className="lead">
-          {playable().length} firmwares run right here in your browser, in an emulator of the M-VAVE FM-1 and SMK-37: the
-          real package on an emulated device, nothing installed. Play it with your computer keyboard or a MIDI keyboard,
-          then install it in one click if you like it.
-        </p>
-      </section>
-
-      {[...groups].map(([key, list]) => {
-        const [b, d] = key.split("/");
-        const hit = getDevice(b, d)!;
-        return (
-          <section key={key} id={`${b}-${d}`} aria-labelledby={`${b}-${d}-h`}>
-            <h2 id={`${b}-${d}-h`}>
-              {deviceTitle(hit.brand, hit.device)} <span className="muted small">{list.length} playable</span>
-            </h2>
-            <ul className="card-grid">
-              {list.map((f) => (
-                <li key={f.id}>
-                  <Link href={playerHref(f)!} className="fw-card">
-                    <Thumb name={f.name} category={f.category} src={f.image?.src} display={f.image?.display} logo={f.image?.logo} owner={f.github?.owner} height={118} />
-                    <span className="fw-name">{f.name}</span>
-                    <span className="fw-meta">{f.category}</span>
-                    <span className="fw-desc">{f.description}</span>
-                    <span className="fw-foot">
-                      <span className="badge badge-accent">▶ Play</span>
-                      {f.github?.stars != null && <span title="GitHub stars">★ {f.github.stars}</span>}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        );
-      })}
-
+      <PageHead
+        title="Play in your browser"
+        here="Play"
+        text={`${playable().length} firmwares for the FM-1 and SMK-37 run right here. Pick one and play it on your keyboard.`}
+      />
+      <PlayGrid
+        synths={[...synths].map(([key, cards]) => {
+          const [b, d] = key.split("/");
+          return { key, name: getDevice(b, d)!.device.name, cards: cards.sort((x, y) => (y.recentStars ?? 0) - (x.recentStars ?? 0) || (y.stars ?? 0) - (x.stars ?? 0)) };
+        })}
+      />
       <p className="small muted" style={{ marginTop: 24 }}>
         Emulation by{" "}
         <a href={EMULATOR.repo} rel="noopener">

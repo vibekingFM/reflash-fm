@@ -26,10 +26,11 @@ function fontFaces(): string {
   return out.join("\n");
 }
 
-function skin(): string {
-  const cs = getComputedStyle(document.documentElement);
+/** The colours are those of the place the frame stands in: on the stage they are dark in both schemes. */
+function skin(place: Element): string {
+  const cs = getComputedStyle(place);
   const v = (name: string) => cs.getPropertyValue(name).trim();
-  const dark = document.documentElement.dataset.theme !== "light";
+  const dark = cs.colorScheme.includes("dark");
   return `${fontFaces()}
 :root {
   --room: transparent; --bar: transparent; --ink: ${v("--text")}; --text: ${v("--text-2")}; --dim: ${v("--text-3")};
@@ -44,20 +45,20 @@ code, kbd, #status { font-family: ${v("--font-mono")}; }
 /* the page has its own link to the full emulator */
 header.site { display: none; }
 [data-embed] main, main { padding: 0; max-width: none; }
-[data-embed] .box { padding: 10px 14px; }
 .player { gap: 14px; }
 .deck { gap: 10px; }
 /* the panel art has its own dark ground (#18191b): the stage is that colour, so the synth sits on one dark mat,
    as pictures and screens do on this site */
-.stage { border: 0; border-radius: 10px; background: #18191b; box-shadow: none; }
+.stage { border: 0; border-radius: 28px; background: #18191b; box-shadow: none; }
+html[data-sc-compact] .stage { border-radius: 20px; }
 /* the whole synth in view in the page's window (the frame grows with its content, so its own height says nothing) */
 canvas { max-width: max(480px, calc((var(--site-vh, 100svh) - 330px) * var(--aspect, 1.56))); }
-.view button { border-radius: 10px; font-size: 14px; }
-.view button[aria-pressed="true"] { background: ${v("--accent")}; border-color: ${v("--accent")}; color: ${v("--on-accent")}; }
-select { border-radius: 8px; }
-.box { border-radius: 10px; }
-#start, #perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
-#start:hover { background: ${v("--accent-ink")}; }
+#perfwarn button { border: 0 !important; border-radius: 999px; background: ${v("--fill")}; color: ${v("--text")}; font-weight: 500; }
+#perfwarn { border: 0; border-radius: 16px; background: ${v("--fill")}; color: ${v("--text-2")}; font-size: 14px; }
+#perfwarn button.primary { background: ${v("--accent")}; color: ${v("--on-accent")}; box-shadow: none; }
+#perfwarn :is(#perfwarn-copy, a) { display: none; }
+/* the whole synth is the button (EmulatorFrame) */
+#start { display: none !important; }
 ::selection { background: ${v("--accent-bg")}; }
 /* fm1-emu sizes the panel to its own window's height on a phone held sideways; in our frame, which grows with its
    content, that window grows with the panel and the two kept pushing each other (the picture jumped). Here the
@@ -66,29 +67,20 @@ select { border-radius: 8px; }
   html:not([data-sc-full]) main { padding-block: 0; }
   html:not([data-sc-full]) canvas { width: 100%; height: auto; }
 }
-/* a phone (the page is narrow, data-sc-compact): only the synth (owner, 2026-12-13: "aufräumen, weniger Informationen").
-   Big screen, 3D, colours, the status line, clock, theme and MIDI stay on a computer; when the sound stutters, the
-   emulator's own warning (#perfwarn, in the deck) still offers the faster clock. */
-html[data-sc-compact] #status, html[data-sc-compact] .view, html[data-sc-compact] #big, html[data-sc-compact] .rotate,
-html[data-sc-compact] .hint, html[data-sc-compact] .side { display: none !important; }
+/* only the synth (owner, 2026-12-13: "entschlacken", "weniger Informationen"): the page works the emulator's settings from
+   its own panel (PlayerSettings). Its warning when the sound breaks up (#perfwarn) stays, for what the player cannot mend by itself. */
+html:not([data-sc-full]) :is(#status, .deck-head, .view, .rotate, .hint, .side) { display: none !important; }
+html[data-sc-compact] #big { display: none !important; }
 html[data-sc-compact] .deck { gap: 0; }
 html[data-sc-compact] .player { gap: 10px; }
-/* a computer (owner, 2026-12-13: "entschlacken und schöner anordnen"): the synth first, then every setting in one slim
-   row under it (Big screen, 3D, colours, clock, theme, MIDI), no status line. The emulator's own boxes are dissolved
-   (display: contents) so their controls line up as one row. */
-html:not([data-sc-compact]):not([data-sc-full]) #status, html:not([data-sc-compact]):not([data-sc-full]) .deck-head,
-html:not([data-sc-compact]):not([data-sc-full]) .box .row,
-html:not([data-sc-compact]):not([data-sc-full]) .save-box { display: none !important; }
-html:not([data-sc-compact]):not([data-sc-full]) .player { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
-html:not([data-sc-compact]):not([data-sc-full]) :is(.deck, .side, .box) { display: contents; }
-html:not([data-sc-compact]):not([data-sc-full]) #perfwarn { order: 0; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) #big { order: 1; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) .stage { order: 2; flex-basis: 100%; }
-html:not([data-sc-compact]):not([data-sc-full]) .view { order: 3; gap: 8px 18px; }
-html:not([data-sc-compact]):not([data-sc-full]) .box > label { order: 4; gap: 8px; font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]) .view label { font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]) :is(.view button, .view select, .box select) { min-height: 34px; font-size: 13px; }
-html:not([data-sc-compact]):not([data-sc-full]) .view button { padding: 0 12px; }
+/* the letters of the computer's keyboard on the keys (src/lib/emulatorKeys.ts) */
+#synthcoders-keys { position: absolute; pointer-events: none; container-type: size; }
+#synthcoders-keys kbd { position: absolute; translate: -50% -50%; display: grid; place-items: center; min-width: 2.9cqw; height: 2.9cqw; padding: 0 0.6cqw; border: 0; border-radius: 0.85cqw;
+  background: rgba(17, 20, 22, 0.78); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); color: #fff; font: 600 1.55cqw/1 ${v("--font-sans")}; transition: background-color 90ms ease, color 90ms ease; animation: sc-key 180ms ease-out; }
+#synthcoders-keys .on-button { min-width: 1.95cqw; height: 1.95cqw; padding: 0 0.5cqw; border-radius: 0.6cqw; background: rgba(17, 20, 22, 0.92); font-size: 1.1cqw; }
+#synthcoders-keys kbd[data-on] { background: #7fd6cc; box-shadow: none; color: #06211e; transition: none; }
+@keyframes sc-key { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #synthcoders-keys kbd { animation: none; } }
 /* fullscreen (EmulatorFrame): only the synth, as large as the screen allows, centred on its dark mat */
 html[data-sc-full], html[data-sc-full] body { height: 100%; overflow: hidden; background: #18191b; }
 html[data-sc-full] body { display: flex; align-items: center; justify-content: center; }
@@ -112,7 +104,7 @@ export function applySkin(frame: HTMLIFrameElement): boolean {
     style.id = STYLE_ID;
     doc.head.append(style);
   }
-  style.textContent = skin();
+  style.textContent = skin(frame.parentElement ?? document.documentElement);
   if (window.innerWidth <= 720) doc.documentElement.setAttribute("data-sc-compact", "");
   else doc.documentElement.removeAttribute("data-sc-compact");
   // The page's height, kept while only the height changes: a phone's address bar comes and goes while scrolling,
@@ -133,4 +125,23 @@ export function setFullView(frame: HTMLIFrameElement, on: boolean) {
   else root.removeAttribute("data-sc-full");
   // fm1-emu measures what sits above the panel on resize; tell it the layout changed
   frame.contentWindow?.dispatchEvent(new Event("resize"));
+}
+
+/** Where the synth is: still loading, waiting for a press (the browser wants one before it plays sound), or running. */
+export type PlayerState = "loading" | "waiting" | "failed" | "running";
+
+export function playerState(frame: HTMLIFrameElement): PlayerState {
+  const doc = frame.contentDocument;
+  const start = doc?.getElementById("start") as HTMLButtonElement | null | undefined;
+  if (!start) return "loading";
+  if (start.hidden) return "running";
+  if (start.disabled) return "loading";
+  const says = doc?.getElementById("status")?.textContent ?? "";
+  if (/did not start|failed|error/i.test(says)) return "failed";
+  return /click Start to play/i.test(says) ? "waiting" : "loading";
+}
+
+/** Presses the emulator's Start. Call it within the visitor's own press, or the browser lets no sound through. */
+export function pressStart(frame: HTMLIFrameElement) {
+  frame.contentDocument?.getElementById("start")?.click();
 }

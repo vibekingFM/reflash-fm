@@ -5,8 +5,7 @@ export const fm1Beginners: Article = {
   kind: "guide",
   title: "Which FM-1 firmware should you start with?",
   seoTitle: "Best M-VAVE FM-1 firmware: which one to start with",
-  summary:
-    "The best M-VAVE FM-1 firmware to start with, out of more than 250: our picks for making beats, playing one deep instrument, music that plays itself and learning the keys, each one playable in your browser first.",
+  summary: "Our picks for making beats, playing one good instrument, music that plays itself and learning the keys. You can try each one in your browser.",
   date: "2026-12-07",
   updated: "2026-12-12",
   cover: "m-vave/fm-1/sloop",
@@ -40,7 +39,7 @@ export const fm1Beginners: Article = {
     {
       type: "firmware",
       id: "m-vave/fm-1/fomni",
-      text: "A chord harp after the Suzuki Omnichord: strum the white keys, pick chords on the black keys, and let the ten rhythms play along. One screen and four knobs per page keep it simple. You can try it in the browser first, and its installer can always put M-VAVE's own firmware back.",
+      text: "A chord harp after the Suzuki Omnichord: strum the lower keys, pick chords on the upper keys, and let the ten rhythms play along. One screen and four knobs per page keep it simple. You can try it in the browser first, and its installer can always put M-VAVE's own firmware back.",
     },
     {
       type: "firmware",

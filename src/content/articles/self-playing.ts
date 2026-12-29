@@ -4,8 +4,7 @@ export const selfPlaying: Article = {
   slug: "self-playing-synth-firmware",
   kind: "guide",
   title: "Synths that play themselves: generative firmware for the FM-1",
-  summary:
-    "Switch it on and music starts. Ambient, dub techno, random worlds and composing systems: the FM-1 firmwares that play by themselves while you steer.",
+  summary: "Switch it on and music starts: ambient, dub techno and random worlds that you steer.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/amb-1",
   body: [

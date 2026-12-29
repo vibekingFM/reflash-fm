@@ -8,7 +8,19 @@
 // modules everywhere): compile a hot block's module, install its `run` in the function table.
 function jitImports(exports, stats) {
   let next;
+  const blocks = [];
+  const place = ({ slot, bytes, hRead, hWrite, hOp }) => {
+    const x = exports(), table = x.__indirect_function_table;
+    if (slot >= table.length) table.grow(slot + 256 - table.length);
+    const env = { memory: x.memory, h_read: table.get(hRead), h_write: table.get(hWrite), h_op: table.get(hOp) };
+    table.set(slot, new WebAssembly.Instance(new WebAssembly.Module(bytes), { env }).exports.run);
+  };
   return {
+    blocks,
+    restore(kept) {
+      kept.forEach(place);
+      blocks.push(...kept);
+    },
     fm1_jit_compile(ptr, len, hRead, hWrite, hOp) {
       const start = now();
       try {
@@ -23,6 +35,7 @@ function jitImports(exports, stats) {
         if (next === undefined || next >= table.length) { next = table.length; table.grow(256); }
         const slot = next++;
         table.set(slot, run);
+        blocks.push({ slot, bytes, hRead, hWrite, hOp });
         stats.regions++;
         stats.bytes += len;
         stats.tableSlots = table.length;
@@ -70,7 +83,12 @@ class Fm1 extends AudioWorkletProcessor {
     this.port.onmessageerror = () => this.port.postMessage({ type: "error", message: "a message could not be read" });
     this.port.onmessage = async (e) => {
       const m = e.data;
-      if (m.type === "boot") {
+      if (m.type === "prepare") {
+        this.module = await WebAssembly.compile(m.wasm);
+        this.port.postMessage({ type: "ready" });
+      } else if (m.type === "give") this.give();
+      else if (m.type === "take") this.take(m.state);
+      else if (m.type === "boot") {
         const token = ++this.bootToken;
         // Keep the previous (paused) instance until the replacement boots successfully.
         try {
@@ -103,6 +121,41 @@ class Fm1 extends AudioWorkletProcessor {
     };
   }
 
+  // (synthcoders: the running machine moves to another sound, scripts/emulator/sound.js. All it is lies in its memory
+  // and in the compiled blocks its table points to, so a second one with the same goes on exactly where it was.)
+  give() {
+    const x = this.x;
+    if (!x || this.paused) return this.port.postMessage({ type: "given", state: null });
+    const memory = x.memory.buffer.slice(0);
+    const { seq, mhz, ahead, budget, playing, board, flashRevision, observedRevision, short, lcdRevision, snapshots } = this;
+    this.x = null;
+    this.port.postMessage({ type: "given", state: { memory, blocks: this.host.blocks, jit: this.jit,
+      keep: { seq, mhz, ahead, budget, playing, board, flashRevision, observedRevision, short, lcdRevision, snapshots } } }, [memory]);
+  }
+
+  take({ memory, blocks, jit, keep }) {
+    let x;
+    this.jit = jit;
+    const host = jitImports(() => x, jit);
+    x = new WebAssembly.Instance(this.module, { env: host }).exports;
+    const more = memory.byteLength - x.memory.buffer.byteLength;
+    if (more > 0) x.memory.grow(more / 65536);
+    new Uint8Array(x.memory.buffer).set(new Uint8Array(memory));
+    host.restore(blocks);
+    Object.assign(this, keep);
+    const t = now();
+    for (const s of this.snapshots) s.started = t;
+    this.flashChangedAt = this.lastSnapshot = t;
+    this.lastTiming = this.views = null;
+    this.reportFrames = this.reportCalls = this.busy = this.worst = 0;
+    this.timedMs = x.fm1_ms();
+    this.timedIdle = x.fm1_idle_ms?.() ?? 0;
+    this.timedStarved = x.fm1_starved?.() ?? 0;
+    this.paused = false;
+    this.host = host;
+    this.x = x;
+  }
+
   async boot(m, token) {
     // the module arrives as bytes: a compiled WebAssembly.Module does not cross into the
     // AudioWorklet's scope (Chrome delivers it as a messageerror). Compiled once, here: on a
@@ -110,7 +163,8 @@ class Fm1 extends AudioWorkletProcessor {
     if (!this.module) this.module = await WebAssembly.compile(m.wasm);
     let x;
     this.jit = { regions: 0, failed: 0, error: "", bytes: 0, tableSlots: 0, compileMs: 0, compileMaxMs: 0 };
-    x = (await WebAssembly.instantiate(this.module, { env: jitImports(() => x, this.jit) })).exports;
+    const host = jitImports(() => x, this.jit);
+    x = (await WebAssembly.instantiate(this.module, { env: host })).exports;
     if (token !== this.bootToken) return;
     // hot code compiled to WebAssembly, a few blocks per quantum at most (?jit=0: interpreter only)
     x.fm1_jit(m.jit === false ? 0 : 1, 16);
@@ -138,6 +192,7 @@ class Fm1 extends AudioWorkletProcessor {
     if (m.script?.byteLength && (!x.fm1_bench_script || x.fm1_bench_script(copy(m.script), m.script.byteLength) !== 0)) {
       throw new Error("the input script did not load");
     }
+    this.host = host;
     this.x = x;                         // (a reboot replaces the whole instance)
     this.mhz = m.mhz;
     this.ahead = ahead;

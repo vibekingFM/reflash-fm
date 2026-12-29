@@ -1,9 +1,8 @@
 /** The main menu: header links on wide screens, the menu button's list on phones (MobileMenu). */
 export const NAV: [string, string][] = [
-  ["/devices", "Devices"],
-  ["/new", "New"],
-  ["/guides", "Guides"],
+  ["/devices", "Synths"],
   ["/play", "Play"],
-  ["/build", "Build"],
-  ["/about", "About"],
+  ["/new", "New"],
+  ["/build", "Make your own"],
+  ["/guides", "Guides"],
 ];

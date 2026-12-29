@@ -48,6 +48,12 @@ jobs:
         continue-on-error: true # if the emulator changed so that a patch no longer applies, the old copy stays
         run: node scripts/sync-emulator.mjs
 
+      - name: Check which firmwares run in the web player
+        # Starts new packages once in the emulator's core; one that halts there gets no Play button (src/data/player-check.json).
+        continue-on-error: true # the last known list stays
+        timeout-minutes: 10
+        run: node scripts/player-check.mjs
+
       - name: Copy the visitors' ratings for search engines
         # Averages and counts from the site's /api/rating into src/data/ratings.json (stars in search results).
         continue-on-error: true # the last copy stays if the site does not answer

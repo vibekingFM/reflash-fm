@@ -24,8 +24,8 @@ export default async function Image() {
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -3 }}>
-          <span>The biggest custom firmware inventory</span>
-          <span style={{ color: "#7fb3b0" }}>for your music gear.</span>
+          <span>Turn your synth</span>
+          <span style={{ color: "#7fb3b0" }}>into a new instrument.</span>
         </div>
         <div style={{ display: "flex", gap: 16 }}>
           {stats.map((s) => (

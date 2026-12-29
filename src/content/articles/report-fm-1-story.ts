@@ -5,8 +5,7 @@ export const reportFm1Story: Article = {
   kind: "report",
   title: "How a pocket FM synth started the vibe-coding wave: the story of the FM-1",
   seoTitle: "The M-VAVE FM-1 story: the pocket synth behind vibe-coded firmware",
-  summary:
-    "In summer 2026 the M-VAVE FM-1 was an inexpensive DX7-style toy. By December more than 300 projects had been written for it, its maker had opened its firmware, and synth companies were rethinking how open their instruments should be. A timeline.",
+  summary: "In summer 2026 the FM-1 was a cheap DX7-style toy. By December it had more than 300 projects. A timeline.",
   date: "2026-12-07",
   cover: "m-vave/fm-1/sloop",
   body: [
