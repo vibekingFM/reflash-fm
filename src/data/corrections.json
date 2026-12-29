@@ -1,5 +1,5 @@
 {
- "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware.",
+ "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware. removed: makers who asked us to take their projects off the site (owners: every project of that GitHub account; ids: single entries). The import skips them and the site never lists them.",
  "categories": {
   "1010music/various-1010music-devices/blackbox-mod": "OS mod",
   "1010music/various-1010music-devices/bluelex": "OS mod",
@@ -59,7 +59,6 @@
   "korg/sq-64/sq64": "Sequencer",
   "korg/volca/lumon-os-xl": "Groovebox",
   "korg/volca/pajen-volca-sample-firmware": "OS mod",
-  "korg/volca/vbassreworkd": "Synth",
   "korg/volca/volca-keys-editor": "Tool",
   "m-vave/fm-1/386dx": "Synth",
   "m-vave/fm-1/acid-fm1": "Synth",
@@ -223,5 +222,13 @@
  "noOnSiteInstall": [],
  "mainScreens": {
   "m-vave/fm-1/fm1-dock": "https://raw.githubusercontent.com/joakimeriksson/fm1-dock/main/docs/media/screen_picker.png"
+ },
+ "removed": {
+  "owners": [
+   "labestiaroot"
+  ],
+  "ids": [
+   "korg/volca/vbassreworkd"
+  ]
  }
 }

@@ -834,16 +834,6 @@
   {
    "brand": "Korg",
    "device": "Volca",
-   "name": "vbassreworkd",
-   "url": "https://github.com/labestiaroot/vbassreworkd",
-   "external": false,
-   "description": "",
-   "category": null,
-   "via": "github-search"
-  },
-  {
-   "brand": "Korg",
-   "device": "Volca",
    "name": "volca-modular",
    "url": "https://github.com/timandtheocean/volca-modular",
    "external": false,

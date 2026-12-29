@@ -152,13 +152,19 @@ const fixes = corrections as {
   onSiteInstall: string[];
   noOnSiteInstall: string[];
   mainScreens?: Record<string, string>;
+  removed?: { owners?: string[]; ids?: string[] };
 };
+/** Makers who asked us to take their projects off the site: never listed, whatever the import brought. */
+const removedOwners = new Set((fixes.removed?.owners ?? []).map((o) => o.toLowerCase()));
+const removedIds = new Set(fixes.removed?.ids ?? []);
 /** Hand-written texts: a better list line and a longer text for the firmware page. */
 const texts = descriptions as unknown as Record<string, { short?: string; long?: string; lead?: string; facts?: unknown } | undefined>;
 const onSite = new Set(fixes.onSiteInstall);
 const noOnSite = new Set(fixes.noOnSiteInstall);
 /** Every entry, including the ones the owner hid on /admin. */
-export const allFirmwares: Firmware[] = catalog.firmwares.map((f) => {
+export const allFirmwares: Firmware[] = catalog.firmwares
+  .filter((f) => !removedIds.has(f.id) && !removedOwners.has(f.github?.owner?.toLowerCase() ?? ""))
+  .map((f) => {
   // Owner's decision ("Maker zuerst"): where the maker has an installer, Install goes there, not to ours.
   const installPage = f.id in fixes.installPages ? fixes.installPages[f.id] : (f.installPage ?? null);
   // A corrected category also settles the kind: "Tool" moves an entry to the tools, anything else to the firmwares.

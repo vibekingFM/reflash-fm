@@ -3558,37 +3558,6 @@
    ]
   ]
  },
- "korg/volca/vbassreworkd": {
-  "short": "Frees the Volca Bass's three oscillators: three-voice paraphonic chords, an arpeggiator that records riffs, dual envelopes and a new LFO",
-  "long": "REWORKD turns the Korg Volca Bass into what its maker calls a Volca Bass mk2 by freeing its three analog oscillators from unison. It adds a three-voice paraphonic mode and other voice modes such as octave, fifth, chords and three-channel MIDI, a clock-synced arpeggiator with latch that can record a 16-step riff into the sequencer, separate filter and amp envelopes with velocity, a five-shape LFO and subtle analog drift. A live menu opened by double-tapping FUNC changes settings mid-jam and saves them per pattern, and every extension starts switched off, so the unit behaves like stock. It is flashed through the SYNC IN jack with an audio cable, the official firmware can be restored the same way, and it is a beta still being tested on hardware.",
-  "lead": "Turns the Korg Volca Bass into what its maker calls a Volca Bass mk2 by freeing its three analog oscillators from unison.",
-  "facts": [
-   [
-    "sound",
-    "3-voice paraphonic, octave, fifth and chord modes, separate filter and amp envelopes with velocity, 5-shape LFO, analog drift"
-   ],
-   [
-    "play",
-    "clock-synced arpeggiator with latch that records a 16-step riff into the sequencer; live menu by double-tapping FUNC"
-   ],
-   [
-    "features",
-    "settings saved per pattern; every extension starts switched off, so the unit behaves like stock"
-   ],
-   [
-    "connect",
-    "three-channel MIDI voice mode"
-   ],
-   [
-    "runs",
-    "flashed through the SYNC IN jack with an audio cable, the official firmware can be restored the same way"
-   ],
-   [
-    "note",
-    "beta, still being tested on hardware"
-   ]
-  ]
- },
  "korg/volca/volca-modular": {
   "short": "Patches for volca modular 1.08: generative sequencer modes, step edit, delay and reverb presets, chain recording and Swarm link",
   "long": "This set of patches extends the Korg volca modular on its stock version 1.08. The combined build adds a generative sequencer with 16 modes and step edit, live recording of 64 steps of motion and notes across chains, sequencer MIDI note output, soft takeover for knob and MIDI CC control, and a stereo delay and reverb with 16 presets. A link mode lets several units work together as a swarm. You play the update WAV into the SYNC IN jack, never through speakers. The bootloader stays byte-identical to stock, and the stock WAV can be flashed again to go back.",

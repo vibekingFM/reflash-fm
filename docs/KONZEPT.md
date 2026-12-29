@@ -769,3 +769,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   Firmware-Bild und ohne die lange, eigens scrollende Liste. Hilfetext auf einen Satz gekürzt.
   Dazu „der install knopf mobil und desktop besser hervorheben“: „Install on your FM-1“ ist jetzt ein gefüllter
   Knopf in Akzentfarbe, volle Breite, 48 px hoch, mit Download-Zeichen; „Details and screens“ darunter in voller Breite.
+- [Live] 2026-12-29 Entfernen auf Wunsch des Entwicklers: Der Entwickler eines Volca-Projekts bat per Mail, seine Seite
+  zu löschen und seinen Namen aus Katalog und Sitemap zu nehmen. Neu in `src/data/corrections.json`: `removed`
+  (`owners`: alle Projekte eines GitHub-Kontos, `ids`: einzelne Einträge). Der Import überspringt diese Projekte, bevor er
+  irgendetwas abruft, und die Seite listet sie auch aus einem älteren Katalog nie. Der Eintrag ist aus Katalog, Texten
+  und allen Zwischenspeichern gelöscht; die alte Adresse gibt 404 und steht nicht mehr in der Sitemap. Regel: Solche
+  Bitten sofort umsetzen, ohne Vorschau, und dem Entwickler danach bestätigen (die Antwort schickt der Inhaber selbst).

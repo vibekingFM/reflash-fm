@@ -342,8 +342,8 @@
      "slug": "volca",
      "name": "Volca",
      "form": "steps",
-     "count": 11,
-     "firmwareCount": 9
+     "count": 10,
+     "firmwareCount": 8
     },
     {
      "slug": "logue-sdk-devices",
@@ -36256,50 +36256,6 @@
      "no release",
      "no picture",
      "0 stars"
-    ]
-   },
-   "added": "2026-12-06"
-  },
-  {
-   "id": "korg/volca/vbassreworkd",
-   "slug": "vbassreworkd",
-   "name": "vbassreworkd",
-   "url": "https://github.com/labestiaroot/vbassreworkd",
-   "external": false,
-   "description": "REWORKD v2.0 (Volca Bass mk2) — Custom firmware for Korg Volca Bass: 3-voice paraphonic, Arpeggiator + Live Latch, 3-Ch MIDI, Dual ADSR & LFO 2.0 (Live Beta)",
-   "brand": "korg",
-   "device": "volca",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Beta",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "labestiaroot",
-    "repo": "vbassreworkd",
-    "stars": 3,
-    "license": null,
-    "pushedAt": "2026-12-14T03:40:37Z",
-    "createdAt": "2026-12-02T20:21:37Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/labestiaroot/vbassreworkd/blob/HEAD/USAGE.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/labestiaroot/vbassreworkd/main/assets/banner.svg",
-    "alt": "",
-    "logo": "dark"
-   },
-   "quality": {
-    "tier": "experiment",
-    "score": 3,
-    "picture": "weak",
-    "reasons": [
-     "no release",
-     "weak picture",
-     "no license"
     ]
    },
    "added": "2026-12-06"

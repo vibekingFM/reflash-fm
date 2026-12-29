@@ -26,6 +26,10 @@ Diese Datei liest Claude Code bei jedem Start in diesem Repo. Sie ist das gemein
    testet selbst; keine ausführlichen Testläufe.
 6. Push auf `main` geht über Cloudflare Workers Builds nach etwa 8 Minuten live (seit 2026-12-12, siehe `docs/CLOUDFLARE.md`). Riskante oder sichtbare Umbauten (z. B. Redesign)
    auf einem eigenen Branch mit Vorschau-Adresse, Merge erst nach seinem OK.
+7. **Ein Entwickler will sein Projekt nicht hier:** sofort entfernen, direkt auf `main`, ohne Vorschau.
+   Eintrag in `src/data/corrections.json` unter `removed` (`owners` für ein ganzes GitHub-Konto, `ids` für
+   einzelne Einträge), dann den Eintrag aus `catalog.json`, `descriptions.json` und den Zwischenspeichern in
+   `data/` löschen. Danach dem Inhaber eine kurze Bestätigung für den Entwickler formulieren; schicken tut er sie.
 
 ## Qualitätsanspruch
 

@@ -273,6 +273,15 @@ async function main() {
   console.log(`Own entries: ${own.length}`);
   const devices = [...new Map(entries.map((e) => [`${slugify(e.brand)}/${slugify(e.device)}`, { brand: { name: e.brand }, device: { slug: slugify(e.device), name: e.device } }])).values()];
   console.log(`GitHub search: ${mergeFm1(entries, await discover(devices, TOKEN, DISCOVER_CACHE))} new projects`);
+  // Makers who asked us to take their projects off the site (src/data/corrections.json, "removed").
+  const removed = JSON.parse(await readFile(path.join(ROOT, "src", "data", "corrections.json"), "utf8")).removed ?? {};
+  const removedOwners = new Set((removed.owners ?? []).map((o) => o.toLowerCase()));
+  const removedIds = new Set(removed.ids ?? []);
+  const isRemoved = (e) =>
+    removedOwners.has(githubRepo(e.url)?.owner?.toLowerCase()) || removedIds.has(`${slugify(e.brand)}/${slugify(e.device)}/${slugify(e.name)}`);
+  const before0 = entries.length;
+  entries.splice(0, entries.length, ...entries.filter((e) => !isRemoved(e)));
+  if (before0 !== entries.length) console.log(`Removed on request: ${before0 - entries.length} entries`);
   const cache = await enrich(entries);
   await recentStars(cache);
 

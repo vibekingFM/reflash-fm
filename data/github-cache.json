@@ -13481,31 +13481,6 @@
     "description": "Unofficial musical firmware for the first-generation Korg Volca Sample: deterministic sequencing, microtiming and live effects.",
     "release": null
   },
-  "labestiaroot/vbassreworkd": {
-    "fetchedAt": "2026-12-25T11:39:14.684Z",
-    "fullName": "labestiaroot/vbassreworkd",
-    "fork": false,
-    "stars": 3,
-    "license": null,
-    "pushedAt": "2026-12-14T03:40:37Z",
-    "createdAt": "2026-12-02T20:21:37Z",
-    "archived": false,
-    "topics": [
-      "analog-synth",
-      "arm-cortex-m3",
-      "arpeggiator",
-      "custom-firmware",
-      "korg",
-      "midi",
-      "paraphonic",
-      "synthesizer",
-      "volca-bass",
-      "zig"
-    ],
-    "homepage": null,
-    "description": "REWORKD v2.0 (Volca Bass mk2) — Custom firmware for Korg Volca Bass: 3-voice paraphonic, Arpeggiator + Live Latch, 3-Ch MIDI, Dual ADSR & LFO 2.0 (Live Beta)",
-    "release": null
-  },
   "28spawn/pocket-onyx": {
     "fetchedAt": "2026-12-25T11:39:16.496Z",
     "fullName": "28spawn/Pocket-Onyx",

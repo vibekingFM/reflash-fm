@@ -4263,10 +4263,6 @@
    "fetchedAt": "2026-12-24T11:43:46.525Z",
    "image": null
   },
-  "labestiaroot/vbassreworkd/head/": {
-   "fetchedAt": "2026-12-24T11:43:46.302Z",
-   "image": null
-  },
   "28spawn/pocket-onyx/head/": {
    "fetchedAt": "2026-12-25T11:39:44.984Z",
    "image": {
@@ -10282,10 +10278,6 @@
    "fetchedAt": "2026-12-24T11:43:46.865Z",
    "image": null
   },
-  "labestiaroot/vbassreworkd/head/": {
-   "fetchedAt": "2026-12-24T11:43:46.453Z",
-   "image": null
-  },
   "ghillermo/circuit-remix/head/": {
    "fetchedAt": "2026-12-24T11:43:47.473Z",
    "image": {
@@ -12338,14 +12330,6 @@
   "freakofspeed/lumon-os-xl/head/": {
    "fetchedAt": "2026-12-24T11:43:46.876Z",
    "image": null
-  },
-  "labestiaroot/vbassreworkd/head/": {
-   "fetchedAt": "2026-12-24T11:43:46.592Z",
-   "image": {
-    "src": "https://raw.githubusercontent.com/labestiaroot/vbassreworkd/main/assets/banner.svg",
-    "alt": "",
-    "logo": "dark"
-   }
   },
   "hugelton/pendel-bsp/head/": {
    "fetchedAt": "2026-12-24T11:43:46.809Z",
