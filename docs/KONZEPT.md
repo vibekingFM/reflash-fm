@@ -775,3 +775,9 @@ Fortgeschrittene ohne Lücken. Mehrwert, den keine andere Seite bietet, von Anfa
   irgendetwas abruft, und die Seite listet sie auch aus einem älteren Katalog nie. Der Eintrag ist aus Katalog, Texten
   und allen Zwischenspeichern gelöscht; die alte Adresse gibt 404 und steht nicht mehr in der Sitemap. Regel: Solche
   Bitten sofort umsetzen, ohne Vorschau, und dem Entwickler danach bestätigen (die Antwort schickt der Inhaber selbst).
+- [Live] 2026-12-29 Erste bezahlte Firmware: Groove OS von Peter Gombos (FM-1, 29 $ einmalig, eigener Browser-Installer,
+  Browser-Demo, nicht quelloffen). Der Entwickler fragte per Mail, ob bezahlte Firmware mit eigenem Installer hier
+  steht; Inhaber: „Ja, eintragen“. Regel: Bezahlte Firmware ist willkommen, wenn sie ernsthaft gepflegt ist; sie steht
+  mit „Paid“-Schild in der Liste und mit Preis unter „License“ auf ihrer Seite. Install führt zum Installer des
+  Entwicklers, der Demo-Knopf zu seiner Browser-Demo. Kein Editor's Pick; Stufe „Normal“ von Hand (die Automatik hätte
+  ohne GitHub-Sterne „Experiment“ gewählt). Eintrag in `src/data/own-entries.json`, Version dort nachziehen.

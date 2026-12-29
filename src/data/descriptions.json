@@ -14709,5 +14709,40 @@
     "tested on the MS-70CDR; some experimental effects can freeze the pedal until power-cycled, so back up first"
    ]
   ]
+ },
+ "m-vave/fm-1/groove-os": {
+  "short": "Paid groovebox for the FM-1 ($29 once): eight tracks, VA and FM synths, drums, a sampler and a song mode.",
+  "long": "Groove OS by Peter Gombos turns the FM-1 into an eight-track groovebox. Every track has its own sound, loop and effects; loops run one to eight bars, eleven scenes hold variations and a song mode strings up to 32 sections into an arrangement. Sounds come from two synth engines, an analog-style VA and an FM engine, built-in drum kits, sound and sample packs and a sampler that records from a phone or the FM-1 and chops across the keys. Chord pads, an arpeggiator, step editing and a random part generator help with writing; mutes, solos, punch-ins and fills with playing live. A companion app, Groove OS Studio, adds a bigger screen, a mixer and WAV, stem and MIDI export. It is paid software, $29 once with all 3.x updates, closed source, and runs on both known FM-1 hardware revisions. The browser installer unlocks after purchase and also takes you back to M-VAVE's firmware; a browser demo lets you try it first.",
+  "lead": "An eight-track groovebox for the FM-1 with a sampler and a song mode, paid software with a free browser demo.",
+  "facts": [
+   [
+    "sound",
+    "two synth engines (VA and FM), built-in drum kits, sound and sample packs"
+   ],
+   [
+    "tracks",
+    "eight tracks with their own sound, loop and effects, eleven scenes, song mode with up to 32 sections"
+   ],
+   [
+    "features",
+    "sampler that records from a phone or the FM-1, chord pads, arpeggiator, step editing, random parts"
+   ],
+   [
+    "play",
+    "mutes, solos, punch-ins and fills for playing live"
+   ],
+   [
+    "connect",
+    "Groove OS Studio app with mixer and WAV, stem and MIDI export"
+   ],
+   [
+    "runs",
+    "both known FM-1 hardware revisions; installs from its own browser installer"
+   ],
+   [
+    "note",
+    "paid, $29 once with 3.x updates; the installer unlocks after purchase"
+   ]
+  ]
  }
 }
