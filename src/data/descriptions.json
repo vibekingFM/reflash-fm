@@ -3542,37 +3542,6 @@
    ]
   ]
  },
- "korg/volca/vbassreworkd": {
-  "short": "Play chords on the Volca Bass",
-  "long": "REWORKD turns the Korg Volca Bass into what its maker calls a Volca Bass mk2 by freeing its three analog oscillators from unison. It adds a three-voice paraphonic mode and other voice modes such as octave, fifth, chords and three-channel MIDI, a clock-synced arpeggiator with latch that can record a 16-step riff into the sequencer, separate filter and amp envelopes with velocity, a five-shape LFO and subtle analog drift. A live menu opened by double-tapping FUNC changes settings mid-jam and saves them per pattern, and every extension starts switched off, so the unit behaves like stock. It is flashed through the SYNC IN jack with an audio cable, the official firmware can be restored the same way, and it is a beta still being tested on hardware.",
-  "lead": "Frees its three oscillators and adds an arpeggiator. Still a beta being tested on hardware.",
-  "facts": [
-   [
-    "sound",
-    "3-voice paraphonic, octave, fifth and chord modes, separate filter and amp envelopes with velocity, 5-shape LFO, analog drift"
-   ],
-   [
-    "play",
-    "clock-synced arpeggiator with latch that records a 16-step riff into the sequencer; live menu by double-tapping FUNC"
-   ],
-   [
-    "features",
-    "settings saved per pattern; every extension starts switched off, so the unit behaves like stock"
-   ],
-   [
-    "connect",
-    "three-channel MIDI voice mode"
-   ],
-   [
-    "runs",
-    "flashed through the SYNC IN jack with an audio cable, the official firmware can be restored the same way"
-   ],
-   [
-    "note",
-    "beta, still being tested on hardware"
-   ]
-  ]
- },
  "korg/volca/volca-modular": {
   "short": "Sequencer modes, reverb and delay for the volca modular",
   "long": "This set of patches extends the Korg volca modular on its stock version 1.08. The combined build adds a generative sequencer with 16 modes and step edit, live recording of 64 steps of motion and notes across chains, sequencer MIDI note output, soft takeover for knob and MIDI CC control, and a stereo delay and reverb with 16 presets. A link mode lets several units work together as a swarm. You play the update WAV into the SYNC IN jack, never through speakers. The bootloader stays byte-identical to stock, and the stock WAV can be flashed again to go back.",
@@ -14708,6 +14677,41 @@
    [
     "note",
     "tested on the MS-70CDR; some experimental effects can freeze the pedal until power-cycled, so back up first"
+   ]
+  ]
+ },
+ "m-vave/fm-1/groove-os": {
+  "short": "Paid eight-track groovebox with sampler and song mode",
+  "long": "Groove OS by Peter Gombos turns the FM-1 into an eight-track groovebox: each track has its own sound, loop and effects, eleven scenes hold variations and a song mode builds an arrangement of up to 32 sections. Sounds come from a VA and an FM engine, drum kits, sample packs and a sampler that records from a phone or the FM-1. It is paid, $29 once with all 3.x updates, and closed source. Its own browser installer unlocks after purchase and also takes you back to M-VAVE's firmware; a browser demo lets you try it first.",
+  "lead": "Eight tracks, VA and FM synths, drums and a sampler, arranged in a song mode. Paid, with a free browser demo.",
+  "facts": [
+   [
+    "sound",
+    "two synth engines (VA and FM), built-in drum kits, sound and sample packs"
+   ],
+   [
+    "tracks",
+    "eight tracks with their own sound, loop and effects, eleven scenes, song mode with up to 32 sections"
+   ],
+   [
+    "features",
+    "sampler that records from a phone or the FM-1, chord pads, arpeggiator, step editing, random parts"
+   ],
+   [
+    "play",
+    "mutes, solos, punch-ins and fills for playing live"
+   ],
+   [
+    "connect",
+    "Groove OS Studio app with mixer and WAV, stem and MIDI export"
+   ],
+   [
+    "runs",
+    "both known FM-1 hardware revisions; installs from its own browser installer"
+   ],
+   [
+    "note",
+    "paid, $29 once with 3.x updates; the installer unlocks after purchase"
    ]
   ]
  }

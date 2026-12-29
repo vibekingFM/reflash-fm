@@ -52,6 +52,30 @@
     "notesPage": "https://shrub.audio/editor/notes.html",
     "feedbackPage": "https://discord.gg/8fDZKYvARA"
    }
+  },
+  {
+   "brand": "M-VAVE",
+   "device": "FM-1",
+   "name": "Groove OS",
+   "url": "https://www.groove-os.com/",
+   "category": "Groovebox",
+   "description": "Paid groovebox for the FM-1 ($29 once): eight tracks, VA and FM synths, drums, a sampler and a song mode.",
+   "own": {
+    "homepage": "https://www.groove-os.com/",
+    "maker": { "name": "Peter Gombos", "url": "https://www.groove-os.com/" },
+    "version": { "tag": "3.1.1", "date": "2026-12-28" },
+    "licenseNote": "Paid ($29 once, 3.x updates included), closed source",
+    "paid": true,
+    "installPage": "https://www.groove-os.com/install",
+    "image": { "src": "https://www.groove-os.com/emu/v3-classic/stills/r2-tracks.png", "alt": "Groove OS on the FM-1 screen: the TRACKS page", "display": true },
+    "screens": [
+     "https://www.groove-os.com/emu/v3-classic/stills/r2-tracks.png",
+     "https://www.groove-os.com/emu/v3-classic/stills/a3-chords.png",
+     "https://www.groove-os.com/emu/v3-classic/stills/a3-dice.png"
+    ],
+    "links": { "play": "https://www.groove-os.com/emu", "manual": "https://www.groove-os.com/manual" },
+    "notesPage": "https://www.groove-os.com/releases"
+   }
   }
  ]
 }

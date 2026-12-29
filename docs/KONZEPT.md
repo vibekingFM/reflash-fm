@@ -945,3 +945,20 @@ Tasten schon 180 MHz.
   Firmware-Bild und ohne die lange, eigens scrollende Liste. Hilfetext auf einen Satz gekürzt.
   Dazu „der install knopf mobil und desktop besser hervorheben“: „Install on your FM-1“ ist jetzt ein gefüllter
   Knopf in Akzentfarbe, volle Breite, 48 px hoch, mit Download-Zeichen; „Details and screens“ darunter in voller Breite.
+- [Live] 2026-12-29 Entfernen auf Wunsch des Entwicklers: Der Entwickler eines Volca-Projekts bat per Mail, seine Seite
+  zu löschen und seinen Namen aus Katalog und Sitemap zu nehmen. Neu in `src/data/corrections.json`: `removed`
+  (`owners`: alle Projekte eines GitHub-Kontos, `ids`: einzelne Einträge). Der Import überspringt diese Projekte, bevor er
+  irgendetwas abruft, und die Seite listet sie auch aus einem älteren Katalog nie. Der Eintrag ist aus Katalog, Texten
+  und allen Zwischenspeichern gelöscht; die alte Adresse gibt 404 und steht nicht mehr in der Sitemap. Regel: Solche
+  Bitten sofort umsetzen, ohne Vorschau, und dem Entwickler danach bestätigen (die Antwort schickt der Inhaber selbst).
+- [Live] 2026-12-29 Erste bezahlte Firmware: Groove OS von Peter Gombos (FM-1, 29 $ einmalig, eigener Browser-Installer,
+  Browser-Demo, nicht quelloffen). Der Entwickler fragte per Mail, ob bezahlte Firmware mit eigenem Installer hier
+  steht; Inhaber: „Ja, eintragen“. Regel: Bezahlte Firmware ist willkommen, wenn sie ernsthaft gepflegt ist; sie steht
+  mit „Paid“-Schild in der Liste und mit Preis unter „License“ auf ihrer Seite. Install führt zum Installer des
+  Entwicklers, der Demo-Knopf zu seiner Browser-Demo. Kein Editor's Pick; Stufe „Normal“ von Hand (die Automatik hätte
+  ohne GitHub-Sterne „Experiment“ gewählt). Eintrag in `src/data/own-entries.json`, Version dort nachziehen.
+- [Vorschau] 2026-12-29 Inhaber: „es gibt auf github noch eine überarbeitete variante der ganzen seite. diese bitte auch
+  einbauen.“ Gemeint ist Branch `claude/clever-mccarthy-xg8xy2` (Umbau vom 2026-12-25). Den heutigen Stand von `main`
+  hineingeführt (Löschung auf Wunsch des Entwicklers, Groove OS, neue Texte); Groove OS bekam Texte im kurzen Stil der
+  überarbeiteten Seite. Vorschau: https://claude-clever-mccarthy-xg8xy2-synthcoders.grassinger-moritz.workers.dev.
+  Live erst nach dem Ja des Inhabers. Der Branch `claude/webseite-bauablauf` (Bau-Ablauf, Remix-Knöpfe) ist nicht darin.

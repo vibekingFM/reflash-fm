@@ -1,5 +1,5 @@
 {
- "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware. noPlay: id -> sha256 of a package that starts in the emulator but shows only an error or nothing (no Play button, none of our captures); packages that halt are found by scripts/player-check.mjs.",
+ "_about": "Manual corrections to the automatic import. categories: id -> category. installPages: id -> the maker's install page, or null when the found page is wrong. onSiteInstall: makers who asked for our installer next to their own. noOnSiteInstall: makers who asked us not to install their firmware at all. mainScreens: id -> the picture that leads (list, page, share image) when the first one found is wrong, e.g. it shows another firmware. noPlay: id -> sha256 of a package that starts in the emulator but shows only an error or nothing (no Play button, none of our captures); packages that halt are found by scripts/player-check.mjs. removed: makers who asked us to take their projects off the site (owners: every project of that GitHub account; ids: single entries). The import skips them and the site never lists them.",
  "categories": {
   "1010music/various-1010music-devices/blackbox-mod": "OS mod",
   "1010music/various-1010music-devices/bluelex": "OS mod",
@@ -59,7 +59,6 @@
   "korg/sq-64/sq64": "Sequencer",
   "korg/volca/lumon-os-xl": "Groovebox",
   "korg/volca/pajen-volca-sample-firmware": "OS mod",
-  "korg/volca/vbassreworkd": "Synth",
   "korg/volca/volca-keys-editor": "Tool",
   "m-vave/fm-1/386dx": "Synth",
   "m-vave/fm-1/acid-fm1": "Synth",
@@ -230,5 +229,13 @@
   "m-vave/fm-1/local": "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
   "m-vave/fm-1/mucke-fm": "097ff9165debadb076979f66b4dac9dc966ec57f7037c8b0e9d8e227ae223024",
   "m-vave/fm-1/picovave": "936e6924cf802366f54dc2fa3062d079094d39698f4ef9ccb2287fee6c41dff3"
+ },
+ "removed": {
+  "owners": [
+   "labestiaroot"
+  ],
+  "ids": [
+   "korg/volca/vbassreworkd"
+  ]
  }
 }

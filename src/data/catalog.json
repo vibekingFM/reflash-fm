@@ -342,8 +342,8 @@
      "slug": "volca",
      "name": "Volca",
      "form": "steps",
-     "count": 11,
-     "firmwareCount": 9
+     "count": 10,
+     "firmwareCount": 8
     },
     {
      "slug": "logue-sdk-devices",
@@ -376,8 +376,8 @@
      "slug": "fm-1",
      "name": "FM-1",
      "form": "keys",
-     "count": 365,
-     "firmwareCount": 275
+     "count": 366,
+     "firmwareCount": 276
     },
     {
      "slug": "smk-37",
@@ -34093,6 +34093,56 @@
    "added": "2026-12-10"
   },
   {
+   "id": "m-vave/fm-1/groove-os",
+   "slug": "groove-os",
+   "name": "Groove OS",
+   "url": "https://www.groove-os.com/",
+   "external": false,
+   "description": "Paid groovebox for the FM-1 ($29 once): eight tracks, VA and FM synths, drums, a sampler and a song mode.",
+   "brand": "m-vave",
+   "device": "fm-1",
+   "category": "Groovebox",
+   "kind": "firmware",
+   "status": "Released",
+   "paid": true,
+   "homepage": "https://www.groove-os.com/",
+   "github": null,
+   "maker": {
+    "name": "Peter Gombos",
+    "url": "https://www.groove-os.com/"
+   },
+   "version": {
+    "tag": "3.1.1",
+    "date": "2026-12-28"
+   },
+   "licenseNote": "Paid ($29 once, 3.x updates included), closed source",
+   "installPage": "https://www.groove-os.com/install",
+   "image": {
+    "src": "https://www.groove-os.com/emu/v3-classic/stills/r2-tracks.png",
+    "alt": "Groove OS on the FM-1 screen: the TRACKS page",
+    "display": true
+   },
+   "screens": [
+    "https://www.groove-os.com/emu/v3-classic/stills/r2-tracks.png",
+    "https://www.groove-os.com/emu/v3-classic/stills/a3-chords.png",
+    "https://www.groove-os.com/emu/v3-classic/stills/a3-dice.png"
+   ],
+   "links": {
+    "play": "https://www.groove-os.com/emu",
+    "manual": "https://www.groove-os.com/manual"
+   },
+   "notesPage": "https://www.groove-os.com/releases",
+   "quality": {
+    "tier": "normal",
+    "score": 4,
+    "picture": "good",
+    "reasons": [
+     "0 stars"
+    ]
+   },
+   "added": "2026-12-29"
+  },
+  {
    "id": "m-vave/smk-37/shrub",
    "slug": "shrub",
    "name": "SHRUB",
@@ -36256,50 +36306,6 @@
      "no release",
      "no picture",
      "0 stars"
-    ]
-   },
-   "added": "2026-12-06"
-  },
-  {
-   "id": "korg/volca/vbassreworkd",
-   "slug": "vbassreworkd",
-   "name": "vbassreworkd",
-   "url": "https://github.com/labestiaroot/vbassreworkd",
-   "external": false,
-   "description": "REWORKD v2.0 (Volca Bass mk2) — Custom firmware for Korg Volca Bass: 3-voice paraphonic, Arpeggiator + Live Latch, 3-Ch MIDI, Dual ADSR & LFO 2.0 (Live Beta)",
-   "brand": "korg",
-   "device": "volca",
-   "category": "Sequencer",
-   "kind": "firmware",
-   "status": "Beta",
-   "paid": false,
-   "homepage": null,
-   "github": {
-    "owner": "labestiaroot",
-    "repo": "vbassreworkd",
-    "stars": 3,
-    "license": null,
-    "pushedAt": "2026-12-14T03:40:37Z",
-    "createdAt": "2026-12-02T20:21:37Z",
-    "archived": false,
-    "release": null
-   },
-   "links": {
-    "manual": "https://github.com/labestiaroot/vbassreworkd/blob/HEAD/USAGE.md"
-   },
-   "image": {
-    "src": "https://raw.githubusercontent.com/labestiaroot/vbassreworkd/main/assets/banner.svg",
-    "alt": "",
-    "logo": "dark"
-   },
-   "quality": {
-    "tier": "experiment",
-    "score": 3,
-    "picture": "weak",
-    "reasons": [
-     "no release",
-     "weak picture",
-     "no license"
     ]
    },
    "added": "2026-12-06"
