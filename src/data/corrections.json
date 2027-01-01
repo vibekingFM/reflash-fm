@@ -217,7 +217,10 @@
   "teenage-engineering/sp-1-stem-player/sp-1-dev": "Tool",
   "yamaha/various-yamaha-devices/tenori-on-firmware": "OS mod"
  },
- "installPages": {},
+ "installPages": {
+  "m-vave/fm-1/jamesos": "https://gjelly.com/JamesOS/install",
+  "m-vave/fm-1/local": "https://gjelly.com/LOCAL/install"
+ },
  "onSiteInstall": [],
  "noOnSiteInstall": [],
  "mainScreens": {
