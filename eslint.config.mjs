@@ -18,6 +18,8 @@ const eslintConfig = defineConfig([
     "public/emu/**",
     // parts of files, put into that copy by the same script:
     "scripts/emulator/**",
+    // the synth-firmware skill: a stand-alone kit people download, not part of the site:
+    "public/skills/**",
     ".wrangler/**",
     "cloudflare-env.d.ts",
   ]),
