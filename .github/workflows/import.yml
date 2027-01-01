@@ -21,7 +21,7 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90 # the import alone takes about 26 minutes; the player check and screen captures may add 30
     steps:
       - uses: actions/checkout@v4
 
